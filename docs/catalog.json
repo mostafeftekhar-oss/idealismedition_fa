@@ -1,6 +1,14 @@
 {
   "books": [
     {
+      "id": "Fichte/FNW1.json",
+      "author": "Fichte",
+      "work": "FNW1",
+      "total": 1556,
+      "translated": 191,
+      "path": "./books/Fichte/FNW1.json"
+    },
+    {
       "id": "Hegel/GW01.json",
       "author": "Hegel",
       "work": "GW01",
