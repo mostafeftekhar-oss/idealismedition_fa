@@ -390,4 +390,145 @@
       ot.classList.toggle('active', prefs.onlyTranslated);
     }
 
-    let catalog = [], selectedAuthor = 'ALL', currentBook = null, currentRecords = []
+        let catalog = [], selectedAuthor = 'ALL', currentBook = null, currentRecords = [], pages = [], currentPageIndex = 0;
+
+    function renderAuthorPills() {
+      const authors = [...new Set(catalog.map(b => b.author))];
+      const pills = [{ id: 'ALL', label: 'همه نویسندگان' }, ...authors.map(a => ({ id: a, label: AUTHOR_SHORT[a] || a }))];
+      document.getElementById('authorPills').innerHTML = pills.map(p => `<button class="pill ${selectedAuthor === p.id ? 'active' : ''}" data-author="${esc(p.id)}">${esc(p.label)}</button>`).join('');
+      document.querySelectorAll('#authorPills .pill').forEach(btn => { btn.onclick = () => { selectedAuthor = btn.dataset.author; renderLibrary(); }; });
+    }
+
+    function renderLibrary() {
+      renderAuthorPills();
+      const q = document.getElementById('libSearch').value.trim().toLowerCase();
+      const filtered = catalog.filter(b => {
+        if (selectedAuthor !== 'ALL' && b.author !== selectedAuthor) return false;
+        if (!q) return true;
+        const m = getBookMeta(b);
+        return (m.titleFa + ' ' + m.subtitleDe + ' ' + m.authorFa + ' ' + b.work).toLowerCase().includes(q);
+      });
+      document.getElementById('bookCountLabel').textContent = `${toFaDigits(filtered.length)} کتاب`;
+      const grid = document.getElementById('shelfGrid');
+      if (!filtered.length) { grid.innerHTML = '<div class="empty-state">کتابی با این جستجو پیدا نشد.</div>'; return; }
+      grid.innerHTML = filtered.map(b => {
+        const m = getBookMeta(b);
+        const pct = b.total ? Math.round((b.translated / b.total) * 100) : 0;
+        return `
+          <article class="book-card" data-id="${esc(b.id)}">
+            <div class="book-cover ${m.coverClass}"><span class="cov-code">${esc(b.work)}</span><span class="cov-author">${esc(m.authorShort)}</span></div>
+            <div class="book-info">
+              <div><h3 class="book-title">${esc(m.titleFa)}</h3><div class="book-sub">${esc(m.subtitleDe)}</div><div class="book-author">${esc(m.authorFa)}</div></div>
+              <div class="progress-wrap"><div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div><div class="progress-meta"><span>${toFaDigits(pct)}٪ ترجمه‌شده</span><span>${toFaDigits(b.translated)} از ${toFaDigits(b.total)} بخش</span></div></div>
+            </div>
+          </article>`;
+      }).join('');
+      grid.querySelectorAll('.book-card').forEach(card => { card.onclick = () => openBook(catalog.find(x => x.id === card.dataset.id)); });
+    }
+
+    function buildPages(records) {
+      const map = new Map();
+      for (const r of records) {
+        const rawRef = (r.edition_ref || 'بدون شماره').trim();
+        const numMatch = rawRef.match(/S\.\s*(.+)/i);
+        const pageNum = numMatch ? numMatch[1].trim() : rawRef;
+        if (!map.has(rawRef)) map.set(rawRef, { key: rawRef, label: numMatch ? `صفحه ${toFaDigits(pageNum)}` : rawRef, ref: rawRef, records: [], translatedCount: 0 });
+        const p = map.get(rawRef);
+        p.records.push(r);
+        if (isTranslated(r)) p.translatedCount++;
+      }
+      let list = [...map.values()];
+      if (prefs.onlyTranslated) { const only = list.filter(p => p.translatedCount > 0); if (only.length) list = only; }
+      return list;
+    }
+
+    function renderParaHTML(r) {
+      const tr = isTranslated(r);
+      const gridCls = prefs.mode === 'side' ? 'para-grid side-by-side' : 'para-grid';
+      const faHtml = tr ? `<div class="para-fa">${esc(r.fa)}</div>` : `<div class="para-pending">این پاراگراف هنوز در صف ترجمه است.</div>`;
+      const deHtml = prefs.mode === 'fa' ? '' : `<div class="para-de">${esc(r.de)}</div>`;
+      const terms = (r.terms_used || []).slice(0, 6);
+      const metaHtml = tr ? `<div class="para-footer"><span class="status-dot">● ${statusLabel(r.status)}</span>${terms.map(t => `<span class="term-chip">${esc(t)}</span>`).join('')}</div>` : '';
+      return `<div class="para-block"><div class="${gridCls}">${faHtml}${deHtml}</div>${metaHtml}</div>`;
+    }
+
+    function renderReader() {
+      if (!currentBook) return;
+      const q = document.getElementById('bookSearch').value.trim().toLowerCase();
+      document.getElementById('clearSearchBtn').style.display = q ? 'inline-flex' : 'none';
+      const container = document.getElementById('readerPages');
+      const navBar = document.getElementById('pageNavBar');
+      if (q) {
+        navBar.style.display = 'none';
+        const hits = currentRecords.filter(r => (!prefs.onlyTranslated || isTranslated(r)) && ((r.fa || '').toLowerCase().includes(q) || (r.de || '').toLowerCase().includes(q)));
+        container.innerHTML = hits.length ? hits.slice(0, 80).map(r => `<div class="reader-page-card"><div class="page-head"><span class="page-badge">${esc((r.edition_ref || '').replace(/^S\.\s*/i, 'صفحه '))}</span><span>${esc(r.edition_ref || r.id)}</span></div>${renderParaHTML(r)}</div>`).join('') : '<div class="empty-state">موردی در این کتاب پیدا نشد.</div>';
+        return;
+      }
+      navBar.style.display = 'block';
+      pages = buildPages(currentRecords);
+      if (!pages.length) { container.innerHTML = '<div class="empty-state">هنوز صفحه‌ای برای نمایش نیست.</div>'; return; }
+      currentPageIndex = Math.max(0, Math.min(currentPageIndex, pages.length - 1));
+      const page = pages[currentPageIndex];
+      const visibleRecs = prefs.onlyTranslated ? page.records.filter(isTranslated) : page.records;
+      container.innerHTML = `<article class="reader-page-card"><div class="page-head"><span class="page-badge">${esc(page.label)}</span><span style="direction:ltr;">${esc(page.ref)} · ${toFaDigits(visibleRecs.length)} پاراگراف</span></div>${visibleRecs.map(renderParaHTML).join('')}</article>`;
+      document.getElementById('pageSelect').innerHTML = pages.map((p, i) => `<option value="${i}" ${i === currentPageIndex ? 'selected' : ''}>${esc(p.label)} (${toFaDigits(i + 1)} از ${toFaDigits(pages.length)})</option>`).join('');
+      document.getElementById('prevPageBtn').disabled = currentPageIndex === 0;
+      document.getElementById('nextPageBtn').disabled = currentPageIndex >= pages.length - 1;
+      document.getElementById('headerSubtitle').textContent = `${page.label} · ${toFaDigits(currentPageIndex + 1)} از ${toFaDigits(pages.length)}`;
+      localStorage.setItem('idealism_last_' + currentBook.id, String(currentPageIndex));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    async function openBook(book) {
+      if (!book) return;
+      currentBook = book;
+      const m = getBookMeta(book);
+      document.getElementById('libraryView').style.display = 'none';
+      document.getElementById('readerView').style.display = 'block';
+      document.getElementById('backToLibBtn').style.display = 'inline-flex';
+      document.getElementById('headerTitle').textContent = m.titleFa;
+      document.getElementById('headerSubtitle').textContent = m.authorFa;
+      document.getElementById('readerPages').innerHTML = '<div class="empty-state">در حال باز کردن کتاب...</div>';
+      const res = await fetch(book.path);
+      currentRecords = await res.json();
+      const saved = parseInt(localStorage.getItem('idealism_last_' + book.id) || '0', 10);
+      currentPageIndex = isNaN(saved) ? 0 : saved;
+      document.getElementById('bookSearch').value = '';
+      renderReader();
+    }
+
+    function backToLibrary() {
+      currentBook = null;
+      document.getElementById('readerView').style.display = 'none';
+      document.getElementById('libraryView').style.display = 'block';
+      document.getElementById('backToLibBtn').style.display = 'none';
+      document.getElementById('headerTitle').textContent = 'کتابخانه فلسفه آلمانی';
+      document.getElementById('headerSubtitle').textContent = 'نسخه دوزبانه ایده‌آلیسم آلمانی';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('backToLibBtn').onclick = backToLibrary;
+    document.getElementById('brandBtn').onclick = backToLibrary;
+    document.getElementById('libSearch').oninput = renderLibrary;
+    document.getElementById('bookSearch').oninput = renderReader;
+    document.getElementById('clearSearchBtn').onclick = () => { document.getElementById('bookSearch').value = ''; renderReader(); };
+    document.getElementById('prevPageBtn').onclick = () => { currentPageIndex--; renderReader(); };
+    document.getElementById('nextPageBtn').onclick = () => { currentPageIndex++; renderReader(); };
+    document.getElementById('pageSelect').onchange = e => { currentPageIndex = parseInt(e.target.value, 10); renderReader(); };
+
+    const backdrop = document.getElementById('settingsBackdrop');
+    document.getElementById('openSettingsBtn').onclick = () => backdrop.classList.add('open');
+    document.getElementById('closeSettingsBtn').onclick = () => backdrop.classList.remove('open');
+    backdrop.onclick = e => { if (e.target === backdrop) backdrop.classList.remove('open'); };
+    document.querySelectorAll('#themeGroup .seg-btn').forEach(btn => { btn.onclick = () => { prefs.theme = btn.dataset.theme; savePrefs(); applyPrefs(); }; });
+    document.querySelectorAll('#modeGroup .seg-btn').forEach(btn => { btn.onclick = () => { prefs.mode = btn.dataset.mode; savePrefs(); applyPrefs(); if (currentBook) renderReader(); }; });
+    document.getElementById('fontDecBtn').onclick = () => { prefs.fontSize = Math.max(14, prefs.fontSize - 1); savePrefs(); applyPrefs(); };
+    document.getElementById('fontIncBtn').onclick = () => { prefs.fontSize = Math.min(24, prefs.fontSize + 1); savePrefs(); applyPrefs(); };
+    document.getElementById('onlyTranslatedBtn').onclick = () => { prefs.onlyTranslated = !prefs.onlyTranslated; savePrefs(); applyPrefs(); if (currentBook) { currentPageIndex = 0; renderReader(); } };
+
+    applyPrefs();
+    fetch('./catalog.json').then(r => r.json()).then(data => { catalog = data.books || []; renderLibrary(); })
+      .catch(() => { document.getElementById('shelfGrid').innerHTML = '<div class="empty-state">فهرست کتاب‌ها (catalog.json) هنوز ساخته نشده است.</div>'; });
+  </script>
+</body>
+</html>
