@@ -2,8 +2,12 @@ name: Auto Translate Philosophy (Free Tier)
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
+
+concurrency:
+  group: translate-pipeline
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -16,22 +20,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Cleanup placeholder & unzip if needed
+      - name: Auto-fetch books
         run: |
-          if [ -f "idealismedition_fa_repo.zip" ]; then
-            unzip -o idealismedition_fa_repo.zip -x ".github/workflows/*"
-            rm -f idealismedition_fa_repo.zip
-          fi
-          python3 fetch_all_books.py
           rm -f input_books/Hegel/README.txt
-      - name: Run free-tier batch translation pipeline
+          python3 fetch_all_books.py
+      - name: Run batch translation (9 min chunk, live logs)
         env:
           LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_MODEL: gemini-3.8-flash
+          LLM_MODEL: gemini-3.5-flash-lite
         run: |
           set +e
-          python3 idealismedition_pipeline.py \
+          timeout 540 python3 -u idealismedition_pipeline.py \
             --input ./input_books \
             --output ./output_books \
             --glossary ./german_idealism_glossary.json \
@@ -39,14 +39,14 @@ jobs:
             --review-mode smart \
             --delay 5
           CODE=$?
-          if [ "$CODE" -eq 0 ] || [ "$CODE" -eq 2 ]; then
-            exit 0
-          fi
-          exit "$CODE"
-      - run: python3 build_index.py
-      - run: |
+          echo "Pipeline stopped with exit code: $CODE (saving all progress)"
+          exit 0
+      - name: Rebuild site catalog
+        run: python3 build_index.py
+      - name: Commit & push progress
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "auto: update Persian translations & site catalog"
+          git diff --cached --quiet || git commit -m "auto: update Persian translations & site"
           git push
