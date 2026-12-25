@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>کتابخانه فلسفه آلمانی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --surface: #fffdf9;
+      --surface-soft: #eee8dc;
+      --text: #221f1a;
+      --text-soft: #6c6457;
+      --border: #e3dbcc;
+      --accent: #0f766e;
+      --accent-dark: #0b524c;
+      --accent-soft: #e4f2f0;
+      --gold: #c99738;
+      --shadow: 0 10px 28px rgba(34, 31, 26, 0.06);
+      --reader-size: 18px;
+      --reader-line: 2.1;
+    }
+    body[data-theme="light"] {
+      --bg: #f7f8fa; --surface: #ffffff; --surface-soft: #f0f2f5;
+      --text: #1b1e23; --text-soft: #666d78; --border: #e5e7eb;
+      --accent: #0f766e; --accent-soft: #e6f4f2;
+    }
+    body[data-theme="dark"] {
+      --bg: #111316; --surface: #191c21; --surface-soft: #23272f;
+      --text: #ebe7df; --text-soft: #9aa0aa; --border: #2c313a;
+      --accent: #3cb8ab; --accent-dark: #2c968b;
+      --accent-soft: rgba(60, 184, 171, 0.14);
+      --shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; padding: 0; overflow-x: hidden; }
+    body {
+      font-family: "Vazirmatn", system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.75;
+      transition: background .22s ease, color .22s ease;
+    }
+    button, input, select, textarea { font: inherit; color: inherit; }
+
+    /* Top reading progress bar */
+    #topProgress {
+      position: fixed; top: 0; right: 0; height: 3px; width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--accent));
+      z-index: 100; transition: width .25s ease;
+    }
+
+    /* Header */
+    .app-header {
+      position: sticky; top: 0; z-index: 40;
+      background: var(--surface); border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 960px; margin: 0 auto; padding: .7rem 1rem;
+      display: flex; align-items: center; justify-content: space-between; gap: .6rem;
+    }
+    .brand { display: flex; align-items: center; gap: .6rem; cursor: pointer; min-width: 0; }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
+      background: linear-gradient(140deg, #0f766e, #0b2f35);
+      color: #f4d58d; display: grid; place-items: center;
+      font-weight: 800; font-size: 1rem; box-shadow: 0 4px 12px rgba(15,118,110,.25);
+    }
+    .brand-text { min-width: 0; }
+    .brand-text h1 {
+      margin: 0; font-size: .96rem; font-weight: 800; line-height: 1.25;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .brand-text span {
+      display: block; font-size: .72rem; color: var(--text-soft);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .header-actions { display: flex; gap: .38rem; align-items: center; flex-shrink: 0; }
+    .icon-btn {
+      border: 1px solid var(--border); background: var(--surface);
+      border-radius: 10px; padding: .38rem .64rem; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: .3rem;
+      font-size: .82rem; font-weight: 600; transition: background .15s ease;
+    }
+    .icon-btn:hover, .icon-btn.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+
+    /* Library View */
+    #libraryView { max-width: 960px; margin: 0 auto; padding: 1.1rem 1rem 3.5rem; }
+    .continue-card {
+      background: linear-gradient(135deg, #0f766e, #0b3c41);
+      color: #fff; border-radius: 20px; padding: 1.15rem 1.2rem;
+      display: none; align-items: center; justify-content: space-between; gap: 1rem;
+      margin-bottom: 1.2rem; box-shadow: 0 12px 28px rgba(15,118,110,.22); cursor: pointer;
+    }
+    .continue-card h2 { margin: .15rem 0; font-size: 1rem; font-weight: 800; }
+    .continue-card p { margin: 0; font-size: .78rem; opacity: .88; }
+    .continue-badge { font-size: .7rem; font-weight: 700; color: #f4d58d; letter-spacing: .2px; }
+    .continue-cta {
+      background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.28);
+      color: #fff; padding: .48rem .9rem; border-radius: 12px; font-size: .82rem; font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .search-wrap { position: relative; margin-bottom: .8rem; }
+    .search-wrap input {
+      width: 100%; padding: .72rem 2.5rem .72rem .9rem;
+      border-radius: 15px; border: 1px solid var(--border);
+      background: var(--surface); outline: none; font-size: .92rem; box-shadow: var(--shadow);
+    }
+    .search-wrap input:focus { border-color: var(--accent); }
+    .search-wrap::before {
+      content: "⌕"; position: absolute; right: .95rem; top: 50%;
+      transform: translateY(-50%); color: var(--text-soft); font-size: 1.15rem; pointer-events: none;
+    }
+    .pills { display: flex; gap: .45rem; overflow-x: auto; padding-bottom: .3rem; scrollbar-width: none; margin-bottom: .9rem; }
+    .pills::-webkit-scrollbar { display: none; }
+    .pill {
+      white-space: nowrap; border: 1px solid var(--border); background: var(--surface);
+      color: var(--text-soft); padding: .36rem .88rem; border-radius: 999px;
+      font-size: .82rem; font-weight: 600; cursor: pointer;
+    }
+    .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .section-title {
+      display: flex; align-items: center; justify-content: space-between;
+      margin: .35rem 0 .85rem; font-size: .96rem; font-weight: 800;
+    }
+    .section-title small { color: var(--text-soft); font-weight: 500; font-size: .78rem; }
+
+    .shelf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: .95rem; }
+    .book-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: .95rem; display: flex; gap: .9rem; box-shadow: var(--shadow);
+      cursor: pointer; transition: transform .15s ease, border-color .15s ease;
+    }
+    .book-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .book-cover {
+      width: 78px; min-width: 78px; height: 112px; border-radius: 6px 12px 12px 6px;
+      padding: .58rem .46rem; color: #fff;
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: inset -7px 0 12px rgba(0,0,0,.24), 0 6px 12px rgba(0,0,0,.12);
+    }
+    .book-cover .cov-code { font-size: .64rem; opacity: .82; font-weight: 700; direction: ltr; text-align: left; }
+    .book-cover .cov-author { font-size: .74rem; font-weight: 800; color: #f4d58d; line-height: 1.3; }
+    .cover-hegel { background: linear-gradient(155deg, #1b4332, #0b251c); }
+    .cover-reinhold { background: linear-gradient(155deg, #1e3a5f, #102138); }
+    .cover-maimon { background: linear-gradient(155deg, #6b3d2e, #3f2118); }
+    .cover-schulze { background: linear-gradient(155deg, #4a3f6b, #29223e); }
+    .cover-fichte { background: linear-gradient(155deg, #0f766e, #0a423e); }
+    .cover-schelling { background: linear-gradient(155deg, #5c4b1e, #33290f); }
+    .cover-jacobi { background: linear-gradient(155deg, #3b4d54, #1e282c); }
+
+    .book-info { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+    .book-title { margin: 0; font-size: .95rem; font-weight: 700; line-height: 1.45; }
+    .book-author { font-size: .78rem; color: var(--accent); font-weight: 600; margin-top: .2rem; }
+    .book-sub { font-size: .72rem; color: var(--text-soft); direction: ltr; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .progress-bar { height: 5px; border-radius: 99px; background: var(--surface-soft); overflow: hidden; margin-top: .55rem; }
+    .progress-fill { height: 100%; background: var(--accent); border-radius: 99px; }
+    .progress-meta { display: flex; justify-content: space-between; font-size: .71rem; color: var(--text-soft); margin-top: .25rem; }
+
+    /* Reader View */
+    #readerView { display: none; }
+    .reader-wrap { max-width: 780px; margin: 0 auto; padding: 1rem 1rem 6.5rem; }
+    .reader-search-bar { display: none; gap: .45rem; margin-bottom: .85rem; }
+    .reader-search-bar.open { display: flex; }
+    .reader-search-bar input {
+      flex: 1; padding: .58rem .85rem; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); outline: none; font-size: .88rem;
+    }
+    .page-sheet {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 22px; padding: 1.65rem 1.45rem 1.85rem;
+      box-shadow: var(--shadow); min-height: 62vh;
+    }
+    .page-head {
+      display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+      border-bottom: 1px solid var(--border); padding-bottom: .68rem; margin-bottom: 1.3rem;
+      font-size: .8rem; color: var(--text-soft);
+    }
+    .page-title-chip {
+      background: var(--accent-soft); color: var(--accent);
+      font-weight: 700; padding: .18rem .7rem; border-radius: 99px; font-size: .78rem;
+    }
+    .page-tools { display: flex; gap: .35rem; align-items: center; }
+    .mini-btn {
+      border: none; background: var(--surface-soft); color: var(--text-soft);
+      border-radius: 8px; padding: .28rem .52rem; font-size: .76rem; cursor: pointer; font-weight: 600;
+    }
+    .mini-btn.saved { background: #fef3c7; color: #b45309; }
+
+    .para-block { margin-bottom: 1.35rem; }
+    .para-block:last-child { margin-bottom: 0; }
+    .para-grid { display: grid; grid-template-columns: 1fr; gap: .7rem; }
+    .para-grid.side { grid-template-columns: 1fr 1fr; gap: 1.2rem; align-items: start; }
+    .para-fa {
+      font-size: var(--reader-size); line-height: var(--reader-line);
+      text-align: justify; white-space: pre-wrap; letter-spacing: -.005em;
+    }
+    .para-de {
+      direction: ltr; text-align: left; font-family: Georgia, serif;
+      font-size: calc(var(--reader-size) * .86); line-height: 1.72;
+      color: var(--text-soft); background: var(--surface-soft);
+      padding: .75rem .9rem; border-radius: 12px; border-left: 3px solid var(--accent);
+    }
+    .search-hit {
+      background: rgba(201, 151, 56, 0.25); border-radius: 4px; padding: 0 2px;
+    }
+
+    /* Floating AI Assistant button */
+    #aiFab {
+      position: fixed; left: 1rem; bottom: calc(4.75rem + env(safe-area-inset-bottom));
+      z-index: 48; display: none;
+      background: linear-gradient(135deg, #0f766e, #0b3c41);
+      color: #fff; border: none; border-radius: 999px;
+      padding: .68rem 1.05rem; font-size: .84rem; font-weight: 700;
+      box-shadow: 0 10px 24px rgba(15,118,110,.35);
+      align-items: center; gap: .4rem; cursor: pointer;
+    }
+
+    /* Bottom Page Navigator */
+    .page-nav-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 45;
+      background: var(--surface); border-top: 1px solid var(--border);
+      padding: .58rem .85rem calc(.58rem + env(safe-area-inset-bottom));
+    }
+    .page-nav-inner { max-width: 780px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+    .nav-btn {
+      border: 1px solid var(--border); background: var(--surface-soft);
+      padding: .46rem .88rem; border-radius: 12px; font-size: .84rem; font-weight: 700; cursor: pointer;
+    }
+    .nav-btn:disabled { opacity: .38; cursor: default; }
+    .page-select {
+      flex: 1; max-width: 230px; text-align: center; padding: .44rem .5rem;
+      border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
+      font-size: .83rem; font-weight: 600;
+    }
+
+    /* Bottom Sheets (Settings, Bookmarks, AI Chat) */
+    .backdrop {
+      position: fixed; inset: 0; background: rgba(0,0,0,.42); z-index: 70;
+      display: none; align-items: flex-end; justify-content: center;
+    }
+    .backdrop.open { display: flex; }
+    .sheet {
+      width: 100%; max-width: 560px; max-height: 86vh;
+      background: var(--surface); border-radius: 24px 24px 0 0;
+      padding: 1.15rem 1.15rem calc(1.25rem + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border); display: flex; flex-direction: column;
+      box-shadow: 0 -12px 36px rgba(0,0,0,.22);
+    }
+    .sheet-head { display: flex; justify-content: space-between; align-items: center; font-weight: 800; font-size: .98rem; margin-bottom: .85rem; }
+    .sheet-body { overflow-y: auto; flex: 1; }
+    .setting-row {
+      display: flex; align-items: center; justify-content: space-between; gap: .7rem;
+      padding: .65rem 0; border-bottom: 1px solid var(--border);
+    }
+    .setting-row:last-child { border-bottom: none; }
+    .setting-label { font-size: .88rem; font-weight: 600; }
+    .seg-group { display: flex; gap: .3rem; flex-wrap: wrap; }
+    .seg-btn {
+      border: 1px solid var(--border); background: var(--surface-soft);
+      padding: .32rem .66rem; border-radius: 9px; font-size: .79rem; font-weight: 600; cursor: pointer;
+    }
+    .seg-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    /* Bookmarks list */
+    .bm-item {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: .7rem .8rem; background: var(--surface-soft); border-radius: 12px;
+      margin-bottom: .5rem; cursor: pointer;
+    }
+    .bm-item small { color: var(--text-soft); display: block; font-size: .74rem; }
+
+    /* AI Chat Drawer */
+    .ai-sheet { height: 78vh; }
+    .ai-key-box {
+      background: var(--surface-soft); border-radius: 14px; padding: .9rem;
+      margin-bottom: .8rem; font-size: .82rem;
+    }
+    .ai-key-box input {
+      width: 100%; margin: .5rem 0; padding: .55rem .75rem;
+      border-radius: 10px; border: 1px solid var(--border); background: var(--surface); direction: ltr;
+    }
+    .ai-msgs {
+      flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: .6rem;
+      padding: .2rem 0 .7rem;
+    }
+    .msg {
+      padding: .7rem .9rem; border-radius: 14px; font-size: .89rem; line-height: 1.75;
+      max-width: 92%; white-space: pre-wrap;
+    }
+    .msg.user { background: var(--accent); color: #fff; align-self: flex-start; border-bottom-right-radius: 4px; }
+    .msg.ai { background: var(--surface-soft); color: var(--text); align-self: flex-end; border-bottom-left-radius: 4px; }
+    .ai-starters { display: flex; gap: .4rem; overflow-x: auto; padding-bottom: .5rem; scrollbar-width: none; }
+    .ai-starters::-webkit-scrollbar { display: none; }
+    .starter-chip {
+      white-space: nowrap; border: 1px solid var(--border); background: var(--surface-soft);
+      padding: .34rem .7rem; border-radius: 99px; font-size: .76rem; cursor: pointer; font-weight: 600;
+    }
+    .ai-input-row { display: flex; gap: .45rem; padding-top: .5rem; border-top: 1px solid var(--border); }
+    .ai-input-row textarea {
+      flex: 1; resize: none; height: 44px; padding: .55rem .75rem;
+      border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
+      outline: none; font-size: .88rem;
+    }
+    .send-btn {
+      background: var(--accent); color: #fff; border: none; border-radius: 12px;
+      padding: 0 1rem; font-weight: 700; cursor: pointer;
+    }
+    .send-btn:disabled { opacity: .5; }
+
+    #toast {
+      position: fixed; bottom: 5rem; left: 50%; transform: translateX(-50%);
+      background: #222; color: #fff; padding: .48rem 1rem; border-radius: 99px;
+      font-size: .8rem; z-index: 120; opacity: 0; pointer-events: none; transition: opacity .2s ease;
+    }
+    #toast.show { opacity: 1; }
+
+    .empty-state {
+      background: var(--surface); border: 1px dashed var(--border); border-radius: 16px;
+      padding: 2rem 1rem; text-align: center; color: var(--text-soft); font-size: .92rem;
+    }
+    footer {
+      text-align: center; font-size: .76rem; color: var(--text-soft);
+      padding: 1.5rem 1rem 2rem; border-top: 1px solid var(--border); max-width: 960px; margin: 0 auto;
+    }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 720px) {
+      .para-grid.side { grid-template-columns: 1fr; }
+      .shelf-grid { grid-template-columns: 1fr; }
+      .page-sheet { padding: 1.25rem 1.05rem 1.5rem; border-radius: 18px; }
+    }
+  </style>
+</head>
+<body data-theme="sepia">
+  <div id="topProgress"></div>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand" id="brandBtn">
+        <div class="brand-icon">ف</div>
+        <div class="brand-text">
+          <h1 id="headerTitle">کتابخانه فلسفه آلمانی</h1>
+          <span id="headerSubtitle">نسخه فارسی ایده‌آلیسم آلمانی</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="toggleSearchBtn" style="display:none;" title="جستجو در کتاب">⌕</button>
+        <button class="icon-btn" id="openBookmarksBtn" style="display:none;" title="نشانک‌ها">نشانک</button>
+        <button class="icon-btn" id="backToLibBtn" style="display:none;">کتابخانه</button>
+        <button class="icon-btn" id="openSettingsBtn" title="تنظیمات">آ</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- LIBRARY VIEW -->
+  <section id="libraryView">
+    <div class="continue-card" id="continueCard">
+      <div>
+        <div class="continue-badge">ادامه مطالعه</div>
+        <h2 id="continueTitle">—</h2>
+        <p id="continueSub">—</p>
+      </div>
+      <div class="continue-cta">ادامه ←</div>
+    </div>
+    <div class="search-wrap">
+      <input id="libSearch" type="search" placeholder="جستجو در نام کتاب یا فیلسوف...">
+    </div>
+    <div class="pills" id="authorPills"></div>
+    <div class="section-title">
+      <span>قفسه کتاب‌ها</span>
+      <small id="bookCountLabel">در حال بارگذاری...</small>
+    </div>
+    <div class="shelf-grid" id="shelfGrid">
+      <div class="empty-state">در حال دریافت فهرست کتاب‌ها...</div>
+    </div>
+  </section>
+
+  <!-- READER VIEW -->
+  <section id="readerView">
+    <div class="reader-wrap">
+      <div class="reader-search-bar" id="readerSearchBar">
+        <input id="bookSearch" type="search" placeholder="جستجو در این کتاب...">
+        <button class="icon-btn" id="closeSearchBtn">بستن</button>
+      </div>
+      <div id="readerPages"></div>
+    </div>
+
+    <button id="aiFab">✦ دستیار فلسفی</button>
+
+    <div class="page-nav-bar" id="pageNavBar">
+      <div class="page-nav-inner">
+        <button class="nav-btn" id="prevPageBtn">→ قبل</button>
+        <select class="page-select" id="pageSelect"></select>
+        <button class="nav-btn" id="nextPageBtn">بعد ←</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SETTINGS SHEET -->
+  <div class="backdrop" id="settingsBackdrop">
+    <div class="sheet">
+      <div class="sheet-head"><span>تنظیمات خواندن</span><button class="icon-btn" data-close="settingsBackdrop">بستن</button></div>
+      <div class="sheet-body">
+        <div class="setting-row">
+          <span class="setting-label">تم صفحه</span>
+          <div class="seg-group" id="themeGroup">
+            <button class="seg-btn" data-theme="sepia">کاغذی</button>
+            <button class="seg-btn" data-theme="light">روشن</button>
+            <button class="seg-btn" data-theme="dark">شب</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">اندازه فونت</span>
+          <div class="seg-group">
+            <button class="seg-btn" id="fontDecBtn">آ−</button>
+            <span id="fontSizeVal" style="padding:.25rem .5rem;font-weight:700;">۱۸</span>
+            <button class="seg-btn" id="fontIncBtn">آ+</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">فاصله خطوط</span>
+          <div class="seg-group" id="lineGroup">
+            <button class="seg-btn" data-line="1.8">فشرده</button>
+            <button class="seg-btn" data-line="2.1">معمولی</button>
+            <button class="seg-btn" data-line="2.4">راحت</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">نمایش متن آلمانی</span>
+          <div class="seg-group" id="modeGroup">
+            <button class="seg-btn" data-mode="fa">فقط فارسی</button>
+            <button class="seg-btn" data-mode="stack">زیر هم</button>
+            <button class="seg-btn" data-mode="side">کنار هم</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">فقط صفحه‌های ترجمه‌شده</span>
+          <button class="seg-btn" id="onlyTranslatedBtn">فعال</button>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">کلید دستیار هوش مصنوعی</span>
+          <button class="seg-btn" id="resetAiKeyBtn">تنظیم / تغییر کلید</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOKMARKS SHEET -->
+  <div class="backdrop" id="bmBackdrop">
+    <div class="sheet">
+      <div class="sheet-head"><span>صفحه‌های نشانک‌شده</span><button class="icon-btn" data-close="bmBackdrop">بستن</button></div>
+      <div class="sheet-body" id="bmList"></div>
+    </div>
+  </div>
+
+  <!-- AI ASSISTANT SHEET -->
+  <div class="backdrop" id="aiBackdrop">
+    <div class="sheet ai-sheet">
+      <div class="sheet-head">
+        <div>
+          <div>دستیار فلسفی</div>
+          <small id="aiContextLabel" style="color:var(--text-soft);font-weight:500;font-size:.73rem;">متصل به صفحه فعلی کتاب</small>
+        </div>
+        <div style="display:flex;gap:.35rem;">
+          <button class="icon-btn" id="clearAiChatBtn" title="گفتگوی جدید">پاک کردن</button>
+          <button class="icon-btn" data-close="aiBackdrop">بستن</button>
+        </div>
+      </div>
+
+      <div class="ai-key-box" id="aiKeyBox" style="display:none;">
+        <div><strong>اتصال یک‌باره دستیار رایگان (Gemini)</strong><br>کلید رایگان خودت را از Google AI Studio اینجا بگذار. فقط روی گوشی خودت ذخیره می‌شود و هیچ‌جا پخش نمی‌شود.</div>
+        <input id="aiKeyInput" type="password" placeholder="AIzaSy...">
+        <button class="send-btn" id="saveAiKeyBtn" style="padding:.48rem 1rem;border-radius:10px;">ذخیره کلید</button>
+      </div>
+
+      <div class="ai-msgs" id="aiMsgs"></div>
+
+      <div class="ai-starters" id="aiStarters">
+        <button class="starter-chip" data-q="این صفحه را خیلی ساده و روان برایم توضیح بده.">توضیح ساده این صفحه</button>
+        <button class="starter-chip" data-q="اصطلاحات کلیدی فلسفی در این صفحه را تعریف کن.">اصطلاحات کلیدی</button>
+        <button class="starter-chip" data-q="ایده اصلی نویسنده در این بخش چیست و چه ارتباطی با بقیه کتاب دارد؟">ربط به کل کتاب</button>
+      </div>
+
+      <div class="ai-input-row">
+        <textarea id="aiInput" placeholder="درباره این صفحه سوال بپرس..."></textarea>
+        <button class="send-btn" id="aiSendBtn">ارسال</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <footer>
+    متون اصلی از <a href="https://www.idealismedition.com/" target="_blank" rel="noopener">Edition Deutscher Idealismus</a> (Giuliano Infantino) — تحت مجوز <strong>CC BY 4.0</strong>.
+  </footer>
+
+  <script>
+    const AUTHOR_FA = {
+      Hegel: 'گئورگ ویلهلم فریدریش هگل', Fichte: 'یوهان گوتلیب فیشته',
+      Schelling: 'فریدریش ویلهلم یوزف شلینگ', Reinhold: 'کارل لئونارد راینهولد',
+      Maimon: 'سالومون میمون', Schulze: 'گوتلوب ارنست شولتسه', Jacobi: 'فریدریش هاینریش یاکوبی'
+    };
+    const AUTHOR_SHORT = { Hegel: 'هگل', Fichte: 'فیشته', Schelling: 'شلینگ', Reinhold: 'راینهولد', Maimon: 'میمون', Schulze: 'شولتسه', Jacobi: 'یاکوبی' };
+    const BOOK_TITLES = {
+      GW01: { fa: 'نوشته‌های آغازین (جلد ۱)', de: 'Frühe Schriften I' },
+      GW03: { fa: 'برگزیده‌ها و یادداشت‌های آغازین', de: 'Frühe Exzerpte' },
+      GW04: { fa: 'نوشته‌های نقادانه ینا', de: 'Jenaer kritische Schriften' },
+      GW05: { fa: 'نوشته‌ها و طرح‌ها (۱۷۹۹–۱۸۰۸)', de: 'Schriften und Entwürfe' },
+      GW06: { fa: 'طرح‌های دستگاه ینا (جلد ۱)', de: 'Jenaer Systementwürfe I' },
+      GW07: { fa: 'طرح‌های دستگاه ینا (جلد ۲)', de: 'Jenaer Systementwürfe II' },
+      GW08: { fa: 'طرح‌های دستگاه ینا (جلد ۳)', de: 'Jenaer Systementwürfe III' },
+      GW09: { fa: 'پدیدارشناسی روح', de: 'Phänomenologie des Geistes' },
+      GW11: { fa: 'علم منطق (جلد ۱: منطق عینی)', de: 'Wissenschaft der Logik I' },
+      GW12: { fa: 'علم منطق (جلد ۲: منطق ذهنی)', de: 'Wissenschaft der Logik II' },
+      GW15: { fa: 'نوشته‌ها و طرح‌ها (۱۸۱۷–۱۸۲۵)', de: 'Schriften und Entwürfe I' },
+      GW17: { fa: 'دست‌نوشته‌های درسی (جلد ۱)', de: 'Vorlesungsmanuskripte I' },
+      GW18: { fa: 'دست‌نوشته‌های درسی (جلد ۲)', de: 'Vorlesungsmanuskripte II' },
+      GW19: { fa: 'دائرةالمعارف علوم فلسفی (۱۸۲۷)', de: 'Enzyklopädie (1827)' },
+      GW20: { fa: 'دائرةالمعارف علوم فلسفی (۱۸۳۰)', de: 'Enzyklopädie (1830)' },
+      GW21: { fa: 'علم منطق: آموزه هستی (۱۸۳۲)', de: 'Lehre vom Sein (1832)' }
+    };
+
+    const toFa = s => String(s).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+    const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const isTr = r => ['ai_reviewed', 'ai_draft', 'human_verified'].includes(r.status) && (r.fa || '').trim().length > 0;
+
+    function getMeta(b) {
+      const w = b.work || '', a = b.author || '';
+      const authorFa = AUTHOR_FA[a] || a, authorShort = AUTHOR_SHORT[a] || a;
+      if (BOOK_TITLES[w]) return { titleFa: BOOK_TITLES[w].fa, subtitleDe: `${w} · ${BOOK_TITLES[w].de}`, authorFa, authorShort, coverClass: `cover-${a.toLowerCase()}` };
+      const m = w.match(/(\d+)$/);
+      return { titleFa: `مجموعه آثار ${authorShort}${m ? ` (جلد ${toFa(m[1])})` : ''}`, subtitleDe: w, authorFa, authorShort, coverClass: `cover-${a.toLowerCase()}` };
+    }
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg; el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    const prefs = Object.assign({ theme: 'sepia', fontSize: 18, lineHeight: 2.1, mode: 'fa', onlyTranslated: true }, JSON.parse(localStorage.getItem('idealism_prefs_v3') || '{}'));
+    const savePrefs = () => localStorage.setItem('idealism_prefs_v3', JSON.stringify(prefs));
+    function applyPrefs() {
+      document.body.dataset.theme = prefs.theme;
+      document.documentElement.style.setProperty('--reader-size', prefs.fontSize + 'px');
+      document.documentElement.style.setProperty('--reader-line', String(prefs.lineHeight));
+      document.getElementById('fontSizeVal').textContent = toFa(prefs.fontSize);
+      document.querySelectorAll('#themeGroup .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.theme === prefs.theme));
+      document.querySelectorAll('#lineGroup .seg-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.line) === Number(prefs.lineHeight)));
+      document.querySelectorAll('#modeGroup .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.mode === prefs.mode));
+      const ot = document.getElementById('onlyTranslatedBtn');
+      ot.textContent = prefs.onlyTranslated ? 'فعال' : 'همه صفحه‌ها';
+      ot.classList.toggle('active', prefs.onlyTranslated);
+    }
+
+    let catalog = [], selectedAuthor = 'ALL', currentBook = null, currentRecords = [], pages = [], pageIdx = 0;
+    let aiHistory = [];
+
+    const getBookmarks = id => JSON.parse(localStorage.getItem('idealism_bm_' + id) || '[]');
+    const saveBookmarks = (id, list) => localStorage.setItem('idealism_bm_' + id, JSON.stringify(list));
+
+    function updateContinueCard() {
+      const lastId = localStorage.getItem('idealism_last_book');
+      const card = document.getElementById('continueCard');
+      const book = catalog.find(b => b.id === lastId);
+      if (!book) { card.style.display = 'none'; return; }
+      const m = getMeta(book);
+      const savedIdx = parseInt(localStorage.getItem('idealism_last_' + book.id) || '0', 10) || 0;
+      document.getElementById('continueTitle').textContent = m.titleFa;
+      document.getElementById('continueSub').textContent = `${m.authorShort} · ادامه از صفحه ${toFa(savedIdx + 1)}`;
+      card.style.display = 'flex';
+      card.onclick = () => openBook(book);
+    }
+
+    function renderAuthorPills() {
+      const authors = [...new Set(catalog.map(b => b.author))];
+      const pills = [{ id: 'ALL', label: 'همه' }, ...authors.map(a => ({ id: a, label: AUTHOR_SHORT[a] || a }))];
+      document.getElementById('authorPills').innerHTML = pills.map(p => `<button class="pill ${selectedAuthor === p.id ? 'active' : ''}" data-a="${esc(p.id)}">${esc(p.label)}</button>`).join('');
+      document.querySelectorAll('#authorPills .pill').forEach(btn => btn.onclick = () => { selectedAuthor = btn.dataset.a; renderLibrary(); });
+    }
+
+    function renderLibrary() {
+      updateContinueCard();
+      renderAuthorPills();
+      const q = document.getElementById('libSearch').value.trim().toLowerCase();
+      const list = catalog.filter(b => {
+        if (selectedAuthor !== 'ALL' && b.author !== selectedAuthor) return false;
+        if (!q) return true;
+        const m = getMeta(b);
+        return (m.titleFa + ' ' + m.subtitleDe + ' ' + m.authorFa + ' ' + b.work).toLowerCase().includes(q);
+      });
+      document.getElementById('bookCountLabel').textContent = `${toFa(list.length)} کتاب`;
+      const grid = document.getElementById('shelfGrid');
+      if (!list.length) { grid.innerHTML = '<div class="empty-state">کتابی پیدا نشد.</div>'; return; }
+      grid.innerHTML = list.map(b => {
+        const m = getMeta(b);
+        const pct = b.total ? Math.round((b.translated / b.total) * 100) : 0;
+        return `
+          <article class="book-card" data-id="${esc(b.id)}">
+            <div class="book-cover ${m.coverClass}"><span class="cov-code">${esc(b.work)}</span><span class="cov-author">${esc(m.authorShort)}</span></div>
+            <div class="book-info">
+              <div><h3 class="book-title">${esc(m.titleFa)}</h3><div class="book-author">${esc(m.authorFa)}</div><div class="book-sub">${esc(m.subtitleDe)}</div></div>
+              <div>
+                <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+                <div class="progress-meta"><span>${toFa(pct)}٪ آماده</span><span>${toFa(b.translated)} بخش</span></div>
+              </div>
+            </div>
+          </article>`;
+      }).join('');
+      grid.querySelectorAll('.book-card').forEach(c => c.onclick = () => openBook(catalog.find(x => x.id === c.dataset.id)));
+    }
+
+    function buildPages(records) {
+      const map = new Map();
+      for (const r of records) {
+        const raw = (r.edition_ref || 'بدون شماره').trim();
+        const nm = raw.match(/S\.\s*(.+)/i);
+        const label = nm ? `صفحه ${toFa(nm[1].trim())}` : raw;
+        if (!map.has(raw)) map.set(raw, { ref: raw, label, records: [], trCount: 0 });
+        const p = map.get(raw);
+        p.records.push(r);
+        if (isTr(r)) p.trCount++;
+      }
+      let arr = [...map.values()];
+      if (prefs.onlyTranslated) {
+        const only = arr.filter(p => p.trCount > 0);
+        if (only.length) arr = only;
+      }
+      return arr;
+    }
+
+    function paraHTML(r, highlight) {
+      const tr = isTr(r);
+      if (!tr && prefs.onlyTranslated) return '';
+      let faText = tr ? esc(r.fa) : '';
+      if (highlight && faText) {
+        const re = new RegExp(`(${highlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+        faText = faText.replace(re, '<mark class="search-hit">$1</mark>');
+      }
+      const cls = prefs.mode === 'side' ? 'para-grid side' : 'para-grid';
+      const faDiv = tr ? `<div class="para-fa">${faText}</div>` : '';
+      const deDiv = (!tr || prefs.mode === 'fa') ? '' : `<div class="para-de">${esc(r.de)}</div>`;
+      return `<div class="para-block"><div class="${cls}">${faDiv}${deDiv}</div></div>`;
+    }
+
+    function renderReader() {
+      if (!currentBook) return;
+      const q = document.getElementById('bookSearch').value.trim();
+      const box = document.getElementById('readerPages');
+      const nav = document.getElementById('pageNavBar');
+
+      if (q) {
+        nav.style.display = 'none';
+        const ql = q.toLowerCase();
+        const hits = currentRecords.filter(r => (!prefs.onlyTranslated || isTr(r)) && ((r.fa || '').toLowerCase().includes(ql) || (r.de || '').toLowerCase().includes(ql)));
+        box.innerHTML = hits.length ? hits.slice(0, 60).map(r => `
+          <article class="page-sheet" style="min-height:auto;margin-bottom:.85rem;">
+            <div class="page-head"><span class="page-title-chip">${esc((r.edition_ref || '').replace(/^S\.\s*/i, 'صفحه '))}</span></div>
+            ${paraHTML(r, q)}
+          </article>`).join('') : '<div class="empty-state">موردی در این کتاب پیدا نشد.</div>';
+        return;
+      }
+
+      nav.style.display = 'block';
+      pages = buildPages(currentRecords);
+      if (!pages.length) { box.innerHTML = '<div class="empty-state">هنوز صفحه‌ای ترجمه نشده است.</div>'; return; }
+      pageIdx = Math.max(0, Math.min(pageIdx, pages.length - 1));
+      const p = pages[pageIdx];
+      const bms = getBookmarks(currentBook.id);
+      const isSaved = bms.some(x => x.ref === p.ref);
+
+      box.innerHTML = `
+        <article class="page-sheet">
+          <div class="page-head">
+            <span class="page-title-chip">${esc(p.label)}</span>
+            <div class="page-tools">
+              <button class="mini-btn" id="copyPageBtn">کپی متن</button>
+              <button class="mini-btn ${isSaved ? 'saved' : ''}" id="bmToggleBtn">${isSaved ? '★ نشان‌شده' : '☆ نشانک'}</button>
+            </div>
+          </div>
+          ${p.records.map(r => paraHTML(r, '')).join('')}
+        </article>`;
+
+      document.getElementById('copyPageBtn').onclick = () => {
+        const m = getMeta(currentBook);
+        const text = p.records.filter(isTr).map(r => r.fa).join('\n\n') + `\n\n— ${m.authorShort}، ${m.titleFa} (${p.label})`;
+        navigator.clipboard.writeText(text).then(() => toast('متن صفحه کپی شد'));
+      };
+      document.getElementById('bmToggleBtn').onclick = () => {
+        let list = getBookmarks(currentBook.id);
+        if (list.some(x => x.ref === p.ref)) { list = list.filter(x => x.ref !== p.ref); toast('نشانک حذف شد'); }
+        else { list.push({ ref: p.ref, label: p.label, idx: pageIdx }); toast('به نشانک‌ها اضافه شد'); }
+        saveBookmarks(currentBook.id, list);
+        renderReader();
+      };
+
+      const sel = document.getElementById('pageSelect');
+      sel.innerHTML = pages.map((x, i) => `<option value="${i}" ${i === pageIdx ? 'selected' : ''}>${esc(x.label)} (${toFa(i + 1)}/${toFa(pages.length)})</option>`).join('');
+      document.getElementById('prevPageBtn').disabled = pageIdx === 0;
+      document.getElementById('nextPageBtn').disabled = pageIdx >= pages.length - 1;
+      document.getElementById('headerSubtitle').textContent = `${p.label} · ${toFa(pageIdx + 1)} از ${toFa(pages.length)}`;
+      document.getElementById('topProgress').style.width = `${Math.round(((pageIdx + 1) / pages.length) * 100)}%`;
+
+      localStorage.setItem('idealism_last_' + currentBook.id, String(pageIdx));
+      localStorage.setItem('idealism_last_book', currentBook.id);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    async function openBook(book) {
+      if (!book) return;
+      currentBook = book;
+      const m = getMeta(book);
+      document.getElementById('libraryView').style.display = 'none';
+      document.getElementById('readerView').style.display = 'block';
+      document.getElementById('backToLibBtn').style.display = 'inline-flex';
+      document.getElementById('toggleSearchBtn').style.display = 'inline-flex';
+      document.getElementById('openBookmarksBtn').style.display = 'inline-flex';
+      document.getElementById('aiFab').style.display = 'inline-flex';
+      document.getElementById('headerTitle').textContent = m.titleFa;
+      document.getElementById('headerSubtitle').textContent = m.authorFa;
+      document.getElementById('readerPages').innerHTML = '<div class="empty-state">در حال باز کردن کتاب...</div>';
+      const res = await fetch(book.path);
+      currentRecords = await res.json();
+      pageIdx = parseInt(localStorage.getItem('idealism_last_' + book.id) || '0', 10) || 0;
+      aiHistory = [];
+      document.getElementById('bookSearch').value = '';
+      document.getElementById('readerSearchBar').classList.remove('open');
+      renderReader();
+    }
+
+    function backToLib() {
+      currentBook = null;
+      document.getElementById('readerView').style.display = 'none';
+      document.getElementById('libraryView').style.display = 'block';
+      ['backToLibBtn', 'toggleSearchBtn', 'openBookmarksBtn', 'aiFab'].forEach(id => document.getElementById(id).style.display = 'none');
+      document.getElementById('topProgress').style.width = '0%';
+      document.getElementById('headerTitle').textContent = 'کتابخانه فلسفه آلمانی';
+      document.getElementById('headerSubtitle').textContent = 'نسخه فارسی ایده‌آلیسم آلمانی';
+      updateContinueCard();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Touch swipe page turn
+    let touchX = 0, touchY = 0;
+    document.getElementById('readerPages').addEventListener('touchstart', e => {
+      touchX = e.changedTouches[0].clientX; touchY = e.changedTouches[0].clientY;
+    }, { passive: true });
+    document.getElementById('readerPages').addEventListener('touchend', e => {
+      if (!currentBook || document.getElementById('bookSearch').value.trim()) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      const dy = Math.abs(e.changedTouches[0].clientY - touchY);
+      if (dy > 60 || Math.abs(dx) < 65) return;
+      if (dx > 0 && pageIdx < pages.length - 1) { pageIdx++; renderReader(); }
+      else if (dx < 0 && pageIdx > 0) { pageIdx--; renderReader(); }
+    }, { passive: true });
+
+    // Bookmarks sheet
+    function renderBookmarks() {
+      if (!currentBook) return;
+      const list = getBookmarks(currentBook.id);
+      const box = document.getElementById('bmList');
+      if (!list.length) { box.innerHTML = '<div class="empty-state">هنوز صفحه‌ای نشانک نکرده‌ای.</div>'; return; }
+      box.innerHTML = list.map((b, i) => `
+        <div class="bm-item" data-idx="${b.idx}">
+          <div><strong>${esc(b.label)}</strong><small>${esc(b.ref)}</small></div>
+          <button class="mini-btn" data-del="${i}">حذف</button>
+        </div>`).join('');
+      box.querySelectorAll('.bm-item').forEach(el => {
+        el.onclick = e => {
+          if (e.target.dataset.del !== undefined) {
+            list.splice(Number(e.target.dataset.del), 1);
+            saveBookmarks(currentBook.id, list); renderBookmarks(); return;
+          }
+          pageIdx = Number(el.dataset.idx);
+          document.getElementById('bmBackdrop').classList.remove('open');
+          renderReader();
+        };
+      });
+    }
+
+    // ===== Context-Aware AI Philosophy Assistant =====
+    const getAiKey = () => localStorage.getItem('idealism_gemini_key') || '';
+    function renderAiMsgs() {
+      const box = document.getElementById('aiMsgs');
+      if (!aiHistory.length) {
+        box.innerHTML = '<div class="msg ai">سلام! من دقیقاً همین صفحه‌ای که داری می‌خوانی را جلوی چشمم دارم. هر سوالی درباره مفهوم، اصطلاح یا استدلال این بخش داری بپرس.</div>';
+        return;
+      }
+      box.innerHTML = aiHistory.map(m => `<div class="msg ${m.role === 'user' ? 'user' : 'ai'}">${esc(m.text)}</div>`).join('');
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function openAiSheet() {
+      const key = getAiKey();
+      document.getElementById('aiKeyBox').style.display = key ? 'none' : 'block';
+      if (currentBook && pages[pageIdx]) {
+        const m = getMeta(currentBook);
+        document.getElementById('aiContextLabel').textContent = `${m.authorShort} · ${m.titleFa} · ${pages[pageIdx].label}`;
+      }
+      renderAiMsgs();
+      document.getElementById('aiBackdrop').classList.add('open');
+    }
+
+    async function askAi(question) {
+      const key = getAiKey();
+      if (!key) { document.getElementById('aiKeyBox').style.display = 'block'; toast('اول کلید رایگان را ذخیره کن'); return; }
+      const q = question.trim();
+      if (!q || !currentBook || !pages[pageIdx]) return;
+
+      const m = getMeta(currentBook);
+      const p = pages[pageIdx];
+      const pageFa = p.records.filter(isTr).map(r => r.fa).join('\n\n').slice(0, 5000);
+      const pageDe = p.records.map(r => r.de).join('\n\n').slice(0, 3500);
+
+      aiHistory.push({ role: 'user', text: q });
+      document.getElementById('aiInput').value = '';
+      renderAiMsgs();
+      const sendBtn = document.getElementById('aiSendBtn');
+      sendBtn.disabled = true; sendBtn.textContent = '...';
+
+      const sysPrompt = `تو یک استاد صمیمی، دقیق و روان فلسفه ایده‌آلیسم آلمانی هستی که با خواننده فارسی‌زبان درباره کتاب «${m.titleFa}» اثر «${m.authorFa}» (${p.label}) گفتگو می‌کنی. ساده، شفاف، بدون اصطلاح‌پردازی الکی و فقط بر اساس متن همین صفحه توضیح بده.\n\nمتن فارسی صفحه:\n${pageFa}\n\nمتن اصلی آلمانی صفحه:\n${pageDe}`;
+
+      const contents = aiHistory.slice(-6).map(h => ({ role: h.role === 'user' ? 'user' : 'model', parts: [{ text: h.text }] }));
+
+      try {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(key)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: sysPrompt }] },
+            contents
+          })
+        });
+        const data = await res.json();
+        const reply = data?.candidates?.[0]?.content?.parts?.[0]?.text || data?.error?.message || 'پاسخی دریافت نشد.';
+        aiHistory.push({ role: 'model', text: reply });
+      } catch (e) {
+        aiHistory.push({ role: 'model', text: 'خطا در اتصال به هوش مصنوعی. اینترنت یا کلید API را بررسی کن.' });
+      } finally {
+        sendBtn.disabled = false; sendBtn.textContent = 'ارسال';
+        renderAiMsgs();
+      }
+    }
+
+    // Wire UI events
+    document.getElementById('backToLibBtn').onclick = backToLib;
+    document.getElementById('brandBtn').onclick = backToLib;
+    document.getElementById('libSearch').oninput = renderLibrary;
+    document.getElementById('toggleSearchBtn').onclick = () => {
+      document.getElementById('readerSearchBar').classList.toggle('open');
+      document.getElementById('bookSearch').focus();
+    };
+    document.getElementById('closeSearchBtn').onclick = () => {
+      document.getElementById('bookSearch').value = '';
+      document.getElementById('readerSearchBar').classList.remove('open');
+      renderReader();
+    };
+    document.getElementById('bookSearch').oninput = renderReader;
+    document.getElementById('prevPageBtn').onclick = () => { pageIdx--; renderReader(); };
+    document.getElementById('nextPageBtn').onclick = () => { pageIdx++; renderReader(); };
+    document.getElementById('pageSelect').onchange = e => { pageIdx = Number(e.target.value); renderReader(); };
+    document.getElementById('openBookmarksBtn').onclick = () => { renderBookmarks(); document.getElementById('bmBackdrop').classList.add('open'); };
+    document.getElementById('openSettingsBtn').onclick = () => document.getElementById('settingsBackdrop').classList.add('open');
+    document.getElementById('aiFab').onclick = openAiSheet;
+    document.getElementById('saveAiKeyBtn').onclick = () => {
+      const k = document.getElementById('aiKeyInput').value.trim();
+      if (!k) return;
+      localStorage.setItem('idealism_gemini_key', k);
+      document.getElementById('aiKeyBox').style.display = 'none';
+      toast('کلید با موفقیت ذخیره شد');
+    };
+    document.getElementById('resetAiKeyBtn').onclick = () => {
+      document.getElementById('settingsBackdrop').classList.remove('open');
+      openAiSheet();
+      document.getElementById('aiKeyBox').style.display = 'block';
+    };
+    document.getElementById('clearAiChatBtn').onclick = () => { aiHistory = []; renderAiMsgs(); };
+    document.getElementById('aiSendBtn').onclick = () => askAi(document.getElementById('aiInput').value);
+    document.querySelectorAll('#aiStarters .starter-chip').forEach(b => b.onclick = () => askAi(b.dataset.q));
+
+    document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => document.getElementById(b.dataset.close).classList.remove('open'));
+    document.querySelectorAll('.backdrop').forEach(bd => bd.onclick = e => { if (e.target === bd) bd.classList.remove('open'); });
+
+    document.querySelectorAll('#themeGroup .seg-btn').forEach(b => b.onclick = () => { prefs.theme = b.dataset.theme; savePrefs(); applyPrefs(); });
+    document.querySelectorAll('#lineGroup .seg-btn').forEach(b => b.onclick = () => { prefs.lineHeight = Number(b.dataset.line); savePrefs(); applyPrefs(); });
+    document.querySelectorAll('#modeGroup .seg-btn').forEach(b => b.onclick = () => { prefs.mode = b.dataset.mode; savePrefs(); applyPrefs(); if (currentBook) renderReader(); });
+    document.getElementById('fontDecBtn').onclick = () => { prefs.fontSize = Math.max(14, prefs.fontSize - 1); savePrefs(); applyPrefs(); };
+    document.getElementById('fontIncBtn').onclick = () => { prefs.fontSize = Math.min(25, prefs.fontSize + 1); savePrefs(); applyPrefs(); };
+    document.getElementById('onlyTranslatedBtn').onclick = () => { prefs.onlyTranslated = !prefs.onlyTranslated; savePrefs(); applyPrefs(); if (currentBook) { pageIdx = 0; renderReader(); } };
+
+    applyPrefs();
+    fetch('./catalog.json').then(r => r.json()).then(d => {
+      catalog = d.books || [];
+      renderLibrary();
+    }).catch(() => {
+      document.getElementById('shelfGrid').innerHTML = '<div class="empty-state">فهرست کتاب‌ها (catalog.json) هنوز ساخته نشده است.</div>';
+    });
+  </script>
+</body>
+</html>
