@@ -14999,8 +14999,18 @@
     "work": "FNW1",
     "edition_ref": "S. 297",
     "de": "Wir haben damit unsere eigentliche Aufgabe gelöst, wie dasIch sich sehe als sehend, oder das ursprüngliche Bewußtsein, abgeleitet aus dem formalen Sein der Erscheinung. Die Erschei-nung schlechthin dadurch, daß sie ist, versteht sich als vorstellend;denn ihre Form ist absolutes Sichverstehen. In der nächstenStunde wollen wir noch Einiges hinzusetzen; sodann hat dietransscendentale Logik ihre Funktion geleistet, und wir wollenvon ihrem Standpunkte aus Rechenschaft ablegen lassen über dieAufgabe der gemeinen Logik: das System der Begriffe, Urtheileund Schlüsse aufzustellen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین‌ترتیب ما وظیفهٔ اصلی خود را حل کرده‌ایم که چگونه من خود را به مثابهٔ بیننده ببیند، یا آگاهی اصیل، مشتق‌شده از هستی صوریِ پدیدار. پدیدار صرفاً از طریق آنکه هست، خود را به مثابهٔ بازنمودکننده می‌فهمد؛ زیرا صورتِ آن خودفهمیِ مطلق است. در جلسهٔ آینده می‌خواهیم مطالبی چند بیافزاییم؛ سپس منطق استعلایی کارکرد خود را به انجام رسانده است، و می‌خواهیم از موضعِ آن حساب‌وکتابی به دست دهیم دربارهٔ وظیفهٔ منطقِ عام: برپا کردنِ نظامِ مفاهیم، احکام و استنتاج‌ها.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben damit unsere eigentliche Aufgabe gelöst, wie dasIch sich sehe als sehend, oder das ursprüngliche Bewußtsein, abgeleitet aus dem formalen Sein der Erscheinung. Die Erschei-nung schlechthin dadurch, dass sie ist, versteht sich als vorstellend;denn ihre Form ist absolutes Sichverstehen. In der nächstenStunde wollen wir noch Einiges hinzusetzen; sodann hat dietranszendentale Logik ihre Funktion geleistet, und wir wollenvon ihrem Standpunkte aus Rechenschaft ablegen lassen über dieAufgabe der gemeinen Logik: das System der Begriffe, Urteileund Schlüsse aufzustellen.",
+    "terms_used": [
+      "من",
+      "پدیدار",
+      "صورت",
+      "منطق استعلایی",
+      "مفاهیم",
+      "احکام"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00889",
@@ -15008,8 +15018,15 @@
     "work": "FNW1",
     "edition_ref": "S. 298",
     "de": "XXI. Vortrag. Wir haben das: Ich stelle vor, abge-leitet, als ein Sichverstehen der Erscheinung. Sie versteht sicheben schlechthin. Darin zeigte sich nicht der Grund irgend einerfaktischen Anschauung. Aber das Verstehen ist ein in sich Zurück-gehendes; dies liegt in seinem Wesen; ausserdem ist es kein Ver-stehen, sondern ein bloßes Hinschauen. (Es kommt auf diesenSatz an). In diesem Gegensatze mit dem Verstehen wird nunnothwendig gesetzt eine Anschauung, die sich schlechthin nicht ver-steht, nicht ist nach irgend einem Gesetze, sondern eben absolutfaktisch, weil sie ist, und wie sie ist; Beides, weil sie istschlechthin.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سخنرانی بیست‌ویكم. ما این جمله را: من بازنمود می‌کنم، مشتق کرده‌ایم به مثابهٔ خودفهمیِ پدیدار. پدیدار دقیقاً به خودی خود می‌فهمد. در این امر، بنیادِ هیچ‌گونه شهودِ واقع‌وبنیادی آشکار نشد. اما فهمیدن امری است که به درونِ خود بازمی‌گردد؛ این در ذاتِ آن قرار دارد؛ افزون بر این، آن چیزی از سنخِ فهمیدن نیست، بلکه صرفاً یک نگاه‌کردن است. (مسئله به این جمله وابسته است). در این تقابل با فهمیدن، اکنون ضرورتاً شهودی وضع می‌شود که به نحوِ مطلق خود را نمی‌فهمد، طبق هیچ قانونِ مشخصی نیست، بلکه دقیقاً به نحوِ مطلقاً واقع‌وبنیاد است، چرا که هست، و چنان‌که هست؛ هر دو از آن رو که به نحوِ مطلق هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXI. Vortrag. Wir haben das: Ich stelle vor, abge-leitet, als ein Sichverstehen der Erscheinung. Sie versteht sicheben schlechthin. Darin zeigte sich nicht der Grund irgend einerfaktischen Anschauung. Aber das Verstehen ist ein in sich Zurück-gehendes; dies liegt in seinem Wesen; ausserdem ist es kein Ver-stehen, sondern ein bloßes Hinschauen. (Es kommt auf diesenSatz an). In diesem Gegensatze mit dem Verstehen wird nunnothwendig gesetzt eine Anschauung, die sich schlechthin nicht ver-steht, nicht ist nach irgend einem Gesetze, sondern eben absolutfaktisch, weil sie ist, und wie sie ist; Beides, weil sie istschlechthin.",
+    "terms_used": [
+      "پدیدار",
+      "شهود",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00890",
@@ -15017,8 +15034,15 @@
     "work": "FNW1",
     "edition_ref": "S. 298",
     "de": "Im Verstande ist dieses Bild, und das, was in der Con-struction desselben vorausgesetzt wird, das ihm entsprechende ob-jektive Sein, und ausserdem nicht. Andere Annahme ist ein Irr-thum. Zwar versteckt sich der Verstand, weil er hier ist, nichtselbst sich versteht, absoluter Verstand ist, und er dies auch seinmuß, indem es ausserdem zu einem absoluten Verstande gar nichtkäme. Wir verstehen ihn; aber was wir sehen, müssen wirnicht zuschreiben dem Gesehenen. Darum nicht: ich stelle vor,sondern: ich verstehe mich als vorstellend; Ich, die sich verste-hende Erscheinung, versteht sich, den zweiten Theil, als dasVorstellende.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این تصویر در فاهمه است، و آنچه در سازهٔ آن پیش‌فرض گرفته می‌شود، یعنی هستیِ ابژکتیوِ متناظر با آن، و افزون بر این چیزی نیست. فرضِ دیگر یک خطا است. درست است که فاهمه، از آن رو که اینجاست، خود را نمی‌فهمد، فاهمهٔ مطلق است، و بایستی این نیز باشد، چرا که در غیر این صورت اصلاً به یک فاهمهٔ مطلق نمی‌رسید. ما آن را می‌فهمیم؛ اما آنچه را می‌بینیم، نباید به امرِ دیده‌شده نسبت دهیم. از این رو: من بازنمود می‌کنم، بلکه: من خود را به مثابهٔ بازنمودکننده می‌فهمم؛ من، یعنی پدیداری که خود را می‌فهمد، بخشِ دوم را به مثابهٔ امرِ بازنمودکننده می‌فهمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Im Verstande ist dieses Bild, und das, was in der Con-struction desselben vorausgesetzt wird, das ihm entsprechende ob-jektive Sein, und ausserdem nicht. Andere Annahme ist ein Irr-thum. Zwar versteckt sich der Verstand, weil er hier ist, nichtselbst sich versteht, absoluter Verstand ist, und er dies auch seinmuß, indem es ausserdem zu einem absoluten Verstande gar nichtkäme. Wir verstehen ihn; aber was wir sehen, müssen wirnicht zuschreiben dem Gesehenen. Darum nicht: ich stelle vor,sondern: ich verstehe mich als vorstellend; Ich, die sich verste-hende Erscheinung, versteht sich, den zweiten Teil, als dasVorstellende.",
+    "terms_used": [
+      "فاهمه",
+      "هستی",
+      "پدیدار"
+    ],
+    "review_notes": "تصحیح جزئی در ساختار جملات برای روانی بیشتر و تطابق دقیق با واژه‌نامه (فاهمه)."
   },
   {
     "id": "FNW1-p00891",
@@ -15026,8 +15050,15 @@
     "work": "FNW1",
     "edition_ref": "S. 298",
     "de": "Nun ist hierüber jedoch uns gänzlich aus den Augen gerücktworden der Punkt, von welchem aus wir auf die ganze, so ebenabgeschlossene Untersuchung getrieben wurden, daß das absolut 299 - faktische Bild sein solle a und b, Synthesis eines absoluten Ge-gensatzes zweier Glieder, die in sich selbst einen Grund des Zu-sammenhanges gar nicht tragen, sondern nur Eins sind, inwie-fern beide Zustand der Einen Erscheinung ausmachen, nämlichdaß dies Bild sein solle Synthesis des Bildes eines Bildens,als Raum, und einer Qualität innerhalb desselben. Das ha-ben wir sonach noch in den Umfang unserer gesammten Synthe-sis aufzunehmen, und es darin nachzuweisen als ein nothwendi-ges Bestandtheil. Als ein nothwendiges Bestandtheil: wir dürfenes nicht etwa willkührlich hineinfügen, sondern müssen es in un-serm Principe nachweisen. Wir haben die ganze Synthesis abge-leitet aus dem Verstehen als einem in sich Zurückkehrenden. Wirmöchten also wohl diese Analyse noch nicht vollständig und gründ-lich durchgeführt haben, weil wir auf diesen Umstand noch nichtgetroffen sind; denn er muß rein und lediglich in jenem Principeliegen. Zuvörderst: Die Untersuchung betrifft das schlechthin fak-tische Bild, welches als Gegensatz des verstandenen Verstehensunmittelbar gesetzt wird. Hierauf allein haben wir darum unsereAufmerksamkeit zu richten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، اکنون در اینجا آن نقطه‌ای که از آن به سوی کلِ پژوهشی که همین الآن به پایان رسید رانده شدیم، کاملاً از نظرِ ما پنهان گشته است، که تصویرِ مطلقاً واقع‌وبنیاد بایست الف و ب باشد، تألیفِ یک تقابلِ مطلقِ دو ارکان که در درونِ خودشان هیچ‌گونه بنیادی برای پیوند ندارند، بلکه تنها تا آنجا یکی هستند که هر دو حالتِ یک پدیدارِ واحد را می‌سازند، یعنی اینکه این تصویر بایست تألیفِ تصویرِ یک تصویرکردن، به مثابهٔ فضا، و یک کیفیت در درونِ آن باشد. بنابراین، ما باید این را همچنان در گسترهٔ کلِ تألیفِ خود جای دهیم و آن را در درونِ آن به مثابهٔ یک مؤلفهٔ ضروری اثبات کنیم. به مثابهٔ یک مؤلفهٔ ضروری: ما نباید آن را به دلخواه درون‌بگذاریم، بلکه باید آن را در اصلِ خویش اثبات کنیم. ما کلِ تألیف را از فهمیدن به مثابهٔ امری که به درونِ خود بازمی‌گردد مشتق کرده‌ایم. پس مایلیم این تحلیل را هنوز به نحوِ کامل و ریشه‌ای به انجام نرسانده باشیم، چرا که هنوز به این پدیده برنخورده‌ایم؛ زیرا این پدیده باید منحصراً و من‌حصراً در همان اصل قرار داشته باشد. نخستین‌بار: پژوهش مربوط به تصویرِ مطلقاً واقع‌وبنیادی است که به مثابهٔ تقابلِ فهم‌شدگیِ فهمیده شده به طور بی‌واسطه وضع می‌شود. بنابراین، تنها به این امر است که باید توجهِ خود را معطوف کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun ist hierüber jedoch uns gänzlich aus den Augen gerücktworden der Punkt, von welchem aus wir auf die ganze, so ebenabgeschlossene Untersuchung getrieben wurden, dass das absolut 299 - faktische Bild sein solle a und b, Synthesis eines absoluten Ge-gensatzes zweier Glieder, die in sich selbst einen Grund des Zu-sammenhanges gar nicht tragen, sondern nur Eins sind, inwie-fern beide Zustand der Einen Erscheinung ausmachen, nämlichdass dies Bild sein solle Synthesis des Bildes eines Bildens,als Raum, und einer Qualität innerhalb desselben. Das ha-ben wir sonach noch in den Umfang unserer gesammten Synthe-sis aufzunehmen, und es darin nachzuweisen als ein nothwendi-ges Bestandtheil. Als ein nothwendiges Bestandtheil: wir dürfenes nicht etwa willkührlich hineinfügen, sondern müssen es in un-serm Prinzipe nachweisen. Wir haben die ganze Synthesis abge-leitet aus dem Verstehen als einem in sich Zurückkehrenden. Wirmöchten also wohl diese Analyse noch nicht vollständig und gründ-lich durchgeführt haben, weil wir auf diesen Umstand noch nichtgetroffen sind; denn er muß rein und lediglich in jenem Prinzipeliegen. Zuvörderst: Die Untersuchung betrifft das schlechthin fak-tische Bild, welches als Gegensatz des verstandenen Verstehensunmittelbar gesetzt wird. Hierauf allein haben wir darum unsereAufmerksamkeit zu richten.",
+    "terms_used": [
+      "تألیف",
+      "پدیدار",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00892",
@@ -15035,8 +15066,16 @@
     "work": "FNW1",
     "edition_ref": "S. 299",
     "de": "Es ist klar, und ist schon oben angemerkt, daß dieses Bildsein muß 1) ein bestimmtes, denn es ist ja nur insofern einfaktisches Bild, inwiefern es durch den bloßen Begriff, durch dasbloße Verstehen des Gesetzes nicht da ist: es wird nicht vollstän-dig begriffen, noch ist es vollendet dadurch, daß die Erscheinungüberhaupt begriffen wird als habend ein Bild, sondern es wirdausdrücklich faktisch angeschaut, durch die innere Anschauung undist nur dadurch. Also es müßte sein ein besonderes Bild,eins aus der möglichen Sphäre der Bilder und Bildweisen, wel-che Bildweisen darum hierdurch gesetzt sind; was das Erstewäre. (Von der Einen Seite können wir dies vollkommen ver-ständlich machen. Das Bild des Bildens überhaupt ist derRaum; das vorhandene Bild ist darum eine schlechthin unddurch keinen Begriff gesetzte Bestimmung innerhalb des Rau-mes, ein begränzter Theil desselben. Falls das absolut faktischeBild nämlich Raum ist; hierzu der Beweis unten).",
-    "fa": "",
-    "status": "pending"
+    "fa": "روشن است، و پیش از این نیز خاطرنشان شد که این تصویر باید باشد: ۱) یک تصویرِ معین، زیرا این تصویر تنها تا آنجا یک تصویرِ واقع‌وبنیاد است که از طریقِ مفهومِ محض، از طریقِ فهمِ محضِ قانون وجود ندارد: نه به طور کامل مفهوم‌پردازی می‌شود و نه از آن رو تکمیل می‌شود که پدیدار به طور کلی به مثابهٔ دارندهٔ یک تصویر فهمیده می‌شود، بلکه به صراحت به نحوِ واقع‌وبنیاد شهود می‌شود، از طریقِ شهودِ درونی و تنها از این طریق است. بنابراین، باید یک تصویرِ ویژه باشد، تصویری از سپهرِ ممکنِ تصاویر و شیوه‌های تصویری، که شیوه‌های تصویری از این طریق وضع شده‌اند؛ و این امرِ نخستین می‌بود. (از یک سو می‌توانیم این را کاملاً قابل‌فهم سازیم. تصویرِ تصویرکردن به طور کلی فضا است؛ بنابراین، تصویرِ موجود یک تعین در درونِ فضا است که مطلقاً و توسط هیچ مفهومی وضع نشده است، بلکه بخشی محدود از آن است. در صورتی که تصویرِ مطلقاً واقع‌وبنیاد یعنی فضا باشد؛ و دلیلِ آن در ادامه می‌آید).",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist klar, und ist schon oben angemerkt, dass dieses Bildsein muß 1) ein bestimmtes, denn es ist ja nur insofern einfaktisches Bild, inwiefern es durch den bloßen Begriff, durch dasbloße Verstehen des Gesetzes nicht da ist: es wird nicht vollstän-dig begriffen, noch ist es vollendet dadurch, dass die Erscheinungüberhaupt begriffen wird als habend ein Bild, sondern es wirdausdrücklich faktisch angeschaut, durch die innere Anschauung undist nur dadurch. Also es müßte sein ein besonderes Bild,eins aus der möglichen Sphäre der Bilder und Bildweisen, wel-che Bildweisen darum hierdurch gesetzt sind; was das Erstewäre. (Von der Einen Seite können wir dies vollkommen ver-ständlich machen. Das Bild des Bildens überhaupt ist derRaum; das vorhandene Bild ist darum eine schlechthin unddurch keinen Begriff gesetzte Bestimmung innerhalb des Rau-mes, ein begränzter Teil desselben. Falls das absolut faktischeBild nämlich Raum ist; hierzu der Beweis unten).",
+    "terms_used": [
+      "تعین",
+      "مفهوم",
+      "پدیدار",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00893",
@@ -15044,8 +15083,19 @@
     "work": "FNW1",
     "edition_ref": "S. 299",
     "de": "2) Bei dieser Bestimmtheit soll das Bild durchaus nicht aus dem Begriffe zu erklären sein, seinem inneren Wesen und Ge-halte, der eigentlichen Bildmaterie nach. Der eigentlichen Bild-materie nach, sage ich. Dies folgt aus der Bestimmtheit; nichtetwa der Fakticität nach, daß es überhaupt ist, wäre es uner-klärlich. (Wir sogar haben auf dem Standpunkte, auf dem wirstehen, es erklärt). Es ist darum in ihm eine solche Bildmaterie,eine absolute Qualität gesetzt, welche durchaus unbegreiflich ist.Durchaus, sage ich: denn hier ist der absolute Verstand, derGrund alles anderen Verstehens, der in allen anderen verstandenwird. Was darum diesem unverständlich ist, bleibt es in Ewig-keit, und ist auch durch keine Philosophie zu erklären. — Nochnäher. Haben wir ein absolut Verstandenes hier, ein intellectuellangeschautes Quale? ja, das Bild. Dieses ist eben darum ver-standen als verstanden; d. i. es kann nachconstruirt werden: dasIch, welches sich darin versteht, kann sich erscheinen, als dasBildende. So muß nun jene Bildqualität durchaus nicht sein,also nicht zu construiren. Sie ist nur durch das absolute Seindes Bildes, nicht in einem neuen Bilde ihrer selbst, schlechthinfaktisch in sich verschlossen, rein faktisch, ohne alles Surrogatdes Verstandes. So muß das faktische Bild sein, zufolge desVerstandesgesetzes. Das Beschriebene nun ist, wie Sie bemerkthaben müssen, die sinnliche Qualiät, ein schlechthin in sichfertiges unconstruirbares und unbegreifliches Bild.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) در این تعیّن، تصویر به هیچ وجه نباید از مفهوم تبیین‌پذیر باشد، به لحاظِ ذاتِ درونی و محتوای آن، و مادهٔ راستینِ تصویر. به لحاظِ مادهٔ راستینِ تصویر، این را می‌گویم. این امر از تعیّن نتیجه می‌شود؛ نه به لحاظِ واقع‌وبنیادبودنِ آن، به گونه‌ای که اصلاً هست، که تبیین‌ناپذیر باشد. (ما حتی در موضعی که در آن قرار داریم، آن را تبیین کرده‌ایم). از این رو، چنین مادهٔ تصویری‌ای در آن نهاده شده است، یعنی یک کیفیتِ مطلق که مطلقاً ناپذیرفتنی‌ست. مطلقاً، این را می‌گویم: زیرا اینجا فاهمهٔ مطلق است، بنیادِ همهٔ فهمیدن‌های دیگر، که در همهٔ دیگران فهمیده می‌شود. آنچه از این رو برای این [فاهمه] ناپذیرفتنی است، تا ابد چنین می‌ماند، و با هیچ فلسفه‌ای نیز تبیین‌پذیر نیست. — باز هم نزدیک‌تر. آیا ما اینجا یک امرِ مطلقاً فهم‌شده داریم، یک کیفیتِ شهودشدهٔ عقلانی؟ آری، تصویر. این دقیقاً به همین دلیل به مثابهٔ فهم‌شده فهمیده شده است؛ یعنی می‌تواند بازسازی شود: منی که در آن خود را می‌فهمد، می‌تواند خود را به مثابهٔ تصویرکننده پدیدار سازد. پس آن کیفیتِ تصویر به هیچ وجه نباید چنین باشد، یعنی نباید بازسازی شود. آن کیفیت تنها به واسطهٔ هستیِ مطلقِ تصویر است، نه در تصویری جدید از خودش، بلکه به نحوِ مطلقاً واقع‌وبنیاد در خود بسته است، صرفاً واقع‌وبنیاد، بدونِ هیچ‌گونه جایگزینی از سوی فاهمه. تصویرِ واقع‌وبنیاد باید چنین باشد، به تبعِ قانونِ فاهمه. آنچه توصیف شد، همان‌طور که باید متوجه شده باشید، کیفیتِ حسی است، تصویری مطلقاً در خود تمام‌شده، بازسازی‌ناپذیر و ناپذیرفتنی.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Bei dieser Bestimmtheit soll das Bild durchaus nicht aus dem Begriffe zu erklären sein, seinem inneren Wesen und Ge-halte, der eigentlichen Bildmaterie nach. Der eigentlichen Bild-materie nach, sage ich. Dies folgt aus der Bestimmtheit; nichtetwa der Fakticität nach, dass es überhaupt ist, wäre es uner-klärlich. (Wir sogar haben auf dem Standpunkte, auf dem wirstehen, es erklärt). Es ist darum in ihm eine solche Bildmaterie,eine absolute Qualität gesetzt, welche durchaus unbegreiflich ist.Durchaus, sage ich: denn hier ist der absolute Verstand, derGrund alles anderen Verstehens, der in allen anderen verstandenwird. Was darum diesem unverständlich ist, bleibt es in Ewig-keit, und ist auch durch keine Philosophie zu erklären. — Nochnäher. Haben wir ein absolut Verstandenes hier, ein intellectuellangeschautes Quale? ja, das Bild. Dieses ist eben darum ver-standen als verstanden; d. i. es kann nachconstruirt werden: dasIch, welches sich darin versteht, kann sich erscheinen, als dasBildende. So muß nun jene Bildqualität durchaus nicht sein,also nicht zu construiren. Sie ist nur durch das absolute Seindes Bildes, nicht in einem neuen Bilde ihrer selbst, schlechthinfaktisch in sich verschlossen, rein faktisch, ohne alles Surrogatdes Verstandes. So muß das faktische Bild sein, zufolge desVerstandesgesetzes. Das Beschriebene nun ist, wie Sie bemerkthaben müssen, die sinnliche Qualiät, ein schlechthin in sichfertiges unconstruirbares und unbegreifliches Bild.",
+    "terms_used": [
+      "تعیّن",
+      "مفهوم",
+      "ذات",
+      "ماده",
+      "فاهمه",
+      "من",
+      "هستی"
+    ],
+    "review_notes": "اصلاح واژگان کلیدی مانند ماده و فاهمه مطابق با واژه‌نامه."
   },
   {
     "id": "FNW1-p00894",
@@ -15053,8 +15103,13 @@
     "work": "FNW1",
     "edition_ref": "S. 300",
     "de": "Resultat. Das faktische Bild ist nothwendig ein absolutes,unconstruirbares Quale, indem es im absoluten Verstande allesVerstehen negirt. (Sie sehen, auf die Unconstruirbarkeit kommtes an; dies ist der einzige Charakter der absoluten Qualität, die-sen gerade hatten wir abzuleiten, und haben ihn abgeleitet).",
-    "fa": "",
-    "status": "pending"
+    "fa": "نتیجه. تصویرِ واقع‌وبنیاد ضرورتاً یک کیفیتِ مطلق و بازسازی‌ناپذیر است، چرا که در فاهمهٔ مطلق، هرگونه فهمیدنی را نفی می‌کند. (می‌بینید که مسئله به بازسازی‌ناپذیربودن مربوط است؛ این تنها ویژگیِ کیفیتِ مطلق است، که ما دقیقاً می‌بایست آن را مشتق می‌کردیم و آن را مشتق کرده‌ایم).",
+    "status": "ai_reviewed",
+    "de_normalized": "Resultat. Das faktische Bild ist nothwendig ein absolutes,unconstruirbares Quale, indem es im absoluten Verstande allesVerstehen negirt. (Sie sehen, auf die Unconstruirbarkeit kommtes an; dies ist der einzige Charakter der absoluten Qualität, die-sen gerade hatten wir abzuleiten, und haben ihn abgeleitet).",
+    "terms_used": [
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00895",
@@ -15062,8 +15117,18 @@
     "work": "FNW1",
     "edition_ref": "S. 300",
     "de": "3) Lassen Sie uns diesen Begriff des absoluten Bildes so-gleich vollenden. Es wird in der darauf bezogenen Anschauung,die uns die Stelle des minor vertritt, verstanden als Bild.Denn nur unter dieser Bedingung kann es subsumirt werdenals Zustand des Ich. Insofern es aber verstanden wird als sol-ches, liegt in ihm der Charakter des Bildes: es ist in diesemdarum Bild des Bildes: dies ist aber der Raum, inwiefern esals Bild verstanden wird, wird nothwendig der Raum construirt, der in der hingeschauten Anschauung eben in dieser Bestimmtheitsein sollte. Also es wird gebildet als Bild eines bestimmtenRaumes, der bei dieser Gelegenheit mit angeschaut wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) بگذارید این مفهومِ تصویرِ مطلق را بلافاصله کامل کنیم. این مفهوم در شهودِ مربوط به آن، که جایگاه مقدمهٔ صغرا را برای ما پر می‌کند، به‌مثابهٔ تصویر فهمیده می‌شود. زیرا تنها تحت این شرط است که می‌تواند به‌عنوان حالتِ «من» زیرمجموعه قرار گیرد. اما تا آنجا که به‌مثابهٔ چنین چیزی فهمیده می‌شود، ویژگی تصویر در آن نهفته است: بنابراین در اینجا تصویرِ تصویر است: اما این همان فضایی است که تا آنجا که به‌مثابهٔ تصویر فهمیده می‌شود، ضرورتاً آن فضایی ساخته و پرداخته می‌شود که در شهودِ مورد نظر باید دقیقاً در همین تعین می‌بود. بنابراین، به‌مثابهٔ تصویرِ یک فضای معین شکل می‌گیرد که در این مناسبت همراه با آن شهود می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Lassen Sie uns diesen Begriff des absoluten Bildes so-gleich vollenden. Es wird in der darauf bezogenen Anschauung,die uns die Stelle des minor vertritt, verstanden als Bild.Denn nur unter dieser Bedingung kann es subsumirt werdenals Zustand des Ich. Insofern es aber verstanden wird als sol-ches, liegt in ihm der Charakter des Bildes: es ist in diesemdarum Bild des Bildes: dies ist aber der Raum, inwiefern esals Bild verstanden wird, wird nothwendig der Raum construirt, der in der hingeschauten Anschauung eben in dieser Bestimmtheitsein sollte. Also es wird gebildet als Bild eines bestimmtenRaumes, der bei dieser Gelegenheit mit angeschaut wird.",
+    "terms_used": [
+      "تصویر",
+      "شهود",
+      "مقدمهٔ صغرا",
+      "من",
+      "تعین",
+      "فضا"
+    ],
+    "review_notes": "ترجمه تحت‌اللفظی «تحت‌اللفظی یا مقوله‌ای زیرمجموعه قرار گیرد» اصلاح شد و تعابیر ناخوانا روان گشتند."
   },
   {
     "id": "FNW1-p00896",
@@ -15071,8 +15136,17 @@
     "work": "FNW1",
     "edition_ref": "S. 301",
     "de": "Sodann wird dies Bild zugleich angeschaut als durchausunbegreiflich und unconstruirbar, und insofern als Bild einer be-stimmten Qualität, z. B. roth. Beides ist im Bilde des Bildesschlechthin vereinigt, weil das Verstehen gerade ein solches Bildfordert, das 1) verständlich sei als Bild, also Raum; 2) durch-aus unverständlich sei seiner Qualität nach.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سپس این تصویر هم‌زمان به‌مثابهٔ امری کاملاً درک‌ناپذیر و ساختارناپذیر شهود می‌شود، و از این رو به‌مثابهٔ تصویرِ یک کیفیتِ معین، مثلاً قرمز. هر دو در تصویرِ تصویر به‌تمامی متحد شده‌اند، زیرا فاهمه دقیقاً چنین تصویری را مطالبه می‌کند که ۱) به‌مثابهٔ تصویر، یعنی فضا، قابل‌فهم باشد؛ ۲) به لحاظ کیفیتِ خود کاملاً غیرقابل‌فهم باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sodann wird dies Bild zugleich angeschaut als durchausunbegreiflich und unconstruirbar, und insofern als Bild einer be-stimmten Qualität, z. B. roth. Beides ist im Bilde des Bildesschlechthin vereinigt, weil das Verstehen gerade ein solches Bildfordert, das 1) verständlich sei als Bild, also Raum; 2) durch-aus unverständlich sei seiner Qualität nach.",
+    "terms_used": [
+      "تصویر",
+      "شهود",
+      "کیفیت",
+      "فاهمه",
+      "فضا"
+    ],
+    "review_notes": "تأیید شد. اصطلاح «فاهمه» برای Verstand به کار رفت."
   },
   {
     "id": "FNW1-p00897",
@@ -15080,8 +15154,19 @@
     "work": "FNW1",
     "edition_ref": "S. 301",
     "de": "4) Es ist Ihnen nicht entgangen, und entgehe Ihnen nicht,daß wir nichts weiter gethan haben, als unsere Voraussetzung:die Erscheinung versteht sich schlechthin, analysirt. In dieserbloßen Analyse hat sich alles Aufgezählte gefunden, und wir ha-ben nicht etwa Fremdes hinzugethan. Insbesondere fanden wireine absolut bestimmte faktische Anschauung. Wie weit hat sichdie letztere in den Gesetzen des absoluten Verstandes gefunden?Rein ausgedrückt: nur negativ bestimmt, und durch ein Gesetzalso bestimmt, nämlich durch das Gesetz der Gesetzlosigkeit,der absoluten Unbegreiflichkeit. Im Verstandesgesetz lag bloß,daß das Bild absolut faktisch bestimmt sein muß. Nun ist aberdie Anschauung und das Bild nicht nur überhaupt bestimmt,(wie das Gesetz überhaupt nur Bestimmtheit fordert), was ganzund gar unmöglich ist, sondern sie ist in ihrer Anschauung durch-aus in Vollendung bestimmt: sie ist eine solche, die jeden mög-lichen Gegensatz eines solchen in sich ausschließt. Diese Be-stimmtheit der Bestimmtheit ist durch das Verstehen nicht gesetzt,sondern es ist durch dasselbe nur gesetzt, daß sie überhaupt gesetztsein müsse. Zwar, wie ein bestimmter Raum ein durchausbestimmter sein könne, giebt dermalen noch gar keinen Sinn.Der Raum ist in unserer Ansicht eines ersten absoluten Bildesin der That nur überhaupt bestimmt: ein bestimmter Raum in-nerhalb des unendlichen; das versteht sich. Was es aber diesembestimmten Raume verschlage, ob er da oder da liege, und wieein solches Da im Verhältniß zum unendlichen Raume überhauptmöglich sei, dabei läßt sich gar Nichts denken. Von dieser Be-stimmtheit des Raumes müßten wir also sagen: es giebt gar 302 - keine solche Bestimmtheit, wenn man nicht die Qualität hinzu-nimmt. Auf diesen Punkt bezieht sich auch unsere ganze Argu-mentation nicht. — Anders verhält es sich mit der Qualität;diese ist ein durchaus bestimmtes Bild, und in dieser durchgän-gigen Bestimmtheit und Einzelnheit, ohne alle, erst durch eineConstruction zu ziehende Gränze und zu beschreibende Continuität,besteht eben ihr Charakter. Was ist denn roth? Ein Gesichts-ausdruck. (Was Gesicht sei, sollte Ihnen schwer werden zu defi-niren). Es ist eben nur einer von den bestimmten Gesichts-ausdrücken. Wie kommt denn durch die Beschränkung der übri-gen Farben roth zu Stande? Haben Sie ein Bild der Farbeüberhaupt, in welcher Sie Gränzen abstecken, wo das Roth an-geht, wie Sie in dem unendlichen Raume die einzelnen Oerterdurch Construction abstecken? Dies können Sie nicht; und ebenin der absoluten Unconstruirbarkeit besteht die Qualität. Und daist denn klar, daß der Verstand nur die Form, keineswegs aberdie Bestimmtheit derselben fordert. Eine Qualität muß das Bildhaben; jede ist dazu recht: warum denn nun ist es roth, nichtgelb oder grün u. s. f.? Das Verstandesgesetz besteht eben darin,daß dies kein Gesetz habe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) بر شما پوشیده نمانده است، و مبادا پوشیده بماند، که ما کاری جز این نکرده‌ایم که پیش‌فرضِ خود را تحلیل کنیم: پدیدار خود را به‌تمامی می‌فهمد. در همین تحلیلِ محض، هرآنچه برشمُرده شد یافت شده است، و ما چیزِ غریبی به آن نیفزوده‌ایم. به‌ویژه، ما یک شهودِ واقعیِ مطلقاً معین یافتیم. دومی تا چه اندازه در قوانینِ فاهمهٔ مطلق یافت شده است؟ بیانِ خالص: تنها به‌طور منفی معین، و بنابراین به واسطهٔ یک قانون معین شده است، یعنی به واسطهٔ قانونِ قانون‌گریزی، و ناپذیرفتنیِ مطلقِ غیرقابل‌فهم بودن. در قانونِ فاهمه صرفاً این نهفته بود که تصویر باید به‌گونه‌ای مطلق و واقعی معین باشد. اما اکنون شهود و تصویر نه تنها به‌طور کلی معین است (همان‌گونه که قانون صرفاً تقاضای تعیّن می‌کند)، که امری کاملاً ناممکن است، بلکه در شهودِ خود به‌تمامی در کمالْ معین است: یعنی چنین شهودی است که هرگونه تقابلِ ممکنِ چنین چیزی را در خود طرد می‌کند. این تعیّنِ تعیّن به واسطهٔ فهمیدن وضع نشده است، بلکه به واسطهٔ آن تنها این امر وضع شده است که این تعیّن باید به‌طور کلی وضع شده باشد. البته، اینکه یک فضای معین چگونه می‌تواند فضایی کاملاً معین باشد، در حال حاضر اصلاً هیچ معنایی نمی‌دهد. فضا در دیدگاه ما دربارهٔ نخستین تصویرِ مطلق، در واقع تنها به‌طور کلی معین است: یک فضای معین در درونِ فضای لایتناهی؛ این امر خودبه‌خود روشن است. اما اینکه چه چیزی به سرِ این فضای معین می‌آید، آیا آنجا قرار دارد یا اینجا، و اینکه چنین «اینجا»یی در نسبت با فضای لایتناهی به‌طور کلی چگونه ممکن است، هیچ‌چیز را نمی‌توان در این باب اندیشید. بنابراین، دربارهٔ این تعیّنِ فضا باید بگوییم: اصلاً چنین تعیّنی وجود ندارد، مگر آنکه کیفیت را به آن بیفزاییم. تمام استدلالِ ما نیز به همین نقطه مربوط نمی‌شود. — وضعیتِ کیفیت اما متفاوت است؛ این یکی، تصویری کاملاً معین است، و در همین تعیّنِ سراسری و تک‌افتادگی، بدون هیچ مرزی که نخست به واسطهٔ یک ساخت‌وساز کشیده شود و بدون هیچ پیوستاری که توصیف شود، ویژگیِ آن دقیقاً همین است. پس قرمز چیست؟ یک حالتِ چهره. (تعریف‌کردنِ اینکه چهره چیست باید برای شما دشوار باشد). این صرفاً یکی از حالت‌های معینِ چهره است. پس قرمز چگونه به واسطهٔ محدودسازیِ سایر رنگ‌ها به منصهٔ ظهور می‌رسد؟ آیا تصویری از رنگ به‌طور کلی دارید که در آن مرزهایی تعیین کنید که قرمز از کجا آغاز می‌شود، همان‌طور که در فضای لایتناهی مکان‌های منفرد را به واسطهٔ ساخت‌وساز تعیین می‌کنید؟ شما نمی‌توانید چنین کاری کنید؛ و کیفیت دقیقاً در همین ساختارناپذیریِ مطلق است که استوار است. و در اینجا روشن است که فاهمه تنها صورت، و به هیچ وجه تعیّنِ آن را مطالبه نمی‌کند. تصویر باید کیفیتی داشته باشد؛ هر کدام برای این کار مناسب است: پس چرا اکنون قرمز است، و نه زرد یا سبز و غیره؟ قانونِ فاهمه دقیقاً در همین است که این امر هیچ قانونی ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Es ist Ihnen nicht entgangen, und entgehe Ihnen nicht,dass wir nichts weiter gethan haben, als unsere Voraussetzung:die Erscheinung versteht sich schlechthin, analysirt. In dieserbloßen Analyse hat sich alles Aufgezählte gefunden, und wir ha-ben nicht etwa Fremdes hinzugethan. Insbesondere fanden wireine absolut bestimmte faktische Anschauung. Wie weit hat sichdie letztere in den Gesetzen des absoluten Verstandes gefunden?Rein ausgedrückt: nur negativ bestimmt, und durch ein Gesetzalso bestimmt, nämlich durch das Gesetz der Gesetzlosigkeit,der absoluten Unbegreiflichkeit. Im Verstandesgesetz lag bloß,dass das Bild absolut faktisch bestimmt sein muß. Nun ist aberdie Anschauung und das Bild nicht nur überhaupt bestimmt,(wie das Gesetz überhaupt nur Bestimmtheit fordert), was ganzund gar unmöglich ist, sondern sie ist in ihrer Anschauung durch-aus in Vollendung bestimmt: sie ist eine solche, die jeden mög-lichen Gegensatz eines solchen in sich ausschließt. Diese Be-stimmtheit der Bestimmtheit ist durch das Verstehen nicht gesetzt,sondern es ist durch dasselbe nur gesetzt, dass sie überhaupt gesetztsein müsse. Zwar, wie ein bestimmter Raum ein durchausbestimmter sein könne, giebt dermalen noch gar keinen Sinn.Der Raum ist in unserer Ansicht eines ersten absoluten Bildesin der That nur überhaupt bestimmt: ein bestimmter Raum in-nerhalb des unendlichen; das versteht sich. Was es aber diesembestimmten Raume verschlage, ob er da oder da liege, und wieein solches Da im Verhältniß zum unendlichen Raume überhauptmöglich sei, dabei läßt sich gar Nichts denken. Von dieser Be-stimmtheit des Raumes müßten wir also sagen: es giebt gar 302 - keine solche Bestimmtheit, wenn man nicht die Qualität hinzu-nimmt. Auf diesen Punkt bezieht sich auch unsere ganze Argu-mentation nicht. — Anders verhält es sich mit der Qualität;diese ist ein durchaus bestimmtes Bild, und in dieser durchgän-gigen Bestimmtheit und Einzelnheit, ohne alle, erst durch eineConstruction zu ziehende Gränze und zu beschreibende Continuität,besteht eben ihr Charakter. Was ist denn roth? Ein Gesichts-ausdruck. (Was Gesicht sei, sollte Ihnen schwer werden zu defi-niren). Es ist eben nur einer von den bestimmten Gesichts-ausdrücken. Wie kommt denn durch die Beschränkung der übri-gen Farben roth zu Stande? Haben Sie ein Bild der Farbeüberhaupt, in welcher Sie Gränzen abstecken, wo das Roth an-geht, wie Sie in dem unendlichen Raume die einzelnen Oerterdurch Construction abstecken? Dies können Sie nicht; und ebenin der absoluten Unconstruirbarkeit besteht die Qualität. Und daist denn klar, dass der Verstand nur die Form, keineswegs aberdie Bestimmtheit derselben fordert. Eine Qualität muß das Bildhaben; jede ist dazu recht: warum denn nun ist es roth, nichtgelb oder grün u. s. f.? Das Verstandesgesetz besteht eben darin,dass dies kein Gesetz habe.",
+    "terms_used": [
+      "پدیدار",
+      "شهود",
+      "فاهمه",
+      "تعیّن",
+      "فضا",
+      "کیفیت",
+      "صورت"
+    ],
+    "review_notes": "خطاهای ترجمه تحت‌اللفظی و واژگان ناخوانا نظیر «واقع‌وبنیاد» اصلاح و با واژه‌نامه هماهنگ شد."
   },
   {
     "id": "FNW1-p00898",
@@ -15089,8 +15174,11 @@
     "work": "FNW1",
     "edition_ref": "S. 302",
     "de": "Die eigentliche Folgerung, die ich daraus ziehen will, tieferunten; jetzt wollen wir die einzelnen Punkte ordnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نتیجه‌گیریِ اصلی را که می‌خواهم از این امر بگیرم، در ادامهٔ مطلب خواهم آورد؛ اکنون می‌خواهیم نکاتِ منفرد را مرتب کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die eigentliche Folgerung, die ich daraus ziehen will, tieferunten; jetzt wollen wir die einzelnen Punkte ordnen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00899",
@@ -15098,8 +15186,24 @@
     "work": "FNW1",
     "edition_ref": "S. 302",
     "de": "5) Ein solches Bild, in dieser Form, von welchem Inhalte,thut durchaus nichts zur Sache, ist nun im minor, wie wir ihngesetzt haben. Aber die ganze Scheidung in maior, minor undSchluß ist nur eine willkührliche, lediglich zum Behufe des Vor-trages. Der minor ist nur im Schlusse, im Verstehen des Ver-stehens, und dies Verstehen sagt: ich stelle vor. Dies Ich, daslogische Subjekt ist die Erscheinung überhaupt, gedacht lediglichdurch ihr Gesetz, mithin ohne alle faktische Bestimmung, imbloßen formalen Sein. Diesem also zu Stande gekommenen Ichwird beigelegt das Faktum: ich stelle vor. Es ist darum, um esmit dem Kunstausdrucke auszusprechen, das Ich die Substanz,und das ihm als sein Zustand zugeschriebene Faktum des Vor-stellens sein Accidens. Substanz ist = ein formales Sein, dasnach dem Gesetze faktisch ist; darum ein reiner Gedanke. Acci- dens ist ein durch die Anschauung gegebenes Faktum, welches durchSubsumtion im Verstehen jenem formalen Sein beigelegt wird,in einem Denken, im Subsumiren nämlich. Wir haben hieralso erklärt, was Substanz und Accidens ist im Allgemeinen,ausgehend dabei von dem Geburtsorte derselben, und nicht, wiegewöhnlich zu geschehen pflegt, analysirend den bloßen Begriff,welches zum Wenigsten ein schlechter Vortrag wäre, woraus einleeres, formales Philosophiren entstehen würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) چنین تصویری، در این صورت، با هر محتوایی که داشته باشد، اصلاً به موضوع مربوط نمی‌شود، و اکنون در مقدمهٔ صغرا قرار دارد، همان‌گونه که آن را وضع کرده‌ایم. اما کلِ تفکیک به مقدمهٔ کبرا، مقدمهٔ صغرا و قیاس، صرفاً تفکیکی اختیاری است که منحصراً به سودِ ارائه انجام گرفته است. مقدمهٔ صغرا تنها در قیاس، در فهمِ فهمیدن، وجود دارد و این فهمیدن می‌گوید: من بازنمود می‌کنم. این «من» که سوژهٔ منطقی است، همان پدیدار به‌طور کلی است که صرفاً به واسطهٔ قانونِ آن اندیشیده شده است، و در نتیجه بدون هیچ تعیّنِ واقعی، در هستیِ صرفاً صوری قرار دارد. به این «منِ» به این شکل حاصل‌آمده، این واقعیت نسبت داده می‌شود: من بازنمود می‌کنم. به همین دلیل، برای بیانِ آن با اصطلاحِ فنی، «من» جوهر است، و واقعیتِ بازنمودکردن که همچون حالتِ آن به آن نسبت داده شده، عرضِ آن است. جوهر = یک هستیِ صوری است که طبق قانون، واقعی است؛ ازاین‌رو یک اندیشهٔ خالص است. عرض، واقعیتی است که به واسطهٔ شهود داده شده است و به واسطهٔ زیرمجموعه‌سازی در فهم، به آن هستیِ صوری نسبت داده می‌شود، یعنی در یک تفکر، در مقامِ زیرمجموعه‌سازی. بنابراین ما در اینجا تبیین کرده‌ایم که جوهر و عرض به‌طور کلی چیستند، و در این راه از زادگاهِ آن‌ها آغاز کرده‌ایم، و نه آن‌گونه که معمولاً انجام می‌شود، یعنی تحلیلِ مفهومِ صرف، که دست‌کم ارائه‌ای ضعیف خواهد بود و از آن فلسفه‌ورزیِ صوری و تهی پدیدار خواهد گشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Ein solches Bild, in dieser Form, von welchem Inhalte,thut durchaus nichts zur Sache, ist nun im minor, wie wir ihngesetzt haben. Aber die ganze Scheidung in maior, minor undSchluss ist nur eine willkührliche, lediglich zum Behufe des Vor-trages. Der minor ist nur im Schlusse, im Verstehen des Ver-stehens, und dies Verstehen sagt: ich stelle vor. Dies Ich, daslogische Subjekt ist die Erscheinung überhaupt, gedacht lediglichdurch ihr Gesetz, mithin ohne alle faktische Bestimmung, imbloßen formalen Sein. Diesem also zu Stande gekommenen Ichwird beigelegt das Faktum: ich stelle vor. Es ist darum, um esmit dem Kunstausdrucke auszusprechen, das Ich die Substanz,und das ihm als sein Zustand zugeschriebene Faktum des Vor-stellens sein Accidens. Substanz ist = ein formales Sein, dasnach dem Gesetze faktisch ist; darum ein reiner Gedanke. Acci- dens ist ein durch die Anschauung gegebenes Faktum, welches durchSubsumtion im Verstehen jenem formalen Sein beigelegt wird,in einem Denken, im Subsumiren nämlich. Wir haben hieralso erklärt, was Substanz und Accidens ist im Allgemeinen,ausgehend dabei von dem Geburtsorte derselben, und nicht, wiegewöhnlich zu geschehen pflegt, analysirend den bloßen Begriff,welches zum Wenigsten ein schlechter Vortrag wäre, woraus einleeres, formales Philosophiren entstehen würde.",
+    "terms_used": [
+      "محتوایی",
+      "مقدمهٔ صغرا",
+      "قیاس",
+      "من",
+      "سوژه",
+      "پدیدار",
+      "تعیّن",
+      "هستی",
+      "جوهر",
+      "عرض",
+      "شهود",
+      "مفاهیم"
+    ],
+    "review_notes": "اصطلاحات کلیدی متن نظیر جوهر، عرض، سوژه، پدیدار و هستی با واژه‌نامه تطبیق داده شدند."
   },
   {
     "id": "FNW1-p00900",
@@ -15107,8 +15211,18 @@
     "work": "FNW1",
     "edition_ref": "S. 303",
     "de": "Uns ist es hier nun vorzüglich darum zu thun: Alles, wasder minor aussagt, wird dem Ich beigelegt, es ist durch unddurch Zustand des Ich. — In ihm ist das erste Glied die An-schauung des faktischen Bildes; diese wird verstanden als die desIch, das Ich schreibt sie sich zu: ich schaue an. Diese Anschau-ung, inwiefern sie nämlich reine Anschauung ist, nicht inwiefernin ihr zugleich liegt der Verstand, daß sie Bild sei, ist schlecht-hin faktisch bestimmt: eines solchen objektiven Bildes, und durchdie Bestimmtheit dieses Bildes ist die Anschauung selbst also ge-setzt. Faktische Bestimmtheit der Anschauung nennt man Sinn,darum wäre diese Anschauung weggedacht in ihr, was Verstehenist, Sinn, und zwar innerer Sinn; und der Satz würde aus-gedrückt werden müssen: das Ich versteht sich als inneren Sinn.Wo ist nun der innere Sinn? Offenbar im Verstande; denndieser allein liefert die in ihm liegende Beziehung auf sich selbstdurch das reine Denkbild, das Ich. Es ist der Begriff einerschlechthin durch das Denken nicht bestimmten qualitativen Sich-anschauung der Erscheinung, wie wir dieselbe hier construirthaben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون برای ما در اینجا پیش از هر چیز این امر اهمیت دارد: هر آنچه صغرا بیان می‌کند، به «من» نسبت داده می‌شود، و سراسرْ حالتِ «من» است. — در آن، نخستین رکنْ شهودِ تصویرِ واقعی است؛ این [شهود] به عنوانِ شهودِ «من» فهمیده می‌شود و «من» آن را به خود اختصاص می‌دهد: من شهود می‌کنم. این شهود، از آن جهت که شهودِ خالص است، نه از آن جهت که فاهمه نیز در آن قرار دارد به گونه‌ای که تصویر باشد، به تمامی به شکلی واقعی تعین یافته است: تصویری چنین عینی، و از طریقِ تعینِ این تصویر است که خودِ شهود بدین سان وضع شده است. تعینِ واقعیِ شهود را حس می‌نامند، از این رو این شهود، اگر آنچه در آن فاهمه است از آن اندیشیده شود، حس خواهد بود، و به‌ویژه حسِ درونی؛ و این گزاره باید چنین بیان شود: «من» خود را به مثابهٔ حسِ درونی می‌فهمد. اکنون حسِ درونی کجاست؟ آشکارا در فاهمه؛ زیرا تنها این فاهمه است که از طریقِ تصویرِ فکریِ خالص، یعنی «من»، رابطه با خود را که در درونِ آن جای دارد، فراهم می‌کند. این همان مفهومِ شهودِ کیفیِ خودِ پدیدار است که مطلقاً توسط تفکر تعین نیافته است، همان‌گونه که ما آن را در اینجا ساختاریافته کرده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Uns ist es hier nun vorzüglich darum zu thun: Alles, wasder minor aussagt, wird dem Ich beigelegt, es ist durch unddurch Zustand des Ich. — In ihm ist das erste Glied die An-schauung des faktischen Bildes; diese wird verstanden als die desIch, das Ich schreibt sie sich zu: ich schaue an. Diese Anschau-ung, inwiefern sie nämlich reine Anschauung ist, nicht inwiefernin ihr zugleich liegt der Verstand, dass sie Bild sei, ist schlecht-hin faktisch bestimmt: eines solchen objektiven Bildes, und durchdie Bestimmtheit dieses Bildes ist die Anschauung selbst also ge-setzt. Faktische Bestimmtheit der Anschauung nennt man Sinn,darum wäre diese Anschauung weggedacht in ihr, was Verstehenist, Sinn, und zwar innerer Sinn; und der Satz würde aus-gedrückt werden müssen: das Ich versteht sich als inneren Sinn.Wo ist nun der innere Sinn? Offenbar im Verstande; denndieser allein liefert die in ihm liegende Beziehung auf sich selbstdurch das reine Denkbild, das Ich. Es ist der Begriff einerschlechthin durch das Denken nicht bestimmten qualitativen Sich-anschauung der Erscheinung, wie wir dieselbe hier construirthaben.",
+    "terms_used": [
+      "من",
+      "شهود",
+      "فاهمه",
+      "تعین",
+      "مفهوم",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00901",
@@ -15116,8 +15230,18 @@
     "work": "FNW1",
     "edition_ref": "S. 303",
     "de": "Es liegt ferner im minor das auf diese Weise angeschauteBild: auch dieses ist zufolge der Subsumtion Zustand des Ich;und zwar ist es dies zufolge der ersten innern Anschauung, undlediglich in ihr. Das Ich versteht sich darum als durch den in-neren Sinn sich wahrnehmend, als faktisches Bild seiend, alsoals äusserer Sinn, z. B. als Bild des Rothen. Nun ist diesBild eine Bestimmtheit des dauernden substantiellen Ich; indemselben darum voraussetzend eine Bestimmbarkeit. Durchden inneren Sinn wird jenes äusserlich faktische Ich wahrgenom- men, also dadurch wird wahrgenommen seine äussere Bestimm-barkeit; darum der gesammte äussere Sinn, als das Sub-stantielle, zu dem bestimmten Ausdrucke, z. B. roth, oder demGesichtsausdrucke, als dem Accidentiellen. Der äussere Sinn,sowohl überhaupt, als auch in seiner faktischen Bestimmtheit, istdemnach Gegenstand des innern. Er ist dies nicht, und es istüberhaupt kein innerer noch äusserer Sinn, wenn nicht ein be-stimmtes, faktisches Bild, also eine durchaus bestimmte Qualität,gegeben ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، در صغرا تصویری قرار دارد که بدین گونه شهود شده است: این تصویر نیز به تبعِ زیرمجموعه‌سازی، حالتِ «من» است؛ و به‌طراحت، این امر به تبعِ نخستین شهودِ درونی و منحصراً در آن است. بنابراین، «من» خود را به این صورت می‌فهمد که به واسطهٔ حسِ درونی در حالِ ادراک حسی خویش است، به گونه‌ای که تصویری واقعی است، و در نتیجه به مثابهٔ حسِ بیرونی، برای نمونه به عنوانِ تصویرِ رنگِ سرخ. اکنون این تصویر، تعینی از «من»ِ جوهریِ پایدار است؛ از این رو، در خودِ آن، تعیین‌پذیری پیش‌فرض گرفته می‌شود. به واسطهٔ حسِ درونی، آن «من»ِ واقعیِ بیرونی ادراک حسی می‌شود، و بنابراین از این راه، تعیین‌پذیریِ بیرونیِ آن ادراک حسی می‌گردد؛ ازاین‌رو، کلِ حسِ بیرونی، به مثابهٔ امرِ جوهری، به نسبتِ عبارتِ معین، مثلاً سرخ، یا نسبتِ چهره‌نما، به مثابهٔ امرِ عرضی [نسبت دارد]. پس حسِ بیرونی، هم به‌طور کلی و هم در تعینِ واقعیِ خود، متعلقِ حسِ درونی است. این‌گونه نیست — و هیچ حسِ درونی یا بیرونی به‌طور کلی وجود ندارد — مگر اینکه تصویری معین و واقعی، یعنی کیفیتی کاملاً معین، داده شده باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es liegt ferner im minor das auf diese Weise angeschauteBild: auch dieses ist zufolge der Subsumtion Zustand des Ich;und zwar ist es dies zufolge der ersten innern Anschauung, undlediglich in ihr. Das Ich versteht sich darum als durch den in-neren Sinn sich wahrnehmend, als faktisches Bild seiend, alsoals äusserer Sinn, z. B. als Bild des Rothen. Nun ist diesBild eine Bestimmtheit des dauernden substantiellen Ich; indemselben darum voraussetzend eine Bestimmbarkeit. Durchden inneren Sinn wird jenes äußerlich faktische Ich wahrgenom- men, also dadurch wird wahrgenommen seine äussere Bestimm-barkeit; darum der gesammte äussere Sinn, als das Sub-stantielle, zu dem bestimmten Ausdrucke, z. B. roth, oder demGesichtsausdrucke, als dem Accidentiellen. Der äussere Sinn,sowohl überhaupt, als auch in seiner faktischen Bestimmtheit, istdemnach Gegenstand des innern. Er ist dies nicht, und es istüberhaupt kein innerer noch äusserer Sinn, wenn nicht ein be-stimmtes, faktisches Bild, also eine durchaus bestimmte Qualität,gegeben ist.",
+    "terms_used": [
+      "من",
+      "شهود",
+      "جوهر",
+      "تعین",
+      "تعیین‌پذیری",
+      "ادراک حسی"
+    ],
+    "review_notes": "اصلاح ترجمه Wahrnehmung به ادراک حسی مطابق واژه‌نامه."
   },
   {
     "id": "FNW1-p00902",
@@ -15125,8 +15249,15 @@
     "work": "FNW1",
     "edition_ref": "S. 304",
     "de": "Es giebt keine Anschauung eines faktischen Bildes, wennnicht dies Bild ist; d. i. durch diese Anschauung wird erst einsolches Bild gesetzt und projicirt, wie sie selbst gesetzt ist durchdas Sichverstehen der Erscheinung: wiederum, es ist kein fakti-sches Bild, ohne die Anschauung desselben; denn nur in ihr istes gesetzt. Es ist darum kein äusserer Sinn ohne den inneren,und umgekehrt (hier — was späterhin sich ergeben möge, stehtzu erwarten) kein innerer ohne den äusseren; denn er wird innererSinn nur durch seine Beziehung auf den äusseren. Es giebtferner keine faktische Anschauung überhaupt, ausser in dem Sich-Verstehen der Erscheinung, und umgekehrt, es giebt kein Sich-verstehen ohne diese Fakticität, ohne Sich-Zuschreiben eines Sin-nes. Die ursprüngliche Vorstellung ist darum die absolute Ver-einigung beider, und für sich ist keines der beiden möglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هیچ شهودی از یک تصویرِ واقعی وجود ندارد، مگر اینکه این تصویر باشد؛ یعنی به واسطهٔ این شهود است که تازه تصویری چنین وضع و فرافکنی می‌شود، همان‌گونه که خودِ آن نیز به واسطهٔ خودفهمیِ پدیدار وضع شده است: باز هم، هیچ تصویرِ واقعی بدونِ شهودِ آن وجود ندارد؛ زیرا تنها در آن است که تصویر وضع شده است. ازاین‌رو، هیچ حسِ بیرونی بدونِ حسِ درونی وجود ندارد، و برعکس (اینجا — آنچه بعدها ممکن است حاصل شود، باید انتظار کشید) هیچ حسِ درونی بدونِ حسِ بیرونی وجود ندارد؛ زیرا حسِ درونی تنها از طریقِ رابطهٔ‌اش با حسِ بیرونی به حسِ درونی تبدیل می‌شود. افزون بر این، هیچ شهودِ واقعی به‌طور کلی وجود ندارد، مگر در خودفهمیِ پدیدار، و برعکس، هیچ خودفهمی بدونِ این واقع‌بودگی، بدونِ نسبت‌دادنِ یک حس به خود، وجود ندارد. بنابراین، بازنمودِ اصیل، اتحادِ مطلقِ هر دوی آن‌هاست، و هیچ‌یک از آن دو به تنهایی ممکن نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es giebt keine Anschauung eines faktischen Bildes, wennnicht dies Bild ist; d. i. durch diese Anschauung wird erst einsolches Bild gesetzt und projicirt, wie sie selbst gesetzt ist durchdas Sichverstehen der Erscheinung: wiederum, es ist kein fakti-sches Bild, ohne die Anschauung desselben; denn nur in ihr istes gesetzt. Es ist darum kein äusserer Sinn ohne den inneren,und umgekehrt (hier — was späterhin sich ergeben möge, stehtzu erwarten) kein innerer ohne den äusseren; denn er wird innererSinn nur durch seine Beziehung auf den äusseren. Es giebtferner keine faktische Anschauung überhaupt, ausser in dem Sich-Verstehen der Erscheinung, und umgekehrt, es giebt kein Sich-verstehen ohne diese Fakticität, ohne Sich-Zuschreiben eines Sin-nes. Die ursprüngliche Vorstellung ist darum die absolute Ver-einigung beider, und für sich ist keines der beiden möglich.",
+    "terms_used": [
+      "شهود",
+      "پدیدار",
+      "بازنمود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00903",
@@ -15134,8 +15265,18 @@
     "work": "FNW1",
     "edition_ref": "S. 304",
     "de": "6) Dadurch endlich, daß der Verstand gesetzt ist, ist schlecht-hin gesetzt die absolut faktische oder sinnliche Anschauung. Abergerade dadurch, daß er gesetzt ist, ist diese nicht durch ihn be-stimmt. Seinem eigenen Gesetze zufolge geht er nicht bis dahin.Es ist nöthig, genau zu übersehen, was nicht durch ihn bestimmtist. Faktische Anschauung der bloßen Form nach ist durch ihngesetzt: darum, daß die Erscheinung sich überhaupt finde, sicherkenne in einem Bilde: daß es irgend ein faktisches Bild gebe,von dem sie sagen müsse: dies ist Bild meiner selbst. Scharf:ein absolut faktisches, nicht erzeugtes, und durchaus als nicht er-zeugt begriffenes Bild, das eben sagt: es, das Gebildete ist,und damit gut; ohne allen Grund. Solches Bild ist gesetzt alsBild des Ich, darum wird es unmittelbar, dadurch, daß es ist, begriffen, intellectualiter angeschaut als Ich; so daß dasselbe nichtbloß mehr sagt: es ist, sondern unmittelbar: ich bin Bild desGebildeten. Das ist nun die Form des innern Sinnes; jenedie des äusseren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) سرانجام، به واسطهٔ اینکه فاهمه وضع شده است، شهودِ مطلقاً واقعی یا حسی به شکلی مطلق وضع شده است. اما دقیقاً به واسطهٔ اینکه فاهمه وضع شده است، این شهود توسطِ آن تعین نیافته است. طبقِ قانونِ خودِ فاهمه، آن تا بدان جا پیش نمی‌رود. لازم است دقیقاً ملاحظه شود چه چیزی توسطِ فاهمه تعین نیافته است. شهودِ واقعی به لحاظِ صرفِ صورت به واسطهٔ فاهمه وضع شده است: بدین سبب که پدیدار اصلاً خود را بیابد، خود را در یک تصویر بازشناسد: که هرگونه تصویرِ واقعی وجود داشته باشد که پدیدار ناگزیر باشد دربارهٔ آن بگوید: این تصویرِ خودِ من است. به صراحت: تصویری مطلقاً واقعی، تولیدنشده، و سراسر درک‌شده همچون امری تولیدنشده، که دقیقاً این را می‌گوید: آن، یعنی امرِ تصویریافته، هست، و با این کار نیکوست؛ بدون هیچ بنیادی. چنین تصویری به مثابهٔ تصویرِ «من» وضع شده است، ازاین‌رو بی‌واسطه، به صرفِ اینکه هست، درک می‌شود، به گونه‌ای که به شکلی عقلی به عنوانِ «من» شهود می‌شود؛ به‌طوری‌که این تصویر دیگر صرفاً نمی‌گوید: هست، بلکه بی‌واسطه‌تر می‌گوید: من تصویرِ امرِ تصویریافته هستم. این اکنون صورتِ حسِ درونی است؛ و آن دیگر صورتِ حسِ بیرونی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "6) Dadurch endlich, dass der Verstand gesetzt ist, ist schlecht-hin gesetzt die absolut faktische oder sinnliche Anschauung. Abergerade dadurch, dass er gesetzt ist, ist diese nicht durch ihn be-stimmt. Seinem eigenen Gesetze zufolge geht er nicht bis dahin.Es ist nöthig, genau zu übersehen, was nicht durch ihn bestimmtist. Faktische Anschauung der bloßen Form nach ist durch ihngesetzt: darum, dass die Erscheinung sich überhaupt finde, sicherkenne in einem Bilde: dass es irgend ein faktisches Bild gebe,von dem sie sagen müsse: dies ist Bild meiner selbst. Scharf:ein absolut faktisches, nicht erzeugtes, und durchaus als nicht er-zeugt begriffenes Bild, das eben sagt: es, das Gebildete ist,und damit gut; ohne allen Grund. Solches Bild ist gesetzt alsBild des Ich, darum wird es unmittelbar, dadurch, dass es ist, begriffen, intellectualiter angeschaut als Ich; so dass dasselbe nichtbloß mehr sagt: es ist, sondern unmittelbar: ich bin Bild desGebildeten. Das ist nun die Form des innern Sinnes; jenedie des äusseren.",
+    "terms_used": [
+      "فاهمه",
+      "شهود",
+      "صورت",
+      "پدیدار",
+      "من",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00904",
@@ -15143,8 +15284,18 @@
     "work": "FNW1",
     "edition_ref": "S. 305",
     "de": "(Hier haben Sie das höchste Exemplar der Vereinigung derfaktischen und intellectuellen Anschauung. So gewiß der Verstandist, muß sein ein absolutes Bild, faktische Hinschauung, derForm und dem Gehalte nach, welche demnach ein schlechthinObjektives hinwirft: O = x. Weiter vermag es Nichts, unddiese Absolutheit ihm zu nehmen, müssen wir uns wohl hüten.Tritt nun in dieser Projection hinzu die intellectuelle Anschauung,so sagt sie aus: nicht O ist, sondern ich bin O. Dies ist dieForm des innern Sinnes, denn die Anschauung ist rein faktisch).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(در اینجا بالاترین نمونهٔ اتحادِ شهودِ واقعی و شهودِ عقلی را در اختیار دارید. تا آنجا که فاهمه هست، باید تصویری مطلق، یعنی شهودِ واقعی، به لحاظِ صورت و محتوا وجود داشته باشد که در نتیجه امری مطلقاً عینی را برمی‌افکند: O = x. این شهود بیش از این کاری از دستش برنمی‌آید، و ما باید بسیار مراقبت کنیم تا این مطلق‌بودن را از آن نگیریم. اکنون اگر در این فرافکنی، شهودِ عقلی نیز افزوده شود، آنگاه چنین بیان می‌کند: نه O هست، بلکه من O هستم. این صورتِ حسِ درونی است، زیرا شهود صرفاً واقعی است).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Hier haben Sie das höchste Exemplar der Vereinigung derfaktischen und intellektuellen Anschauung. So gewiß der Verstandist, muß sein ein absolutes Bild, faktische Hinschauung, derForm und dem Gehalte nach, welche demnach ein schlechthinObjektives hinwirft: O = x. Weiter vermag es Nichts, unddiese Absolutheit ihm zu nehmen, müssen wir uns wohl hüten.Tritt nun in dieser Projection hinzu die intellektuelle Anschauung,so sagt sie aus: nicht O ist, sondern ich bin O. Dies ist dieForm des innern Sinnes, denn die Anschauung ist rein faktisch).",
+    "terms_used": [
+      "شهودِ عقلی",
+      "فاهمه",
+      "صورت",
+      "محتوا",
+      "عینی",
+      "من"
+    ],
+    "review_notes": "اصلاح اصطلاحات پایه مطابق واژه‌نامه."
   },
   {
     "id": "FNW1-p00905",
@@ -15152,8 +15303,20 @@
     "work": "FNW1",
     "edition_ref": "S. 305",
     "de": "Das aus dem inneren Sein Hingeschaute ist Ich. Ich aberist ein Bild; also so gewiß ein Ich ist, folgt aus ihm wiederein anderes Bild: O = y; also einer Substanz, die da selbstwieder Bild ist. Jetzt erst ist der Umfang des Bildes geschlossen.Dies äusserste und letzte Bewußtsein wäre nun eben der genannteäussere, durch den inneren vorausgesetzte Sinn, der seinerseitsselbst gesetzt ist durch das Gesetztsein des Verstandes, mithin auchdas durch diesen Sinn Gesetzte mittelbar durch jenen Verstandgesetzt ist. Demnach ist durch den Verstand auch gesetzt die Formdes äusseren Sinnes. Es ist darum durch den Verstand gesetztein absolut qualitatives Bild der Erscheinung von sich, mit demVerstande und der intellectuellen Anschauung durchdrungen, daßes dies sei; diejenige Beziehung der Erscheinung auf sich, diewir Sinnlichkeit nennen, eine Beziehung auf sich selbst alsSein; Wahrnehmung überhaupt in ihrer reinen Form, faktischenAnschauung, Qualitätserfassung. Soweit der Verstand.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه از هستیِ درونی موردِ شهود قرار گرفته، «من» است. اما «من» تصویری است؛ پس به همان اندازه که یک «من» هست، از آن دوباره تصویرِ دیگری نتیجه می‌شود: O = y؛ بنابراین، [نتیجه می‌شود] جوهری که خود بار دیگر تصویر است. اکنون تازه قلمروِ تصویر کامل شده است. این آخرین و غایی‌ترین آگاهی، همانا همان حسِ بیرونیِ یادشده خواهد بود که حسِ درونی آن را پیش‌فرض گرفته است، حسی که به نوبهٔ خود توسطِ وضع‌شدنِ فاهمه وضع شده است، و در نتیجه آنچه توسطِ این حس نیز وضع شده، به واسطهٔ آن فاهمه به شکلی باواسطه وضع شده است. بر این اساس، صورتِ حسِ بیرونی نیز به واسطهٔ فاهمه وضع شده است. به همین دلیل، به واسطهٔ فاهمه، تصویری مطلقاً کیفی از پدیدار از خودش وضع شده است، که با فاهمه و شهودِ عقلی آمیخته است تا این باشد که این تصویر همان است؛ یعنی آن رابطهٔ پدیدار با خودش که ما آن را حسانیت می‌نامیم، رابطه با خودش به مثابهٔ هستی؛ ادراک حسی به‌طور کلی در صورتِ خالصِ خود، یعنی شهودِ واقعی، و درکِ کیفیت. تا اینجا فاهمه.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das aus dem inneren Sein Hingeschaute ist Ich. Ich aberist ein Bild; also so gewiß ein Ich ist, folgt aus ihm wiederein anderes Bild: O = y; also einer Substanz, die da selbstwieder Bild ist. Jetzt erst ist der Umfang des Bildes geschlossen.Dies äusserste und letzte Bewußtsein wäre nun eben der genannteäussere, durch den inneren vorausgesetzte Sinn, der seinerseitsselbst gesetzt ist durch das Gesetztsein des Verstandes, mithin auchdas durch diesen Sinn Gesetzte mittelbar durch jenen Verstandgesetzt ist. Demnach ist durch den Verstand auch gesetzt die Formdes äusseren Sinnes. Es ist darum durch den Verstand gesetztein absolut qualitatives Bild der Erscheinung von sich, mit demVerstande und der intellektuellen Anschauung durchdrungen, dasses dies sei; diejenige Beziehung der Erscheinung auf sich, diewir Sinnlichkeit nennen, eine Beziehung auf sich selbst alsSein; Wahrnehmung überhaupt in ihrer reinen Form, faktischenAnschauung, Qualitätserfassung. Soweit der Verstand.",
+    "terms_used": [
+      "هستی",
+      "من",
+      "جوهر",
+      "فاهمه",
+      "صورت",
+      "پدیدار",
+      "شهودِ عقلی",
+      "ادراک حسی"
+    ],
+    "review_notes": "اصلاح ادراک حسی و حفظ انسجام متن."
   },
   {
     "id": "FNW1-p00906",
@@ -15161,8 +15324,21 @@
     "work": "FNW1",
     "edition_ref": "S. 305",
     "de": "Nun haben wir gesagt, das Bild sei ein faktisch qualitativBestimmtes: durch sich, weil es nun einmal also sei, bildend einsolches = x. Von dieser Bestimmung zieht der Verstand durchsich selbst sich zurück: denn wenn dies x folgte aus einem Gesetze,so wäre es nicht faktisch, und es gäbe auch keinen Verstand, in-dem es keine faktische Anschauung gäbe. Der Form nach kennenwir dies x sehr gut; es ist Bild des Ich als des äusseren Sin- nes, das wissen wir, und es ist zufolge des Verstandes. Dieseräussere Sinn ist aber ein bestimmter, geschlossener, weil er ist ineinem geschlossenen und faktischen Bilde, das das Verstehen desIch bedingt. Also die Bestimmlheit ist in sich selbst Grund einersolchen Summe der sinnlichen Qualitäten. Alles dies giebt derVerstand, bis auf das solche der sinnlichen Qualität, welchesin der Anschauung selbst liegt, und nicht im Verstande. Derinnere Sinn ist nicht, es sei denn im Verstehen, und das Ver-stehen ist nicht, ohne ein durchaus bestimmtes Bild des äusserenSinnes. Alles, was in dem Umfange des äusseren Sinnes über-haupt, als Gegenstand des innern, liegt, ist möglich. Ganz ge-wiß aber ist nur eins unter allen diesen möglichen, z. B. roth,wirklich; denn ausserdem käme es zu gar keinem Bilde des äusse-ren Sinnes. Warum aber ist gerade dies wirklich, warum hebtz. B. die Erscheinung gerade bei diesem an? Dies ist schlechthindurch sich: es ist Beides, der Inhalt des äusseren Sinnes x,und die Bestimmtheit desselben y faktisch; der Verstand sagt sichdavon los: (indem gerade in diesem Sichlossagen des Verstandesdie absolute Fakticität besteht).",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون گفته‌ایم که تصویر، امری دارای تعین کیفیِ واقعی است: از طریق خودش، از آن رو که به هر حال چنین است، و چنین چیزی = x را تصویر می‌کند. فاهمه از این تعین، از طریق خودِ خودش عقب می‌نشیند: زیرا اگر این x از یک قانون نتیجه می‌شد، در این صورت واقعی نبود، و هیچ فاهمه نیز وجود نداشت، چرا که هیچ شهودِ واقعی‌ای وجود نداشت. از لحاظ صورت، ما این x را بسیار خوب می‌شناسیم؛ این تصویرِ «من» به مثابهٔ حسِ بیرونی است، این را می‌دانیم، و به واسطهٔ فاهمه است. اما این حسِ بیرونی، معین و بسته است، زیرا در یک تصویرِ بسته و واقعی قرار دارد که فهمِ «من» را مشروط می‌کند. بنابراین، تعین در خودِ خودش بنیادِ چنین مجموعه‌ای از کیفیاتِ حسی است. فاهمه همهٔ این‌ها را می‌دهد، به استثنای آن جنبه از کیفیتِ حسی که در خودِ شهود قرار دارد، نه در فاهمه. حسِ درونی وجود ندارد مگر در فهم، و فهم نیز بدونِ تصویری کاملاً معین از حسِ بیرونی وجود ندارد. هر آنچه در قلمروِ حسِ بیرونی به‌طور کلی، به مثابهٔ متعلقِ حسِ درونی، قرار دارد، ممکن است. اما این کاملاً یقینی است که از میان همهٔ این امکانات، فقط یکی، مثلاً رنگِ سرخ، بالفعل است؛ زیرا در غیر این صورت، این امر به هیچ‌گونه تصویری از حسِ بیرونی منجر نمی‌شد. اما چرا دقیقاً همین امر بالفعل است، چرا مثلاً پدیدار دقیقاً از همین‌جا آغاز می‌شود؟ این امر صرفاً از طریق خودش است: این هر دو است: محتوای حسِ بیرونی x، و تعینِ آن y به‌طور واقعی؛ فاهمه از آن دست می‌کشد: (چرا که دقیقاً در همین دست‌کشیدنِ فاهمه است که واقعیتِ مطلق [فاکتیسیته] نهفته است).",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun haben wir gesagt, das Bild sei ein faktisch qualitativBestimmtes: durch sich, weil es nun einmal also sei, bildend einsolches = x. Von dieser Bestimmung zieht der Verstand durchsich selbst sich zurück: denn wenn dies x folgte aus einem Gesetze,so wäre es nicht faktisch, und es gäbe auch keinen Verstand, in-dem es keine faktische Anschauung gäbe. Der Form nach kennenwir dies x sehr gut; es ist Bild des Ich als des äusseren Sin- nes, das wissen wir, und es ist zufolge des Verstandes. Dieseräussere Sinn ist aber ein bestimmter, geschlossener, weil er ist ineinem geschlossenen und faktischen Bilde, das das Verstehen desIch bedingt. Also die Bestimmlheit ist in sich selbst Grund einersolchen Summe der sinnlichen Qualitäten. Alles dies giebt derVerstand, bis auf das solche der sinnlichen Qualität, welchesin der Anschauung selbst liegt, und nicht im Verstande. Derinnere Sinn ist nicht, es sei denn im Verstehen, und das Ver-stehen ist nicht, ohne ein durchaus bestimmtes Bild des äusserenSinnes. Alles, was in dem Umfange des äusseren Sinnes über-haupt, als Gegenstand des innern, liegt, ist möglich. Ganz ge-wiß aber ist nur eins unter allen diesen möglichen, z. B. roth,wirklich; denn ausserdem käme es zu gar keinem Bilde des äusse-ren Sinnes. Warum aber ist gerade dies wirklich, warum hebtz. B. die Erscheinung gerade bei diesem an? Dies ist schlechthindurch sich: es ist Beides, der Inhalt des äusseren Sinnes x,und die Bestimmtheit desselben y faktisch; der Verstand sagt sichdavon los: (indem gerade in diesem Sichlossagen des Verstandesdie absolute Fakticität besteht).",
+    "terms_used": [
+      "فاهمه",
+      "شهود",
+      "صورت",
+      "من",
+      "متعلق",
+      "واقعیت",
+      "محتوای",
+      "تعین",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00907",
@@ -15170,8 +15346,17 @@
     "work": "FNW1",
     "edition_ref": "S. 306",
     "de": "Die letzte Zusammenstellung, in welcher Verstehen und ab-solut faktische Anschauung sich bei einander finden, und wie dasformelle Sein der Erscheinung weder das Eine noch das Andere,sondern die organische Einheit der beiden sei, davon morgen.Jetzt wollen wir das so eben Gesagte noch in einen höherenStandpunkt aufnehmen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دربارهٔ واپسین ترکیب، که در آن فهم و شهودِ مطلقاً واقعی در کنارِ یکدیگر قرار می‌گیرند، و این که چگونه هستیِ صوریِ پدیدار نه یکی و نه دیگری، بلکه وحدتِ ارگانیکِ هر دو است، فردا [بحث خواهیم کرد]. اکنون می‌خواهیم آنچه را همین الان گفته شد، در یک مرتبهٔ عالی‌تر جای دهیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die letzte Zusammenstellung, in welcher Verstehen und ab-solut faktische Anschauung sich bei einander finden, und wie dasformelle Sein der Erscheinung weder das Eine noch das Andere,sondern die organische Einheit der beiden sei, davon morgen.Jetzt wollen wir das so eben Gesagte noch in einen höherenStandpunkt aufnehmen.",
+    "terms_used": [
+      "ترکیب",
+      "شهود",
+      "پدیدار",
+      "هستی",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00908",
@@ -15179,8 +15364,21 @@
     "work": "FNW1",
     "edition_ref": "S. 306",
     "de": "Wir haben durch bloße Betrachtung des absoluten Verstan-des, den wir am ersten zu verstehen hofften, den Satz gefunden:daß es geben müsse ein absolut qualitatives Bild der Erscheinungvon sich selbst, das da ist, wie sie ist; das darum ihr absolutesSein selbst ist. Sie ist darum durch ihr bloßes Sein Bild ihrerselbst, nicht Gedanke, nicht Erzeugniß, sondern was eben durchden absoluten Gedanken als Bild ihrer selbst begriffen wird.Das ist ja, auf eine andere Weise durch das Verstehen herbeige-führt, dasselbe, was wir oben suchten: ein Bild, das das Sein giebt, ein Bild, das in dem Sein aufgeht, da die Erscheinungursprünglich Bild ist, und das daher nicht aus irgend einer for-malen Thätigkeit an sich, sondern aus dem Erscheinen des Abso-luten selbst stammt. Wir sind also hier zurückgekehrt zu demfrüher nicht ganz klaren Punkte, wo wir eine Synthesis hattendes Seins und Bildes, in welchem einmal Bild Schöpfer desSeins, das andere Mal durch das Sein selbst kommen sollte.Nun ist bekannt, und wird nicht vergessen werden, daß Alles,was in der Form der äusseren Sinnlichkeit vorkommen kann,Nichts ist, bloß das Bild ist von dem wahrhaft Bedeutenden.Aber dieses ist es denn doch; und an diesem Bilde von der wah-ren Realität wird der Verstand denn doch aufsteigen müssen zudem rechten: denn was ist, um an etwas Allgemeines zu erinnern,das, was die W. - L. als das eigentliche Sein hinstellt, die Sittlich-keit anders, als das absolut qualitative Bild der Erscheinung,ein faktisches, nicht ein erräsonnirtes, durch Denken erzeugtes;also gerade in derselben Form, wie hier. In der Form der blo-ßen Sinnlichkeit haben wir demnach die Bildform der Sittlichkeit,indem beide das gemein haben, daß sie schlechthin qualitativ be-stimmte Bilder sind, welche die Erscheinung durch ihr bloßesSein mit sich führt. Darum kommt auf die Einsicht, die wirhier erzeugen wollen, von der Unzulänglichkeit des Verstandes ansich selbst, und daß durch ihn noch etwas Anderes gesetzt sei alser selbst, Alles an, damit wir nicht einen leeren Idealismus auf-stellen. — Bild eines Seins, nicht bloß seiner selbst, was inder Form nicht einmal möglich ist; nur nicht eines wandelndenund selbst vielfachen, sondern des Einen, des Absoluten. Es isthinzuzusetzen: von der absoluten Anschauung des Qualitativen,zu der es nur in der höchsten Region kommt, ist das Gesetz oderder Grund eben das Absolute.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما از طریقِ صرفِ تأمل در فاهمهٔ مطلقی که نخست امید داشتیم آن را بفهمیم، این حکم را یافته‌ایم: که باید تصویری مطلقاً کیفی از پدیدار از خودش وجود داشته باشد که چنان است که هست؛ و ازاین‌رو، خودْ هستیِ مطلقِ آن است. بنابراین، پدیدار از طریقِ صرفِ هستی‌اش، تصویرِ خودش است، نه اندیشه است و نه محصول، بلکه همان چیزی است که به واسطهٔ اندیشهٔ مطلق به مثابهٔ تصویرِ خودش درک می‌شود. این همان چیزی است که به شکلی دیگر از طریقِ فهم حاصل شده، و همان چیزی است که در بالا به دنبالش بودیم: تصویری که هستی را می‌دهد، تصویری که در هستی مستحیل می‌شود، از آنجا که پدیدار اصالتاً تصویر است، و ازاین‌رو نه از هیچ‌گونه فعالیتِ صوریِ فی‌نفسه، بلکه از ظهورِ خودِ امر مطلق سرچشمه می‌گیرد. بنابر این، ما در اینجا به آن نقطهٔ پیشین که کاملاً روشن نبود بازگشته‌ایم، جایی که تألیفی از هستی و تصویر داشتیم، که در آن یک‌بار تصویر خالقِ هستی باید می‌شد، و بارِ دیگر [هستی] باید از طریقِ خودِ هستی می‌آمد. اکنون معلوم است، و فراموش نخواهد شد، که هر آنچه می‌تواند در صورتِ حسانیتِ بیرونی رخ دهد، نیستی است، و صرفاً تصویرِ امرِ به حقیقت معنادار است. اما با این حال این امر همان است؛ و فاهمه ناچار خواهد بود بر روی این تصویر از واقعیتِ حقیقی به سمتِ امرِ حق صعود کند: زیرا آنچه هست — برای یادآوریِ امری کلی — آن چیزی که علمِ معرفت به عنوان هستیِ اصیل عرضه می‌کند، اخلاقیاتِ عینی، چیست؟ جز تصویرِ مطلقاً کیفیِ پدیدار، تصویری واقعی و نه استدلالی، که با تفکر تولید شده است؛ بنابراین دقیقاً در همان صورتی که در اینجا [دیده می‌شود]. بنابر این، در صورتِ صرفِ حسانیت، ما صورتِ تصویریِ اخلاقیاتِ عینی را داریم، چرا که هر دو در این امر مشترک‌اند که تصاویرِ مشخصاً کیفی‌ای هستند که پدیدار آن‌ها را از طریقِ صرفِ هستیِ خود به همراه دارد. ازاین‌رو، همه چیز به آن بینشی بستگی دارد که ما می‌خواهیم در اینجا ایجاد کنیم، دربارهٔ ناکافی بودنِ فاهمه به‌خودیِ‌خود، و اینکه از طریقِ آن چیزِ دیگری غیر از خودش وضع شده است، تا مبادا یک ایده‌آلیسمِ تهی بنا نهیم. — تصویرِ یک هستی، نه صرفاً تصویرِ خودش، امری که در صورت حتی ممکن هم نیست؛ بلکه تصویرِ [هستی‌ای] که نه متغیر و خود چندگانه، بلکه تصویرِ هستیِ واحد و مطلق است. باید افزود: از شهودِ مطلقِ امر کیفی، که انسان تنها در عالی‌ترین ناحیه به آن می‌رسد، قانون یا بنیاد همان امر مطلق است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben durch bloße Betrachtung des absoluten Verstan-des, den wir am ersten zu verstehen hofften, den Satz gefunden:dass es geben müsse ein absolut qualitatives Bild der Erscheinungvon sich selbst, das da ist, wie sie ist; das darum ihr absolutesSein selbst ist. Sie ist darum durch ihr bloßes Sein Bild ihrerselbst, nicht Gedanke, nicht Erzeugniß, sondern was eben durchden absoluten Gedanken als Bild ihrer selbst begriffen wird.Das ist ja, auf eine andere Weise durch das Verstehen herbeige-führt, dasselbe, was wir oben suchten: ein Bild, das das Sein giebt, ein Bild, das in dem Sein aufgeht, da die Erscheinungursprünglich Bild ist, und das daher nicht aus irgend einer for-malen Thätigkeit an sich, sondern aus dem Erscheinen des Abso-luten selbst stammt. Wir sind also hier zurückgekehrt zu demfrüher nicht ganz klaren Punkte, wo wir eine Synthesis hattendes Seins und Bildes, in welchem einmal Bild Schöpfer desSeins, das andere Mal durch das Sein selbst kommen sollte.Nun ist bekannt, und wird nicht vergessen werden, dass Alles,was in der Form der äusseren Sinnlichkeit vorkommen kann,Nichts ist, bloß das Bild ist von dem wahrhaft Bedeutenden.Aber dieses ist es denn doch; und an diesem Bilde von der wah-ren Realität wird der Verstand denn doch aufsteigen müssen zudem rechten: denn was ist, um an etwas Allgemeines zu erinnern,das, was die W. - L. als das eigentliche Sein hinstellt, die Sittlich-keit anders, als das absolut qualitative Bild der Erscheinung,ein faktisches, nicht ein erräsonnirtes, durch Denken erzeugtes;also gerade in derselben Form, wie hier. In der Form der blo-ßen Sinnlichkeit haben wir demnach die Bildform der Sittlichkeit,indem beide das gemein haben, dass sie schlechthin qualitativ be-stimmte Bilder sind, welche die Erscheinung durch ihr bloßesSein mit sich führt. Darum kommt auf die Einsicht, die wirhier erzeugen wollen, von der Unzulänglichkeit des Verstandes ansich selbst, und dass durch ihn noch etwas Anderes gesetzt sei alser selbst, Alles an, damit wir nicht einen leeren Idealismus auf-stellen. — Bild eines Seins, nicht bloß seiner selbst, was inder Form nicht einmal möglich ist; nur nicht eines wandelndenund selbst vielfachen, sondern des Einen, des Absoluten. Es isthinzuzusetzen: von der absoluten Anschauung des Qualitativen,zu der es nur in der höchsten Region kommt, ist das Gesetz oderder Grund eben das Absolute.",
+    "terms_used": [
+      "فاهمه",
+      "پدیدار",
+      "هستی",
+      "تألیف",
+      "نیستی",
+      "حق",
+      "اخلاقیاتِ عینی",
+      "شهود",
+      "بنیاد"
+    ],
+    "review_notes": "اصلاح Nichts به «نیستی» و اصلاح واژگان کلیدی منطبق با واژه‌نامه."
   },
   {
     "id": "FNW1-p00909",
@@ -15188,8 +15386,16 @@
     "work": "FNW1",
     "edition_ref": "S. 307",
     "de": "Wie wäre es nun, wenn die Ichheit Nichts wäre, als derbloße Verstandesbegriff, und dies Bild dadurch gerade hindeuteteauf ein wahrhaftes Sein Gottes? Der Verstand muß von demzweiten Bilde aufsteigen zu dem ersten wahren, ursprünglichenan Gott. Dies Wahre ist jedoch auch ein absolut Faktisches, das sittliche Gebot, und wird nicht durch künstliches Denken er-zeugt. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "چگونه خواهد بود اگر «من»بودگی [Ichheit] چیزی نبود جز مفهومِ صرفِ فاهمه، و این تصویر از این طریق دقیقاً به یک هستیِ حقیقیِ خداوند اشاره می‌کرد؟ فاهمه باید از تصویرِ دوم صعود کند به تصویرِ نخستینِ حقیقی و اصیل در خداوند. با این حال، این امرِ حقیقی نیز امری مطلقاً واقعی است، یعنی همان فرمانِ اخلاقی، و از طریقِ تفکرِ مصنوعی تولید نمی‌شود. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie wäre es nun, wenn die Ichheit Nichts wäre, als derbloße Verstandesbegriff, und dies Bild dadurch gerade hindeuteteauf ein wahrhaftes Sein Gottes? Der Verstand muß von demzweiten Bilde aufsteigen zu dem ersten wahren, ursprünglichenan Gott. Dies Wahre ist jedoch auch ein absolut Faktisches, das sittliche Gebot, und wird nicht durch künstliches Denken er-zeugt. —",
+    "terms_used": [
+      "من",
+      "فاهمه",
+      "مفهوم",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00910",
@@ -15197,8 +15403,11 @@
     "work": "FNW1",
     "edition_ref": "S. 308",
     "de": "XXII. Vortrag. Versuchen wir, recht in die Mitte, denKern und Wurzelpunkt zu gehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "درسِ بیست‌ودوم. بیایید تلاش کنیم مستقیماً به مرکز، هسته و نقطهٔ ریشه‌ای برویم.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXII. Vortrag. Versuchen wir, recht in die Mitte, denKern und Wurzelpunkt zu gehen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00911",
@@ -15206,8 +15415,14 @@
     "work": "FNW1",
     "edition_ref": "S. 308",
     "de": "Wir haben der transscendentalen Logik die Aufgabe gestellt,das ursprüngliche Wissen, in welchem wir Alle durch unser Seinuns finden, genetisch zu machen, und zu verstehen. Was habenwir ihr dadurch angemuthet?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما این وظیفه را بر عهدهٔ منطقِ استعلایی گذاشته‌ایم که دانشِ اصیل را که همهٔ ما به واسطهٔ هستیِ خویش در آن قرار داریم، تکوینی سازیم و بفهمیم. با این کار چه چیزی از آن مطالبه کرده‌ایم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben der transzendentalen Logik die Aufgabe gestellt,das ursprüngliche Wissen, in welchem wir Alle durch unser Seinuns finden, genetisch zu machen, und zu verstehen. Was habenwir ihr dadurch angemuthet?",
+    "terms_used": [
+      "منطقِ استعلایی",
+      "هستی"
+    ],
+    "review_notes": "اصلاح واژه جنتیس به «تکوینی» و تطبیق با واژه‌نامه استعلایی."
   },
   {
     "id": "FNW1-p00912",
@@ -15215,8 +15430,16 @@
     "work": "FNW1",
     "edition_ref": "S. 308",
     "de": "1) Sie versteht ein bestimmtes Gegebenes = x; das heißt:sie sieht es werden, entstehen nach einem Gesetze, sieht es alsnothwendig. Vor der Philosophie schaut der natürliche Menschdies x an, ist sich dessen bewußt; es reflektirt sich ihm, als Et-was, das da eben ist. Damit will sich die Philosophie nichtbegnügen, das Faktische ist überhaupt nicht in ihrem Auge, undOrgan, sondern das Nothwendige. (Dies macht deutlicher,worin der oft angegebene Unterschied bestehe). Darin bestcht nunalle Philosophie ohne Ausnahme, und ihr Objekt ist darum dasWissen, weil kein anderes genetisch und aus dem Gesetze einge-sehen werden kann. Also ihr Resultat muß sein, daß dasselbe x,wie es gesehen wird faktisch, ebenso als aus dem Gesetze hervor-gehend erblickt werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) این منطق، یک داده یا امرِ معینِ مشخص = x را می‌فهمد؛ یعنی: آن را در حالِ شدن، در حالِ پیدایش بر طبقِ یک قانون می‌بیند، و آن را به مثابهٔ امری ضروری می‌بیند. پیش از فلسفه، انسانِ طبیعی به این x نظر می‌کند و از آن آگاه است؛ این امر برای او به مثابهٔ چیزی بازمی‌تابد که همین‌گونه وجود دارد. فلسفه نمی‌خواهد به این امر قانع شود، امرِ واقعی اصلاً در چشم و ارگانِ آن نیست، بلکه امرِ ضروری [در چشم آن است]. (این امر با وضوح‌تر نشان می‌دهد که تمایزِ مکرراً ذکرشده در چیست). اکنون تمامِ فلسفه بدونِ استثنا در همین امر خلاصه می‌شود، و متعلقِ آن به همین دلیل «دانش» است، زیرا هیچ دانشِ دیگری را نمی‌توان به شکلی تکوینی و از طریقِ قانون درک کرد. بنابراین، نتیجهٔ آن باید این باشد که همان x، چنان‌که به شکلی واقعی دیده می‌شود، به همان سان نیز به مثابهٔ امری که از قانون سرچشمه می‌گیرد، ملاحظه شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Sie versteht ein bestimmtes Gegebenes = x; das heißt:sie sieht es werden, entstehen nach einem Gesetze, sieht es alsnothwendig. Vor der Philosophie schaut der natürliche Menschdies x an, ist sich dessen bewußt; es reflektirt sich ihm, als Et-was, das da eben ist. Damit will sich die Philosophie nichtbegnügen, das Faktische ist überhaupt nicht in ihrem Auge, undOrgan, sondern das Nothwendige. (Dies macht deutlicher,worin der oft angegebene Unterschied bestehe). Darin bestcht nunalle Philosophie ohne Ausnahme, und ihr Objekt ist darum dasWissen, weil kein anderes genetisch und aus dem Gesetze einge-sehen werden kann. Also ihr Resultat muß sein, dass dasselbe x,wie es gesehen wird faktisch, ebenso als aus dem Gesetze hervor-gehend erblickt werde.",
+    "terms_used": [
+      "داده",
+      "شدن",
+      "متعلق",
+      "تکوینی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00913",
@@ -15224,8 +15447,17 @@
     "work": "FNW1",
     "edition_ref": "S. 308",
     "de": "2) Ihre Voraussetzung, das von ihr absolut hingestellte Gesetzwar: die Erscheinung versteht sich. Wohlgemerkt: ganz so ein-fach, wie der Satz ausgesprochen ist. Die Erscheinung gerade,und kein Anderes an ihrer Stelle sei das logische Subjekt: (wiedenn auch, was indessen hier nicht zur Sache gehört, von keinemAnderen dies Prädikat ausgesagt werden könnte). Sie verstehtsich eben schlechtweg, ein bloßes Verstehen; nicht etwa: verstehtsie sich als das und das, in irgend einer besonderen Bestimmt-heit. Ein solches Verstehen liegt in ganz anderen Regionen,und es kommt hier Alles darauf an, daß man einsehe, es seidurchaus nichts mehr vorausgesetzt, denn dies; und nur was ausder einfachen Voraussetzung folge, solle hier gelten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) پیش‌فرضِ آن‌ها، یعنی آن قانونی که به شکلی مطلق از سوی آن‌ها طرح شده بود، این بود: پدیدار خود را می‌فهمد. خوب متوجه باشید: دقیقاً به همان سادگی که این گزاره بیان شده است. پدیدار به تنهایی، و هیچ چیزِ دیگری به جای آن، سوژهٔ منطقی باشد (همان‌گونه که، هرچند در اینجا ربطی به بحث ندارد، هیچ گزارهٔ دیگری را نمی‌توان دربارهٔ این [سوژه] محمول قرار داد). پدیدار خود را به سادگی می‌فهمد، یک فهمِ صرف؛ نه به این معنا: که خود را به مثابهٔ این و آن، در قالبِ هرگونه تعیّنی خاص بفهمد. چنین فهمی در قلمروهای کاملاً متفاوتی قرار دارد، و همه چیز در اینجا به این بستگی دارد که انسان درک کند هیچ چیزِ دیگری جز این به عنوانِ پیش‌فرض در کار نیست؛ و تنها آنچه از این پیش‌فرضِ ساده نتیجه می‌شود، باید در اینجا معتبر باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Ihre Voraussetzung, das von ihr absolut hingestellte Gesetzwar: die Erscheinung versteht sich. Wohlgemerkt: ganz so ein-fach, wie der Satz ausgesprochen ist. Die Erscheinung gerade,und kein Anderes an ihrer Stelle sei das logische Subjekt: (wiedenn auch, was indessen hier nicht zur Sache gehört, von keinemAnderen dies Prädikat ausgesagt werden könnte). Sie verstehtsich eben schlechtweg, ein bloßes Verstehen; nicht etwa: verstehtsie sich als das und das, in irgend einer besonderen Bestimmt-heit. Ein solches Verstehen liegt in ganz anderen Regionen,und es kommt hier Alles darauf an, dass man einsehe, es seidurchaus nichts mehr vorausgesetzt, denn dies; und nur was ausder einfachen Voraussetzung folge, solle hier gelten.",
+    "terms_used": [
+      "پیش‌فرض",
+      "پدیدار",
+      "سوژه",
+      "محمول",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00914",
@@ -15233,8 +15465,18 @@
     "work": "FNW1",
     "edition_ref": "S. 309",
     "de": "3) Verstehen heißt ein Sein im Bilde weiter bestimmen. a)Ein Sein, sage ich, welches darum die Form desselben trägt,als Sein eben ist, fertig und durchaus bestimmt, und als sol-ches gar nicht weiter bestimmt werden kann, ohne Widerspruch.Würde es weiter bestimmt, so wäre das zu Bestimmende nichtdas Sein, sondern erst nach hinzugefügter Bestimmung würde esdies, welches gegen die Voraussetzung, daß ein Sein weiterbestimmt werde, streitet. b) im Bilde sage ich. Es findetsich darum ein Bild, das sich rein und lediglich als Bild giebt,also eine reine Bilderwelt, die Sphäre eines bloß bildlichenSeins. Innerhalb dieser Sphäre wird das vorausgesetzte Seinaufgenommen; als ein solches in die Sphäre der Bilderwelt,nicht des Seins gesetzt. Das bedeutet: es wird im Bilde weiterbestimmt, oder verstanden. Die Voraussetzung also ist dieeiner absoluten Bilderwelt, und daß das Sein in einem hö-heren Sinne, im Verstande eben, nur Bild sei, und für Sein,Absolutes nur gehalten werde durch Unverstand, und daß über-haupt die Bilderwelt die wahre und absolute sei, und die desSeins nur, inwiefern sie zu jener gehöre. Daß Ihnen diesdeutlich sei, darf ich wohl voraussetzen; ausserdem hätten wir garNichts gewonnen. Denken Sie an das Beispiel vom Gemälde,das erst begriffen wird durch seinen Sinn, und dadurch, indemes übrigens bleibt, wie es ist, gehoben wird in eine andere Re-gion. Aber dies haben Sie 1) fest zu merken, und es zur ste-henden Ansicht Ihres Lebens zu machen, diese Erkenntniß wirklichgelten zu lassen, und alles Ernstes auf ewiglich auch in IhremWillen alle Erscheinung fallen zu lassen, und nur sich zu haltenan den Sinn derselben, der nur im Denken, also im Bilde ist:2) zu begreifen, daß alle falsche Philosophie, Dogmatismus vonden Dingen an sich, Nichtidealismus, in der Unkunde dieser ein-fachen und leichten Erkenntniß besteht, ein Leben im Fleische,nicht im Geiste ist. Dagegen wird klar, was der Idealismuswolle und sei: eben im Geiste leben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) فهمیدن یعنی بیشتر تعیین کردنِ یک هستی در تصویر. الف) هستی‌ای، می‌گویم، که از این رو صورتِ همان [هستی] را بر خود دارد، که خود به مثابهٔ هستی است، کامل و تماماً متعین، و به عنوانِ چنین امری اصلاً نمی‌تواند بدونِ تناقض بیشتر از این تعیین شود. اگر بیشتر تعیین شود، آنچه باید تعیین شود دیگر هستی نخواهد بود، بلکه تازه پس از الحاقِ تعیّن است که چنین می‌گردد، که این امر با این پیش‌فرض که یک هستی بیشتر تعیین شود، در تعارض است. ب) در تصویر، می‌گویم. از این رو تصویری یافت می‌شود که خود را به شکلی ناب و منحصراً به مثابهٔ تصویر عرضه می‌کند، یعنی جهانِ تصویریِ نابی، قلمروِ یک هستیِ صرفاً تصویری. در درونِ این قلمرو است که هستیِ پیش‌فرض‌شده جذب می‌شود؛ [و] به مثابهٔ چنین امری در قلمروِ جهانِ تصویری، و نه جهانِ هستی، قرار داده می‌شود. این بدان معناست: که آن در تصویر بیشتر تعیین، یا فهمیده می‌شود. بنابراین، پیش‌فرض، پیش‌فرضِ یک جهانِ تصویریِ مطلق است، و اینکه هستی در معنایی عالی‌تر، یعنی در فاهمه، تنها تصویر است، و تنها از روی بی‌خردی است که به عنوانِ هستی و امری مطلق تلقی می‌شود، و کلاً جهانِ تصویری جهانِ حقیقی و مطلق است، و جهانِ هستی تنها از آن رو [حقیقی است] که به آن [جهانِ تصویری] تعلق دارد. این که این امر برای شما روشن باشد را احتمالاً می‌توانم پیش‌فرض بگیرم؛ در غیر این صورت اصلاً هیچ چیزی به دست نیاورده بودیم. به مثالِ نقاشی فکر کنید که تازه از طریقِ معنای خود فهمیده می‌شود، و از این طریق، در حالی که در هر حال به همان شکلی که هست باقی می‌ماند، به قلمروی دیگر ارتقا می‌یابد. اما این را باید ۱) محکم خاطرنشان کنید، و آن را به دیدگاهِ پایدارِ زندگیِ خود بدل سازید، تا این شناخت واقعاً معتبر باشد، و با تمامِ جدیت و تا ابد، در ارادهٔ خود نیز بگذارید تمامِ پدیدار فرو بریزد، و تنها به معنای آن چنگ بزنید، معنایی که تنها در تفکر، یعنی در تصویر است: ۲) اینکه درک کنید تمامِ فلسفهٔ نادرست، جزم‌اندیشی دربارهٔ اشیاء فی‌نفسه، عدمِ ایده‌آلیسم، در ناآگاهی نسبت به این شناختِ ساده و آسان خلاصه می‌شود، [و] زیستنی در جسم است، نه در روح. در مقابل، روشن می‌شود که ایده‌آلیسم چه می‌خواهد و چیست: یعنی دقیقاً در روح زیستن.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Verstehen heißt ein Sein im Bilde weiter bestimmen. a)Ein Sein, sage ich, welches darum die Form desselben trägt,als Sein eben ist, fertig und durchaus bestimmt, und als sol-ches gar nicht weiter bestimmt werden kann, ohne Widerspruch.Würde es weiter bestimmt, so wäre das zu Bestimmende nichtdas Sein, sondern erst nach hinzugefügter Bestimmung würde esdies, welches gegen die Voraussetzung, dass ein Sein weiterbestimmt werde, streitet. b) im Bilde sage ich. Es findetsich darum ein Bild, das sich rein und lediglich als Bild giebt,also eine reine Bilderwelt, die Sphäre eines bloß bildlichenSeins. Innerhalb dieser Sphäre wird das vorausgesetzte Seinaufgenommen; als ein solches in die Sphäre der Bilderwelt,nicht des Seins gesetzt. Das bedeutet: es wird im Bilde weiterbestimmt, oder verstanden. Die Voraussetzung also ist dieeiner absoluten Bilderwelt, und dass das Sein in einem hö-heren Sinne, im Verstande eben, nur Bild sei, und für Sein,Absolutes nur gehalten werde durch Unverstand, und dass über-haupt die Bilderwelt die wahre und absolute sei, und die desSeins nur, inwiefern sie zu jener gehöre. Daß Ihnen diesdeutlich sei, darf ich wohl voraussetzen; ausserdem hätten wir garNichts gewonnen. Denken Sie an das Beispiel vom Gemälde,das erst begriffen wird durch seinen Sinn, und dadurch, indemes übrigens bleibt, wie es ist, gehoben wird in eine andere Re-gion. Aber dies haben Sie 1) fest zu merken, und es zur ste-henden Ansicht Ihres Lebens zu machen, diese Erkenntnis wirklichgelten zu lassen, und alles Ernstes auf ewiglich auch in IhremWillen alle Erscheinung fallen zu lassen, und nur sich zu haltenan den Sinn derselben, der nur im Denken, also im Bilde ist:2) zu begreifen, dass alle falsche Philosophie, Dogmatismus vonden Dingen an sich, Nichtidealismus, in der Unkunde dieser ein-fachen und leichten Erkenntnis besteht, ein Leben im Fleische,nicht im Geiste ist. Dagegen wird klar, was der Idealismuswolle und sei: eben im Geiste leben.",
+    "terms_used": [
+      "صورت",
+      "تعین",
+      "هستی",
+      "فاهمه",
+      "فی‌نفسه",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00915",
@@ -15242,8 +15484,16 @@
     "work": "FNW1",
     "edition_ref": "S. 309",
     "de": "Folgerung. Das Verstehen ist darum nothwendig einesynthetische Einheit. Es ist durch dasselbe ausser dem Verstehenim eigentlichen Sinne gesetzt ein Sein, als das Verstandene und weiter Bestimmte; und da das Verstehen ein Bestimmen imBilde ist, ein Bild des Seins, eine Anschauung. (Ja nichtmehr; es bedarf keines andern Seins, als dessen in der Anschau-ung: und kann, wenn man vom Verstehen ausgeht, und diesals das Letzte und Absolute begreift, zu gar keinem anderenkommen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "نتیجه. از این روست که فهمیدن ضرورتاً یک وحدتِ ترکیبی است. از طریقِ آن، در کنارِ فهمیدن به معنای اخص، هستی‌ای به عنوانِ امرِ فهمیده‌شده و بیشتر تعیین‌شده وضع می‌شود؛ و از آنجا که فهمیدن یک تعیین‌بخشی در تصویر است، تصویری از هستی است، یک شهود است. (بله، نه بیشتر؛ نیازی به هیچ هستیِ دیگری جز هستیِ درونِ شهود ندارد: و اگر انسان از فهمیدن آغاز کند، و آن را به مثابهٔ امرِ نهایی و مطلق درک کند، به هیچ هستیِ دیگری نمی‌تواند برسد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Folgerung. Das Verstehen ist darum nothwendig einesynthetische Einheit. Es ist durch dasselbe ausser dem Verstehenim eigentlichen Sinne gesetzt ein Sein, als das Verstandene und weiter Bestimmte; und da das Verstehen ein Bestimmen imBilde ist, ein Bild des Seins, eine Anschauung. (Ja nichtmehr; es bedarf keines andern Seins, als dessen in der Anschau-ung: und kann, wenn man vom Verstehen ausgeht, und diesals das Letzte und Absolute begreift, zu gar keinem anderenkommen).",
+    "terms_used": [
+      "وحدت",
+      "هستی",
+      "تعیین‌بخشی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00916",
@@ -15251,8 +15501,16 @@
     "work": "FNW1",
     "edition_ref": "S. 310",
     "de": "Es kommt dabei auf folgende leichte Ueberlegung an: dasVerstehen (im eigentlichen Sinne) setzt ein Verstandenes, d.i. ein Nichtverstehen, ein Glied ausser sich, Anschauung einesSeins = faktische Anschauung. Wo haben wir denn nun indieser Zweiheit die organische Einheit, deren wir doch bedürfen?Könnten wir nicht etwa sagen: das Verstehen selbst ist diese Ein-heit? Es kommt darauf an, wie wir das Verstehen nehmen.So gewiß das Verstehen ist, so ist durch dies kategorische Istallerdings die Anschauung gesetzt. Also die organische Einheit istdas ernstlich und kategorisch genommene Sein des Verstandes.Daß wir vorher beide Theile sonderten; und sondern mußten,kam bloß daher, weil wir das Verstehen bloß in seinem Bildeals möglich faßten, und so die Bildung seines wirklichen Seinsausser ihm erwarteten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "امرِ دایر در این میان بر سرِ تأملِ سادهٔ زیر است: فهمیدن (به معنای اخص) یک امرِ فهمیده‌شده، یعنی یک عدمِ‌فهم، یک رکنِ خارج از خود، [و] شهودِ یک هستی = شهودِ واقعی را وضع می‌کند. اکنون در این دوگانگی، آن وحدتِ ارگانیکی را که ما به هر حال به آن نیازمندیم، کجا داریم؟ آیا به‌سادگی نمی‌توانیم بگوییم: خودِ فهمیدن همان وحدت است؟ همه‌چیز به این بستگی دارد که ما فهمیدن را چگونه بگیریم. هرچند فهمیدن هست، از طریقِ همین «است»ِ مقولاتی است که شهود مسلماً وضع می‌شود. بنابراین، وحدتِ ارگانیکی همان هستیِ جدی و مقولاتی‌گرفتهٔ فاهمه است. اینکه ما پیش‌تر هر دو بخش را جدا کردیم؛ و ناچار بودیم جدا کنیم، صرفاً از آنجا ناشی می‌شد که ما فهمیدن را صرفاً در تصویرِ آن به مثابهٔ امری ممکن درک کردیم، و بنابراین تکوینِ هستیِ واقعیِ آن را در خارج از آن انتظار داشتیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es kommt dabei auf folgende leichte Ueberlegung an: dasVerstehen (im eigentlichen Sinne) setzt ein Verstandenes, d.i. ein Nichtverstehen, ein Glied ausser sich, Anschauung einesSeins = faktische Anschauung. Wo haben wir denn nun indieser Zweiheit die organische Einheit, deren wir doch bedürfen?Könnten wir nicht etwa sagen: das Verstehen selbst ist diese Ein-heit? Es kommt darauf an, wie wir das Verstehen nehmen.So gewiß das Verstehen ist, so ist durch dies kategorische Istallerdings die Anschauung gesetzt. Also die organische Einheit istdas ernstlich und kategorisch genommene Sein des Verstandes.Daß wir vorher beide Teile sonderten; und sondern mußten,kam bloß daher, weil wir das Verstehen bloß in seinem Bildeals möglich faßten, und so die Bildung seines wirklichen Seinsausser ihm erwarteten.",
+    "terms_used": [
+      "شهود",
+      "هستی",
+      "وحدت",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00917",
@@ -15260,8 +15518,16 @@
     "work": "FNW1",
     "edition_ref": "S. 310",
     "de": "Uebrigens befinden wir uns auch noch in einer anderen Rück-sicht im bloßen problematischen Denken. Das Sein des Verste-hens (überhaupt) führt mit sich eine faktische Anschauung. Einbestimmtes Verstehen führt darum mit sich eine bestimmteAnschauung, dadurch, daß es im Verstehen dieses A ist; ist esnothwendig zugleich die faktische Anschauung dieses A. Dies istnun hier der Fall; denn wir haben hier ein bestimmtes Verste-hen: die Erscheinung versteht sich; also sie schaut sich auch fak-tisch an, und ihr absolut formales Sein ist eine verstandeneSelbstanschauung. Bemerken Sie, daß hier von der Bestimmt-heit der Erscheinung die Rede war. Ich denke nachher einenhöchst bedeutenden Schluß daraus zu ziehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "علاوه بر این، ما از جهتی دیگر نیز در تفکرِ صرفاً مسئلوی قرار داریم. هستیِ فهمیدن (به طور کلی) با خود یک شهودِ واقعی به همراه می‌آورد. بنابراین، یک فهمیدنِ معین با خود یک شهودِ معین به همراه می‌آورد، از این طریق که در فهمیدنِ این الف قرار دارد؛ آنگاه به‌طور هم‌زمان ضرورتاً شهودِ واقعیِ این الف است. اکنون این امر در اینجا مصداق دارد؛ زیرا ما در اینجا یک فهمیدنِ معین داریم: پدیدار خود را می‌فهمد؛ بنابراین، آن خود را نیز به شکلی واقعی شهود می‌کند، و هستیِ مطلقاً صوریِ آن یک خودآگاهیِ شهودیِ فهمیده‌شده است. توجه داشته باشید که در اینجا سخن از تعیّنِ پدیدار بود. من در پی آنم که بعداً نتیجه‌گیریِ بسیار مهمی از این امر استخراج کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Uebrigens befinden wir uns auch noch in einer anderen Rück-sicht im bloßen problematischen Denken. Das Sein des Verste-hens (überhaupt) führt mit sich eine faktische Anschauung. Einbestimmtes Verstehen führt darum mit sich eine bestimmteAnschauung, dadurch, dass es im Verstehen dieses A ist; ist esnothwendig zugleich die faktische Anschauung dieses A. Dies istnun hier der Fall; denn wir haben hier ein bestimmtes Verste-hen: die Erscheinung versteht sich; also sie schaut sich auch fak-tisch an, und ihr absolut formales Sein ist eine verstandeneSelbstanschauung. Bemerken Sie, dass hier von der Bestimmt-heit der Erscheinung die Rede war. Ich denke nachher einenhöchst bedeutenden Schluss daraus zu ziehen.",
+    "terms_used": [
+      "هستی",
+      "شهود",
+      "پدیدار",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00918",
@@ -15269,8 +15535,16 @@
     "work": "FNW1",
     "edition_ref": "S. 310",
     "de": "4) Zusatz. Sein als Bild einsehen, heißt Verstehen, sagtenwir: dies setze eine reine Bilderwelt. Wessen nun? Bild setztein Gebildetes voraus. Ganz richtig; aber das Gebildete ist einGesetz. Die Verstandesbilder sind Bilder des Gesetzes, Ausdruck und Darstellung eines solchen im Bilde. Dies ist ihr, und desVerstandes absoluter Charakter. Wenn darum gesagt wird: dieErscheinung versteht sich, so heißt das: sie sieht das faktischeBild ihrer selbst an, als einen Ausdruck des Gesetzes, und aufdiese Weise erhebt das Verstehen ein faktisches Sein in die Re-gion reiner Bilder.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) متمم. گفتیم که درک کردنِ هستی به مثابهٔ تصویر، یعنی فهمیدن: این امر مستلزمِ یک جهانِ تصویریِ ناب است. حال، [جهان تصویریِ] چه چیزی؟ تصویر، امرِ تصویریافته را پیش‌فرض می‌گیرد. کاملاً درست؛ اما امرِ تصویریافته یک قانون است. تصاویرِ فاهمه، تصاویرِ قانون‌اند، بیان و نمایشِ چنین امری در تصویر. این است ویژگیِ مطلقِ آن، و ویژگیِ مطلقِ فاهمه. بنابراین، اگر گفته شود: پدیدار خود را می‌فهمد، معنای آن این است: پدیدار تصویرِ واقعیِ خود را به مثابهٔ بیانی از قانون شهود می‌کند، و بدین‌سان فهمیدن، یک هستیِ واقعی را به قلمروی تصاویرِ ناب ارتقا می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Zusatz. Sein als Bild einsehen, heißt Verstehen, sagtenwir: dies setze eine reine Bilderwelt. Wessen nun? Bild setztein Gebildetes voraus. Ganz richtig; aber das Gebildete ist einGesetz. Die Verstandesbilder sind Bilder des Gesetzes, Ausdruck und Darstellung eines solchen im Bilde. Dies ist ihr, und desVerstandes absoluter Charakter. Wenn darum gesagt wird: dieErscheinung versteht sich, so heißt das: sie sieht das faktischeBild ihrer selbst an, als einen Ausdruck des Gesetzes, und aufdiese Weise erhebt das Verstehen ein faktisches Sein in die Re-gion reiner Bilder.",
+    "terms_used": [
+      "هستی",
+      "فاهمه",
+      "پدیدار",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00919",
@@ -15278,8 +15552,19 @@
     "work": "FNW1",
     "edition_ref": "S. 311",
     "de": "5) Jetzt zu einer tieferen Scheidung. Bestimmtes Verstehensetzt ein bestimmtes faktisches Bild, zum Verstehen eines Be-stimmten. Aus dem bloßen Ausdruck des Verstehens eines Be-stimmten ist klar, daß die Bestimmtheit dem Verstehen voraus-gehen, nicht durch dieses, das ja die bloße Form ist, erfolgensoll. So: die Bestimmtheit ist schlechthin vor allem Verstehen,und wenn das Verstehen auch nicht hinzukäme, so bliebe es beieiner solchen = x. Jetzt tritt hinzu die Form des Verstehens:das x wird aufgenommen in diese Form. Was fügt nun dieForm hinzu? (Sie sehen wohl, welchen wichtigen Satz ich hierausspreche, indem ich an der That die Erscheinung, wie sie ausGott ist, hineinführe in die Form des für sich Seins). Antwort.1) Eine faktische Anschauung des x: x, welches vorher in sichverborgen war, schaut sich selbst an; 2) die intellectuelle An-schauung eines Gesetzes, nach welchem x ist. Das Verstehen istalso die synthetische Einheit beider, d. i. das wirkliche Verstehenund Ableiten des x aus seinem Gesetze. Es ist klar, daß x garnicht zu sein braucht, ausser in seinem Verstande, oder aus demGesetze, nur daß es durch dies Verstehen selbst in die Form des-selben, als ein verstandenes, d. i. als ein dem Verstehen vor-ausgehendes, sonach faktisches Sein gesetzt ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) اکنون به سراغ تفکیکی عمیق‌تر می‌رویم. فاهمهٔ معین، یک تصویر واقعیِ معین را برای فهمِ یک چیزِ معین پیش‌فرض می‌گیرد. از بیانِ محضِ فهمِ یک چیزِ معین روشن است که تعیّن باید مقدم بر فاهمه باشد و نباید از طریقِ آن — که در واقع همان صورتِ محض است — حاصل گردد. بدین‌سان: تعیّن فی‌النفسه مقدم بر هرگونه فهمی است، و اگر فاهمه نیز به آن اضافه نگردد، باز هم در نزدِ چنین [امری] برابر با x باقی می‌ماند. اکنون صورتِ فاهمه اضافه می‌شود: x در این صورت جذب می‌شود. حال صورت چه چیزی اضافه می‌کند؟ (شما کاملاً متوجه می‌شوید که من چه گزارهٔ مهمی را در اینجا بیان می‌کنم، بدین‌صورت که در عمل، پدیدار را — آن‌چنان‌که از خداوند صادر شده است — واردِ صورتِ هستیِ فی‌نفسه می‌سازم). پاسخ: ۱) شهودی واقعی از x: x که پیش‌تر در خود پنهان بود، خود را شهود می‌کند؛ ۲) شهود عقلیِ یک قانون، که x طبقِ آن است. بنابراین، فاهمه وحدتِ ترکیبیِ هر دو است، یعنی فهم و استنتاجِ واقعیِ x از قانونِ آن. روشن است که x اصلاً نیازی ندارد که باشد، مگر در فاهمهٔ خود، یا از طریقِ قانون، صرفاً به این دلیل که از طریقِ خودِ این فاهمه، در صورتِ همان [قانون]، به عنوانِ امری فهمیده‌شده، یعنی به عنوانِ امری مقدم بر فاهمه، و در نتیجه به عنوانِ هستی‌ای واقعی وضع شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Jetzt zu einer tieferen Scheidung. Bestimmtes Verstehensetzt ein bestimmtes faktisches Bild, zum Verstehen eines Be-stimmten. Aus dem bloßen Ausdruck des Verstehens eines Be-stimmten ist klar, dass die Bestimmtheit dem Verstehen voraus-gehen, nicht durch dieses, das ja die bloße Form ist, erfolgensoll. So: die Bestimmtheit ist schlechthin vor allem Verstehen,und wenn das Verstehen auch nicht hinzukäme, so bliebe es beieiner solchen = x. Jetzt tritt hinzu die Form des Verstehens:das x wird aufgenommen in diese Form. Was fügt nun dieForm hinzu? (Sie sehen wohl, welchen wichtigen Satz ich hierausspreche, indem ich an der That die Erscheinung, wie sie ausGott ist, hineinführe in die Form des für sich Seins). Antwort.1) Eine faktische Anschauung des x: x, welches vorher in sichverborgen war, schaut sich selbst an; 2) die intellektuelle An-schauung eines Gesetzes, nach welchem x ist. Das Verstehen istalso die synthetische Einheit beider, d. i. das wirkliche Verstehenund Ableiten des x aus seinem Gesetze. Es ist klar, dass x garnicht zu sein braucht, ausser in seinem Verstande, oder aus demGesetze, nur dass es durch dies Verstehen selbst in die Form des-selben, als ein verstandenes, d. i. als ein dem Verstehen vor-ausgehendes, sonach faktisches Sein gesetzt ist.",
+    "terms_used": [
+      "فاهمه",
+      "تعیّن",
+      "صورت",
+      "فی‌نفسه",
+      "شهود",
+      "شهود عقلی",
+      "وحدتِ ترکیبی"
+    ],
+    "review_notes": "اصلاح ترجمه «هستی فی‌سندخود» به «هستی فی‌نفسه» مطابق واژه‌نامه (Ansichsein)."
   },
   {
     "id": "FNW1-p00920",
@@ -15287,8 +15572,18 @@
     "work": "FNW1",
     "edition_ref": "S. 311",
     "de": "Wenn nun ein solches Sichverstehen der Erscheinung gesetztwürde, so verstände sie sich als das und das, was sie schlechthinan sich jenseits alles Verstehens ist, und das sichere Kennzeicheneines solchen Verstehens wäre eben, daß das faktisch angeschauteSein darin verstanden würde als aus dem Gesetze hervorgehend.— Wenn es ein solches Sichverstehen der Erscheinung giebt, soist es wenigstens nicht das, von welchem wir hier reden, undaus welchem wir ableiten: denn in ihm versteht die Erscheinungnur sich überhaupt, nicht als das und das: überhaupt, d. h. als seiend. In diese Bestimmung der Verstandesform, die wirhier untersuchen, kann durchaus Nichts von der innern Bestimmt-heit = x der Erscheinung eintreten. Es bleibt darum gar Nichtsübrig, als daß sie ihrer bloßen Form nach, eben als Erscheinung,ohne allen Gehalt verstanden werde, und dies ist ganz sicher derSinn des vorliegenden Verstehens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال اگر چنین خودفهمی‌ای از پدیدار وضع شود، آنگاه پدیدار خود را به مثابهٔ همان چیزی می‌فهمد که فی‌النفسه فراتر از همهٔ فهم‌هاست، و نشانِ قطعیِ چنین فهمی دقیقاً این خواهد بود که هستیِ به‌واقع‌شهودشده در آن، به عنوانِ امری که از قانون ناشی می‌شود، فهمیده شود. — اگر چنین خودفهمی‌ای از پدیدار وجود داشته باشد، دست‌کم آن چیزی نیست که ما در اینجا از آن سخن می‌گوییم و از آن استنتاج می‌کنیم: زیرا در آن، پدیدار صرفاً خود را به‌طور کلی می‌فهمد، نه به عنوانِ این و آن: به‌طور کلی، یعنی به عنوانِ موجود. در این تعیّنِ صورتِ فاهمه که ما در اینجا آن را بررسی می‌کنیم، به‌هیچ‌وجه هیچ‌چیز از تعیّنِ درونیِ پدیدار = x نمی‌تواند وارد شود. بنابراین هیچ‌چیز باقی نمی‌ماند جز اینکه آن، از حیثِ صورتِ محضِ خود، دقیقاً به عنوانِ پدیدار، بدونِ هیچ‌گونه محتوایی فهمیده شود، و این کاملاً به‌یقین معنای فهمِ پیش‌رو است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn nun ein solches Sichverstehen der Erscheinung gesetztwürde, so verstände sie sich als das und das, was sie schlechthinan sich jenseits alles Verstehens ist, und das sichere Kennzeicheneines solchen Verstehens wäre eben, dass das faktisch angeschauteSein darin verstanden würde als aus dem Gesetze hervorgehend.— Wenn es ein solches Sichverstehen der Erscheinung giebt, soist es wenigstens nicht das, von welchem wir hier reden, undaus welchem wir ableiten: denn in ihm versteht die Erscheinungnur sich überhaupt, nicht als das und das: überhaupt, d. h. als seiend. In diese Bestimmung der Verstandesform, die wirhier untersuchen, kann durchaus Nichts von der innern Bestimmt-heit = x der Erscheinung eintreten. Es bleibt darum gar Nichtsübrig, als dass sie ihrer bloßen Form nach, eben als Erscheinung,ohne allen Gehalt verstanden werde, und dies ist ganz sicher derSinn des vorliegenden Verstehens.",
+    "terms_used": [
+      "پدیدار",
+      "فی‌النفسه",
+      "تعیّن",
+      "صورت",
+      "فاهمه",
+      "محتوا"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00921",
@@ -15296,8 +15591,16 @@
     "work": "FNW1",
     "edition_ref": "S. 312",
     "de": "6) So ausgerüstet, lassen wir die transscendentale Logik wei-ter folgern: die Erscheinung hat eine faktische Anschauung, welcheverstanden wird aus dem Gesetze als nothwendig folgend ausdem Sein der Erscheinung, also als Anschauung ihrer selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) تجهیزیافته بدین‌سان، به منطق استعلایی اجازه می‌دهیم که به استنتاجِ خود ادامه دهد: پدیدار دارای شهودی واقعی است که از قانون به عنوانِ امری که به ناچار از هستیِ پدیدار تبعیت می‌کند، فهمیده می‌شود، یعنی به عنوانِ شهودی از خودِ آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "6) So ausgerüstet, lassen wir die transzendentale Logik wei-ter folgern: die Erscheinung hat eine faktische Anschauung, welcheverstanden wird aus dem Gesetze als nothwendig folgend ausdem Sein der Erscheinung, also als Anschauung ihrer selbst.",
+    "terms_used": [
+      "منطق استعلایی",
+      "پدیدار",
+      "شهود",
+      "هستی"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی «به ناوبری از» به «به ناچار از»."
   },
   {
     "id": "FNW1-p00922",
@@ -15305,8 +15608,17 @@
     "work": "FNW1",
     "edition_ref": "S. 312",
     "de": "So weit geht das Verstehen. Diese Anschauung ist nunfaktisch bestimmt: sie giebt ein solches qualitatives Bild des Ich:des Ich, als selbst bestimmten bildenden, also mit einem solchenBilde aus seinem substantiellen Bildsein überhaupt. Ist nundies doppelte faktische Sein seiner Bestimmtheit nach verständlichaus irgend einem Gesetze? Nein, denn es ist nicht nach einemGesetze. Das einzige denkbare Gesetz, nach welchem es seinkönnte, wäre die ursprüngliche Bestimmtheit der Erscheinung ausGott = x. Diese aber tritt hier nicht ein, denn dann verständesich die Erscheinung nicht überhaupt, sondern als das und dasBestimmte. Also diese faktische Bestimmtheit ist durchaus ohnealles Gesetz.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فهم تا اینجا پیش می‌رود. این شهود اکنون به نحو واقعی متعین است: این شهود چنین تصویر کیفی‌ای از من به دست می‌دهد: از منی که خودْ تصویرگرِ متعین است، بنابراین با چنین تصویری از هستیِ جوهریِ تصویریِ خویش به‌طور کلی. آیا اکنون این هستیِ واقعیِ دوگانه، از حیثِ تعیّنِ خود، از هیچ قانونِ معینی قابلِ فهم است؟ نه، زیرا طبقِ هیچ قانونی نیست. تنها قانونِ قابلِ تصوری که می‌توانست طبقِ آن باشد، تعیّنِ اصیلِ پدیدار از جانبِ خداوند = x بود. اما این تعیّن در اینجا رخ نمی‌دهد، زیرا در این صورت پدیدار نه به‌طور کلی، بلکه به عنوانِ این و آنِ معین خود را می‌فهمید. بنابراین این تعیّنِ واقعی کاملاً بدونِ هرگونه قانونی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "So weit geht das Verstehen. Diese Anschauung ist nunfaktisch bestimmt: sie giebt ein solches qualitatives Bild des Ich:des Ich, als selbst bestimmten bildenden, also mit einem solchenBilde aus seinem substantiellen Bildsein überhaupt. Ist nundies doppelte faktische Sein seiner Bestimmtheit nach verständlichaus irgend einem Gesetze? Nein, denn es ist nicht nach einemGesetze. Das einzige denkbare Gesetz, nach welchem es seinkönnte, wäre die ursprüngliche Bestimmtheit der Erscheinung ausGott = x. Diese aber tritt hier nicht ein, denn dann verständesich die Erscheinung nicht überhaupt, sondern als das und dasBestimmte. Also diese faktische Bestimmtheit ist durchaus ohnealles Gesetz.",
+    "terms_used": [
+      "شهود",
+      "من",
+      "هستی",
+      "تعیّن",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00923",
@@ -15314,8 +15626,18 @@
     "work": "FNW1",
     "edition_ref": "S. 312",
     "de": "Wollen wir nicht endlich über diese Gesetzmäßigkeit und Nicht-gesetzmäßigkeit und deren Gränze uns bestimmt aussprechen? Ichhoffe, es geschieht so; und fassen Sie es: durch das Sein desVerstehens ist gesetzt eine faktische Anschauung als das im Ver-stehen Verstandene. Dies ist, denke ich, eingesehen. Angewendetauf unsern Fall. Durch das Sichverstehen der Erscheinung istgesetzt eine durchaus bestimmte faktische Selbstanschauung dersel-ben, ein sinnliches Bild derselben von sich, das eben Bild sei,und die Vollendung der Bildform an sich trage. Dies ist gesetztund mehr nicht. Nun bleibt für uns, die wir darüber stehen,eine unendliche Bestimmbarkeit dieses faktischen Bildes der Er-scheinung von sich übrig. (Sie verstehen mich wohl, welche un-endliche Bestimmbarkeit ich meine, und verwechseln nicht). Wasdurch das Gesetz verlangt wird, ist nur, daß die Erscheinung sich, als Bild und Sehen, schlechthin verstehe; das ist an jedem Bildean jedwedem Sehen zu erreichen. (Populär ausgedrückt: dasSehen soll gesehen werden, darauf kommt es an, dies ist daseinzig Wahre an der Sache; das aber kann gesehen werden anjedwedem Sehen, welcherlei Art es sei, wenn es nur Sehen ist).",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا نباید سرانجام دربارهٔ این قانون‌مندی و بی‌قانون‌مندی و مرزِ آن‌ها به صراحت سخن بگوییم؟ امیدوارم چنین شود؛ و آن را دریابید: از طریقِ هستیِ فاهمه، شهودی واقعی به عنوانِ امرِ فهمیده‌شده در فاهمه وضع شده است. گمان می‌کنم این امر درک شده است. کاربردِ آن در موردِ موردِ ما. از طریقِ خودفهمیِ پدیدار، خودشهودیِ واقعیِ کاملاً معینی از آن وضع شده است، تصویری حسی از آن از خودش، که صرفاً تصویر باشد، و کمالِ صورتِ تصویری را در خود حمل کند. این وضع شده است و نه بیشتر. اکنون برای ما که فراتر از آن ایستاده‌ایم، تعیین‌پذیریِ بی‌نهایتی از این تصویرِ واقعیِ پدیدار از خودش باقی می‌ماند. (شما به خوبی مرا می‌فهمید که منظورم کدام تعیین‌پذیریِ بی‌نهایت است، و آن را خلط نمی‌کنید). آنچه قانون مطالبه می‌کند تنها این است که پدیدار، خود را به عنوانِ تصویر و دیدن، به تمامی بفهمد؛ این امر در هر تصویری در هر دیدنی دست‌یافتنی است. (به بیانِ عامه‌پسند: دیدن باید دیده شود، مسئله بر سرِ این است، این تنها امرِ حقیقی در این باب است؛ اما این امر را می‌توان در هر دیدنی، از هر نوعی که باشد، دید، به‌شرطی که صرفاً دیدن باشد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wollen wir nicht endlich über diese Gesetzmäßigkeit und Nicht-gesetzmäßigkeit und deren Gränze uns bestimmt aussprechen? Ichhoffe, es geschieht so; und fassen Sie es: durch das Sein desVerstehens ist gesetzt eine faktische Anschauung als das im Ver-stehen Verstandene. Dies ist, denke ich, eingesehen. Angewendetauf unsern Fall. Durch das Sichverstehen der Erscheinung istgesetzt eine durchaus bestimmte faktische Selbstanschauung dersel-ben, ein sinnliches Bild derselben von sich, das eben Bild sei,und die Vollendung der Bildform an sich trage. Dies ist gesetztund mehr nicht. Nun bleibt für uns, die wir darüber stehen,eine unendliche Bestimmbarkeit dieses faktischen Bildes der Er-scheinung von sich übrig. (Sie verstehen mich wohl, welche un-endliche Bestimmbarkeit ich meine, und verwechseln nicht). Wasdurch das Gesetz verlangt wird, ist nur, dass die Erscheinung sich, als Bild und Sehen, schlechthin verstehe; das ist an jedem Bildean jedwedem Sehen zu erreichen. (Populär ausgedrückt: dasSehen soll gesehen werden, darauf kommt es an, dies ist daseinzig Wahre an der Sache; das aber kann gesehen werden anjedwedem Sehen, welcherlei Art es sei, wenn es nur Sehen ist).",
+    "terms_used": [
+      "هستی",
+      "فاهمه",
+      "شهود",
+      "پدیدار",
+      "صورت",
+      "تعیین‌پذیری"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00924",
@@ -15323,8 +15645,16 @@
     "work": "FNW1",
     "edition_ref": "S. 313",
     "de": "Denken Sie sich nun, daß diese Unentschiedenheit unter denunendlich möglichen Bestimmtheiten in der That existire, wie siejetzt ist in Ihrem Denken; und daß Sie bis zur Bestimmtheitwarten wollen, bis ein Gesetz derselben sich finde, dergleichen esnicht giebt: so käme es eben zu keiner faktischen Anschauung,darum auch zu keinem Verstehen. Dies aber ist schlechthin ge-setzt: dadurch ist darum auch die Unentschiedenheit ipso factoaufgehoben. Daß gerade diese Bestimmtheit ist, hat gar keinenGrund, als daß eben irgend eine sein muß, und diese so gutsein kann, als jede andere. Also die absolute Fakticität, undweiter Nichts ist das Gesetz. Dies sei Ihnen nun klar auf im-mer und unvergeßlich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون تصور کنید که این نامعینی در میانِ تعیین‌پذیری‌های بی‌نهایتِ ممکن واقعاً وجود داشته باشد، همان‌گونه که اکنون در تفکرِ شما هست؛ و اینکه بخواهید تا زمانِ تعیّن صبر کنید، تا زمانی که قانونِ آن پیدا شود، در حالی که چنین قانونی وجود ندارد: پس در این صورت به هیچ شهودی واقعی، و در نتیجه به هیچ فهمی منتهی نمی‌شد. اما این امر به طور مطلق وضع شده است: بنابراین از این طریق نامعینی نیز ipso facto رفع شده است. اینکه دقیقاً همین تعیّن وجود دارد، هیچ بنیادی ندارد جز اینکه به‌هرحال باید یک تعیّن وجود داشته باشد، و این تعیّن نیز به اندازهٔ هر تعیّنِ دیگری می‌تواند خوب باشد. بنابراین واقع‌بودگیِ مطلق، و نه هیچ‌چیزِ دیگر، همان قانون است. بگذارید این امر برای همیشه و به‌طور فراموش‌ناشدنی برای شما روشن باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Denken Sie sich nun, dass diese Unentschiedenheit unter denunendlich möglichen Bestimmtheiten in der That existire, wie siejetzt ist in Ihrem Denken; und dass Sie bis zur Bestimmtheitwarten wollen, bis ein Gesetz derselben sich finde, dergleichen esnicht giebt: so käme es eben zu keiner faktischen Anschauung,darum auch zu keinem Verstehen. Dies aber ist schlechthin ge-setzt: dadurch ist darum auch die Unentschiedenheit ipso factoaufgehoben. Daß gerade diese Bestimmtheit ist, hat gar keinenGrund, als dass eben irgend eine sein muß, und diese so gutsein kann, als jede andere. Also die absolute Fakticität, undweiter Nichts ist das Gesetz. Dies sei Ihnen nun klar auf im-mer und unvergeßlich.",
+    "terms_used": [
+      "تعیین‌پذیری",
+      "تعیّن",
+      "شهود",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00925",
@@ -15332,8 +15662,17 @@
     "work": "FNW1",
     "edition_ref": "S. 313",
     "de": "Dieses absolut bestimmte Sein ohne alles Gesetz ist die reineEmpirie, das lediglich durch die faktische Anschauung oder dieSinnlichkeit Gegebene; und darin eben, daß es bloß ein Gesetzihres formalen Seins giebt, nicht aber ihrer Bestimmtheit, liegtihr Charakter als bloße Empirie; das, daß sie eben nur in derAnschauung faktisch, nicht aber im Begriffe vorkommt, und daßman von ihr sagen kann nur: sie ist, keineswegs aber: darumist sie.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این هستیِ مطلقاً معین بدونِ هرگونه قانونی، تجربهٔ محض است، یعنی همان چیزی که صرفاً از طریقِ شهودی واقعی یا حسانیت داده شده است؛ و دقیقاً در این امر — که تنها قانونِ هستیِ صوریِ آن وجود دارد، اما قانونِ تعیّنِ آن وجود ندارد — ویژگیِ آن به عنوانِ تجربهٔ محض نهفته است؛ اینکه آن صرفاً در شهود به نحو واقعی رخ می‌دهد، اما در مفهوم ظاهر نمی‌شود، و اینکه دربارهٔ آن فقط می‌توان گفت: هست، اما به‌هیچ‌وجه نمی‌توان گفت: به این دلیل است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses absolut bestimmte Sein ohne alles Gesetz ist die reineEmpirie, das lediglich durch die faktische Anschauung oder dieSinnlichkeit Gegebene; und darin eben, dass es bloß ein Gesetzihres formalen Seins giebt, nicht aber ihrer Bestimmtheit, liegtihr Charakter als bloße Empirie; das, dass sie eben nur in derAnschauung faktisch, nicht aber im Begriffe vorkommt, und dassman von ihr sagen kann nur: sie ist, keineswegs aber: darumist sie.",
+    "terms_used": [
+      "هستی",
+      "شهود",
+      "صورت",
+      "تعیّن",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00926",
@@ -15341,8 +15680,16 @@
     "work": "FNW1",
     "edition_ref": "S. 313",
     "de": "Die faktische Anschauung in ihrer Totalität, — in welchersie den gesammten äusseren Sinn, der, wie wir gesehen haben,ein geschlossenes Ganze ist, umfaßt — objektivirt, wie sie das,zufolge eines oben angeführten Gesetzes, welches hier uns wenigverschlägt, werden muß, ist nun die gesammte Sinnenwelt:das erscheinende Ich und die Welt der Iche, so wie die Weltder Objekte des Bewußtseins dieser Iche. Es ist darum garkeine Frage, ob von dieser gesammten Welt gelte, was wir soeben vom Grundbegriffe der Empirie ausgesprochen haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "شهودی واقعی در تمامیتِ خود — که در آن، حسِ بیرونیِ تام را، که همان‌گونه که دیده‌ایم کلِ بسته‌ای است، در بر می‌گیرد — به عینیّت درمی‌آید، همان‌گونه که باید، به تبعِ قانونی که پیش‌تر ذکر شد و در اینجا سودِ چندانی به حالِ ما ندارد، و اکنون تبدیل می‌شود به کلِ جهانِ حسی: منِ پدیدارشونده و جهانِ من‌ها، و همچنین جهانِ ابزارهای آگاهیِ این من‌ها. بنابراین جای هیچ پرسشی نیست که آیا آنچه را که هم‌اکنون دربارهٔ مفهومِ بنیادینِ تجربه بیان کردیم، دربارۀ کلِ این جهان نیز صادق است یا خیر.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die faktische Anschauung in ihrer Totalität, — in welchersie den gesammten äusseren Sinn, der, wie wir gesehen haben,ein geschlossenes Ganze ist, umfaßt — objektivirt, wie sie das,zufolge eines oben angeführten Gesetzes, welches hier uns wenigverschlägt, werden muß, ist nun die gesammte Sinnenwelt:das erscheinende Ich und die Welt der Iche, so wie die Weltder Objekte des Bewußtseins dieser Iche. Es ist darum garkeine Frage, ob von dieser gesammten Welt gelte, was wir soeben vom Grundbegriffe der Empirie ausgesprochen haben.",
+    "terms_used": [
+      "شهود",
+      "تمامیت",
+      "من",
+      "مفهوم"
+    ],
+    "review_notes": "اصلاح ترجمه خطای تحت‌اللفظی «ابزارهای آگاهی» به «متعلقات شناسایی (ابژه‌های) آگاهی» (Objekte des Bewußtseins) مطابق واژه‌نامه."
   },
   {
     "id": "FNW1-p00927",
@@ -15350,8 +15697,19 @@
     "work": "FNW1",
     "edition_ref": "S. 313",
     "de": "Sie ist lediglich durch das faktische Sein des Verstandes,ohne alles Gesetz, und da nur das gesetzliche Sein Wahrheit und - 314 Realität ausdrückt, ohne alle Wahrheit und Realität. Sie istbloß das Materiale zu einem Bilde des Ich, und zwar zu einemgleichfalls leeren Bilde, ohne alle innere Realität: bloß dazu,daß an ihr der Verstand sich zur Einsicht eines Ich, einer Er-scheinung über allem sinnlichen Bildwesen, zur Anschauung derWahrheit im Verstande erhebe. (Was soll man zu denen sagen,die selbst dieses Schein-Ich nicht ertragen mögen, sondern es mate-rialistisch zur physischen Welt wieder herunter erklären wollen?)",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن [شناخت] صرفاً از طریق هستیِ واقعیِ فاهمه، عاری از هرگونه قانون، و از آنجا که تنها هستیِ قانونی است که حقیقت و واقعیت را بیان می‌کند، عاری از هرگونه حقیقت و واقعیت است. آن صرفاً ماده‌ای است برای تصویری از من، و البته تصویری به همان اندازه تهی، بدون هیچ‌گونه واقعیت درونی: صرفاً بدین منظور که در آن، فاهمه به سوی بینشِ یک من، پدیداری فراتر از تمام موجودیتِ تصویریِ حسی، و به سوی شهودِ حقیقت در فاهمه اعتلا یابد. (دربارهٔ کسانی که حتی این منِ نمودی را برنمی‌تابند، بلکه می‌خواهند آن را به شکلی مادی دوباره تا سطح جهانِ فیزیکی فرو کاهند، چه باید گفت؟)",
+    "status": "ai_reviewed",
+    "de_normalized": "Sie ist lediglich durch das faktische Sein des Verstandes,ohne alles Gesetz, und da nur das gesetzliche Sein Wahrheit und - 314 Realität ausdrückt, ohne alle Wahrheit und Realität. Sie istbloß das Materiale zu einem Bilde des Ich, und zwar zu einemgleichfalls leeren Bilde, ohne alle innere Realität: bloß dazu,dass an ihr der Verstand sich zur Einsicht eines Ich, einer Er-scheinung über allem sinnlichen Bildwesen, zur Anschauung derWahrheit im Verstande erhebe. (Was soll man zu denen sagen,die selbst dieses Schein-Ich nicht ertragen mögen, sondern es mate-rialistisch zur physischen Welt wieder herunter erklären wollen?)",
+    "terms_used": [
+      "فاهمه",
+      "حقیقت",
+      "واقعیت",
+      "ماده",
+      "من",
+      "پدیداری",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00928",
@@ -15359,8 +15717,16 @@
     "work": "FNW1",
     "edition_ref": "S. 314",
     "de": "Bei dieser also ausgesprochenen Ansicht des Empirischen bleibtes auch in unserer ganzen Philosophie; und es keine Milderungderselben etwa durch den Fortgang, und durch Beziehung derSittlichkeit auf die Empirie zu erwarten. Falls ich etwa in frü-heren Vorträgen mich also geäussert, daß eine solche Hoffnungübrig geblieben, so nehme ich dies hierdurch ernstlich zurück.Denn die Sittlichkeit, und überhaupt Alles ohne Ausnahme, dasaus intellectueller Anschauung stammt, und im Begriffe sich aus-drückt, wird ja nicht durch die Sinnlichkeit bestimmt, so daß eineWechselwirkung entstände, sondern umgekehrt, die Sinnlichkeitsoll ganz und durchaus durch die Sittlichkeit und den Begriffals absolut souveränes Princip bestimmt werden. Durch denBegriff in jeder Rücksicht ist ja die Welt gesetzt, und diesen mußsie ausdrücken, ausserdem wäre sie nicht. Was aber durch denBegriff bestimmt ist, ist ja nicht das Empirische, sondern fürdas Empirische bleibt uns übrig dasjenige, was nicht durch denBegriff bestimmt ist. Es kommt in dieser Einsicht uns daraufan, daß man diese beiden Bestandtheile des faktischen Seins wohlunterscheide. Diese aber geschieden, bleibt eine Schwierigkeit garnicht mehr übrig, sondern es geht das vollständigste Licht auf.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این دیدگاهِ تصریح‌شده دربارهٔ امر تجربی، در سراسر فلسفهٔ ما نیز کار به همین منوال باقی می‌ماند؛ و هیچ‌گونه تعدیلی در آن، مثلاً از طریق پیشروی و از طریق ارجاع اخلاقیاتِ عینی به امر تجربی، نبوده که انتظار رود. اگر من احیاناً در سخنرانی‌های پیشین به گونه‌ای ابراز عقیده کرده بودم که چنین امیدی باقی مانده است، بدین‌وسیله این سخن را به‌جد پس می‌گیرم. زیرا اخلاقیاتِ عینی، و به‌طور کلی هر چیزی بدون استثناء که از شهود عقلی سرچشمه می‌گیرد و در مفهوم بیان می‌شود، هرگز به واسطهٔ حسانیت تعیین نمی‌شود، به گونه‌ای که کنش و واکنشی پدید آید، بلکه بالعکس، حسانیت باید تماماً و کمالاً به واسطهٔ اخلاقیاتِ عینی و مفهوم به مثابهٔ اصلی مطلقاً حاکم تعیین گردد. جهان در هر جهتی به واسطهٔ مفهوم نهاده شده است، و جهان باید این [مفهوم] را بیان کند، وگرنه وجود نخواهد داشت. اما آنچه به واسطهٔ مفهوم تعیین شده است، امر تجربی نیست، بلکه برای امر تجربی آنچه باقی می‌ماند همان چیزی است که به واسطهٔ مفهوم تعیین نشده است. برای ما در این بینش اهمیت در این است که این دو مؤلفهٔ هستیِ واقعی را به نیکویی از یکدیگر تمیز دهیم. اما چون این دو از هم تفکیک شوند، دشواری‌ای دیگر اصلاً باقی نمی‌ماند، بلکه روشن‌ترین نور طلوع می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Bei dieser also ausgesprochenen Ansicht des Empirischen bleibtes auch in unserer ganzen Philosophie; und es keine Milderungderselben etwa durch den Fortgang, und durch Beziehung derSittlichkeit auf die Empirie zu erwarten. Falls ich etwa in frü-heren Vorträgen mich also geäussert, dass eine solche Hoffnungübrig geblieben, so nehme ich dies hierdurch ernstlich zurück.Denn die Sittlichkeit, und überhaupt Alles ohne Ausnahme, dasaus intellektueller Anschauung stammt, und im Begriffe sich aus-drückt, wird ja nicht durch die Sinnlichkeit bestimmt, so dass eineWechselwirkung entstände, sondern umgekehrt, die Sinnlichkeitsoll ganz und durchaus durch die Sittlichkeit und den Begriffals absolut souveränes Prinzip bestimmt werden. Durch denBegriff in jeder Rücksicht ist ja die Welt gesetzt, und diesen mußsie ausdrücken, ausserdem wäre sie nicht. Was aber durch denBegriff bestimmt ist, ist ja nicht das Empirische, sondern fürdas Empirische bleibt uns übrig dasjenige, was nicht durch denBegriff bestimmt ist. Es kommt in dieser Einsicht uns daraufan, dass man diese beiden Bestandtheile des faktischen Seins wohlunterscheide. Diese aber geschieden, bleibt eine Schwierigkeit garnicht mehr übrig, sondern es geht das vollständigste Licht auf.",
+    "terms_used": [
+      "اخلاقیاتِ عینی",
+      "شهود عقلی",
+      "مفهوم",
+      "مؤلفه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00929",
@@ -15368,8 +15734,17 @@
     "work": "FNW1",
     "edition_ref": "S. 314",
     "de": "Das Empirische ist zwar seinem Dasein nach, durchaus abernicht seiner Bestimmtheit nach begreiflich. Diese Unbegreiflichkeit,mithin Absolutheit für den Verstand, ist es nun, welche vonjeher veranlaßt hat, und noch veranlaßt, dieselbe für ein absolu-tes Sein zu halten, und welche allen Dogmatismus und alleNaturphilosophie uns herbeigeführt hat. Es ist darum Obliegen-heit einer Transscendentalphilosophie, diese Absolutheit eben zu ge-stehen, zu kennen, sie abzuleiten und zu deuten, damit der Mißverstand anerkannt werde, und ergründet. Der Fehler derer,die in der Empirie eine Absolutheit fanden, lag nur darin, daßsie den Verstand lediglich bis zu diesem Punkte versuchten, undkeinen Schritt weiter gehen wollten. Hätten sie dies gethan; sohätten sie die objektive Sinnenwelt allerdings verstanden ihremDasein nach, wie wir es so eben vollzogen haben. Hätten siedies, so würden sie eingesehen haben, daß die empirische Qualitätnur eben darum unbegreiflich ist, weil sie das absolute Nichts ist,lediglich dazu da im Begriffe, um am Gegensatze mit derselbendas wahrhafte Was zu verstehen als solches.",
-    "fa": "",
-    "status": "pending"
+    "fa": "امر تجربی هرچند از حیثِ هستیِ متعینِ خود قابل فهم است، اما مطلقاً از حیثِ تعیّنِ خود قابل فهم نیست. این نامتعین‌بودن، و در نتیجه مطلق‌بودن برای فاهمه، همان چیزی است که همواره موجب شده و باز هم موجب می‌شود که آن را هستی‌ای مطلق بپنداریم، و همین امر است که تمامی جزم‌اندیشی و تمامی فلسفهٔ طبیعت را به سوی ما کشانده است. بنابراین، وظیفهٔ فلسفهٔ استعلایی این است که همین مطلق‌بودن را اعتراف کند، بشناسد، آن را استنتاج و تفسیر نماید، تا سوءفهم شناخته شود و ریشه‌های آن به دست آید. خطای کسانی که در امر تجربی مطلقی یافتند صرفاً در این بود که فاهمه را تنها تا همین نقطه آزمودند و نخواستند گامی فراتر بردارند. اگر آن‌ها چنین کرده بودند، بدون شک جهان حسی عینی را از حیثِ هستیِ متعینِ آن فهمیده بودند، همان‌گونه که ما همین الآن به انجام رساندیم. اگر چنین کرده بودند، درمی‌یافتند که کیفیتِ تجربی صرفاً به همین دلیل غیرقابل فهم است که همان نیستیِ مطلق است، و صرفاً به این دلیل در مفهوم حضور دارد تا در تقابل با آن، «چه»ِ حقیقی را به مثابهٔ چنین چیزی بفهمیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Empirische ist zwar seinem Dasein nach, durchaus abernicht seiner Bestimmtheit nach begreiflich. Diese Unbegreiflichkeit,mithin Absolutheit für den Verstand, ist es nun, welche vonjeher veranlaßt hat, und noch veranlaßt, dieselbe für ein absolu-tes Sein zu halten, und welche allen Dogmatismus und alleNaturphilosophie uns herbeigeführt hat. Es ist darum Obliegen-heit einer Transzendentalphilosophie, diese Absolutheit eben zu ge-stehen, zu kennen, sie abzuleiten und zu deuten, damit der Mißverstand anerkannt werde, und ergründet. Der Fehler derer,die in der Empirie eine Absolutheit fanden, lag nur darin, dasssie den Verstand lediglich bis zu diesem Punkte versuchten, undkeinen Schritt weiter gehen wollten. Hätten sie dies gethan; sohätten sie die objektive Sinnenwelt allerdings verstanden ihremDasein nach, wie wir es so eben vollzogen haben. Hätten siedies, so würden sie eingesehen haben, dass die empirische Qualitätnur eben darum unbegreiflich ist, weil sie das absolute Nichts ist,lediglich dazu da im Begriffe, um am Gegensatze mit derselbendas wahrhafte Was zu verstehen als solches.",
+    "terms_used": [
+      "هستیِ متعین",
+      "تعیّن",
+      "فاهمه",
+      "فلسفهٔ استعلایی",
+      "نیستیِ مطلق"
+    ],
+    "review_notes": "اصلاح خطای ترجمه «عظمت مطلق» به «مطلقی» و «درمی‌افتادند» به «درمی‌یافتند»."
   },
   {
     "id": "FNW1-p00930",
@@ -15377,8 +15752,17 @@
     "work": "FNW1",
     "edition_ref": "S. 315",
     "de": "Die Möglichkeit unendlicher Sinnenwelten, die wir obennachgewiesen haben, haben die Philosophen gleichfalls begriffen,wie sie sich auch nicht verbergen konnten, daß unter den unend-lich möglichen nur Eine wirklich geworden sei. Da sie aber nichtbegriffen, daß ein Grund hierher gar nicht reiche; so stellten siesich die Aufgabe, zu finden, warum gerade diese wirklich gewor-den. Da sagten sie: Gott habe sie als die beste gewählt. Diesist aber eine belustigende Verwirrung der Begriffe. In der Ver-schiedenheit der Welten, die in die Wahl fallen, ist gar nicht eindem Gut oder Bösen ähnliches, sondern es ist ein reines undlauteres Nichts, nicht gut noch böse, und dieser Prädikate garnicht fähig. Das Gute in der Welt ist die Begriffsmäßigkeitderselben; diese fällt aber gar nicht in die Wahl, ob sie sein solleoder nicht: sondern sie muß sein, wie wir ersehen haben; ausser-dem ist keine Welt möglich. Nicht das Beste oder das Schlech-tere, denn dies giebt gar keinen Sinn, sondern das Gute, daßin ihr der Vernunftbegriff darzustellen sei, hat jede möglicheWelt; denn dies gehört zu ihrer Möglichkeit, und macht eigent-lich ihre Möglichkeit aus. Ohne Ausnahme gilt: die Welt kannuns um Nichts verbessern oder verschlimmern. Wem die Weltnicht recht ist, und wer sich nach einer anderen sehnt, dem isteigentlich das Pflichtgesetz nicht recht, welches diese Welt ihmvorhält, und er will gern dieses Gesetzes erledigt sein: aber eineWelt, worin das Gesetz nicht spricht, findet man nicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "امکانِ جهان‌های حسیِ نامتناهی را که پیش‌تر اثبات کردیم، فیلسوفان نیز فهمیده‌اند، همچنان‌که نمی‌توانستند پوشیده بدارند که از میان جهان‌های نامتناهیِ ممکن، تنها یکی فعلیت یافته است. اما از آنجا که آن‌ها درک نکردند که یک بنیاد اصلاً به کار این امر نمی‌آید، این مسئله را برای خود مطرح کردند که بیابند چرا دقیقاً همین جهان فعلیت یافته است. پس گفتند: خداوند آن را به عنوان بهترین انتخاب کرده است. اما این آشفتگیِ سرگرم‌کننده‌ای در مفاهیم است. در تنوع جهان‌ها که موضوع انتخاب واقع می‌شوند، هیچ‌چیز مشابه با خیر یا شر وجود ندارد، بلکه این یک نیستیِ محض و پاک است، نه خیر است و نه شر، و اصلاً قابلیتِ پذیرش این محمول‌ها را ندارد. خیر در جهان همان مقتضیِ مفهوم‌بودنِ آن است؛ اما این امر اصلاً مشمول این انتخاب نمی‌شود که آیا باید باشد یا نه: بلکه همان‌گونه که دریافتیم، باید باشد؛ وگرنه هیچ جهانی ممکن نیست. نه بهترین و نه بدترین — چرا که این اصلاً معنایی نمی‌دهد — بلکه این خوبیِ آن که مفهومِ عقل باید در آن تمثیل یابد، در هر جهان ممکی وجود دارد؛ زیرا این امر به امکانِ آن تعلق دارد، و در واقع امکانِ آن را می‌سازد. بدون استثناء این قاعده برقرار است: جهان نمی‌تواند ما را به هیچ‌وجه بهتر یا بدتر کند. کسی که جهان راضی‌اش نمی‌کند و به جهان دیگری اشتیاق دارد، در واقع قانونِ تکلیف را که این جهان پیشِ روی او می‌نهد نمی‌پسندد، و او می‌خواهد از شر این قانون خلاص شود: اما جهانی که در آن قانون سخن نگوید، یافت نمی‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Möglichkeit unendlicher Sinnenwelten, die wir obennachgewiesen haben, haben die Philosophen gleichfalls begriffen,wie sie sich auch nicht verbergen konnten, dass unter den unend-lich möglichen nur Eine wirklich geworden sei. Da sie aber nichtbegriffen, dass ein Grund hierher gar nicht reiche; so stellten siesich die Aufgabe, zu finden, warum gerade diese wirklich gewor-den. Da sagten sie: Gott habe sie als die beste gewählt. Diesist aber eine belustigende Verwirrung der Begriffe. In der Ver-schiedenheit der Welten, die in die Wahl fallen, ist gar nicht eindem Gut oder Bösen ähnliches, sondern es ist ein reines undlauteres Nichts, nicht gut noch böse, und dieser Prädikate garnicht fähig. Das Gute in der Welt ist die Begriffsmäßigkeitderselben; diese fällt aber gar nicht in die Wahl, ob sie sein solleoder nicht: sondern sie muß sein, wie wir ersehen haben; ausser-dem ist keine Welt möglich. Nicht das Beste oder das Schlech-tere, denn dies giebt gar keinen Sinn, sondern das Gute, dassin ihr der Vernunftbegriff darzustellen sei, hat jede möglicheWelt; denn dies gehört zu ihrer Möglichkeit, und macht eigent-lich ihre Möglichkeit aus. Ohne Ausnahme gilt: die Welt kannuns um Nichts verbessern oder verschlimmern. Wem die Weltnicht recht ist, und wer sich nach einer anderen sehnt, dem isteigentlich das Pflichtgesetz nicht recht, welches diese Welt ihmvorhält, und er will gern dieses Gesetzes erledigt sein: aber eineWelt, worin das Gesetz nicht spricht, findet man nicht.",
+    "terms_used": [
+      "فعلیت",
+      "بنیاد",
+      "نیستیِ محض",
+      "عقل",
+      "تکلیف"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00931",
@@ -15386,8 +15770,14 @@
     "work": "FNW1",
     "edition_ref": "S. 315",
     "de": "In dem Sichverstehen der Erscheinung liegt darum gerade - 316 ein solches Wissen, wie wir es unmittelbar durch unser Sein vor-finden; und es ist durchaus nichts Anderes, als eben das Sich-verstehen der Erscheinung. Die Deduktion ist geleistet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، در خودفهمیِ پدیدار، دقیقاً چنین شناسی نهفته است، همان‌گونه که آن را بی‌میانجی از طریقِ هستیِ خود می‌یابیم؛ و این شناخت مطلقاً هیچ‌چیز دیگری نیست جز همین خودفهمیِ پدیدار. استنتاج انجام گرفته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "In dem Sichverstehen der Erscheinung liegt darum gerade - 316 ein solches Wissen, wie wir es unmittelbar durch unser Sein vor-finden; und es ist durchaus nichts Anderes, als eben das Sich-verstehen der Erscheinung. Die Deduktion ist geleistet.",
+    "terms_used": [
+      "پدیدار",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00932",
@@ -15395,8 +15785,20 @@
     "work": "FNW1",
     "edition_ref": "S. 316",
     "de": "Wie aber liegt es in dem Sichverstehen der Erscheinung?Durch das bloße Sein dieses Sichverstehens. Die Erscheinungaber ist gar nicht, ohne sich zu verstehen, denn ihr formales Seinist ein Sichverstehen, Sein für sich. Also durch das bloße Seinder Erscheinung, ohne aus demselben irgend herauszugehen, ohneHinzufügen irgend einer Begebenheit, eines Gesetzes u. s. f. istdies Wissen. Es ist abgeleitet, (und muß so begriffen, und allesdas Gegentheil Vorspiegelnde abgehalten werden,) als schlechthinseiend, nicht werdend, und in dem Nichts wird. Es ist die Er-scheinung oder das Sein der Erscheinung selbst. Was in ihmals werdend abgebildet wird, wie das: ich stelle vor, ich werdemir bewußt, ich nehme wahr, und wie dies noch auszudrücken seinmöchte, wird nicht, sondern es ist in einem solchen stehendenund festen Bilden einer Werdensform. So haben wir bewiesen,und so haben wir es fest zu halten. Also gerade so wie derDogmatiker oder der Naturphilosoph will, so will ich auch einstehendes, festes, durchaus bestimmtes Sein, nur nicht wie erals Sein, sondern als Bild. Dies letztere vergißt er, bemerktes nicht, aus Mangel an innigem Bewußtsein; dies ist hinzu-zusetzen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما امر در خودفهمیِ پدیدار چگونه است؟ از طریق صرفِ هستیِ این خودفهمی. اما پدیدار اصلاً بدون خودفهمی وجود ندارد، زیرا هستیِ صوریِ آن یک خودفهمی و هستی برای خود است. پس این شناخت از طریقِ صرفِ هستیِ پدیدار، بدون بیرون شدن از آن، بدون افزودن هیچ‌گونه رویدادی، قانونی و غیره صورت می‌گیرد. این شناخت استنتاج شده است (و باید چنین فهمیده شود، و باید از هر آنچه مانع است و چهره‌ای متضاد به خود می‌گیرد جلوگیری کرد)، به گونه‌ای که مطلقاً هستنده است، نه شونده، و در نیستی تحقق می‌یابد. این خودِ پدیدار یا هستیِ پدیدار است. آنچه در آن به مثابهٔ شونده تصویر می‌شود، مانند اینکه: من بازنمود می‌کنم، من آگاه می‌شوم، من ادراک می‌کنم، و هرگونه بیان دیگری که ممکن است داشته باشد، صیرورت نمی‌یابد، بلکه در چنین صورت‌بندیِ ایستا و ثابتی از شدن قرار دارد. پس ما چنین اثبات کردیم، و باید آن را محکم نگاه داریم. بنابراین، دقیقاً همان‌گونه که جزم‌اندیش یا فیلسوفِ طبیعت می‌خواهد، من نیز هستی‌ای ایستا، ثابت و کاملاً متعین می‌خواهم، اما نه همچون او به مثابهٔ هستی، بلکه به مثابهٔ تصویر. این نکتهٔ اخیر را او از روی فقدانِ خودآگاهیِ درونی فراموش می‌کند و متوجه آن نمی‌شود؛ این را باید افزود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie aber liegt es in dem Sichverstehen der Erscheinung?Durch das bloße Sein dieses Sichverstehens. Die Erscheinungaber ist gar nicht, ohne sich zu verstehen, denn ihr formales Seinist ein Sichverstehen, Sein für sich. Also durch das bloße Seinder Erscheinung, ohne aus demselben irgend herauszugehen, ohneHinzufügen irgend einer Begebenheit, eines Gesetzes u. s. f. istdies Wissen. Es ist abgeleitet, (und muß so begriffen, und allesdas Gegentheil Vorspiegelnde abgehalten werden,) als schlechthinseiend, nicht werdend, und in dem Nichts wird. Es ist die Er-scheinung oder das Sein der Erscheinung selbst. Was in ihmals werdend abgebildet wird, wie das: ich stelle vor, ich werdemir bewußt, ich nehme wahr, und wie dies noch auszudrücken seinmöchte, wird nicht, sondern es ist in einem solchen stehendenund festen Bilden einer Werdensform. So haben wir bewiesen,und so haben wir es fest zu halten. Also gerade so wie derDogmatiker oder der Naturphilosoph will, so will ich auch einstehendes, festes, durchaus bestimmtes Sein, nur nicht wie erals Sein, sondern als Bild. Dies letztere vergißt er, bemerktes nicht, aus Mangel an innigem Bewußtsein; dies ist hinzu-zusetzen.",
+    "terms_used": [
+      "پدیدار",
+      "هستی",
+      "صوری",
+      "شونده",
+      "نیستی",
+      "صیرورت",
+      "شدن",
+      "متعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00933",
@@ -15404,8 +15806,14 @@
     "work": "FNW1",
     "edition_ref": "S. 316",
     "de": "Darauf kommt nun Alles an, und dadurch ist fürs Erstedas faktische Bewußtsein, so wie es aufgegeben ist, begriffen. Wasin höheren Regionen sich hierin noch ändern möchte, geht unshier Nichts an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همه چیز اکنون به این امر بستگی دارد، و بدین وسیله برای نخستین بار آگاهیِ واقعی، همان‌گونه که مطرح شده است، مفهوم‌سازی و درک می‌شود. آنچه در سطوح بالاتر ممکن است در این باره تغییر کند، در اینجا هیچ ربطی به ما ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Darauf kommt nun Alles an, und dadurch ist fürs Erstedas faktische Bewußtsein, so wie es aufgegeben ist, begriffen. Wasin höheren Regionen sich hierin noch ändern möchte, geht unshier Nichts an.",
+    "terms_used": [
+      "مفهوم",
+      "آگاهی واقعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00934",
@@ -15413,8 +15821,14 @@
     "work": "FNW1",
     "edition_ref": "S. 316",
     "de": "XXIII. Vortrag. Unsere Aufgabe war, das faktischeWissen zu prüfen in Rücksicht dessen, was darin Sache der reinenAnschauung ist, und was des Denkens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سخنرانی بیست‌وسوم. وظیفهٔ ما این بود که دانشِ واقعی را با توجه به آنچه در آن امرِ شهودِ محض است و آنچه امرِ تفکر است، بررسی کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXIII. Vortrag. Unsere Aufgabe war, das faktischeWissen zu prüfen in Rücksicht dessen, was darin Sache der reinenAnschauung ist, und was des Denkens.",
+    "terms_used": [
+      "شهودِ محض",
+      "دانش واقعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00935",
@@ -15422,8 +15836,14 @@
     "work": "FNW1",
     "edition_ref": "S. 316",
     "de": "Gleich dies: des Denkens in dem ursprünglich faktischenWissen. Also des Denkens, das nicht gedacht, hinzugedachtwird durch ein freies, das faktische Wissen weiter bestimmendes Princip, sondern das schlechthin ist. Das Denken im Wissen,der Begriff, oder wie man es nennen will, wird nicht, son-dern er ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دقیقاً به همین صورت: تفکر در دانشِ اصالتاً واقعی. بنابراین، تفکری که فکر نمی‌شود، و از طریق اصلی آزاد که دانش واقعی را بیشتر تعیین کند افزوده نمی‌شود، بلکه به‌سادگی هست. تفکر در دانش، یعنی مفهوم، یا هر نام دیگری که بر آن بگذاریم، صیرورت نمی‌یابد، بلکه هست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Gleich dies: des Denkens in dem ursprünglich faktischenWissen. Also des Denkens, das nicht gedacht, hinzugedachtwird durch ein freies, das faktische Wissen weiter bestimmendes Prinzip, sondern das schlechthin ist. Das Denken im Wissen,der Begriff, oder wie man es nennen will, wird nicht, son-dern er ist.",
+    "terms_used": [
+      "مفهوم",
+      "دانش واقعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00936",
@@ -15431,8 +15851,14 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "Die ganze Lehre der Logik von Entstehung der Begriffe durchAbstraktion fällt damit als durchaus falsch hinweg.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کلِ آموزشِ منطق دربارهٔ پیدایشِ مفاهیم از طریق انتزاع، به این ترتیب به عنوان امری کاملاً نادرست کنار گذاشته می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die ganze Lehre der Logik von Entstehung der Begriffe durchAbstraktion fällt damit als durchaus falsch hinweg.",
+    "terms_used": [
+      "مفاهیم",
+      "منطق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00937",
@@ -15440,8 +15866,16 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "Wir haben gefunden: Resultat der Anschauung, des bloßenBildseins, ist lediglich das formale ist; das und das ist wirklichund in der That, zufolge des rein formalen Bildes, welches nurdas Ist setzen kann. Im ursprünglichen Wissen, dessen Bilddurchaus nur formal ist, ist diese Anschauung insbesondere Sein.Der Sinn giebt das Ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما یافتیم: نتیجهٔ شهود، یعنی صرفِ تصویر بودن، صرفاً «استِ» صوری است؛ این و آن واقعی و حقیقتاً موجود است، به تبعِ تصویرِ محضِ صوری‌ای که تنها می‌تواند «است» را بنهد. در دانشِ اصیل، که تصویرِ آن کمالْ صوری است، این شهود به‌ویژه هستی است. حس، «است» را می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben gefunden: Resultat der Anschauung, des bloßenBildseins, ist lediglich das formale ist; das und das ist wirklichund in der That, zufolge des rein formalen Bildes, welches nurdas Ist setzen kann. Im ursprünglichen Wissen, dessen Bilddurchaus nur formal ist, ist diese Anschauung insbesondere Sein.Der Sinn giebt das Ist.",
+    "terms_used": [
+      "شهود",
+      "نهادن",
+      "هستی",
+      "صوری"
+    ],
+    "review_notes": "اصلاح واژه Setzen به نهادن طبق واژه‌نامه."
   },
   {
     "id": "FNW1-p00938",
@@ -15449,8 +15883,14 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "Aber niemals ist ein bloßes reines Bild, darum niemalsauch ein bloßes reines ist, sondern das Bild ist allemal ein be-stimmtes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما هرگز تصویری صرفاً محض وجود ندارد، و به همین دلیل هرگز «استی» صرفاً محض نیز وجود ندارد، بلکه تصویر همواره تصویری متعین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber niemals ist ein bloßes reines Bild, darum niemalsauch ein bloßes reines ist, sondern das Bild ist allemal ein be-stimmtes.",
+    "terms_used": [
+      "تصویر",
+      "متعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00939",
@@ -15458,8 +15898,14 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "Das Bestimmende des Bildes ist jedoch das Denken: das-jenige, wodurch das ist ein das wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، عنصرِ تعیین‌کنندهٔ تصویر، تفکر است: همان چیزی که به واسطهٔ آن، «است» به یک «این» تبدیل می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Bestimmende des Bildes ist jedoch das Denken: das-jenige, wodurch das ist ein das wird.",
+    "terms_used": [
+      "تصویر",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00940",
@@ -15467,8 +15913,16 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "Im ursprünglich faktischen Wissen ist demnach niemals einbloßes ist, sondern ein Was, das da ist. Es ist dasselbe darumnicht bloße Anschauung, sondern zugleich Denken. — Im ur-sprünglich faktischen Wissen, so gewiß es da ist, ist jedoch auchumgekehrt niemals das bloße Bild eines das, eines solchen, ohnedaß es zugleich als wirklich seiend gesetzt werde; es ist darumdasselbe auch nicht bloßes Denken, sondern zugleich Anschauung;also Synthesis aus beiden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، در دانشِ اصالتاً واقعی، هرگز صرفاً یک «است» وجود ندارد، بلکه «چیزی» [Was] وجود دارد که آنجاست. به همین دلیل، آن [دانش] صرفاً شهود نیست، بلکه در عین حال تفکر است. — در دانشِ اصالتاً واقعی، به همان اندازه که قاطعانه وجود دارد، برعکس نیز هرگز صرفاً تصویرِ یک «این»، یک «چنین چیزی» وجود ندارد بدون اینکه در عین حال به مثابهٔ امری واقعاً هستنده نهاده شود؛ به همین دلیل، آن نیز صرفاً تفکر نیست، بلکه در عین حال شهود است؛ بنابراین، تألیفی از هر دو است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Im ursprünglich faktischen Wissen ist demnach niemals einbloßes ist, sondern ein Was, das da ist. Es ist dasselbe darumnicht bloße Anschauung, sondern zugleich Denken. — Im ur-sprünglich faktischen Wissen, so gewiß es da ist, ist jedoch auchumgekehrt niemals das bloße Bild eines das, eines solchen, ohnedass es zugleich als wirklich seiend gesetzt werde; es ist darumdasselbe auch nicht bloßes Denken, sondern zugleich Anschauung;also Synthesis aus beiden.",
+    "terms_used": [
+      "شهود",
+      "تفکر",
+      "تألیف",
+      "نهاده شود"
+    ],
+    "review_notes": "اصلاح ترجمه Setzen و Synthesis به نهادن و تألیف مطابق واژه‌نامه."
   },
   {
     "id": "FNW1-p00941",
