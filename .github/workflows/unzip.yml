@@ -28,18 +28,22 @@ jobs:
       - name: Auto-fetch books
         run: python3 -u fetch_all_books.py || true
 
-      - name: Translate continuously (34 x 10-min live-saving rounds)
+      - name: Translate continuously (34 x 10-min rounds + model failover)
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
-          LLM_MODEL: gemini-3.5-flash-lite
         run: |
           set +e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          MODELS=("gemini-3.5-flash-lite" "gemini-3.8-flash")
+          MODEL_IDX=0
+
           for round in $(seq 1 34); do
-            echo "===== دور $round از 34 (10 دقیقه) ====="
+            export LLM_MODEL="${MODELS[$MODEL_IDX]}"
+            echo "===== دور $round از 34 | مدل فعال: $LLM_MODEL ====="
+
             timeout 600 python3 -u idealismedition_pipeline.py \
               --input input_books \
               --output output_books \
@@ -52,13 +56,22 @@ jobs:
             python3 build_index.py
             git add output_books docs/books docs/catalog.json input_books
             if ! git diff --cached --quiet; then
-              git commit -m "auto: live translation update (round $round)"
+              git commit -m "auto: live translation update ($LLM_MODEL, round $round)"
               git pull --rebase origin main || true
               git push origin main || true
             fi
 
-            if [ "$RC" -eq 0 ] || [ "$RC" -eq 2 ]; then
-              echo "توقف تمیز (کد خروج: $RC) — همه‌ی پیشرفت‌ها ذخیره شد."
+            if [ "$RC" -eq 0 ]; then
+              echo "همه کتاب‌ها با موفقیت ترجمه شدند!"
               break
+            elif [ "$RC" -eq 2 ]; then
+              MODEL_IDX=$((MODEL_IDX + 1))
+              if [ "$MODEL_IDX" -lt "${#MODELS[@]}" ]; then
+                echo "سهمیه امروز $LLM_MODEL پر شد — تعویض خودکار به ${MODELS[$MODEL_IDX]}..."
+                continue
+              else
+                echo "سهمیه روزانه هر دو مدل پر شد — ذخیره کامل انجام شد و فردا ادامه پیدا می‌کند."
+                break
+              fi
             fi
           done
