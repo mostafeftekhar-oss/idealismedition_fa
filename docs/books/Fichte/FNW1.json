@@ -15930,8 +15930,14 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "1) Es ist ein, durch ein in ihm liegendes, und über dasselbewaltendes Gesetz weiter bestimmtes Bildsein. — Das Bild kannnicht sein, ohne ein bestimmtes zu sein, (laut des tiefer liegendenGesetzes: es ist Bild der Erscheinung). Die Bestimmtheit kannnicht sein, wenn nicht ein Bild ist; denn sie ist nur Bestimmt-heit des Bildes. Was d. Erste wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) این امر، تصویر بودنی است که از طریق قانونی درون‌ماندگار در آن و حاکم بر آن، بیشتر تعیین گشته است. — تصویر نمی‌تواند وجود داشته باشد، مگر آنکه تصویری معین باشد (بنا بر قانونِ عمیق‌ترِ نهفته در آن: آن، تصویرِ پدیدار است). تعیّن نمی‌تواند وجود داشته باشد، مگر آنکه تصویری وجود داشته باشد؛ زیرا آن صرفاً تعینی از تصویر است. این امر، نخستینِ [مورد] خواهد بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Es ist ein, durch ein in ihm liegendes, und über dasselbewaltendes Gesetz weiter bestimmtes Bildsein. — Das Bild kannnicht sein, ohne ein bestimmtes zu sein, (laut des tiefer liegendenGesetzes: es ist Bild der Erscheinung). Die Bestimmtheit kannnicht sein, wenn nicht ein Bild ist; denn sie ist nur Bestimmt-heit des Bildes. Was d. Erste wäre.",
+    "terms_used": [
+      "تعیّن",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00942",
@@ -15939,8 +15945,15 @@
     "work": "FNW1",
     "edition_ref": "S. 317",
     "de": "2) Diese Bestimmtheit des Bildes, diesen Antheil des Den-kens an dem faktischen Wissen haben wir nun im Vorhergehen-den aus einem Gesetze, also selbst denkend, und so rein a priori,abgeleitet. Wir stellen mit Bedacht jetzt nur das Resultat derAbleitung als das reine Faktum auf, ohne seine Prämissen, diewohl Prämissen sind, nicht aber das Faktum selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) ما این تعیّنِ تصویر و این سهمِ تفکر در دانشِ واقعی را اکنون در مباحث پیشین از یک قانون، یعنی به‌نحو متفکرانه و بدین‌سان به‌تمامی پیشینی، استنتاج کرده‌ایم. اکنون ما با دقت، صرفاً نتیجهٔ استنتاج را به مثابهٔ واقعیتی محض طرح می‌کنیم، بدون مقدماتِ آن که هرچند مقدمات هستند، اما خودِ واقعیت نیستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Diese Bestimmtheit des Bildes, diesen Antheil des Den-kens an dem faktischen Wissen haben wir nun im Vorhergehen-den aus einem Gesetze, also selbst denkend, und so rein a priori,abgeleitet. Wir stellen mit Bedacht jetzt nur das Resultat derAbleitung als das reine Faktum auf, ohne seine Prämissen, diewohl Prämissen sind, nicht aber das Faktum selbst.",
+    "terms_used": [
+      "تعیّن",
+      "پیشینی",
+      "واقعیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00943",
@@ -15948,8 +15961,13 @@
     "work": "FNW1",
     "edition_ref": "S. 318",
     "de": "Die Voraussetzung war: ein Bild ist; die Frage: wie istdies Bildsein weiter bestimmt?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش‌فرض این بود: تصویری هست؛ پرسش این بود: این تصویر بودن چگونه بیشتر تعیین می‌شود؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Voraussetzung war: ein Bild ist; die Frage: wie istdies Bildsein weiter bestimmt?",
+    "terms_used": [
+      "پیش‌فرض"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00944",
@@ -15957,8 +15975,18 @@
     "work": "FNW1",
     "edition_ref": "S. 318",
     "de": "Zuvörderst: Es hat nothwendig ein Bild von sich selbst,als solches: mit dem Ausdrucke, daß es selbst dieses Bild sei.Es erfaßt sich schlechthin als Ich; und dies Ich ist der letzteEinigungspunkt des Bildes. Von Allem, was im Bilde liegt,sagt es: ich bin es. — Eben das, was dies Alles ist: zugleichaber dieses Sein auch hat im Bilde. So gerade, wie ich esausgesprochen habe, ist es im Faktum. Das absolute Bild xhat ein Bild von sich, in dem es dargestellt ist als Bild, (Vor-stellung;) und eben darum als ein dem Bilde entsprechendesSein. Ferner hat es ein Bild von der Identität; als Bild,das eben darum Sein setzt: also von der Identität eines Seins,welches beides Gesetzte ist, das Bild x, oder das Bewußtsein,und das Sein x. Dieses Dreifache ist zufolge des Gesetzes.So ist das faktische Bild schlechthin bestimmt. Wie dies möglichist, und nach welchem Gesetze, darüber befragen Sie indeß nichtdas Bild selbst: denn es ist, bildet sich nicht wieder: sonderndie Transscendentalphilosophie, die eben dies ist, weil sie überdas faktische Bild hinausgeht, und es ableitet aus dem Gesetze.Diese hat sich bei uns ihrer Obliegenheit erledigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخستین‌بار: آن به‌ضرورت تصویری از خودش به عنوان چنین امری دارد: با این بیان که خودْ همان این تصویر است. آن به‌سادگی خود را به مثابهٔ «من» درک می‌کند؛ و این «من»، نقطهٔ وحدتِ غاییِ تصویر است. از هرآنچه در تصویر جای دارد، می‌گوید: من آن هستم. — درست همان چیزی که این همه هست: اما در عین حال این هستی را نیز در تصویر داراست. دقیقاً همان‌گونه که آن را بیان کرده‌ام، در واقعیت جای دارد. تصویرِ مطلقِ x تصویری از خود دارد که در آن به مثابهٔ تصویر (بازنمود) نمایش داده شده است؛ و دقیقاً به همین دلیل، به مثابهٔ هستیِ متناسب با تصویر. افزون بر این، آن تصویری از این‌همانی دارد؛ به مثابهٔ تصویری که دقیقاً به همین دلیل، هستی را می‌نهد: پس تصویری است از این‌همانیِ هستیی که هر دو، یعنی تصویرِ x یا آگاهی، و هستیِ x، چیزهای نهاده‌شده هستند. این امرِ سه‌گانه پیرو قانون است. بدین‌سان، تصویرِ واقعی به‌سادگی متعین است. اینکه این امر چگونه ممکن است و بر اساس چه قانونی، دربارهٔ آن اما از خودِ تصویر پرسش نکنید: زیرا آن هست و دوباره تصویر نمی‌آفریند؛ بلکه [از] فلسفهٔ استعلایی [پرسش کنید] که دقیقا همین است، چرا که از تصویرِ واقعی فراتر می‌رود و آن را از قانون استنتاج می‌کند. این فلسفه تکلیفِ خود را در نزد ما به انجام رسانده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst: Es hat nothwendig ein Bild von sich selbst,als solches: mit dem Ausdrucke, dass es selbst dieses Bild sei.Es erfaßt sich schlechthin als Ich; und dies Ich ist der letzteEinigungspunkt des Bildes. Von Allem, was im Bilde liegt,sagt es: ich bin es. — Eben das, was dies Alles ist: zugleichaber dieses Sein auch hat im Bilde. So gerade, wie ich esausgesprochen habe, ist es im Faktum. Das absolute Bild xhat ein Bild von sich, in dem es dargestellt ist als Bild, (Vor-stellung;) und eben darum als ein dem Bilde entsprechendesSein. Ferner hat es ein Bild von der Identität; als Bild,das eben darum Sein setzt: also von der Identität eines Seins,welches beides Gesetzte ist, das Bild x, oder das Bewußtsein,und das Sein x. Dieses Dreifache ist zufolge des Gesetzes.So ist das faktische Bild schlechthin bestimmt. Wie dies möglichist, und nach welchem Gesetze, darüber befragen Sie indeß nichtdas Bild selbst: denn es ist, bildet sich nicht wieder: sonderndie Transzendentalphilosophie, die eben dies ist, weil sie überdas faktische Bild hinausgeht, und es ableitet aus dem Gesetze.Diese hat sich bei uns ihrer Obliegenheit erledigt.",
+    "terms_used": [
+      "من",
+      "وحدت",
+      "هستی",
+      "بازنمود",
+      "این‌همانی",
+      "فلسفه استعلایی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00945",
@@ -15966,8 +15994,13 @@
     "work": "FNW1",
     "edition_ref": "S. 318",
     "de": "Nach ihr liegt dies Bild in der absoluten Nothwendigkeit,daß die Erscheinung, so gewiß sie sei, sich verstehe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنا بر آن، این تصویر در ضرورتِ مطلقی جای دارد که پدیدار، به همان اندازه که هست، خود را بفهمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nach ihr liegt dies Bild in der absoluten Nothwendigkeit,dass die Erscheinung, so gewiß sie sei, sich verstehe.",
+    "terms_used": [
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00946",
@@ -15975,8 +16008,16 @@
     "work": "FNW1",
     "edition_ref": "S. 318",
     "de": "3) Also zufolge des eben angeführten Satzes ist das Bild xgesetzt, als ein Bild seiner selbst. In der That und Wahrheitalso gesetzt; also x ist faktisches Bild des Ich; also eines Bil-denden auf gewisse Weise, aus einem mannigfaltigen Bildvermö-gen heraus. Gesetz der absoluten Nothwendigkeit ist, daß einesolche faktische Anschauung sei, wie sie sei, bleibt durch das Ge-setz unbestimmt. So gewiß aber jene Fakticität überhaupt ist,ist sie auf eine bestimmte Weise gesetzt, und auf diese, wie siees eben ist. Was darum die weitere Bestimmung der faktischenAnschauung ausmacht, die als Bestimmtheit ja allerdings einDenken ist, liegt nicht im Inhalte des absoluten Gesetzes, sondernbloß darin, daß das Gesetz überhaupt Anwendung bekomme, undsein Fall da sei, also in der absoluten Fakticität desselben. Es ist das rein Empirische des Denkens, das jedoch, als bestimmenddie Anschauung, allerdings ein Denken, und seine, dem Dassnach begreifliche, dem Inhalte nach schlechthin unbegreifliche,Nothwendigkeit auch ein Denkgesetz ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) پس پیرو حکمِ به‌تازگی‌ذکره‌شده، تصویرِ x به مثابهٔ تصویری از خودش نهاده شده است. بنابراین در واقع و حقیقت نهاده شده است؛ پس x تصویرِ واقعیِ «من» است؛ بنابراین به طریقی، تصویرِ امری تصویرآفرین است که از درونِ تواناییِ تصویریِ تکثرپذیری برمی‌آید. قانونِ ضرورتِ مطلق این است که چنین شهودِ واقعی‌ای، هرچند که باشد، از طریقِ قانون نامتعین می‌ماند. اما به همان اندازه که آن واقعیتِ تجربی در کل هست، به طریقی معیّن نهاده شده است، و به همین طریق، درست همان‌گونه که هست. از این رو، آنچه تعینِ بیشترِ شهودِ واقعی را می‌سازد که به هر حال به عنوان تعیّن، امری متفکرانه است، در محتوای قانونِ مطلق جای ندارد، بلکه صرفاً در این امر جای دارد که قانون اساساً کاربرد بیابد و موردِ آن وجود داشته باشد، یعنی در واقعیتِ مطلقِ آن. این همان امرِ محضاً تجربیِ تفکر است که با وجود این، به عنوان تعیین‌کنندهٔ شهود، مسلماً تفکری است و ضرورتِ آن که از حیثِ «چگونگی» قابل‌فهم و از حیثِ محتوا مطلقاً ناگرفتنی است، نیز قانونِ تفکر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Also zufolge des eben angeführten Satzes ist das Bild xgesetzt, als ein Bild seiner selbst. In der That und Wahrheitalso gesetzt; also x ist faktisches Bild des Ich; also eines Bil-denden auf gewisse Weise, aus einem mannigfaltigen Bildvermö-gen heraus. Gesetz der absoluten Nothwendigkeit ist, dass einesolche faktische Anschauung sei, wie sie sei, bleibt durch das Ge-setz unbestimmt. So gewiß aber jene Fakticität überhaupt ist,ist sie auf eine bestimmte Weise gesetzt, und auf diese, wie siees eben ist. Was darum die weitere Bestimmung der faktischenAnschauung ausmacht, die als Bestimmtheit ja allerdings einDenken ist, liegt nicht im Inhalte des absoluten Gesetzes, sondernbloß darin, dass das Gesetz überhaupt Anwendung bekomme, undsein Fall da sei, also in der absoluten Fakticität desselben. Es ist das rein Empirische des Denkens, das jedoch, als bestimmenddie Anschauung, allerdings ein Denken, und seine, dem Dassnach begreifliche, dem Inhalte nach schlechthin unbegreifliche,Nothwendigkeit auch ein Denkgesetz ist.",
+    "terms_used": [
+      "من",
+      "شهود",
+      "تعیّن",
+      "محتوا"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00947",
@@ -15984,8 +16025,17 @@
     "work": "FNW1",
     "edition_ref": "S. 319",
     "de": "4) Wir haben das ganze faktische Wissen, bis auf das Ist inseiner Form, eingesehen als nothwendig unter der Voraussetzung,dass eine Erscheinung ist, welches wohl für das Denken die ab-solute Voraussetzung bleiben dürfte, und über die der Zweifelnicht anders zu lösen ist, ausser durch die faktische Anschauungselbst. Bloss mit dem Unterschiede, dass wir für den Einen Theildes Faktums, die Ichheit, das bestimmte und qualitative Gesetzin seinem Inhalte einsehen, für den faktischen Inhalt dieserSichanschauung aber nur eben überhaupt einsehen, dass einer seinmüsse, dafür aber, dass gerade diese sei, kein Gesetz haben: zu-gleich aber auch scharf einsehen, dass es ein solches Gesetz garnicht geben könne, dass darum das qualitative Gesetz für dieseBestimmtheit eben die Gesetzlosigkeit selbst sei.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) ما تمامِ دانشِ واقعی را، تا آنجا که به «است» در صورتِ آن مربوط می‌شود، تحتِ این پیش‌فرض ضروری دیده‌ایم که پدیداری وجود دارد؛ پیش‌فرضی که احتمالاً برای تفکر به مثابهٔ پیش‌فرضِ مطلق باقی می‌ماند و تردیدِ دربارهٔ آن جز از طریقِ خودِ شهودِ واقعی قابل‌حل نیست. صرفاً با این تفاوت که ما برای یک بخش از واقعیت، یعنی «من‌بودگی»، قانونِ متعین و کیفی را در محتوای آن درمی‌یابیم، اما برای محتوای واقعیِ این خودْشهود صرفاً درمی‌یابیم که باید چیزی وجود داشته باشد، در حالی که برای اینکه دقیقاً همین چیز باشد، هیچ قانونی نداریم؛ اما در عین حال به‌وضوح درمی‌یابیم که چنین قانونی اصلاً نمی‌تواند وجود داشته باشد، و از این رو قانونِ کیفی برای این تعیّن، خودِ بی‌قانونی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Wir haben das ganze faktische Wissen, bis auf das Ist inseiner Form, eingesehen als nothwendig unter der Voraussetzung,dass eine Erscheinung ist, welches wohl für das Denken die ab-solute Voraussetzung bleiben dürfte, und über die der Zweifelnicht anders zu lösen ist, ausser durch die faktische Anschauungselbst. Bloss mit dem Unterschiede, dass wir für den Einen Teildes Faktums, die Ichheit, das bestimmte und qualitative Gesetzin seinem Inhalte einsehen, für den faktischen Inhalt dieserSichanschauung aber nur eben überhaupt einsehen, dass einer seinmüsse, dafür aber, dass gerade diese sei, kein Gesetz haben: zu-gleich aber auch scharf einsehen, dass es ein solches Gesetz garnicht geben könne, dass darum das qualitative Gesetz für dieseBestimmtheit eben die Gesetzlosigkeit selbst sei.",
+    "terms_used": [
+      "صورت",
+      "پدیدار",
+      "شهود",
+      "محتوا",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00948",
@@ -15993,8 +16043,13 @@
     "work": "FNW1",
     "edition_ref": "S. 319",
     "de": "Wird nun das Nothwendige apriorisch genannt, so habenwir in diesem Sinne die ganze Fakticität apriorisch eingesehen,selbst die Empirie, indem wir sie abgeleitet haben, als unableit-bar.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال اگر آنچه ضروری است پیشینی نامیده شود، در این صورت ما تمامِ واقعیت را در این معنا پیشینی، و حتی تجربیت را از آن رو که آن را به مثابهٔ امرِ استنتاج‌ناپذیر استنتاج کرده‌ایم، دریافته‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wird nun das Nothwendige apriorisch genannt, so habenwir in diesem Sinne die ganze Fakticität apriorisch eingesehen,selbst die Empirie, indem wir sie abgeleitet haben, als unableit-bar.",
+    "terms_used": [
+      "پیشینی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00949",
@@ -16002,8 +16057,18 @@
     "work": "FNW1",
     "edition_ref": "S. 319",
     "de": "5) Wenn man nun die besonderen Bestimmtheiten des Bildesüberhaupt durch die Denkgesetze Begriffe nennt, so hätten wirdurch das Obige einen guten Grund gelegt zu einer Uebersichtder sämmtlichen möglichen Begriffe. Da wir aber dadurch ausunserer bisherigen Betrachtung, der Ableitung des ursprünglichfaktischen Wissens, ganz herausgehen, so lassen Sie uns zuvör-derst die gewöhnliche Logik hören, der wir hier ohne Zweifel fol-gen. (Wir gehen aus der besonderen Reihe unserer Betrachtungdadurch heraus, sage ich. Der Theil der Transscendentalphiloso-phie, die Logik, hat nunmehr das Seinige geleistet, und wir sindzu einer Kritik, und vielleicht zu einer tieferen Begründung derLehre der Logik nun ausgestattet, von jener uns eben die regula-tiven Principien versprechend).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) اگر اکنون تعیّنات خاص تصویر را به طور کلی از طریق قوانین تفکر، مفاهیم بنامیم، در این صورت ما به واسطهٔ امر فوق، بنیاد محکمی برای یک نمای کلی از تمامی مفاهیم ممکن پی‌ریزی کرده‌ایم. اما از آنجا که بدین وسیله از تأمل تاکنونی خود، یعنی استنتاج دانش فی‌الواقع نخستین، کاملاً خارج می‌شویم، اجازه دهید نخست به منطق متعارف گوش فرا دهیم که ما بدون تردید در اینجا از آن پیروی می‌کنیم. (می‌گویم که بدین‌سان از سلسلهٔ خاص تأمل خود خارج می‌شویم. بخش فلسفه استعلایی، یعنی منطق، اکنون کار خود را به انجام رسانده است، و ما اکنون برای نقدی، و شاید برای بنیادی عمیق‌تر برای آموزهٔ منطق، تجهیز شده‌ایم، در حالی که منطق مذکور اصول قاعده‌مند را به ما وعده می‌دهد).",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Wenn man nun die besonderen Bestimmtheiten des Bildesüberhaupt durch die Denkgesetze Begriffe nennt, so hätten wirdurch das Obige einen guten Grund gelegt zu einer Uebersichtder sämmtlichen möglichen Begriffe. Da wir aber dadurch ausunserer bisherigen Betrachtung, der Ableitung des ursprünglichfaktischen Wissens, ganz herausgehen, so lassen Sie uns zuvör-derst die gewöhnliche Logik hören, der wir hier ohne Zweifel fol-gen. (Wir gehen aus der besonderen Reihe unserer Betrachtungdadurch heraus, sage ich. Der Teil der Transzendentalphiloso-phie, die Logik, hat nunmehr das Seinige geleistet, und wir sindzu einer Kritik, und vielleicht zu einer tieferen Begründung derLehre der Logik nun ausgestattet, von jener uns eben die regula-tiven Prinzipien versprechend).",
+    "terms_used": [
+      "تعیّنات",
+      "مفاهیم",
+      "تأمل",
+      "استنتاج",
+      "فلسفه استعلایی",
+      "منطق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00950",
@@ -16011,8 +16076,22 @@
     "work": "FNW1",
     "edition_ref": "S. 319",
     "de": "Faktischer Grundsatz. Obwohl im ursprünglichen Wis-sen Begriff und Anschauung schlechthin verschmolzen sind zu einem einigen absoluten Bildsein, so vermag doch das Wissen hinterherdurch freie Reflexion und Reproduktion des Ursprünglichen dieseBestandtheile wieder zu trennen, und unter anderen ein beson-deres Bild dessen, was dem Denken allein angehört, zu erzeugen.Das Ich ist schon durch das ursprünglich faktische Wissen gesetzt:alles Bildsein schreibt es unmittelbar sich zu, als sein Accidens,nach dem aufgestellten absoluten Grundsatze: ein solches Erzeugenwird darum nothwendig begleitet sein von der Einsicht: Ich er-zeuge dieses Bild: Beilegung als Accidens dem stehenden Bildedes Ich. Das Bewußtsein des Ich wird bei einer solchen Re-produktion unmittelbar faktisch hinzutreten, ohne daß darin dasBewußtsein des Gesetzes, noch auch das Hinzutreten selbst dembekannt werden wird, dem es nicht schon anderwärts her bekanntist. Es könnte nur bekannt sein durch die Deduktion, nach wel-cher wir das Ich als alles sein Bildsein begleitend abgeleitet ha-ben, wenn aber das Deducirte solche Deduktion nicht kennt, sotritt es bloß faktisch hinzu.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اصل بنیادین واقعی. هرچند در دانش نخستین، مفهوم و شهود به اطلاق در یکدیگر ذوب شده و به یک تصویر مطلق واحد بدل گشته‌اند، با این حال دانش تواناست که در پس آن، از طریق تأمل آزاد و بازتولید امر نخستین، این مؤلفه‌ها را بار دیگر از یکدیگر تفکیک کند، و در میان امور دیگر، تصویر خاصی از آنچه صرفاً متعلق به تفکر است را تولید نماید. من پیشاپیش به واسطهٔ دانش فی‌الواقع نخستین نهاده شده است: من تمامی تصویربودگی را به طور بی‌واسطه به خود نسبت می‌دهد، به مثابهٔ عرض آن، بر طبق اصل بنیادین مطلق وضع‌شده: چنین تولیدی از این رو به ناچار با این بینش همراه خواهد بود که: من این تصویر را تولید می‌کنم؛ یعنی نسبت‌دادن به مثابهٔ عرض به تصویر ثابت من. خودآگاهی من در چنین بازتولیدی به طریقی کاملاً واقعی و بی‌واسطه پدیدار خواهد شد، بدون آنکه آگاهی از قانون، و حتی خود این پدیدار شدن، بر کسی آشکار شود که پیش‌تر از راهی دیگر برایش آشنا نیست. این امر تنها از طریق استدلالی می‌توانست شناخته شود که به یاری آن، من را به مثابهٔ همراهی‌کنندهٔ تمام تصویربودگی‌اش استنتاج کرده‌ایم، اما اگر امر استنتاج‌شده چنین استدلالی را نشناسد، پس صرفاً به شکلی واقعی و تجربی اضافه می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Faktischer Grundsatz. Obwohl im ursprünglichen Wis-sen Begriff und Anschauung schlechthin verschmolzen sind zu einem einigen absoluten Bildsein, so vermag doch das Wissen hinterherdurch freie Reflexion und Reproduktion des Ursprünglichen dieseBestandtheile wieder zu trennen, und unter anderen ein beson-deres Bild dessen, was dem Denken allein angehört, zu erzeugen.Das Ich ist schon durch das ursprünglich faktische Wissen gesetzt:alles Bildsein schreibt es unmittelbar sich zu, als sein Accidens,nach dem aufgestellten absoluten Grundsatze: ein solches Erzeugenwird darum nothwendig begleitet sein von der Einsicht: Ich er-zeuge dieses Bild: Beilegung als Accidens dem stehenden Bildedes Ich. Das Bewußtsein des Ich wird bei einer solchen Re-produktion unmittelbar faktisch hinzutreten, ohne dass darin dasBewußtsein des Gesetzes, noch auch das Hinzutreten selbst dembekannt werden wird, dem es nicht schon anderwärts her bekanntist. Es könnte nur bekannt sein durch die Deduktion, nach wel-cher wir das Ich als alles sein Bildsein begleitend abgeleitet ha-ben, wenn aber das Deducirte solche Deduktion nicht kennt, sotritt es bloß faktisch hinzu.",
+    "terms_used": [
+      "اصل بنیادین",
+      "مفهوم",
+      "شهود",
+      "تأمل",
+      "مؤلفه‌ها",
+      "من",
+      "تصویربودگی",
+      "عرض",
+      "خودآگاهی",
+      "استنتاج"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00951",
@@ -16020,8 +16099,15 @@
     "work": "FNW1",
     "edition_ref": "S. 320",
     "de": "Ferner ist ein solches Erzeugen kein Denken; dies hat sichschon ursprünglich zugetragen; sondern es ist ein Nachbilden,Nachconstruiren des Denkens, dieses aus seinem organischen Zu-sammenhange mit der Anschauung gerissen, also wenn man will,ein Denken des Denkens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "علاوه بر این، چنین تولیدی اصلاً تفکر نیست؛ این امر پیش‌تر به شکلی نخستین رخ داده است؛ بلکه این یک بازسازی و بازساخت تفکر است، تفکری که از پیوند ارگانیک خود با شهود گسسته است، و از این رو، اگر کسی بخواهد، تفکری دربارهٔ تفکر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner ist ein solches Erzeugen kein Denken; dies hat sichschon ursprünglich zugetragen; sondern es ist ein Nachbilden,Nachconstruiren des Denkens, dieses aus seinem organischen Zu-sammenhange mit der Anschauung gerissen, also wenn man will,ein Denken des Denkens.",
+    "terms_used": [
+      "تولید",
+      "تفکر",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00952",
@@ -16029,8 +16115,14 @@
     "work": "FNW1",
     "edition_ref": "S. 320",
     "de": "Dieses beschriebene und von uns als möglich anerkannteVerfahren ist nun das Geschäft der gewöhnlichen Logik. Siedenkt durchaus nicht, und es kommt in ihr ein Denken gar nichtzum Vorschein, sondern sie denkt nur das Denken, aus der zwei-ten Hand, und hält dieses für das Denken selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این رویهٔ توصیف‌شده و به رسمیت شناخته‌شده از سوی ما به عنوان امری ممکن، اکنون همان کار منطق متعارف است. منطق متعارف اصلاً نمی‌اندیشد، و در آن هیچ تفکری اصلاً به منصهٔ ظهور نمی‌رسد، بلکه او صرفاً از دست دوم دربارهٔ تفکر می‌اندیشد، و این را خود تفکر می‌پندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses beschriebene und von uns als möglich anerkannteVerfahren ist nun das Geschäft der gewöhnlichen Logik. Siedenkt durchaus nicht, und es kommt in ihr ein Denken gar nichtzum Vorschein, sondern sie denkt nur das Denken, aus der zwei-ten Hand, und hält dieses für das Denken selbst.",
+    "terms_used": [
+      "منطق متعارف",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00953",
@@ -16038,8 +16130,21 @@
     "work": "FNW1",
     "edition_ref": "S. 320",
     "de": "Wohl und gut! Hätten wir wohl in dieser Rücksicht Ur-sache, uns über sie zu erheben? Waren denn wir in unserertransscendentalen Logik etwas Anderes denn das Denken desDenkens, das Bild desselben? Wir leiteten ab das Denken ausseinem ursprünglichen Gesetze, waren darum allerdings ein Bilddesselben, und nicht es selbst. Es selbst können wir eben so we-nig als die gewöhnliche Logik sein mit Kunst und Freiheit; son-dern das sind wir schlechthin ohne alles unser Zuthun, durch un-ser bloßes Sein, gegen unser Denken und Wollen. Aber eben indem wir ableiteten, und objektivirten etwas Anderes ausser un-serem Treiben, uns hingaben an eine Evidenz, wußten wir rechtgut, daß wir nur Bild wären, des wahrhaftigen Wesens näm-lich. Die gemeine Logik aber weiß dies nicht, und verwechseltdarum das Bild mit dem Wesen, und kann vor dem Bilde undüber dasselbe hinaus nicht zum Wesen kommen. Sie wirddadurch ein offenbarer Grundirrthum, und diesen rügen wir,nicht, daß sie Bild ist, das kann sie nicht lassen, so wenig wiewir; sondern darum, daß sie das Bild für die Sache hält, weilsie es als Bild nicht erkennt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بسیار عالی و نیکو! آیا در این خصوص دلیلی داشتیم که خود را برتر از آن بدانیم؟ مگر ما در منطق استعلایی خود چیزی جز تفکر تفکر، یعنی تصویر آن بودیم؟ ما تفکر را از قانون نخستین آن استنتاج کردیم، از این رو بی‌تردید تصویری از آن بودیم، نه خود آن. خود آن را به همان اندازه کم می‌توانیم به مدد فن و آزادی باشیم که منطق متعارف؛ بلکه ما مطلقاً بدون هیچ‌گونه دخالت از سوی خود، به واسطهٔ صرف هستی خویش، در تقابل با تفکر و اراده‌مان، چنین هستیم. اما درست در همان حال که استنتاج می‌کردیم و چیزی دیگر را بیرون از فعالیت خویش عینیت می‌بخشیدیم، و خود را به گواهی بدیهیتی می‌سپردیم، بسیار خوب می‌دانستیم که ما تنها تصویر هستیم، یعنی تصویر ذات حقیقی. اما منطق عام این را نمی‌دانست، و از این رو تصویر را با ذات خلط می‌کند، و نمی‌تواند در برابر تصویر و فراتر از آن به ذات برسد. از این طریق، منطق عام به یک خطای بنیادین آشکار بدل می‌شود، و ما این را به رخ می‌کشیم — نه اینکه چرا تصویر است، چرا که او نیز به اندازهٔ ما نمی‌تواند از آن دست بکشد؛ بلکه به این دلیل که او تصویر را به جای خود امر واقعی می‌گیرد، چرا که آن را به عنوان تصویر نمی‌شناسد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wohl und gut! Hätten wir wohl in dieser Rücksicht Ur-sache, uns über sie zu erheben? Waren denn wir in unserertranszendentalen Logik etwas Anderes denn das Denken desDenkens, das Bild desselben? Wir leiteten ab das Denken ausseinem ursprünglichen Gesetze, waren darum allerdings ein Bilddesselben, und nicht es selbst. Es selbst können wir eben so we-nig als die gewöhnliche Logik sein mit Kunst und Freiheit; son-dern das sind wir schlechthin ohne alles unser Zuthun, durch un-ser bloßes Sein, gegen unser Denken und Wollen. Aber eben indem wir ableiteten, und objektivirten etwas Anderes ausser un-serem Treiben, uns hingaben an eine Evidenz, wußten wir rechtgut, dass wir nur Bild wären, des wahrhaftigen Wesens näm-lich. Die gemeine Logik aber weiß dies nicht, und verwechseltdarum das Bild mit dem Wesen, und kann vor dem Bilde undüber dasselbe hinaus nicht zum Wesen kommen. Sie wirddadurch ein offenbarer Grundirrthum, und diesen rügen wir,nicht, dass sie Bild ist, das kann sie nicht lassen, so wenig wiewir; sondern darum, dass sie das Bild für die Sache hält, weilsie es als Bild nicht erkennt.",
+    "terms_used": [
+      "منطق استعلایی",
+      "تفکر",
+      "استنتاج",
+      "آزادی",
+      "هستی",
+      "ذات",
+      "منطق عام",
+      "خلط",
+      "خطای بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00954",
@@ -16047,8 +16152,17 @@
     "work": "FNW1",
     "edition_ref": "S. 321",
     "de": "Ferner, was für ein Bild ist sie? Das unsere ist genetisch,das Denken sehend in seinem Werden, hervorgehend aus demGesetze; da jenes lediglich reproducirend und nachconstruirend ist,und ausser ihm selber Nichts sieht, ist es bloß faktisch und empi-risch, und es vermag gar nicht irgend einen anderen Grund sei-ner Wahrheit und Realität zu haben, als den, daß es denken,und so denken kann, sein bloßes Vermögen; also Probirenund bloße empirische Selbstbeobachtung, wie es wohl geht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "علاوه بر این، او چه نوع تصویری است؟ تصویر ما ژنتیکی است و تفکر را در حال شدن آن می‌بیند که از قانون بیرون می‌آید؛ در حالی که آن [منطق متعارف] صرفاً بازتولیدکننده و بازساخت‌کننده است و در بیرون از خود هیچ چیز را نمی‌بیند، و از این رو صرفاً امری واقعی و تجربی است و اصلاً یارای آن را ندارد که مبنای دیگری برای حقیقت و واقعیت خود داشته باشد، جز این امکان که بتواند بیندیشد و بدین سان بیندیشد، یعنی صرفاً قوهٔ خویش؛ بنابراین، این کار آزمون‌گری و خودسنجی صرفاً تجربی است در این باب که کار چگونه پیش می‌رود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner, was für ein Bild ist sie? Das unsere ist genetisch,das Denken sehend in seinem Werden, hervorgehend aus demGesetze; da jenes lediglich reproducirend und nachconstruirend ist,und ausser ihm selber Nichts sieht, ist es bloß faktisch und empi-risch, und es vermag gar nicht irgend einen anderen Grund sei-ner Wahrheit und Realität zu haben, als den, dass es denken,und so denken kann, sein bloßes Vermögen; also Probirenund bloße empirische Selbstbeobachtung, wie es wohl geht.",
+    "terms_used": [
+      "شدن",
+      "قانون",
+      "واقعی",
+      "واقعیت",
+      "قوه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00955",
@@ -16056,8 +16170,17 @@
     "work": "FNW1",
     "edition_ref": "S. 321",
     "de": "(Die gewöhnliche Logik denkt, und sieht darin: ihr Gedach-tes. Wenn sie nun dies allgemein aussprechen will, was könntesie sagen? Ich sehe nichts Anderes denn: » es ist ein Faktum,daß ich denke und so denke. « Will sie doch weiter, kann sie nursagen: es ist möglich, so zu denken, wie ich gedacht habe.Darum ließe sie sich allenfalls ansehen als ein Ausmitteln derMöglichkeit des Denkens, ein Probiren). Dabei ist zu bemerken:",
-    "fa": "",
-    "status": "pending"
+    "fa": "(منطق متعارف می‌اندیشد و در آن، امر اندیشیده‌شده‌اش را می‌بیند. اگر او اکنون بخواهد این را به شکلی عام بیان کند، چه می‌تواند بگوید؟ من چیزی جز این نمی‌بینم که: «این یک واقعیت است که من می‌اندیشم و بدین‌گونه می‌اندیشم.» اگر او باز هم فراتر برود، تنها می‌تواند بگوید: امکان‌پذیر است که چنان بیندیشیم که من اندیشیده‌ام. از این رو، او در نهایت می‌تواند به مثابهٔ کشف‌کنندهٔ امکان تفکر و آزمون‌گری تلقی شود). در اینجا باید خاطرنشان کرد:",
+    "status": "ai_reviewed",
+    "de_normalized": "(Die gewöhnliche Logik denkt, und sieht darin: ihr Gedach-tes. Wenn sie nun dies allgemein aussprechen will, was könntesie sagen? Ich sehe nichts Anderes denn: » es ist ein Faktum,dass ich denke und so denke. « Will sie doch weiter, kann sie nursagen: es ist möglich, so zu denken, wie ich gedacht habe.Darum ließe sie sich allenfalls ansehen als ein Ausmitteln derMöglichkeit des Denkens, ein Probiren). Dabei ist zu bemerken:",
+    "terms_used": [
+      "منطق متعارف",
+      "واقعیت",
+      "من",
+      "امکان",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00956",
@@ -16065,8 +16188,13 @@
     "work": "FNW1",
     "edition_ref": "S. 321",
     "de": "1) Hast du denn durch dein Probiren dein Vermögen ausge-messen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) آیا تو به واسطهٔ آزمون‌گری خود، قوهٔ خویش را سنجیده‌ای؟",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Hast du denn durch dein Probiren dein Vermögen ausge-messen?",
+    "terms_used": [
+      "قوه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00957",
@@ -16074,8 +16202,20 @@
     "work": "FNW1",
     "edition_ref": "S. 321",
     "de": "2) Was folgt denn nun aus dieser Möglichkeit, und wie möch-test du irgend eine Folge daraus herleiten? Freilich ist Logikund logische Philosophie also verfahren; die Denkmöglichkeit habensie gemacht zum Kriterium der Realität: (auch dies durchausohne allen Beweis, pro lubitu). Da man aber doch eineSchranke der Denkmöglichkeit haben mußte; war dies der Satzdes Widerspruchs: ich kann das Widersprechende nicht denken;was ipso facto sich des Widerspruchs zeiht; denn wie konntestdu doch denken, daß du den Widerspruch nicht denken könnest, wenn du ihn nicht in dem Denken selbst, daß du ihn nicht den-ken kannst, gedacht hättest? Dies ist eine bloße Verdrehung:ich sage bloß: nur als wirklich kann ich den Widerspruch nichtdenken. So, als wirklich? Also du lehrst in deiner Denk-lehre nicht vom bloßen Denken, sondern du unterwirfst dasselbeauch einem anderen, ausser ihm liegenden Gesetze der Wirklichkeit?Woher hast du denn dieses Gesetz? Und wie kommt es in deineDenklehre? Kurz, und alles dies geschenkt; die Logik ist ledig-lich empirisch, das Denken ist, und es ist so, laut meiner Selbst-anschauung, und damit gut. Solche Logik ist Empirie.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) پس از این امکان چه چیزی حاصل می‌شود، و چگونه می‌خواهی هر پیامدی را از آن استنتاج کنی؟ البته منطق و فلسفه‌ی منطقی چنین عمل کرده‌اند؛ آن‌ها امکانِ تفکر را به معیار واقعیت تبدیل کرده‌اند: (البته این نیز تماماً بدون هیچ‌گونه برهانی، بر اساس هوی و هوس [pro lubitu]). اما از آنجا که به هر حال باید حد و مرزی برای امکانِ تفکر وجود می‌داشت، این همان اصل تناقض بود: من نمی‌توانم امر متناقض را بیندیشم؛ امری که خود به خود خود را به تناقض متهم می‌کند؛ زیرا تو چگونه می‌توانستی بیندیشی که نمی‌توانی تناقض را بیندیشی، اگر آن را در خودِ تفکرِ اینکه نمی‌توانی آن را بیندیشی، نیندیشیده بودی؟ این صرفاً یک وارونه‌سازی است: من صرفاً می‌گویم: من تنها به عنوان امر بالفعل نمی‌توانم تناقض را بیندیشم. به این شکل، به عنوان امر بالفعل؟ بنابراین تو در منطقِ خود نه از تفکر محض، بلکه همان را نیز تابعِ قانون دیگری می‌سازی که بیرون از آن و متعلق به فعلیت است؟ پس این قانون را از کجا آورده‌ای؟ و چگونه به منطقِ تو راه یافته است؟ خلاصه، و همه‌ی این‌ها به کنار؛ منطق صرفاً تجربی است، تفکر هست، و به گواهیِ خودشهودگریِ من، چنین است، و با این کار قضیه فیصله می‌یابد. چنین منطقی تجربه‌گرایی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Was folgt denn nun aus dieser Möglichkeit, und wie möch-test du irgend eine Folge daraus herleiten? Freilich ist Logikund logische Philosophie also verfahren; die Denkmöglichkeit habensie gemacht zum Kriterium der Realität: (auch dies durchausohne allen Beweis, pro lubitu). Da man aber doch eineSchranke der Denkmöglichkeit haben mußte; war dies der Satzdes Widerspruchs: ich kann das Widersprechende nicht denken;was ipso facto sich des Widerspruchs zeiht; denn wie konntestdu doch denken, dass du den Widerspruch nicht denken könnest, wenn du ihn nicht in dem Denken selbst, dass du ihn nicht den-ken kannst, gedacht hättest? Dies ist eine bloße Verdrehung:ich sage bloß: nur als wirklich kann ich den Widerspruch nichtdenken. So, als wirklich? Also du lehrst in deiner Denk-lehre nicht vom bloßen Denken, sondern du unterwirfst dasselbeauch einem anderen, ausser ihm liegenden Gesetze der Wirklichkeit?Woher hast du denn dieses Gesetz? Und wie kommt es in deineDenklehre? Kurz, und alles dies geschenkt; die Logik ist ledig-lich empirisch, das Denken ist, und es ist so, laut meiner Selbst-anschauung, und damit gut. Solche Logik ist Empirie.",
+    "terms_used": [
+      "منطق",
+      "واقعیت",
+      "تضاد",
+      "امکان تفکر",
+      "امر بالفعل",
+      "فعلیت",
+      "تفکر محض",
+      "تجربی"
+    ],
+    "review_notes": "اصلاح معادل فعلی/بالفعل برای انطباق با واژه‌نامه (Wirklichkeit/فعلیت یا بالفعل)."
   },
   {
     "id": "FNW1-p00958",
@@ -16083,8 +16223,20 @@
     "work": "FNW1",
     "edition_ref": "S. 322",
     "de": "Ich will bei diesem Punkte einen Augenblick verweilen; denner scheint mir dem Beweise, daß alle Philosophie W. = L. seinmüsse, den ich hier schon sehr scharf herausgehoben habe, eineneue Klarheit geben zu können. Alle Spiritualisten, die deutscheLeibnitz = Wolfische Schule, und die unter den Alten, deren Geistdurch diese fortgepflanzt wurde, haben dies ernstlich geläugnet,und mußten es wohl; denn sie wollten sich durch das Denken zudem absolut nicht Empirischen, Nothwendigen und Uebersinnlichenerheben, worin sie Recht haben, und mit uns übereinstimmen.Aber bei dieser Behauptung, daß ihr Denken nicht empirisch sei,blieb ihnen nur die dreiste Versicherung, die Nachweisung, daßausserdem das Denken nicht so gebraucht werden könnte, und wasdas einzig Bedeutende war, ihr dunkles Gefühl von dem eigent-lichen Wesen des Denkens übrig. Andere, und an ihrer Spitzeder Engländer Locke, getrauten sich, durch keinen geistigenWunsch geblendet, hinzusehen, wie sich die Sache verhalte, undfanden, daß auf diese Weise das Denken lediglich empirisch wahr-genommen sei, wofür ihrem Scharfsinne und ihrer EhrlichkeitAchtung gebührt; waren aber nachher gleichwohl so inconsequent,daß sie mit diesem auf dem Gebiete der Sinnlichkeit entstandenenDenken dies Gebiet verlassen, und ein Uebersinnliches sich an-schaffen wollten, durch welche Inconsequenz sie sich des Ruhmes,den wir ihnen für den ersten Punkt gern zollten, wieder auf eineschmähliche Weise verlustig machten. Dieser Streit war es nuneigentlich, den Kant, dessen Scharfsinne sich das auf beidenSeiten befindliche Unrecht nicht verbergen konnte, schlichten wollte. Seine Frage war deshalb: wie ist eine Erkenntniß des Uebersinn-lichen möglich, und wie muß das Denken genommen werden,um als Organ solcher Erkenntniß angesehen werden zu können?Die runde und klare Antwort auf diese Frage wollte sich freilichin der Kantischen Untersuchung nicht ergeben; es blieb beim hinund her und daran herum Reden, und man war ungewisser alszuvor: doch ergab sich aus ihr der Gewinn, daß beiläufig diePrämissen für die Beantwortung gegeben wurden, für den, dersie nur besser als der erste Urheber zusammenzustellen wußte.Das, besonders erst seit Kant sich offenbarende Resultat für dieVerständigern, die es doch nicht in dem Grade waren, um ausden Kantischen Prämissen sich die Antwort selbst zu finden, warein Skepticismus, wie ich ihn oben beschrieben habe, eine gänz-liche Verzichtleistung auf die Beantwortung der Frage, von wel-cher man durch diesen letzten glänzenden Versuch belehrt zu seinglaubte, daß sie durchaus unbeantwortbar sei, und ruhige Erge-bung in dies Räthsel. — Gott, der nicht zufolge ihrer Philoso-phie, sondern ihres Katechismus, vorausgesetzt und als Weltschö-pfer vorausgesetzt wurde, habe den menschlichen Verstand nuneinmal so eingerichtet, und es sei durchaus unnütz, sich darüberweiter die Köpfe zu zerbrechen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من می‌خواهم لحظه‌ای در این نکته درنگ کنم؛ زیرا به نظر می‌رسد این امر می‌تواند به برهانی که من در اینجا با تأکید بسیار برجسته کرده‌ام — مبنی بر اینکه همه‌ی فلسفه باید W. = L. باشد — روشنیِ تازه‌ای ببخشد. همه‌ی روحانیون [Spiritualisten]، یعنی مکتب آلمانی لایبن‌تس-ولف، و از میانینی که قدما، که روحِ [Geist] آن‌ها از این طریق تداوم یافته است، این امر را به جد انکار کرده‌اند، و البته ناچار نیز چنین بودند؛ زیرا آن‌ها می‌خواستند از طریق تفکر به سوی امری کاملاً غیراتجربی، ضروری و ماورای‌طبیعی [übersinnlich] تعالی یابند [erheben]، که در این امر حق دارند و با ما موافقند. اما با این ادعا که تفکرِ آن‌ها تجربی نیست، تنها همان ادعای بی‌پروا، نشان دادنِ این امر که بر این اساس تفکر نمی‌تواند چنین به کار رود، و آنچه تنها امر بااهمیت بود، احساسِ مبهمِ آن‌ها از ذاتِ راستینِ تفکر برایشان باقی ماند. دیگران، و در رأس آن‌ها لاکِ انگلیسی، بدون اینکه توسط هیچ تمنای روحی فریب بخورند، جرأت کردند نگاه کنند که امر واقع چگونه است، و دریافتند که بدین طریق تفکر صرفاً به مثابه امری به‌لحاظ حسی دریافت‌شده و ادراک حسی [Wahrnehmung] است، که از این رو شایسته‌ی احترام به تیزهوشی و صداقتِ آن‌هاست؛ اما با این حال پس از آن چنان تناقض‌وار [inconsequent] بودند که می‌خواستند با این تفکرِ پدیدآمده در حوزه‌ی حسانیت، این حوزه را ترک کنند و برای خود امری ماورای‌طبیعی فراهم آورند؛ از طریق همین تناقض‌ورزی، آن‌ها به شیوه‌ای خفت‌بار آن شهرتی را که ما با اشتیاق برای نکته‌ی نخست نثارشان کرده بودیم، دوباره از کف دادند. در واقع همین مناقشه بود که کانت — که نادرستیِ موجود در هر دو سو بر تیزهوشیِ او پوشیده نمی‌ماند — می‌خواست آن را حل‌وفصل کند. از این رو پرسشِ او چنین بود: شناختِ ماورای‌طبیعی چگونه ممکن است، و تفکر چگونه باید در نظر گرفته شود تا بتواند به عنوان ارگانِ چنین شناختی محسوب گردد؟ البته پاسخِ صریح و روشن به این پرسش در کاوشِ کانتی حاصل نشد؛ کار به این سو و آن سو و سخن‌گفتن در حاشیه‌ی آن انجامید و نامطمئن‌تر از پیش شد: اما از آن این دستاورد حاصل شد که مقدماتِ پاسخ‌گویی تلویحاً برای کسی فراهم شد که می‌دانست آن‌ها را بهتر از آفریننده‌ی نخستینِ‌شان در کنار هم بچیند. پیامدِ آشکارشده، به‌ویژه از زمان کانت به این سو، برای فاهمه‌مندان [Verständigen] که البته نه در آن حد بودند که بتوانند از مقدماتِ کانتی پاسخ را برای خود بیابند، شک‌گرایی‌ای بود همچون آنچه من در بالا توصیف کردم، یعنی چشم‌پوشیِ تام از پاسخ‌گویی به پرسشی که گمان می‌رفت با این آخرین تلاشِ درخشان آموخته شده است که کاملاً پاسخ‌ناپذیر است، و تسلیمِ آرام به این معما. — خدا، که نه به واسطه‌ی فلسفه‌ی آن‌ها، بلکه بر اساسِ کاتِکیسْمِ [تعالیم دینی] آن‌ها، پیش‌فرض گرفته شده و به عنوان آفریدگار جهان پیش‌فرض گرفته شده بود، فاهمه‌ی انسانی را بالاخره چنین سامان داده بود، و کاملاً بیهوده است که انسان سرِ خود را بیش از پیش برای آن به درد آورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich will bei diesem Punkte einen Augenblick verweilen; denner scheint mir dem Beweise, dass alle Philosophie W. = L. seinmüsse, den ich hier schon sehr scharf herausgehoben habe, eineneue Klarheit geben zu können. Alle Spiritualisten, die deutscheLeibnitz = Wolfische Schule, und die unter den Alten, deren Geistdurch diese fortgepflanzt wurde, haben dies ernstlich geläugnet,und mußten es wohl; denn sie wollten sich durch das Denken zudem absolut nicht Empirischen, Nothwendigen und Uebersinnlichenerheben, worin sie Recht haben, und mit uns übereinstimmen.Aber bei dieser Behauptung, dass ihr Denken nicht empirisch sei,blieb ihnen nur die dreiste Versicherung, die Nachweisung, dassausserdem das Denken nicht so gebraucht werden könnte, und wasdas einzig Bedeutende war, ihr dunkles Gefühl von dem eigent-lichen Wesen des Denkens übrig. Andere, und an ihrer Spitzeder Engländer Locke, getrauten sich, durch keinen geistigenWunsch geblendet, hinzusehen, wie sich die Sache verhalte, undfanden, dass auf diese Weise das Denken lediglich empirisch wahr-genommen sei, wofür ihrem Scharfsinne und ihrer EhrlichkeitAchtung gebührt; waren aber nachher gleichwohl so inconsequent,dass sie mit diesem auf dem Gebiete der Sinnlichkeit entstandenenDenken dies Gebiet verlassen, und ein Uebersinnliches sich an-schaffen wollten, durch welche Inconsequenz sie sich des Ruhmes,den wir ihnen für den ersten Punkt gern zollten, wieder auf eineschmähliche Weise verlustig machten. Dieser Streit war es nuneigentlich, den Kant, dessen Scharfsinne sich das auf beidenSeiten befindliche Unrecht nicht verbergen konnte, schlichten wollte. Seine Frage war deshalb: wie ist eine Erkenntnis des Uebersinn-lichen möglich, und wie muß das Denken genommen werden,um als Organ solcher Erkenntnis angesehen werden zu können?Die runde und klare Antwort auf diese Frage wollte sich freilichin der Kantischen Untersuchung nicht ergeben; es blieb beim hinund her und daran herum Reden, und man war ungewisser alszuvor: doch ergab sich aus ihr der Gewinn, dass beiläufig diePrämissen für die Beantwortung gegeben wurden, für den, dersie nur besser als der erste Urheber zusammenzustellen wußte.Das, besonders erst seit Kant sich offenbarende Resultat für dieVerständigern, die es doch nicht in dem Grade waren, um ausden Kantischen Prämissen sich die Antwort selbst zu finden, warein Skepticismus, wie ich ihn oben beschrieben habe, eine gänz-liche Verzichtleistung auf die Beantwortung der Frage, von wel-cher man durch diesen letzten glänzenden Versuch belehrt zu seinglaubte, dass sie durchaus unbeantwortbar sei, und ruhige Erge-bung in dies Räthsel. — Gott, der nicht zufolge ihrer Philoso-phie, sondern ihres Katechismus, vorausgesetzt und als Weltschö-pfer vorausgesetzt wurde, habe den menschlichen Verstand nuneinmal so eingerichtet, und es sei durchaus unnütz, sich darüberweiter die Köpfe zu zerbrechen.",
+    "terms_used": [
+      "روح",
+      "ذات",
+      "تفکر",
+      "تجربی",
+      "ماورای‌طبیعی",
+      "ادراک حسی",
+      "کانت",
+      "فاهمه"
+    ],
+    "review_notes": "اصلاح Wahrnehmung به «ادراک حسی» و Verstand/Verständigen به حوزه‌های مربوط به فاهمه مطابق واژه‌نامه."
   },
   {
     "id": "FNW1-p00959",
@@ -16092,8 +16244,16 @@
     "work": "FNW1",
     "edition_ref": "S. 323",
     "de": "So die Verständigen, unter denen es die Freimüthigen sa-gen, die Andern zwar nicht, aber so denken und handeln. Dennvon dem andern Volke, die Phantasiren für Philosophiren, undihre Einfälle für Gedanken halten, Naturphilosophen, Aesthetiker,und die dieser Zucht sind, ist nicht die Rede: das ist ein possen-haftes Zwischenspiel in dem großen Fortgange der Entwickelungdes menschlichen Geistes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چنین است حالِ فاهمه‌مندان [Verständigen]؛ در میان آن‌ها کسانی که صریح‌اللهجه‌اند آن را به زبان می‌آورند، و دیگران نه، اما چنین می‌اندیشند و عمل می‌کنند. زیرا از آن گروهِ دیگر، کسانی که خیال‌بافی را فلسفه‌ورزی و ایده پردازی‌های خود را تفکر می‌پندارند، یعنی طبیعیونِ فلسفی، زیباشناسان، و هم‌طیفانِ آن‌ها، سخنی در میان نیست: این میان‌پرده‌ای دلقک‌وار در روندِ عظیمِ تکاملِ روحِ [Geist] انسانی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "So die Verständigen, unter denen es die Freimüthigen sa-gen, die Andern zwar nicht, aber so denken und handeln. Dennvon dem andern Volke, die Phantasiren für Philosophiren, undihre Einfälle für Gedanken halten, Naturphilosophen, Aesthetiker,und die dieser Zucht sind, ist nicht die Rede: das ist ein possen-haftes Zwischenspiel in dem großen Fortgange der Entwickelungdes menschlichen Geistes.",
+    "terms_used": [
+      "فاهمه",
+      "روح",
+      "فلسفه‌ورزی",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد. سازگاری با واژه‌نامه برای Geist و قشر فاهمه‌مند."
   },
   {
     "id": "FNW1-p00960",
@@ -16101,8 +16261,16 @@
     "work": "FNW1",
     "edition_ref": "S. 323",
     "de": "Jene haben es geläugnet, daß das Denken der Logik undaller logischen Philosophie nur empirisch gegeben werde; diese ha-ben es behauptet; ein Dritter hat pro et contra gesprochen;Niemand aber hat recht vernommen, was? Wir haben es soeben auch behauptet. Getrauen wir uns wohl den Beweis mitder Evidenz zu führen, daß von Keinem, der ihn nur verstanden,etwas Verständiges dagegen erwiedert werden könne? — Ichdenke: ja!",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن گروه انکار کرده‌اند که تفکرِ منطق و همه‌ی فلسفه‌ی منطقی صرفاً به‌طبیعتِ تجربی داده شده است؛ این گروه آن را ادعا کرده‌اند؛ شخص سومی له و علیه سخن گفته است؛ اما هیچ‌کس به‌درستی درنیافته است که چه؟ ما نیز همین‌جا آن را ادعا کرده‌ایم. آیا جرأت می‌کنیم برهان را با چنان بداهتی اقامه کنیم که هیچ‌کس، به شرط آنکه آن را فهمیده باشد، نتوانسته باشد پاسخِ معقولی در ردِ آن بدهد؟ — من می‌اندیشم: آری!",
+    "status": "ai_reviewed",
+    "de_normalized": "Jene haben es geläugnet, dass das Denken der Logik undaller logischen Philosophie nur empirisch gegeben werde; diese ha-ben es behauptet; ein Dritter hat pro et contra gesprochen;Niemand aber hat recht vernommen, was? Wir haben es soeben auch behauptet. Getrauen wir uns wohl den Beweis mitder Evidenz zu führen, dass von Keinem, der ihn nur verstanden,etwas Verständiges dagegen erwiedert werden könne? — Ichdenke: ja!",
+    "terms_used": [
+      "منطق",
+      "فلسفه",
+      "برهان",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00961",
@@ -16110,8 +16278,17 @@
     "work": "FNW1",
     "edition_ref": "S. 324",
     "de": "Wenn Einer Ihnen sagt: ich denke, und Sie sich unterfan-gen, ihm die Frage zu stellen: Ei, woher weißt du das? Waskann er antworten? Nichts, als: ich weiß es eben, kurz undgut so ist's, aus keinem weitern Grunde; und ich weiß dafürkeinen Grund anzuführen. Er hat darum ausgesagt ein faktisches,ein Faktum schlechthin setzendes Selbstbewußtsein: als im Zustandedes Denkens. Ein Faktum ohne Grund: dies ist uns genug!Also Wahrnehmung. Hinzusetzen können wir, daß diese faktischeSelbstanschauung der innere Sinn ist. Sein Denken darum,und seine Ueberzeugung und Behauptung, daß ein Denken sei,ist eine Wahrnehmung durch diesen inneren Sinn. Hat er dieWortscheu, und verdrießt ihn: Sinn und Wahrnehmung; so kön-nen wir ihm auch das schenken. Indem er uns geantwortet, daßer von seinem Denken eben wisse, und gewollt, daß wir es da-mit gut sein lassen, hat er uns Alles gestanden, was wir wollten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر کسی به شما بگوید: من می‌اندیشم، و شما به خود جرأت دهید که این پرسش را با او در میان بگذارید: هان، این را از کجا می‌دانی؟ او چه می‌تواند پاسخ دهد؟ هیچ، جز اینکه: همین‌طور می‌دانم، کوتاه و بی‌پیرایه قضیه همین است، بدون هیچ دلیلِ دیگری؛ و من دلیلی برای ارائه در این باب نمی‌شناسم. از این رو او خودآگاهی را بیان کرده است که امری فاکتیک است، فاکتومی است که به‌سادگی نهاده [setzend] می‌شود: یعنی به مثابه قرار داشتن در وضعیتِ تفکر. فاکتومی بدونِ دلیل: این برای ما کفایت می‌کند! بنابراین، ادراک حسی [Wahrnehmung]. می‌توانیم بیفزاییم که این خودشهودگریِ فاکتیک، حسِ درونی است. از این رو، تفکرِ او، و باور و ادعای او مبنی بر اینکه تفکری هست، ادراکی حسی است از طریقِ این حس درونی. اگر او واژه‌گریز است و از «حس» و «ادراک حسی» ملول می‌شود؛ می‌توانیم این را هم به او ببخشیم. او با پاسخ دادن به ما به اینکه از تفکرِ خود به‌سادگی آگاه است و می‌خواهد که ما به همین قناعت کنیم، همه‌ی آنچه را که می‌خواستیم به ما اعتراف کرده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn Einer Ihnen sagt: ich denke, und Sie sich unterfan-gen, ihm die Frage zu stellen: Ei, woher weißt du das? Waskann er antworten? Nichts, als: ich weiß es eben, kurz undgut so ist's, aus keinem weitern Grunde; und ich weiß dafürkeinen Grund anzuführen. Er hat darum ausgesagt ein faktisches,ein Faktum schlechthin setzendes Selbstbewußtsein: als im Zustandedes Denkens. Ein Faktum ohne Grund: dies ist uns genug!Also Wahrnehmung. Hinzusetzen können wir, dass diese faktischeSelbstanschauung der innere Sinn ist. Sein Denken darum,und seine Ueberzeugung und Behauptung, dass ein Denken sei,ist eine Wahrnehmung durch diesen inneren Sinn. Hat er dieWortscheu, und verdrießt ihn: Sinn und Wahrnehmung; so kön-nen wir ihm auch das schenken. Indem er uns geantwortet, dasser von seinem Denken eben wisse, und gewollt, dass wir es da-mit gut sein lassen, hat er uns Alles gestanden, was wir wollten.",
+    "terms_used": [
+      "من",
+      "نهادن",
+      "خودآگاهی",
+      "ادراک حسی",
+      "شهود"
+    ],
+    "review_notes": "اصلاح Wahrnehmung به «ادراک حسی» و حفظ اصطلاحات نهادن/نهاده‌شدن (Setzen) متناسب با واژه‌نامه فیشته‌ای."
   },
   {
     "id": "FNW1-p00962",
@@ -16119,8 +16296,17 @@
     "work": "FNW1",
     "edition_ref": "S. 324",
     "de": "Also der Charakter der gemeinen Logik und aller daher er-sprießenden Philosophie ist, daß sie das Denken hat als ein blo-ßes Faktum des Selbstbewußtseins; daß aber Jemand dies nichtinne wird, und darum auch die Folgen nicht inne wird, kannwohl sein; in jener Lage waren die Spiritualisten. Sie warensich ihres Denkens so fest bewußt, daß sie sich die Frage, wohersie es denn wüßten, nicht stellten, und ein Anderer stellte sieihnen auch nicht. Da nun ihr Bewußtsein und das Bewußteihnen concrescirte, so übertrugen sie leicht die von ihnen gefühltehöhere und übersinnliche Natur des Bewußten auch auf die Weiseseines Bewußtseins. Ueberdies wird eben der Charakter einesEtwas nur im Gegensatze klar, wenn das andere Glied, und soder ganze Gegensatz gegeben ist. Das Denken, als bloß wahr-genommen, konnte nicht füglich einleuchten, bis es auf eine an-dere Weise, nicht durch die Wahrnehmung, gefaßt wurde. Dasaber ist, sobald nur diese Täuschung gehoben ist, klar, daß einsolches, nur für den Sinn vorhandenes Denken, selbst Gegen-stand des Sinnes, im Sinne bleibt, und daß es ein Widerspruchist, dasselbe Rechenschaft ablegen zu lassen über das Uebersinnliche.So betrachtet Kant das Denken in seiner Kritik der reinenVernunft; oder der theoretischen: er dachte wohl damals nicht an - 325 die praktische: und dies lieferte denn das höchst anstößige Resultatdieser Kritik, welches zu Kants Glücke nur niemals recht ver-standen worden ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، ویژگی منطق عام و همه‌ی فلسفه‌ای که از آن سرچشمه می‌گیرد، این است که تفکر را به منزله‌ی یک فاکتومِ محضِ خودآگاهی در اختیار دارد؛ اما اینکه کسی متوجه این امر نمی‌شود و در نتیجه پیامدهای آن را نیز درک نمی‌کند، کاملاً امکان‌پذیر است؛ روحانی‌مسلکان در چنین موقعیتی بودند. آن‌ها چنان به صراحت از تفکر خویش آگاه بودند که این پرسش را که آن را از کجا می‌دانند، برای خود مطرح نکردند و دیگران نیز آن را برایشان مطرح نکردند. از آنجا که آگاهی آن‌ها و امرِ آگاهی‌یافته با یکدیگر متحد و درهم‌آمیخته شده بودند، آن‌ها به آسانی طبیعتِ به زعمِ خود برتر و فرامادیِ امرِ آگاهی‌یافته را نیز به شیوه‌ی آگاهیِ آن منتقل کردند. گذشته از این، ویژگیِ یک چیز تنها در تقابل با آن روشن می‌شود که دیگر رکنِ آن، و بدین سان کلِ آن تقابل، داده شود. تفکر، به مثابه امری که صرفاً ادراک حسی شده است، نمی‌تواند به قدرِ کافی روشن و مبرهن گردد، مگر آنکه به گونه‌ای دیگر، و نه از طریقِ ادراک حسی، درک شود. اما به محض اینکه این توهم برطرف شود، این امر روشن می‌گردد که چنین تفکری که تنها برای حس موجود است، خود در قلمروِ حس باقی می‌ماند، و این یک تناقض است که از همان تفکر بخواهیم درباره‌ی امرِ فرامادی پاسخگو باشد. کانت تفکر را در کتابِ «نقد عقل محض» یا همان عقل نظری بدین سان ملاحظه می‌کند: او احتمالاً در آن زمان به عقل عملی نمی‌اندیشید؛ و این امر در واقع نتیجه‌ی بسیار زننده‌ی این نقد را به بار آورد که به خوش‌بختیِ کانت، هرگز به درستی فهمیده نشده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also der Charakter der gemeinen Logik und aller daher er-sprießenden Philosophie ist, dass sie das Denken hat als ein blo-ßes Faktum des Selbstbewußtseins; dass aber Jemand dies nichtinne wird, und darum auch die Folgen nicht inne wird, kannwohl sein; in jener Lage waren die Spiritualisten. Sie warensich ihres Denkens so fest bewußt, dass sie sich die Frage, wohersie es denn wüßten, nicht stellten, und ein Anderer stellte sieihnen auch nicht. Da nun ihr Bewußtsein und das Bewußteihnen concrescirte, so übertrugen sie leicht die von ihnen gefühltehöhere und übersinnliche Natur des Bewußten auch auf die Weiseseines Bewußtseins. Ueberdies wird eben der Charakter einesEtwas nur im Gegensatze klar, wenn das andere Glied, und soder ganze Gegensatz gegeben ist. Das Denken, als bloß wahr-genommen, konnte nicht füglich einleuchten, bis es auf eine an-dere Weise, nicht durch die Wahrnehmung, gefaßt wurde. Dasaber ist, sobald nur diese Täuschung gehoben ist, klar, dass einsolches, nur für den Sinn vorhandenes Denken, selbst Gegen-stand des Sinnes, im Sinne bleibt, und dass es ein Widerspruchist, dasselbe Rechenschaft ablegen zu lassen über das Uebersinnliche.So betrachtet Kant das Denken in seiner Kritik der reinenVernunft; oder der theoretischen: er dachte wohl damals nicht an - 325 die praktische: und dies lieferte denn das höchst anstößige Resultatdieser Kritik, welches zu Kants Glücke nur niemals recht ver-standen worden ist.",
+    "terms_used": [
+      "فاهمه",
+      "خودآگاهی",
+      "ادراک حسی",
+      "داده",
+      "فرامادی"
+    ],
+    "review_notes": "اصلاح افتادگی جزئی در ترجمه عبارت مربوط به پرسش‌نکردن دیگران و تنظیم دقیق‌تر جملات."
   },
   {
     "id": "FNW1-p00963",
@@ -16128,8 +16314,16 @@
     "work": "FNW1",
     "edition_ref": "S. 325",
     "de": "Wie soll nun der Philosophie, wenn sie gleichwohl, und,worauf es eigentlich ankommt, das von ihr vertretene und ver-theidigte wirkliche Wissen, Anspruch macht auf eine übersinnlicheErkenntniß, geholfen werden? Was hätte Kant, der den Feh-ler deutlich einsah, der Philosophie rathen sollen? Wenn manes weiß, ist es unendlich leicht! Eben Wissenschaft zu sein;genetische Erkenntniß, nicht faktische; das Denken nicht zu fin-den als ein Gegebenes, sondern es einzusehen aus einem Gesetzeals ein nothwendiges. Oder eben selber zu denken im Philoso-phiren, nicht zu beobachten; und zwar das Denken selber zu den-ken, d. i. es in der Nothwendigkeit seines faktischen Seins, nichtin der bloßen Anschauung desselben zu finden. (Denn die gewöhn-liche Logik denkt nicht einmal das Denken, sie schaut es nuran, als ein Vorhandenes; und wir haben ihr eben noch zu vielEhre erwiesen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون چگونه باید به فلسفه یاری رساند، حال آنکه فلسفه - با وجود این و به رغمِ آنچه که در اساس اهمیت دارد - ادعای شناختِ فرامادی را دارد، یعنی همان دانشِ واقعی‌ای را که خودش آن را نمایندگی و از آن دفاع می‌کند؟ کانت، که به روشنی خطا را تشخیص داده بود، چه چیزی را باید به فلسفه پیشنهاد می‌کرد؟ اگر انسان آن را بداند، کار بی‌نهایت آسان است! اینکه اساساً علم باشد؛ شناختی ژنتیکی، نه فاکتیک؛ تفکر را نه به منزله‌ی امری داده‌شده یافت، بلکه آن را از رهگذرِ یک قانون به مثابه امری ضروری فهمید. یا اینکه اصلاً خود در مقامِ فیلسوف بیندیشد، نه اینکه صرفاً نظاره کند؛ و به بیان دیگر، خودِ تفکر را بیندیشد، یعنی آن را در ضرورتِ هستیِ فاکتیکِ آن بیابد، نه در شهودِ محضِ آن. (زیرا منطقِ متعارف حتا تفکر را نمی‌اندیشد، بلکه آن را تنها به مثابه امری موجود شهود می‌کند؛ و ما پیش‌تر به آن بهای بسیار زیادی داده بودیم).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie soll nun der Philosophie, wenn sie gleichwohl, und,worauf es eigentlich ankommt, das von ihr vertretene und ver-theidigte wirkliche Wissen, Anspruch macht auf eine übersinnlicheErkenntnis, geholfen werden? Was hätte Kant, der den Feh-ler deutlich einsah, der Philosophie rathen sollen? Wenn manes weiß, ist es unendlich leicht! Eben Wissenschaft zu sein;genetische Erkenntnis, nicht faktische; das Denken nicht zu fin-den als ein Gegebenes, sondern es einzusehen aus einem Gesetzeals ein nothwendiges. Oder eben selber zu denken im Philoso-phiren, nicht zu beobachten; und zwar das Denken selber zu den-ken, d. i. es in der Nothwendigkeit seines faktischen Seins, nichtin der bloßen Anschauung desselben zu finden. (Denn die gewöhn-liche Logik denkt nicht einmal das Denken, sie schaut es nuran, als ein Vorhandenes; und wir haben ihr eben noch zu vielEhre erwiesen).",
+    "terms_used": [
+      "شناخت",
+      "داده",
+      "هستی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد. هماهنگ با واژه‌نامه."
   },
   {
     "id": "FNW1-p00964",
@@ -16137,8 +16331,11 @@
     "work": "FNW1",
     "edition_ref": "S. 325",
     "de": "Wie dies nun geschehe, haben wir gezeigt, denn wir habenes im Obigen gethan.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چگونگیِ وقوعِ این امر را اکنون نشان داده‌ایم، زیرا ما این کار را در مطالبِ پیشین انجام داده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie dies nun geschehe, haben wir gezeigt, denn wir habenes im Obigen gethan.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00965",
@@ -16146,8 +16343,16 @@
     "work": "FNW1",
     "edition_ref": "S. 325",
     "de": "Auf diese Weise ist nun unmittelbar klar, wie übersinnlicheErkenntniß möglich, und wie sie allein die rechte, eigentlicheund unmittelbare Erkenntniß sei. Das Denken ist nämlich dieunmittelbare Erscheinung des Uebersinnlichen, des Einen und ab-soluten Seins selbst; und dessen, des Denkens, oder der Erschei-nung Sein setzt erst das faktische und sinnliche. — Das Denkenund das Wahrnehmen sollte durch die Philosophie als Einheit be-griffen werden, was ganz richtig war. Alle Philosophie vor derW. - L. wollte das Denken zum faktischen Sein, zum sinnlichenmachen, durch eine Vergeistigung, was durchaus unmöglich ist;sie machte das faktische Sein zum Ersten, weil es ihr in der Zeitzuerst vorkam, und erklärte das Denken als eine Vergeistigungdes Sinnlichen. Die W. - L. kehrt es um, und leitet das Fakti-sche ab aus dem Denken, es ist das faktische Sein des Denkensselbst; und nun ist die Einheit der Wahrnehmung und des Den-kens durchaus begreiflich. Es ist aber auch begreiflich, — und in dieser Absicht erhob ich diese Untersuchung, — daß nur auf diesemWege die begreifliche Einheit zu Stande kommen konnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین ترتیب، اکنون مستقیماً روشن است که شناختِ فرامادی چگونه ممکن است و چگونه این شناخت، تنها شناختِ درست، اصیل و بیواسطه است. تفکر عبارت است از پدیدارِ بیواسطه‌ی امرِ فرامادی، یعنی خودِ هستیِ واحد و مطلق؛ و هستیِ این تفکر یا این پدیدار است که نخست هستیِ فاکتیک و حسی را می‌نهد. فلسفه باید تفکر و ادراک حسی را به منزله‌ی یک وحدت درک می‌کرد، که این کاملاً درست بود. تمام فلسفه‌ی پیش از W. - L. می‌خواست از طریقِ یک روحانی‌سازی، تفکر را به هستیِ فاکتیک و حسی بدل سازد، امری که کاملاً غیرممکن است؛ آن فلسفه هستیِ فاکتیک را به عنوانِ امرِ نخستین قرار داد، زیرا در زمان ابتدا به نظرِ آن می‌رسید، و تفکر را به مثابهِ روحانی‌سازیِ امرِ حسی تبیین کرد. W. - L. این وضعیت را معکوس می‌کند و امرِ فاکتیک را از تفکر مشتق می‌سازد؛ این امر، همان هستیِ فاکتیکِ خودِ تفکر است؛ و اکنون وحدتِ ادراک حسی و تفکر کاملاً قابل فهم است. اما این امر نیز قابل فهم است — و با این هدف بود که من این تحقیق را مطرح کردم — که تنها از این راه است که وحدتِ قابل فهم می‌تواند محقق شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf diese Weise ist nun unmittelbar klar, wie übersinnlicheErkenntnis möglich, und wie sie allein die rechte, eigentlicheund unmittelbare Erkenntnis sei. Das Denken ist nämlich dieunmittelbare Erscheinung des Uebersinnlichen, des Einen und ab-soluten Seins selbst; und dessen, des Denkens, oder der Erschei-nung Sein setzt erst das faktische und sinnliche. — Das Denkenund das Wahrnehmen sollte durch die Philosophie als Einheit be-griffen werden, was ganz richtig war. Alle Philosophie vor derW. - L. wollte das Denken zum faktischen Sein, zum sinnlichenmachen, durch eine Vergeistigung, was durchaus unmöglich ist;sie machte das faktische Sein zum Ersten, weil es ihr in der Zeitzuerst vorkam, und erklärte das Denken als eine Vergeistigungdes Sinnlichen. Die W. - L. kehrt es um, und leitet das Fakti-sche ab aus dem Denken, es ist das faktische Sein des Denkensselbst; und nun ist die Einheit der Wahrnehmung und des Den-kens durchaus begreiflich. Es ist aber auch begreiflich, — und in dieser Absicht erhob ich diese Untersuchung, — dass nur auf diesemWege die begreifliche Einheit zu Stande kommen konnte.",
+    "terms_used": [
+      "پدیدار",
+      "هستی",
+      "وحدت",
+      "ادراک حسی"
+    ],
+    "review_notes": "اصلاح معادل نامعتبر (W. - L. مخفف Wissenschaftslehre یعنی نظریه علم است و نباید به منطق اراده/حقیقت ترجمه شود) و انطباق با اصطلاحات."
   },
   {
     "id": "FNW1-p00966",
@@ -16155,8 +16360,14 @@
     "work": "FNW1",
     "edition_ref": "S. 326",
     "de": "XXIV. Vortrag. Die gemeine Logik hat gar nicht dasDenken, sondern ein Reproduktionsbild des Denkens, welches sienicht kennt, sondern für das Denken selbst hält. Diese Repro-duktion ist ein schlechthin sich machendes Faktum des innerenSinnes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتار بیست‌چهارم. منطق عام اصلاً تفکر را در اختیار ندارد، بلکه تصویرِ بازتولیدشده‌ای از تفکر را دارد که آن را نمی‌شناسد، بلکه آن را خودِ تفکر می‌پندارد. این بازتولید، فاکتومی از حس درونی است که به‌سادگی خود را می‌سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXIV. Vortrag. Die gemeine Logik hat gar nicht dasDenken, sondern ein Reproduktionsbild des Denkens, welches sienicht kennt, sondern für das Denken selbst hält. Diese Repro-duktion ist ein schlechthin sich machendes Faktum des innerenSinnes.",
+    "terms_used": [
+      "منطق",
+      "حس درونی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00967",
@@ -16164,8 +16375,27 @@
     "work": "FNW1",
     "edition_ref": "S. 326",
     "de": "Wir haben dies noch in einer höheren Bedeutung zu nehmen,als es gestern dargestellt worden. Da auch dies zur tiefern Einwei-hung in die Transscendentalphilosophie gehört, so ist es nicht zuübergehen! Wir haben eingesehen, das gesammte faktische Wissenist die bloße Form des faktischen Daseins der Erscheinung, die daist schlechthin dadurch, daß das Absolute ist. Sie ist darum undwird nicht, denn in ihr ist kein Werden. Was als Werden er-scheint, ist eben auch Bestimmung des seienden Bildes. Zu die-sem schlechthin seienden Wissen gehört auch die Reproduktion desLogikers, sein: ich denke, wie das von uns abgeleitete: ichstelle vor das sinnliche Objekt; wie unmittelbar daraus klar ist,daß diese Reproduktion ja im Objekt des innern Sinnes ist, undinnerhalb desselben sich begiebt. Diese Reproduktion darum, unddie Logik, und die gesammte auf eine solche faktische Logik sichstützende empirische Philosophie ist, wie sie ist; sie wird nicht.Alles dies, durch das Gesetz des faktischen Seins des Verstandesoder der Erscheinung können wir füglich nennen: Naturgesetz.Also durch das Naturgesetz, das faktische Gesetz, welches freilichein mannigfaltiges und sich abänderndes ist, weil es darstellt imBilde die Freiheit der Erscheinung: in allen diesen Veränderungenaber durchaus unter dem Wesensgesetze dieser faktischen Erschei-nung, daß sie durchaus nicht ausdrückt: was sie sei, sondernnur daß sie sei; nur ist und bleibt ein Bild ihres formalenSeins. Jene gesammte Philosophie ist darum ein bloßes Natur-erzeugniß, keineswegs eines der Freiheit. Freiheit ist, wenn dieErscheinung innerhalb ihres gegebenen Seins sich weiter bestimmt, 327 dies fallen lassend, und von ihm abstrahirend: aber diese Erhe-bung giebt allemal ein Bild ihres qualitativen Seins, (die rea-le, die Anschauung des Sittengesetzes;) ein Was, nicht einbloßes Daß. Sie sind alle Naturphilosophen, Naturalisten, ohnedie Freiheit und Besonnenheit der Kunst so gewachsen und ge-worden. (Jene Spiritualisten, Wolf und Leibnitz hätten diessehr übel genommen. So nicht gewisse Neuere: diese wollen gernsein begünstigte Naturen, und setzen darein ihren größten Ehr-geiz, Genies rühmen sie sich zu sein. So bescheiden sind wirnicht, wir wollen Geist sein, keines Mittelgliedes bedürfen; dieErscheinung des Einen, reinen Geistes, Gottes; das Produktwird aber nicht geben die Erscheinung einer Naturbegünstigung,sondern des freien Fleißes, die Besonnenheit herzustellen und zuerhalten).",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما باید این را در معنایی برتر از آنچه دیروز عرضه شد در نظر بگیریم. از آنجا که این نیز به ورود عمیق‌تر به فلسفهٔ استعلایی تعلق دارد، نباید از آن گذشت! ما دریافتیم که تمام دانشِ مبتنی بر واقعیت، صرفاً صورتِ هستیِ واقعیِ پدیدار است که صرفاً از این‌رو وجود دارد که مطلق هست. پدیدار به همین دلیل است و شدن نمی‌پذیرد، زیرا در آن هیچ شدنی وجود ندارد. آنچه به‌مثابهٔ شدن ظاهر می‌شود، آن نیز خود تعیّنِ تصویرِ هستنده است. به این دانشِ سراسر هستنده، بازتولیدِ منطق‌دان نیز تعلق دارد، یعنی: من می‌اندیشم؛ همان‌گونه که این حکمِ استخراج‌شده از سوی ماست: من ابژهٔ حسی را بازمی‌نمایانم؛ همچنان که بلافاصله از آن روشن می‌شود که این بازتولید در واقع در ابژهٔ حس درونی قرار دارد و در درونِ آن رخ می‌دهد. به همین دلیل، این بازتولید و منطق، و تمام فلسفهٔ تجربی که بر چنین منطقِ واقعی‌ای تکیه دارد، چنان‌که هست، هستند؛ آن‌ها شدن نمی‌پذیرند. همهٔ این‌ها را به واسطهٔ قانونِ هستیِ واقعیِ فاهمه یا پدیدار می‌توانیم به‌درستی قانونِ طبیعت بنامیم. بنابراین، به واسطهٔ قانونِ طبیعت، یعنی همان قانونِ واقعی که البته قانونی است متکثر و متغیر، زیرا آزادیِ پدیدار را در قالبِ تصویر به نمایش می‌گذارد: اما در همهٔ این دگرگونی‌ها، قویاً تحتِ قانونِ ذاتیِ این پدیدارِ واقعی، که به‌هیچ‌وجه بیان نمی‌کند چیست، بلکه تنها بیان می‌کند که هست؛ و فقط تصویرِ هستیِ صوریِ خویش است و بس. از این رو، تمام آن فلسفه صرفاً یک فرآوردهٔ طبیعی است و به‌هیچ‌وجه محصولِ آزادی نیست. آزادی هنگامی است که پدیدار در درونِ هستیِ داده‌شدهٔ خویش بیشتر تعیین یابد، این هستی را وانهد و از آن انتزاع کند: اما این اعتلا همواره تصویری از هستیِ کیفیِ آن را به دست می‌دهد (یعنی وجه واقعی، شهودِ قانونِ اخلاقی)؛ یک «چه»، نه صرفاً یک «که». آن‌ها همگی فیلسوفانِ طبیعت‌اند، ناتورالیست‌اند، و بدونِ آزادی و تأملِ هنر پرورش نیافته و صیرورت نیافته‌اند. (آن مذهبیونِ روحانی، ولف و لایبنیتس، این را بسیار به دل می‌گرفتند. اما برخی متأخران چنین نیستند: آن‌ها مایلند طبیعت‌های برگزیده باشند و بزرگ‌ترین غرورِ خود را در این می‌گذارند که لافِ نابغه بودن بزنند. ما چندان متواضع نیستیم، ما می‌خواهیم روح باشیم، و به هیچ واسطه‌ای نیازمند نباشیم؛ پدیدارِ روحِ واحد و خالص، یعنی خدا؛ اما فرآورده، پدیدارِ برگزیدگیِ طبیعی را به دست نخواهد داد، بلکه [پدیدارِ] تلاشِ آزادی را خواهد داد که همان پدید آوردن و حفظ کردنِ تأمل است).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben dies noch in einer höheren Bedeutung zu nehmen,als es gestern dargestellt worden. Da auch dies zur tiefern Einwei-hung in die Transzendentalphilosophie gehört, so ist es nicht zuübergehen! Wir haben eingesehen, das gesammte faktische Wissenist die bloße Form des faktischen Daseins der Erscheinung, die daist schlechthin dadurch, dass das Absolute ist. Sie ist darum undwird nicht, denn in ihr ist kein Werden. Was als Werden er-scheint, ist eben auch Bestimmung des seienden Bildes. Zu die-sem schlechthin seienden Wissen gehört auch die Reproduktion desLogikers, sein: ich denke, wie das von uns abgeleitete: ichstelle vor das sinnliche Objekt; wie unmittelbar daraus klar ist,dass diese Reproduktion ja im Objekt des innern Sinnes ist, undinnerhalb desselben sich begiebt. Diese Reproduktion darum, unddie Logik, und die gesammte auf eine solche faktische Logik sichstützende empirische Philosophie ist, wie sie ist; sie wird nicht.Alles dies, durch das Gesetz des faktischen Seins des Verstandesoder der Erscheinung können wir füglich nennen: Naturgesetz.Also durch das Naturgesetz, das faktische Gesetz, welches freilichein mannigfaltiges und sich abänderndes ist, weil es darstellt imBilde die Freiheit der Erscheinung: in allen diesen Veränderungenaber durchaus unter dem Wesensgesetze dieser faktischen Erschei-nung, dass sie durchaus nicht ausdrückt: was sie sei, sondernnur dass sie sei; nur ist und bleibt ein Bild ihres formalenSeins. Jene gesammte Philosophie ist darum ein bloßes Natur-erzeugniß, keineswegs eines der Freiheit. Freiheit ist, wenn dieErscheinung innerhalb ihres gegebenen Seins sich weiter bestimmt, 327 dies fallen lassend, und von ihm abstrahirend: aber diese Erhe-bung giebt allemal ein Bild ihres qualitativen Seins, (die rea-le, die Anschauung des Sittengesetzes;) ein Was, nicht einbloßes Daß. Sie sind alle Naturphilosophen, Naturalisten, ohnedie Freiheit und Besonnenheit der Kunst so gewachsen und ge-worden. (Jene Spiritualisten, Wolf und Leibnitz hätten diessehr übel genommen. So nicht gewisse Neuere: diese wollen gernsein begünstigte Naturen, und setzen darein ihren größten Ehr-geiz, Genies rühmen sie sich zu sein. So bescheiden sind wirnicht, wir wollen Geist sein, keines Mittelgliedes bedürfen; dieErscheinung des Einen, reinen Geistes, Gottes; das Produktwird aber nicht geben die Erscheinung einer Naturbegünstigung,sondern des freien Fleißes, die Besonnenheit herzustellen und zuerhalten).",
+    "terms_used": [
+      "فلسفهٔ استعلایی",
+      "صورت",
+      "پدیدار",
+      "شدن",
+      "تعیّن",
+      "هستنده",
+      "ابژه",
+      "فاهمه",
+      "آزادی",
+      "انتزاع",
+      "شهود",
+      "طبیعت",
+      "فرآورده",
+      "روح",
+      "تأمل"
+    ],
+    "review_notes": "اصلاحات واژگانی دقیقاً مطابق واژه‌نامه (به‌ویژه تبدیل هشیاری تأملی به تأمل برای Besonnenheit و رعایت دقیق سایر اصطلاحات پایه کانتی-فیشته‌ای)."
   },
   {
     "id": "FNW1-p00968",
@@ -16173,8 +16403,16 @@
     "work": "FNW1",
     "edition_ref": "S. 327",
     "de": "Es ist darum klar 1): und dadurch wird unsere ganze Be-merkung wieder klarer, daß ihr erster Satz: ich denke, ganz undgar falsch ist. Wie kann ihr Ich denken? Sie haben kein Ich.Die Wahrheit ist, daß die absolute Erscheinung sich darstellt iminneren Sinne, (und dieser ist ihr Ich;) als ein denkendesIch: im inneren Sinne, als einem stehenden und festen Bilde.Erst wenn sie diesen ihren Sinn mit ihrem vorgespiegelten den-kenden Ich entstehen sähen, und so sich über alle Natur zumGrunde derselben erhöben, würden sich zum wahren Ich, d. i.zur absoluten Erscheinung aus Gott kommen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو روشن است ۱): و از این طریق کلِ ملاحظهٔ ما دوباره روشن‌تر می‌شود که حکمِ نخستِ آن یعنی: «من می‌اندیشم»، سراسر نادرست است. «منِ» آن‌ها چگونه می‌تواند بیندیشد؟ آن‌ها هیچ «من»ی ندارند. حقیقت این است که پدیدارِ مطلق در حسِ درونی (و این همان «منِ» آن‌هاست) به‌مثابهٔ یک «منِ» اندیشنده جلوه‌گر می‌شود: در حسِ درونی، به‌مثابهٔ تصویری ایستا و استوار. تنها زمانی که آن‌ها این حسِ خود را همراه با آن «منِ» اندیشندِ متورم‌شده‌شان در حالِ تکوین می‌دیدند، و بدین‌سان فراتر از تمامِ طبیعت به بنیادِ آن صعود می‌کردند، به «منِ» حقیقی، یعنی به پدیدارِ مطلق از طریقِ خداوند می‌رسیدند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist darum klar 1): und dadurch wird unsere ganze Be-merkung wieder klarer, dass ihr erster Satz: ich denke, ganz undgar falsch ist. Wie kann ihr Ich denken? Sie haben kein Ich.Die Wahrheit ist, dass die absolute Erscheinung sich darstellt iminneren Sinne, (und dieser ist ihr Ich;) als ein denkendesIch: im inneren Sinne, als einem stehenden und festen Bilde.Erst wenn sie diesen ihren Sinn mit ihrem vorgespiegelten den-kenden Ich entstehen sähen, und so sich über alle Natur zumGrunde derselben erhöben, würden sich zum wahren Ich, d. i.zur absoluten Erscheinung aus Gott kommen.",
+    "terms_used": [
+      "پدیدار",
+      "من",
+      "حس درونی",
+      "طبیعت"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00969",
@@ -16182,8 +16420,15 @@
     "work": "FNW1",
     "edition_ref": "S. 327",
     "de": "2) Unmittelbar klar ist die Folgerung: da diese Logik (unddie auf sie gegründete Philosophie) empirisch ist, so ist sie ebennicht Wissenschaft. Es ist sonderbar, und eine offenbare Incon-sequenz, daß Kant sie dafür gelten läßt. Wie wollte er dennPlatz erhalten zu seiner Kritik, und zu seiner transscendentalenLogik, welche dieselbe Frage behandelt, wie auch die gewöhnlicheLogik, wenn die vor ihm vorhandene Logik das Phänomen schonbegründet hätte? Er hat sich blenden lassen durch die äussereForm der Wissenschaft, welche die Logik sich giebt; (wie es auchdamit steht, werden wir stückweise ersehen:) aber was kann diesbeweisen? Auf das Innere kommt es an. Man könnte dasSchuhmacherhandwerk in systematisch wissenschaftlicher Form vor- tragen, wie Wolf die Aufgabe, einen guten Mantel oder dauer-hafte Ziegel zu verfertigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) بلافاصله این نتیجه‌گیری روشن می‌شود: از آنجا که این منطق (و فلسفه‌ای که بر آن بنا شده) تجربی است، پس به‌طریق‌اولوی علم نیست. مایهٔ شگفتی و ناسازگاریِ آشکاری است که کانت اجازه می‌دهد این منطق معتبر شناخته شود. او چگونه می‌خواست برای نقدِ خود و برای منطقِ استعلاییِ خود که همان پرسشِ منطقِ عام را بررسی می‌کند، جایی باز کند، اگر منطقِ موجود پیش از او پدیدار را از پیش بنیان نهاده بود؟ او خود را فریفتهٔ صورتِ بیرونیِ علم ساخته است که منطق به خود می‌گیرد؛ (اینکه وضعِ آن نیز چگونه است، به تدریج خواهیم دید:) اما این چه چیزی را می‌تواند ثابت کند؟ امرِ درونی است که اهمیت دارد. انسان می‌تواند پیشهٔ کفاشی را در قالبی سیستماتیک و علمی عرضه کند، درست همان‌گونه که ولف وظیفهٔ ساختنِ یک پالتوی خوب یا آجرهای بادوام را عرضه کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Unmittelbar klar ist die Folgerung: da diese Logik (unddie auf sie gegründete Philosophie) empirisch ist, so ist sie ebennicht Wissenschaft. Es ist sonderbar, und eine offenbare Incon-sequenz, dass Kant sie dafür gelten läßt. Wie wollte er dennPlatz erhalten zu seiner Kritik, und zu seiner transzendentalenLogik, welche dieselbe Frage behandelt, wie auch die gewöhnlicheLogik, wenn die vor ihm vorhandene Logik das Phänomen schonbegründet hätte? Er hat sich blenden lassen durch die äussereForm der Wissenschaft, welche die Logik sich giebt; (wie es auchdamit steht, werden wir stückweise ersehen:) aber was kann diesbeweisen? Auf das Innere kommt es an. Man könnte dasSchuhmacherhandwerk in systematisch wissenschaftlicher Form vor- tragen, wie Wolf die Aufgabe, einen guten Mantel oder dauer-hafte Ziegel zu verfertigen.",
+    "terms_used": [
+      "منطق استعلایی",
+      "پدیدار",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00970",
@@ -16191,8 +16436,14 @@
     "work": "FNW1",
     "edition_ref": "S. 328",
     "de": "3) Die Logik ist Reproduktion des von der Anschauung abge-sonderten Denkens im ursprünglichen Wissen. Es ist darum klar,daß die Wahrheit und Richtigkeit des in ihr Aufgestellten sichdarauf gründet, ob sie eine richtige und treue Reproduktion sei,ob im wirklichen Wissen das Denken ebenso vorkomme, wie siees beschreibt, ob sie in ihrer Beschreibung Nichts davon nimmt,oder hinzuthut. Sie ist Bild, ein Bild aber hat kein Verdienst,als das der Treue, daß es Nichts sei durch sich selbst und fürsich selbst, sondern Alles durch das in ihm Abgebildete, und mitihm. Und so könnte demnach die Logik ihre Richtigkeit beweisennur durch eine Vergleichung mit dem in ihr Abgebildeten, undder dargethanen Uebereinstimmung des Bildes und des Gebilde-ten. Also durch ein zweites Bild; und wie soll sie zu diesemkommen? Wenn sie nichts Besseres weiß, als alle Logik, aufdemselben Wege, wie sie zum ersten kam, auch durch Reproduk-tion. Wie soll es nun kommen, daß die zweite Reproduktionanders ausfalle, als die erste; und falls sie anders ausfiele, wo-her wollte sie beweisen, daß sie besser ausgefallen sei? Etwadurch die dritte, vierte, fünfte? — Was kann irgend ein grö-ßeres Recht haben, als die andere? Es giebt also kein Mittel,die Reproduktion zu prüfen, ausser durch sich selbst, und sokommt denn die Reproduktion, und so auch die Logik niemalsaus sich heraus, und kann sich selbst gar nicht prüfen. IhreRichtigkeit oder Unrichtigkeit hängt ab vom Ungefähr. Jederwird sagen, er habe Recht, und ein Richter kann da gar nichtgefunden werden, denn alle sind nur Parthei.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) منطق عبارت است از بازتولیدِ تفکرِ جداشده از شهود در دانشِ اصیل. از این رو روشن است که حقیقت و درستیِ آنچه در آن مطرح شده، بر این امر استوار است که آیا این بازتولید، بازتولیدی درست و وفادارانه است یا خیر، آیا در دانشِ واقعی تفکر همان‌گونه رخ می‌دهد که آن را توصیف می‌کند، و آیا در توصیفِ خود چیزی از آن نمی‌کاهد یا به آن نمی‌افزاید. این منطق یک تصویر است، اما یک تصویر هیچ شایستگی‌ای ندارد جز وفاداری، اینکه به واسطهٔ خودش و برای خودش هیچ نباشد، بلکه همه‌چیز باشد به واسطهٔ آنچه در آن تصویر شده و همراه با آن است. و بر این اساس منطق می‌تواند درستیِ خود را تنها از طریقِ مقایسه با امرِ تصویرشده در آن و از طریقِ اثباتِ تطابقِ میانِ تصویر و تصویرشده به اثبات رساند. بنابراین از طریقِ تصویری دوم؛ و چگونه قرار است به این تصویر دست یابد؟ اگر راهِ بهتری نمی‌داند، همچون تمامِ منطق، از همان راهی که به تصویرِ نخست رسید، یعنی از طریقِ بازتولید. حال چگونه ممکن است که بازتولیدِ دوم با بازتولیدِ نخست متفاوت از آب درآید؛ و فرض بر اینکه متفاوت از آب درمی‌آمد، از کجا می‌خواست ثابت کند که بهتر از آب درآمده است؟ آیا به واسطهٔ بازتولیدِ سوم، چهارم، پنجم؟ — چه چیزی می‌تواند حقی بیش از دیگری داشته باشد؟ بنابراین هیچ وسیله‌ای برای آزمودنِ بازتولید وجود ندارد، مگر از طریقِ خودش، و بدین‌سان است که بازتولید، و در نتیجه منطق، هرگز از خود بیرون نمی‌آید و اصلاً نمی‌تواند خود را بیازماید. درستی یا نادرستیِ آن به قضا و قدر بستگی دارد. هر کس خواهد گفت که حق با اوست، و در آنجا هیچ قاضی‌ای یافت نمی‌شود، زیرا همه صرفاً طرفِ دعوا هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Die Logik ist Reproduktion des von der Anschauung abge-sonderten Denkens im ursprünglichen Wissen. Es ist darum klar,dass die Wahrheit und Richtigkeit des in ihr Aufgestellten sichdarauf gründet, ob sie eine richtige und treue Reproduktion sei,ob im wirklichen Wissen das Denken ebenso vorkomme, wie siees beschreibt, ob sie in ihrer Beschreibung Nichts davon nimmt,oder hinzuthut. Sie ist Bild, ein Bild aber hat kein Verdienst,als das der Treue, dass es Nichts sei durch sich selbst und fürsich selbst, sondern Alles durch das in ihm Abgebildete, und mitihm. Und so könnte demnach die Logik ihre Richtigkeit beweisennur durch eine Vergleichung mit dem in ihr Abgebildeten, undder dargethanen Uebereinstimmung des Bildes und des Gebilde-ten. Also durch ein zweites Bild; und wie soll sie zu diesemkommen? Wenn sie nichts Besseres weiß, als alle Logik, aufdemselben Wege, wie sie zum ersten kam, auch durch Reproduk-tion. Wie soll es nun kommen, dass die zweite Reproduktionanders ausfalle, als die erste; und falls sie anders ausfiele, wo-her wollte sie beweisen, dass sie besser ausgefallen sei? Etwadurch die dritte, vierte, fünfte? — Was kann irgend ein grö-ßeres Recht haben, als die andere? Es giebt also kein Mittel,die Reproduktion zu prüfen, ausser durch sich selbst, und sokommt denn die Reproduktion, und so auch die Logik niemalsaus sich heraus, und kann sich selbst gar nicht prüfen. IhreRichtigkeit oder Unrichtigkeit hängt ab vom Ungefähr. Jederwird sagen, er habe Recht, und ein Richter kann da gar nichtgefunden werden, denn alle sind nur Parthei.",
+    "terms_used": [
+      "شهود",
+      "حق"
+    ],
+    "review_notes": "اصلاح واژه حزب به طرف دعوا جهت دقت فلسفی در ترجمه Partei."
   },
   {
     "id": "FNW1-p00971",
@@ -16200,8 +16451,18 @@
     "work": "FNW1",
     "edition_ref": "S. 328",
     "de": "Wir dagegen, von Reproduktion gar Nichts wissen wollendund dieselbe ganz überspringend, haben ein solches Bild des ur-sprünglichen Denkens, das seine Richtigkeit selbst beweiset. Esist aus dem schlechthin angeschauten Gesetze, durch welches dasDenken da ist, gefolgert. Das Denken muß sein, sagen wir,wenn es auch gar nicht zu beobachten und anzuschauen wäre.Wir können die faktische Anschauung ganz entbehren und ersehen;wiewohl wir zugleich einsehen, daß auch sie nothwendig ist nach dem Gesetze. Das Denken muß so sein, sagen wir, nach demGesetze, wenn es auch gar nicht so angeschaut würde, wiewohles so angeschaut werden muß. Bei uns ist darum die faktischeAnschauung des Denkens, Beobachtung und Reproduktion alsErkenntnißquelle gänzlich ihrer Dienste entlassen, weil sich unseine andere Erkenntnißquelle geöffnet hat, die intellectuelle An-schauung des Gesetzes. — Jetzt, könnte man sagen, ist ein Kri-terium der gewöhnlichen Logik gefunden, mit dem Verstandesbildedes Denkens muß ihr faktisches Reproduktionsbild desselben über-einstimmen. Wohl: die Absicht war, ein Bild des Denkens zuhaben: dies haben wir, und zwar ein solches, das den Beweisseiner Richtigkeit in sich selbst trägt. Wozu braucht man dennnoch ein zweites zu bilden, das seinen Beweis nicht in sich selbstträgt, das richtig ist nur, inwiefern es mit dem ersten durchausübereinstimmt, und die bloße Wiederholung desselben ist? Wozudiese zweimalige Setzung desselben, und wie ist sie überhauptmöglich? Also die gemeine Logik ist durch eine wissenschaftlichePhilosophie, und durch einen Theil derselben, die transscendentaleLogik, ganz und gar aufgehoben und vernichtet. Sie war ein fürdie Entwicklung des menschlichen Geistes nothwendiger Versuch,durch empirische Beobachtung das zu finden, zu dessen Gesetzesich die Einsicht noch nicht erhoben hatte. Jetzt wird es eingese-hen aus dem Gesetze; die empirische Beobachtung fällt darumweg. Nachdem der Tag angebrochen ist, wird das Organ, wo-durch man in der dicken Finsterniß freilich allein sich orientirenkonnte, das Tappen, des Dienstes entlassen. Eine lästige, undder W. - L. sehr beschwerliche Inconsequenz von Kant (seinerSchüler gedenke ich da nicht, diese waren maschinenmäßige Nach-treter:) war es, daß er neben seiner transscendentalen Logik dochdie gemeine noch wollte stehen und gelten lassen. Ich habe imObigen den strengen Beweis führen wollen, daß dies nicht geht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما اما، با نخواستنِ هیچ‌گونه بازتولید و کاملاً چشم‌پوشی کردن از آن، تصویری از تفکر اصیل داریم که درستیِ خود را به اثبات می‌رساند. این تصویر از قانونِ مطلقاً شهودشده‌ای که تفکر به واسطهٔ آن وجود دارد، استنتاج شده است. ما می‌گوییم تفکر باید باشد، حتی اگر اصلاً قابل مشاهده و شهود نباشد. ما می‌توانیم به‌کل از شهودِ حسی بی‌نیاز باشیم و دریابیم؛ هرچند که هم‌زمان درک می‌کنیم که آن نیز طبق قانون ضروری است. ما می‌گوییم تفکر باید طبق قانون چنین باشد، حتی اگر اصلاً چنین شهود نشود، هرچند که باید چنین شهود شود. به همین دلیل، نزد ما شهودِ حسیِ تفکر، مشاهده و بازتولید به عنوان منبع شناخت به‌کل از خدمت معاف می‌شوند، زیرا منبع شناختِ دیگری به روی ما گشوده شده است، یعنی شهود عقلیِ قانون. — اکنون، کسی ممکن است بگوید، معیاری برای منطقِ متعارف یافته شده است، و تصویرِ فاهمه‌ایِ تفکر باید با تصویرِ بازتولیدِ تجربیِ آن سازگار باشد. بسیار خب: هدف این بود که تصویری از تفکر داشته باشیم: ما این را داریم، و تازه تصویری که دلیلِ درستیِ خود را در درونِ خود حمل می‌کند. پس چرا انسان باز هم نیازمند ساختنِ تصویر دومی است که دلیلِ خود را در درونِ خود حمل نمی‌کند، و تنها از آن رو درست است که با تصویرِ نخست کاملاً مطابقت دارد و صرفاً تکرارِ همان است؟ چرا این نهادنِ دوچندانِ همان، و این کار اصلا چگونه ممکن است؟ بنابراین، منطقِ عام توسط یک فلسفهٔ علمی، و توسط بخشی از آن یعنی منطق استعلایی، به‌کل رفع و نابود شده است. آن [منطق عام] تلاشی بود ضروری برای تکاملِ روحِ انسانی، تا از طریقِ مشاهدهٔ تجربی آن چیزی را بیابد که بینش هنوز به قانونِ آن صعود نکرده بود. اکنون این امر از طریقِ قانون درک می‌شود؛ از این رو مشاهدهٔ تجربی کنار می‌رود. پس از آنکه روز دمیده است، اندامی که انسان در تاریکیِ غلیظ منحصراً می‌توانست به واسطهٔ آن راه خود را بیابد، یعنی لمس کردن در تاریکی، از خدمت مرخص می‌شود. یک ناسازگاریِ آزاردهنده و برای W. - L. بسیار دشوار از کانت (شاگردانش را در اینجا نام نمی‌برم، زیرا آن‌ها پیروانِ ماشین‌وار بودند) این بود که او در کنارِ منطقِ استعلاییِ خود باز هم خواست که منطقِ عام پابرجا بماند و اعتبار داشته باشد. من در بالا خواسته‌ام برهانِ قاطعی اقامه کنم که این امر ممکن نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir dagegen, von Reproduktion gar Nichts wissen wollendund dieselbe ganz überspringend, haben ein solches Bild des ur-sprünglichen Denkens, das seine Richtigkeit selbst beweiset. Esist aus dem schlechthin angeschauten Gesetze, durch welches dasDenken da ist, gefolgert. Das Denken muß sein, sagen wir,wenn es auch gar nicht zu beobachten und anzuschauen wäre.Wir können die faktische Anschauung ganz entbehren und ersehen;wiewohl wir zugleich einsehen, dass auch sie nothwendig ist nach dem Gesetze. Das Denken muß so sein, sagen wir, nach demGesetze, wenn es auch gar nicht so angeschaut würde, wiewohles so angeschaut werden muß. Bei uns ist darum die faktischeAnschauung des Denkens, Beobachtung und Reproduktion alsErkenntnisquelle gänzlich ihrer Dienste entlassen, weil sich unseine andere Erkenntnisquelle geöffnet hat, die intellektuelle An-schauung des Gesetzes. — Jetzt, könnte man sagen, ist ein Kri-terium der gewöhnlichen Logik gefunden, mit dem Verstandesbildedes Denkens muß ihr faktisches Reproduktionsbild desselben über-einstimmen. Wohl: die Absicht war, ein Bild des Denkens zuhaben: dies haben wir, und zwar ein solches, das den Beweisseiner Richtigkeit in sich selbst trägt. Wozu braucht man dennnoch ein zweites zu bilden, das seinen Beweis nicht in sich selbstträgt, das richtig ist nur, inwiefern es mit dem ersten durchausübereinstimmt, und die bloße Wiederholung desselben ist? Wozudiese zweimalige Setzung desselben, und wie ist sie überhauptmöglich? Also die gemeine Logik ist durch eine wissenschaftlichePhilosophie, und durch einen Teil derselben, die transzendentaleLogik, ganz und gar aufgehoben und vernichtet. Sie war ein fürdie Entwicklung des menschlichen Geistes nothwendiger Versuch,durch empirische Beobachtung das zu finden, zu dessen Gesetzesich die Einsicht noch nicht erhoben hatte. Jetzt wird es eingese-hen aus dem Gesetze; die empirische Beobachtung fällt darumweg. Nachdem der Tag angebrochen ist, wird das Organ, wo-durch man in der dicken Finsterniß freilich allein sich orientirenkonnte, das Tappen, des Dienstes entlassen. Eine lästige, undder W. - L. sehr beschwerliche Inconsequenz von Kant (seinerSchüler gedenke ich da nicht, diese waren maschinenmäßige Nach-treter:) war es, dass er neben seiner transzendentalen Logik dochdie gemeine noch wollte stehen und gelten lassen. Ich habe imObigen den strengen Beweis führen wollen, dass dies nicht geht.",
+    "terms_used": [
+      "شهود حسی",
+      "شهود عقلی",
+      "فاهمه",
+      "منطق استعلایی",
+      "روح",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح واژه‌های فاکتیش (faktisch) به حسی/تجربی بر اساس واژه‌نامه و رفع خطاهای ترجمه ساختاری."
   },
   {
     "id": "FNW1-p00972",
@@ -16209,8 +16470,14 @@
     "work": "FNW1",
     "edition_ref": "S. 329",
     "de": "Zusatz. Die genetische Einsicht des Denkens sieht zugleichein, daß eine faktische Anschauung desselben nothwendig sei, undwas diese sei: faktische Anschauung eben, Reproduktion, alseine Wahrnehmung des inneren Sinnes. Diese faktische An-schauung ist nun eben die gemeine Logik. Sie darum, welche begründen wollte in letzter Instanz, wird hier selbst begründetund abgeleitet als ein Phänomen, und zwar als ein nach einemGesetze zu regelndes Phänomen. Es versteht sich darum, daß sieaus der Region der Gründe und Gesetze, welche allein ja dieWissenschaft aufzustellen hat, gänzlich herausfällt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزوده. بینش ژنتیکیِ تفکر هم‌زمان درک می‌کند که شهودی حسی از آن ضروری است، و اینکه این چیست: درست همان شهود حسی، یعنی بازتولید، به عنوان ادراکی حسی از حس درونی. این شهود حسی اکنون دقیقاً همان منطق عام است. از این رو، این منطق که می‌خواست در آخرین مرتبه بنیاد بگذارد، در اینجا خودش به عنوان یک پدیده، و دقیقاً به عنوان پدیده‌ای که باید طبق قانون قاعده‌مند شود، بنیاد گذاشته و استنتاج می‌شود. بنابراین بدیهی است که این منطق به‌کل از قلمرو دلایل و قوانین، که علم تنها آن‌ها را باید برقرار سازد، بیرون می‌افتد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zusatz. Die genetische Einsicht des Denkens sieht zugleichein, dass eine faktische Anschauung desselben nothwendig sei, undwas diese sei: faktische Anschauung eben, Reproduktion, alseine Wahrnehmung des inneren Sinnes. Diese faktische An-schauung ist nun eben die gemeine Logik. Sie darum, welche begründen wollte in letzter Instanz, wird hier selbst begründetund abgeleitet als ein Phänomen, und zwar als ein nach einemGesetze zu regelndes Phänomen. Es versteht sich darum, dass sieaus der Region der Gründe und Gesetze, welche allein ja dieWissenschaft aufzustellen hat, gänzlich herausfällt.",
+    "terms_used": [
+      "شهود حسی",
+      "ادراک حسی"
+    ],
+    "review_notes": "اصلاح فاکتیش به حسی و ادراک درونی به ادراک حسی."
   },
   {
     "id": "FNW1-p00973",
@@ -16218,8 +16485,22 @@
     "work": "FNW1",
     "edition_ref": "S. 330",
     "de": "4) Jedoch hören wir sie weiter. Die gemeine Logik ist Re-produktion des ursprünglichen Denkens. Es ist, wie wir gese-hen haben, wirklich und in der That nur als ein Verstehen, undals ein in sich zurückgehendes Verstehen des Verstehens. Es istin diesem Verstehen des Verstehens enthalten zuvörderst die intel-lectuelle Anschauung eines Gesetzes, als der maior; die faktischeAnschauung, eines Faktums eben, als der minor, und die abso-lute Einsicht, daß das Faktum nach dem Gesetze einhergehe, alsdie Subsumtion. Maior und minor sind ursprünglich nichtausser der Synthesis beider, sondern in absolut synthetischer undorganischer Einheit. Alles wirkliche Denken ist diese synthetischeEinheit, darum ein Syllogismus. Es ist kein Begriff ohne Ur-theil und Schluß, denn der Begriff ist nur im Begreifen, darumim Urtheilen, alles Urtheilen aber geht einher nach einem Gesetze,und ist darum ein Schließen aus dem Gesetze, ein Anwendendesselben auf den vorliegenden Fall. So ist umgekehrt auch keinUrtheil ohne Begriff, denn es ist ein Begreifen, dessen Weiseeben Begriff genannt wird. Daß Urtheil nicht ohne Schluß ist,ist schon im ersten Gliede gesagt. So ist auch keine intellectuelleAnschauung eines Gesetzes, als das Wesentliche des Schlusses,ohne Urtheil und Begriff: denn, wie gezeigt worden, die intel-lectuelle Anschauung ist nicht ohne die faktische, den minor, diefaktische nicht ohne die intellectuelle, den maior; beide sind wie-der synthetisch vereint in der Subsumtion. Die faktische An-schauung ist eben das Dasein der intellectuellen für sich selbst,wie sattsam gezeigt worden ist. Keine Vorstellung irgend einesEtwas ist darum ohne die intellectuelle Anschauung des Ich, unddie Subsumtion dieser Vorstellung unter das Ich, als Zustanddesselben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) با وجود این، به سخنانِ آن ادامه می‌دهیم. منطقِ عام بازتولیدِ تفکرِ اصیل است. همان‌گونه که دیده‌ایم، آن واقعاً و عملاً تنها همچون یک فهم، و همچون فهمی از فهم که به درونِ خود بازمی‌گردد، وجود دارد. در این فهمِ فهم، پیش از هر چیز شهودِ عقلیِ یک قانون به مثابهٔ مقدمهٔ بزرگ (maior)؛ شهودِ حسیِ یک واقعیت به مثابهٔ مقدمهٔ کوچک (minor)؛ و بینشِ مطلقِ اینکه واقعیت مطابق با قانون پیش می‌رود به مثابهٔ زیرقاعده‌آوری جای دارد. مقدمهٔ بزرگ و مقدمهٔ کوچک اصلاً در بیرونِ تألیفِ هر دو نیستند، بلکه در وحدتی مطلقاً تألیفی و ارگانیک جای دارند. همهٔ تفکرِ واقعی این وحدتِ تألیفی است، و از این رو یک قیاس است. هیچ مفهومی بدون حکم و قیاس وجود ندارد، زیرا مفهوم تنها در فهمیدن و از این رو در حکم کردن است، اما هر حکم کردنی مطابق با یک قانون پیش می‌رود، و از این رو یک قیاس از قانون است، یعنی به کار بستنِ آن بر روی موردِ حاضر. و برعکس، هیچ حکمی نیز بدون مفهوم وجود ندارد، زیرا آن یک فهمیدن است که شیوهٔ آن مفهوم نامیده می‌شود. اینکه حکم بدون قیاس نیست، پیش‌تر در رکنِ نخست گفته شده است. همچنین هیچ شهودِ عقلیِ یک قانون به مثابهٔ ذاتِ قیاس، بدون حکم و مفهوم وجود ندارد: زیرا، همان‌گونه که نشان داده شد، شهودِ عقلی بدون شهودِ حسی یعنی مقدمهٔ کوچک نیست، و شهودِ حسی بدون شهودِ عقلی یعنی مقدمهٔ بزرگ نیست؛ هر دو بار دیگر در زیرقاعده‌آوری به گونه‌ای تألیفی متحد شده‌اند. شهودِ حسی دقیقاً همان هستیِ متعینِ شهودِ عقلی برای خودش است، چنان‌که به وفور نشان داده شده است. بنابراین هیچ بازنمودِ هیچ چیزِ معینی بدون شهودِ عقلیِ من و زیرقاعده‌آوریِ این بازنمود در زیرِ من، به مثابهٔ حالتِ آن، وجود ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Jedoch hören wir sie weiter. Die gemeine Logik ist Re-produktion des ursprünglichen Denkens. Es ist, wie wir gese-hen haben, wirklich und in der That nur als ein Verstehen, undals ein in sich zurückgehendes Verstehen des Verstehens. Es istin diesem Verstehen des Verstehens enthalten zuvörderst die intel-lectuelle Anschauung eines Gesetzes, als der maior; die faktischeAnschauung, eines Faktums eben, als der minor, und die abso-lute Einsicht, dass das Faktum nach dem Gesetze einhergehe, alsdie Subsumtion. Maior und minor sind ursprünglich nichtausser der Synthesis beider, sondern in absolut synthetischer undorganischer Einheit. Alles wirkliche Denken ist diese synthetischeEinheit, darum ein Syllogismus. Es ist kein Begriff ohne Ur-theil und Schluss, denn der Begriff ist nur im Begreifen, darumim Urteilen, alles Urteilen aber geht einher nach einem Gesetze,und ist darum ein Schließen aus dem Gesetze, ein Anwendendesselben auf den vorliegenden Fall. So ist umgekehrt auch keinUrteil ohne Begriff, denn es ist ein Begreifen, dessen Weiseeben Begriff genannt wird. Daß Urteil nicht ohne Schluss ist,ist schon im ersten Gliede gesagt. So ist auch keine intellektuelleAnschauung eines Gesetzes, als das Wesentliche des Schlusses,ohne Urteil und Begriff: denn, wie gezeigt worden, die intel-lectuelle Anschauung ist nicht ohne die faktische, den minor, diefaktische nicht ohne die intellektuelle, den maior; beide sind wie-der synthetisch vereint in der Subsumtion. Die faktische An-schauung ist eben das Dasein der intellektuellen für sich selbst,wie sattsam gezeigt worden ist. Keine Vorstellung irgend einesEtwas ist darum ohne die intellektuelle Anschauung des Ich, unddie Subsumtion dieser Vorstellung unter das Ich, als Zustanddesselben.",
+    "terms_used": [
+      "شهود عقلی",
+      "شهود حسی",
+      "تألیف",
+      "قیاس",
+      "حکم",
+      "مفهوم",
+      "ذات",
+      "هستی متعین",
+      "بازنمود",
+      "من"
+    ],
+    "review_notes": "اصلاح واژه‌های Wesen به ذات، Schluss به قیاس، Dasein به هستی متعین، و Ich به من."
   },
   {
     "id": "FNW1-p00974",
@@ -16227,8 +16508,13 @@
     "work": "FNW1",
     "edition_ref": "S. 330",
     "de": "Also was Eines der Dreie sei, läßt sich nur begreifen, in-dem alle drei begriffen werden, und aus der Einheit derselben; denn sie werden nicht so willkührlich aneinandergesetzt, sondern siesind ursprünglich in organischer Einheit verschmolzen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، اینکه یکی از این سه چه باشد، تنها با فهمیدنِ هر سه و از درونِ وحدتِ آن‌ها قابل درک است؛ زیرا آن‌ها به این شکل به دلخواه در کنارِ یکدیگر نهاده نمی‌شوند، بلکه اصلاً در وحدتی ارگانیک در هم ذوب شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also was Eines der Dreie sei, läßt sich nur begreifen, in-dem alle drei begriffen werden, und aus der Einheit derselben; denn sie werden nicht so willkührlich aneinandergesetzt, sondern siesind ursprünglich in organischer Einheit verschmolzen.",
+    "terms_used": [
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p00975",
