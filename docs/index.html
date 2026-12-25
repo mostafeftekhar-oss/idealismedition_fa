@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>آرشیو دوزبانه ایده‌آلیسم آلمانی</title>
+  <style>
+    :root {
+      --bg: #f6f4ef; --card: #ffffff; --text: #1f1e1c; --muted: #66615a;
+      --border: #e3ddd2; --accent: #2d4f3f; --badge-bg: #eef4f0;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Vazirmatn", sans-serif; background: var(--bg); color: var(--text); line-height: 1.85; }
+    header { background: var(--card); border-bottom: 1px solid var(--border); padding: 1rem; position: sticky; top: 0; z-index: 10; }
+    header h1 { margin: 0 0 .5rem; font-size: 1.15rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+    select, input, button { font: inherit; padding: .45rem .65rem; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+    button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+    main { max-width: 1000px; margin: 1rem auto; padding: 0 1rem 3rem; }
+    .pair { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin-bottom: .9rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .pair.fa-only { grid-template-columns: 1fr; }
+    .pair.fa-only .de { display: none; }
+    .meta { grid-column: 1 / -1; display: flex; justify-content: space-between; font-size: .8rem; color: var(--muted); border-bottom: 1px solid var(--border); padding-bottom: .4rem; margin-bottom: .2rem; }
+    .badge { background: var(--badge-bg); color: var(--accent); padding: .1rem .5rem; border-radius: 99px; font-weight: 600; }
+    .de { direction: ltr; text-align: left; font-family: Georgia, serif; color: #3d3b37; font-size: .95rem; }
+    .fa { font-size: 1rem; }
+    .empty { color: var(--muted); text-align: center; padding: 2rem 1rem; background: var(--card); border-radius: 12px; border: 1px dashed var(--border); }
+    footer { text-align: center; font-size: .82rem; color: var(--muted); padding: 1.5rem 1rem; border-top: 1px solid var(--border); }
+    footer a { color: var(--accent); }
+    @media (max-width: 720px) { .pair { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>آرشیو دوزبانه فلسفه ایده‌آلیسم آلمانی</h1>
+    <div class="controls">
+      <select id="bookSelect"><option value="">انتخاب کتاب...</option></select>
+      <input id="searchBox" type="search" placeholder="جستجو در فارسی یا آلمانی...">
+      <button id="toggleDe" type="button">مخفی/نمایش آلمانی</button>
+    </div>
+  </header>
+  <main id="content"><div class="empty">در حال بارگذاری فهرست کتاب‌ها...</div></main>
+  <footer>
+    متون اصلی از <a href="https://www.idealismedition.com/" target="_blank" rel="noopener">Edition Deutscher Idealismus</a> (تهیه‌شده توسط Giuliano Infantino) — داده‌ها تحت مجوز <strong>CC BY 4.0</strong>. ترجمه اولیه با هوش مصنوعی انجام و به مرور بازبینی می‌شود.
+  </footer>
+  <script>
+    const content = document.getElementById('content');
+    const bookSelect = document.getElementById('bookSelect');
+    const searchBox = document.getElementById('searchBox');
+    let currentRecords = [];
+    let hideDe = false;
+
+    const statusLabel = s => s === 'human_verified' ? 'تأییدشده' : s === 'ai_reviewed' ? 'بازبینی‌شده (AI)' : s === 'ai_draft' ? 'پیش‌نویس (AI)' : 'در انتظار';
+
+    function render() {
+      const q = searchBox.value.trim().toLowerCase();
+      const items = currentRecords.filter(r => !q || (r.fa || '').toLowerCase().includes(q) || (r.de || '').toLowerCase().includes(q));
+      if (!items.length) {
+        content.innerHTML = '<div class="empty">موردی برای نمایش پیدا نشد.</div>';
+        return;
+      }
+      content.innerHTML = items.map(r => `
+        <article class="pair ${hideDe ? 'fa-only' : ''}">
+          <div class="meta">
+            <span>${r.edition_ref || r.id}</span>
+            <span class="badge">${statusLabel(r.status)}</span>
+          </div>
+          <div class="fa">${(r.fa || '—').replace(/</g, '&lt;')}</div>
+          <div class="de">${(r.de || '').replace(/</g, '&lt;')}</div>
+        </article>
+      `).join('');
+    }
+
+    async function loadBook(path) {
+      if (!path) return;
+      content.innerHTML = '<div class="empty">در حال بارگذاری کتاب...</div>';
+      const res = await fetch(path);
+      currentRecords = await res.json();
+      render();
+    }
+
+    document.getElementById('toggleDe').onclick = () => { hideDe = !hideDe; render(); };
+    searchBox.oninput = render;
+    bookSelect.onchange = e => loadBook(e.target.value);
+
+    fetch('./catalog.json').then(r => r.json()).then(data => {
+      const books = data.books || [];
+      if (!books.length) {
+        content.innerHTML = '<div class="empty">هنوز کتابی ترجمه نشده است. پس از اجرای خودکار GitHub Actions، کتاب‌ها اینجا نمایش داده می‌شوند.</div>';
+        return;
+      }
+      bookSelect.innerHTML = books.map(b => `<option value="${b.path}">${b.author} — ${b.work} (${b.translated}/${b.total})</option>`).join('');
+      loadBook(books[0].path);
+    }).catch(() => {
+      content.innerHTML = '<div class="empty">فهرست کتاب‌ها (catalog.json) هنوز ساخته نشده است.</div>';
+    });
+  </script>
+</body>
+</html>

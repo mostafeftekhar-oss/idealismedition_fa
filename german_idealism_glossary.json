@@ -1,0 +1,3138 @@
+{
+  "metadata": {
+    "title": "واژه‌نامه مرجع فلسفه ایده‌آلیسم آلمانی (آلمانی - انگلیسی - فارسی)",
+    "source_corpus": "Edition Deutscher Idealismus (https://www.idealismedition.com/)",
+    "license_attribution": "متون اصلی در مالکیت عمومی (Public Domain) و داده‌های ویرایش دیجیتال اصلی تحت مجوز CC BY 4.0 (تهیه‌شده توسط Giuliano Infantino).",
+    "authors_covered": [
+      "Hegel",
+      "Fichte",
+      "Schelling",
+      "Jacobi",
+      "Reinhold",
+      "Maimon",
+      "Schulze",
+      "Kant (background)",
+      "Herder (background)"
+    ],
+    "total_terms": 149,
+    "version": "1.0",
+    "usage": "طراحی‌شده برای تزریق مستقیم در پرامپت سیستم خط لوله ترجمه هوش مصنوعی (آلمانی به فارسی) و بازبینی انسانی."
+  },
+  "orthography_normalization": {
+    "description": "نگاشت املای تاریخی قرن ۱۸ و ۱۹ میلادی (موجود در نسخه‌های انتقادی idealismedition.com) به املای معاصر آلمانی برای جستجو و تطبیق دقیق در خط لوله ترجمه هوش مصنوعی.",
+    "rules": [
+      {
+        "historical": "Seyn",
+        "modern": "Sein",
+        "notes": "و ترکیبات: Daseyn -> Dasein، Fürsichseyn -> Fürsichsein، Andersseyn -> Anderssein، Ansichseyn -> Ansichsein"
+      },
+      {
+        "historical": "Bewußtseyn / Bewusstseyn",
+        "modern": "Bewusstsein"
+      },
+      {
+        "historical": "Thathandlung",
+        "modern": "Tathandlung",
+        "notes": "املای تاریخی در آثار فیشته"
+      },
+      {
+        "historical": "Thatsache / Thatsachen",
+        "modern": "Tatsache / Tatsachen",
+        "notes": "املای تاریخی در فیشته و راینهولد"
+      },
+      {
+        "historical": "intellectuelle Anschauung",
+        "modern": "intellektuelle Anschauung"
+      },
+      {
+        "historical": "transscendental / Transcendentale",
+        "modern": "transzendental / Transzendentale"
+      },
+      {
+        "historical": "Urtheil / Theil / Abtheilung",
+        "modern": "Urteil / Teil / Abteilung"
+      },
+      {
+        "historical": "Aeusserlichkeit / äusserlich",
+        "modern": "Äußerlichkeit / äußerlich"
+      },
+      {
+        "historical": "Begrif",
+        "modern": "Begriff",
+        "notes": "دیده‌شده در متون مایمون"
+      },
+      {
+        "historical": "Subiekt / Obiekt",
+        "modern": "Subjekt / Objekt",
+        "notes": "دیده‌شده در متون شولتسه"
+      },
+      {
+        "historical": "Erkenntniß",
+        "modern": "Erkenntnis"
+      },
+      {
+        "historical": "Proceß / Schluß",
+        "modern": "Prozess / Schluss"
+      },
+      {
+        "historical": "Princip / Maaß",
+        "modern": "Prinzip / Maß"
+      },
+      {
+        "historical": "daß / blossen",
+        "modern": "dass / bloßen"
+      }
+    ]
+  },
+  "hegel_corpus_signals": {
+    "source": "https://www.idealismedition.com/tools-wortschatz",
+    "most_characteristic_hegel_nouns_relative_frequency": {
+      "Andersseyn": "181x",
+      "Einzelnheit": "161x",
+      "Negativität": "101x",
+      "Fürsichseyn": "79x",
+      "Unmittelbarkeit": "68x",
+      "Aeusserlichkeit": "52x",
+      "Quantum": "31x",
+      "Bestimmtheit": "25x",
+      "Allgemeinheit": "12x",
+      "Moment": "7.1x",
+      "Totalität": "5.6x",
+      "Inhalt": "5.0x",
+      "Reflexion": "4.8x",
+      "Unterschied": "3.9x",
+      "Eins": "3.6x",
+      "Beziehung": "3.5x",
+      "Bestimmung": "3.3x",
+      "Geist": "2.5x",
+      "Einheit": "2.4x"
+    },
+    "most_emphasized_terms_in_hegel_print": {
+      "Begriff": 728,
+      "Wesen": 464,
+      "Einheit": 438,
+      "Inhalt": 426,
+      "allgemeine": 395,
+      "Form": 384,
+      "Bestimmtheit": 380,
+      "Daseyn": 360,
+      "unmittelbare": 349,
+      "Geist": 344
+    }
+  },
+  "glossary": [
+    {
+      "german": "Sein (das)",
+      "historical_variants": [
+        "Seyn"
+      ],
+      "english": [
+        "Being"
+      ],
+      "authors": [
+        "Hegel",
+        "Shared"
+      ],
+      "persian_primary": "هستی",
+      "persian_alternatives": [
+        "وجود"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "در علم منطق هگل، Sein (هستی محض و نامتعین) با Dasein (هستی متعین) و Wirklichkeit (فعلیت) خلط نشود.",
+      "references": [
+        "علم منطق هگل (ترجمه سیدمسعود حسینی)"
+      ]
+    },
+    {
+      "german": "Nichts (das)",
+      "historical_variants": [],
+      "english": [
+        "Nothing",
+        "Nothingness"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "نیستی",
+      "persian_alternatives": [
+        "عدم"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "در منطق هگل، Nichts برابر با Sein محض در نامتعینی است و نباید صرفاً «هیچ» روزمره ترجمه شود.",
+      "references": [
+        "علم منطق هگل (ترجمه حسینی)"
+      ]
+    },
+    {
+      "german": "Werden (das) / werden",
+      "historical_variants": [],
+      "english": [
+        "Becoming"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "شدن",
+      "persian_alternatives": [
+        "گردیدن",
+        "صیرورت"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "وحدت پویای هستی و نیستی؛ «شدن» معادل استانداردتر است (باقر پرهام در پدیدارشناسی جان گاهی «گردیدن» به کار می‌برد).",
+      "references": [
+        "علم منطق هگل",
+        "پدیدارشناسی جان (باقر پرهام)"
+      ]
+    },
+    {
+      "german": "Dasein (das)",
+      "historical_variants": [
+        "Daseyn"
+      ],
+      "english": [
+        "Determinate being",
+        "Existence",
+        "Being-there"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "هستیِ متعین",
+      "persian_alternatives": [
+        "فراباشندگی (پرهام)",
+        "هستی حاضر",
+        "دازاین"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار حیاتی: در هگل هرگز به معنای «دازاین» هایدگری (وجود انسانی) ترجمه نشود! به هستیِ دارای تعیّن و محدودیت کیفی اشاره دارد.",
+      "references": [
+        "پدیدارشناسی جان (پرهام)",
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Fürsichsein (das)",
+      "historical_variants": [
+        "Fürsichseyn"
+      ],
+      "english": [
+        "Being-for-self",
+        "Being-for-itself"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "هستیِ برای خود",
+      "persian_alternatives": [
+        "برای‌خودبودن",
+        "لنفسه‌بودن"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "در تقابل مستقیم با Ansichsein (در خود بودن) قرار دارد؛ مرحله‌ای که هستی با نفی غیر به خود ارجاع می‌دهد.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Ansichsein (das) / An sich",
+      "historical_variants": [
+        "Ansichseyn"
+      ],
+      "english": [
+        "Being-in-itself",
+        "In itself"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "هستیِ در خود / در خود",
+      "persian_alternatives": [
+        "فی‌نفسه",
+        "به‌خودیِ‌خود"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "مرحله بالقوه و هنوز آشکارنشده یک چیز؛ در متون هگلی «در خود» ترجیح دارد تا با Ding an sich کانتی (شیء فی‌نفسه) خلط نشود.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "An-und-für-sich-sein (das)",
+      "historical_variants": [
+        "An-und-für-sich-seyn"
+      ],
+      "english": [
+        "Being-in-and-for-itself"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "هستیِ در خود و برای خود",
+      "persian_alternatives": [
+        "فی‌نفسه و لنفسه"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "وحدت دیالکتیکی an sich و für sich؛ تحقق کامل، بالفعل و خودآگاه مفهوم. همیشه یکپارچه ترجمه شود.",
+      "references": []
+    },
+    {
+      "german": "Anderssein (das)",
+      "historical_variants": [
+        "Andersseyn"
+      ],
+      "english": [
+        "Being-other",
+        "Otherness"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "دگرهستی",
+      "persian_alternatives": [
+        "دیگر‌بودن",
+        "غیریت",
+        "هستیِ غیر"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "یکی از شاخص‌ترین واژه‌های هگل (۱۸۱× در مقایسه با سایر ایدئالیست‌ها). به وضعیت هستی در نسبت با «دیگری» اشاره دارد.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Wesen (das)",
+      "historical_variants": [],
+      "english": [
+        "Essence"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "ذات",
+      "persian_alternatives": [
+        "گوهر",
+        "حقیقت درونی"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "بخش دوم علم منطق (آموزه ذات). در هگل یک جوهر ثابت ارسطویی نیست، بلکه جنبش خودانحلالی هستی به درون خویش است.",
+      "references": [
+        "علم منطق هگل",
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Schein (der)",
+      "historical_variants": [],
+      "english": [
+        "Semblance",
+        "Illusion",
+        "Mere appearance"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "نمود",
+      "persian_alternatives": [
+        "سراب",
+        "ظاهر فریبنده",
+        "وهم (در کانت)"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار: با Erscheinung (پدیدار) خلط نشود! Schein ظاهر ناپایدار و بازتاب‌یافته است که هنوز با ذات وحدت عینی نیافته است.",
+      "references": [
+        "علم منطق هگل"
+      ]
+    },
+    {
+      "german": "Erscheinung (die)",
+      "historical_variants": [],
+      "english": [
+        "Appearance",
+        "Phenomenon"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "پدیدار",
+      "persian_alternatives": [
+        "ظهور",
+        "پدیده"
+      ],
+      "category": "هستی‌شناسی / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در کانت و هگل تجلی عینی ذات (در برابر Schein که صرف نمود است). در پدیدارشناسی به ظهور آگاهی یا روح در جهان اشاره دارد.",
+      "references": [
+        "علم منطق هگل"
+      ]
+    },
+    {
+      "german": "Wirklichkeit (die)",
+      "historical_variants": [],
+      "english": [
+        "Actuality"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "فعلیت",
+      "persian_alternatives": [
+        "واقعیتِ مؤثر و بالفعل"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار حیاتی: با Realität (واقعیت) یکی گرفته نشود! در هگل وحدت ذات و پدیدار است؛ هر موجودی الزاماً «بالفعل/معقول» (wirklich) نیست.",
+      "references": [
+        "DeutscherIdealismus"
+      ]
+    },
+    {
+      "german": "Realität (die)",
+      "historical_variants": [],
+      "english": [
+        "Reality"
+      ],
+      "authors": [
+        "Hegel",
+        "Fichte"
+      ],
+      "persian_primary": "واقعیت",
+      "persian_alternatives": [
+        "واقعی‌بودن"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "در منطق هگل وجه ایجابی Dasein و سطحی‌تر از Wirklichkeit است؛ در فیشته نخستین مقوله کیفیت (درجه کنش نهاده‌شده توسط من).",
+      "references": []
+    },
+    {
+      "german": "Begriff (der)",
+      "historical_variants": [
+        "Begrif"
+      ],
+      "english": [
+        "Concept",
+        "Notion"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "مفهوم",
+      "persian_alternatives": [],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "پربسامدترین واژه تأکیدشده هگل (۷۲۸ بار). در هگل صرفاً انتزاع ذهنی نیست بلکه ساختار عینی و خودجنبنده واقعیت است.",
+      "references": [
+        "علم منطق هگل",
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Urteil (das)",
+      "historical_variants": [
+        "Urtheil"
+      ],
+      "english": [
+        "Judgment"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "حکم",
+      "persian_alternatives": [
+        "داوری",
+        "قضیه"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "در علم منطق، هگل از ریشه‌شناسی Ur-teil (تقسیم آغازین) بهره می‌برد: حکم، انقسام مفهوم به مؤلفه‌های خود است. «حکم» دقیق‌تر از «داوری» است.",
+      "references": [
+        "علم منطق هگل",
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Schluss (der)",
+      "historical_variants": [
+        "Schluß"
+      ],
+      "english": [
+        "Syllogism",
+        "Inference"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "قیاس",
+      "persian_alternatives": [
+        "استنتاج"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "سومین مرحله منطق ذهنی (مفهوم → حکم → قیاس)؛ وحدت عینی کلیت، خصوصیت و جزئیت.",
+      "references": [
+        "علم منطق هگل"
+      ]
+    },
+    {
+      "german": "Idee (die)",
+      "historical_variants": [],
+      "english": [
+        "Idea"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "ایده",
+      "persian_alternatives": [
+        "مثال",
+        "تصور عقلانی (در کانت)"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار: هرگز «فکر/نظریه/ایده‌آل» روزمره ترجمه نشود! در منطق هگل، وحدت مفهوم و عینیت (Objektivität) و عالی‌ترین حقیقت است.",
+      "references": []
+    },
+    {
+      "german": "Allgemeinheit / Besonderheit / Einzelheit",
+      "historical_variants": [
+        "Einzelnheit"
+      ],
+      "english": [
+        "Universality / Particularity / Individuality"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "کلیت / خصوصیت / جزئیت (تکینگی)",
+      "persian_alternatives": [
+        "عامیت / خاصیت / فردیت"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "سه مؤلفه بنیادین مفهوم (Begriff). حفظ یکدستی این سه‌گانه در تمام فصول منطق هگل ضروری است.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Bestimmtheit (die) / Bestimmung (die)",
+      "historical_variants": [],
+      "english": [
+        "Determinateness / Determination"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "تعیّن / تعین‌بخشی",
+      "persian_alternatives": [
+        "معینیت",
+        "مشخصه",
+        "رسالت (در Fichte)"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "Bestimmtheit وضعیت متعین‌بودن است و Bestimmung نقش/غایت یا عمل تعین‌بخشی.",
+      "references": [
+        "idealismedition.com",
+        "علم منطق هگل"
+      ]
+    },
+    {
+      "german": "Negation (die) / Negativität (die)",
+      "historical_variants": [],
+      "english": [
+        "Negation / Negativity"
+      ],
+      "authors": [
+        "Hegel",
+        "Fichte"
+      ],
+      "persian_primary": "سلب (نفی) / سلبیت",
+      "persian_alternatives": [
+        "منفیت",
+        "انکار"
+      ],
+      "category": "روش‌شناسی / دیالکتیک",
+      "verification_status": "established",
+      "ai_translation_note": "Negativität نیروی محرکه دیالکتیک هگل است؛ «سلب معین» (bestimmte Negation) محتوای تازه‌ای تولید می‌کند. در فیشته «سلب» دقیق‌تر از «نفی» است.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Quantum (das) / Quantität (die)",
+      "historical_variants": [],
+      "english": [
+        "Quantum / Quantity"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "کوانتوم (مقدار معین) / کمیت",
+      "persian_alternatives": [
+        "چندی"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "Quantum در علم منطق به مقدار متعین اشاره دارد تا از Quantität (کمیت عام) متمایز بماند.",
+      "references": [
+        "علم منطق هگل",
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Unmittelbarkeit (die)",
+      "historical_variants": [],
+      "english": [
+        "Immediacy"
+      ],
+      "authors": [
+        "Hegel",
+        "Jacobi"
+      ],
+      "persian_primary": "بی‌واسطگی",
+      "persian_alternatives": [
+        "مستقیم‌بودگی",
+        "عدم وساطت"
+      ],
+      "category": "روش‌شناسی / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در تقابل با Vermittlung (میانجی‌گری). با فوریت زمانی خلط نشود.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Vermittlung (die) / vermitteln",
+      "historical_variants": [],
+      "english": [
+        "Mediation"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "میانجی‌گری",
+      "persian_alternatives": [
+        "وساطت",
+        "میانجی‌مندی"
+      ],
+      "category": "روش‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "فرایند گذار یک تعین از طریق غیر خویش و بازگشت به خود. میانجی‌گری و وساطت هر دو رایج‌اند؛ در کل پروژه یکدست نگه دارید.",
+      "references": []
+    },
+    {
+      "german": "Aufhebung (die) / aufheben",
+      "historical_variants": [],
+      "english": [
+        "Sublation",
+        "Superseding",
+        "Abolition-preservation"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "رفع",
+      "persian_alternatives": [
+        "برکشیدن (پرهام)",
+        "لغو و حفظ",
+        "حل‌ورفع"
+      ],
+      "category": "روش‌شناسی / دیالکتیک",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار سه‌گانه: aufheben همزمان ۳ معنا دارد: (۱) لغو/نفی، (۲) حفظ/نگهداری، (۳) ارتقا به سطح بالاتر. هرگز صرفاً «حذف» یا «نابود کردن» ترجمه نشود!",
+      "references": [
+        "پدیدارشناسی روح (حسینی-اردبیلی)",
+        "ویکی‌پدیا فارسی"
+      ]
+    },
+    {
+      "german": "Moment (das) vs. Moment (der)",
+      "historical_variants": [],
+      "english": [
+        "Moment (component) vs. Instant"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "مؤلفه (رکن برسازنده) / لحظه (مذکر)",
+      "persian_alternatives": [
+        "برهه",
+        "لحظه (خطای رایج برای das Moment)"
+      ],
+      "category": "روش‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار گرامری بسیار مهم: das Moment (خنثی) یعنی «مؤلفه/رکن برسازنده» یک کل دیالکتیکی؛ der Moment (مذکر) یعنی «لحظه» زمانی. در متون هگل تقریباً همیشه «مؤلفه» است!",
+      "references": [
+        "پدیدارشناسی روح (حسینی-اردبیلی)",
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Totalität (die)",
+      "historical_variants": [],
+      "english": [
+        "Totality"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "تمامیت",
+      "persian_alternatives": [
+        "کلیت (نزدیک به Allgemeinheit)"
+      ],
+      "category": "روش‌شناسی / هستی‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "کل ارگانیک و خودبسنده که تمام مؤلفه‌های خود را در بر دارد. برای پرهیز از خلط با Allgemeinheit (کلیت) همیشه «تمامیت» ترجمه شود.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Reflexion (die)",
+      "historical_variants": [],
+      "english": [
+        "Reflection"
+      ],
+      "authors": [
+        "Hegel",
+        "Fichte"
+      ],
+      "persian_primary": "تأمل / بازتاب",
+      "persian_alternatives": [
+        "اندیشه بازتابی"
+      ],
+      "category": "روش‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "در منطق ذات هگل (بازتاب در خود) «بازتاب» و در شناخت‌شناسی و فلسفه فیشته «تأمل» دقیق‌تر است.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Unterschied (der) / Identität (die)",
+      "historical_variants": [],
+      "english": [
+        "Difference / Identity"
+      ],
+      "authors": [
+        "Hegel",
+        "Schelling"
+      ],
+      "persian_primary": "تمایز (تفاوت) / این‌همانی",
+      "persian_alternatives": [
+        "فرق",
+        "هویت (اجتناب شود)"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "Identität در فلسفه این‌همانی و منطق هگل به معنای منطقی-هستی‌شناختی «این‌همانی» است، نه هویت شخصی یا فرهنگی.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Einheit / Inhalt / Form",
+      "historical_variants": [],
+      "english": [
+        "Unity / Content / Form"
+      ],
+      "authors": [
+        "Hegel",
+        "Shared"
+      ],
+      "persian_primary": "وحدت / محتوا (مضمون) / صورت",
+      "persian_alternatives": [
+        "یگانگی",
+        "شکل (برای Form اجتناب شود)"
+      ],
+      "category": "هستی‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "سه واژه با بالاترین فراوانی تأکید در هگل. همیشه Form را «صورت» ترجمه کنید تا تقابل سنتی صورت و محتوا/ماده حفظ شود.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Äußerlichkeit (die)",
+      "historical_variants": [
+        "Aeusserlichkeit"
+      ],
+      "english": [
+        "Externality"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "برونیت",
+      "persian_alternatives": [
+        "برون‌بودگی",
+        "خارجیت"
+      ],
+      "category": "هستی‌شناسی / طبیعت",
+      "verification_status": "established",
+      "ai_translation_note": "در فلسفه طبیعت هگل، طبیعت «ایده در صورت برونیت خود» است.",
+      "references": [
+        "idealismedition.com"
+      ]
+    },
+    {
+      "german": "Konkret / Abstrakt",
+      "historical_variants": [],
+      "english": [
+        "Concrete / Abstract"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "انضمامی / انتزاعی",
+      "persian_alternatives": [
+        "عینی و ملموس (خطای رایج)",
+        "مجرد"
+      ],
+      "category": "روش‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار وارونگی معنایی در هگل: abstrakt یعنی یک‌سویه و جدا افتاده از کل؛ konkret یعنی پیوندخورده با کل و پرمحتوا (مفهوم انضمامی‌ترین امر است!).",
+      "references": []
+    },
+    {
+      "german": "Subjekt (das) / Objekt (das)",
+      "historical_variants": [
+        "Subiekt",
+        "Obiekt"
+      ],
+      "english": [
+        "Subject / Object"
+      ],
+      "authors": [
+        "Hegel",
+        "Shared"
+      ],
+      "persian_primary": "سوژه (فاعل شناسا) / ابژه (متعلق شناسایی)",
+      "persian_alternatives": [
+        "ذهن / عین",
+        "موضوع / متعلق"
+      ],
+      "category": "معرفت‌شناسی / هستی‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در فلسفه پساکانتی «سوژه / ابژه» رایج‌ترین جفت‌معادل است. در منطق صوری سنتی Subjekt «موضوع قضیه» است.",
+      "references": []
+    },
+    {
+      "german": "Substanz (die) / Subjektivität (die)",
+      "historical_variants": [],
+      "english": [
+        "Substance / Subjectivity"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "جوهر / سوژگی",
+      "persian_alternatives": [
+        "سوبژکتیویته",
+        "فاعلیت",
+        "ذهنیت"
+      ],
+      "category": "هستی‌شناسی / فلسفه روح",
+      "verification_status": "established",
+      "ai_translation_note": "اصل بنیادین پدیدارشناسی روح: حقیقت نه‌تنها به‌مثابه جوهر، بلکه به همان سان به‌مثابه سوژه دریافته شود.",
+      "references": [
+        "پدیدارشناسی روح"
+      ]
+    },
+    {
+      "german": "Geist (der)",
+      "historical_variants": [],
+      "english": [
+        "Spirit",
+        "Mind"
+      ],
+      "authors": [
+        "Hegel",
+        "Shared"
+      ],
+      "persian_primary": "روح",
+      "persian_alternatives": [
+        "جان (باقر پرهام)",
+        "ذهن"
+      ],
+      "category": "فلسفه روح",
+      "verification_status": "established",
+      "ai_translation_note": "معادل غالب در فارسی «روح» است (حسینی-اردبیلی، عنایت، مجتهدی). باقر پرهام «جان» را برگزیده. در کل خط لوله یک واژه واحد را قفل کنید.",
+      "references": [
+        "پدیدارشناسی روح (حسینی-اردبیلی)",
+        "پدیدارشناسی جان (پرهام)"
+      ]
+    },
+    {
+      "german": "Bewusstsein (das)",
+      "historical_variants": [
+        "Bewußtseyn",
+        "Bewusstseyn"
+      ],
+      "english": [
+        "Consciousness"
+      ],
+      "authors": [
+        "Hegel",
+        "Reinhold",
+        "Shared"
+      ],
+      "persian_primary": "آگاهی",
+      "persian_alternatives": [
+        "شعور",
+        "خودآگاهی (خطای خلط)"
+      ],
+      "category": "فلسفه روح / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار: هرگز با Selbstbewusstsein (خودآگاهی) خلط نشود.",
+      "references": [
+        "پدیدارشناسی روح"
+      ]
+    },
+    {
+      "german": "Selbstbewusstsein (das)",
+      "historical_variants": [
+        "Selbstbewußtseyn"
+      ],
+      "english": [
+        "Self-consciousness"
+      ],
+      "authors": [
+        "Hegel",
+        "Fichte"
+      ],
+      "persian_primary": "خودآگاهی",
+      "persian_alternatives": [
+        "آگاهی به خود"
+      ],
+      "category": "فلسفه روح",
+      "verification_status": "established",
+      "ai_translation_note": "بخش دوم پدیدارشناسی روح (میل، خدایگانی و بندگی، بازشناسی).",
+      "references": []
+    },
+    {
+      "german": "Verstand (der)",
+      "historical_variants": [],
+      "english": [
+        "Understanding"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant",
+        "Jacobi",
+        "Maimon"
+      ],
+      "persian_primary": "فاهمه",
+      "persian_alternatives": [
+        "فهم",
+        "خرد تحلیلی"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار حیاتی: Verstand (فاهمه = قوه تفکیک و مقوله‌بندی تحلیلی) باید همیشه از Vernunft (عقل = قوه کل‌نگر/دیالکتیکی) تفکیک شود!",
+      "references": []
+    },
+    {
+      "german": "Vernunft (die)",
+      "historical_variants": [],
+      "english": [
+        "Reason"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant",
+        "Jacobi",
+        "Shared"
+      ],
+      "persian_primary": "عقل",
+      "persian_alternatives": [
+        "خرد"
+      ],
+      "category": "معرفت‌شناسی / فلسفه روح",
+      "verification_status": "established",
+      "ai_translation_note": "همواره متمایز از Verstand (فاهمه). نزد هگل عقل وحدت دیالکتیکی اضداد است.",
+      "references": []
+    },
+    {
+      "german": "Anschauung (die)",
+      "historical_variants": [],
+      "english": [
+        "Intuition"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant",
+        "Fichte",
+        "Schelling"
+      ],
+      "persian_primary": "شهود",
+      "persian_alternatives": [
+        "دریافت مستقیم"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "نباید «مشاهده» یا «نگاه» روزمره ترجمه شود. شهود حسی (sinnliche Anschauung) در برابر شهود عقلی (intellektuelle Anschauung).",
+      "references": []
+    },
+    {
+      "german": "Vorstellung (die)",
+      "historical_variants": [],
+      "english": [
+        "Representation",
+        "Presentation"
+      ],
+      "authors": [
+        "Hegel",
+        "Reinhold",
+        "Kant"
+      ],
+      "persian_primary": "بازنمود",
+      "persian_alternatives": [
+        "تصور",
+        "تمثل"
+      ],
+      "category": "معرفت‌شناسی / فلسفه روح",
+      "verification_status": "established",
+      "ai_translation_note": "در کانت و راینهولد «بازنمود» دقیق‌ترین معادل است. در هگل Vorstellung (بازنمود/تصور دینی-تصویری) حد واسط بین شهود و مفهوم (Begriff) است.",
+      "references": []
+    },
+    {
+      "german": "Wahrnehmung (die)",
+      "historical_variants": [],
+      "english": [
+        "Perception"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "ادراک حسی",
+      "persian_alternatives": [
+        "دریافت حسی",
+        "ادراک"
+      ],
+      "category": "معرفت‌شناسی / پدیدارشناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در پدیدارشناسی روح دومین شکل آگاهی (پس از یقین حسی و پیش از فاهمه).",
+      "references": []
+    },
+    {
+      "german": "Empfindung (die)",
+      "historical_variants": [],
+      "english": [
+        "Sensation"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "احساس",
+      "persian_alternatives": [
+        "حس"
+      ],
+      "category": "معرفت‌شناسی / روان‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "داده‌های خام حسی در برابر Wahrnehmung (ادراک حسیِ سازمان‌یافته).",
+      "references": []
+    },
+    {
+      "german": "Sinnliche Gewissheit (die)",
+      "historical_variants": [
+        "Sinnliche Gewißheit"
+      ],
+      "english": [
+        "Sense-certainty"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "یقین حسی",
+      "persian_alternatives": [
+        "قطعیت حسی"
+      ],
+      "category": "پدیدارشناسی",
+      "verification_status": "established",
+      "ai_translation_note": "نخستین فصل و شکل آگاهی در پدیدارشناسی روح هگل («این»، «اینجا»، «اکنون»).",
+      "references": [
+        "پدیدارشناسی روح"
+      ]
+    },
+    {
+      "german": "Entfremdung (die)",
+      "historical_variants": [],
+      "english": [
+        "Alienation",
+        "Estrangement"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "ازخودبیگانگی",
+      "persian_alternatives": [
+        "بیگانگی"
+      ],
+      "category": "فلسفه روح / فلسفه اجتماعی",
+      "verification_status": "established",
+      "ai_translation_note": "با Entäußerung (برون‌سپاری/شیءشدگی) دقیقاً یکی نیست؛ Entfremdung بار جداافتادگی و ناآشنایی آگاهی با محصول خود را دارد.",
+      "references": []
+    },
+    {
+      "german": "Entäußerung (die)",
+      "historical_variants": [
+        "Entäusserung"
+      ],
+      "english": [
+        "Externalization",
+        "Objectification"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "برون‌سازی",
+      "persian_alternatives": [
+        "برون‌سپاری",
+        "برون‌افکنی",
+        "واگذاری"
+      ],
+      "category": "فلسفه روح / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "فرایند تجلی و عینیت‌یافتن روح یا اراده در جهان بیرونی؛ نباید همیشه بار منفی Entfremdung را به آن داد.",
+      "references": []
+    },
+    {
+      "german": "Verdinglichung (die)",
+      "historical_variants": [],
+      "english": [
+        "Reification"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "شیءشدگی",
+      "persian_alternatives": [
+        "چیزشدگی"
+      ],
+      "category": "فلسفه اجتماعی / فلسفه روح",
+      "verification_status": "established",
+      "ai_translation_note": "تبدیل مناسبات یا فرآیندهای انسانی/روحی به چیزهای ایستا و مستقل.",
+      "references": []
+    },
+    {
+      "german": "Sittlichkeit (die)",
+      "historical_variants": [],
+      "english": [
+        "Ethical life"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "اخلاقیاتِ عینی / زندگی اخلاقی",
+      "persian_alternatives": [
+        "اخلاق جمعی",
+        "منش اخلاقی",
+        "سیتلیش‌کایت"
+      ],
+      "category": "فلسفه حق / اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار حیاتی: در فلسفه حق هگل، Sittlichkeit (اخلاقِ نهادمند در خانواده، جامعه مدنی و دولت) کاملاً متمایز از Moralität (اخلاق فردی/کانتی و وجدان درونی) است!",
+      "references": []
+    },
+    {
+      "german": "Moralität (die)",
+      "historical_variants": [],
+      "english": [
+        "Morality"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "اخلاق فردی / اخلاقیت",
+      "persian_alternatives": [
+        "اخلاق وجدانی",
+        "اخلاق (در کانت)"
+      ],
+      "category": "فلسفه حق / اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "در فلسفه حق هگل بخش دوم (نیت، وجدان و تکلیف درونی) پیش از Sittlichkeit قرار می‌گیرد.",
+      "references": []
+    },
+    {
+      "german": "Recht (das)",
+      "historical_variants": [],
+      "english": [
+        "Right",
+        "Law"
+      ],
+      "authors": [
+        "Hegel",
+        "Fichte"
+      ],
+      "persian_primary": "حق",
+      "persian_alternatives": [
+        "قانون (برای Gesetz)"
+      ],
+      "category": "فلسفه حق",
+      "verification_status": "established",
+      "ai_translation_note": "در ایده‌آلیسم آلمانی، Recht معنای وسیع «حق و تحقق عینی آزادی» دارد؛ با Gesetz (قانون موضوعه) خلط نشود.",
+      "references": []
+    },
+    {
+      "german": "Herrschaft und Knechtschaft",
+      "historical_variants": [],
+      "english": [
+        "Lordship and Bondage",
+        "Master-Slave"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "خدایگانی و بندگی",
+      "persian_alternatives": [
+        "ارباب و برده",
+        "آقایی و بندگی"
+      ],
+      "category": "پدیدارشناسی",
+      "verification_status": "established",
+      "ai_translation_note": "دیالکتیک مشهور بخش خودآگاهی در پدیدارشناسی روح. «خدایگانی و بندگی» دقیق‌ترین معادل فلسفی است.",
+      "references": [
+        "ویکی‌پدیا فارسی"
+      ]
+    },
+    {
+      "german": "Weltgeist (der) / Volksgeist (der)",
+      "historical_variants": [],
+      "english": [
+        "World Spirit / Spirit of a People"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "روح جهان / روح ملت (قوم)",
+      "persian_alternatives": [
+        "جان جهانی / جان قوم"
+      ],
+      "category": "فلسفه تاریخ",
+      "verification_status": "established",
+      "ai_translation_note": "در فلسفه تاریخ هگل، ارواح اقوام (Volksgeister) مراحل تحقق روح جهان (Weltgeist) در تاریخ‌اند.",
+      "references": []
+    },
+    {
+      "german": "List der Vernunft (die)",
+      "historical_variants": [],
+      "english": [
+        "Cunning of reason"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "مکرِ عقل",
+      "persian_alternatives": [
+        "نیرنگ عقل",
+        "زیرکی عقل"
+      ],
+      "category": "فلسفه تاریخ",
+      "verification_status": "established",
+      "ai_translation_note": "اصل هگلی در فلسفه تاریخ که به موجب آن عقل از امیال و کنش‌های خودخواهانه افراد برای پیشبرد غایت تاریخی خود بهره می‌برد.",
+      "references": []
+    },
+    {
+      "german": "Spekulativ",
+      "historical_variants": [],
+      "english": [
+        "Speculative"
+      ],
+      "authors": [
+        "Hegel",
+        "Shared"
+      ],
+      "persian_primary": "نظری-دیالکتیکی / اندیشهٔ محض",
+      "persian_alternatives": [
+        "تأملی",
+        "اسپکولاتیو",
+        "سنجشگرانه"
+      ],
+      "category": "روش‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار: هرگز «حدس و گمان» یا «سفته‌بازی» روزمره ترجمه نشود! در هگل تفکرِ spekulativ بالاترین سطح عقل (درک وحدت اضداد) است.",
+      "references": []
+    },
+    {
+      "german": "Dialektik (die)",
+      "historical_variants": [],
+      "english": [
+        "Dialectic"
+      ],
+      "authors": [
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "دیالکتیک",
+      "persian_alternatives": [
+        "جدل (سنتی)"
+      ],
+      "category": "روش‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در کانت دیالکتیک «منطق نمود/وهم» است، اما در هگل حرکت درونی و ناگزیر خودِ مفهوم و واقعیت (لحن ایجابی).",
+      "references": []
+    },
+    {
+      "german": "Phänomenologie / Enzyklopädie / Logik",
+      "historical_variants": [],
+      "english": [
+        "Phenomenology / Encyclopedia / Logic"
+      ],
+      "authors": [
+        "Hegel"
+      ],
+      "persian_primary": "پدیدارشناسی / دایره‌المعارف / منطق",
+      "persian_alternatives": [],
+      "category": "آثار / ساختار نظام",
+      "verification_status": "established",
+      "ai_translation_note": "عناوین سه رکن نظام هگل: پدیدارشناسی روح، دایره‌المعارف علوم فلسفی، و علم منطق.",
+      "references": []
+    },
+    {
+      "german": "Wissenschaftslehre (die)",
+      "historical_variants": [],
+      "english": [
+        "Doctrine of Science",
+        "Science of Knowledge"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "آموزهٔ دانش",
+      "persian_alternatives": [
+        "آموزهٔ علم",
+        "بنیاد آموزه فراگیر دانش"
+      ],
+      "category": "نظام / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "نباید «معرفت‌شناسی» یا «آموزش دانش» ترجمه شود؛ فلسفه نخستین و فراعلمی فیشته است.",
+      "references": [
+        "نظام آموزه‌ی اخلاق (ترجمه مسعود حسینی)"
+      ]
+    },
+    {
+      "german": "Ich (das)",
+      "historical_variants": [],
+      "english": [
+        "the I",
+        "Ego",
+        "Self"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "من",
+      "persian_alternatives": [
+        "خویشتن",
+        "خود"
+      ],
+      "category": "مبانی نظری",
+      "verification_status": "established",
+      "ai_translation_note": "فاعل/کنش خودآگاهی است، نه ایگوی روان‌شناختی یا نفس تجربی.",
+      "references": [
+        "نشریه فلسفه تبریز"
+      ]
+    },
+    {
+      "german": "Nicht-Ich (das)",
+      "historical_variants": [],
+      "english": [
+        "the Not-I",
+        "Non-Ego"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "نامن",
+      "persian_alternatives": [
+        "غیرمن"
+      ],
+      "category": "مبانی نظری",
+      "verification_status": "established",
+      "ai_translation_note": "حاصل ضدنهادن من نسبت به خویش؛ قطب متضاد ساختاری خودآگاهی و نه صرفاً جهان مادی بیرونی.",
+      "references": []
+    },
+    {
+      "german": "absolutes Ich (das)",
+      "historical_variants": [],
+      "english": [
+        "Absolute I"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "منِ مطلق",
+      "persian_alternatives": [
+        "منِ بی‌قیدوشرط"
+      ],
+      "category": "مبانی نظری",
+      "verification_status": "established",
+      "ai_translation_note": "برخلاف روح مطلق هگل (نتیجه پایانی)، من مطلق در فیشته اصل پیشینی و کنشگر بی‌قیدوشرط آغازین است.",
+      "references": []
+    },
+    {
+      "german": "Setzen / Setzung / Gegensetzen / Entgegensetzen",
+      "historical_variants": [],
+      "english": [
+        "Positing / Counter-positing / Opposing"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "نهادن / نهاد / ضدنهادن / تقابل‌نهادن",
+      "persian_alternatives": [
+        "فرانهی",
+        "وضع کردن"
+      ],
+      "category": "مبانی نظری / روش",
+      "verification_status": "established",
+      "ai_translation_note": "ترجمه روزمره «قرار دادن/گذاشتن» خطاست؛ کنش تأسیسی و هستی‌ساز من است.",
+      "references": []
+    },
+    {
+      "german": "Tathandlung (die)",
+      "historical_variants": [
+        "Thathandlung"
+      ],
+      "english": [
+        "Deed-Act",
+        "Fact-Act"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "کنش-واقع",
+      "persian_alternatives": [
+        "امر واقع/کنش",
+        "کردوکار"
+      ],
+      "category": "مبانی نظری",
+      "verification_status": "established",
+      "ai_translation_note": "واژه ابداعی فیشته: وحدت عمل ایجادکننده و فرآورده ایجادشده. با Tatsache (امر واقع ایستا) متمایز است.",
+      "references": [
+        "فیشته (دنیل بریزیل)"
+      ]
+    },
+    {
+      "german": "Tatsache (die)",
+      "historical_variants": [
+        "Thatsache",
+        "Thatsachen"
+      ],
+      "english": [
+        "Fact (of consciousness)"
+      ],
+      "authors": [
+        "Fichte",
+        "Reinhold"
+      ],
+      "persian_primary": "امر واقع",
+      "persian_alternatives": [
+        "داده آگاهی",
+        "واقعیت"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در مقابل Tathandlung به داده ازپیش‌موجود و ایستا در آگاهی اشاره دارد.",
+      "references": []
+    },
+    {
+      "german": "Anstoß (der)",
+      "historical_variants": [],
+      "english": [
+        "Check",
+        "Impulse",
+        "Impact"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "ضربه / بازدارش",
+      "persian_alternatives": [
+        "برخورد",
+        "تکانه (با Trieb اشتباه نشود)"
+      ],
+      "category": "مبانی نظری / عملی",
+      "verification_status": "established",
+      "ai_translation_note": "در فیشته «عامل بیرونی مادی» نیست بلکه تکانه/بازدارشی است که فعالیت بی‌کران من را متوقف و بازتاب را برمی‌انگیزد.",
+      "references": []
+    },
+    {
+      "german": "Streben (das)",
+      "historical_variants": [],
+      "english": [
+        "Striving"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "تلاش",
+      "persian_alternatives": [
+        "کوشش",
+        "تکاپو"
+      ],
+      "category": "فلسفه عملی",
+      "verification_status": "established",
+      "ai_translation_note": "تلاش بی‌نهایت برای غلبه بر نامن و وحدت من مطلق و متناهی؛ معنای اخلاقی-عملی دارد.",
+      "references": []
+    },
+    {
+      "german": "produktive Einbildungskraft (die)",
+      "historical_variants": [],
+      "english": [
+        "Productive imagination"
+      ],
+      "authors": [
+        "Fichte",
+        "Kant"
+      ],
+      "persian_primary": "قوهٔ خیال مولد (آفریننده)",
+      "persian_alternatives": [
+        "تخیل مولد",
+        "قوه تصور"
+      ],
+      "category": "معرفت‌شناسی / قوای ذهن",
+      "verification_status": "established",
+      "ai_translation_note": "در فیشته بنیادی‌ترین قوه نوسان (Schweben) میان متناهی و نامتناهی است که خود واقعیت تجربه را می‌آفریند.",
+      "references": []
+    },
+    {
+      "german": "Schweben (das)",
+      "historical_variants": [],
+      "english": [
+        "Hovering",
+        "Oscillation"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "نوسان",
+      "persian_alternatives": [
+        "پرواز سرگردان"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "حرکت رفت‌وبرگشتی قوه خیال میان من و نامن. نباید «شناور بودن» روزمره ترجمه شود.",
+      "references": [
+        "تأملات فلسفی زنجان"
+      ]
+    },
+    {
+      "german": "intellektuelle Anschauung (die)",
+      "historical_variants": [
+        "intellectuelle Anschauung"
+      ],
+      "english": [
+        "Intellectual intuition"
+      ],
+      "authors": [
+        "Fichte",
+        "Schelling"
+      ],
+      "persian_primary": "شهود عقلی",
+      "persian_alternatives": [
+        "شهود عقلانی"
+      ],
+      "category": "روش‌شناسی / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "نزد کانت ناممکن برای انسان؛ نزد فیشته آگاهی بی‌واسطه از کنش خودِ من؛ نزد شلینگ شهود عینی‌شده در هنر و این‌همانی مطلق.",
+      "references": [
+        "پرتال جامع علوم انسانی"
+      ]
+    },
+    {
+      "german": "Wechselbestimmung (die)",
+      "historical_variants": [],
+      "english": [
+        "Reciprocal determination"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "تعیینِ متقابل",
+      "persian_alternatives": [
+        "تعین متقابل"
+      ],
+      "category": "مبانی نظری / مقولات",
+      "verification_status": "established",
+      "ai_translation_note": "سنتز سوم بنیادین در آموزه دانش: کاهش واقعیت در من متضمن افزایش آن در نامن است و برعکس.",
+      "references": []
+    },
+    {
+      "german": "Limitation (die)",
+      "historical_variants": [],
+      "english": [
+        "Limitation"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "تحدید",
+      "persian_alternatives": [
+        "محدودسازی",
+        "حدگذاری"
+      ],
+      "category": "مبانی نظری / مقولات",
+      "verification_status": "established",
+      "ai_translation_note": "اصل سوم آموزه دانش: تقابل من بخش‌پذیر و نامن بخش‌پذیر در درون من.",
+      "references": []
+    },
+    {
+      "german": "Schranke (die)",
+      "historical_variants": [],
+      "english": [
+        "Limit",
+        "Barrier"
+      ],
+      "authors": [
+        "Fichte",
+        "Kant"
+      ],
+      "persian_primary": "حد (مرز محدودکننده)",
+      "persian_alternatives": [
+        "مانع"
+      ],
+      "category": "مبانی نظری / عملی",
+      "verification_status": "established",
+      "ai_translation_note": "در تقابل با Grenze (مرز ایجابی دو حوزه)؛ حدّی سلبی که من برای فراگذشتن از آن تلاش می‌کند.",
+      "references": []
+    },
+    {
+      "german": "Grundsatz (der)",
+      "historical_variants": [],
+      "english": [
+        "Fundamental principle",
+        "First principle"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "اصلِ بنیادین",
+      "persian_alternatives": [
+        "اصل نخست",
+        "اصل موضوعه"
+      ],
+      "category": "روش‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "به سه گزاره تأسیسی آموزه دانش اشاره دارد، نه «قاعده کلی» روزمره.",
+      "references": []
+    },
+    {
+      "german": "Selbstbestimmung (die)",
+      "historical_variants": [],
+      "english": [
+        "Self-determination"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "خودتعیینی",
+      "persian_alternatives": [
+        "خودآیینی (متمایز از Autonomie)"
+      ],
+      "category": "اخلاق / عملی",
+      "verification_status": "established",
+      "ai_translation_note": "توانایی آزاد فاعل در تعیین کنش خود بر پایه قانون عقل؛ از Selbstbewusstsein (خودآگاهی) متمایز است.",
+      "references": []
+    },
+    {
+      "german": "Sittenlehre (die)",
+      "historical_variants": [],
+      "english": [
+        "Doctrine of ethics"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "آموزهٔ اخلاق",
+      "persian_alternatives": [
+        "اخلاق‌شناسی",
+        "فلسفه اخلاق"
+      ],
+      "category": "اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "در برابر Rechtslehre (آموزه حق) قرار می‌گیرد و بر وظیفه و وجدان درونی متکی است.",
+      "references": [
+        "نظام آموزه‌ی اخلاق (ترجمه حسینی)"
+      ]
+    },
+    {
+      "german": "Naturrecht (das)",
+      "historical_variants": [],
+      "english": [
+        "Natural right"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "حقِ طبیعی",
+      "persian_alternatives": [
+        "حقوق طبیعی"
+      ],
+      "category": "فلسفه حق / سیاست",
+      "verification_status": "established",
+      "ai_translation_note": "در فیشته مستقل از اخلاق و مبتنی بر بین‌الاذهانیت و شرط امکان خودآگاهی است.",
+      "references": []
+    },
+    {
+      "german": "Aufforderung (die)",
+      "historical_variants": [],
+      "english": [
+        "Summons"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "فراخوان",
+      "persian_alternatives": [
+        "دعوت",
+        "مطالبه"
+      ],
+      "category": "فلسفه حق / بین‌الاذهانیت",
+      "verification_status": "established",
+      "ai_translation_note": "اصطلاح کلیدی در بنیاد حق طبیعی: فراخوان فاعل عقلانی دیگر که بدون جبر، آزادی فرد را به فعلیت درمی‌آورد.",
+      "references": []
+    },
+    {
+      "german": "Anerkennung (die)",
+      "historical_variants": [],
+      "english": [
+        "Recognition"
+      ],
+      "authors": [
+        "Fichte",
+        "Hegel"
+      ],
+      "persian_primary": "بازشناسی",
+      "persian_alternatives": [
+        "به رسمیت شناختن"
+      ],
+      "category": "فلسفه حق / بین‌الاذهانیت",
+      "verification_status": "established",
+      "ai_translation_note": "نزد فیشته رابطه حقوقی متوازن است؛ برخلاف نبرد مرگ‌وزندگی خدایگانی و بندگی در هگل.",
+      "references": [
+        "پژوهش‌های فلسفی اصفهان"
+      ]
+    },
+    {
+      "german": "Freiheit (die)",
+      "historical_variants": [],
+      "english": [
+        "Freedom"
+      ],
+      "authors": [
+        "Fichte",
+        "Schelling",
+        "Hegel",
+        "Kant"
+      ],
+      "persian_primary": "آزادی",
+      "persian_alternatives": [
+        "اختیار"
+      ],
+      "category": "فلسفه عملی / مابعدالطبیعه",
+      "verification_status": "established",
+      "ai_translation_note": "در فیشته خودآغازگری و کنش مطلق من؛ در رساله آزادی شلینگ توان واقعی برای خیر و شر.",
+      "references": []
+    },
+    {
+      "german": "Trieb (der)",
+      "historical_variants": [],
+      "english": [
+        "Drive"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "سائق",
+      "persian_alternatives": [
+        "تکانه",
+        "کشش"
+      ],
+      "category": "اخلاق / عملی",
+      "verification_status": "established",
+      "ai_translation_note": "نیروی درونی فاعل (سائق طبیعی / محض / اخلاقی)؛ نباید همیشه «غریزه» ترجمه شود.",
+      "references": []
+    },
+    {
+      "german": "Gewissen (das)",
+      "historical_variants": [],
+      "english": [
+        "Conscience"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "وجدان",
+      "persian_alternatives": [
+        "وجدان اخلاقی"
+      ],
+      "category": "اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "نزد فیشته داور یقینی و بی‌خطای انطباق عمل با تکلیف مطلق است.",
+      "references": []
+    },
+    {
+      "german": "Bestimmung des Menschen (die)",
+      "historical_variants": [],
+      "english": [
+        "Vocation of man"
+      ],
+      "authors": [
+        "Fichte"
+      ],
+      "persian_primary": "غایتِ انسان / رسالتِ انسان",
+      "persian_alternatives": [
+        "تعیّن انسان"
+      ],
+      "category": "اخلاق / فلسفه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "عنوان اثر مشهور ۱۸۰۰ فیشته. معنای «رسالت/تکلیف غایی» دارد، نه سرنوشت جبری.",
+      "references": []
+    },
+    {
+      "german": "Naturphilosophie (die)",
+      "historical_variants": [],
+      "english": [
+        "Philosophy of nature"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "فلسفهٔ طبیعت",
+      "persian_alternatives": [
+        "طبیعت‌فلسفه"
+      ],
+      "category": "فلسفه طبیعت",
+      "verification_status": "established",
+      "ai_translation_note": "طبیعت را موجودیتی پویا، زنده و پیشاپیش آمیخته با روح می‌داند نه ماده مرده و نامن.",
+      "references": []
+    },
+    {
+      "german": "Weltseele (die)",
+      "historical_variants": [],
+      "english": [
+        "World-soul"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "نفسِ جهان",
+      "persian_alternatives": [
+        "روح جهان"
+      ],
+      "category": "فلسفه طبیعت",
+      "verification_status": "established",
+      "ai_translation_note": "اصل پیونددهنده نیروهای متضاد در طبیعت و ضامن وحدت ارگانیک آن؛ با روح مطلق هگل اشتباه نشود.",
+      "references": []
+    },
+    {
+      "german": "Potenz (die)",
+      "historical_variants": [],
+      "english": [
+        "Potency",
+        "Power"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "قوه (درجهٔ قوه)",
+      "persian_alternatives": [
+        "مرتبه",
+        "پتانسیل"
+      ],
+      "category": "فلسفه این‌همانی / متأخر",
+      "verification_status": "established",
+      "ai_translation_note": "صرفاً «بالقوه» ارسطویی نیست؛ مرتبه و تراز کیفی توازن میان عینی و ذهنی در طبیعت و روح است.",
+      "references": [
+        "خرد صدرایی"
+      ]
+    },
+    {
+      "german": "Indifferenz (die) / Indifferenzpunkt (der)",
+      "historical_variants": [],
+      "english": [
+        "Indifference",
+        "Point of indifference"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "بی‌تفاوتی / نقطهٔ بی‌تفاوتی",
+      "persian_alternatives": [
+        "عدم تمایز",
+        "نقطه تعادل مطلق"
+      ],
+      "category": "فلسفه این‌همانی",
+      "verification_status": "established",
+      "ai_translation_note": "هیچ‌ربطی به بی‌اعتنایی عاطفی/اخلاقی ندارد؛ تعادل پویا و این‌همانی آغازین پیش از افتراق عین و ذهن است.",
+      "references": []
+    },
+    {
+      "german": "Produktivität / Produkt",
+      "historical_variants": [],
+      "english": [
+        "Productivity / Product"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "تولیدگری / محصول",
+      "persian_alternatives": [
+        "آفرینندگی / فرآورده"
+      ],
+      "category": "فلسفه طبیعت",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "طبیعت زاینده (natura naturans) تولیدگری بی‌نهایت است و پدیده‌های متعین محصولات موقت آن.",
+      "references": []
+    },
+    {
+      "german": "Polarität (die)",
+      "historical_variants": [],
+      "english": [
+        "Polarity"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "قطبیت",
+      "persian_alternatives": [
+        "دوقطبیت"
+      ],
+      "category": "فلسفه طبیعت",
+      "verification_status": "established",
+      "ai_translation_note": "اصل دوگانه همبسته در طبیعت (مثبت/منفی، انبساط/انقباض)؛ متمایز از تضاد دیالکتیکی هگل.",
+      "references": []
+    },
+    {
+      "german": "Organismus (der)",
+      "historical_variants": [],
+      "english": [
+        "Organism"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "ارگانیسم",
+      "persian_alternatives": [
+        "اندامواره"
+      ],
+      "category": "فلسفه طبیعت",
+      "verification_status": "established",
+      "ai_translation_note": "در شلینگ کل طبیعت یک ارگانیسم زنده و خودتولیدگر است، نه صرفاً موجود زنده زیستی.",
+      "references": []
+    },
+    {
+      "german": "Dynamik (die)",
+      "historical_variants": [],
+      "english": [
+        "Dynamics"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "پویایی",
+      "persian_alternatives": [
+        "دینامیک"
+      ],
+      "category": "فلسفه طبیعت",
+      "verification_status": "established",
+      "ai_translation_note": "تبیین ماده از بازی نیروهای متضاد جذب و دفع در برابر مکانیک اتمیستی.",
+      "references": []
+    },
+    {
+      "german": "Konstruktion (die)",
+      "historical_variants": [],
+      "english": [
+        "Construction"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "برساختن (ساخت‌دهی عقلی)",
+      "persian_alternatives": [
+        "ساخت"
+      ],
+      "category": "روش‌شناسی / این‌همانی",
+      "verification_status": "established",
+      "ai_translation_note": "برساختن امر متناهی در درون مطلق؛ با برساخت‌گرایی اجتماعی معاصر خلط نشود.",
+      "references": []
+    },
+    {
+      "german": "das Bewusstlose",
+      "historical_variants": [
+        "Bewußtlose"
+      ],
+      "english": [
+        "The unconscious"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "امرِ ناآگاه",
+      "persian_alternatives": [
+        "ناخودآگاه"
+      ],
+      "category": "ایدئالیسم استعلایی",
+      "verification_status": "established",
+      "ai_translation_note": "فعالیت آفریننده و پیشینی طبیعت/روح که تنها در اثر هنری با فعالیت آگاه یکی می‌شود. با ناخودآگاه فرویدی خلط نشود.",
+      "references": [
+        "نظام ایدئالیسم استعلایی (نشر نی)"
+      ]
+    },
+    {
+      "german": "Transzendentalphilosophie (die)",
+      "historical_variants": [
+        "Transscendentalphilosophie"
+      ],
+      "english": [
+        "Transcendental philosophy"
+      ],
+      "authors": [
+        "Schelling",
+        "Fichte",
+        "Kant"
+      ],
+      "persian_primary": "فلسفهٔ استعلایی",
+      "persian_alternatives": [
+        "فلسفه ترافرازنده"
+      ],
+      "category": "مبانی نظری",
+      "verification_status": "established",
+      "ai_translation_note": "نزد شلینگ جوان شاخه مکمل فلسفه طبیعت است که از ذهن (من) آغاز می‌کند.",
+      "references": []
+    },
+    {
+      "german": "Grund (von Existenz) (der)",
+      "historical_variants": [],
+      "english": [
+        "Ground (of existence)"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "بنیادِ هستی / زمین (وجود)",
+      "persian_alternatives": [
+        "مبنا",
+        "اساس"
+      ],
+      "category": "رساله آزادی (Freiheitsschrift)",
+      "verification_status": "established",
+      "ai_translation_note": "در رساله آزادی (۱۸۰۹)، تمایز میان «بنیاد وجود» (جنبه تاریک و طبیعی) و خود «وجود» (Existenz = جنبه روشن و آگاه) کلیدی است.",
+      "references": []
+    },
+    {
+      "german": "Existenz (die)",
+      "historical_variants": [],
+      "english": [
+        "Existence"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "وجود / هستیِ آشکار",
+      "persian_alternatives": [
+        "موجودیت"
+      ],
+      "category": "رساله آزادی / متأخر",
+      "verification_status": "established",
+      "ai_translation_note": "در شلینگ در برابر Grund (بنیاد) به تحقق بالفعل، روشن و شخصی یک موجود (از جمله خدا) اشاره دارد.",
+      "references": []
+    },
+    {
+      "german": "Ungrund (der)",
+      "historical_variants": [],
+      "english": [
+        "Unground",
+        "Abysmal ground"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "بی‌بنیاد / نابنیاد",
+      "persian_alternatives": [
+        "قعرِ بی‌بنیاد",
+        "اونگروند"
+      ],
+      "category": "رساله آزادی",
+      "verification_status": "established",
+      "ai_translation_note": "مرحله مطلق بی‌تفاوتی پیش از افتراق میان بنیاد و وجود (مرتبط با عرفان یاکوب بومه).",
+      "references": [
+        "پژوهش‌های فلسفی اصفهان"
+      ]
+    },
+    {
+      "german": "Sehnsucht (die)",
+      "historical_variants": [],
+      "english": [
+        "Longing",
+        "Yearning"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "اشتیاق / حسرتِ ازلی",
+      "persian_alternatives": [
+        "آرزومندی"
+      ],
+      "category": "رساله آزادی",
+      "verification_status": "established",
+      "ai_translation_note": "در رساله آزادی، شوق ناآگاه بنیاد برای زایش عقل و نور؛ نباید به دلتنگی عاشقانه روزمره تقلیل یابد.",
+      "references": []
+    },
+    {
+      "german": "Licht / Finsternis",
+      "historical_variants": [],
+      "english": [
+        "Light / Darkness"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "نور / تاریکی",
+      "persian_alternatives": [
+        "روشنایی / ظلمت"
+      ],
+      "category": "رساله آزادی",
+      "verification_status": "established",
+      "ai_translation_note": "استعاره هستی‌شناختی دو اصل: اصل تاریکی (خودخواهی/بنیاد) و اصل نور (عقل/عشق/کلیت).",
+      "references": []
+    },
+    {
+      "german": "Eigenwille / Universalwille",
+      "historical_variants": [],
+      "english": [
+        "Self-will / Universal will"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "خودارادگی (ارادهٔ جزئی) / ارادهٔ کلی",
+      "persian_alternatives": [
+        "اراده خودمحور / اراده عام"
+      ],
+      "category": "رساله آزادی",
+      "verification_status": "established",
+      "ai_translation_note": "ریشه امکان خیر و شر در انسان در امکان گسست اراده جزئی از اراده کلی است.",
+      "references": []
+    },
+    {
+      "german": "positive Philosophie / negative Philosophie",
+      "historical_variants": [],
+      "english": [
+        "Positive philosophy / Negative philosophy"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "فلسفهٔ ایجابی / فلسفهٔ سلبی",
+      "persian_alternatives": [
+        "فلسفه مثبت / فلسفه منفی"
+      ],
+      "category": "فلسفه متأخر",
+      "verification_status": "established",
+      "ai_translation_note": "فلسفه سلبی صرفاً به ماهیت/امکان عقلی (was) می‌پردازد (مانند هگل)، اما فلسفه ایجابی از وجودِ بالفعل و تاریخی (dass) آغاز می‌کند.",
+      "references": []
+    },
+    {
+      "german": "Mythologie (die) / Offenbarung (die)",
+      "historical_variants": [],
+      "english": [
+        "Mythology / Revelation"
+      ],
+      "authors": [
+        "Schelling",
+        "Jacobi"
+      ],
+      "persian_primary": "اسطوره‌شناسی / وحی (آشکارگی)",
+      "persian_alternatives": [
+        "مکاشفه"
+      ],
+      "category": "فلسفه متأخر / الهیات",
+      "verification_status": "established",
+      "ai_translation_note": "در شلینگ متأخر اسطوره و وحی مراحل واقعی و عینیِ خودآشکارسازی الهی در آگاهی انسانی‌اند. در یاکوبی Offenbarung گاهی معنای معرفتی «آشکارگی بی‌واسطه» دارد.",
+      "references": []
+    },
+    {
+      "german": "Ekstase der Vernunft (die)",
+      "historical_variants": [],
+      "english": [
+        "Ecstasy of reason"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "خلسهٔ عقل / برون‌شدِ عقل",
+      "persian_alternatives": [
+        "ازخودبی‌خودشدن عقل"
+      ],
+      "category": "فلسفه متأخر",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "وضعیتی که عقل به حد خود می‌رسد و با تسلیم ادعای خودبسندگی، هستیِ پیش‌ازاندیشه را می‌پذیرد.",
+      "references": []
+    },
+    {
+      "german": "das Unvordenkliche",
+      "historical_variants": [],
+      "english": [
+        "The unprethinkable",
+        "Prior to all thought"
+      ],
+      "authors": [
+        "Schelling"
+      ],
+      "persian_primary": "امرِ پیشاپیش‌نااندیشیدنی / فراپیش از اندیشه",
+      "persian_alternatives": [
+        "نااندیشیدنیِ ازلی",
+        "ماقبل اندیشه"
+      ],
+      "category": "فلسفه متأخر",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "هستیِ بالفعل مطلق که بر هر اندیشه و مفهومی تقدم دارد و عقل نمی‌تواند آن را پیشینی استنتاج کند.",
+      "references": []
+    },
+    {
+      "german": "Glaube (der)",
+      "historical_variants": [],
+      "english": [
+        "Faith",
+        "Belief",
+        "Immediate conviction"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "ایمان معرفتی / باور بی‌واسطه",
+      "persian_alternatives": [
+        "یقین بی‌واسطه",
+        "ایمان"
+      ],
+      "category": "معرفت‌شناسی / فلسفه دین",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "هشدار: در یاکوبی صرفاً «ایمان دینی» نیست؛ بلکه باور بی‌واسطه به واقعیت جهان بیرونی و آزادی است.",
+      "references": []
+    },
+    {
+      "german": "Gefühl (das)",
+      "historical_variants": [],
+      "english": [
+        "Feeling",
+        "Sentiment"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "احساس / عاطفه",
+      "persian_alternatives": [
+        "شهود عاطفی",
+        "حس درونی"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "نباید صرفاً به «هیجان» روان‌شناختی ترجمه شود؛ نزد یاکوبی اندام شناخت بی‌واسطه واقعیت است.",
+      "references": []
+    },
+    {
+      "german": "Nihilismus (der)",
+      "historical_variants": [],
+      "english": [
+        "Nihilism"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "نیهیلیسم / هیچ‌انگاری",
+      "persian_alternatives": [
+        "هیچ‌انگاری معرفتی"
+      ],
+      "category": "مابعدالطبیعه / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار: ابداع یاکوبی (نامه به فیشته ۱۷۹۹) نباید به «پوچ‌گرایی» اگزیستانسیالیستی ترجمه شود؛ مقصود فروکاستن همه واقعیت به مفاهیم تهی است.",
+      "references": [
+        "ویکی‌پدیا فارسی"
+      ]
+    },
+    {
+      "german": "Spinozismus (der) / Pantheismus (der)",
+      "historical_variants": [],
+      "english": [
+        "Spinozism / Pantheism"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "اسپینوزیسم / همه‌خدایی (پان‌تئیسم)",
+      "persian_alternatives": [
+        "اسپینوزاگرایی",
+        "خداهستی‌انگاری"
+      ],
+      "category": "مابعدالطبیعه / تاریخ فلسفه",
+      "verification_status": "established",
+      "ai_translation_note": "از اصطلاح عرفانی «وحدت وجود» متمایز بماند مگر در بافت تطبیقی صریح.",
+      "references": []
+    },
+    {
+      "german": "Salto mortale",
+      "historical_variants": [],
+      "english": [
+        "Mortal leap",
+        "Leap of faith"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "جهش مرگ‌بار / سالتو مورتاله",
+      "persian_alternatives": [
+        "پرش مرگ",
+        "جهش ایمانی"
+      ],
+      "category": "معرفت‌شناسی / مابعدالطبیعه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "اصطلاح ایتالیایی در گفت‌وگوی یاکوبی با لسینگ؛ با «جهش ایمانی» کیرکگوری بدون توضیح یکسان گرفته نشود.",
+      "references": []
+    },
+    {
+      "german": "All-Einheit / Hen kai Pan",
+      "historical_variants": [],
+      "english": [
+        "All-Unity / One and All"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "همه‌یکی / یگانگی کل (هن کای پان)",
+      "persian_alternatives": [
+        "واحد و کل"
+      ],
+      "category": "مابعدالطبیعه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "شعار یونانی منسوب به لسینگ در گزارش یاکوبی؛ بهتر است اصل عبارت «هن کای پان» در پرانتز حفظ شود.",
+      "references": []
+    },
+    {
+      "german": "Persönlichkeit (die)",
+      "historical_variants": [],
+      "english": [
+        "Personality",
+        "Personhood"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "شخصیت (تشخص الهی/انسانی)",
+      "persian_alternatives": [
+        "شخص‌بودگی"
+      ],
+      "category": "مابعدالطبیعه / الهیات",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "دلالت بر خدای متشخص، آزاد و خودآگاه دارد، نه ویژگی‌های روان‌شناختی شخصیت.",
+      "references": []
+    },
+    {
+      "german": "Fatalismus (der)",
+      "historical_variants": [],
+      "english": [
+        "Fatalism"
+      ],
+      "authors": [
+        "Jacobi"
+      ],
+      "persian_primary": "جبرگرایی (علی/منطقی) / تقدیرگرایی",
+      "persian_alternatives": [
+        "فاتالیسم"
+      ],
+      "category": "مابعدالطبیعه / اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "در یاکوبی به معنای دترمینیسم منطقی-علی است که آزادی انسان و انتخاب الهی را نفی می‌کند.",
+      "references": []
+    },
+    {
+      "german": "Elementarphilosophie (die)",
+      "historical_variants": [],
+      "english": [
+        "Elementary Philosophy"
+      ],
+      "authors": [
+        "Reinhold"
+      ],
+      "persian_primary": "فلسفه مبادی / فلسفه بنیادین",
+      "persian_alternatives": [
+        "فلسفه عناصر",
+        "فلسفه آغازین"
+      ],
+      "category": "نظام / فرافلسفه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "برنامه بنیادگرایانه راینهولد (۱۷۸۹–۱۷۹۴) برای یافتن یک اصل نخست برای فلسفه نقادی کانت.",
+      "references": []
+    },
+    {
+      "german": "Satz des Bewusstseins (der)",
+      "historical_variants": [
+        "Satz des Bewußtseyns"
+      ],
+      "english": [
+        "Principle of Consciousness"
+      ],
+      "authors": [
+        "Reinhold"
+      ],
+      "persian_primary": "اصل آگاهی / قضیه آگاهی",
+      "persian_alternatives": [
+        "گزاره آگاهی"
+      ],
+      "category": "مبادی نخستین / معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "قضیه بنیادین راینهولد: در آگاهی، بازنمود توسط سوژه از سوژه و ابژه متمایز و به هر دو نسبت داده می‌شود.",
+      "references": []
+    },
+    {
+      "german": "Vorstellungsvermögen (das)",
+      "historical_variants": [],
+      "english": [
+        "Faculty of representation"
+      ],
+      "authors": [
+        "Reinhold"
+      ],
+      "persian_primary": "قوهٔ بازنمود",
+      "persian_alternatives": [
+        "استعداد بازنمود",
+        "قوه تصور"
+      ],
+      "category": "روان‌شناسی قوا / معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "همیشه هماهنگ با معادل انتخاب‌شده برای Vorstellung (بازنمود) ترجمه شود.",
+      "references": []
+    },
+    {
+      "german": "Stoff (der) / Form (die)",
+      "historical_variants": [],
+      "english": [
+        "Matter / Form (of representation)"
+      ],
+      "authors": [
+        "Reinhold",
+        "Kant"
+      ],
+      "persian_primary": "ماده / صورت (بازنمود)",
+      "persian_alternatives": [
+        "محتوا (خطای خلط با Inhalt)"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "جفت سنتی ارسطویی-کانتی ماده و صورت در ساختار بازنمود.",
+      "references": []
+    },
+    {
+      "german": "Vorgestelltes / Vorstellendes",
+      "historical_variants": [],
+      "english": [
+        "The represented / The representing"
+      ],
+      "authors": [
+        "Reinhold"
+      ],
+      "persian_primary": "بازنمودشده / بازنمودکننده",
+      "persian_alternatives": [
+        "موضوع بازنمود / فاعل بازنمود"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "قطب عینی و قطب ذهنیِ درون بازنمود، متمایز از شیء فی‌نفسه بیرونی.",
+      "references": []
+    },
+    {
+      "german": "Tatsache des Bewusstseins (die)",
+      "historical_variants": [
+        "Thatsache des Bewußtseyns"
+      ],
+      "english": [
+        "Fact of consciousness"
+      ],
+      "authors": [
+        "Reinhold",
+        "Fichte"
+      ],
+      "persian_primary": "امر واقعِ آگاهی / واقعیتِ آگاهی",
+      "persian_alternatives": [
+        "داده آگاهی"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "نقطه عزیمت تجربی-تأملی راینهولد که توسط شولتسه نقد و توسط فیشته با Tathandlung جایگزین شد.",
+      "references": []
+    },
+    {
+      "german": "Repräsentation (die)",
+      "historical_variants": [],
+      "english": [
+        "Representation"
+      ],
+      "authors": [
+        "Reinhold"
+      ],
+      "persian_primary": "بازنمایی / بازنمود",
+      "persian_alternatives": [
+        "نمایش"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "اگر همزمان با Vorstellung در یک بند بیاید، «بازنمود» برای Vorstellung و «بازنمایی» برای Repräsentation به کار رود.",
+      "references": []
+    },
+    {
+      "german": "Differentiale des Bewusstseins",
+      "historical_variants": [],
+      "english": [
+        "Differentials of consciousness"
+      ],
+      "authors": [
+        "Maimon"
+      ],
+      "persian_primary": "دیفرانسیل‌های آگاهی",
+      "persian_alternatives": [
+        "تفاضلی‌های آگاهی",
+        "اجزای بی‌نهایت کوچک آگاهی"
+      ],
+      "category": "معرفت‌شناسی / مابعدالطبیعه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "وام‌گرفته از حساب دیفرانسیل لایبنیتس: عناصر بی‌نهایت کوچک پیدایشی در زیر ادراک آگاهانه. همیشه «دیفرانسیل» حفظ شود.",
+      "references": []
+    },
+    {
+      "german": "quid juris / quid facti",
+      "historical_variants": [],
+      "english": [
+        "By what right? / What is the fact?"
+      ],
+      "authors": [
+        "Maimon",
+        "Kant"
+      ],
+      "persian_primary": "پرسش از حقانیت (quid juris) / پرسش از واقعیت (quid facti)",
+      "persian_alternatives": [
+        "استحقاق / امر واقع"
+      ],
+      "category": "روش‌شناسی نقادی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "اصطلاحات حقوقی لاتین در استنتاج کانتی. اصل لاتین در پرانتز حفظ شود.",
+      "references": []
+    },
+    {
+      "german": "Bestimmbarkeit / Satz der Bestimmbarkeit",
+      "historical_variants": [],
+      "english": [
+        "Determinability / Principle of Determinability"
+      ],
+      "authors": [
+        "Maimon"
+      ],
+      "persian_primary": "تعیین‌پذیری / اصل تعیین‌پذیری",
+      "persian_alternatives": [
+        "قابلیت تعیین"
+      ],
+      "category": "منطق / معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "اصل منطقی-استعلایی ویژه مایمون برای تمیز تفکر واقعی از منطق صوری.",
+      "references": []
+    },
+    {
+      "german": "unendlicher Verstand (der)",
+      "historical_variants": [],
+      "english": [
+        "Infinite understanding"
+      ],
+      "authors": [
+        "Maimon"
+      ],
+      "persian_primary": "فاهمهٔ نامتناهی",
+      "persian_alternatives": [
+        "فهم نامتناهی"
+      ],
+      "category": "مابعدالطبیعه / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "آرمان تنظیمی عقل‌گرایانه در مایمون در برابر فاهمه متناهی انسان.",
+      "references": []
+    },
+    {
+      "german": "Fiktion (die) / Erdichtung (die)",
+      "historical_variants": [],
+      "english": [
+        "Fiction / Invention"
+      ],
+      "authors": [
+        "Maimon"
+      ],
+      "persian_primary": "برساختهٔ نظری (فیکشن) / خیال‌پردازی نظری",
+      "persian_alternatives": [
+        "افسانه",
+        "وهم (پرهیز شود)"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "در مایمون مفاهیمی چون علیت یا شیء فی‌نفسه برساخته‌های روش‌شناختی‌اند، نه توهم یا دروغ.",
+      "references": []
+    },
+    {
+      "german": "Grenzbegriff (der) / irrationale Wurzel",
+      "historical_variants": [],
+      "english": [
+        "Limiting concept / Irrational root"
+      ],
+      "authors": [
+        "Maimon",
+        "Kant"
+      ],
+      "persian_primary": "مفهوم حدی / ریشهٔ گنگ (اصم)",
+      "persian_alternatives": [],
+      "category": "معرفت‌شناسی / مابعدالطبیعه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "مایمون شیء فی‌نفسه را به‌جای علت خارجی، مانند یک حد ریاضی یا جذر اصم می‌داند.",
+      "references": []
+    },
+    {
+      "german": "Koalitionssystem (das)",
+      "historical_variants": [],
+      "english": [
+        "Coalition system"
+      ],
+      "authors": [
+        "Maimon"
+      ],
+      "persian_primary": "نظام ائتلافی",
+      "persian_alternatives": [
+        "سامانه ترکیبی"
+      ],
+      "category": "فرافلسفه",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "نام مایمون برای نظام تلفیقی خودش میان لایبنیتس، هیوم و کانت.",
+      "references": []
+    },
+    {
+      "german": "Gegebenes (das)",
+      "historical_variants": [],
+      "english": [
+        "The given"
+      ],
+      "authors": [
+        "Maimon",
+        "Kant"
+      ],
+      "persian_primary": "داده / امر داده",
+      "persian_alternatives": [
+        "معطی"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "در مایمون هیچ چیز مطلقاً از بیرون داده نمی‌شود؛ «داده» تنها آن چیزی است که فاهمه متناهی قاعده تولید آن را نمی‌داند.",
+      "references": []
+    },
+    {
+      "german": "Aenesidemus",
+      "historical_variants": [],
+      "english": [
+        "Aenesidemus"
+      ],
+      "authors": [
+        "Schulze"
+      ],
+      "persian_primary": "آینسیدموس",
+      "persian_alternatives": [
+        "انزیدموس"
+      ],
+      "category": "تاریخ فلسفه / آثار",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "عنوان رساله ۱۷۹۲ شولتسه به نام شکاک پیروانی باستان. ترجمه نشود.",
+      "references": []
+    },
+    {
+      "german": "Skeptizismus (der)",
+      "historical_variants": [
+        "Skepticismus"
+      ],
+      "english": [
+        "Skepticism"
+      ],
+      "authors": [
+        "Schulze",
+        "Shared"
+      ],
+      "persian_primary": "شکاکیت / شک‌گرایی",
+      "persian_alternatives": [
+        "ریبی‌گری"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "شولتسه از شکاکیت هیومی-پیروانی در برابر راینهولد و کانت دفاع می‌کند.",
+      "references": []
+    },
+    {
+      "german": "Erkenntnisvermögen (das)",
+      "historical_variants": [
+        "Erkenntnißvermögen"
+      ],
+      "english": [
+        "Cognitive faculty"
+      ],
+      "authors": [
+        "Schulze",
+        "Kant"
+      ],
+      "persian_primary": "قوهٔ معرفت / قوهٔ شناخت",
+      "persian_alternatives": [
+        "ملکه معرفت"
+      ],
+      "category": "معرفت‌شناسی / قوای ذهن",
+      "verification_status": "established",
+      "ai_translation_note": "از Vorstellungsvermögen (قوه بازنمود) متمایز نگه داشته شود.",
+      "references": []
+    },
+    {
+      "german": "Vermögen (das)",
+      "historical_variants": [],
+      "english": [
+        "Faculty",
+        "Capacity"
+      ],
+      "authors": [
+        "Schulze",
+        "Kant",
+        "Reinhold"
+      ],
+      "persian_primary": "قوه / استعداد",
+      "persian_alternatives": [
+        "ملکه"
+      ],
+      "category": "روان‌شناسی قوا",
+      "verification_status": "established",
+      "ai_translation_note": "شولتسه راینهولد و کانت را نقد می‌کند که قوه را به عنوان علت پنهان بازنمودها فرض می‌کنند.",
+      "references": []
+    },
+    {
+      "german": "Ursache-Wirkung",
+      "historical_variants": [],
+      "english": [
+        "Cause and effect",
+        "Causality"
+      ],
+      "authors": [
+        "Schulze",
+        "Kant",
+        "Hegel"
+      ],
+      "persian_primary": "علت و معلول / علیت",
+      "persian_alternatives": [
+        "سببیت"
+      ],
+      "category": "معرفت‌شناسی / مابعدالطبیعه",
+      "verification_status": "established",
+      "ai_translation_note": "هسته نقد شولتسه: کاربرد نامشروع مقوله علیت فراتر از پدیدارها بر شیء فی‌نفسه.",
+      "references": []
+    },
+    {
+      "german": "Ding an sich (das)",
+      "historical_variants": [],
+      "english": [
+        "Thing in itself"
+      ],
+      "authors": [
+        "Kant",
+        "Maimon",
+        "Schulze",
+        "Reinhold"
+      ],
+      "persian_primary": "شیء فی‌نفسه",
+      "persian_alternatives": [
+        "چیز در خود (ادیب‌سلطانی)"
+      ],
+      "category": "معرفت‌شناسی / مابعدالطبیعه",
+      "verification_status": "established",
+      "ai_translation_note": "متمایز از Noumenon (نومن / معقول) نگه داشته شود هرچند در معنای سلبی همپوشانی دارند.",
+      "references": [
+        "سنجش خرد ناب"
+      ]
+    },
+    {
+      "german": "transzendental vs. transzendent",
+      "historical_variants": [
+        "transscendental",
+        "transcendental"
+      ],
+      "english": [
+        "Transcendental vs. Transcendent"
+      ],
+      "authors": [
+        "Kant",
+        "Fichte",
+        "Schelling"
+      ],
+      "persian_primary": "استعلایی در برابر متعالی",
+      "persian_alternatives": [
+        "تراگذر (کمتر رایج)"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "هشدار حیاتی: transzendental (استعلایی = شرایط امکان تجربه) را هرگز با transzendent (متعالی = فراتر از تجربه ممکن) خلط نکنید!",
+      "references": [
+        "پژوهش‌های فلسفی دانشگاه تبریز"
+      ]
+    },
+    {
+      "german": "a priori / a posteriori",
+      "historical_variants": [],
+      "english": [
+        "A priori / A posteriori"
+      ],
+      "authors": [
+        "Kant",
+        "Shared"
+      ],
+      "persian_primary": "پیشینی / پسینی",
+      "persian_alternatives": [
+        "پیشاتجربی / پساتجربی"
+      ],
+      "category": "معرفت‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "اصطلاح استاندارد پیشینی (مستقل از تجربه) و پسینی (مبتنی بر تجربه).",
+      "references": []
+    },
+    {
+      "german": "Kategorie (die)",
+      "historical_variants": [],
+      "english": [
+        "Category"
+      ],
+      "authors": [
+        "Kant",
+        "Hegel"
+      ],
+      "persian_primary": "مقوله (ج: مقولات)",
+      "persian_alternatives": [
+        "دسته‌بندی (پرهیز شود)"
+      ],
+      "category": "معرفت‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "مفاهیم محض فاهمه.",
+      "references": []
+    },
+    {
+      "german": "Synthese / Synthesis",
+      "historical_variants": [],
+      "english": [
+        "Synthesis"
+      ],
+      "authors": [
+        "Kant",
+        "Fichte",
+        "Hegel"
+      ],
+      "persian_primary": "تألیف / ترکیب",
+      "persian_alternatives": [],
+      "category": "معرفت‌شناسی / منطق",
+      "verification_status": "established",
+      "ai_translation_note": "برای احکام ترکیبی (synthetische Urteile) ترکیب یا تألیف هر دو رایج است؛ یک معادل را ثابت نگه دارید.",
+      "references": []
+    },
+    {
+      "german": "analytisch / synthetisch",
+      "historical_variants": [],
+      "english": [
+        "Analytic / Synthetic"
+      ],
+      "authors": [
+        "Kant",
+        "Shared"
+      ],
+      "persian_primary": "تحلیلی / ترکیبی (تألیفی)",
+      "persian_alternatives": [],
+      "category": "منطق / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "جفت بنیادین احکام در نقد عقل محض.",
+      "references": []
+    },
+    {
+      "german": "Imperativ (der)",
+      "historical_variants": [],
+      "english": [
+        "Imperative"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "امر (مطلق / مشروط)",
+      "persian_alternatives": [
+        "دستور"
+      ],
+      "category": "اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "kategorischer Imperativ = امر مطلق؛ hypothetischer Imperativ = امر مشروط/فرضی.",
+      "references": []
+    },
+    {
+      "german": "Autonomie / Heteronomie",
+      "historical_variants": [],
+      "english": [
+        "Autonomy / Heteronomy"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "خودآیینی / دگرآیینی",
+      "persian_alternatives": [
+        "خودمختاری (سیاسی - پرهیز شود)"
+      ],
+      "category": "اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "خودقانون‌گذاری اراده در برابر پیروی از انگیزه‌های بیرونی.",
+      "references": [
+        "مبانی مابعدالطبیعه اخلاق (عنایت/قیصری)"
+      ]
+    },
+    {
+      "german": "Pflicht (die)",
+      "historical_variants": [],
+      "english": [
+        "Duty"
+      ],
+      "authors": [
+        "Kant",
+        "Fichte"
+      ],
+      "persian_primary": "تکلیف",
+      "persian_alternatives": [
+        "وظیفه"
+      ],
+      "category": "اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "تکلیف بار هنجاری و اخلاقی دقیق‌تری در کانت و فیشته نسبت به وظیفه دارد.",
+      "references": []
+    },
+    {
+      "german": "Maxime (die)",
+      "historical_variants": [],
+      "english": [
+        "Maxim"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "اصل عملی (شخصی) / ماکسیم",
+      "persian_alternatives": [
+        "قاعده کنش"
+      ],
+      "category": "اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "اصل ذهنی اراده در برابر قانون اخلاقی عینی (Gesetz). هرگز «ضرب‌المثل» ترجمه نشود.",
+      "references": []
+    },
+    {
+      "german": "Postulat (das)",
+      "historical_variants": [],
+      "english": [
+        "Postulate"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "اصل موضوعه / مصادره",
+      "persian_alternatives": [
+        "اصل عملی مفروض"
+      ],
+      "category": "اخلاق / معرفت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "مصادرات عقل عملی (خدا، آزادی، جاودانگی)؛ با فرضیه تجربی خلط نشود.",
+      "references": []
+    },
+    {
+      "german": "Antinomie (die)",
+      "historical_variants": [],
+      "english": [
+        "Antinomy"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "آنتی‌نومی / تعارض‌نما / تناقض‌نما",
+      "persian_alternatives": [
+        "تعارض قانون‌ها"
+      ],
+      "category": "دیالکتیک / مابعدالطبیعه",
+      "verification_status": "established",
+      "ai_translation_note": "تعارض دو گزاره هم‌وزن عقل محض (نهاد و برابرنهاد).",
+      "references": []
+    },
+    {
+      "german": "Paralogismus (der)",
+      "historical_variants": [],
+      "english": [
+        "Paralogism"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "مغالطه استعلایی / پارالوگیسم",
+      "persian_alternatives": [
+        "سفسطه صوری"
+      ],
+      "category": "دیالکتیک / روان‌شناسی عقلی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "مغالطه صوری عقل محض در روان‌شناسی عقلی (مثلاً استنتاج جوهر بودن نفس از «من می‌اندیشم»).",
+      "references": []
+    },
+    {
+      "german": "Schema (das) / Schematismus",
+      "historical_variants": [],
+      "english": [
+        "Schema / Schematism"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "طرحواره / طرحواره‌سازی",
+      "persian_alternatives": [
+        "شما / شمانیسم"
+      ],
+      "category": "معرفت‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "تعینات پیشینی زمانی که میان مقولات محض و شهود حسی میانجی‌گری می‌کنند.",
+      "references": []
+    },
+    {
+      "german": "Urteilskraft (die)",
+      "historical_variants": [
+        "Urtheilskraft"
+      ],
+      "english": [
+        "Power of judgment"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "قوهٔ حکم",
+      "persian_alternatives": [
+        "قوه داوری"
+      ],
+      "category": "معرفت‌شناسی / زیبایی‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "قوه تمیز (bestimmende = متعین‌کننده؛ reflektierende = تأملی).",
+      "references": []
+    },
+    {
+      "german": "Zweckmäßigkeit (die)",
+      "historical_variants": [
+        "Zweckmässigkeit"
+      ],
+      "english": [
+        "Purposiveness"
+      ],
+      "authors": [
+        "Kant"
+      ],
+      "persian_primary": "غایت‌مندی",
+      "persian_alternatives": [
+        "مصلحت",
+        "هدفمندی"
+      ],
+      "category": "زیبایی‌شناسی / غایت‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "غایت‌مندی بی‌غایت (Zweckmäßigkeit ohne Zweck) در نقد قوه حکم.",
+      "references": []
+    },
+    {
+      "german": "das Erhabene / das Schöne",
+      "historical_variants": [],
+      "english": [
+        "The sublime / The beautiful"
+      ],
+      "authors": [
+        "Kant",
+        "Schiller",
+        "Schelling"
+      ],
+      "persian_primary": "امرِ والا / امرِ زیبا",
+      "persian_alternatives": [
+        "شکوه / زیبایی"
+      ],
+      "category": "زیبایی‌شناسی",
+      "verification_status": "established",
+      "ai_translation_note": "تمایز کلیدی در زیبایی‌شناسی کانت، شیلر و ایده‌آلیست‌ها.",
+      "references": []
+    },
+    {
+      "german": "Besonnenheit (die)",
+      "historical_variants": [],
+      "english": [
+        "Reflective awareness"
+      ],
+      "authors": [
+        "Herder"
+      ],
+      "persian_primary": "تأمل / اندیشمندیِ آگاهانه",
+      "persian_alternatives": [
+        "هشیاری تأملی"
+      ],
+      "category": "فلسفه زبان / انسان‌شناسی",
+      "verification_status": "proposed_or_rare",
+      "ai_translation_note": "هشدار: در آلمانی روزمره «خویشتن‌داری/آرامش» است، اما در هردر توان انسانیِ درنگ در حس و آفرینش زبان و اندیشه است.",
+      "references": []
+    },
+    {
+      "german": "Humanität (die)",
+      "historical_variants": [],
+      "english": [
+        "Humanity",
+        "Humaneness"
+      ],
+      "authors": [
+        "Herder"
+      ],
+      "persian_primary": "انسانیت / آدمیت",
+      "persian_alternatives": [
+        "انسان‌ورزی"
+      ],
+      "category": "فلسفه تاریخ / اخلاق",
+      "verification_status": "established",
+      "ai_translation_note": "آرمان فرهنگی-هنجاریِ خودشکوفایی استعدادهای انسانی، نه صرفاً بشریت زیستی.",
+      "references": []
+    },
+    {
+      "german": "Sprachphilosophie (die)",
+      "historical_variants": [],
+      "english": [
+        "Philosophy of language"
+      ],
+      "authors": [
+        "Herder",
+        "Humboldt"
+      ],
+      "persian_primary": "فلسفهٔ زبان",
+      "persian_alternatives": [
+        "فلسفه سخن"
+      ],
+      "category": "فلسفه زبان",
+      "verification_status": "established",
+      "ai_translation_note": "هردر عقل را در زبان لنگر می‌اندازد و زبان را صرفاً ابزار بیرونی اندیشه پیشین نمی‌داند.",
+      "references": []
+    }
+  ]
+}
