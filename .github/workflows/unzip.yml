@@ -22,6 +22,7 @@ jobs:
             unzip -o idealismedition_fa_repo.zip -x ".github/workflows/*"
             rm -f idealismedition_fa_repo.zip
           fi
+          python3 fetch_all_books.py
           rm -f input_books/Hegel/README.txt
       - name: Run free-tier batch translation pipeline
         env:
