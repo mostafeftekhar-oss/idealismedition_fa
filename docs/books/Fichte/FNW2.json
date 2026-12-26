@@ -9883,8 +9883,17 @@
     "work": "FNW2",
     "edition_ref": "S. 287",
     "de": "Ferner bemerken Sie hier: in der gestrigen Disjunktionsollten beide, das Urbild und das Nachbild, qualitativ Eins sein;weil sie ausserdem gar nicht zusammenhängen könnten. Jetzthängen beide innerlich und wesentlich, als Bild, setzend ein Ge-setz u. s. w. zusammen; und es kann qualitative Einheit durch-aus nicht eintreten. Qualitative Einheit ist absolute Negation der Veränderung: ist daher nur da anzubringen, wo Veränder-lichkeit zu setzen ist. Bild aber als Bild ist in sich unveränder-lich, es ist wesentliche Einheit, und wiederum Gesetz einesBildes ist wesentliche Einheit: und sie setzen einander durchausnur durch ihr inneres Wesen, ohne allen fernern Zusatz. Hierin,in dieser gänzlichen Entfernung der materialen Einheit, die unsbis jetzt nicht vorliegt, liegt ein neues Unterpfand, daß wir hö-her gestiegen sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، در اینجا به این نکته توجه کنید: در فصل‌بندیِ دیروز، هر دو، یعنی نمونه‌ی نخستین و بازتولیدِ آن، باید از لحاظ کیفی واحد می‌بودند؛ زیرا در غیر این صورت اصلاً نمی‌توانستند با یکدیگر پیوند داشته باشند. اکنون هر دو، درونی و ذاتی، به منزله‌ی تصویر، در حالی که قانونِ یک تصویر را می‌نهند و غیره، با یکدیگر پیوند دارند؛ و وحدتِ کیفی به هیچ وجه نمی‌تواند تحقق یابد. وحدتِ کیفی، سلبِ مطلقِ تغییر است: از این رو، تنها در جایی باید به کار گرفته شود که تغییرپذیری باید نهاده شود. اما تصویر به منزله‌ی تصویر، در خود تغییرناپذیر است، آن وحدتِ ذاتی است، و باز هم قانونِ یک تصویر، وحدتِ ذاتی است: و آن‌ها منحصراً از طریقِ ذاتِ درونیِ خویش، بدون هیچ‌گونه افزوده‌ی دیگری، یکدیگر را می‌نهند. در این، یعنی در این طردِ کاملِ وحدتِ مادی، که تاکنون در برابرِ ما قرار ندارد، گروگانِ تازه‌ای نهفته است که ما بالاتر رفته‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner bemerken Sie hier: in der gestrigen Disjunktionsollten beide, das Urbild und das Nachbild, qualitativ Eins sein;weil sie ausserdem gar nicht zusammenhängen könnten. Jetzthängen beide innerlich und wesentlich, als Bild, setzend ein Ge-setz u. s. w. zusammen; und es kann qualitative Einheit durch-aus nicht eintreten. Qualitative Einheit ist absolute Negation der Veränderung: ist daher nur da anzubringen, wo Veränder-lichkeit zu setzen ist. Bild aber als Bild ist in sich unveränder-lich, es ist wesentliche Einheit, und wiederum Gesetz einesBildes ist wesentliche Einheit: und sie setzen einander durchausnur durch ihr inneres Wesen, ohne allen fernern Zusatz. Hierin,in dieser gänzlichen Entfernung der materialen Einheit, die unsbis jetzt nicht vorliegt, liegt ein neues Unterpfand, dass wir hö-her gestiegen sind.",
+    "terms_used": [
+      "وحدت کیفی",
+      "سلب مطلق",
+      "نهاده شود",
+      "وحدت ذاتی",
+      "ذات درونی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00565",
@@ -9892,8 +9901,14 @@
     "work": "FNW2",
     "edition_ref": "S. 288",
     "de": "Da wir heute die Woche beschließen, so will ich keine neueUntersuchung anheben, dagegen aber überschlagen, was wir inder künftigen Woche, in welcher ich, falls es irgend möglich,diesen ganzen Vortrag zu beendigen denke, zu thun habendürften.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از آنجا که امروز هفته را به پایان می‌بریم، نمی‌خواهم پژوهشِ تازه‌ای را آغاز کنم، بلکه در عوض آنچه را که احتمالاً در هفته‌ی آینده — که در آن، اگر به هیچ وجه ممکن باشد، می‌اندیشم این سراسر گفتار را به پایان برم — برای انجام دادن داریم، مرور می‌کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Da wir heute die Woche beschließen, so will ich keine neueUntersuchung anheben, dagegen aber überschlagen, was wir inder künftigen Woche, in welcher ich, falls es irgend möglich,diesen ganzen Vortrag zu beendigen denke, zu thun habendürften.",
+    "terms_used": [
+      "پژوهش",
+      "گفتار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00566",
@@ -9901,8 +9916,16 @@
     "work": "FNW2",
     "edition_ref": "S. 288",
     "de": "Zuvörderst leuchtet wohl ohne Weiteres ein, daß, falls wirin dem jetzt Vorgetragenen uns nur recht befestigen, keine Mög-lichkeit abzusehen ist, wie wir je heraus, und zu einem Weiternkommen sollten. Wir sind hier unmittelbar das absolute Wissen.Dies ist im Bilde, setzend sich als Bild, setzend zur Entdeckungdes Bildes ein Gesetz des Bildes. Hierdurch ist Alles aufgegan-gen, und in sich selber vollkommen erklärt und verständlich: dieGlieder bilden eine synthetische Periode, in welche etwas Ande-res gar nicht eintreten kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست از همه، بدون هیچ مقدمه‌ای روشن می‌شود که، اگر ما در آنچه هم‌اکنون عرضه شد به درستی استوار بمانیم، هیچ امکانی قابل تصور نیست که چگونه باید هرگز راهِ برون‌رفت و پیشروی به سوی امری دیگر را بیابیم. ما در اینجا بی‌واسطه همان دانشِ مطلق هستیم. این [دانش] در تصویر است، که خود را به منزله‌ی تصویر می‌نهد، و برای کشفِ تصویر، قانونِ تصویر را می‌نهد. از این طریق، همه‌چیز سر برآورده و در خود به تمامی تبیین‌شده و فهم‌پذیر است: ارکان، دوره‌ای ترکیبی را تشکیل می‌دهند که امرِ دیگری اصلاً نمی‌تواند در آن وارد شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst leuchtet wohl ohne Weiteres ein, dass, falls wirin dem jetzt Vorgetragenen uns nur recht befestigen, keine Mög-lichkeit abzusehen ist, wie wir je heraus, und zu einem Weiternkommen sollten. Wir sind hier unmittelbar das absolute Wissen.Dies ist im Bilde, setzend sich als Bild, setzend zur Entdeckungdes Bildes ein Gesetz des Bildes. Hierdurch ist Alles aufgegan-gen, und in sich selber vollkommen erklärt und verständlich: dieGlieder bilden eine synthetische Periode, in welche etwas Ande-res gar nicht eintreten kann.",
+    "terms_used": [
+      "دانش مطلق",
+      "تصویر",
+      "می‌نهد",
+      "ترکیبی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00567",
@@ -9910,8 +9933,17 @@
     "work": "FNW2",
     "edition_ref": "S. 288",
     "de": "Durch welchen Punkt besonders wir uns das Weitergehenverschlossen haben, leuchtete oben sehr klar ein; durch die gänz-liche Vernichtung des Begriffes von qualitativer Einheit, durchwelche, wie wir aus dem Obigen wissen, zugleich Quantitabili-tät gesetzt wurde, also ein bequemer Weg sich eröffnet hätte, indas Leben, und in seine Mannigfaltigkeit herabzukommen. Nunwurde diese qualitative Einheit vernichtet durch die in sich we-sentliche, auch sogar das bloße problematische Setzen einer Ver-änderlichkeit ganz abweisende, Einheit des Bildes und seinesGesetzes; bei welcher es, da sie absolut eingeleuchtet hat, ohneZweifel sein Bewenden haben muß, wir daher uns nicht etwadadurch helfen können, daß wir jene Qualität ohne Weitereseinmischen. — Wovon ich nun besonders wünschte, daß Sie esbei sich anmerkten, wäre, daß wir eben, nur durch ein regelmä- ßig aufzuweisendes Glied des nothwendigen Zusammenhanges,wieder zu jener Qualität herabmüssen. (Die occulte Qualität istganz abgeschnitten.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه از چه طریق به‌ویژه راهِ پیشروی را به روی خود بسته‌ایم، در بالا بسیار به روشنی آشکار شد؛ از طریقِ انهدامِ کاملِ مفهومِ وحدتِ کیفی که از طریقِ آن، چنان‌که از مباحثِ پیشین می‌دانیم، هم‌زمان قابلیتِ کمیت نهاده شد، یعنی راهی هموار گشوده شده بود تا به درونِ حیات و کثرتِ آن فرو آاییم. اکنون این وحدتِ کیفی از طریقِ وحدتِ تصویر و قانونِ آن منهدم شد — وحدتی که در خود ذاتی است، و حتی صرفاً نهادنِ مسئله‌برانگیزِ یک تغییرپذیری را به تمام‌عیاری پس می‌زند؛ در نزدِ این وحدت، از آنجا که به طور مطلق روشنی یافته است، بی‌گمان باید توقف کرد و ماند، و از این رو نمی‌توانیم با این امر به خود یاری رسانیم که آن کیفیت را بدون مقدمه درآمیزیم. — آنچه اکنون به‌ویژه آرزو داشتم نزدِ خود یادداشت کنید، این است که ما دقیقاً و فقط از طریقِ رکنی که به شیوه‌ای قانون‌مند قابل‌ارائه از پیوندِ ضروری است، باید دوباره به سوی آن کیفیت فرود آییم. (کیفیتِ مخفی به طور کامل کنار گذاشته شده است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Durch welchen Punkt besonders wir uns das Weitergehenverschlossen haben, leuchtete oben sehr klar ein; durch die gänz-liche Vernichtung des Begriffes von qualitativer Einheit, durchwelche, wie wir aus dem Obigen wissen, zugleich Quantitabili-tät gesetzt wurde, also ein bequemer Weg sich eröffnet hätte, indas Leben, und in seine Mannigfaltigkeit herabzukommen. Nunwurde diese qualitative Einheit vernichtet durch die in sich we-sentliche, auch sogar das bloße problematische Setzen einer Ver-änderlichkeit ganz abweisende, Einheit des Bildes und seinesGesetzes; bei welcher es, da sie absolut eingeleuchtet hat, ohneZweifel sein Bewenden haben muß, wir daher uns nicht etwadadurch helfen können, dass wir jene Qualität ohne Weitereseinmischen. — Wovon ich nun besonders wünschte, dass Sie esbei sich anmerkten, wäre, dass wir eben, nur durch ein regelmä- ßig aufzuweisendes Glied des nothwendigen Zusammenhanges,wieder zu jener Qualität herabmüssen. (Die occulte Qualität istganz abgeschnitten.)",
+    "terms_used": [
+      "وحدت کیفی",
+      "کمیت",
+      "نهاده شد",
+      "تصویر",
+      "ذاتی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00568",
@@ -9919,8 +9951,15 @@
     "work": "FNW2",
     "edition_ref": "S. 289",
     "de": "Auch ist merkwürdig, daß uns jetzt der Begriff der W. - L.,als eines besondern Wissens, ganz und gar entschwunden ist.Das abgeleitete ist das Eine reine Wissen in seiner absoluten,aus seinem Einheitswesen erklärten Disjunktion. Dieses Einereine Wissen sind dermalen Wir; sind wir nun denn doch W. - L.und hoffen es wieder zu werden, so ist die W. - L. das absoluteWissen selber, und wir sind es dermalen nur, in wiefern dieW. - L. es ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین شگفت‌آور است که اکنون مفهومِ دانشِ علمی، به منزله‌ی دانشی خاص، به کلی از نظرگاهِ ما ناپدید شده است. [امرِ] مشتق‌شده، همان دانشِ واحدِ محض در فصل‌بندیِ مطلقِ خویش است که از ذاتِ وحدتِ خود تبیین شده است. ما در این هنگام همین دانشِ واحدِ محض هستیم؛ حال اگر با این همه، دانشِ علمی هستیم و امیدواریم که دوباره [آن] شویم، پس دانشِ علمی خودِ دانشِ مطلق است، و ما تنها تا آنجا در این هنگام آن هستیم که دانشِ علمی آن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auch ist merkwürdig, dass uns jetzt der Begriff der W. - L.,als eines besondern Wissens, ganz und gar entschwunden ist.Das abgeleitete ist das Eine reine Wissen in seiner absoluten,aus seinem Einheitswesen erklärten Disjunktion. Dieses Einereine Wissen sind dermalen Wir; sind wir nun denn doch W. - L.und hoffen es wieder zu werden, so ist die W. - L. das absoluteWissen selber, und wir sind es dermalen nur, in wiefern dieW. - L. es ist.",
+    "terms_used": [
+      "دانش علمی",
+      "دانش مطلق",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00569",
@@ -9928,8 +9967,18 @@
     "work": "FNW2",
     "edition_ref": "S. 289",
     "de": "Die letztere Betrachtung führt uns nun auf den Weg, wiewir weiter kommen können; die W. - L. müßte als besonderesWissen wieder heraustreten. Nun wissen wir sehr wohl, daßwir die Eine Einsicht, die wir dermalen sind, und leben, nichtimmer gewesen, sondern durch alle unsere bisherigen Betrachtun-gen zu ihr heraufgestiegen sind; dieses unser Werden zum ab-soluten Wissen müßten wir, nicht wie bisher, eben faktisch undartificiell treiben, sondern wir müßten es erklären; kurz: das,was wir am Schlusse der heutigen Untersuchung sind, wieder-um in seiner Genesis einsehen. Diese Einsicht der Genesis —nicht des absoluten Wissens an sich, denn dies kennt keine Ge-nesis, — sondern des wirklichen Daseins, und Erscheinensdieses absoluten Wissens in uns, wäre nun die W. - L. in spe-cie, inwiefern sie ist ein besonderes Wissen, dessen Nichtsein ebensowohl möglich ist, als sein Sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بررسیِ پسین اکنون ما را به راهی هدایت می‌کند که چگونه می‌توانیم به جلو پیش برویم؛ دانشِ علمی باید بار دیگر به منزله‌ی دانشی خاص پدیدار شود. اکنون ما بسیار به خوبی می‌دانیم که آن بینشِ واحدی که ما در این هنگام هستیم و آن را می‌زییم، همواره بوده‌شده نبوده‌ایم، بلکه از طریقِ تمامی بررسی‌های تاکنونی‌مان به سوی آن بالا آمده‌ایم؛ این شدنِ خویش به سوی دانشِ مطلق را باید، نه چنان‌که تاکنون به شیوه‌ای واقعی و مصنوعی پیش برده‌ایم، بلکه باید تبیین کنیم؛ به کوتاه سخن: آنچه را که در پایانِ پژوهشِ امروز هستیم، بار دیگر در تکوینِ آن درک کنیم. این درک از تکوین — نه از دانشِ مطلق فی‌نفسه، زیرا این [دانش] هیچ تکوینی نمی‌شناسد، — بلکه از هستیِ متعین واقعی و پدیدارشدنِ این دانشِ مطلق در درونِ ما، همانا دانشِ علمی به نحو خاص خواهد بود، تا آنجا که این [دانش] دانشی خاص است که نیستیِ آن درست به اندازه‌ی هستیِ آن ممکن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die letztere Betrachtung führt uns nun auf den Weg, wiewir weiter kommen können; die W. - L. müßte als besonderesWissen wieder heraustreten. Nun wissen wir sehr wohl, dasswir die Eine Einsicht, die wir dermalen sind, und leben, nichtimmer gewesen, sondern durch alle unsere bisherigen Betrachtun-gen zu ihr heraufgestiegen sind; dieses unser Werden zum ab-soluten Wissen müßten wir, nicht wie bisher, eben faktisch undartificiell treiben, sondern wir müßten es erklären; kurz: das,was wir am Schlusse der heutigen Untersuchung sind, wieder-um in seiner Genesis einsehen. Diese Einsicht der Genesis —nicht des absoluten Wissens an sich, denn dies kennt keine Ge-nesis, — sondern des wirklichen Daseins, und Erscheinensdieses absoluten Wissens in uns, wäre nun die W. - L. in spe-cie, inwiefern sie ist ein besonderes Wissen, dessen Nichtsein ebensowohl möglich ist, als sein Sein.",
+    "terms_used": [
+      "شدن",
+      "دانش مطلق",
+      "فی‌نفسه",
+      "هستی متعین",
+      "نیستی",
+      "هستی"
+    ],
+    "review_notes": "اصلاح واژه Genesis به تکوین مطابق واژه‌نامه و متون فلسفی."
   },
   {
     "id": "FNW2-p00570",
@@ -9937,8 +9986,16 @@
     "work": "FNW2",
     "edition_ref": "S. 289",
     "de": "Nun dürfte es sich finden, daß die Urbedingung der geneti-schen Möglichkeit des Daseins des absoluten Wissens, oder derW. - L., sei das gewöhnliche Wissen, also, daß die Bestimmun-gen desselben sich erklären ließen lediglich aus der Voraussetzung,es solle zur W. - L. kommen, und die Summe unseres ganzenSystems sich nun in folgenden Vernunftschluß auflöste: soll eszur Erscheinung des absoluten Wissens kommen, so muß u. s.w.; nun ist das Wissen also bestimmt, mithin muß es schlecht-hin dazu kommen sollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این نکته نمایان خواهد شد که شرطِ بنیادینِ امکانِ تکوینیِ هستیِ متعینِ دانشِ مطلق، یا همان دانشِ علمی، همانا دانشِ متعارف است، و بنابراین، تعین‌بخشی‌های آن صرفاً از پیش‌فرضِ این امر قابل‌تبیین‌اند که این دانش باید به دانشِ علمی برسد، و مجموعِ کلِ سیستمِ ما اکنون در این قیاس حل می‌شود: اگر قرار است به پدیدارِ دانشِ مطلق رسیم، پس باید و غیره؛ اکنون دانش بدین سان تعین یافته است، بنابراین به اطلاق باید بخواهد که به آن برسد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun dürfte es sich finden, dass die Urbedingung der geneti-schen Möglichkeit des Daseins des absoluten Wissens, oder derW. - L., sei das gewöhnliche Wissen, also, dass die Bestimmun-gen desselben sich erklären ließen lediglich aus der Voraussetzung,es solle zur W. - L. kommen, und die Summe unseres ganzenSystems sich nun in folgenden Vernunftschluß auflöste: soll eszur Erscheinung des absoluten Wissens kommen, so muß u. s.w.; nun ist das Wissen also bestimmt, mithin muß es schlecht-hin dazu kommen sollen.",
+    "terms_used": [
+      "هستی متعین",
+      "دانش مطلق",
+      "تعین‌بخشی‌های",
+      "قیاس"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00571",
@@ -9946,8 +10003,20 @@
     "work": "FNW2",
     "edition_ref": "S. 289",
     "de": "Daß, habe ich gesagt, lediglich aus jener Voraussetzung: es solle schlechthin u. s. w. alle Bestimmungen sich erklären und ver-stehen lassen müssen: und ich bitte dies in seiner ganzen Strengezu nehmen. Ich setze darum zur Erläuterung Folgendes hinzu:Daß das Wissen an sich schlechthin Eins, ohne alle materialeQualität und Quantität ist, haben wir eingesehen. Wie kommtdenn nun dieses Wissen in sich herunter zu qualitativer Mannig-faltigkeit und Differenz, und zu der ganzen Unendlichkeit in derQuantität und ihren Formen, Zeit, Raum u. s. f., in welchenwir es antreffen? Wir haben zu erweisen: lediglich dadurch,daß das Sein des absoluten Wissens nur genetisch erzeugbar ist,und daß es dieses ist nur unter Bedingung gerade solcher Be-stimmungen des Wissens, wie wir sie ursprünglich im Leben vor-finden: daß daher das Leben mit der W. - L. und dem, was sieerzeugt, untrennbar zusammenhänge, und Jeder bekennen müsse,alles sein Leben sei Nichts, sei ohne Werth und Bedeutung,und eigentlich gar nicht da, ausser inwiefern er sich zum absolu-ten Wissen erhebe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفته‌ام که: منحصراً از آن پیش‌فرض که: مطلقاً باید و غیره، تمامی تعین‌بخشی‌ها باید قابل‌تبیین و فهم‌پذیر باشند: و من خواهش می‌کنم این را در تمامیتِ سخت‌گیری‌اش بگیرید. به همین خاطر برای توضیح، مواردِ زیر را می‌افزایم: ما درک کرده‌ایم که دانش فی‌نفسه مطلقاً واحد است، بدون هیچ کیفیت و کمیتِ مادی. پس چگونه این دانش در درونِ خود به کثرت و تفاوتِ کیفی، و به تمامی نامتناهی‌بودن در کمیت و صورت‌های آن، یعنی زمان، فضا و غیره، که در آن‌ها با آن برمی‌خوریم، فرو می‌آید؟ ما باید اثبات کنیم: منحصراً از این طریق که هستیِ دانشِ مطلق تنها به گونه‌ای تکوینی قابل‌تولید است، و اینکه این [دانش] تنها تحتِ شرطِ درست همین تعین‌بخشی‌های دانش، چنان‌که آن‌ها را اصلاً در حیات می‌یابیم، چنین است: که از این رو حیات با دانشِ علمی و آنچه آن را تولید می‌کند، به گونه‌ای تفکیک‌ناپذیر پیوند دارد، و هرکس باید اعتراف کند که همه‌ی حیاتِ او نیستی است، فاقدِ ارزش و معناست، و در حقیقت اصلاً وجود ندارد، مگر تا آنجا که خویش را به سوی دانشِ مطلق برکشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daß, habe ich gesagt, lediglich aus jener Voraussetzung: es solle schlechthin u. s. w. alle Bestimmungen sich erklären und ver-stehen lassen müssen: und ich bitte dies in seiner ganzen Strengezu nehmen. Ich setze darum zur Erläuterung Folgendes hinzu:Daß das Wissen an sich schlechthin Eins, ohne alle materialeQualität und Quantität ist, haben wir eingesehen. Wie kommtdenn nun dieses Wissen in sich herunter zu qualitativer Mannig-faltigkeit und Differenz, und zu der ganzen Unendlichkeit in derQuantität und ihren Formen, Zeit, Raum u. s. f., in welchenwir es antreffen? Wir haben zu erweisen: lediglich dadurch,dass das Sein des absoluten Wissens nur genetisch erzeugbar ist,und dass es dieses ist nur unter Bedingung gerade solcher Be-stimmungen des Wissens, wie wir sie ursprünglich im Leben vor-finden: dass daher das Leben mit der W. - L. und dem, was sieerzeugt, untrennbar zusammenhänge, und Jeder bekennen müsse,alles sein Leben sei Nichts, sei ohne Werth und Bedeutung,und eigentlich gar nicht da, ausser inwiefern er sich zum absolu-ten Wissen erhebe.",
+    "terms_used": [
+      "تعین‌بخشی‌ها",
+      "فی‌نفسه",
+      "کیفیت",
+      "کمیت",
+      "صورت‌های",
+      "هستی",
+      "دانش مطلق",
+      "نیستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00572",
