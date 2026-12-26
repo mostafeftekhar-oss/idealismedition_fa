@@ -17094,8 +17094,15 @@
     "work": "FNW1",
     "edition_ref": "S. 346",
     "de": "z. B. solche Farbe, Fühlbarkeit, u. s. f.; solche Größe,solches Verhältniß der Theile zu einander, denn wir haben jaein Mannigfaltiges. Die absolute Einheit dieses Mannigfalti-gen ist die faktische Anschauung. Es giebt solche Anschauungen,denn nur diese sind Bild des Denkens; es giebt solche bestimm-te, aus dieser Mannigfaltigkeit gerade der sinnlichen Elementebestehende Anschauungen, denn das gesammte System der Erfah-rung ist ein bestimmtes; es giebt eine endliche Anzahl solcherAnschauungen, denn das System der Erfahrung ist ein geschlos-senes. Vielleicht sogar läßt sich ein bestimmtes Einheitsgesetz desSystems derselben nachweisen. — Die absolute Einheit = fak-tische Anschauung. Die Analyse dieser Einheit der Zusammen-setzung aus den verschiedenen Elementen des sinnlichen ist dasVerstehen derselben; und diese Analyse ist möglich; denn diefaktische Einheit ist nur durch die Complexion der Analyse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای مثال، فلان رنگ، بساوایی و جز آن؛ فلان اندازه، فلان نسبتِ اجزاء با یکدیگر، زیرا ما مسلماً امر کثیری در اختیار داریم. وحدت مطلقِ این کثیر، همانا شهود فاکتیک است. چنین شهودهایی وجود دارند، زیرا تنها این‌ها تصویرِ تفکرند؛ چنین شهودهای متعینی وجود دارند که دقیقاً از این کثرتِ عناصر حسی تشکیل یافته‌اند، زیرا کل نظامِ تجربه نظامی متعین است؛ تعداد متناهی‌ای از چنین شهودهایی وجود دارد، زیرا نظام تجربه نظامی بسته است. شاید حتی بتوان قانونِ وحدتِ متعینی برای نظامِ آن‌ها نشان داد. — وحدت مطلق = شهود فاکتیک. تحلیلِ این وحدتِ برآمده از ترکیبِ عناصر گوناگونِ امر حسی، همانا فهمیدنِ آن است؛ و این تحلیل ممکن است؛ زیرا وحدت فاکتیک تنها از طریق ترکیب‌بندیِ تحلیل وجود دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "z. B. solche Farbe, Fühlbarkeit, u. s. f.; solche Größe,solches Verhältniß der Teile zu einander, denn wir haben jaein Mannigfaltiges. Die absolute Einheit dieses Mannigfalti-gen ist die faktische Anschauung. Es giebt solche Anschauungen,denn nur diese sind Bild des Denkens; es giebt solche bestimm-te, aus dieser Mannigfaltigkeit gerade der sinnlichen Elementebestehende Anschauungen, denn das gesammte System der Erfah-rung ist ein bestimmtes; es giebt eine endliche Anzahl solcherAnschauungen, denn das System der Erfahrung ist ein geschlos-senes. Vielleicht sogar läßt sich ein bestimmtes Einheitsgesetz desSystems derselben nachweisen. — Die absolute Einheit = fak-tische Anschauung. Die Analyse dieser Einheit der Zusammen-setzung aus den verschiedenen Elementen des sinnlichen ist dasVerstehen derselben; und diese Analyse ist möglich; denn diefaktische Einheit ist nur durch die Complexion der Analyse.",
+    "terms_used": [
+      "شهود",
+      "وحدت",
+      "متعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01008",
@@ -17103,8 +17110,14 @@
     "work": "FNW1",
     "edition_ref": "S. 346",
     "de": "Daß wir nun dadurch diejenige Art von Begriffen haben,die wir eigentlich wollten, die organischen Einheiten vonQualitäten, als da ist Pflanze und solche; Thier und solches,u. s. f., ist wohl klar.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینک کاملاً روشن است که ما بدین‌وسیله آن سنخ از مفاهیمی را در دست داریم که در واقع خواهانش بودیم، یعنی وحدت‌های ارگانیکِ کیفیت‌ها، از قبیل گیاه و نظایر آن؛ حیوان و نظایر آن، و جز این‌ها.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daß wir nun dadurch diejenige Art von Begriffen haben,die wir eigentlich wollten, die organischen Einheiten vonQualitäten, als da ist Pflanze und solche; Thier und solches,u. s. f., ist wohl klar.",
+    "terms_used": [
+      "مفهوم",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01009",
@@ -17112,8 +17125,11 @@
     "work": "FNW1",
     "edition_ref": "S. 346",
     "de": "Fassen wir nur die Deduktion recht, die freilich heute nichtvollendet werden kann, sondern nur vorbereitet wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کافی است این استنتاج را به‌درستی دریابیم، استنتاجی که البته امروز نمی‌تواند کامل شود، بلکه صرفاً تمهید می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Fassen wir nur die Deduktion recht, die freilich heute nichtvollendet werden kann, sondern nur vorbereitet wird.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01010",
@@ -17121,8 +17137,17 @@
     "work": "FNW1",
     "edition_ref": "S. 346",
     "de": "Faktisches Bild eines Denkens. Faktisches: also nichtetwa Denken eines Denkens, sondern Anschauung, Bild, das sichnicht selbst versteht, sondern absolut nur Bild ist, wird gefordert.Was ist dies nun? Produkt, das, wenn es Produkt wäre,eines Denkens Produkt wäre. Denken ferner ist Bilden nach ei-nem Gesetze; nun kann das absolute Bildwesen, was hier ist,die Qualität, nicht dargestellt werden, als gebildet nach ei-nem Gesetze; denn es ist gebildet als schlechthin gegeben, ohnealles begreifliche Gesetz. Es bleibt also durchaus nur übrig demBilden eine sichtbare Folge des Mannigfaltigen, also, daß jedesElement setze die übrigen, u. s. f. Dieses wäre darum das Ge-setz, wie wir einsahen, nach welchem ein solches Bild zu Standekommen müßte. Ein solches hat nun ferner zwei Grundformen:die faktische Anschauung, eben des Produktes: a + b + c, inabsoluter Einheit: das Verstehen dieser Einheit, oder die Re- produktion, welche das Faktum sich voraussetzt, was nun eigent-lich nicht wahr ist: denn die Anschauung ist nur die Anschauungdieser Analyse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تصویر فاکتیکِ یک تفکر. فاکتیک: یعنی نه مثلاً تفکرِ یک تفکر، بلکه شهود، تصویری که خود را نمی‌فهمد، بلکه مطلقاً صرفِ تصویر است، مورد مطالبه است. حال این چیست؟ محصولی که اگر محصول می‌بود، محصولِ یک تفکر می‌بود. افزون بر این، تفکر همانا صورت‌بخشیدن بر طبق یک قانون است؛ حال آن‌که ماهیتِ مطلقاً تصویری، یعنی آنچه اینجا کیفیت است، نمی‌تواند بدان‌گونه بازنموده شود که گویی بر طبق یک قانون صورت یافته است؛ زیرا به‌مثابهٔ امری مطلقاً داده‌شده، بدون هرگونه قانونِ قابل فهمی صورت یافته است. بنابراین برای صورت‌بخشی سراسر تنها یک توالیِ پدیدارِ کثیر باقی می‌ماند، بدین‌معنا که هر عنصر باقی عناصر را بنهد، و جز آن. پس همان‌طور که دریافتیم، این همان قانونی خواهد بود که بر طبق آن چنین تصویری می‌بایست تحقق یابد. چنین تصویری افزون بر این، دو صورتِ بنیادین دارد: شهود فاکتیک، درست همانا شهودِ محصول: a + b + c، در وحدت مطلق؛ [و] فهمیدنِ این وحدت، یا بازتولیدی که امر فاکتیک را پیش‌فرضِ خود می‌گیرد، که البته در واقع درست نیست: چرا که شهود تنها همانا شهودِ این تحلیل است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Faktisches Bild eines Denkens. Faktisches: also nichtetwa Denken eines Denkens, sondern Anschauung, Bild, das sichnicht selbst versteht, sondern absolut nur Bild ist, wird gefordert.Was ist dies nun? Produkt, das, wenn es Produkt wäre,eines Denkens Produkt wäre. Denken ferner ist Bilden nach ei-nem Gesetze; nun kann das absolute Bildwesen, was hier ist,die Qualität, nicht dargestellt werden, als gebildet nach ei-nem Gesetze; denn es ist gebildet als schlechthin gegeben, ohnealles begreifliche Gesetz. Es bleibt also durchaus nur übrig demBilden eine sichtbare Folge des Mannigfaltigen, also, dass jedesElement setze die übrigen, u. s. f. Dieses wäre darum das Ge-setz, wie wir einsahen, nach welchem ein solches Bild zu Standekommen müßte. Ein solches hat nun ferner zwei Grundformen:die faktische Anschauung, eben des Produktes: a + b + c, inabsoluter Einheit: das Verstehen dieser Einheit, oder die Re- produktion, welche das Faktum sich voraussetzt, was nun eigent-lich nicht wahr ist: denn die Anschauung ist nur die Anschauungdieser Analyse.",
+    "terms_used": [
+      "شهود",
+      "محصول",
+      "صورت",
+      "نهادن",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01011",
@@ -17130,8 +17155,13 @@
     "work": "FNW1",
     "edition_ref": "S. 347",
     "de": "So viel über die Form: nun liegt noch ein anderes Tieferesdarin, wodurch, wie ich hoffe, das Vorgetragene, welches ichSie gleichwohl zu merken bitte, eine andere Klarheit erhaltenwird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این مقدار دربارهٔ صورت: حال امر ژرف‌ترِ دیگری در آن نهفته است که به‌واسطهٔ آن، چنان‌که امیدوارم، مطالب عرضه‌شده که با این‌حال از شما تقاضا دارم به خاطر بسپارید، وضوحِ دیگری خواهد یافت.",
+    "status": "ai_reviewed",
+    "de_normalized": "So viel über die Form: nun liegt noch ein anderes Tieferesdarin, wodurch, wie ich hoffe, das Vorgetragene, welches ichSie gleichwohl zu merken bitte, eine andere Klarheit erhaltenwird.",
+    "terms_used": [
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01012",
@@ -17139,8 +17169,15 @@
     "work": "FNW1",
     "edition_ref": "S. 347",
     "de": "XXVI. Vortrag. Unser Zweck ist eine Uebersicht des ge-sammten, in dem ursprünglich faktischen Wissen niedergelegtenDenken, oder der Begriffe; welche die gemeine Logik durch ihreKlassifikation der Begriffe gleichfalls beabzweckt. Wir hatten eseingetheilt in das des sinnlichen, und das des reinen Ich, unddes in der Mitte liegenden Raumes und seiner Begränzungen.Doch war dies noch nicht erschöpfend. Wir hatten die merkwür-digste Art der Begriffe, dergleichen da ist, (wir müssen es erstwohl mit Beispielen erläutern), Körper, Pflanze u. s. f., dadurchnicht mit befaßt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "درس‌گفتار بیست‌وششم. هدف ما مروری است بر کلیت تفکر یا مفاهیمی که در دانشِ اصالتاً فاکتیک نهاده شده است؛ هدفی که منطق عامیانه نیز از طریق طبقه‌بندی مفاهیم خود در پی آن است. ما آن را به [تفکرِ] امر حسی، و تفکرِ منِ محض، و فضای در میانه قرارگرفته و مرزهایش تقسیم کرده بودیم. با این حال این هنوز جامع نبود. ما شگفت‌انگیزترین سنخ از مفاهیم را، از آن دست که عبارت است از، (نخست باید آن را با مثال‌ها به‌خوبی ایضاح کنیم)، جسم، گیاه و جز آن، بدین‌وسیله در بر نگرفته بودیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXVI. Vortrag. Unser Zweck ist eine Uebersicht des ge-sammten, in dem ursprünglich faktischen Wissen niedergelegtenDenken, oder der Begriffe; welche die gemeine Logik durch ihreKlassifikation der Begriffe gleichfalls beabzweckt. Wir hatten eseingetheilt in das des sinnlichen, und das des reinen Ich, unddes in der Mitte liegenden Raumes und seiner Begränzungen.Doch war dies noch nicht erschöpfend. Wir hatten die merkwür-digste Art der Begriffe, dergleichen da ist, (wir müssen es erstwohl mit Beispielen erläutern), Körper, Pflanze u. s. f., dadurchnicht mit befaßt.",
+    "terms_used": [
+      "مفهوم",
+      "من",
+      "منطق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01013",
@@ -17148,8 +17185,18 @@
     "work": "FNW1",
     "edition_ref": "S. 347",
     "de": "In dem Forschen nach dem Ursprunge dieser Begriffe hatsich gezeigt, daß wir in der obigen Ableitung einen Theil desPrincips des faktischen Wissens ganz und gar übersehen hatten.Das faktische Wissen ist Bild des Bildes. Das Bild ist abernicht etwa bloß ein Anschauen, sondern auch ein Denken. DasIch darum, welches da ist Bild des Bildes, muß sich findenauch als ein Denken; das Denken muß in dem Gesichte, das esvon sich schlechthin hat, in einer faktischen Anschauung, d. i. indem Sinne abgebildet sein. Zuvörderst der Form nach: imSetzen nach einem Gesetze überhaupt, das denn doch ein reinesDenkgesetz ist, indem es zur innern Bestimmung der Anschauunggar nichts beiträgt. Als solches fand sich das Setzen in die Zeit.Hier war ein Denken, denn es wurde durch dies Setzen nichtdas Innere der Anschauung bestimmt, sondern die Anschauungin Beziehung auf ein Höheres. Daß in diesem Setzen in derZeit das Bild der Zeit überhaupt, und der Verhältnisse der An-schauung zu dieser Zeit in einer so erscheinenden Reproduktion ge- setzt werden müsse, sahen wir zugleich. Dadurch war zu demSysteme der Begriffe hinzugekommen der Begriff der Zeit, undihrer Formen: Vor und Nach.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در کاوش در پیِ خاستگاهِ این مفاهیم آشکار شد که ما در استنتاج پیشین، بخشی از اصلِ دانشِ فاکتیک را سراسر از نظر دور داشته بودیم. دانشِ فاکتیک تصویرِ تصویر است. اما تصویر نه فقط یک شهودکردن، بلکه یک تفکر نیز هست. از این رو «من» که تصویرِ تصویر است، باید خود را هم‌چون یک تفکر نیز بیابد؛ تفکر باید در رؤیتی که مطلقاً از خود دارد، در شهودی فاکتیک، یعنی در این معنا، تصویر گردد. نخست از حیث صورت: در نهادن بر طبق یک قانون به‌طور کلی، که همانا یک قانونِ تفکرِ محض است، بدان سبب که هیچ کمکی به تعین‌بخشیِ درونیِ شهود نمی‌کند. به‌عنوان چنین چیزی، نهادن در زمان پدیدار شد. در اینجا تفکری در کار بود، چرا که به‌واسطهٔ این نهادن، نه درون‌مایهٔ شهود، بلکه شهود در نسبت با امری برتر تعین می‌یافت. در عین حال دریافتیم که در این نهادن در زمان، باید تصویرِ زمان به‌طور کلی، و نسبت‌های شهود با این زمان، در بازتولیدی بدین‌گونه پدیدار شونده نهاده شود. بدین‌سان مفهومِ زمان، و صورت‌های آن: «پیش» و «پس»، به نظامِ مفاهیم افزوده شده بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "In dem Forschen nach dem Ursprunge dieser Begriffe hatsich gezeigt, dass wir in der obigen Ableitung einen Teil desPrinzips des faktischen Wissens ganz und gar übersehen hatten.Das faktische Wissen ist Bild des Bildes. Das Bild ist abernicht etwa bloß ein Anschauen, sondern auch ein Denken. DasIch darum, welches da ist Bild des Bildes, muß sich findenauch als ein Denken; das Denken muß in dem Gesichte, das esvon sich schlechthin hat, in einer faktischen Anschauung, d. i. indem Sinne abgebildet sein. Zuvörderst der Form nach: imSetzen nach einem Gesetze überhaupt, das denn doch ein reinesDenkgesetz ist, indem es zur innern Bestimmung der Anschauunggar nichts beiträgt. Als solches fand sich das Setzen in die Zeit.Hier war ein Denken, denn es wurde durch dies Setzen nichtdas Innere der Anschauung bestimmt, sondern die Anschauungin Beziehung auf ein Höheres. Daß in diesem Setzen in derZeit das Bild der Zeit überhaupt, und der Verhältnisse der An-schauung zu dieser Zeit in einer so erscheinenden Reproduktion ge- setzt werden müsse, sahen wir zugleich. Dadurch war zu demSysteme der Begriffe hinzugekommen der Begriff der Zeit, undihrer Formen: Vor und Nach.",
+    "terms_used": [
+      "مفهوم",
+      "شهود",
+      "من",
+      "صورت",
+      "نهادن",
+      "تعین‌بخشی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01014",
@@ -17157,8 +17204,16 @@
     "work": "FNW1",
     "edition_ref": "S. 348",
     "de": "Aber, sagten wir weiter, das Denken muß auch wirklichund in der That als erzeugend sein Objekt, darum als Anschau-ung eines qualitativ bestimmten Gesetzes abgebildet werden; auf-serdem ist es nicht, somit auch das ganze Bilden nicht, abgebildetin der faktischen Anschauung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما، در ادامه گفتیم، تفکر باید همچنین بالفعل و در عمل به‌مثابهٔ آفرینندهٔ ابژهٔ خود، و از این رو به‌مثابهٔ شهودِ یک قانونِ کیفیتاً متعین تصویر شود؛ در غیر این صورت، آن [تفکر] و بدین‌ترتیب کل فرایند صورت‌بخشی در شهود فاکتیک تصویر نخواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber, sagten wir weiter, das Denken muß auch wirklichund in der That als erzeugend sein Objekt, darum als Anschau-ung eines qualitativ bestimmten Gesetzes abgebildet werden; auf-serdem ist es nicht, somit auch das ganze Bilden nicht, abgebildetin der faktischen Anschauung.",
+    "terms_used": [
+      "ابژه",
+      "شهود",
+      "متعین",
+      "صورت"
+    ],
+    "review_notes": "تنظیم ترجمه «wirklich» به «بالفعل» برای دقت فلسفی ایده‌آلیستی و تفکیک از «در عمل»."
   },
   {
     "id": "FNW1-p01015",
