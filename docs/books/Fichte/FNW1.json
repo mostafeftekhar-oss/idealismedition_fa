@@ -26528,8 +26528,17 @@
     "work": "FNW1",
     "edition_ref": "S. 564",
     "de": "Ferner: Indem nun die W. - L. gleich bei ihrem Ausgehendieses Erscheinen zu ihrem Objekte macht, ist sie selbst doch aller-dings über ihr schwebend, und ausser ihrem Objekte. Und dochsagte sie selbst: es gebe ausser dem Absoluten Nichts als die Er-scheinung: sie scheint demnach zu sein ein factum propositionicontrarium. Dies muß nun der W. - L. im Anfange geschenkt werden, damit sie nur beginnen könne, bis etwa dieser Wider-spruch sich von selbst löst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "علاوه بر این: علمِ معرفت (W. - L.) در همان آغازِ کار، این پدیدار را ابژه‌ی خود می‌سازد، با وجود این، خودِ آن به‌طرز قطع و یقین فراسوی این پدیدار در نوسان است و بیرون از ابژه‌ی خویش قرار دارد. و با این حال، خودِ آن بیان می‌کرد که بیرون از مطلق هیچ‌چیز جز پدیدار وجود ندارد: بنابراین، به نظر می‌رسد این امر یک گزاره‌ی متناقض‌نما (factum propositionis contrarium) باشد. این امر اکنون باید در آغاز به علمِ معرفت بخشیده شود تا بتواند صرفاً آغاز کند، تا زمانی که شاید این تناقض خودبه‌خود حل شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner: Indem nun die W. - L. gleich bei ihrem Ausgehendieses Erscheinen zu ihrem Objekte macht, ist sie selbst doch aller-dings über ihr schwebend, und ausser ihrem Objekte. Und dochsagte sie selbst: es gebe ausser dem Absoluten Nichts als die Er-scheinung: sie scheint demnach zu sein ein factum propositionicontrarium. Dies muß nun der W. - L. im Anfange geschenkt werden, damit sie nur beginnen könne, bis etwa dieser Wider-spruch sich von selbst löst.",
+    "terms_used": [
+      "پدیدار",
+      "ابژه",
+      "نوسان",
+      "مطلق",
+      "مترجم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01536",
@@ -26537,8 +26546,19 @@
     "work": "FNW1",
     "edition_ref": "S. 565",
     "de": "Das göttliche Erscheinen, sage ich, ist das Objekt, diefeste bleibende Grundlage der W. - L. Nun aber wissen wir, daßalle Wissenschaft genetisch ist, Darlegung und Demonstrationeiner Fortbewegung und Erzeugung. Ist dies nun dieW. - L., welches ist das genetische Princip derselben? Zu-vörderst: Wenn wahr bleibt, daß ausser dem absoluten SeinNichts ist, als die Erscheinung, so versteht sich, daß das geneti-sche Princip der W. - L. nur angewendet werden kann innerhalbder Erscheinung und immanent, daß es ist ein Princip, das Er-scheinen in sich selbst zu erzeugen und zu gestalten; sie kann nichtetwa aus sich selbst, aus ihrem Innern jemals herausgehen. Weres noch nicht fest gefaßt hätte, der fasse es an dieser Stelle:Nicht aus sich selbst herausgehend, etwa abwärts, als Schöpferineines Seins ausser ihr, wie etwa viele die W. - L. verstanden ha-ben, als wolle sie die Dinge an sich aus dem Ich erschaffenlassen, welches absurd wäre: sie kann aber auch nicht über sichhinaus, aufwärts mit diesem Principe gehen; und selbst Gott,inwiefern er in der Erscheinung ist, ist ihre Sichgestaltung. Durchdie Beschränkung auf diese angegebene Einheit des Objekts ist dieW. - L. fest geschlossen und bleibt geschlossen. Ferner:",
-    "fa": "",
-    "status": "pending"
+    "fa": "پدیدار الهی، چنین می‌گویم، ابژه و بنیادِ استوار و ماندگار علمِ معرفت (W. - L.) است. اما اکنون می‌دانیم که هر علمی ژنتیکی است، یعنی تبیین و استدلالِ یک پیشروی و تولید. حالا اگر این همان علمِ معرفت است، اصلِ ژنتیکیِ آن کدام است؟ نخست: اگر این امر برقرار بماند که بیرون از هستیِ مطلق هیچ‌چیز نیست مگر پدیدار، پس روشن می‌شود که اصلِ ژنتیکیِ علمِ معرفت تنها می‌تواند در درونِ پدیدار و به‌طرز درون‌ماندگار به کار گرفته شود، و اینکه این اصلی است که پدیدار را در درونِ خودش تولید می‌کند و شکل می‌دهد؛ علمِ معرفت به‌هیچ‌وجه نمی‌تواند هرگز از درونِ خود، از درون‌ماندگاریِ خویش پا فراتر گذارد. هرکس که این را هنوز به‌خوبی درنیافته است، بگذار آن را در همین نقطه دریابد: علمِ معرفت نه از درونِ خود پا فراتر می‌گذارد، مثلاً رو به پایین همچون خالقِ یک هستی در بیرون از خود، چنان‌که بسیاری علمِ معرفت را چنین فهمیده‌اند، گویی می‌خواهد اشیاء فی‌نفسه (Dinge an sich) را از دلِ من (Ich) استخراج کند که امری مضحک خواهد بود؛ بلکه این علم همچنین نمی‌تواند با این اصل فراتر از خود و رو به بالا برود؛ و حتی خودِ خداوند، از آن جهت که در پدیدار است، صورت‌بندیِ خودِ اوست. از طریقِ تحدید به این وحدتِ معینِ ابژه، علمِ معرفت به‌تمامی بسته و محصور است و محصور می‌ماند. علاوه بر این:",
+    "status": "ai_reviewed",
+    "de_normalized": "Das göttliche Erscheinen, sage ich, ist das Objekt, diefeste bleibende Grundlage der W. - L. Nun aber wissen wir, dassalle Wissenschaft genetisch ist, Darlegung und Demonstrationeiner Fortbewegung und Erzeugung. Ist dies nun dieW. - L., welches ist das genetische Prinzip derselben? Zu-vörderst: Wenn wahr bleibt, dass ausser dem absoluten SeinNichts ist, als die Erscheinung, so versteht sich, dass das geneti-sche Prinzip der W. - L. nur angewendet werden kann innerhalbder Erscheinung und immanent, dass es ist ein Prinzip, das Er-scheinen in sich selbst zu erzeugen und zu gestalten; sie kann nichtetwa aus sich selbst, aus ihrem Innern jemals herausgehen. Weres noch nicht fest gefaßt hätte, der fasse es an dieser Stelle:Nicht aus sich selbst herausgehend, etwa abwärts, als Schöpferineines Seins ausser ihr, wie etwa viele die W. - L. verstanden ha-ben, als wolle sie die Dinge an sich aus dem Ich erschaffenlassen, welches absurd wäre: sie kann aber auch nicht über sichhinaus, aufwärts mit diesem Prinzipe gehen; und selbst Gott,inwiefern er in der Erscheinung ist, ist ihre Sichgestaltung. Durchdie Beschränkung auf diese angegebene Einheit des Objekts ist dieW. - L. fest geschlossen und bleibt geschlossen. Ferner:",
+    "terms_used": [
+      "پدیدار",
+      "ابژه",
+      "هستی",
+      "من",
+      "درون‌ماندگار",
+      "اشیاء فی‌نفسه",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01537",
@@ -26546,8 +26566,14 @@
     "work": "FNW1",
     "edition_ref": "S. 565",
     "de": "Jenes für eine W. - L. erforderliche genetische Princip istnun dies: die Erscheinung versteht sich schlechthin, das formaleSein der Erscheinung ist ein Sichverstehen. Nämlich:",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن اصلِ ژنتیکیِ لازم برای یک علمِ معرفت اکنون از این قرار است: پدیدار به‌طور مطلق خودش را می‌فهمد، هستیِ صوریِ پدیدار یک خودفهمی است. یعنی:",
+    "status": "ai_reviewed",
+    "de_normalized": "Jenes für eine W. - L. erforderliche genetische Prinzip istnun dies: die Erscheinung versteht sich schlechthin, das formaleSein der Erscheinung ist ein Sichverstehen. Nämlich:",
+    "terms_used": [
+      "پدیدار",
+      "هستیِ صوری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01538",
@@ -26555,8 +26581,19 @@
     "work": "FNW1",
     "edition_ref": "S. 565",
     "de": "1) Dies bei dieser Gelegenheit klar machen, und die dunkelnAnsichten über diesen Punkt auf immer abstreifen. Für die ge-wöhnliche Philosophie, d. i. für alle ausser dem transscendentalenIdealismus, giebt es nur Eine Form des Seins, das einfacheBeruhen auf sich selbst, die sodann mit Unrecht Sein genanntwird. Dies ist allein die Seinsform des Absoluten, und wirdnach uns jedem Anderen mit Unrecht zugeschrieben. Für unsgiebt es noch eine zweite Form des Seins: das Beruhen aufsich selbst, nicht einfach, sondern in einem Bilde; in einem Bildefixirt und gefesselt sein an sich selbst, in Identität des Bildesund des Gebildeten, d. h. das Sichverstehen. In unserer Philosophie kann darum allein mit Recht von Formen desSeins die Rede sein, weil wir im Sein selbst einen Gegensatzkennen. Diese letztere Seinsform nun, die des Seins im Ver-stande, kommt allein zu der Erscheinung, und schlechthin keineandere. Diese Seinsform kommt ihr aber auch schlechthin zu,und dies ist die Bedeutung des Satzes: das Sichverstehen ist dieSeinsform der Erscheinung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) این امر را در این موقعیت روشن سازیم و دیدگاه‌های تاریک درباره‌ی این نکته را برای همیشه از خود بزداییم. برای فلسفه‌ی متعارف، یعنی برای همه‌ی فلسفه‌ها به جز ایده‌آلیسمِ استعلایی، تنها یک صورت از هستی وجود دارد، یعنی اتکای ساده بر خود، که سپس به‌خطا «هستی» نامیده می‌شود. این تنها صورتِ هستیِ مطلق است، و به باورِ ما، به‌ناحق به هر چیزِ دیگری نسبت داده می‌شود. اما برای ما صورتِ دومی از هستی نیز وجود دارد: اتکا بر خود، نه به‌طور ساده، بلکه در قالبِ یک تصویر؛ در یک تصویر تثبیت و در بندِ خود بودن، در این‌همانیِ تصویر و امرِ تصویرشده، یعنی همان خودفهمی. در فلسفه‌ی ما به همین دلیل تنها با حق می‌تواند سخن از صورت‌های هستی در میان باشد که ما در خودِ هستی تقابلی را می‌شناسیم. اما این صورتِ اخیرِ هستی، یعنی هستی در فاهمه، تنها به پدیدار تعلق دارد و مطلقاً هیچ چیزِ دیگری به آن تعلق ندارد. اما این صورتِ هستی مطلقاً به پدیدار تعلق نیز دارد، و این همان معنای این گزاره است: خودفهمی، صورتِ هستیِ پدیدار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Dies bei dieser Gelegenheit klar machen, und die dunkelnAnsichten über diesen Punkt auf immer abstreifen. Für die ge-wöhnliche Philosophie, d. i. für alle ausser dem transzendentalenIdealismus, giebt es nur Eine Form des Seins, das einfacheBeruhen auf sich selbst, die sodann mit Unrecht Sein genanntwird. Dies ist allein die Seinsform des Absoluten, und wirdnach uns jedem Anderen mit Unrecht zugeschrieben. Für unsgiebt es noch eine zweite Form des Seins: das Beruhen aufsich selbst, nicht einfach, sondern in einem Bilde; in einem Bildefixirt und gefesselt sein an sich selbst, in Identität des Bildesund des Gebildeten, d. h. das Sichverstehen. In unserer Philosophie kann darum allein mit Recht von Formen desSeins die Rede sein, weil wir im Sein selbst einen Gegensatzkennen. Diese letztere Seinsform nun, die des Seins im Ver-stande, kommt allein zu der Erscheinung, und schlechthin keineandere. Diese Seinsform kommt ihr aber auch schlechthin zu,und dies ist die Bedeutung des Satzes: das Sichverstehen ist dieSeinsform der Erscheinung.",
+    "terms_used": [
+      "ایده‌آلیسمِ استعلایی",
+      "صورت",
+      "هستی",
+      "مطلق",
+      "این‌همانی",
+      "فاهمه",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01539",
@@ -26564,8 +26601,19 @@
     "work": "FNW1",
     "edition_ref": "S. 566",
     "de": "2) Daß dies nun so ist, und daß die Erscheinung überhauptist, liegt selbst lediglich im Sichverstehen derselben; es istdarum, da die Form des Verstandes ist ein Seinsetzen, selbsteben nur faktisch: die Erscheinung findet sich auch vor als einSein. Auch erklärt sich hier schon die eigene Form der W. - L.,das Setzen der Erscheinung als ein Objekt in der W. - L. DiesesSetzen ist eben das sich selbst Verstehen der Erscheinung, alsihrer absoluten Seinsform, ohne welche und ausser welcher sie jadurchaus nicht ist. Also die W. - L. selbst ist die Erscheinung inihrer Totalität. Hier ist der Ort dieser Einsicht. Die W. - L.sagt: ich bin das Sichverstehen der Erscheinung, gehöre darumzur Erscheinung. Objektive abgeschlossen ist eben die Erscheinungnicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) اینکه امر اکنون چنین است، و اینکه پدیدار به‌طور کلی وجود دارد، خود صرفاً در خودفهمیِ آن نهفته است؛ به همین دلیل، از آنجا که صورتِ فاهمه یک نهادنِ هستی (Seinsetzen) است، خود نیز صرفاً به‌طرز فاکتیک وجود دارد: پدیدار همچنین به‌عنوان یک هستی پیشاپیش حضور دارد. در اینجا همچنین صورتِ ویژه‌ی علمِ معرفت (W. - L.) یعنی نهادنِ پدیدار به عنوان یک ابژه در علمِ معرفت توضیح داده می‌شود. این نهادن همانا خودفهمیِ پدیدار است به عنوان صورتِ مطلقِ هستیِ آن، که پدیدار بدونِ آن و در بیرون از آن اصلاً و ابداً وجود ندارد. بنابراین، خودِ علمِ معرفت همان پدیدار در تمامیتِ آن است. اینجا جایگاهِ این بینش است. علمِ معرفت می‌گوید: من خودفهمیِ پدیدار هستم، از این رو به پدیدار تعلق دارم. پدیدار از نظر ابژکتیو به‌تمامی بسته و تمام‌شده نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Daß dies nun so ist, und dass die Erscheinung überhauptist, liegt selbst lediglich im Sichverstehen derselben; es istdarum, da die Form des Verstandes ist ein Seinsetzen, selbsteben nur faktisch: die Erscheinung findet sich auch vor als einSein. Auch erklärt sich hier schon die eigene Form der W. - L.,das Setzen der Erscheinung als ein Objekt in der W. - L. DiesesSetzen ist eben das sich selbst Verstehen der Erscheinung, alsihrer absoluten Seinsform, ohne welche und ausser welcher sie jadurchaus nicht ist. Also die W. - L. selbst ist die Erscheinung inihrer Totalität. Hier ist der Ort dieser Einsicht. Die W. - L.sagt: ich bin das Sichverstehen der Erscheinung, gehöre darumzur Erscheinung. Objektive abgeschlossen ist eben die Erscheinungnicht.",
+    "terms_used": [
+      "پدیدار",
+      "فاهمه",
+      "نهادن",
+      "ابژه",
+      "مطلق",
+      "تمامیت",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01540",
@@ -26573,8 +26621,21 @@
     "work": "FNW1",
     "edition_ref": "S. 566",
     "de": "3) Wir wollen diese Gelegenheit nicht vorbeigehen lassen, umden Sinn des transscendentalen Idealismus in Beziehung aufSein und Realität bestimmt zu erklären. Zufolge des so ebenGesagten ist nur das Absolute in der ersten und allein wahreneinfachen Form des Seins. Die Erscheinung ist nicht in diesemSinne: sie ist nur in der zweiten zusammengesetzten Form, derBeziehung eines Bildes auf sich selbst, d. i. in der Form desSichverstehens. Nennen wir diese zweite Art des Seins, umeben die darin liegende Beziehung auszusprechen, etwa Dasein,Existenz, Aeusserung des absoluten Seins; so heißt dieser Satz:Was da ist, oder existirt, ist da im Verstande. Dieser Verstandist das absolute Element und der Träger alles Daseins, undausser dem Verstande ist gar kein Dasein, denn Dasein heißteben nur Sein im Verstande, beides ist durchaus identisch.Der Verstand ist aber nicht Verstand von Nichts, sondern derErscheinung; und diese ist abermals nicht die Erscheinung von 567 — Nichts, sondern des Absoluten: und so ist denn, durch das Mit-telglied des Verstandes, das Dasein begründet im Sein, beziehtsich auf dasselbe, und versteht auch wieder diese seine Beziehung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) نمی‌خواهیم این فرصت را از دست بدهیم تا معنای ایده‌آلیسمِ استعلایی را در ارتباط با هستی و واقعیت به‌طور مشخص تبیین کنیم. بنا بر آنچه هم‌اکنون گفته شد، تنها مطلق در نخستین و تنها صورتِ ساده و حقیقیِ هستی قرار دارد. پدیدار در این معنا نیست: او تنها در دومین صورتِ مرکب، یعنی رابطه‌ی یک تصویر با خودش، یعنی در صورتِ خودفهمی حضور دارد. اگر این نوعِ دومِ هستی را، برای بیانِ همان رابطه‌ای که در آن نهفته است، به نام‌هایی چون هستیِ متعین (Dasein)، وجود (Existenz)، یا جلوه‌ی هستیِ مطلق بخوانیم؛ پس این گزاره چنین معنا می‌دهد: هرآنچه هست، یا وجود دارد، در فاهمه حضور دارد. این فاهمه عنصرِ مطلق و حاملِ تمامِ هستیِ متعین (Dasein) است، و در بیرون از فاهمه اصلاً هیچ هستیِ متعینی (Dasein) وجود ندارد، زیرا هستیِ متعین دقیقاً یعنی همان هستی در فاهمه، و هر دو کاملاً این‌همانی دارند. اما فاهمه، فاهمه‌ی هیچ‌چیز نیست، بلکه فاهمه‌ی پدیدار است؛ و این پدیدار نیز بار دیگر پدیدارِ هیچ‌چیز نیست، بلکه پدیدارِ مطلق است: و بدین‌سان، از طریقِ میانجیِ فاهمه، هستیِ متعین (Dasein) در هستی بنیاد می‌یابد، به آن مربوط می‌شود، و بار دیگر همین رابطه‌ی خود را نیز می‌فهمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Wir wollen diese Gelegenheit nicht vorbeigehen lassen, umden Sinn des transzendentalen Idealismus in Beziehung aufSein und Realität bestimmt zu erklären. Zufolge des so ebenGesagten ist nur das Absolute in der ersten und allein wahreneinfachen Form des Seins. Die Erscheinung ist nicht in diesemSinne: sie ist nur in der zweiten zusammengesetzten Form, derBeziehung eines Bildes auf sich selbst, d. i. in der Form desSichverstehens. Nennen wir diese zweite Art des Seins, umeben die darin liegende Beziehung auszusprechen, etwa Dasein,Existenz, Aeusserung des absoluten Seins; so heißt dieser Satz:Was da ist, oder existirt, ist da im Verstande. Dieser Verstandist das absolute Element und der Träger alles Daseins, undausser dem Verstande ist gar kein Dasein, denn Dasein heißteben nur Sein im Verstande, beides ist durchaus identisch.Der Verstand ist aber nicht Verstand von Nichts, sondern derErscheinung; und diese ist abermals nicht die Erscheinung von 567 — Nichts, sondern des Absoluten: und so ist denn, durch das Mit-telglied des Verstandes, das Dasein begründet im Sein, beziehtsich auf dasselbe, und versteht auch wieder diese seine Beziehung.",
+    "terms_used": [
+      "ایده‌آلیسمِ استعلایی",
+      "هستی",
+      "واقعیت",
+      "مطلق",
+      "پدیدار",
+      "هستیِ متعین (Dasein)",
+      "وجود (Existenz)",
+      "فاهمه",
+      "این‌همانی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01541",
@@ -26582,8 +26643,18 @@
     "work": "FNW1",
     "edition_ref": "S. 567",
     "de": "Dieses Sichverstehen der Erscheinung, sagte ich (welche alsnicht mehr bloßes Erscheinen, sondern als Substantiv und Sub-stanz eben auch nur innerhalb der Verstandesform ist, da sieausser dieser Form nur Erscheinen, als Verbum, oder Accidensan Gott wäre:) dieses Sichverstehen ist das genetische Princip derW. - L. Die Erscheinung, nicht wie sie ist an sich, d. i. an Gott,sondern wie sie wird dem Blicke der W. - L., und sich verwan-delt und umgestaltet in dieser absolut zu ihr hinzutretenden Seins-form des Sichverstehens, ist Gegenstand der Ableitung, des ei-gentlichen Produkts und der charakteristischen Einsicht der W. - L.Nicht etwa, was aus ihrem qualitativen Sein aus Gott folgt;denn aus diesem folgt Nichts, es ist schlechtweg: sondern wasfolgt aus der Form ihres Seins, der Form des Verstandes,das ist die Frage, und der Gegenstand der Deduktion der W. - L.Die W. - L. hat es durchaus nur zu thun mit der Form derErscheinung, oder mit der Form des Daseins. Sie ist einegenetische Einsicht des Daseins überhaupt, Wissenschaft desDaseins. Die äussere Probe der Vollständigkeit der W. - L.würde die sein, ob das Dasein erschöpfend abgeleitet wäre. AuchJacobi sagt: die Aufgabe der Philosophie sei: Dasein zuenthüllen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این خودفهمیِ پدیدار، گفتم (که دیگر به عنوانِ صرفِ پدیدار، بلکه به عنوانِ اسمِ ذات و جوهر، خود نیز تنها در درونِ صورتِ فاهمه قرار دارد، چرا که در بیرون از این صورت، صرفاً به عنوانِ پدیدار، به مثابه‌ی فعل، یا عرض نسبت به خداوند خواهد بود:) این خودفهمی، اصلِ تکوینی علمِ دانش (W. - L.) است. پدیدار، نه چنان‌که در خود است، یعنی در خدا، بلکه چنان‌که در چشم‌اندازِ علمِ دانش (W. - L.) تبدیل به شدن می‌شود، و در این صورتِ هستیِ خودفهمی که به‌طور مطلق به آن افزوده می‌شود دگرگون و منقلب می‌گردد، موضوعِ استنتاج، محصولِ اصیل و بینشِ مشخصِ علمِ دانش (W. - L.) است. نه اینکه آنچه از هستیِ کیفیِ آن از خدا تبعیت می‌کند؛ زیرا از این امر هیچ‌چیز تبعیت نمی‌کند، بلکه به صراحت چنین است: بلکه آنچه از صورتِ هستیِ آن، یعنی صورتِ فاهمه تبعیت می‌کند، این است پرسش و موضوعِ استنتاجِ علمِ دانش (W. - L.). علمِ دانش (W. - L.) صرفاً و منحصراً با صورتِ پدیدار، یا با صورتِ هستیِ متعین (Dasein) سر و کار دارد. این علم، بینشی تکوینی نسبت به هستیِ متعین (Dasein) به طور مطلق، یعنی علمِ هستیِ متعین (Dasein) است. آزمونِ بیرونیِ کمالِ علمِ دانش (W. - L.) این خواهد بود که آیا هستیِ متعین (Dasein) به شکلی فرجامین استنتاج شده است یا نه. یاکوبی نیز می‌گوید: وظیفه‌ی فلسفه این است: آشکار کردنِ هستیِ متعین (Dasein).",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses Sichverstehen der Erscheinung, sagte ich (welche alsnicht mehr bloßes Erscheinen, sondern als Substantiv und Sub-stanz eben auch nur innerhalb der Verstandesform ist, da sieausser dieser Form nur Erscheinen, als Verbum, oder Accidensan Gott wäre:) dieses Sichverstehen ist das genetische Prinzip derW. - L. Die Erscheinung, nicht wie sie ist an sich, d. i. an Gott,sondern wie sie wird dem Blicke der W. - L., und sich verwan-delt und umgestaltet in dieser absolut zu ihr hinzutretenden Seins-form des Sichverstehens, ist Gegenstand der Ableitung, des ei-gentlichen Produkts und der charakteristischen Einsicht der W. - L.Nicht etwa, was aus ihrem qualitativen Sein aus Gott folgt;denn aus diesem folgt Nichts, es ist schlechtweg: sondern wasfolgt aus der Form ihres Seins, der Form des Verstandes,das ist die Frage, und der Gegenstand der Deduktion der W. - L.Die W. - L. hat es durchaus nur zu thun mit der Form derErscheinung, oder mit der Form des Daseins. Sie ist einegenetische Einsicht des Daseins überhaupt, Wissenschaft desDaseins. Die äussere Probe der Vollständigkeit der W. - L.würde die sein, ob das Dasein erschöpfend abgeleitet wäre. AuchJacobi sagt: die Aufgabe der Philosophie sei: Dasein zuenthüllen.",
+    "terms_used": [
+      "پدیدار",
+      "صورت",
+      "فاهمه",
+      "هستیِ متعین",
+      "تکوینی",
+      "استنتاج"
+    ],
+    "review_notes": "ترجمه واژه Erscheinung از «ظهور» به «پدیدار» مطابق واژه‌نامه اصلاح شد."
   },
   {
     "id": "FNW1-p01542",
@@ -26591,8 +26662,17 @@
     "work": "FNW1",
     "edition_ref": "S. 567",
     "de": "Wie das Erscheinen an Gott wird durch seine Form, vordem Blicke der W. - L., sagte ich: denn es gehört zum Be-griffe, daß ich gleich diesen Punkt Ihnen klar mache. BedenkenSie hier folgenden Widerspruch: das Erscheinen, das wirklicheund wahrhafte aus und an Gott, ist nur in der Verstandes-form, sagten wir. Wie darum das Erscheinen ist, so ist es indieser Form, mit ihr verschmolzen, und in sie aufgenommen.Nun sagen wir aber auch: die W. - L. läßt die Erscheinung ersteintreten in diese Form, sichtlich vor ihren Augen; scheidet alsosie selbst aus von jener Verstandesform. Und so müßte die W. -L. des Verstandes rein sich entäussern können, und dieselbe ob-jektiv für sich hinstellen zufolge ihres Wesens: sie wäre ein Be- griff und Verstand des reinen Verstandes in seiner Absonde-rung. Und wenn dies die W. - L. allerdings vermag, so müßtein dem von ihr abzuleitenden Sichverstehen der Erscheinung unterAnderm auch das liegen, daß sie sich verstehe rein und lauter inder bloßen Form als Verstand; und die Vollziehung dieses Ver-stehens wäre nun eben die W. - L. Für sie muß werden, wasausser ihr ist. Wie die Erscheinung ist, ist sie in der Form desSichverstehens: die W. - L. aber sieht sie eintreten in diese Form,sie muß demnach diese Verstandesform und der Erscheinung ur-sprüngliches Sein wieder getrennt haben, um dem Werden derVereinigung zuzusehen. Sie läßt darum ein bloßes leeres Bildder Erscheinung ohne allen Gehalt eintreten, und sich formirenin der ihr bekannten, gleichfalls leeren Verstandesform. Ausserihr aber ist immer nur die wirkliche, nicht bloß in einem forma-len Bilde gefaßte Erscheinung in dieser Verstandesform.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چگونه پدیدار در خدا به واسطه‌ی صورتِ آن، در برابرِ چشم‌اندازِ علمِ دانش (W. - L.) تبدیل به شدن می‌شود، گفتم: زیرا جزوِ مفهوم است که من درست همین نکته را برای شما روشن سازم. در اینجا این تناقض را در نظر بگیرید: پدیدار، یعنی پدیدارِ واقعی و حقیقی از خدا و در خدا، تنها در صورتِ فاهمه است، همان‌طور که گفتیم. پس پدیدار هرگونه که باشد، در همین صورت است، با آن درآمیخته و در آن جذب شده است. اما اکنون این را نیز می‌گوییم: علمِ دانش (W. - L.) اجازه می‌دهد که پدیدار برای نخستین بار آشکارا در برابرِ دیدگانِ خود واردِ این صورت شود؛ بنابراین خودِ آن را از آن صورتِ فاهمه جدا می‌کند. و بدین‌سان علمِ دانش (W. - L.) باید بتواند از فاهمه کاملاً رفعِ تعلق کند و به واسطه‌ی ذاتِ خود، آن را به شکلی عینی در برابرِ خود قرار دهد: این علم، مفهوم و فاهمه‌ی فاهمه‌ی محض در جداییِ آن خواهد بود. و اگر علمِ دانش (W. - L.) قطعاً تواناییِ این کار را داشته باشد، پس در خودفهمیِ پدیدار که باید توسطِ آن استنتاج شود، از جمله باید این امر نیز قرار داشته باشد که خود را به شکلی ناب و خالص در صورتِ محض به عنوانِ فاهمه بفهمد؛ و تحققِ این فهم اکنون دقیقاً همان علمِ دانش (W. - L.) خواهد بود. برای این علم باید آنچه در بیرون از آن است، تبدیل به شدن شود. پدیدار هرگونه که باشد، در صورتِ خودفهمی است: اما علمِ دانش (W. - L.) آن را در حالِ ورود به این صورت می‌بیند، بنابراین باید این صورتِ فاهمه و هستیِ اصیلِ پدیدار را بار دیگر از یکدیگر جدا کرده باشد تا به نظاره‌ی شدنِ این اتحاد بنشیند. از این رو، این علم اجازه می‌دهد که تصویری صرفاً تهی از پدیدار بدونِ هیچ‌گونه محتوایی وارد شود و در صورتِ آشنای فاهمه که آن نیز تهی است، شکل بگیرد. اما در بیرون از آن، همیشه تنها پدیدارِ واقعی حضور دارد، نه پدیداری که صرفاً در تصویری صوری درک شده باشد، آن هم در همین صورتِ فاهمه.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie das Erscheinen an Gott wird durch seine Form, vordem Blicke der W. - L., sagte ich: denn es gehört zum Be-griffe, dass ich gleich diesen Punkt Ihnen klar mache. BedenkenSie hier folgenden Widerspruch: das Erscheinen, das wirklicheund wahrhafte aus und an Gott, ist nur in der Verstandes-form, sagten wir. Wie darum das Erscheinen ist, so ist es indieser Form, mit ihr verschmolzen, und in sie aufgenommen.Nun sagen wir aber auch: die W. - L. läßt die Erscheinung ersteintreten in diese Form, sichtlich vor ihren Augen; scheidet alsosie selbst aus von jener Verstandesform. Und so müßte die W. -L. des Verstandes rein sich entäussern können, und dieselbe ob-jektiv für sich hinstellen zufolge ihres Wesens: sie wäre ein Be- griff und Verstand des reinen Verstandes in seiner Absonde-rung. Und wenn dies die W. - L. allerdings vermag, so müßtein dem von ihr abzuleitenden Sichverstehen der Erscheinung unterAnderm auch das liegen, dass sie sich verstehe rein und lauter inder bloßen Form als Verstand; und die Vollziehung dieses Ver-stehens wäre nun eben die W. - L. Für sie muß werden, wasausser ihr ist. Wie die Erscheinung ist, ist sie in der Form desSichverstehens: die W. - L. aber sieht sie eintreten in diese Form,sie muß demnach diese Verstandesform und der Erscheinung ur-sprüngliches Sein wieder getrennt haben, um dem Werden derVereinigung zuzusehen. Sie läßt darum ein bloßes leeres Bildder Erscheinung ohne allen Gehalt eintreten, und sich formirenin der ihr bekannten, gleichfalls leeren Verstandesform. Ausserihr aber ist immer nur die wirkliche, nicht bloß in einem forma-len Bilde gefaßte Erscheinung in dieser Verstandesform.",
+    "terms_used": [
+      "پدیدار",
+      "صورت",
+      "فاهمه",
+      "محتوایی",
+      "صوری"
+    ],
+    "review_notes": "واژه Erscheinung در سراسر پاراگراف به «پدیدار» تغییر یافت تا با واژه‌نامه هماهنگ شود."
   },
   {
     "id": "FNW1-p01543",
@@ -26600,8 +26680,18 @@
     "work": "FNW1",
     "edition_ref": "S. 568",
     "de": "1) Dies sogleich gebraucht zur Erläuterung eines Satzes: alleWissenschaft ist genetisch, erklärend in Beziehung auf irgend einvorausgesetztes Phänomen, das da eben ist. Was ist nun dasPhänomen der W. - L.? Antwort: das Sein der Erscheinungin der Verstandesform; die absolute Verschmolzenheit und Con-cretion dieser beiden zu einem wirklich vorhandenen und gegebe-nen, verständigen Sehen. Diese Synthesis und Verschmolzenheitder beiden ist es nun, welche die W. - L. auflöst, um sie wiederwerden zu lassen; in Beziehung auf diese ist die W. - L. gene-tisch: — im Bilde zwar, weil die ursprüngliche Vereinigungunabhängig von allem Bilden eben schlechtweg ist; jedoch zugäng-lich bleibt, einem von ihr zu entwerfenden Bilde. Hier ist dereigentliche Punkt der Genesis der W. - L. (Dies wohlgemerkt.Ich werfe hier große Lichtmassen, die unseren zu machenden Wegbeleuchten sollen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) این امر بلافاصله برای توضیحِ یک گزاره به کار می‌رود: همه‌ی علم، تکوینی است و در ارتباط با هرگونه پدیده‌ی پیش‌فرض‌شده‌ای که در آنجا حضور دارد، تبیین‌کننده است. اکنون پدیده‌ی علمِ دانش (W. - L.) چیست؟ پاسخ: هستیِ پدیدار در صورتِ فاهمه؛ درآمیختگیِ مطلق و تقویم‌پیوستگیِ (Concretion) این دو با یکدیگر برای تشکیلِ یک شهودِ فهمنده‌ی واقعاً موجود و داده‌شده. اکنون همین ترکیب (Synthesis) و درآمیختگیِ این دو است که علمِ دانش (W. - L.) آن را از هم می‌گشاید تا بار دیگر به شدن درآید؛ علمِ دانش (W. - L.) در ارتباط با این امر، تکوینی است: — البته در تصویر، زیرا اتحادِ اصیل، مستقل از هرگونه تصویرسازی، به صراحت وجود دارد؛ با این حال، در دسترسِ تصویری که باید توسطِ خودِ آن طرح‌ریزی شود، باقی می‌ماند. اینجا نقطه‌ی اصلیِ تکوینِ علمِ دانش (W. - L.) است. (این را به خوبی خاطرنشان کنید. من در اینجا توده‌های عظیمی از نور می‌افکنم که قرار است راهِ پیشِ رویِ ما را روشن سازند).",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Dies sogleich gebraucht zur Erläuterung eines Satzes: alleWissenschaft ist genetisch, erklärend in Beziehung auf irgend einvorausgesetztes Phänomen, das da eben ist. Was ist nun dasPhänomen der W. - L.? Antwort: das Sein der Erscheinungin der Verstandesform; die absolute Verschmolzenheit und Con-cretion dieser beiden zu einem wirklich vorhandenen und gegebe-nen, verständigen Sehen. Diese Synthesis und Verschmolzenheitder beiden ist es nun, welche die W. - L. auflöst, um sie wiederwerden zu lassen; in Beziehung auf diese ist die W. - L. gene-tisch: — im Bilde zwar, weil die ursprüngliche Vereinigungunabhängig von allem Bilden eben schlechtweg ist; jedoch zugäng-lich bleibt, einem von ihr zu entwerfenden Bilde. Hier ist dereigentliche Punkt der Genesis der W. - L. (Dies wohlgemerkt.Ich werfe hier große Lichtmassen, die unseren zu machenden Wegbeleuchten sollen).",
+    "terms_used": [
+      "پدیدار",
+      "صورت",
+      "فاهمه",
+      "ترکیب",
+      "Synthesis",
+      "تکوینی"
+    ],
+    "review_notes": "اصلاح واژه Synthesis به «ترکیب» مطابق واژه‌نامه فعال."
   },
   {
     "id": "FNW1-p01544",
@@ -26609,8 +26699,18 @@
     "work": "FNW1",
     "edition_ref": "S. 568",
     "de": "2) Hierbei wird zugleich Folgendes klar: Welches ist das derW. - L. ausschließend eigene und sonst nirgends vorkommende Ge-sicht? Verstand setzt Dasein. Ist nun die Erscheinung dadurch,daß sie ist an Gott, eben in der Form des Verstandes gesetzt, soist durch dieses synthetische Sein schlechthin gesetzt Dasein,und dies wird demnach verständig gesehen: keineswegs aber wird gesehen das Setzen desselben, indem sodann der ursprüng-liche und absolute Verstand sich selbst wieder verstehen müßte.Ausser der W. - L. sonach ist das Dasein absolut, und nicht ge-netisch, und eben darum gilt es gleich mit dem Sein, und wirdfür dasselbe gehalten. Nur wenn, wie gesagt; der Verstandselbst verstanden wird, als Setzendes des Daseins, wird das Da-sein selbst in seiner Entstehung sichtbar, und wird sichtbar seinUnterschied von dem schlechthin nicht entstandenen Sein. Diesdarum ist das der W. - L. eigenthümliche Gesicht: das Daseinwerden zu sehen. So muß die W. - L. transscendentaler Idealis-mus sein, und umgekehrt kann es keinen gründlichen und durch-geführten Idealismus geben, ohne die W. - L.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) در اینجا هم‌زمان مواردِ زیر روشن می‌شود: چشم‌اندازی که منحصراً متعلق به علمِ دانش (W. - L.) است و هیچ‌کجا یافت نمی‌شود، کدام است؟ فاهمه، هستیِ متعین (Dasein) را می‌نهد. اکنون اگر پدیدار به این واسطه که در خدا هست، دقیقاً در صورتِ فاهمه نهاده شده باشد، در این صورت به واسطه‌ی این هستیِ ترکیبی (synthetisch)، هستیِ متعین (Dasein) به‌طور مطلق نهاده شده است، و این امر به شکلی فهمنده دیده می‌شود: اما به هیچ وجه نهادنِ آن دیده نمی‌شود، چرا که در این صورت فاهمه‌ی اصیل و مطلق باید بار دیگر خودش را می‌فهمید. بنابراین، در بیرون از علمِ دانش (W. - L.)، هستیِ متعین (Dasein) مطلق است و نه تکوینی، و دقیقاً به همین دلیل با هستی برابر است و به جای آن گرفته می‌شود. تنها زمانی که، همان‌طور که گفته شد، خودِ فاهمه به عنوانِ نهادنده‌ی هستیِ متعین (Dasein) فهمیده شود، خودِ هستیِ متعین (Dasein) در پیدایشِ خود مرئی می‌شود، و تفاوتِ آن از هستیِ مطلقاً ناشده مرئی خواهد بود. بنابراین، چشم‌اندازِ ویژه‌ی علمِ دانش (W. - L.) همین است: به دیدن درآوردنِ شدنِ هستیِ متعین (Dasein). بدین‌سان، علمِ دانش (W. - L.) باید ایده‌آلیسمِ استعلایی باشد، و به عکس، هیچ ایده‌آلیسمِ ریشه‌ای و جامعی بدونِ علمِ دانش (W. - L.) نمی‌تواند وجود داشته باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Hierbei wird zugleich Folgendes klar: Welches ist das derW. - L. ausschließend eigene und sonst nirgends vorkommende Ge-sicht? Verstand setzt Dasein. Ist nun die Erscheinung dadurch,dass sie ist an Gott, eben in der Form des Verstandes gesetzt, soist durch dieses synthetische Sein schlechthin gesetzt Dasein,und dies wird demnach verständig gesehen: keineswegs aber wird gesehen das Setzen desselben, indem sodann der ursprüng-liche und absolute Verstand sich selbst wieder verstehen müßte.Ausser der W. - L. sonach ist das Dasein absolut, und nicht ge-netisch, und eben darum gilt es gleich mit dem Sein, und wirdfür dasselbe gehalten. Nur wenn, wie gesagt; der Verstandselbst verstanden wird, als Setzendes des Daseins, wird das Da-sein selbst in seiner Entstehung sichtbar, und wird sichtbar seinUnterschied von dem schlechthin nicht entstandenen Sein. Diesdarum ist das der W. - L. eigenthümliche Gesicht: das Daseinwerden zu sehen. So muß die W. - L. transzendentaler Idealis-mus sein, und umgekehrt kann es keinen gründlichen und durch-geführten Idealismus geben, ohne die W. - L.",
+    "terms_used": [
+      "فاهمه",
+      "هستیِ متعین",
+      "پدیدار",
+      "ترکیبی",
+      "استعلایی",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد. تطابق کامل با واژه‌نامه برای استعلایی، ترکیبی و هستیِ متعین رعایت شده است."
   },
   {
     "id": "FNW1-p01545",
@@ -26618,8 +26718,26 @@
     "work": "FNW1",
     "edition_ref": "S. 569",
     "de": "3) Wird hier klar das Verhältniß der W. - L. zur wirklichenErscheinung in der Verstandesform; und wenn man dies nennt:wirkliches Leben, das Verhältniß der W. - L. zu diesem. DieW. - L. sieht die Vereinigung der Erscheinung, mit der Verstan-desform werden; in diesem Gesichte hat sie die Erscheinung,durchaus nur in einem leeren Bilde, ohne allen realen Gehalt,(aus dem göttlichen Wesen;) und muß sie so haben; der Gehaltnur absolut faktisch: sie aber genetisch. — In der W. - L. er-scheint darum in der That Nichts; es ist in ihr nur die Verstan-desform sichtbar, ohne alles Verstandene. Sie muß darum im-mer wieder in das Leben verweisen, und kann nicht etwa durchsich dasselbe ersetzen oder stellvertreten. Was thut sie denn also?Sie macht daher das Leben klar, und lehrt das Wahrhafte vomSchein unterscheiden, das Reale von der Form. Ohne sie bleibtdurchaus Etwas verborgen: der Ursprung und die Wurzel desDaseins bleibt verborgen. Wer aber mit dem durch die W. - L.gebildeten Auge ins Leben geht, dem ist dieser Ursprung immerund allgegenwärtig klar. (Aus dem dunklen Gefühle dieses Ge-setzes mag wohl die Klage kommen, die Philosophie habe keineRealität. Diese wollen gern Alles mit einander haben in Einem:die Philosophie und das Leben. Dies geht aber nicht. Die Phi-losophie ist nicht das Leben, sondern nur sein Bild. Aber diein der Philosophie errungene Klarheit mit dem Leben zu vereini-gen, das geht; und dann wird das Leben ein Bild der Philo- sophie, und wird einhergehen nach den in der Philosophie erkann-ten Gesetzen. Darin eben besteht der Erfolg dieser Klarheit, daßdem Menschen das Licht aufgeht über die einzige Realität im Le-ben, den sittlichen Willen, und daß alle andern vorgeblichen Rea-litäten, mit welchen die im Dunkeln Tappenden sich mühen, mitmathematischer Evidenz ihnen sich verwandelt in bloße Schemendes Verstandes zur Verständlichkeit eben jenes einigen Realen undWahrhaftigen in der Erscheinung des sittlichen Willens).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) در اینجا رابطهٔ علمِ دانش (W. - L.) با پدیدارِ واقعی در صورتِ فاهمه به‌خوبی روشن می‌شود؛ و اگر این را زندگیِ واقعی بنامیم، رابطهٔ علمِ دانش با آن. علمِ دانش اتحادِ پدیدار را با صورتِ فاهمه در حالِ شدن می‌بیند؛ در این چشم‌انداز، پدیدار را یکسره فقط در تصویری تهی، بدونِ هیچ‌گونه محتوای واقعی (از ذاتِ الهی) داراست؛ و ناگزیر باید آن را چنین داشته باشد؛ محتوا صرفاً به‌طورِ کاملاً فاکتیک است: اما خودِ آن به‌طورِ تکوینی. ــ بنابراین، در علمِ دانش در واقع نیستی پدیدار می‌شود؛ در آن تنها صورتِ فاهمه مرئی است، بدونِ هیچ‌گونه امرِ فهمیده‌شده‌ای. از این‌رو، آن باید بارها و بارها به زندگی ارجاع دهد، و نمی‌تواند به واسطهٔ خود جایگزینِ آن شود یا نیابتِ آن را بکند. پس چه کار می‌کند؟ بنابراین، او زندگی را روشن می‌سازد، و می‌آموزد که امرِ حقیقی را از نمود، و امرِ واقعی را از صورت تمایز نهیم. بدونِ آن، کاملاً چیزی پنهان می‌ماند: منشأ و ریشهٔ هستیِ متعین (Dasein) پنهان می‌ماند. اما هر کس که با چشمی که به واسطهٔ علمِ دانش (W. - L.) پرورش یافته است به درونِ زندگی برود، این منشأ همواره و همه‌جا برایش روشن است. (احتمالاً از احساسِ تاریکِ این قانون است که این گله‌گزاری برمی‌خیزد که فلسفه هیچ واقعیتی ندارد. این کسان دوست دارند همه‌چیز را با هم در یک چیز داشته باشند: فلسفه و زندگی را. اما این کار شدنی نیست. فلسفه زندگی نیست، بلکه فقط تصویرِ آن است. اما می‌توان روشنیِ حاصل‌شده در فلسفه را با زندگی متحد ساخت؛ و در این صورت زندگی تصویری از فلسفه می‌شود، و مطابقِ قوانینِ شناخته‌شده در فلسفه گام برخواهد داشت. موفقیتِ این روشنی دقیقاً در همین امر است که روشنایی بر انسان می‌تابد دربارهٔ تنها واقعیت در زندگی، یعنی ارادهٔ اخلاقی، و اینکه تمامِ دیگر واقعیت‌های ادعایی، که جویندگانِ در تاریکی با آن‌ها دست‌به‌گریبان‌اند، با بداهتِ ریاضی برایشان به نمودهای محضِ فاهمه بدل می‌شوند تا خودِ آن امرِ واحدِ واقعی و حقیقی را در پدیدارِ ارادهٔ اخلاقی قابل‌فهم سازند).",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Wird hier klar das Verhältniß der W. - L. zur wirklichenErscheinung in der Verstandesform; und wenn man dies nennt:wirkliches Leben, das Verhältniß der W. - L. zu diesem. DieW. - L. sieht die Vereinigung der Erscheinung, mit der Verstan-desform werden; in diesem Gesichte hat sie die Erscheinung,durchaus nur in einem leeren Bilde, ohne allen realen Gehalt,(aus dem göttlichen Wesen;) und muß sie so haben; der Gehaltnur absolut faktisch: sie aber genetisch. — In der W. - L. er-scheint darum in der That Nichts; es ist in ihr nur die Verstan-desform sichtbar, ohne alles Verstandene. Sie muß darum im-mer wieder in das Leben verweisen, und kann nicht etwa durchsich dasselbe ersetzen oder stellvertreten. Was thut sie denn also?Sie macht daher das Leben klar, und lehrt das Wahrhafte vomSchein unterscheiden, das Reale von der Form. Ohne sie bleibtdurchaus Etwas verborgen: der Ursprung und die Wurzel desDaseins bleibt verborgen. Wer aber mit dem durch die W. - L.gebildeten Auge ins Leben geht, dem ist dieser Ursprung immerund allgegenwärtig klar. (Aus dem dunklen Gefühle dieses Ge-setzes mag wohl die Klage kommen, die Philosophie habe keineRealität. Diese wollen gern Alles mit einander haben in Einem:die Philosophie und das Leben. Dies geht aber nicht. Die Phi-losophie ist nicht das Leben, sondern nur sein Bild. Aber diein der Philosophie errungene Klarheit mit dem Leben zu vereini-gen, das geht; und dann wird das Leben ein Bild der Philo- sophie, und wird einhergehen nach den in der Philosophie erkann-ten Gesetzen. Darin eben besteht der Erfolg dieser Klarheit, dassdem Menschen das Licht aufgeht über die einzige Realität im Le-ben, den sittlichen Willen, und dass alle andern vorgeblichen Rea-litäten, mit welchen die im Dunkeln Tappenden sich mühen, mitmathematischer Evidenz ihnen sich verwandelt in bloße Schemendes Verstandes zur Verständlichkeit eben jenes einigen Realen undWahrhaftigen in der Erscheinung des sittlichen Willens).",
+    "terms_used": [
+      "علم دانش",
+      "پدیدار",
+      "صورت فاهمه",
+      "زندگی واقعی",
+      "شدن",
+      "محتوای واقعی",
+      "ذات الهی",
+      "نیستی",
+      "نمود",
+      "امر واقعی",
+      "هستی متعین (Dasein)",
+      "واقعیت",
+      "ارادهٔ اخلاقی",
+      "نمودهای محضِ فاهمه"
+    ],
+    "review_notes": "تأیید شد - اصطلاحات کلیدی مانند فاهمه، پدیدار، نمود، واقعیت، هستی متعین، و نیستی مطابق واژه‌نامه اصلاح شدند."
   },
   {
     "id": "FNW1-p01546",
@@ -26627,8 +26745,15 @@
     "work": "FNW1",
     "edition_ref": "S. 570",
     "de": "Dies ist also die W. - L., und ihre einfache Aufgabe: zuanalysiren die Verstandesform.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، این است علمِ دانش (W. - L.)، و وظیفهٔ سادهٔ آن: تحلیلِ صورتِ فاهمه.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies ist also die W. - L., und ihre einfache Aufgabe: zuanalysiren die Verstandesform.",
+    "terms_used": [
+      "علم دانش",
+      "صورت فاهمه",
+      "تحلیل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01547",
@@ -26636,8 +26761,18 @@
     "work": "FNW1",
     "edition_ref": "S. 570",
     "de": "Wir haben gesehen: der Verstand setzt ein Sein; inner-halb der Erscheinung, versteht sich, welche allein er versteht: erformirt darum das allgemeine Bildwesen zu der bestimmtenGestalt. Was wir bisher als Thatsachen des Bewußtseins hinge-stellt haben in den beiden vollendeten Vorlesungen, sind darumsolche feste, gegebene Formationen des allgemeinen Bildwesensdurch und für den Verstand; (durch und für nämlich heißthier ganz dasselbe. Das Verstehen ist schlechthin: darum ist Et-was durch dasselbe; indem es so nun ein Festes, Bestehendessetzt, ist Etwas für dasselbe:) welche Formation des Bildwesenswir in der W. - L. aus dem absoluten Formationsgesetze des Ver-standes werden abzuleiten haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما دیده‌ایم: فاهمه هستی را می‌نهد؛ البته درونِ پدیدار، که تنها چیزی است که آن را می‌فهمد: از این‌رو، تصویرِ کلیِ تصویروار را به شکلِ معین قالب‌ریزی می‌کند. آنچه تا به امروز به عنوانِ امورِ واقعِ خودآگاهی در دو سلسله‌سخنرانیِ کامل مطرح کرده‌ایم، بنابراین چنین فورماسیون‌های سخت و داده‌شده‌ای از تصویرِ کلی به واسطهٔ فاهمه و برای آن هستند؛ (به واسطهٔ و برایِ یعنی در اینجا دقیقاً یک چیز معنا می‌دهد. فهمیدن مطلقاً همان است: از این‌رو چیزی به واسطهٔ آن است؛ از آنجا که اکنون چنین چیزی را امری سخت و پایدار می‌نهد، چیزی برای آن است:) که ما این فورماسیونِ تصویروار را در علمِ دانش (W. - L.) از قانونِ قالب‌ریزیِ مطلقِ فاهمه خواهیم استخراج کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben gesehen: der Verstand setzt ein Sein; inner-halb der Erscheinung, versteht sich, welche allein er versteht: erformirt darum das allgemeine Bildwesen zu der bestimmtenGestalt. Was wir bisher als Tatsachen des Bewußtseins hinge-stellt haben in den beiden vollendeten Vorlesungen, sind darumsolche feste, gegebene Formationen des allgemeinen Bildwesensdurch und für den Verstand; (durch und für nämlich heißthier ganz dasselbe. Das Verstehen ist schlechthin: darum ist Et-was durch dasselbe; indem es so nun ein Festes, Bestehendessetzt, ist Etwas für dasselbe:) welche Formation des Bildwesenswir in der W. - L. aus dem absoluten Formationsgesetze des Ver-standes werden abzuleiten haben.",
+    "terms_used": [
+      "فاهمه",
+      "هستی",
+      "پدیدار",
+      "امور واقع",
+      "خودآگاهی",
+      "علم دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01548",
@@ -26645,8 +26780,13 @@
     "work": "FNW1",
     "edition_ref": "S. 570",
     "de": "Was kennen wir bis jetzt von solchen Formationen? (Ichhabe schon während des Vortrages mehrere Mal zu Uebersichtengesammelt das jedes Mal Vorgetragene: darum können wir jetztkurz abkommen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "تا اینجا چه چیزی از چنین فورماسیون‌هایی می‌شناسیم؟ (من در جریانِ سخنرانی چندین بار مطالبِ ارائه‌شده در هر بار را برای مرور گردآوری کرده‌ام: از این‌رو اکنون می‌توانیم به کوتاهی از آن عبور کنیم).",
+    "status": "ai_reviewed",
+    "de_normalized": "Was kennen wir bis jetzt von solchen Formationen? (Ichhabe schon während des Vortrages mehrere Mal zu Uebersichtengesammelt das jedes Mal Vorgetragene: darum können wir jetztkurz abkommen).",
+    "terms_used": [
+      "فورماسیون‌ها"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01549",
@@ -26654,8 +26794,19 @@
     "work": "FNW1",
     "edition_ref": "S. 570",
     "de": "Zuvörderst: die Erscheinung versteht sich formaliter, alsseiend überhaupt (sie stellt hin das leere Bild einer Erscheinung,ohne allen Gehalt, dessen die W. - L. bedarf, um die Erscheinungzu formiren für den Verstand). Sie versteht sich, eben alsVerstand, als Ich in leerer Form. Sich, die auf sich selbstBeziehung des leeren Bildes, die Identität des Verstehensund des Verstandenen. Dieses Eingreifen beider in einander,diese Duplicität in dieser Form der organischen Einheit ist diereine Ichform. (Wem es noch nicht klar wäre, der mache essich hier klar: darüber läßt sich nicht viel reden, jede Verdeutli- chung führt weiter vom Ziele; es muß den Menschen ergreifen,und dann muß er es festhalten).",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست: پدیدار به نحوِ صوری فهمیده می‌شود، به مثابهٔ هستی به‌طورِ کلی (آن تصویرِ تهیِ یک پدیدار را پیش می‌نهد، بدونِ هیچ‌گونه محتوایی که علمِ دانش (W. - L.) برای قالب‌ریزیِ پدیدار جهتِ فاهمه به آن نیازمند است). آن دقیقاً به عنوانِ فاهمه، به عنوانِ من در صورتِ تهی فهمیده می‌شود. خود، رابطهٔ تصویرِ تهی با خودش، این‌همانیِ فهمیدن و امرِ فهمیده‌شده. این دخالتِ هر دو در یکدیگر، این دوگانگی در این صورتِ وحدتِ ارگانیک، همان صورتِ محضِ من است. (هر کس که این امر هنوز برایش روشن نیست، آن را در اینجا برای خود روشن سازد؛ در این باب نمی‌توان چندان سخن گفت، هر توضیحی انسان را دورتر از هدف می‌برد؛ باید انسان را در بر گیرد، و آن‌گاه او باید آن را سخت نگاه دارد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst: die Erscheinung versteht sich formaliter, alsseiend überhaupt (sie stellt hin das leere Bild einer Erscheinung,ohne allen Gehalt, dessen die W. - L. bedarf, um die Erscheinungzu formiren für den Verstand). Sie versteht sich, eben alsVerstand, als Ich in leerer Form. Sich, die auf sich selbstBeziehung des leeren Bildes, die Identität des Verstehensund des Verstandenen. Dieses Eingreifen beider in einander,diese Duplicität in dieser Form der organischen Einheit ist diereine Ichform. (Wem es noch nicht klar wäre, der mache essich hier klar: darüber läßt sich nicht viel reden, jede Verdeutli- chung führt weiter vom Ziele; es muß den Menschen ergreifen,und dann muß er es festhalten).",
+    "terms_used": [
+      "پدیدار",
+      "هستی",
+      "محتوا",
+      "علم دانش",
+      "فاهمه",
+      "من",
+      "این‌همانی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01550",
@@ -26663,8 +26814,24 @@
     "work": "FNW1",
     "edition_ref": "S. 571",
     "de": "Dieses Ich aber ist nicht ein leerer Begriff, sondern Dar-stellungsbild; als Verstand eben stellt die Erscheinung sichhin, als verständiges Ich. Das Verstehen bezieht sich auf Bil-der, also mit Bildern; als Substanz der Bilder, welchehier Nichts ist, als Resultat des Sichverstehens, weil der Ver-stand ein Sein oder eine Substanz setzt. Dieses nun gilt imdoppelten Sinne: theils als Bilder seines, des Ich, Seins,theils als Bilder seiner Freiheit oder des Vermögens, dieersteren enthält das System der Empirie, die gesammte gegebeneNatur. Da im Ich, als seiend, abgebildet ist durchaus nur dieleere Form des Verstandes, ohne alles reale Verstandene; dieseBilder des Seins aber nur dazu da sind, um diese Verstandes-form überhaupt darzustellen: so sind sie durchaus nichtig, ohneallen Gehalt und Bedeutung, leerer gleichgültiger Stoff: und esliegt im Verstandesgesetze bloß, daß ein solcher Stoff sein müsse,keineswegs aber, welcher. Die Bilder der zweiten Art sind Bil-der eines Willens, welchen das Ich schlechthin schöpferisch in sicherzeugen kann und soll. Da nun das Ich in dieser Rücksicht ver-standen ist, nicht mehr, wie im Ausdrucke des bloßen Seins, alsleerer Verstand, sondern als absolutes Princip über allem ge-gebenen Sein, und jenseits alles; so ist klar, daß durch dieseBilder ausgedrückt ist das wahre Sein des Ich, das durch denbloßen Ausdruck der Verstandesform gesetzt ist; (denn das so ge-setzte Sein geht mit der Empirie auf:) sondern das da stammtaus dem Erscheinen Gottes. Wohl aber wird auch dieses Sein,obwohl es nicht gesetzt ist durch die Verstandesform, dennochdurch den Verstand formirt. Die Erscheinung nämlich, als Sub-stanz dieses Seins, was da freilich auch eine Verstandesform ist,— nimmt im Verstande den besonderen Charakter eines absolutenPrincipes an, und dieser ist ganz klärlich nur entsprungen durchden Gegensatz und die Negation des gegebenen Seins. — Wasim empirischen Bilde die Substanz ist, das ist sie, sich gegeben:was im Verstandesbilde des Seins aus Gott sie sein soll, dazumuß sie schlechthin sich machen: schlechthin aus Nichts. (Bemer- - 572 ken Sie die Entstehung dieses Charakters des Princips ausdem Gegensatze mit dem Sein in der ersten Stelle. Es ist einHauptglied: Satz: die Erscheinung versteht sich d. h. als sichverstehend, theils als Verstehen überhaupt, theils als Verstehenihres wahrhaftigen Seins. Dieses doppelte Verstehen kann alsdoppeltes und entgegengesetztes verstanden werden nur durch einenentgegengesetzten Charakter. Das Verstehen des bloß formalenVerstehens trägt den Charakter des Seins; darum muß das ent-gegengesetzte Verstehen der Realität tragen den entgegengesetztenCharakter des Princips. Hier ist die erste Disjunktion und Spal-tung der Ansicht vom Ich, theils als Substanz, theils als Prin-cip, entstanden durch den Gegensatz zwischen Sein und Werden,darum Principiat). In der W. - L. muß nun die Ableitung die-ser Disjunktion aus der realen höheren Einheit hervorkommen.Dies war die Eine Haupthälfte des in beiden Kollegien vertheiltVorgetragenen. In der Logik haben wir auf den ersten Theilreflektirt, auf die Empirie; in diesem Vortrage haben wir damitverglichen den zweiten Theil.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این من، مفهومی تهی نیست، بلکه تصویری نمایشی است؛ دقیقاً به عنوان فاهمه، پدیدار خود را به عنوان منِ فاهمه‌مند پیش می‌نهد. فهمیدن به تصاویر ارجاع دارد، یعنی با تصاویر؛ به عنوان جوهر تصاویر، که در اینجا نیستی است، به عنوان حاصلِ خود-را-فهمیدن، زیرا فاهمه هستی یا جوهری را می‌نهد. این امر اکنون در دو معنا اعتبار دارد: پاره‌ای به عنوان تصاویر هستیِ خودِ من، پاره‌ای به عنوان تصاویر آزادی یا قوهٔ آن؛ دستهٔ نخست در بر دارندهٔ نظام تجربه‌گرایی، یعنی تمامیت طبیعت داده‌شده است. از آنجا که در من، به مثابهٔ هستی، منحصراً صرفِ صورتِ تهیِ فاهمه بازتاب یافته است، بدون هرگونه امر فهمیده‌شدهٔ واقعی؛ اما از آنجا که این تصاویرِ هستی تنها برای این آنجایند تا این صورتِ فاهمه را به‌طور کلی به نمایش بگذارند: پس آنها کاملاً باطل‌اند، بدون هرگونه محتوا و معنا، همچون ماده‌ای تهی و علی‌السویه؛ و صرفاً در قانون فاهمه نهفته است که چنین ماده‌ای باید باشد، اما به هیچ وجه این نیست که چه ماده‌ای باید باشد. تصاویر گونهٔ دوم، تصاویر اراده‌ای هستند که من می‌تواند و باید آن‌ها را به شکلی مطلق و آفریننده در درون خود پدید آورد. از آنجا که اکنون من در این لحاظ فهمیده شده است، نه دیگر همچون بیانِ هستیِ محض به مثابه فاهمه‌ای تهی، بلکه به مثابه اصلی مطلق فراتر از همهٔ هستی داده‌شده و آن‌سوی همه چیز؛ پس روشن است که به واسطهٔ این تصاویر، هستیِ حقیقیِ من بیان شده است که به واسطهٔ بیانِ محضِ صورتِ فاهمه نهاده شده است؛ (زیرا هستیِ بدین‌گونه نهاده‌شده با تجربه‌گرایی زوال می‌یابد:) بلکه هستی‌ای است که از ظهور خدا سرچشمه می‌گیرد. البته این هستی نیز، هرچند به واسطهٔ صورتِ فاهمه نهاده نشده است، با این وجود به واسطهٔ فاهمه قالب‌ریزی می‌شود. به بیان دیگر، پدیدار به عنوان جوهرِ این هستی ـ که البته آن نیز خودش یک صورتِ فاهمه است ـ در فاهمه، منشأ ویژگیِ خاصِ یک اصلِ مطلق می‌شود و این امر به‌شکلی کاملاً روشن تنها به واسطهٔ تقابل و سلبِ هستیِ داده‌شده سرچشمه گرفته است. ـ آنچه در تصویرِ تجربی جوهر است، همان را خودش، به خود داده است: آنچه در تصویرِ فاهمه‌ایِ هستیِ برآمده از خدا باید باشد، آن را باید مطلقاً از خود بسازد: مطلقاً از نیستی. (پدید آمدنِ این ویژگیِ اصل را از تقابل با هستی در مقامِ نخست ملاحظه کنید. این یک رکنِ اصلی است: گزاره: پدیدار خود را می‌فهمد، یعنی به مثابه خود-فهم‌کننده، پاره‌ای به مثابه فهمیدن به‌طور کلی، پاره‌ای به مثابه فهمیدنِ هستیِ حقیقتاً خودِ او. این فهمیدنِ دوگانه تنها از طریقِ یک ویژگیِ متقابل می‌تواند به مثابه فهمیدنی دوگانه و متقابل فهمیده شود. فهمیدنِ فهمیدنِ صرفاً صوری، حاملِ ویژگیِ هستی است؛ به همین دلیل، فهمیدنِ متقابلِ واقعیت باید حاملِ ویژگیِ متقابلِ اصل باشد. در اینجا نخستین انفصال و شکافِ نگاه به من پدید آمده است، پاره‌ای به مثابه جوهر، پاره‌ای به مثابه اصل، که به واسطهٔ تقابل میان هستی و شدن پدید آمده است، و از این روست که امرِ متفرع بر اصل است [Principiat].) در علم منطق (W. - L.) اکنون استنتاجِ این انفصال باید از وحدتِ عالیِ واقعی بیرون آید. این یکی از نیمه‐رکان اصلیِ مطالبِ ارائه‌شده در هر دو درس بود. در منطق ما بر بخش نخست، یعنی تجربه‌گرایی، تأمل کرده‌ایم؛ در این سخنرانی ما بخش دوم را با آن مقایسه کرده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses Ich aber ist nicht ein leerer Begriff, sondern Dar-stellungsbild; als Verstand eben stellt die Erscheinung sichhin, als verständiges Ich. Das Verstehen bezieht sich auf Bil-der, also mit Bildern; als Substanz der Bilder, welchehier Nichts ist, als Resultat des Sichverstehens, weil der Ver-stand ein Sein oder eine Substanz setzt. Dieses nun gilt imdoppelten Sinne: theils als Bilder seines, des Ich, Seins,theils als Bilder seiner Freiheit oder des Vermögens, dieersteren enthält das System der Empirie, die gesammte gegebeneNatur. Da im Ich, als seiend, abgebildet ist durchaus nur dieleere Form des Verstandes, ohne alles reale Verstandene; dieseBilder des Seins aber nur dazu da sind, um diese Verstandes-form überhaupt darzustellen: so sind sie durchaus nichtig, ohneallen Gehalt und Bedeutung, leerer gleichgültiger Stoff: und esliegt im Verstandesgesetze bloß, dass ein solcher Stoff sein müsse,keineswegs aber, welcher. Die Bilder der zweiten Art sind Bil-der eines Willens, welchen das Ich schlechthin schöpferisch in sicherzeugen kann und soll. Da nun das Ich in dieser Rücksicht ver-standen ist, nicht mehr, wie im Ausdrucke des bloßen Seins, alsleerer Verstand, sondern als absolutes Prinzip über allem ge-gebenen Sein, und jenseits alles; so ist klar, dass durch dieseBilder ausgedrückt ist das wahre Sein des Ich, das durch denbloßen Ausdruck der Verstandesform gesetzt ist; (denn das so ge-setzte Sein geht mit der Empirie auf:) sondern das da stammtaus dem Erscheinen Gottes. Wohl aber wird auch dieses Sein,obwohl es nicht gesetzt ist durch die Verstandesform, dennochdurch den Verstand formirt. Die Erscheinung nämlich, als Sub-stanz dieses Seins, was da freilich auch eine Verstandesform ist,— nimmt im Verstande den besonderen Charakter eines absolutenPrinzipes an, und dieser ist ganz klärlich nur entsprungen durchden Gegensatz und die Negation des gegebenen Seins. — Wasim empirischen Bilde die Substanz ist, das ist sie, sich gegeben:was im Verstandesbilde des Seins aus Gott sie sein soll, dazumuß sie schlechthin sich machen: schlechthin aus Nichts. (Bemer- - 572 ken Sie die Entstehung dieses Charakters des Prinzips ausdem Gegensatze mit dem Sein in der ersten Stelle. Es ist einHauptglied: Satz: die Erscheinung versteht sich d. h. als sichverstehend, theils als Verstehen überhaupt, theils als Verstehenihres wahrhaftigen Seins. Dieses doppelte Verstehen kann alsdoppeltes und entgegengesetztes verstanden werden nur durch einenentgegengesetzten Charakter. Das Verstehen des bloß formalenVerstehens trägt den Charakter des Seins; darum muß das ent-gegengesetzte Verstehen der Realität tragen den entgegengesetztenCharakter des Prinzips. Hier ist die erste Disjunktion und Spal-tung der Ansicht vom Ich, theils als Substanz, theils als Prin-cip, entstanden durch den Gegensatz zwischen Sein und Werden,darum Prinzipiat). In der W. - L. muß nun die Ableitung die-ser Disjunktion aus der realen höheren Einheit hervorkommen.Dies war die Eine Haupthälfte des in beiden Kollegien vertheiltVorgetragenen. In der Logik haben wir auf den ersten Teilreflektirt, auf die Empirie; in diesem Vortrage haben wir damitverglichen den zweiten Teil.",
+    "terms_used": [
+      "فاهمه",
+      "جوهر",
+      "نیستی",
+      "صورت",
+      "ماده",
+      "آزادی",
+      "قوه",
+      "من",
+      "پدیدار",
+      "واقعیت",
+      "شدن",
+      "منطق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01551",
@@ -26672,8 +26839,18 @@
     "work": "FNW1",
     "edition_ref": "S. 572",
     "de": "Hiermit wäre nun die Aufnahme der Erscheinung in die Ver-standesform geschlossen, und die wirkliche Erscheinung der Erschei-nung erschöpft, wenn nicht noch ein anderer Umstand hinzuträte.In jener Form des Verstehens der Verstandesform selbst, = Ich,tritt die Erscheinung schlechthin ein, dadurch, daß sie ist. Sosagen wir. Sie versteht darum dieses Eintreten selbst nicht,sondern sie geht auf in dem Resultate desselben, Das Eintreten,oder vielmehr das Resultat davon, das Sein, die stehende That-sache: Ich mit solchen Bildern, ist hier die letzte und höchsteSpitze des Seins in dieser Form. Dann wird aber dem Satzewidersprochen, daß die Erscheinung sich verstehe; hier aber ist sieEtwas, das Eintreten in die Ichform, welches sie nicht versteht.Zufolge des Ausspruchs dieses allgemeinen Satzes müßte sie darumverstehen auch dieses Eintreten. Was die eine Seite wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین‌ترتیب پذیرشِ پدیدار در صورتِ فاهمه اکنون خاتمه می‌یافت و پدیدارِ واقعیِ پدیدار به اتمام می‌رسید، اگر امرِ دیگری به آن افزوده نمی‌شد. در آن صورتِ فهمیدنِ خودِ صورتِ فاهمه، = من، پدیدار مطلقاً از آن رو وارد می‌شود که هست. ما چنین می‌گوییم. از این رو، خودِ این ورود را نمی‌فهمد، بلکه در حاصلِ آن مستحیل می‌شود، ورود، یا بهتر است بگوییم حاصلِ آن، یعنی هستی، یعنی واقعیتِ مستقر: من با چنین تصاویری، در اینجا واپسین و عالی‌ترین نقطهٔ اوجِ هستی در این صورت است. اما پس از آن با این گزاره مخالفت می‌شود که پدیدار خود را می‌فهمد؛ در حالی که در اینجا او چیزی است یعنی ورود به صورتِ من، که آن را نمی‌فهمد. در پیِ بیانِ این گزارهٔ کلی، پدیدار از این رو می‌باید این ورود را نیز بفهمد. این همان چیزی است که جانبِ نخست بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hiermit wäre nun die Aufnahme der Erscheinung in die Ver-standesform geschlossen, und die wirkliche Erscheinung der Erschei-nung erschöpft, wenn nicht noch ein anderer Umstand hinzuträte.In jener Form des Verstehens der Verstandesform selbst, = Ich,tritt die Erscheinung schlechthin ein, dadurch, dass sie ist. Sosagen wir. Sie versteht darum dieses Eintreten selbst nicht,sondern sie geht auf in dem Resultate desselben, Das Eintreten,oder vielmehr das Resultat davon, das Sein, die stehende That-sache: Ich mit solchen Bildern, ist hier die letzte und höchsteSpitze des Seins in dieser Form. Dann wird aber dem Satzewidersprochen, dass die Erscheinung sich verstehe; hier aber ist sieEtwas, das Eintreten in die Ichform, welches sie nicht versteht.Zufolge des Ausspruchs dieses allgemeinen Satzes müßte sie darumverstehen auch dieses Eintreten. Was die eine Seite wäre.",
+    "terms_used": [
+      "پدیدار",
+      "صورت",
+      "فاهمه",
+      "من",
+      "هستی",
+      "واقعیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01552",
@@ -26681,8 +26858,19 @@
     "work": "FNW1",
     "edition_ref": "S. 572",
     "de": "Nun aber beharrt der so eben behandelte Satz auch auf sei-nem Sinne: nach ihm kann die Erscheinung in diesem Eintreten sich nicht verstehen. Denn wie sie ist, ist sie in dieser Form:das dadurch gesetzte Verstehen ist eben selbst Verstehen, und dasabsolute Verstehen, nicht aber das Verstandene. Wie wären nunwohl die Ansprüche dieser beiden Sätze zu vereinigen? Nur da-durch, daß das Verstehen im letzteren Sinne allerdings nur mög-lich sei, nicht wirklich, daß es aber in der That und schlecht-hin möglich sei: daß darum in der Ichform liege auch die Ver-ständlichkeit ihrer, als Erzeugung des ursprünglichen Verstan-des. Das Produkt des vollzogenen Verstandes aber wird sein dieEinheit der Ichform, mithin muß die Verständlichkeit dieser Ein-heit, der terminus a quo einer solchen Mannigfaltigkeit undVielheit der Iche sein. Indem darum die Erscheinung sich alsabsoluten Verstand schlechthin durch ein Verstehen setzt, setzt siezugleich und in demselben Schlage die höhere Verständlichkeit undErklärbarkeit bei sich führend, diese Form = Ich, nicht als eineinfaches, sondern als ein mannigfaltiges, weil sie erst durch dieVollziehung eines möglichen Verstehens werden soll zur Einheit,",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اکنون گزاره‌ای که هم‌اکنون بررسی شد نیز بر معنای خود پافشاری می‌کند: بر اساس آن، پدیدار نمی‌تواند در این ورود خود را بفهمد. زیرا چنان‌که هست، در این صورت است: فهمیدنی که بدین‌وسیله نهاده شده است، خودْ همان فهمیدن است و فهمیدن مطلق، و نه امرِ فهمیده‌شده. اکنون مطالباتِ این دو گزاره چگونه باید با یکدیگر متحد شوند؟ تنها بدین واسطه که فهمیدن در معنای مؤخر، البته فقط ممکن باشد، نه واقعی، اما در واقعیت و به شکلی مطلق ممکن باشد: به این ترتیب که در صورتِ من، قابل‌فهم‌بودنِ آن نیز به‌مثابه آفرینشِ فاهمهٔ اصیل قرار داشته باشد. اما فرآوردهٔ فاهمهٔ محقق‌شده، وحدتِ صورتِ من خواهد بود، از این رو قابل‌فهم‌بودنِ این وحدت باید نقطهٔ آغازین (terminus a quo) چنان کثرت و تنوعی از من‌ها باشد. بنابراین، از آنجا که پدیدار خود را به عنوان فاهمهٔ مطلق به‌طور مطلق از طریق یک فهمیدن می‌نهد، در همان دم و در همان ضرب‌آهنگ، قابل‌فهم‌بودنِ عالی‌تر و تبیین‌پذیری را نزد خود به همراه آورده و این صورتِ = من را نه به مثابه امری ساده، بلکه به مثابه امری متکثر می‌نهد، زیرا این صورت تازه از طریقِ تحققِ یک فهمیدنِ ممکن است که باید به وحدت بدل شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun aber beharrt der so eben behandelte Satz auch auf sei-nem Sinne: nach ihm kann die Erscheinung in diesem Eintreten sich nicht verstehen. Denn wie sie ist, ist sie in dieser Form:das dadurch gesetzte Verstehen ist eben selbst Verstehen, und dasabsolute Verstehen, nicht aber das Verstandene. Wie wären nunwohl die Ansprüche dieser beiden Sätze zu vereinigen? Nur da-durch, dass das Verstehen im letzteren Sinne allerdings nur mög-lich sei, nicht wirklich, dass es aber in der That und schlecht-hin möglich sei: dass darum in der Ichform liege auch die Ver-ständlichkeit ihrer, als Erzeugung des ursprünglichen Verstan-des. Das Produkt des vollzogenen Verstandes aber wird sein dieEinheit der Ichform, mithin muß die Verständlichkeit dieser Ein-heit, der terminus a quo einer solchen Mannigfaltigkeit undVielheit der Iche sein. Indem darum die Erscheinung sich alsabsoluten Verstand schlechthin durch ein Verstehen setzt, setzt siezugleich und in demselben Schlage die höhere Verständlichkeit undErklärbarkeit bei sich führend, diese Form = Ich, nicht als eineinfaches, sondern als ein mannigfaltiges, weil sie erst durch dieVollziehung eines möglichen Verstehens werden soll zur Einheit,",
+    "terms_used": [
+      "پدیدار",
+      "صورت",
+      "فاهمه",
+      "واقعیت",
+      "فرآورده",
+      "وحدت",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01553",
@@ -26690,8 +26878,18 @@
     "work": "FNW1",
     "edition_ref": "S. 573",
     "de": "Wir haben darum hier schon eine vierfache Formation desVerstandes: einmal die Duplicität im Ich selbst, indem es theilsangesehen wird als seiend, theils als Princip: dann eine innereDuplicität im Ich, indem es gesetzt wird einmal als ein Ange-schautes, das anderemal als ein Verstandenes; in der Anschauungein Mannigfaltiges, im Verstehen ein Einfaches. Dieses sind dievier Haupt- und Grundthatsachen des Bewußtseins. Diese vier-fache Formation gedacht schlechthin als Eins, wie sie ja also sichuns aufdrängt, ist die Einheit der Verstandesform, welche wirbis jetzt im Aufsteigen von dem Einzelnen gefunden haben. Inder W. - L. werden wir diese Einheit der Vierfachheit im Abstei-gen finden; und wo wir sie finden werden, wird der Vortrag derW. - L. eingreifen in den jetzt vollendeten, und in umgekehrterOrdnung den Inhalt des Vorgetragenen mit größerer Klarheit insich aufnehmen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، ما در اینجا از پیش با یک تکوینِ چهارگانه از فاهمه روبه‌رو هستیم: نخست، ثنویت در خودِ من، به این نحو که از سویی به‌مثابهٔ امری دارندهٔ هستی و از سوی دیگر به‌مثابهٔ اصل در نظر گرفته می‌شود؛ سپس یک ثنویتِ درونی در من، بدین ترتیب که یک‌بار به‌مثابهٔ امری شهودشده و بار دیگر به‌مثابهٔ امری فهمیده‌شده نهاده می‌شود؛ در شهود به‌مثابهٔ امری متکثر، و در فهمیدن به‌مثابهٔ امری ساده. این‌ها چهار حقیقتِ اصلی و بنیادیِ آگاهی هستند. این تکوینِ چهارگانه، هنگامی که به‌طور مطلق همچون یکتا اندیشیده شود — چنان‌که خود را نیز بدین‌گونه بر ما تحمیل می‌کند — همان وحدتِ صورتِ فاهمه است که ما تا به اینجا در روندِ صعود از سوی امرِ جزئی به آن دست یافته‌ایم. در علمِ دانش (W. - L.)، ما این وحدتِ چهارگانگی را در روندِ نزول خواهیم یافت؛ و هرکجا که آن را بیابیم، تقریرِ علمِ دانش در تقریرِ اکنون‌تکمیل‌شده مداخله خواهد کرد و محتوایِ مطالبِ تقریرشده را با وضوحِ بیشتری به درونِ خود جذب خواهد نمود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben darum hier schon eine vierfache Formation desVerstandes: einmal die Duplicität im Ich selbst, indem es theilsangesehen wird als seiend, theils als Prinzip: dann eine innereDuplicität im Ich, indem es gesetzt wird einmal als ein Ange-schautes, das anderemal als ein Verstandenes; in der Anschauungein Mannigfaltiges, im Verstehen ein Einfaches. Dieses sind dievier Haupt- und Grundthatsachen des Bewußtseins. Diese vier-fache Formation gedacht schlechthin als Eins, wie sie ja also sichuns aufdrängt, ist die Einheit der Verstandesform, welche wirbis jetzt im Aufsteigen von dem Einzelnen gefunden haben. Inder W. - L. werden wir diese Einheit der Vierfachheit im Abstei-gen finden; und wo wir sie finden werden, wird der Vortrag derW. - L. eingreifen in den jetzt vollendeten, und in umgekehrterOrdnung den Inhalt des Vorgetragenen mit größerer Klarheit insich aufnehmen.",
+    "terms_used": [
+      "فاهمه",
+      "من",
+      "شهود",
+      "صورت",
+      "وحدت",
+      "محتوا"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01554",
@@ -26699,8 +26897,16 @@
     "work": "FNW1",
     "edition_ref": "S. 573",
     "de": "Der höchste Punkt, in dem wir hier endigen, ist sichtbareine bloße Reflexibilität und Begreiflichkeit; also der Ver-stand, als das Grundprincip aller Gestaltung, aber nicht etwain seinem wirklichen Sein und Vollzogensein, (wie in dem Princip der Empirie;) sondern in seiner bloßen, aber schlechthinund absolut gesetzten Möglichkeit, zeigt sich hier als letztes bestim-mendes und formirendes Princip des Bildwesens. Was wir zuAnfange über die W. - L. sagten, zeigt schon deutlich, daß wires beim Beginn derselben wiederum mit dieser Reflexibilität, mitdieser bloßen Möglichkeit eines Verstehens in einem noch weithöheren Sinne und Umfange zu thun haben werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بالاترین نقطه‌ای که در آنجا به پایان می‌رسیم، آشکارا صرفِ قابلیتِ بازتاب و قابلیتِ فهم است؛ بنابراین، فاهمه به‌مثابهٔ اصلِ بنیادینِ تمامیِ تکوین، اما نه به‌طورِ مشخص در هستیِ واقعی و تحقق‌یافتهٔ خویش (همچون در اصلِ تجربه)، بلکه در امکانِ محض، اما مطلق و سراسر نهاده‌شدهٔ خویش، در اینجا به‌مثابهٔ واپسین اصلِ تعیین‌کننده و صورت‌بخشِ موجوداتِ تصویری نمایان می‌شود. آنچه ما در آغاز دربارهٔ علمِ دانش گفتیم، به روشنی نشان می‌دهد که در آغازِ آن، ما بار دیگر با همین قابلیتِ بازتاب، با همین امکانِ محضِ یک فهمیدن در معنا و گستره‌ای بسیار فراتر سروکار خواهیم داشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der höchste Punkt, in dem wir hier endigen, ist sichtbareine bloße Reflexibilität und Begreiflichkeit; also der Ver-stand, als das Grundprincip aller Gestaltung, aber nicht etwain seinem wirklichen Sein und Vollzogensein, (wie in dem Prinzip der Empirie;) sondern in seiner bloßen, aber schlechthinund absolut gesetzten Möglichkeit, zeigt sich hier als letztes bestim-mendes und formirendes Prinzip des Bildwesens. Was wir zuAnfange über die W. - L. sagten, zeigt schon deutlich, dass wires beim Beginn derselben wiederum mit dieser Reflexibilität, mitdieser bloßen Möglichkeit eines Verstehens in einem noch weithöheren Sinne und Umfange zu thun haben werden.",
+    "terms_used": [
+      "بازتاب",
+      "فاهمه",
+      "هستی",
+      "صورت‌بخش"
+    ],
+    "review_notes": "اصلاح Reflexibilität به قابلیتِ بازتاب مطابق واژه‌نامه."
   },
   {
     "id": "FNW1-p01555",
@@ -26708,8 +26914,20 @@
     "work": "FNW1",
     "edition_ref": "S. 574",
     "de": "Denn wir haben gesagt: das Sichverstehen ist absoluteSeinsform der Erscheinung: sie ist nur in dieser Verstandesform;ihr Sein darum und diese Formation, was nun auch der absoluteVerstand sein mag, und was in demselben liegen mag, — waswir indessen an seinen Ort gestellt sein lassen; — sind schlechthinverschmolzen. Nun haben wir ferner gesagt: die W. - L. gleich-wohl trennt diese Vereinigung, um sie werden zu sehen. Soist also die W. - L. wieder ein Verstehen des absolut ursprüngli-chen Verstehens selbst; eine Reflexion und Besinnung auf dasabsolute Verstehen selbst. Nun wird es uns hoffentlich nicht ein-fallen, die W. - L. hinzustellen als ein neues Geschöpf, losgeris-sen von der Gesetzmäßigkeit der Erscheinung überhaupt. Wirwerden darum sagen müssen: ein solches Verstehen des absolutenVerstehens, wie die W. - L. es vollzieht, ist schlechthin möglich,gesetzt und gegeben durch das formale Sein der Erscheinung sel-ber; und wir werden darum, wenn wir den Verstand zu fassenbegehren in seiner höchsten Einheit, ihn so fassen müssen, daßdurch ihn die W. - L. selbst miterklärt wird, und als begründeterscheint. Wir werden ihn darum fassen müssen als Verständlich-keit, Reflexibilität seiner selbst, und so erst wird der Verstandumfassend charakterisirt sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "زیرا ما گفته‌ایم: خودفهمی، صورتِ هستیِ مطلقِ پدیدار است: پدیدار تنها در همین صورتِ فاهمه است؛ از این رو هستیِ آن و این تکوین، هرآنچه هم که فاهمهٔ مطلق باشد و هرآنچه ممکن است در آن نهفته باشد — که با وجود این، اجازه می‌دهیم در جایگاهِ خود باقی بماند — به‌طورِ مطلق در یکدیگر ذوب شده‌اند. اکنون به‌علاوه گفته‌ایم: علمِ دانش با وجود این، این اتحاد را از یکدیگر جدا می‌کند تا آن را در حالِ شدن ببیند. بنابراین، علمِ دانش بار دیگر خودْ فهمیدنی از خودِ فهمیدنِ اصیلِ مطلق است؛ تأمل و درون‌نگری‌ای بر خودِ فهمیدنِ مطلق. اکنون امیدواریم به ذهنمان خطور نکند که علمِ دانش را به‌مثابهٔ آفریده‌ای تازه، گسسته از قانون‌مندیِ پدیدار به‌طورِ کلی، قرار دهیم. از این رو ناچار خواهیم بود بگوییم: چنین فهمیدنی از فهمیدنِ مطلق، چنان‌که علمِ دانش آن را محقق می‌سازد، به‌طورِ مطلق ممکن است، و از طریقِ صورتِ هستیِ خودِ پدیدار نهاده و داده شده است؛ و بر همین اساس، هنگامی که اشتیاق داشته باشیم فاهمه را در عالی‌ترین وحدتِ آن درک کنیم، باید آن را چنان درک کنیم که از طریقِ آن، خودِ علمِ دانش نیز تبیین گردد و به‌مثابهٔ امری مدلل و موجه پدیدار شود. به همین دلیل باید آن را به‌مثابهٔ قابلیتِ فهم و قابلیتِ بازتابِ خویش درک کنیم، و تازه از این طریق است که فاهمه به‌گونه‌ای جامع توصیف خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Denn wir haben gesagt: das Sichverstehen ist absoluteSeinsform der Erscheinung: sie ist nur in dieser Verstandesform;ihr Sein darum und diese Formation, was nun auch der absoluteVerstand sein mag, und was in demselben liegen mag, — waswir indessen an seinen Ort gestellt sein lassen; — sind schlechthinverschmolzen. Nun haben wir ferner gesagt: die W. - L. gleich-wohl trennt diese Vereinigung, um sie werden zu sehen. Soist also die W. - L. wieder ein Verstehen des absolut ursprüngli-chen Verstehens selbst; eine Reflexion und Besinnung auf dasabsolute Verstehen selbst. Nun wird es uns hoffentlich nicht ein-fallen, die W. - L. hinzustellen als ein neues Geschöpf, losgeris-sen von der Gesetzmäßigkeit der Erscheinung überhaupt. Wirwerden darum sagen müssen: ein solches Verstehen des absolutenVerstehens, wie die W. - L. es vollzieht, ist schlechthin möglich,gesetzt und gegeben durch das formale Sein der Erscheinung sel-ber; und wir werden darum, wenn wir den Verstand zu fassenbegehren in seiner höchsten Einheit, ihn so fassen müssen, dassdurch ihn die W. - L. selbst miterklärt wird, und als begründeterscheint. Wir werden ihn darum fassen müssen als Verständlich-keit, Reflexibilität seiner selbst, und so erst wird der Verstandumfassend charakterisirt sein.",
+    "terms_used": [
+      "صورت",
+      "هستی",
+      "پدیدار",
+      "فاهمه",
+      "شدن",
+      "تأمل",
+      "بازتاب",
+      "وحدت"
+    ],
+    "review_notes": "اصلاح Reflexibilität به قابلیتِ بازتاب و تطبیق دقیق با واژه‌نامه."
   },
   {
     "id": "FNW1-p01556",
@@ -26717,7 +26935,12 @@
     "work": "FNW1",
     "edition_ref": "S. 574",
     "de": "Und so glaube ich denn, wenn Ihnen diese Aufgabe verständ-lich ist, wie ich dies nach meiner Kenntniß von Ihnen im Gan-zen sehr wohl hoffen darf, hiermit diese Vorbereitung schließen zukönnen, um zur Sache selbst zu gehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و از این رو گمان می‌کنم، اگر این مسئله برای شما قابل‌فهم است — چنان‌که بنا بر شناختِ من از شما، در کل به‌خوبی می‌توانم به آن امیدوار باشم — بدین‌وسیله بتوانم این مقدمه را به پایان ببرم تا به سراغِ خودِ اصلِ مطلب بروم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Und so glaube ich denn, wenn Ihnen diese Aufgabe verständ-lich ist, wie ich dies nach meiner Kenntniß von Ihnen im Gan-zen sehr wohl hoffen darf, hiermit diese Vorbereitung schließen zukönnen, um zur Sache selbst zu gehen.",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   }
 ]
