@@ -9517,8 +9517,13 @@
     "work": "FNW2",
     "edition_ref": "S. 277",
     "de": "Wo dermalen noch die Schwierigkeit übrig bleibt, haben wir 278 nicht verholen. Nämlich die Voraussetzung der W. - L., daß dielebendige Gewißheit ein reales Principiiren sei, ihrer Möglichkeitnach zu begründen, und ihrer Wahrheit und Gültigkeit nach zurechtfertigen. — Ich sage mit Bedacht Principiiren, nicht Sich-Principiiren: ist nur das Erste bewiesen, so folgt das Zweite ausder absoluten Immanenz, und in sich Geschlossenheit, welche voll-kommen eingeleuchtet hat, ganz von selber. Darüber nun morgen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما این نکته را پنهان نکرده‌ایم که در حال حاضر هنوز دشواری در کجا باقی است؛ یعنی در این‌که پیش‌فرضِ آموزه دانش مبنی بر این‌که یقینِ زنده یک اصل‌بودگیِ واقعی (reales Principiiren) است، به لحاظِ امکانش بنیاد نهاده شود و به لحاظِ حقیقت و اعتبارش توجیه گردد. — من سنجیده می‌گویم «اصل‌بودگی»، نه «خود-اصل‌بودگی»: اگر فقط اولی اثبات شود، دومی از درون‌ماندگاریِ مطلق و در-خود-بستگی‌ای که کاملاً روشن و بدیهی شده است، تماماً به‌خودی‌خود نتیجه می‌شود. درباره این موضوع، فردا.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wo dermalen noch die Schwierigkeit übrig bleibt, haben wir 278 nicht verholen. Nämlich die Voraussetzung der W. - L., dass dielebendige Gewissheit ein reales Prinzipiiren sei, ihrer Möglichkeitnach zu begründen, und ihrer Wahrheit und Gültigkeit nach zurechtfertigen. — Ich sage mit Bedacht Prinzipiiren, nicht Sich-Prinzipiiren: ist nur das Erste bewiesen, so folgt das Zweite ausder absoluten Immanenz, und in sich Geschlossenheit, welche voll-kommen eingeleuchtet hat, ganz von selber. Darüber nun morgen.",
+    "terms_used": [
+      "بنیادِ هستی / زمین (وجود)"
+    ],
+    "review_notes": "تأیید شد؛ دقت در تمایز Principiiren و ترجمه درست اصطلاحات."
   },
   {
     "id": "FNW2-p00544",
@@ -9526,8 +9531,16 @@
     "work": "FNW2",
     "edition_ref": "S. 278",
     "de": "XXIV. Vortrag. Wir haben das ursprüngliche Licht, alsein unmittelbar in sich lebendiges Principiiren gesetzt, und darausdrei nothwendig sich ergebende Grundbestimmungen im Lichte ab-geleitet. Für's Erste galt es uns, diesen Satz und die Folge-rungen aus ihm zu verstehen, wobei es auf höchst energischesDenken und innig lebendige Einbildungskraft ankam. Ichglaube jedoch, daß es mir gelungen ist, verständlich zu werden.Mit diesem Geschäfte fertig, warfen wir die Frage auf, was unsselbet, die W. - L., berechtige, jene Voraussetzung zu machen?und behielten uns die Beantwortung derselben vor, bis heute.a) Ueberlegen Sie zuvörderst, in welchem Sinne wir dort jeneFrage aufwarfen. Daß die W. - L. Ich ist, daß das Licht durch-aus Ich, und im Ich Licht sei, ist bekannt; ferner könnte Je-mand auf den Versuch kommen, hier eben so zu beweisen, wiewir es oben gethan haben; die W. - L. als Ich, und darumLicht, kann und thut's; darum kann's und thut's das Licht.Diese Beweisart muß aber einmal wegfallen, und ihre höherePrämisse bekommen, indem gezeigt wird, wo könnendes Ich,und könnendes Licht durchaus zusammen, und alle Willkühr, de-ren Schein denn doch noch unsere Voraussetzung trägt, wegfällt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتار بیست‌وچهارم. ما نورِ اصیل را به مثابه اصل‌بودگی‌ای بی‌واسطه و در خود زنده وضع کردیم، و از آن سه تعینِ بنیادین را که ضرورتاً حاصل می‌شوند در نور استنتاج نمودیم. در وهله نخست، مقصودِ ما فهمِ این گزاره و پیامدهای برآمده از آن بود، که در آن تفکری به بالاترین درجه فعال و قوه‌ی خیالِ عمیقاً زنده تعیین‌کننده بود. با این حال معتقدم که موفق شده‌ام مطلب را مفهوم سازم. با به پایان رساندن این کار، این پرسش را پیش کشیدیم که چه چیز به خود ما، یعنی به آموزه دانش، حق می‌دهد که چنان پیش‌فرضی را بگذاریم؟ و پاسخ به آن را تا به امروز به تعویق انداختیم. الف) پیش از هر چیز تأمل کنید که ما آن پرسش را در آنجا به چه معنایی پیش کشیدیم. این‌که آموزه دانش «من» است، این‌که نور سراسر «من»، و در «من» نور است، امری شناخته‌شده است؛ افزون بر این، چه بسا کسی به صرافت این تلاش بیفتد که در اینجا درست همان‌گونه که ما در بالا انجام دادیم، اثبات کند: آموزه دانش به مثابه «من»، و از این رو نور، می‌تواند و این کار را می‌کند؛ پس نور می‌تواند و این کار را می‌کند. اما این شیوه اثبات باید یک‌بار برای همیشه کنار برود و مقدمه برترِ خود را بیابد، از طریقِ نشان دادنِ این‌که منِ تواننده و نورِ تواننده در کجا سراسر بر هم منطبق می‌شوند، و هرگونه امر دل‌بخواهی که پیش‌فرضِ ما هنوز نمودِ آن را با خود دارد، ساقط می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXIV. Vortrag. Wir haben das ursprüngliche Licht, alsein unmittelbar in sich lebendiges Prinzipiiren gesetzt, und darausdrei nothwendig sich ergebende Grundbestimmungen im Lichte ab-geleitet. Für's Erste galt es uns, diesen Satz und die Folge-rungen aus ihm zu verstehen, wobei es auf höchst energischesDenken und innig lebendige Einbildungskraft ankam. Ichglaube jedoch, dass es mir gelungen ist, verständlich zu werden.Mit diesem Geschäfte fertig, warfen wir die Frage auf, was unsselbet, die W. - L., berechtige, jene Voraussetzung zu machen?und behielten uns die Beantwortung derselben vor, bis heute.a) Ueberlegen Sie zuvörderst, in welchem Sinne wir dort jeneFrage aufwarfen. Daß die W. - L. Ich ist, dass das Licht durch-aus Ich, und im Ich Licht sei, ist bekannt; ferner könnte Je-mand auf den Versuch kommen, hier eben so zu beweisen, wiewir es oben gethan haben; die W. - L. als Ich, und darumLicht, kann und thut's; darum kann's und thut's das Licht.Diese Beweisart muß aber einmal wegfallen, und ihre höherePrämisse bekommen, indem gezeigt wird, wo könnendes Ich,und könnendes Licht durchaus zusammen, und alle Willkühr, de-ren Schein denn doch noch unsere Voraussetzung trägt, wegfällt.",
+    "terms_used": [
+      "نور",
+      "من",
+      "حق",
+      "نمود"
+    ],
+    "review_notes": "تأیید و صیقل‌خوردن ترجمه؛ واژه‌های کلیدی نور، من، حق و نمود با واژه‌نامه مطابقت دارند."
   },
   {
     "id": "FNW2-p00545",
@@ -9535,8 +9548,15 @@
     "work": "FNW2",
     "edition_ref": "S. 278",
     "de": "Soviel im Allgemeinen. Jetzt ersuche ich Sie, folgende Be-trachtung mit mir anzustellen. b) Soll die Willkühr hinweg,so muß sich eine unmittelbar faktische Nothwendigkeitdes unmittelbaren Sichprojicirens in der W. - L. zeigen. Unmit-telbare Nothwendigkeit, sage ich; die W. - L. muß es wirklichthun, oder besser, es muß sich ihr ohne ihr Zuthun zutragen.Nothwendigkeit, sage ich, und faktische: es muß mittelbar ange- schaut werden, als nothwendig, aber ohne höhern hinzufü-genden Grund. Daher taugt z. B. die Bemerkung, die wirvon Zeit zu Zeit und noch in der gestrigen Stunde gemacht, daßwir aus dem Projiciren und Objektiviren des Wissens doch nichtherauskönnen, nicht für unsern Zweck. Es ist noch nicht ange-zeigt, unter welcher Bedingung und in welchem Zu-sammenhang wir nicht herauskönnen; auch können wir ei-gentlich nur in aufmerksamem Denken nicht heraus, im verblaß-ten aber scheinen wir doch heraus zu sein; und eben wie es sichmit diesen beiden sich widersprechenden Erscheinungen verhalte,soll in's Klare gebracht werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این مقدار در کلیتِ امر. اکنون از شما می‌خواهم این تأمل را همراه با من پی بگیرید. ب) اگر بناست امر دل‌بخواهی کنار رود، باید یک ضرورتِ بی‌واسطه و بالفعل از خود-فرافکنیِ بی‌واسطه در آموزه دانش پدیدار گردد. می‌گویم ضرورتی بی‌واسطه؛ آموزه دانش باید واقعاً آن را انجام دهد، یا بهتر بگوییم، باید بدون دخالتِ آن برایش رخ دهد. می‌گویم ضرورت، و آن هم بالفعل: باید به نحو باواسطه همچون امری ضروری، اما بدون بنیادی برتر و افزوده شهود شود. از این رو برای نمونه، آن تذکری که ما گهگاه و هنوز در جلسه دیروز دادیم مبنی بر این‌که ما به هر حال نمی‌توانیم از فرافکنی و ابژکتیوسازیِ دانش بیرون آییم، برای هدف ما کارایی ندارد. هنوز نشان داده نشده است که تحت چه شرطی و در چه پیوندی نمی‌توانیم بیرون آییم؛ به‌علاوه، ما در واقع تنها در تفکرِ ملتفتانه نمی‌توانیم بیرون آییم، اما در تفکرِ کم‌فروغ چنین می‌نماید که بیرون آمده‌ایم؛ و این‌که کارِ این دو پدیدارِ متناقض دقیقاً چگونه است، باید روشن شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Soviel im Allgemeinen. Jetzt ersuche ich Sie, folgende Be-trachtung mit mir anzustellen. b) Soll die Willkühr hinweg,so muß sich eine unmittelbar faktische Nothwendigkeitdes unmittelbaren Sichprojicirens in der W. - L. zeigen. Unmit-telbare Nothwendigkeit, sage ich; die W. - L. muß es wirklichthun, oder besser, es muß sich ihr ohne ihr Zuthun zutragen.Nothwendigkeit, sage ich, und faktische: es muß mittelbar ange- schaut werden, als nothwendig, aber ohne höhern hinzufü-genden Grund. Daher taugt z. B. die Bemerkung, die wirvon Zeit zu Zeit und noch in der gestrigen Stunde gemacht, dasswir aus dem Projiciren und Objektiviren des Wissens doch nichtherauskönnen, nicht für unsern Zweck. Es ist noch nicht ange-zeigt, unter welcher Bedingung und in welchem Zu-sammenhang wir nicht herauskönnen; auch können wir ei-gentlich nur in aufmerksamem Denken nicht heraus, im verblaß-ten aber scheinen wir doch heraus zu sein; und eben wie es sichmit diesen beiden sich widersprechenden Erscheinungen verhalte,soll in's Klare gebracht werden.",
+    "terms_used": [
+      "شهود",
+      "پدیدار",
+      "بنیادِ هستی / زمین (وجود)"
+    ],
+    "review_notes": "تأیید شد؛ تفکیک اصطلاحات شهود (anschauen) و پدیدار (Erscheinung) به‌درستی رعایت شده است."
   },
   {
     "id": "FNW2-p00546",
@@ -9544,8 +9564,17 @@
     "work": "FNW2",
     "edition_ref": "S. 279",
     "de": "Aber Folgendes, was ich ohne weitere Ableitung nur kurzIhrer Einsicht hinstellen will, taugt und führt zum Zweck: Ichkann vom Lichte Nichts prädiciren, ohne es überhaupt, eben alsSubjekt eines Prädikats, zu projiciren und zu objektiviren. Nonnisi formaliter obiecti sunt praedicata. Der Satz ist, wennman ihn nur gehörig erwägt, unmittelbar einleuchtend, ohne al-len anführbaren Grund; und so eben mußte er, laut unsererobigen Bemerkung sein, wenn er an diesen Ort gehören sollte.Wichtiger ist es uns, den Inhalt desselben recht zu verstehen.Ich prädicire vom Lichte oder, was dasselbe bedeutet, das Lichtprädicirt von sich, heißt: es projicirt sich selber, durch die gesternsattsam charakterisirte stehende Intuition, per hiatum. Ichkann dies nicht erkennen, ohne es überhaupt zu projiciren, heißt,ohne es in der gestern gleichfalls sattsam beschriebenen, ursprüng-lichen, realen, innern und wesentlichen Projektion, die es erstzum Intuiren macht, zu projiciren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما گزاره زیر، که می‌خواهم بدون استنتاجِ بیشتر صرفاً به اختصار در پیشگاهِ بینشِ شما قرار دهم، کاراست و به هدف رهنمون می‌شود: من نمی‌توانم هیچ حملی بر نور روا دارم، مگر آن‌که آن را اصلاً، دقیقاً به مثابه موضوعِ یک محمول، فرافکنی و ابژه کنم. Non nisi formaliter obiecti sunt praedicata [محمول‌ها تنها از حیث صوری متعلق‌ها (ابژه‌ها) هستند]. این قضیه، اگر صرفاً به‌درستی سنجیده شود، بدون هرگونه بنیاد و دلیلِ قابل‌اقامه‌ای، بی‌واسطه بدیهی و روشن است؛ و طبق تذکرِ قبلیِ ما، اگر قرار بود به این جایگاه تعلق داشته باشد، دقیقاً باید همین‌گونه می‌بود. برای ما مهم‌تر این است که محتوای آن را به‌درستی بفهمیم. این‌که من چیزی را بر نور حمل می‌کنم، یا به‌عبارتِ دیگر، این‌که نور خود بر خویشتن حمل می‌کند، یعنی: نور خود را از طریقِ شهودِ ایستا که دیروز به قدر کافی توصیف شد، per hiatum [از طریق گسست/شکاف] فرافکنی می‌کند. این‌که من نمی‌توانم این را بشناسم بدون آن‌که آن را اصلاً فرافکنی کنم، بدین معناست: بدون آن‌که آن را در همان فرافکنیِ اصیل، واقعی، درونی و ذاتی که دیروز نیز به کفایت توصیف شد و نخست آن را به شهودکننده بدل می‌سازد، فرافکنی کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber Folgendes, was ich ohne weitere Ableitung nur kurzIhrer Einsicht hinstellen will, taugt und führt zum Zweck: Ichkann vom Lichte Nichts prädiciren, ohne es überhaupt, eben alsSubjekt eines Prädikats, zu projiciren und zu objektiviren. Nonnisi formaliter obiecti sunt praedicata. Der Satz ist, wennman ihn nur gehörig erwägt, unmittelbar einleuchtend, ohne al-len anführbaren Grund; und so eben mußte er, laut unsererobigen Bemerkung sein, wenn er an diesen Ort gehören sollte.Wichtiger ist es uns, den Inhalt desselben recht zu verstehen.Ich prädicire vom Lichte oder, was dasselbe bedeutet, das Lichtprädicirt von sich, heißt: es projicirt sich selber, durch die gesternsattsam charakterisirte stehende Intuition, per hiatum. Ichkann dies nicht erkennen, ohne es überhaupt zu projiciren, heißt,ohne es in der gestern gleichfalls sattsam beschriebenen, ursprüng-lichen, realen, innern und wesentlichen Projektion, die es erstzum Intuiren macht, zu projiciren.",
+    "terms_used": [
+      "نور",
+      "سوژه / ابژه",
+      "محتوا",
+      "بنیادِ هستی / زمین (وجود)",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد؛ ترجمه منطقی Subjekt به موضوع قضیه در برابر محمول و حفظ اصطلاحات صورت و محتوا."
   },
   {
     "id": "FNW2-p00547",
@@ -9553,8 +9582,14 @@
     "work": "FNW2",
     "edition_ref": "S. 279",
     "de": "Sehen wir zurück nach unserer Aufgabe. Grade die Be-hauptung, von der wir zugestanden, daß sie durchaus in keinemfaktischen Wissen, welches immer auf schon fertige Intuition ein-geschränkt sei, sondern nur von der W. - L. gemacht werde, —eines absolut ursprünglichen sich zum Intuiren Machen des Lich-tes, war in Anspruch genommen. Sie sollte in unmittelbarsich erzeugender Einsicht und Evidenz nachgewiesen werden. Diesist nun in der von uns so eben erzeugten Einsicht der Fall, dieabsolute Nothwendigkeit u. s. w. ist daher eingesehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به وظیفه و مسئله‌ی خود بازگردیم. دقیقاً همان ادعایی که اذعان کردیم هرگز در هیچ دانشِ بالفعلی که همواره به شهودِ ازپیش‌آماده محدود است وجود ندارد، بلکه تنها توسط آموزه دانش مطرح می‌شود — یعنی خود را به شهودکننده بدل ساختنِ مطلقاً اصیلِ نور — مورد مطالبه و ادعا قرار گرفته بود. این ادعا می‌بایست در بینش و وضوحی که بی‌واسطه خود را پدید می‌آورد اثبات می‌شد. این امر اکنون در بینشی که همین الان توسط ما پدید آمد محقق شده است؛ بنابراین ضرورتِ مطلق و غیره به دیده درآمده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sehen wir zurück nach unserer Aufgabe. Grade die Be-hauptung, von der wir zugestanden, dass sie durchaus in keinemfaktischen Wissen, welches immer auf schon fertige Intuition ein-geschränkt sei, sondern nur von der W. - L. gemacht werde, —eines absolut ursprünglichen sich zum Intuiren Machen des Lich-tes, war in Anspruch genommen. Sie sollte in unmittelbarsich erzeugender Einsicht und Evidenz nachgewiesen werden. Diesist nun in der von uns so eben erzeugten Einsicht der Fall, dieabsolute Nothwendigkeit u. s. w. ist daher eingesehen.",
+    "terms_used": [
+      "نور",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد؛ دقت در ساختار جملات و وفاداری به متن."
   },
   {
     "id": "FNW2-p00548",
@@ -9562,8 +9597,13 @@
     "work": "FNW2",
     "edition_ref": "S. 280",
     "de": "Aber wie ist sie eingesehen? Nicht unbedingt, sondern unterBedingung; unsere Einsicht bringt sie in einen Zusammenhangmit etwas Anderm. Soll prädicirt werden = Anschauung sein,so muß u. s. w.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این ضرورت چگونه به دیده درآمده است؟ نه به نحو نامشروط، بلکه تحت شرط؛ بینشِ ما آن را در پیوند با چیزی دیگر قرار می‌دهد. اگر بناست حمل شود = شهود باشد، پس باید و غیره.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber wie ist sie eingesehen? Nicht unbedingt, sondern unterBedingung; unsere Einsicht bringt sie in einen Zusammenhangmit etwas Anderm. Soll prädicirt werden = Anschauung sein,so muß u. s. w.",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد؛ رعایت واژه‌نامه در برگردان Anschauung به شهود."
   },
   {
     "id": "FNW2-p00549",
@@ -9571,8 +9611,15 @@
     "work": "FNW2",
     "edition_ref": "S. 280",
     "de": "(Erläuterung aus der Logik: a) Prädikat = minor; abso-lute Objektivirung des logischen Subjekts = maior. Beidesetzen sich schlechthin gegenseitig: und so liegt dem Vernunftschlussenoch etwas Anderes, weit Tieferes zu Grunde, als der maior,auf dessen Entdeckung wir eben ausgehen. Alle philosophischenSysteme ohne Ausnahme, dieses ignorirend, können zu keinemabsoluten maior gelangen, sie müßten daher, falls sie nicht ir-gendwo willkührlich stille ständen mit Denken, in einen bodenlo-sen Skepticismus versinken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "(توضیحی از منطق: الف) محمول = صغرا؛ ابژکتیوسازیِ مطلقِ موضوعِ منطقی = کبرا. هر دو مطلقاً یکدیگر را وضع می‌کنند: و بدین‌سان در بنیادِ قیاسِ عقل، چیزی دیگر، بسیار عمیق‌تر از کبرا نهفته است که ما اکنون در پی کشف آن هستیم. همه نظام‌های فلسفی بدون استثنا با نادیده گرفتن این نکته، نمی‌توانند به هیچ کبرای مطلقی دست یابند؛ از این رو اگر در جایی به دل‌بخواه با تفکر متوقف نمی‌شدند، ناگزیر بودند در شکاکیتِ بی‌بنیادی فرو غلتند.",
+    "status": "ai_reviewed",
+    "de_normalized": "(Erläuterung aus der Logik: a) Prädikat = minor; abso-lute Objektivirung des logischen Subjekts = maior. Beidesetzen sich schlechthin gegenseitig: und so liegt dem Vernunftschlussenoch etwas Anderes, weit Tieferes zu Grunde, als der maior,auf dessen Entdeckung wir eben ausgehen. Alle philosophischenSysteme ohne Ausnahme, dieses ignorirend, können zu keinemabsoluten maior gelangen, sie müßten daher, falls sie nicht ir-gendwo willkührlich stille ständen mit Denken, in einen bodenlo-sen Skepticismus versinken.",
+    "terms_used": [
+      "عقل",
+      "سوژه / ابژه",
+      "بنیادِ هستی / زمین (وجود)"
+    ],
+    "review_notes": "تأیید شد؛ ترجمه دقیق Vernunftschluss به قیاسِ عقل و کاربرد دقیق Subjekt به موضوع منطقی."
   },
   {
     "id": "FNW2-p00550",
@@ -9580,8 +9627,15 @@
     "work": "FNW2",
     "edition_ref": "S. 280",
     "de": "b) Bei dem abermaligen Vorkommen des Soll, der Proble-maticität und des Zusammenhanges, befürchte nun Keiner, daßwir wieder zurück, und etwa auf den alten fallen gelassenenPunkt, verschlagen worden; denn sichtbar sind die formalen zu-sammengefügten Glieder höher, als die dortigen; dort war esdie Sichconstruction, = dem gestern in der schon stehenden In-tuition vorkommenden Verfahren, und, das Sein des Wissensauf's Höchste genommen, die stehende Intuition; hier aber wirddiese stehende Intuition selber mit einer noch höhern, dem rei-nen und realen Sichprojiciren, in Zusammenhang, nicht ver-setzt, sondern schlechthin darin gefunden).",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب) با پیش‌آمدنِ دوباره‌ی «باید»، خصلت مسئله‌دار و پیوند، هیچ‌کس بیم آن نداشته باشد که ما دوباره به عقب و چه بسا به همان نقطه کهنه و رهاشده پرتاب شده‌ایم؛ زیرا آشکارا ارکانِ صوریِ به‌هم‌پیوسته، برتر از ارکانِ آنجا هستند؛ در آنجا پای خود-ساختن در میان بود، = همان فرایندی که دیروز در شهودِ ازپیش‌ایستا رخ می‌داد، و با در نظر گرفتنِ هستیِ دانش در بالاترین مرتبه‌اش، پای شهودِ ایستا در میان بود؛ اما در اینجا این خودِ شهودِ ایستا با شهودی باز هم برتر، یعنی خود-فرافکنیِ محض و واقعی، نه پیوند داده می‌شود، بلکه مطلقاً در آن یافته می‌شود).",
+    "status": "ai_reviewed",
+    "de_normalized": "b) Bei dem abermaligen Vorkommen des Soll, der Proble-maticität und des Zusammenhanges, befürchte nun Keiner, dasswir wieder zurück, und etwa auf den alten fallen gelassenenPunkt, verschlagen worden; denn sichtbar sind die formalen zu-sammengefügten Glieder höher, als die dortigen; dort war esdie Sichconstruction, = dem gestern in der schon stehenden In-tuition vorkommenden Verfahren, und, das Sein des Wissensauf's Höchste genommen, die stehende Intuition; hier aber wirddiese stehende Intuition selber mit einer noch höhern, dem rei-nen und realen Sichprojiciren, in Zusammenhang, nicht ver-setzt, sondern schlechthin darin gefunden).",
+    "terms_used": [
+      "هستی",
+      "شهود",
+      "صورت"
+    ],
+    "review_notes": "اصلاح واژه «مؤلفه‌ها» به «ارکان/اعضا» جهت جلوگیری از خلط با لحظه (Moment)، و حفظ معادل هستی برای Sein."
   },
   {
     "id": "FNW2-p00551",
@@ -9589,8 +9643,17 @@
     "work": "FNW2",
     "edition_ref": "S. 280",
     "de": "2) Indem nun ich, die W. - L., dieses Verhältniß einsehe, alsschlechthin nothwendig und unveränderlich, projicire undobjektivire ich selber das Wissen, als eben dieses Verhältniß, alseine durch sich selber, ohne alles mögliche Zuthun irgend einesäussern Gliedes bestimmte Einheit: welche ich zugleich in ihreminnern Wesen und Inhalte durchdringe und construire. Welchesnun ist ihr Inhalt? — Zuvörderst ein durchaus Beliebiges undlediglich von der Freiheit und dem Faktum Abhängiges, sodannein schlechthin Nothwendiges, welches die Fakticität, falls siein's Leben gerufen würde, ohne Weiteres ergreift, und sie be-stimmt. Beide in dem Verhältnisse zu einander, daß das einezwar durchaus eigenes Princip seines Seins ist, aber dies nicht sein kann, ohne in demselben ungetheilten Schlage Principiat zuwerden des Andern, wiederum das Andere nicht wirklich Principwird, ohne daß das Erstere sich setze. Das Erstere werden wiram besten Gesetz nennen, d. h. ein Princip, welches zu seinemfaktischen Principiiren noch ein anderes, absolut sich selber erzeu-gendes Princip voraussetzt: das Letztere ein ursprüngliches undreines Faktum, das nur nach einem Gesetze möglich ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) اکنون، از آنجا که من، یعنی آموزهٔ دانش (W.-L.)، به این نسبت به‌منزلهٔ امری مطلقاً ضروری و تغییرناپذیر بصیرت می‌یابم، خودْ دانش را دقیقاً به‌مثابهٔ همین نسبت فرافکنی می‌کنم و عینیت می‌بخشم، به‌مثابهٔ وحدتی که به واسطهٔ خود و بدون هرگونه دخالتِ ممکنِ هیچ عضو بیرونی تعین یافته است: وحدتی که من هم‌زمان در ذات و محتوای درونی‌اش نفوذ می‌کنم و آن را برمی‌سازم. اینک محتوای آن چیست؟ — نخست، چیزی یکسره دلبخواهی و صرفاً وابسته به آزادی و فاکت (امر واقع)، و سپس، امری مطلقاً ضروری که فاکتیسیته (امر واقع بودن) را، چنانچه به حیات فراخوانده شود، بی‌درنگ در بر می‌گیرد و آن را متعین می‌سازد. هر دو در این نسبت با یکدیگرند که یکی هرچند یکسره اصلِ بنیادینِ هستیِ خویش است، اما نمی‌تواند چنین باشد مگر آنکه در همان ضربهٔ تجزیه‌ناپذیر، به معلول و مقتضایِ اصلِ (Principiat) دیگری بدل شود، و دیگری نیز متقابلاً به‌واقع اصل نمی‌گردد مگر آنکه نخستین، خود را وضع کند. نخستین را به بهترین وجه «قانون» خواهیم نامید، یعنی اصلی که برای اصل‌بودنِ بالفعل/فاکتیکی‌اش باز اصل دیگری را پیش‌فرض می‌گیرد که مطلقاً خودْ خویشتن را پدید می‌آورد؛ و دومی را «فاکتی اصیل و محض» خواهیم نامید که تنها بر طبق یک قانون امکان‌پذیر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Indem nun ich, die W. - L., dieses Verhältniß einsehe, alsschlechthin nothwendig und unveränderlich, projicire undobjektivire ich selber das Wissen, als eben dieses Verhältniß, alseine durch sich selber, ohne alles mögliche Zuthun irgend einesäussern Gliedes bestimmte Einheit: welche ich zugleich in ihreminnern Wesen und Inhalte durchdringe und construire. Welchesnun ist ihr Inhalt? — Zuvörderst ein durchaus Beliebiges undlediglich von der Freiheit und dem Faktum Abhängiges, sodannein schlechthin Nothwendiges, welches die Fakticität, falls siein's Leben gerufen würde, ohne Weiteres ergreift, und sie be-stimmt. Beide in dem Verhältnisse zu einander, dass das einezwar durchaus eigenes Prinzip seines Seins ist, aber dies nicht sein kann, ohne in demselben ungetheilten Schlage Prinzipiat zuwerden des Andern, wiederum das Andere nicht wirklich Prinzipwird, ohne dass das Erstere sich setze. Das Erstere werden wiram besten Gesetz nennen, d. h. ein Prinzip, welches zu seinemfaktischen Prinzipiiren noch ein anderes, absolut sich selber erzeu-gendes Prinzip voraussetzt: das Letztere ein ursprüngliches undreines Faktum, das nur nach einem Gesetze möglich ist.",
+    "terms_used": [
+      "Einheit",
+      "Wesen",
+      "Inhalt",
+      "Freiheit",
+      "Sein"
+    ],
+    "review_notes": "تأیید شد؛ دقت در اصطلاحات و بازتنظیم تعابیر فلسفی."
   },
   {
     "id": "FNW2-p00552",
@@ -9598,8 +9661,16 @@
     "work": "FNW2",
     "edition_ref": "S. 281",
     "de": "3) So ist das Wissen schlechthin und unveränderlich ohne alleAusnahme, und also wird es eingesehen. Nun bin ich, die W. -L., in der so eben erzeugten und vollzogenen Einsicht selber einWissen, und zwar, wie ich mir erscheine, ein freies und fakti-sches, indem ich die vorgenommenen Reflexionen gar wohl auchhätte unterlassen können, und zwar ein vom Wissen prädiciren-des, sein ganzes Wesen beschreibendes. — Die Fakticität ergreift,laut meiner eigenen Aussage, stets und immer das Gesetz desursprünglichen Projicirens; daher muß dasselbe auch mich im ei-genen Faktum, nur weiterhin unsichtbar ergriffen haben. ImGesetze liegt die formale Projektion überhaupt, und diese ist fak-tisch sichtbar genug; nur daß sie zufolge des Gesetzes sei, wirdhier hinzugefügt. In ihm liegt ferner, daß es projicirt werde,sowie es innerlich ist, oder, wie wir nun weit besser, undvor allem Mißverstande gesicherter sagen können: wie es nachdem Gesetze projicirt werden muß. Aber wir kennen auf derHöhe unserer Spekulation durchaus kein anderes Gesetz, als dasGesetz der Gesetzmäßigkeit selber, daß es projicirt werde nachdem Gesetze; und so gerade hat es sich uns auch oben faktischausgedrückt; wir haben daher auch über diesen materialen Punkthier nichts weiter gethan, als hinzugesetzt, daß dieses Projicirennach dem absoluten Gesetze geschähe. Wir haben daher die obenfaktisch erzeugte Einsicht, von der wir heute ausgingen, durchAnwendung ihrer eigenen materialen Aussage auf ihre Form,selber wiederum genetisch abgeleitet, welches die erste wichtigeAusbeute giebt. 1) Ueber eine solche Anwendung der Aussageeines Satzes auf ihn selber, werden wir ohne Zweifel noch mehrzu reden bekommen. Merkwürdig ist er; es scheint eben die schonoben bemerkte Bestimmung des maior durch den minor zu sein; und dadurch eben scheint die Wahrheit zu beginnen, in sich selbstzurückzulaufen, welche in allen andern Systemen, wenn sie con-sequent wären, weder Anfang noch Ende haben würde. 2) Beijeder Gelegenheit haben wir als das Absolute in seiner Art das-jenige hingestellt, das sich selber setzt, und so hatten wir in un-serer eben vollendeten Untersuchung ein Gesetz des Gesetzes, oderder Gesetzmäßigkeit selber. Es ist keinem Zweifel unterworfen,daß dieses das absolute Gesetz sein werde, wie denn auch derAkt, den wir nach ihm vollzogen, der höchste unmittelbargesetzmäßige der W. - L. ist. Was die hinzugesetzte Einschrän-kung bedeutet, wird sich zu seiner Zeit finden).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) بدین‌سان دانش، مطلقاً و تغییرناپذیر بدون هیچ استثنایی چنین است، و بنابراین، چنین نیز بدان بصیرت حاصل می‌شود. اینک من، یعنی آموزهٔ دانش، در بصیرتی که همین دَم پدید آمده و محقق گشته است، خودْ یک دانشم، و آن هم، چنان‌که بر خود پدیدار می‌شوم، دانشی آزاد و فاکتیکی، چراکه چه بسا می‌توانستم تأملاتِ درپیش‌گرفته را یکسره فروبگذارم، و به‌علاوه دانشی که به دانش نسبتِ محمولی می‌دهد و تمامیِ ذاتِ آن را وصف می‌کند. — بر طبق گفتهٔ خودِ من، قانونِ فرافکنیِ اصیل، فاکتیسیته را همواره و پیوسته فرا می‌گیرد؛ از این رو، همین قانون می‌بایست مرا نیز در فاکتِ خودِ من، منتها در ادامه به‌گونه‌ای ناپیدا، در بر گرفته باشد. در دلِ قانون، فرافکنیِ صوری در کلیتِ خویش نهفته است، و این فرافکنی به‌واقع به حد کافی آشکار و پیداست؛ فقط این نکته در اینجا افزوده می‌شود که این فرافکنی به موجبِ قانون است. افزون بر این، در آن [قانون] نهفته است که فرافکنی به همان گونه صورت پذیرد که در باطن هست، یا چنان‌که اکنون بس بهتر و ایمن‌تر از هر کژفهمی می‌توانیم بگوییم: آن‌گونه که باید بر طبق قانون فرافکنده شود. اما ما در اوجِ تفکر نظریِ (اسپکولاسیونِ) خویش، مطلقاً هیچ قانونی جز قانونِ خودِ قانون‌مندی نمی‌شناسیم، یعنی اینکه [امر] بر طبق قانون فرافکنده شود؛ و این درست همان‌گونه است که در بالا نیز در مقام فاکت برای ما بیان گردید؛ از این رو، ما دربارهٔ این نکتهٔ مادی در اینجا کاری بیش از این نکرده‌ایم که افزوده‌ایم این فرافکنی بر طبق قانون مطلق رخ می‌دهد. بنابراین، ما آن بصیرتِ بالفعل پدیدآمده در بالا را، که امروز از آن آغاز کردیم، از طریقِ کاربستِ گزارهٔ مادیِ خودش بر صورتِ آن، خودْ دوباره به‌طور تکوینی استنتاج کرده‌ایم، که این نخستین دستاوردِ مهم را حاصل می‌کند. ۱) دربارهٔ چنین کاربستی از گزارهٔ یک قضیه بر خودِ آن، بی‌شک باز هم بیشتر سخن خواهیم گفت. این امر شایان توجه است؛ به نظر می‌رسد دقیقاً همان تعین‌بخشی به کبرا از طریق صغرا باشد که پیش‌تر در بالا بدان اشاره شد؛ و درست از همین طریق است که به نظر می‌رسد حقیقت آغاز می‌کند به اینکه به درون خود بازگردد، حقیقتی که در همهٔ نظام‌های دیگر، اگر پیگیر می‌بودند، نه آغازی می‌داشت و نه پایانی. ۲) در هر فرصتی، ما آنچه را که خودْ خویشتن را وضع می‌کند، به‌منزلهٔ امر مطلق در نوع خود نشانده‌ایم، و از این رو در بررسی‌ای که همین دَم به پایان رساندیم، قانونی برای قانون، یا برای خودِ قانون‌مندی داشتیم. تردیدی نیست که این همان قانونِ مطلق خواهد بود، همان‌طور که آن کنشی نیز که بر طبق آن به انجام رساندیم، عالی‌ترین کنشِ بی‌واسطه قانون‌مندِ آموزهٔ دانش است. اینکه این قیدِ افزوده‌شده چه معنایی دارد، در وقت خود معلوم خواهد شد).",
+    "status": "ai_reviewed",
+    "de_normalized": "3) So ist das Wissen schlechthin und unveränderlich ohne alleAusnahme, und also wird es eingesehen. Nun bin ich, die W. -L., in der so eben erzeugten und vollzogenen Einsicht selber einWissen, und zwar, wie ich mir erscheine, ein freies und fakti-sches, indem ich die vorgenommenen Reflexionen gar wohl auchhätte unterlassen können, und zwar ein vom Wissen prädiciren-des, sein ganzes Wesen beschreibendes. — Die Fakticität ergreift,laut meiner eigenen Aussage, stets und immer das Gesetz desursprünglichen Projicirens; daher muß dasselbe auch mich im ei-genen Faktum, nur weiterhin unsichtbar ergriffen haben. ImGesetze liegt die formale Projektion überhaupt, und diese ist fak-tisch sichtbar genug; nur dass sie zufolge des Gesetzes sei, wirdhier hinzugefügt. In ihm liegt ferner, dass es projicirt werde,sowie es innerlich ist, oder, wie wir nun weit besser, undvor allem Mißverstande gesicherter sagen können: wie es nachdem Gesetze projicirt werden muß. Aber wir kennen auf derHöhe unserer Spekulation durchaus kein anderes Gesetz, als dasGesetz der Gesetzmäßigkeit selber, dass es projicirt werde nachdem Gesetze; und so gerade hat es sich uns auch oben faktischausgedrückt; wir haben daher auch über diesen materialen Punkthier nichts weiter gethan, als hinzugesetzt, dass dieses Projicirennach dem absoluten Gesetze geschähe. Wir haben daher die obenfaktisch erzeugte Einsicht, von der wir heute ausgingen, durchAnwendung ihrer eigenen materialen Aussage auf ihre Form,selber wiederum genetisch abgeleitet, welches die erste wichtigeAusbeute giebt. 1) Ueber eine solche Anwendung der Aussageeines Satzes auf ihn selber, werden wir ohne Zweifel noch mehrzu reden bekommen. Merkwürdig ist er; es scheint eben die schonoben bemerkte Bestimmung des maior durch den minor zu sein; und dadurch eben scheint die Wahrheit zu beginnen, in sich selbstzurückzulaufen, welche in allen andern Systemen, wenn sie con-sequent wären, weder Anfang noch Ende haben würde. 2) Beijeder Gelegenheit haben wir als das Absolute in seiner Art das-jenige hingestellt, das sich selber setzt, und so hatten wir in un-serer eben vollendeten Untersuchung ein Gesetz des Gesetzes, oderder Gesetzmäßigkeit selber. Es ist keinem Zweifel unterworfen,dass dieses das absolute Gesetz sein werde, wie denn auch derAkt, den wir nach ihm vollzogen, der höchste unmittelbargesetzmäßige der W. - L. ist. Was die hinzugesetzte Einschrän-kung bedeutet, wird sich zu seiner Zeit finden).",
+    "terms_used": [
+      "Reflexion",
+      "Wesen",
+      "Form",
+      "Bestimmung"
+    ],
+    "review_notes": "اصلاح خطای جدی نحوی: در جمله Die Fakticität ergreift... das Gesetz، نقش فاعل و مفعول وارونه ترجمه شده بود (فاعل das Gesetz و مفعول Die Fakticität است، چنان‌که مرجع dasselbe در بند بعد نشان می‌دهد)."
   },
   {
     "id": "FNW2-p00553",
@@ -9607,8 +9678,11 @@
     "work": "FNW2",
     "edition_ref": "S. 282",
     "de": "4) Gehen wir jetzt an eine andere, höchst wichtige, und, fallses mir gelingt, von Ihnen völlig verstanden zu werden, inter-essante, und selbst angenehme Untersuchung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) اینک به سراغ بررسیِ دیگری برویم، بررسی‌ای بسیار مهم، و چنانچه توفیق یابم که کلامم کاملاً برای شما مفهوم افتد، جالب‌توجه و حتی دلپذیر.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Gehen wir jetzt an eine andere, höchst wichtige, und, fallses mir gelingt, von Ihnen völlig verstanden zu werden, inter-essante, und selbst angenehme Untersuchung.",
+    "terms_used": [],
+    "review_notes": "سلاست نحو فارسی و رفع ترجمه مکانیکی تحت‌اللفظی."
   },
   {
     "id": "FNW2-p00554",
