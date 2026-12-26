@@ -17308,8 +17308,15 @@
     "work": "FNW1",
     "edition_ref": "S. 350",
     "de": "Daß das in einem solchen organischen Einheitsbilde befaßte Mannigfaltige allein aus dem hier vorliegenden sinnlichen undräumlichen Stoffe sein könne, versteht sich von selbst, und isteine leichte Folgerung; so lange, bis wir etwa durch die Art derBilder selbst ein neues Princip in die Erfahrungswelt hinein-bringen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه تکثری که در چنین تصویرِ وحدتِ ارگانیکی گنجانده شده است، تنها از مادهٔ حسی و فضاییِ موجود در اینجا می‌تواند باشد، امری بدیهی است و استنتاجی آسان؛ تا زمانی که مثلاً به واسطهٔ خودِ نوعِ تصاویر، اصلِ نوینی را به جهانِ تجربه وارد سازیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daß das in einem solchen organischen Einheitsbilde befaßte Mannigfaltige allein aus dem hier vorliegenden sinnlichen undräumlichen Stoffe sein könne, versteht sich von selbst, und isteine leichte Folgerung; so lange, bis wir etwa durch die Art derBilder selbst ein neues Prinzip in die Erfahrungswelt hinein-bringen.",
+    "terms_used": [
+      "ماده",
+      "شهود",
+      "اصلِ بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01021",
@@ -17317,8 +17324,17 @@
     "work": "FNW1",
     "edition_ref": "S. 351",
     "de": "3) Ein solches Bild ist, sage ich, denn es gehört zum for-malen Sein der Erscheinung, die das Denken auch bilden muß:es wird ein solche bestimmte Einheit der Mannigfaltigkeit. Dar-um angeschaut in Einheit des Zeitmoments. Die Anschauung z.B. einer Pflanze, eines Thieres, wie dies sein soll an sich alsPflanze, ist in einem Momente vollendet, Ein Schlag, und esist dabei kein Zusammensetzen oder Ueberlegen, laut der aufge-stellten Principien, daß das Bild sei schlechtweg. Ein ganz An-deres ist die Frage, ob sie auch als Pflanze begriffen werde, d. i.ob die faktische Anschauung begleitet sei von dem Bewußtsein:ich sehe da nicht Materie überhaupt, sondern eine Pflanze, einThier. (Die Beantwortung der Frage, ob mit der Anschauungnothwendig auch der Begriff gesetzt sei, hängt davon ab: waswürde dazu gehören, wenn ein solches Bild zugleich mitgesetztsein sollte?)",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) چنین تصویری، می‌گویم — چرا که متعلق به هستیِ صوریِ پدیدار است که تفکر نیز باید آن را صورت‌بندی کند — به چنین وحدتِ معینی از تکثر تبدیل می‌شود. از این رو، در وحدتِ مؤلفهٔ زمانی شهود می‌شود. برای نمونه، شهودِ یک گیاه، یک جانور، چنان‌که باید فی‌نفسه به‌مثابهٔ گیاه باشد، در یک مؤلفه کامل می‌شود، یک ضربه، و در این میان هیچ‌گونه ترکیب‌کردن یا تأمل‌کردنی، طبقِ اصولِ اقامه‌شده، در کار نیست، به‌طوری که تصویر مطلقاً هست. پرسشِ کاملاً متفاوتی است که آیا آن [موجود] به‌مثابهٔ گیاه نیز مفهوم‌سازی می‌شود، یعنی آیا شهودِ فاکتیک با این آگاهی همراه است که: من در اینجا ماده به‌طور کلی را نمی‌بینم، بلکه یک گیاه، یک جانور را می‌بینم. (پاسخ به این پرسش که آیا با شهود، مفهوم نیز به‌طور ضروری گذاشته شده است یا نه، به این امر بستگی دارد که: اگر چنین تصویری قرار بود هم‌زمان گذاشته شده باشد، چه چیزی لازمهٔ آن می‌بود؟)",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Ein solches Bild ist, sage ich, denn es gehört zum for-malen Sein der Erscheinung, die das Denken auch bilden muß:es wird ein solche bestimmte Einheit der Mannigfaltigkeit. Dar-um angeschaut in Einheit des Zeitmoments. Die Anschauung z.B. einer Pflanze, eines Thieres, wie dies sein soll an sich alsPflanze, ist in einem Momente vollendet, Ein Schlag, und esist dabei kein Zusammensetzen oder Ueberlegen, laut der aufge-stellten Prinzipien, dass das Bild sei schlechtweg. Ein ganz An-deres ist die Frage, ob sie auch als Pflanze begriffen werde, d. i.ob die faktische Anschauung begleitet sei von dem Bewußtsein:ich sehe da nicht Materie überhaupt, sondern eine Pflanze, einThier. (Die Beantwortung der Frage, ob mit der Anschauungnothwendig auch der Begriff gesetzt sei, hängt davon ab: waswürde dazu gehören, wenn ein solches Bild zugleich mitgesetztsein sollte?)",
+    "terms_used": [
+      "پدیدار",
+      "مؤلفه",
+      "فی‌نفسه",
+      "شهود",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01022",
@@ -17326,8 +17342,17 @@
     "work": "FNW1",
     "edition_ref": "S. 351",
     "de": "Wir sagten früher, zu dem: ich stelle vor; ich schaue anüberhaupt, gehöre das Verstehen des Ich überhaupt als einesBildes. Hier würde erfordert werden insbesondere das Verste-hen des Ich, als selbst der Einheit in der vorher beschriebenenfaktischen Einheit der Folge. Die beschriebene Anschauung istnothwendig an sich die Einheit der Folge, des Schließens alleraus allen. Wenn nun in diese Einheit hineinträte das Bewußt-sein des Ich: ich schließe, so wäre erst das Verständniß des Man-nigfaltigen aus der Einheit und umgekehrt, erreicht. Es würdeheißen: ich bin und bleibe das Eine in dem Mannigfaltigen,das organisch zusammenhält: in dem Flusse dieser Einheit, dernun erst durch die hinzukommende neue Einheit und im Gegen-satze mit derselben zu einem Flusse würde, die Form des Wer-dens annähme. Dieses Verstehen des Ich in der organischenEinheit gäbe darum die schon früher abgeleitete Reproduk-tion: — Bemerken Sie:",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما پیش‌تر گفتیم که به این امر: من بازنمود می‌کنم؛ من به‌طور کلی شهود می‌کنم، فهمِ «من» به‌طور کلی به‌مثابهٔ یک تصویر تعلق دارد. در اینجا به‌ویژه فهمِ «من» به‌مثابهٔ خودِ وحدت در وحدتِ فاکتیکِ پیش‌تر توصیف‌شدهٔ نتیجه، مطالبه خواهد شد. شهودی که توصیف شد، به‌طور ضروری فی‌نفسه وحدتِ نتیجه است، یعنی استنتاجِ همه از همه. حال اگر آگاهیِ «من» به درونِ این وحدت وارد می‌شد: من استنتاج می‌کنم، آن‌گاه تازه فهمِ تکثر از وحدت و بالعکس محقق می‌گردید. چنین می‌شد: من در تکثری که به شکلی ارگانیکی به هم پیوسته است، هستم و می‌مانم: در جریانِ این وحدت، که تازه به واسطهٔ وحدتِ جدیدِ اضافه‌شونده و در تقابل با آن به جریانی تبدیل می‌شد، صورتِ شدن را به خود می‌گرفت. این فهمِ «من» در وحدتِ ارگانیکی، از این رو بازتولیدِ پیش‌تر استنتاج‌شده را به دست می‌داد: — توجه کنید:",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir sagten früher, zu dem: ich stelle vor; ich schaue anüberhaupt, gehöre das Verstehen des Ich überhaupt als einesBildes. Hier würde erfordert werden insbesondere das Verste-hen des Ich, als selbst der Einheit in der vorher beschriebenenfaktischen Einheit der Folge. Die beschriebene Anschauung istnothwendig an sich die Einheit der Folge, des Schließens alleraus allen. Wenn nun in diese Einheit hineinträte das Bewußt-sein des Ich: ich schließe, so wäre erst das Verständniß des Man-nigfaltigen aus der Einheit und umgekehrt, erreicht. Es würdeheißen: ich bin und bleibe das Eine in dem Mannigfaltigen,das organisch zusammenhält: in dem Flusse dieser Einheit, dernun erst durch die hinzukommende neue Einheit und im Gegen-satze mit derselben zu einem Flusse würde, die Form des Wer-dens annähme. Dieses Verstehen des Ich in der organischenEinheit gäbe darum die schon früher abgeleitete Reproduk-tion: — Bemerken Sie:",
+    "terms_used": [
+      "من",
+      "شهود",
+      "فی‌نفسه",
+      "شدن",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01023",
@@ -17335,8 +17360,15 @@
     "work": "FNW1",
     "edition_ref": "S. 352",
     "de": "a). Das Verstehen des Ich ist zufolge unseres Beweises schlecht-hin; denn dadurch allein wird die faktische Anschauung Selbstan-schauung, Sinn. Das gegenwärtige Verstehen, durch welchesdas Ich als die Einheit des Erscheinens in jener Einheit sichversteht, ist kein neues, sondern nur die Erweiterung des ersten,die eben schlechtweg ist, inwiefern sie ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف). فهمِ «من»، به تبعِ برهانِ ما، مطلقاً هست؛ زیرا تنها به واسطهٔ آن است که شهودِ فاکتیک به خودشهود، یعنی معنا، تبدیل می‌شود. فهمِ کنونی، که به واسطهٔ آن «من» خود را به‌مثابهٔ وحدتِ ظهور در آن وحدت می‌فهمد، فهمی نو نیست، بلکه صرفاً گسترشِ فهمِ نخستین است، که تا جایی که هست، مطلقاً هست.",
+    "status": "ai_reviewed",
+    "de_normalized": "a). Das Verstehen des Ich ist zufolge unseres Beweises schlecht-hin; denn dadurch allein wird die faktische Anschauung Selbstan-schauung, Sinn. Das gegenwärtige Verstehen, durch welchesdas Ich als die Einheit des Erscheinens in jener Einheit sichversteht, ist kein neues, sondern nur die Erweiterung des ersten,die eben schlechtweg ist, inwiefern sie ist.",
+    "terms_used": [
+      "من",
+      "شهود",
+      "ظهور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01024",
@@ -17344,8 +17376,18 @@
     "work": "FNW1",
     "edition_ref": "S. 352",
     "de": "b) Eine Bemerkung, die wohl die an sich nicht leichte Sacheklar machen wird. Dieses Denken des Mannigfaltigen, Repro-duciren dessen, was in dem absolut gegebenen sinnlichen Objekteschlechthin vereinigt sein soll, ist gar nicht möglich, ausser mitdem Bewußtsein des Ich vereinigt. In anderen Regionen ver-hält sich dies ganz anders: ein Uebersinnliches kann ich denken,ohne meines Denkens mir bewußt zu werden. Gott ist, dieWelt ist, sagen die Meisten, und es kostet in der That Mühe,sie zu der Reflexion zu bringen, daß das Sein Gottes und derWelt für sie, in der That ihr Gedanke, Produkt ihres Den-kens ist. Woher dies komme, mögen wir erklären, wenn wireinmal in dieser Region uns befinden werden. Aber den Gedan-ken eines Gegenstandes der sinnlichen Erfahrung, einer Pflanze,u. s. f. haben wir nur als Gedanken, als solchen aber mit dem:ich denke: darum, weil ein solches in der faktischen Anschauungbesonders sich hinstellt; dagegen die intellectuelle Anschauung sichnur an das Denken knüpft, und darum sehr leicht dieses selbstverdeckt. Ganz anders bei dem Sinnlichen, da legt sich dasSein nicht unmittelbar an das Denken an, sondern seine An-schauung stellt sich hin als ein Faktisches; darum muß das Den-ken hier bezeichnet sein mit dem Charakter des denkenden Ich;statt daß im Uebersinnlichen die Anschauung im Faktum des Den-kens mit ihm synthetisch vereinigt aufgeht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب) ملاحظه‌ای که مسلماً امرِ چندان ساده‌ای را روشن خواهد ساخت. این تفکرِ تکثر، بازتولیدِ آنچه باید در ابژهٔ حسیِ مطلقاً داده‌شده به‌طور مطلق متحد باشد، اصلاً ممکن نیست مگر آنکه با آگاهیِ «من» متحد شود. در حوزه‌های دیگر، امر کاملاً به گونه‌ای دیگر است: من می‌توانم امری ماورای‌طبیعی را تفکر کنم بدون آنکه نسبت به تفکرِ خودم آگاه شوم. بیشترِ مردم می‌گویند خدا هست، جهان هست، و در حقیقت زحمتِ به تأمل واداشتنِ آن‌ها برای اینکه بفهمند هستیِ خدا و جهان برای آن‌ها، و در حقیقت اندیشهٔ خودِ آن‌ها، فرآوردهٔ تفکرِ خودشان است، دشوار است. اینکه منشأ این امر چیست، بگذارید زمانی که در این حوزه قرار گرفتیم، آن را تبیین کنیم. اما اندیشهٔ متعلقِ تجربهٔ حسی، یک گیاه، و غیره را تنها به‌مثابهٔ اندیشه داریم، اما آن را به‌مثابهٔ چنین اندیشه‌ای به همراهِ این [گزاره] داریم که: من فکر می‌کنم: به این دلیل که چنین امری به‌طور خاص در شهودِ فاکتیک خود را عرضه می‌کند؛ در مقابل، شهودِ عقلی صرفاً به تفکر پیوند می‌خورد، و از این رو بسیار آسان خودِ آن را پنهان می‌سازد. در موردِ امرِ حسی اما قضیه کاملاً متفاوت است، در آنجا هستی مستقیماً به تفکر نمی‌چسبد، بلکه شهودِ آن خود را به‌مثابهٔ امری فاکتیک عرضه می‌کند؛ از این رو تفکر در اینجا باید با ویژگیِ «منِ متفکر» مشخص شود؛ برخلافِ امرِ ماورای‌طبیعی که در آن، شهود در فاکتِ تفکر به شکلی ترکیبی متحد با آن برمی‌آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "b) Eine Bemerkung, die wohl die an sich nicht leichte Sacheklar machen wird. Dieses Denken des Mannigfaltigen, Repro-duciren dessen, was in dem absolut gegebenen sinnlichen Objekteschlechthin vereinigt sein soll, ist gar nicht möglich, ausser mitdem Bewußtsein des Ich vereinigt. In anderen Regionen ver-hält sich dies ganz anders: ein Uebersinnliches kann ich denken,ohne meines Denkens mir bewußt zu werden. Gott ist, dieWelt ist, sagen die Meisten, und es kostet in der That Mühe,sie zu der Reflexion zu bringen, dass das Sein Gottes und derWelt für sie, in der That ihr Gedanke, Produkt ihres Den-kens ist. Woher dies komme, mögen wir erklären, wenn wireinmal in dieser Region uns befinden werden. Aber den Gedan-ken eines Gegenstandes der sinnlichen Erfahrung, einer Pflanze,u. s. f. haben wir nur als Gedanken, als solchen aber mit dem:ich denke: darum, weil ein solches in der faktischen Anschauungbesonders sich hinstellt; dagegen die intellektuelle Anschauung sichnur an das Denken knüpft, und darum sehr leicht dieses selbstverdeckt. Ganz anders bei dem Sinnlichen, da legt sich dasSein nicht unmittelbar an das Denken an, sondern seine An-schauung stellt sich hin als ein Faktisches; darum muß das Den-ken hier bezeichnet sein mit dem Charakter des denkenden Ich;statt dass im Uebersinnlichen die Anschauung im Faktum des Den-kens mit ihm synthetisch vereinigt aufgeht.",
+    "terms_used": [
+      "ابژه",
+      "من",
+      "فرآورده",
+      "شهود عقلی",
+      "هستی",
+      "ترکیبی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01025",
@@ -17353,8 +17395,16 @@
     "work": "FNW1",
     "edition_ref": "S. 352",
     "de": "Also — es ergiebt sich hier in unmittelbarer Anschauung,und als Faktum derselben der als Grundsatz des ganzen faktischenWissens hingestellte Satz: daß in ihm das Gesetz und die faktischeAnschauung auseinander gerissen werden, neben einander treten.Hier wird die unmittelbare Anschauung dieses Gesetzes, das Den-ken, und die Anschauung der Anschauung eines solchen Denkens,disjungirt und durchaus einander entgegengesetzt. Die letztere ist 353 - die Anschauung des Mannigfaltigen in Einem; die erste, dasBild des Gesetzes, ist die Reproduktion dieses Mannigfaltigen,durch ein offenbar nicht wirkliches, sondern als eine Bestimmungdes Ich durch den innern Sinn nur wahrgenommenes Denken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین — در اینجا در شهودِ بی‌واسطه و به‌مثابهٔ فاکتِ آن، گزاره‌ای به دست می‌آید که به‌مثابهٔ اصلِ بنیادینِ کلِ دانشِ فاکتیک اقامه شده است: اینکه در آن، قانون و شهودِ فاکتیک از یکدیگر گسسته می‌شوند و در کنارِ یکدیگر قرار می‌گیرند. در اینجا، شهودِ بی‌واسطهٔ این قانون، یعنی تفکر، و شهودِ شهودِ چنین تفکری، از یکدیگر منشعب و کاملاً متضاد با یکدیگر می‌شوند. دومی ۳۵۳ - شهودِ تکثر در یک است؛ نخستین مورد، یعنی تصویرِ قانون، بازتولیدِ این تکثر است از طریقِ تفکری که آشکارا واقعی نیست، بلکه صرفاً به‌مثابهٔ تعینی از «من» به واسطهٔ حسِ درونی ادراک شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also — es ergiebt sich hier in unmittelbarer Anschauung,und als Faktum derselben der als Grundsatz des ganzen faktischenWissens hingestellte Satz: dass in ihm das Gesetz und die faktischeAnschauung auseinander gerissen werden, neben einander treten.Hier wird die unmittelbare Anschauung dieses Gesetzes, das Den-ken, und die Anschauung der Anschauung eines solchen Denkens,disjungirt und durchaus einander entgegengesetzt. Die letztere ist 353 - die Anschauung des Mannigfaltigen in Einem; die erste, dasBild des Gesetzes, ist die Reproduktion dieses Mannigfaltigen,durch ein offenbar nicht wirkliches, sondern als eine Bestimmungdes Ich durch den innern Sinn nur wahrgenommenes Denken.",
+    "terms_used": [
+      "اصلِ بنیادین",
+      "تعین",
+      "من",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01026",
@@ -17362,8 +17412,14 @@
     "work": "FNW1",
     "edition_ref": "S. 353",
     "de": "4) Was noch dunkel ist, wird sogleich klar werden, wenn wirthun, was ohnedies der Gang unserer Untersuchung fordert,wenn wir die synthetische Anschauung aufsuchen, in der die beidenaufgestellten Theile vereinigt sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) آنچه هنوز تاریک است، بلافاصله روشن خواهد شد، اگر کاری را انجام دهیم که سیرِ پژوهشِ ما به هر حال تقاضا می‌کند، یعنی اگر شهودی ترکیبی را بجوییم که در آن، دو جزءِ اقامه‌شده با یکدیگر متحد شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Was noch dunkel ist, wird sogleich klar werden, wenn wirthun, was ohnedies der Gang unserer Untersuchung fordert,wenn wir die synthetische Anschauung aufsuchen, in der die beidenaufgestellten Teile vereinigt sind.",
+    "terms_used": [
+      "ترکیبی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01027",
@@ -17371,8 +17427,16 @@
     "work": "FNW1",
     "edition_ref": "S. 353",
     "de": "Diese ist, wie alle synthetische Anschauung, Anschauung desIch, absolut faktische, durch den innern Sinn; und zwar desIch, als faktisch anschauenden, und als denkenden, oder reprodu-cirenden in Einer und derselben objektiven Anschauung. Also einBild des Ich als anschauend, was es denkt, und denkend, wases anschaut. Die faktische Anschauung, wie wir sie vorher be-schrieben haben, als Anschauung organischer Einheit, ist nichtunmittelbar, sondern sie ist selbst ein Angeschautes, innerhalb desals anschauend angeschauten Ich. Das Ich soll sich denken alsanschauend, mit diesem bestimmten Charakter: aber die An-schauung ist solche nur im Gegensatze mit dem Denken; soll dar-um das Ich als anschauendes sich denken, so muß es zugleich inderselben Rücksicht als denkendes angeschaut werden; und es istEins nicht ohne das Andere: (obwohl, da die Anschauung allent-halben dem Denken als Bedingendes voraus- und dies jenemals Bedingtes nachgesetzt wird, durch und in dieser Einheitsan-schauung die beiden Theile, als in diesem Verhältnisse zu einan-der stehend, werden abgebildet werden).",
-    "fa": "",
-    "status": "pending"
+    "fa": "این [شهود]، مانند همهٔ شهودهای ترکیبی، شهودِ «من» است، شهودی مطلقاً فاکتیک، به واسطهٔ حسِ درونی؛ و همانا شهودِ «من» به‌مثابهٔ فاکتیکاً شهودکننده، و به‌مثابهٔ متفکر، یا بازتولیدکننده در یک و همان شهودِ عینی. بنابراین، تصویری از «من» به‌مثابهٔ شهودکننده‌ی آنچه تفکر می‌کند، و تفکرکننده‌ی آنچه شهود می‌کند. شهودِ فاکتیک، چنان‌که پیش‌تر آن را توصیف کردیم، به‌مثابهٔ شهودِ وحدتِ ارگانیک، بی‌واسطه نیست، بلکه خودِ آن امری شهودشده است، در درونِ «منِ» شهودشده به‌مثابهٔ شهودکننده. «من» باید خود را به‌مثابهٔ شهودکننده تفکر کند، با این ویژگیِ معین: اما شهود تنها در تقابل با تفکر چنین است؛ از این رو اگر «من» بخواهد خود را به‌مثابهٔ شهودکننده تفکر کند، باید هم‌زمان در همان منظر به‌مثابهٔ متفکر شهود شود؛ و این [یکی] بدون آن [دیگری] نیست: (هرچند، از آنجا که شهود همه‌جا مقدم بر تفکر به‌مثابهٔ شرط‌کننده می‌آید و این [تفکر] مؤخر بر آن به‌مثابهٔ مشروط گذاشته می‌شود، به واسطهٔ این شهودِ وحدت و در درونِ آن، این دو جزء، به‌مثابهٔ قرارداشتن در این نسبت با یکدیگر، تصویربرداری خواهند شد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese ist, wie alle synthetische Anschauung, Anschauung desIch, absolut faktische, durch den innern Sinn; und zwar desIch, als faktisch anschauenden, und als denkenden, oder reprodu-cirenden in Einer und derselben objektiven Anschauung. Also einBild des Ich als anschauend, was es denkt, und denkend, wases anschaut. Die faktische Anschauung, wie wir sie vorher be-schrieben haben, als Anschauung organischer Einheit, ist nichtunmittelbar, sondern sie ist selbst ein Angeschautes, innerhalb desals anschauend angeschauten Ich. Das Ich soll sich denken alsanschauend, mit diesem bestimmten Charakter: aber die An-schauung ist solche nur im Gegensatze mit dem Denken; soll dar-um das Ich als anschauendes sich denken, so muß es zugleich inderselben Rücksicht als denkendes angeschaut werden; und es istEins nicht ohne das Andere: (obwohl, da die Anschauung allent-halben dem Denken als Bedingendes voraus- und dies jenemals Bedingtes nachgesetzt wird, durch und in dieser Einheitsan-schauung die beiden Teile, als in diesem Verhältnisse zu einan-der stehend, werden abgebildet werden).",
+    "terms_used": [
+      "ترکیبی",
+      "شهود",
+      "من",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01028",
