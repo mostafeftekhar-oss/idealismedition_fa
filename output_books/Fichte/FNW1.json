@@ -17444,8 +17444,18 @@
     "work": "FNW1",
     "edition_ref": "S. 353",
     "de": "Und nun erst ist das begehrte Bild des Denkens zu Standegekommen. Es ist zuvörderst ein durchaus bestimmtes, ausser-dem wäre es gar kein faktisches Bild, in der Form der Fakticitätd. i. ein durch ein Bilden nach einem Gesetze zu Stande gekom-menes Bild (ein a + b + c u. s. f., in welchem jedes gesetztist durch alles). Das Bild kommt zu Stande durch das Bilddes Bildens. Nur so ist's des Denkens Bild.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و اکنون تازه تصویرِ مطلوبِ تفکر تحقق یافته است. این تصویر، پیش از هر چیز، تصویری کاملاً معین است، وگرنه اصلاً تصویری فاکتیک نخواهد بود، یعنی تصویری در صورتِ فاکتیسیته، به این معنا که تصویری است که به واسطه‌ی تصویرکردن مطابق با یک قانون تحقق یافته است (یک a + b + c و غیره، که در آن هر جزئی به واسطه‌ی همه چیز نهاده شده است). تصویر به واسطه‌ی تصویرِ تصویرکردن تحقق می‌یابد. تنها بدین سان است که تصویرِ تفکر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Und nun erst ist das begehrte Bild des Denkens zu Standegekommen. Es ist zuvörderst ein durchaus bestimmtes, ausser-dem wäre es gar kein faktisches Bild, in der Form der Fakticitätd. i. ein durch ein Bilden nach einem Gesetze zu Stande gekom-menes Bild (ein a + b + c u. s. f., in welchem jedes gesetztist durch alles). Das Bild kommt zu Stande durch das Bilddes Bildens. Nur so ist's des Denkens Bild.",
+    "terms_used": [
+      "معین",
+      "فاکتیک",
+      "صورت",
+      "فاکتیسیته",
+      "نهاده",
+      "تصویر"
+    ],
+    "review_notes": "اصلاح واژه «مؤلفه» به «جزء» جهت تطابق با متن و واژه‌نامه."
   },
   {
     "id": "FNW1-p01029",
@@ -17453,8 +17463,18 @@
     "work": "FNW1",
     "edition_ref": "S. 353",
     "de": "Ein Denken aber und Bilden ist ein Werden. DiesemWerden muß gegenüberstehen das faktische Sein des Werdens,gleichfalls nach der Grundform des faktischen Wissens überhaupt, in welchem schlechthin diese beiden Theile sich einander gegenüberstellen. Jenes Werden ist darum nicht etwa ein ursprünglichesWerden, sondern nur ein Nachwerden, Nachconstruiren.Hier wird nun das Ich schlechthin gebildet, empirisch, und fürden Sinn, als ein denkendes. Es ist darum ein bloßes Bildeines Denkens, kein wirkliches. Dies ist nun das logische Den-ken, welches auch als bloßes Bild dadurch erscheint, daß ihmdas Produkt seines Denkens, welches ja unabhängig von ihmdem äusseren Sinne gegeben ist, abgesprochen wird: es erdenktja nicht. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما تفکر و تصویرکردن یک شدن است. در برابرِ این شدن باید هستیِ فاکتیکِ شدن قرار گیرد، آن نیز مطابق با صورتِ بنیادینِ دانشِ فاکتیک به طور کلی، که در آن به ناگزیر این دو جزء در تقابل با یکدیگر قرار می‌گیرند. از این رو، آن شدن به هیچ وجه یک شدنِ اصیل نیست، بلکه صرفاً پس‌شدن و پس‌ساختن است. در اینجا اکنون «من» به تمامی به صورت تجربی و برای حس، به‌مثابهٔ امری متفکر شکل می‌گیرد. از این رو، این صرفاً تصویری از یک تفکر است، نه تفکری واقعی. این همان تفکرِ منطقی است، که به‌مثابهٔ تصویری محض نیز از آنجا پدیدار می‌شود که محصولِ تفکرش — که مسلماً به‌طور مستقل از آن به حسِ بیرونی داده شده است — از آن سلب می‌شود: زیرا او تفکر نمی‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ein Denken aber und Bilden ist ein Werden. DiesemWerden muß gegenüberstehen das faktische Sein des Werdens,gleichfalls nach der Grundform des faktischen Wissens überhaupt, in welchem schlechthin diese beiden Teile sich einander gegenüberstellen. Jenes Werden ist darum nicht etwa ein ursprünglichesWerden, sondern nur ein Nachwerden, Nachconstruiren.Hier wird nun das Ich schlechthin gebildet, empirisch, und fürden Sinn, als ein denkendes. Es ist darum ein bloßes Bildeines Denkens, kein wirkliches. Dies ist nun das logische Den-ken, welches auch als bloßes Bild dadurch erscheint, dass ihmdas Produkt seines Denkens, welches ja unabhängig von ihmdem äusseren Sinne gegeben ist, abgesprochen wird: es erdenktja nicht. —",
+    "terms_used": [
+      "شدن",
+      "هستی",
+      "صورت",
+      "من",
+      "واقعی",
+      "محصول"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی انتهای جمله (زيرا او که تفکر نمی‌کند -> زیرا او تفکر نمی‌کند)."
   },
   {
     "id": "FNW1-p01030",
@@ -17462,8 +17482,18 @@
     "work": "FNW1",
     "edition_ref": "S. 354",
     "de": "Beides aber, die faktische Anschauung, und das dieselbe be-gleitende Bild eines Denkens ist schlechthin Eins, und kein Theilohne den anderen. Dies nun angewendet; es ist keine Anschau-ung einer organischen Einheit des Mannigfaltigen, einer Pflanze,ohne das Denken derselben; denn die ganze Einheit ist nur Ein-heit des Denkens. Beides aber ist weder ein wahres Denken,noch ein wahres Anschauen, sondern nur eine Sichanschauungdes Ich als denkenden und anschauenden, anschauenden das Denk-produkt. Diese Anschauung ist hier das Absolute, in der Allesliegt, und von der alles ausgeht, weil da sein muß ein Bilddes Denkens in faktischer Form, die faktische Form aber dieaufgezeigten Bestimmungen mit sich bringt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما هر دو، یعنی شهودِ فاکتیک و تصویرِ تفکر که آن را همراهی می‌کند، مطلقاً یکی هستند و هیچ جزئی بدون دیگری نیست. این [اصل] اکنون به کار بسته می‌شود: هیچ شهودی از یک وحدتِ ارگانیکِ کثرت، از یک گیاه، بدون تفکرِ آن وجود ندارد؛ زیرا سراسرِ وحدت، تنها وحدتِ تفکر است. اما هر دو نه تفکری حقیقی‌اند و نه شهودی حقیقی، بلکه صرفاً خودشهودیِ «من» هستند به‌مثابهٔ متفکر و شهودکننده، و شهودکننده‌ی فرآورده‌ی تفکر. این شهود در اینجا امرِ مطلق است که همه‌چیز در آن جای دارد و همه‌چیز از آن آغاز می‌شود، چرا که باید تصویری از تفکر در صورتِ فاکتیک وجود داشته باشد، و صورتِ فاکتیک نیز تعیّناتِ نشان‌داده‌شده را با خود به همراه می‌آورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Beides aber, die faktische Anschauung, und das dieselbe be-gleitende Bild eines Denkens ist schlechthin Eins, und kein Teilohne den anderen. Dies nun angewendet; es ist keine Anschau-ung einer organischen Einheit des Mannigfaltigen, einer Pflanze,ohne das Denken derselben; denn die ganze Einheit ist nur Ein-heit des Denkens. Beides aber ist weder ein wahres Denken,noch ein wahres Anschauen, sondern nur eine Sichanschauungdes Ich als denkenden und anschauenden, anschauenden das Denk-produkt. Diese Anschauung ist hier das Absolute, in der Allesliegt, und von der alles ausgeht, weil da sein muß ein Bilddes Denkens in faktischer Form, die faktische Form aber dieaufgezeigten Bestimmungen mit sich bringt.",
+    "terms_used": [
+      "شهود",
+      "وحدت",
+      "من",
+      "فرآورده",
+      "صورت",
+      "تعیّنات"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p01031",
@@ -17471,8 +17501,17 @@
     "work": "FNW1",
     "edition_ref": "S. 354",
     "de": "5) Nun die folgende Bemerkung, die weit greift, und die ichIhrer Ueberlegung besonders empfehle. In der synthetischen An-schauung des Denkens und der faktischen Anschauung wird dieletztere dem Denken vorausgesetzt, und jenes gebildet als nach-kommend. So haben wir es bisher im Besonderen ersehen; somuß es wohl auch sein im Allgemeinen. Es mag darum wohlsein, daß das Ich, wenn es zur Anschauung seines Denkenskommt, wovon allein, als der vollendeten faktischen Anschauung,wir ausgehen, einen Zustand seiner selbst im bloßen faktischenAnschauen, da es noch nicht dachte, und alle die Gegenständedes Denkens anschaute, ohne sie zu denken, dem jetzigen Zustandevoraussetzt, und so die Entwicklung des Denkens setzt in einespätere Zeit. Welche lange Zeit, und in welchen Zeitpunkt der-selben es erst setzen möge das Denken, läßt sich nicht angeben, 355 und ist durchaus gesetzlos, da es rein empirisch ist. Wer nunfragen würde: ist es doch also nicht wahr, daß das faktische An-schauen dem Denken in der Zeit vorausgeht? den würde ichzurückfragen: ist denn überhaupt in dieser ganzen Region desfaktischen Wissens Wahrheit und Realität? So wahr das Ganzeist, für so wahr mag auch dieser Umstand gelten; das Ganzenämlich ist nicht wahr. Wenn dein Ich sich zum höheren, dersittlichen Anschauung, erheben wird, dann erst wird es sich zumWahren erheben, und in diesem zur wahren Zeit, und dann wirdes erkennen, daß alles Frühere, welche Zeitverhältnisse es auchvorspiegelte, Nichts war, und darum auch in demselben keineZeit verging.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) اکنون نکته‌ی بعدی، که دامنه‌ی وسیعی دارد و آن را به تأملِ شما به‌ویژه توصیه می‌کنم. در شهودِ ترکیبیِ تفکر و شهودِ فاکتیک، دومی مقدم بر تفکر فرض می‌شود و اولی به‌مثابهٔ مؤخر شکل می‌گیرد. ما تاکنون این را به طور خاص دیده‌ایم؛ به ناگزیر در عام نیز باید چنین باشد. پس بسیار محتمل است که «من»، هنگامی که به شهودِ تفکرِ خود می‌رسد — که تنها از آن، به‌مثابهٔ شهودِ فاکتیکِ تکمیل‌شده، آغاز می‌کنیم — وضعیتی از خود را در شهودِ فاکتیکِ محض، از آنجا که هنوز تفکر نمی‌کرد و تمام متعلقاتِ تفکر را بدون تفکر درباره‌ی آن‌ها شهود می‌کرد، مقدم بر وضعیتِ کنونی فرض کند، و بدین سان توسعه‌ی تفکر را در زمانی متأخرتر بنهد. اینکه این زمان چقدر طولانی است و در چه نقطه‌زمانی‌ای از آن ممکن است تفکر را بنهد، قابل تعیین نیست و کاملاً بی‌قانون است، زیرا کاملاً تجربی است. حال هر کس که بپرسد: پس آیا این درست نیست که شهودِ فاکتیک در زمان مقدم بر تفکر است؟ از او بازمی‌پرسیدم: آیا اصلاً در این سراسرِ قلمروِ دانشِ فاکتیک، حقیقت و واقعیت وجود دارد؟ به همان اندازه که کل درست است، این امر نیز ممکن است معتبر تلقی شود؛ یعنی کل درست نیست. هنگامی که «منِ» شما به سوی [شهودِ] برتر، یعنی شهودِ اخلاقی، عروج کند، تازه در آن هنگام به سوی امرِ راستین عروج خواهد کرد، و در آن، به سوی زمانِ راستین، و آنگاه خواهد شناخت که تمامِ گذشته — هر مناسباتِ زمانی‌ای که وانمود می‌کرد — نیستی بوده است و از این رو در آن نیز هیچ زمانی سپری نشده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Nun die folgende Bemerkung, die weit greift, und die ichIhrer Ueberlegung besonders empfehle. In der synthetischen An-schauung des Denkens und der faktischen Anschauung wird dieletztere dem Denken vorausgesetzt, und jenes gebildet als nach-kommend. So haben wir es bisher im Besonderen ersehen; somuß es wohl auch sein im Allgemeinen. Es mag darum wohlsein, dass das Ich, wenn es zur Anschauung seines Denkenskommt, wovon allein, als der vollendeten faktischen Anschauung,wir ausgehen, einen Zustand seiner selbst im bloßen faktischenAnschauen, da es noch nicht dachte, und alle die Gegenständedes Denkens anschaute, ohne sie zu denken, dem jetzigen Zustandevoraussetzt, und so die Entwicklung des Denkens setzt in einespätere Zeit. Welche lange Zeit, und in welchen Zeitpunkt der-selben es erst setzen möge das Denken, läßt sich nicht angeben, 355 und ist durchaus gesetzlos, da es rein empirisch ist. Wer nunfragen würde: ist es doch also nicht wahr, dass das faktische An-schauen dem Denken in der Zeit vorausgeht? den würde ichzurückfragen: ist denn überhaupt in dieser ganzen Region desfaktischen Wissens Wahrheit und Realität? So wahr das Ganzeist, für so wahr mag auch dieser Umstand gelten; das Ganzenämlich ist nicht wahr. Wenn dein Ich sich zum höheren, dersittlichen Anschauung, erheben wird, dann erst wird es sich zumWahren erheben, und in diesem zur wahren Zeit, und dann wirdes erkennen, dass alles Frühere, welche Zeitverhältnisse es auchvorspiegelte, Nichts war, und darum auch in demselben keineZeit verging.",
+    "terms_used": [
+      "ترکیبی",
+      "شهود",
+      "من",
+      "واقعیت",
+      "نیستی"
+    ],
+    "review_notes": "اصلاح خطای تایپی (به نهد -> بنهد) و تصحیح اخلاقیات عینی به اخلاقیات."
   },
   {
     "id": "FNW1-p01032",
@@ -17480,8 +17519,17 @@
     "work": "FNW1",
     "edition_ref": "S. 355",
     "de": "6) Das beschriebene Bild war Bild des Denkens als der An-schauung eines Gesetzes, auch nur der Form nach. Es war diebloße Folge in der Einheit einer Anschauung dargestellt. Nunmuß doch ein Gesetz sein, welches diese Folge (a + b + c) setzt,das selbst Grund ist einer solchen Folge. Oder anders: jetzt istdas Gesetz nur überhaupt in seinem Resultate angeschaut, in derFolge; und über diese Folge, dies Beieinander des Mannigfal-tigen, hat weder die Anschauung noch die Reproduktion sich er-hoben. Das Gesetz in seiner Einheit ist darum noch gar nichtangeschaut; in seiner Einheit wäre es unabhängig von der ganzenFolge, und wäre das, durch dessen Gesetztsein die Folge gesetztwäre, als Apriorisches, ohne erst des Faktums der Anschauungzu bedürfen. Fassen Sie diesen feinen Unterschied indessen, erwird bald klar werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) تصویرِ توصیف‌شده، تصویرِ تفکر به‌مثابهٔ شهودِ یک قانون بود، آن هم صرفاً به لحاظِ صورت. این تصویر به‌مثابهٔ توالیِ محض در وحدتِ یک شهود ارائه شده بود. اکنون با این حال باید قانونی وجود داشته باشد که این توالی (a + b + c) را بنهد، و خود بنیادِ چنین توالی‌ای باشد. یا به بیان دیگر: اکنون قانون صرفاً در نتیجه‌ی خود شهود شده است، در توالی؛ و نه شهود و نه بازتولید بر فرازِ این توالی و این همنشینیِ کثرت نرفته‌اند. از این رو، قانون در وحدتِ خود هنوز اصلاً شهود نشده است؛ در وحدتِ خود، قانون مستقل از کلِ توالی خواهد بود و چیزی خواهد بود که به واسطه‌ی نهاده‌بودنِ آن، توالی به‌مثابهٔ امری پیشینی نهاده شده است، بدون آنکه حتی نیازی به فاکتِ شهود داشته باشد. با این حال، این تمایزِ دقیق را دریابید، که به زودی روشن خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "6) Das beschriebene Bild war Bild des Denkens als der An-schauung eines Gesetzes, auch nur der Form nach. Es war diebloße Folge in der Einheit einer Anschauung dargestellt. Nunmuß doch ein Gesetz sein, welches diese Folge (a + b + c) setzt,das selbst Grund ist einer solchen Folge. Oder anders: jetzt istdas Gesetz nur überhaupt in seinem Resultate angeschaut, in derFolge; und über diese Folge, dies Beieinander des Mannigfal-tigen, hat weder die Anschauung noch die Reproduktion sich er-hoben. Das Gesetz in seiner Einheit ist darum noch gar nichtangeschaut; in seiner Einheit wäre es unabhängig von der ganzenFolge, und wäre das, durch dessen Gesetztsein die Folge gesetztwäre, als Apriorisches, ohne erst des Faktums der Anschauungzu bedürfen. Fassen Sie diesen feinen Unterschied indessen, erwird bald klar werden.",
+    "terms_used": [
+      "صورت",
+      "وحدت",
+      "شهود",
+      "بنیاد",
+      "تمایز"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p01033",
@@ -17489,8 +17537,17 @@
     "work": "FNW1",
     "edition_ref": "S. 355",
     "de": "Zuvörderst: ein eigentlich qualitatives Sein der Erscheinung,darum ein dieses Sein ausdrückendes wahres Gesetz, kann indieser ganzen Region nicht vorkommen. Es ist darum ganz klar,daß auch hier das Gesetz nur heraustritt in seiner Form, als ab-solute Einheit und Einfachheit, als Grund des Mannigfaltigen:aber das ist das Besondere und Neue, daß dies Gesetz eine ob-jektive und für sich bestehende Einheit wird, als Grund des Man-nigfaltigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست: یک هستیِ فی‌الجمله کیفیِ پدیدار، و از این رو یک قانونِ راستینِ بیان‌کننده‌ی این هستی، نمی‌تواند در سراسرِ این قلمرو رخ دهد. از این رو کاملاً روشن است که در اینجا نیز قانون صرفاً در صورتِ خود، به‌مثابهٔ وحدت و سادگیِ مطلق، به‌مثابهٔ بنیادِ کثرت بیرون می‌آید: اما نکته‌ی خاص و بدیع این است که این قانون به‌مثابهٔ بنیادِ کثرت، به وحدتی عینی و قائم‌بالخود تبدیل می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst: ein eigentlich qualitatives Sein der Erscheinung,darum ein dieses Sein ausdrückendes wahres Gesetz, kann indieser ganzen Region nicht vorkommen. Es ist darum ganz klar,dass auch hier das Gesetz nur heraustritt in seiner Form, als ab-solute Einheit und Einfachheit, als Grund des Mannigfaltigen:aber das ist das Besondere und Neue, dass dies Gesetz eine ob-jektive und für sich bestehende Einheit wird, als Grund des Man-nigfaltigen.",
+    "terms_used": [
+      "هستی",
+      "پدیدار",
+      "صورت",
+      "وحدت",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p01034",
@@ -17498,8 +17555,16 @@
     "work": "FNW1",
     "edition_ref": "S. 355",
     "de": "Sodann: wie soll es zur Darstellung des Gesetzes in dieserForm kommen? Denn in der Schilderung der bisherigen An- 356 - schauung lag dies auf keine Weise. Antwort: Wenn das Denkenverstanden würde aus seinem Grunde. Aber alles Denken, wel-ches hier liegt, muß verstanden werden können, denn alles istSelbstanschauung des Ich. Darin hängt Alles zusammen, undauf diese Ichanschauung muß Alles zurückgeführt werden können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سپس: چگونه باید به ارائه‌ی قانون در این صورت نایل آمد؟ زیرا در توصیفِ شهودِ پیشین، این امر به هیچ وجه وجود نداشت. پاسخ: اگر تفکر از بنیادِ خود فهمیده شود. اما همه‌ی تفکری که در اینجا قرار دارد، باید قابل‌فهم باشد، زیرا همه‌چیز خودشهودیِ «من» است. همه‌چیز در اینجا به هم پیوسته است و همه‌چیز باید بتواند به این خودشهودی بازگردانده شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sodann: wie soll es zur Darstellung des Gesetzes in dieserForm kommen? Denn in der Schilderung der bisherigen An- 356 - schauung lag dies auf keine Weise. Antwort: Wenn das Denkenverstanden würde aus seinem Grunde. Aber alles Denken, wel-ches hier liegt, muß verstanden werden können, denn alles istSelbstanschauung des Ich. Darin hängt Alles zusammen, undauf diese Ichanschauung muß Alles zurückgeführt werden können.",
+    "terms_used": [
+      "صورت",
+      "شهود",
+      "بنیاد",
+      "من"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p01035",
@@ -17507,8 +17572,16 @@
     "work": "FNW1",
     "edition_ref": "S. 356",
     "de": "7) Wenn nun auf diese Weise das Gesetz als Gesetz verstan-den würde, was gäbe es für ein Bild? Ein Gesetz, welchesunmittelbar in und durch sein bloßes Sein setzt seine Folge (wiedies hier sich verhält, da die Folge sogar ohne Gesetz angeschautist, denn das Gesetz wird aus ihr verstanden), heißt Kraft; dieeben schlechthin ist, weil sie ist, in einer faktischen Anschauung,und zufolge welcher das Mannigfaltige nothwendig Eins ist: dar-um Naturkraft, und die Einheit des Mannigfaltigen in derAnschauung als die Folge davon wäre Produkt der Naturkraft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۷) اگر بدین سان قانون به‌مثابهٔ قانون فهمیده شود، چه تصویری به دست خواهد داد؟ قانونی که مستقیماً در و به واسطه‌ی هستیِ محضِ خود، توالیِ خود را می‌نهد (چنان‌که در اینجا چنین است، چرا که توالی حتی بدون قانون شهود شده است، زیرا قانون از آن فهمیده می‌شود)، نیرو نامیده می‌شود؛ نیرویی که به صرفِ اینکه هست، در یک شهودِ فاکتیک مطلقاً وجود دارد، و در پیِ آن کثرت به ناگزیر واحد است: از این رو نیروی طبیعی است، و وحدتِ کثرت در شهود به‌مثابهٔ توالیِ آن، فرآورده‌ی نیروی طبیعی خواهد بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "7) Wenn nun auf diese Weise das Gesetz als Gesetz verstan-den würde, was gäbe es für ein Bild? Ein Gesetz, welchesunmittelbar in und durch sein bloßes Sein setzt seine Folge (wiedies hier sich verhält, da die Folge sogar ohne Gesetz angeschautist, denn das Gesetz wird aus ihr verstanden), heißt Kraft; dieeben schlechthin ist, weil sie ist, in einer faktischen Anschauung,und zufolge welcher das Mannigfaltige nothwendig Eins ist: dar-um Naturkraft, und die Einheit des Mannigfaltigen in derAnschauung als die Folge davon wäre Produkt der Naturkraft.",
+    "terms_used": [
+      "هستی",
+      "شهود",
+      "وحدت",
+      "فرآورده"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW1-p01036",
