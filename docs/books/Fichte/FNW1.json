@@ -16522,8 +16522,20 @@
     "work": "FNW1",
     "edition_ref": "S. 331",
     "de": "Die gemeine Logik, welche erst das Denken von der An-schauung trennte, reißt nun auch diese drei Stücke des Denkens,Begriff, Urtheil und Schluß, auseinander, und behandelt sie inbesonderen Abschnitten. Durch diese Trennung macht sie nunihre besonderen Abschnitte, die ja nur auf dem Boden der ge-sammten Einheit ruhen, bodenlos und unverständlich, und kommt,da der organische Zusammenhang sich doch in der faktischen Er-scheinung nicht verläugnet, in Verwirrungen, Verwechselungenund Wiederholungen. Z. B. die Logiker lassen die Begriffe, alsden ersten abgesonderten Theil ihrer Wissenschaft, entstehen durchAbstraktion. Es ist in der faktischen Anschauung gegeben z. B.ein Pferd, als unbestimmtes Etwas: ich zerlege nun seine Merk-male, finde, daß es ähnlich ist dem und dem anderen, welchesich schon mehrmals bemerkt habe, und nenne nun das also An-geschaute ein Pferd. Hätten sie nicht zerrissen, hätten sie gewußt,daß der Begriff, hier des Pferdes, nur ist im Begreifen einesEtwas als Pferdes, d. h. im Urtheilen, daß es ein Pferd sei;so wären sie auf diese abgeschmackte Ableitung gar nicht gekom-men. Hätten sie aber dies ursprüngliche Sein des Begriffslediglich im ursprünglichen Begreifen selbst aufgefunden; so wür-den sie auch wohl entdeckt haben, daß diesem Begreifen und Ver-stehen, als solchem, ein Gesetz zu Grunde liegen müsse; daß dasganze Begreifen des Pferdes so einhergehen müsse; ein Solches,so Bestimmtes ist ein Pferd; nun ist das in faktischer AnschauungGegebene also bestimmt, mithin ist es ein Pferd.",
-    "fa": "",
-    "status": "pending"
+    "fa": "منطق عام، که نخست تفکر را از شهود جدا کرد، اکنون این سه رکن تفکر یعنی مفهوم، حکم و قیاس را نیز از هم می‌گسلد و آن‌ها را در بخش‌های مجزایی بررسی می‌کند. این منطق از طریق این جداسازی، بخش‌های مجزای خود را که تنها بر بستر وحدتِ تام استوارند، بی‌بنیاد و نامفهوم می‌سازد و از آنجا که پیوستگی ارگانیک در پدیدارِ واقعی انکارناپذیر است، به سردرگمی‌ها، خلط‌ها و تکرارها دچار می‌شود. برای مثال، منطق‌دانان مفاهیم را، به عنوان نخستین بخش جداافتاده‌ی علم خود، از طریق انتزاع به ظهور می‌رسانند. در شهودِ واقعی چنین چیزی داده شده است، مثلاً یک اسب به مثابه چیزی نامتعین: حال من ویژگی‌های آن را تجزیه می‌کنم، می‌یابم که این اسب شبیه این و آن چیز دیگری است که پیش‌تر چندین بار ملاحظه کرده‌ام، و اکنون آنچه را بدین‌گونه مورد شهود قرار گرفته، اسب می‌نامم. اگر آن‌ها این پیوند را از هم نمی‌دردیدند، اگر می‌دانستند که مفهوم، که در اینجا مفهوم اسب است، تنها در فهمیدنِ چیزی به عنوان اسب، یعنی در حکم کردن به اینکه آن چیزی اسب است، وجود دارد؛ در این صورت هرگز به این استنتاج مزخرف نمی‌رسیدند. اما اگر آن‌ها این هستیِ اصیل مفهوم را صرفاً در خودِ فهمیدنِ اصیل کشف کرده بودند؛ در این صورت احتمالاً کشف می‌کردند که قانون معینی باید مبنای این فهمیدن و درک کردن، به عنوان امری قائم‌بالذات، قرار گیرد؛ که کلِ فهمِ اسب باید چنین پیش برود: چنین چیزی، با چنین تعینی، اسب است؛ حال آنچه در شهودِ واقعی داده شده چنین متعین است، بنابراین آن یک اسب است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die gemeine Logik, welche erst das Denken von der An-schauung trennte, reißt nun auch diese drei Stücke des Denkens,Begriff, Urteil und Schluss, auseinander, und behandelt sie inbesonderen Abschnitten. Durch diese Trennung macht sie nunihre besonderen Abschnitte, die ja nur auf dem Boden der ge-sammten Einheit ruhen, bodenlos und unverständlich, und kommt,da der organische Zusammenhang sich doch in der faktischen Er-scheinung nicht verläugnet, in Verwirrungen, Verwechselungenund Wiederholungen. Z. B. die Logiker lassen die Begriffe, alsden ersten abgesonderten Teil ihrer Wissenschaft, entstehen durchAbstraktion. Es ist in der faktischen Anschauung gegeben z. B.ein Pferd, als unbestimmtes Etwas: ich zerlege nun seine Merk-male, finde, dass es ähnlich ist dem und dem anderen, welchesich schon mehrmals bemerkt habe, und nenne nun das also An-geschaute ein Pferd. Hätten sie nicht zerrissen, hätten sie gewußt,dass der Begriff, hier des Pferdes, nur ist im Begreifen einesEtwas als Pferdes, d. h. im Urteilen, dass es ein Pferd sei;so wären sie auf diese abgeschmackte Ableitung gar nicht gekom-men. Hätten sie aber dies ursprüngliche Sein des Begriffslediglich im ursprünglichen Begreifen selbst aufgefunden; so wür-den sie auch wohl entdeckt haben, dass diesem Begreifen und Ver-stehen, als solchem, ein Gesetz zu Grunde liegen müsse; dass dasganze Begreifen des Pferdes so einhergehen müsse; ein Solches,so Bestimmtes ist ein Pferd; nun ist das in faktischer AnschauungGegebene also bestimmt, mithin ist es ein Pferd.",
+    "terms_used": [
+      "شهود",
+      "مفهوم",
+      "حکم",
+      "قیاس",
+      "وحدت",
+      "پدیدار",
+      "انتزاع",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00976",
@@ -16531,8 +16543,15 @@
     "work": "FNW1",
     "edition_ref": "S. 331",
     "de": "Hätten sie aber einmal dies begriffen, so würde die Ver-wunderung, woher denn der maior: ein so und so Bestimmtesist Pferd, komme, sie ohne Zweifel zu der Erkenntniß getriebenhaben, daß das Denken überhaupt sei eine Anschauung absoluterGesetze, nach denen das Faktum sich richtet, die aber selbst nichtFaktum sind; und so hätte ihnen das klare Licht aufgehen könnenüber das übersinnliche Wesen des Denkens und damit die Trans-scendentalphilosophie. Die Zerreißung ihres Gegenstandes allein verdeckte ihnen vollends alles Licht, das allenfalls noch aus ihnenselbst heraus sie hätte ergreifen können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اگر آن‌ها یک بار این امر را درمی‌یافتند، بدون شک شگفتی از اینکه صغری و کبری از کجا می‌آیند (مثلاً اینکه «هرآنچه چنین و چنان متعین است، اسب است» از کجا می‌آید)، آن‌ها را به سوی این شناخت هدایت می‌کرد که تفکر به‌طور کلی شهودِ قوانین مطلق است که واقعیت مطابق آن‌ها تنظیم می‌شود، اما خودِ این قوانین واقعیت نیستند؛ و بدین‌ترتیب نور روشنی درباره ذاتِ متعالی تفکر و در نتیجه درباره فلسفه استعلایی بر آن‌ها می‌تابید. از‌هم‌دریده‌شدنِ موضوعِ آن‌ها به‌تنهایی تمام نوری را که در هر حال می‌توانست از درونِ خودشان آن‌ها را دربرگیرد، کاملاً پنهان کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hätten sie aber einmal dies begriffen, so würde die Ver-wunderung, woher denn der maior: ein so und so Bestimmtesist Pferd, komme, sie ohne Zweifel zu der Erkenntnis getriebenhaben, dass das Denken überhaupt sei eine Anschauung absoluterGesetze, nach denen das Faktum sich richtet, die aber selbst nichtFaktum sind; und so hätte ihnen das klare Licht aufgehen könnenüber das übersinnliche Wesen des Denkens und damit die Trans-scendentalphilosophie. Die Zerreißung ihres Gegenstandes allein verdeckte ihnen vollends alles Licht, das allenfalls noch aus ihnenselbst heraus sie hätte ergreifen können.",
+    "terms_used": [
+      "شهود",
+      "ذات",
+      "نور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00977",
@@ -16540,8 +16559,14 @@
     "work": "FNW1",
     "edition_ref": "S. 332",
     "de": "Wir werden im Verfolg noch auf andere mannigfache Folgendieser Zerreißung treffen. (Wir haben die organische Einheitschon vorher zum Grunde gelegt, und sind wohl sicher, sie nichtzu vergessen. Wir können darum in unserer Kritik jener Ein-theilung wohl ohne Gefahr folgen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما در ادامه باز هم به پیامدهای گوناگونِ دیگرِ این ازهم‌دردندگی خواهیم رسید. (ما از پیش وحدتِ ارگانیک را بنیاد هستی قرار داده‌ایم و کاملاً مطمئن هستیم که آن را فراموش نکنیم. از این رو می‌توانیم در نقدِ خود با خیال راحت از آن دسته‌بندی پیروی کنیم.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir werden im Verfolg noch auf andere mannigfache Folgendieser Zerreißung treffen. (Wir haben die organische Einheitschon vorher zum Grunde gelegt, und sind wohl sicher, sie nichtzu vergessen. Wir können darum in unserer Kritik jener Ein-theilung wohl ohne Gefahr folgen).",
+    "terms_used": [
+      "وحدت",
+      "بنیاد هستی"
+    ],
+    "review_notes": "اصلاح اصطلاح بنیاد هستی مطابق واژه‌نامه"
   },
   {
     "id": "FNW1-p00978",
@@ -16549,8 +16574,16 @@
     "work": "FNW1",
     "edition_ref": "S. 332",
     "de": "5) In der Lehre von Begriffen unterhält nun die Logik zu-vörderst über die Entstehung der Begriffe. Wir haben das Den-ken überhaupt schon entstehen sehen aus dem absoluten Gesetzedes Seins der Erscheinung, und es als solches begriffen. Waswir etwa noch von anderen, besonderen Denkformen zu begreifennöthig haben, wird, wo wir es bedürfen, aus diesem Principeohne Zweifel gleichfalls sich ergeben. Jene Ableitung der gemei-nen Logik aber haben wir schon ehemals, und so eben gänzlichabgewiesen. Sie wollen Begriffe haben ohne ein Begreifen.Dies ist eine greifliche Absurdität, und es wäre sehr schlimm,wenn ihnen die Ableitung solcher Begriffe gelänge.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) در آموزه‌ی مفاهیم، منطق اکنون پیش از هر چیز درباره پیدایش مفاهیم سخن می‌راند. ما از پیش دیده‌ایم که تفکر به‌طور کلی از قانون مطلقِ هستیِ پدیدار پدید می‌آید، و آن را به مثابه چنین امری فهمیده‌ایم. آنچه را که احتمالاً هنوز برای فهمیدنِ دیگر صورت‌های خاصِ تفکر نیاز داریم، در صورتِ نیاز، بدون شک از همین اصل نیز حاصل خواهد شد. اما ما آن استنتاجِ منطقِ عام را پیش‌تر و همین الآن به‌کل رد کرده‌ایم. آن‌ها مفاهیم را بدونِ فهمیدنِ آن‌ها می‌خواهند. این یک پوچیِ آشکار است، و بسیار تأسف‌بار خواهد بود اگر استنتاجِ چنین مفاهیمی برایشان موفقیت‌آمیز باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "5) In der Lehre von Begriffen unterhält nun die Logik zu-vörderst über die Entstehung der Begriffe. Wir haben das Den-ken überhaupt schon entstehen sehen aus dem absoluten Gesetzedes Seins der Erscheinung, und es als solches begriffen. Waswir etwa noch von anderen, besonderen Denkformen zu begreifennöthig haben, wird, wo wir es bedürfen, aus diesem Prinzipeohne Zweifel gleichfalls sich ergeben. Jene Ableitung der gemei-nen Logik aber haben wir schon ehemals, und so eben gänzlichabgewiesen. Sie wollen Begriffe haben ohne ein Begreifen.Dies ist eine greifliche Absurdität, und es wäre sehr schlimm,wenn ihnen die Ableitung solcher Begriffe gelänge.",
+    "terms_used": [
+      "مفهوم",
+      "هستی",
+      "پدیدار",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00979",
@@ -16558,8 +16591,13 @@
     "work": "FNW1",
     "edition_ref": "S. 332",
     "de": "Sodann suchen sie eine Klassifikation der verschiedenen Artender Begriffe aufzustellen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سپس آن‌ها به دنبال ارائه‌ی دسته‌بندیِ انواع مختلف مفاهیم هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sodann suchen sie eine Klassifikation der verschiedenen Artender Begriffe aufzustellen.",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00980",
@@ -16567,8 +16605,13 @@
     "work": "FNW1",
     "edition_ref": "S. 332",
     "de": "Endlich lehren sie in einem Kapitel vom Gebrauche der Be-griffe die Regeln der Definition und der Eintheilungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سرانجام آن‌ها در فصلی پیرامون کاربرد مفاهیم، قواعدِ تعریف و دسته‌بندی‌ها را آموزش می‌دهند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Endlich lehren sie in einem Kapitel vom Gebrauche der Be-griffe die Regeln der Definition und der Eintheilungen.",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00981",
@@ -16576,8 +16619,18 @@
     "work": "FNW1",
     "edition_ref": "S. 332",
     "de": "Was nun zuvörderst die Klassifikation der verschiedenen Artenvon Begriffen betrifft; so sieht es in allen Logiken, die mir zuGesichte gekommen sind, (wenn es andere gäbe, so würde manwohl Etwas davon vernommen haben,) so aus, als ob sie nurklassificirten um zu klassificiren, und dieses ihnen auferlegten Ge-schäfts sich zu erledigen. Warum und wozu, läßt eben Keinerdeutlich merken. In dieser Klassifikation scheint ihnen die Haupt-sache zu sein, Eintheilungsgründe, fundamenta divisionis, her-beizuschaffen, so viel sie sich nur ausdenken können. Doch sinddiese fundamenta divisionis selbst meistentheils ohne Fundament,und nun wird darnach eingetheilt, was denn nicht ermangelnkann, darunter zu passen. So theilt Platner (phil. Aphorism.§. 380.) die Begriffe ein 1) ihrem logischen, 2) ihrem wirklichenInhalte nach; der logische Inhalt oder die Form des Begriffes wird bestimmt theils absolut aus ihm selbst, theils relativ, d. h.durch das Verhältniß, in welchem man ihn mit anderen Begriffenbetrachtet u. s. w., ohne alle Ordnung. Anders die Kantianer.Sie haben die von Kant aufgestellten Kategorientafel; bei ihnenmuß daher alles nach den vier Grundformen einhergehen: Qua-lität, Quantität, Relation und Modalität; aber Modalität z.B. ist ja Resultat eines Urtheils. Begriff und Urtheil wirdhier also unter einander geworfen; und diese Eintheilungen derBegriffe sollen Eintheilungen alles Vorhandenen sein, de omniscibili et quibusdam aliis! Es ist eine Verwirrung sonderGleichen! Ich habe niemals die gute Laune über mich erhaltenkönnen, Ordnung in diese Verwirrung zu bringen, und ichwünsche irgend Einem nach mir bessere Geduld.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال، در ارتباط با دسته‌بندیِ انواع مختلف مفاهیم پیش از هر چیز باید گفت: در تمام منطق‌هایی که به چشم من خورده‌اند (اگر منطق‌های دیگری هم وجود داشتند، احتمالاً چیزی درباره‌شان به گوش می‌رسید)، کار به گونه‌ای است که گویی آن‌ها صرفاً برای دسته‌بندی‌کردن دسته‌بندی می‌کنند تا از این وظیفه‌ای که بر دوششان گذاشته شده خلاص شوند. هیچ‌کس به روشنی نمی‌داند چرا و برای چه. به نظر می‌رسد مسئله‌ی اصلیِ آن‌ها در این دسته‌بندی این است که بنیادهای دسته‌بندی (fundamenta divisionis) را به هر تعداد که می‌توانند تصور کنند، فراهم سازند. با این حال، خودِ این بنیادهای دسته‌بندی (fundamenta divisionis) اکثراً بدونِ بنیادند، و اکنون بر اساس آن‌ها دسته‌بندی صورت می‌گیرد تا هرآنچه را که نباید از قلم بیفتد، در آن جای دهند. مثلاً پلاتنر (در اثر «افکار فلسفی»، بند ۳۸۰) مفاهیم را دسته‌بندی می‌کند به ۱) محتوای منطقی‌شان، ۲) محتوای واقعی‌شان؛ محتوای منطقی یا صورتِ مفهوم، تا حدی به‌طور مطلق از درونِ خودِ آن تعیین می‌شود و تا حدی به‌طور نسبی، یعنی از طریق نسبتی که انسان آن را با مفاهیم دیگر در نظر می‌گیرد و غیره، بدون هیچ‌گونه نظمی. کانت‌گرایان به گونه‌ای دیگر عمل می‌کنند. آن‌ها جدول مقولاتِ ارائه‌شده توسط کانت را دارند؛ بنابراین نزد آن‌ها همه چیز باید بر اساس چهار صورتِ پایه پیش برود: کمیت، کیفیت، نسبت و جهت؛ اما جهت (Modalität)، برای مثال، خود نتیجه‌ی یک حکم است. بنابراین در اینجا مفهوم و حکم با یکدیگر خلط می‌شوند؛ و این دسته‌بندی‌های مفاهیم قرار است دسته‌بندیِ تمامِ امورِ موجود باشد، از هرآنچه قابل شناخت است و برخی امور دیگر! این سردرگمی بی‌سابقه‌ای است! من هرگز نتوانسته‌ام روحیه‌ی خوبی برای نظم‌دادن به این سردرگمی در خودم ایجاد کنم، و برای هرکس پس از خودم صبرِ بیشتری آرزو می‌کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was nun zuvörderst die Klassifikation der verschiedenen Artenvon Begriffen betrifft; so sieht es in allen Logiken, die mir zuGesichte gekommen sind, (wenn es andere gäbe, so würde manwohl Etwas davon vernommen haben,) so aus, als ob sie nurklassificirten um zu klassificiren, und dieses ihnen auferlegten Ge-schäfts sich zu erledigen. Warum und wozu, läßt eben Keinerdeutlich merken. In dieser Klassifikation scheint ihnen die Haupt-sache zu sein, Eintheilungsgründe, fundamenta divisionis, her-beizuschaffen, so viel sie sich nur ausdenken können. Doch sinddiese fundamenta divisionis selbst meistentheils ohne Fundament,und nun wird darnach eingetheilt, was denn nicht ermangelnkann, darunter zu passen. So theilt Platner (phil. Aphorism.§. 380.) die Begriffe ein 1) ihrem logischen, 2) ihrem wirklichenInhalte nach; der logische Inhalt oder die Form des Begriffes wird bestimmt theils absolut aus ihm selbst, theils relativ, d. h.durch das Verhältniß, in welchem man ihn mit anderen Begriffenbetrachtet u. s. w., ohne alle Ordnung. Anders die Kantianer.Sie haben die von Kant aufgestellten Kategorientafel; bei ihnenmuß daher alles nach den vier Grundformen einhergehen: Qua-lität, Quantität, Relation und Modalität; aber Modalität z.B. ist ja Resultat eines Urteils. Begriff und Urteil wirdhier also unter einander geworfen; und diese Eintheilungen derBegriffe sollen Eintheilungen alles Vorhandenen sein, de omniscibili et quibusdam aliis! Es ist eine Verwirrung sonderGleichen! Ich habe niemals die gute Laune über mich erhaltenkönnen, Ordnung in diese Verwirrung zu bringen, und ichwünsche irgend Einem nach mir bessere Geduld.",
+    "terms_used": [
+      "مفهوم",
+      "محتوا",
+      "صورت",
+      "مقولات",
+      "کمیت",
+      "حکم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00982",
@@ -16585,8 +16638,17 @@
     "work": "FNW1",
     "edition_ref": "S. 333",
     "de": "Ich muß darum nothgedrungen diese Klassifikation der Be-griffe auf sich beruhen lassen. Interessanter ist es, zu verstehen,was sie dabei beabsichtigen mögen. Offenbar eine erschöpfendeUebersicht des ganzen Denkvermögens in seiner organischen Ein-heit: dies wollen sie durch ihr Klassificiren auf gutes Glück er-reichen. Die Weisen möglicher Klassifikation, denken sie, seiendoch leichter gefunden, als die der Klassen; hätte man aber denersten, so ergäben sich die zweiten, und wenn man auf das Vor-handene hinsähe, auch seinen Inhalt mitnimmt; so werde sichwohl endlich einmal Vollständigkeit ergeben. Weil sie sich aberdoch vor ihrem eigenen Gewissen nicht läugnen können, wie diesausfällt; so lassen sie die wahre Absicht nicht merken, oder wer-den vielmehr verhindert, sie selbst klar einzusehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو من ناگزیر باید این دسته‌بندیِ مفاهیم را به حال خود رها کنم. جالب‌تر آن است که بفهمیم آن‌ها در این کار چه هدفی را دنبال می‌کنند. آشکار است که هدفِ آن‌ها چشم‌اندازی جامع از کلِ توانِ تفکر در وحدتِ ارگانیک آن است: آن‌ها می‌خواهند از طریق دسته‌بندیِ خود و با اقبالِ نیک به این هدف دست یابند. آن‌ها می‌اندیشند که روش‌های دسته‌بندیِ ممکن را راحت‌تر می‌توان یافت تا خودِ دسته‌ها را؛ اما اگر روشِ نخست به دست آید، دسته‌های دوم نیز حاصل خواهند شد، و اگر انسان به امورِ موجود نظر کند، محتوای آن‌ها را نیز به همراه می‌آورد؛ پس سرانجام کمال نیز پدیدار خواهد شد. اما از آنجا که آن‌ها در برابر وجدانِ خود نمی‌توانند انکار کنند که اوضاع چگونه پیش رفته است، هدفِ واقعی را آشکار نمی‌سازند یا بیشتر از اینکه خودشان به روشنی آن را درک کنند، منع می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich muß darum nothgedrungen diese Klassifikation der Be-griffe auf sich beruhen lassen. Interessanter ist es, zu verstehen,was sie dabei beabsichtigen mögen. Offenbar eine erschöpfendeUebersicht des ganzen Denkvermögens in seiner organischen Ein-heit: dies wollen sie durch ihr Klassificiren auf gutes Glück er-reichen. Die Weisen möglicher Klassifikation, denken sie, seiendoch leichter gefunden, als die der Klassen; hätte man aber denersten, so ergäben sich die zweiten, und wenn man auf das Vor-handene hinsähe, auch seinen Inhalt mitnimmt; so werde sichwohl endlich einmal Vollständigkeit ergeben. Weil sie sich aberdoch vor ihrem eigenen Gewissen nicht läugnen können, wie diesausfällt; so lassen sie die wahre Absicht nicht merken, oder wer-den vielmehr verhindert, sie selbst klar einzusehen.",
+    "terms_used": [
+      "مفهوم",
+      "وحدت",
+      "محتوا",
+      "پدیدار",
+      "وجدان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00983",
@@ -16594,8 +16656,16 @@
     "work": "FNW1",
     "edition_ref": "S. 333",
     "de": "Wir rühmen uns, das Denken a priori eingesehen zu haben,hervorgehend aus seinem Gesetze. So gewiß diese Einsicht Ein-sicht war, in der geschlossenen Form des Bildes, so gewiß habenwir ein Geschlossenes und Vollendetes hervorgehen sehen. Eskann sich im Denken nichts Neues erzeugen; das Denken ist.Für uns ist das Denken ein Ganzes, wir müssen darum sehrleicht, vermittelst unserer Deduktion, der Logik diese erschöpfendeUebersicht des Denkens leisten können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما به خود می‌بالیم که تفکر را به نحو پیشینی درک کرده‌ایم که از قانون خود برمی‌خیزد. به همان اندازه که این بینش، بینشی در صورتِ بسته و تمام‌شده‌ی تصویر بود، به همان اندازه نیز دیده‌ایم که امری بسته و کامل سر برمی‌آورد. هیچ چیز تازه‌ای نمی‌تواند در تفکر تولید شود؛ تفکر هست. برای ما تفکر یک کل است، از این رو باید بتوانیم به بسیار آسانی، به واسطه استنتاج خود، این چشم‌انداز جامع از تفکر را به منطق عرضه کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir rühmen uns, das Denken a priori eingesehen zu haben,hervorgehend aus seinem Gesetze. So gewiß diese Einsicht Ein-sicht war, in der geschlossenen Form des Bildes, so gewiß habenwir ein Geschlossenes und Vollendetes hervorgehen sehen. Eskann sich im Denken nichts Neues erzeugen; das Denken ist.Für uns ist das Denken ein Ganzes, wir müssen darum sehrleicht, vermittelst unserer Deduktion, der Logik diese erschöpfendeUebersicht des Denkens leisten können.",
+    "terms_used": [
+      "پیشینی",
+      "صورت",
+      "استنتاج",
+      "منطق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00984",
@@ -16603,8 +16673,21 @@
     "work": "FNW1",
     "edition_ref": "S. 333",
     "de": "Unter anderen auch darum war die gemeine Logik ihrer Sa-che nicht sicher, und getraute sich darum nicht hervor mit einer Entscheidung; die wir hier versprechen. Wie war jedoch unserDenken geschlossen? Die Hauptgegensätze in unserer Uebersichtwaren das durch den Inhalt des Denkens selbst gesetzte Ich, miteinem inneren und äusseren Sinne; sodann ein durch diebloße Fakticität des Denkens gesetzter Inhalt der faktischen An-schauung, mithin des Sinnes, welcher Inhalt jedoch, weil dasSein der Erscheinung Eins ist und schlechthin bleibt, auch dersel-bige bleibt: kurz die gesammte Sinnlichkeit. Wir habendarum die Denkbilder oder Begriffe des Ich in der Sinnlichkeit.Unter den letztern haben wir die Begriffe der verschiedenen Sinneselbst und der der besonderen Bestimmungen jedes besonderenSinnes. Also der Hauptgegensatz ist reines Denken, dessenQualität aus einem erkannten Gesetze hervorgeht, und empiri-sches, dessen Qualität nicht aus dem Gesetze eingesehen wird,sondern wovon bloß eingesehen wird, daß es sein muß. Aber estritt hier, noch eine Art der Begriffe in die Mitte. Das be-stimmte faktische Bild bringt mit sich eine Raumausdehnung.Dieser ist das Bild des Bildes überhaupt, nichts Empirisches,sondern ein absolut durch das formale Sein der Erscheinung Ge-gebenes. Aber die sinnliche Qualität ist immer auf eine beson-dere Weise innerhalb des Raumes begränzt. Also es ist, alsdritte Klasse, noch das Bild des Raumes überhaupt und dermöglichen Begränzungen innerhalb des Raumes. Im Vorbeigehen:1) Es ist Kant einmal der Ausdruck entwischt: der Raum seiForm unserer Anschauung, und es lasse sich wohl die Anschau-ung eines Wesens denken, das diese Form nicht habe. Was ermit dem Letztern gemeint habe, zu erklären, würde uns zu weitführen. (Er setzte die intellectuelle Anschauung der empirischenentgegen, und kann wohl bei jenem Wesen an Gott gedacht ha-ben). Aber das Unser, da kamen seine Nachfolger darüber,und fragten: wer sind denn die Wir? Etwa Endlichkeit, fakti-sche Bildlichkeit der Erscheinung überhaupt? Nein; wir sind be-scheiden! Menschen, Form der menschlichen Anschauung sei derRaum, sollte Kant gesagt haben, ungeachtet er es keineswegsgesagt hatte. Ob es aber wahr wäre, wer wollte sich der Prü-fung unterstehen, denn Kant hatte es ja gesagt! Ein Kräftiger sagte gar, der Raum sei Anschauungsform nur für dieses Leben,im Himmel keineswegs, dort würden wir des Raumes und auchder Zeit, die er als Zugabe ihm noch beifügte, überhoben sein,und dies wurde mit einer Stelle aus der Offenbarung Johannisbelegt, damit es doch ja nicht zweideutig bliebe, woher die Weis-heit eigentlich stamme.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از جمله به همین دلیل بود که منطق عام نسبت به امرِ خود مطمئن نبود و جرئت نمی‌کرد با تصمیمی پیش قدم شود که ما در اینجا وعده آن را می‌دهیم. با این حال، تفکر ما چگونه بسته بود؟ تقابل‌های اصلی در چشم‌انداز ما عبارت بودند از: منِ نهاده‌شده به واسطه خودِ محتوای تفکر، با حسی درونی و بیرونی؛ سپس محتوایی از شهودِ واقعه‌مند، و در نتیجه از حس، که به واسطه صرفِ واقعیت‌بودگیِ تفکر نهاده شده است؛ اما این محتوا، از آنجا که هستیِ پدیدار یکی است و کماکان مطلقاً چنین می‌ماند، همان نیز می‌ماند: به کوتاهیِ سخن، کلِ حسانیت. از این رو ما تصاویرِ تفکری یا همان مفاهیمِ من را در حسانیت داریم. در میان مفاهیم اخیر، مفاهیم خودِ حس‌های گوناگون و مفاهیمِ تعیّن‌های خاصِ هر حسِ خاص را داریم. بنابراین، تقابل اصلی عبارت است از: تفکرِ محض که کیفیت آن از یک قانونِ شناخته‌شده برمی‌خیزد، و تفکرِ تجربی که کیفیت آن از قانون درک نمی‌شود، بلکه صرفاً به این نحو درک می‌شود که باید باشد. اما گونه‌ای دیگر از مفاهیم نیز در این میان پدیدار شد. تصویرِ واقعه‌مندِ معین، گستره‌ای مکانی را به همراه می‌آورد. این همان تصویرِ تصویر به طور کلی است، امری تجربی نیست، بلکه امری است که مطلقاً از طریقِ هستیِ صوریِ پدیدار داده شده است. اما کیفیتِ حسی همواره به شیوه‌ای خاص در درون فضا محدود است. بنابراین، به عنوان طبقه سوم، هنوز تصویرِ فضا به طور کلی و محدودیت‌های ممکن در درون فضا وجود دارد. در گذر: ۱) این عبارت یک بار از دهان کانت دررفت که: فضا صورتِ شهودِ ماست، و می‌توان شهودِ موجودی را اندیشید که این صورت را نداشته باشد. توضیح اینکه او با امر اخیر چه منظوری داشته است، ما را به راه دور می‌کِشد. (او شهودِ عقلی را در تقابل با شهودِ تجربی قرار داد و احتمالاً در مورد آن موجود به خدا اندیشیده است). اما پیروان او از راه رسیدند و پرسیدند: پس «ما» کیانیم؟ آیا مضاف بر انتهاییت، تصویروارگیِ واقعه‌مندِ پدیدار به طور کلی است؟ نه؛ ما متواضعیم! کانت باید گفته باشد که فضا صورتِ شهودِ انسانی است، علی‌رغم اینکه او به هیچ وجه چنین چیزی نگفته بود. اما اگر این امر صادق می‌بود، چه کسی جرئت می‌کرد به آزمون آن تن دهد، چرا که کانت آن را گفته بود! شخصِ نیرومندی حتی گفت که فضا صرفاً برای همین زندگی صورتِ شهود است، اما در بهشت به هیچ وجه چنین نیست، بلکه در آنجا ما از فضا و نیز زمانی که او به عنوان افزوده به آن اضافه کرده بود، بی‌نیاز خواهیم بود، و این امر با بندی از وحی یوحنا مدلل گشت تا به هیچ وجه مبهم نماند که این حکمت در واقع از کجا سرچشمه گرفته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Unter anderen auch darum war die gemeine Logik ihrer Sa-che nicht sicher, und getraute sich darum nicht hervor mit einer Entscheidung; die wir hier versprechen. Wie war jedoch unserDenken geschlossen? Die Hauptgegensätze in unserer Uebersichtwaren das durch den Inhalt des Denkens selbst gesetzte Ich, miteinem inneren und äusseren Sinne; sodann ein durch diebloße Fakticität des Denkens gesetzter Inhalt der faktischen An-schauung, mithin des Sinnes, welcher Inhalt jedoch, weil dasSein der Erscheinung Eins ist und schlechthin bleibt, auch dersel-bige bleibt: kurz die gesammte Sinnlichkeit. Wir habendarum die Denkbilder oder Begriffe des Ich in der Sinnlichkeit.Unter den letztern haben wir die Begriffe der verschiedenen Sinneselbst und der der besonderen Bestimmungen jedes besonderenSinnes. Also der Hauptgegensatz ist reines Denken, dessenQualität aus einem erkannten Gesetze hervorgeht, und empiri-sches, dessen Qualität nicht aus dem Gesetze eingesehen wird,sondern wovon bloß eingesehen wird, dass es sein muß. Aber estritt hier, noch eine Art der Begriffe in die Mitte. Das be-stimmte faktische Bild bringt mit sich eine Raumausdehnung.Dieser ist das Bild des Bildes überhaupt, nichts Empirisches,sondern ein absolut durch das formale Sein der Erscheinung Ge-gebenes. Aber die sinnliche Qualität ist immer auf eine beson-dere Weise innerhalb des Raumes begränzt. Also es ist, alsdritte Klasse, noch das Bild des Raumes überhaupt und dermöglichen Begränzungen innerhalb des Raumes. Im Vorbeigehen:1) Es ist Kant einmal der Ausdruck entwischt: der Raum seiForm unserer Anschauung, und es lasse sich wohl die Anschau-ung eines Wesens denken, das diese Form nicht habe. Was ermit dem Letztern gemeint habe, zu erklären, würde uns zu weitführen. (Er setzte die intellektuelle Anschauung der empirischenentgegen, und kann wohl bei jenem Wesen an Gott gedacht ha-ben). Aber das Unser, da kamen seine Nachfolger darüber,und fragten: wer sind denn die Wir? Etwa Endlichkeit, fakti-sche Bildlichkeit der Erscheinung überhaupt? Nein; wir sind be-scheiden! Menschen, Form der menschlichen Anschauung sei derRaum, sollte Kant gesagt haben, ungeachtet er es keineswegsgesagt hatte. Ob es aber wahr wäre, wer wollte sich der Prü-fung unterstehen, denn Kant hatte es ja gesagt! Ein Kräftiger sagte gar, der Raum sei Anschauungsform nur für dieses Leben,im Himmel keineswegs, dort würden wir des Raumes und auchder Zeit, die er als Zugabe ihm noch beifügte, überhoben sein,und dies wurde mit einer Stelle aus der Offenbarung Johannisbelegt, damit es doch ja nicht zweideutig bliebe, woher die Weis-heit eigentlich stamme.",
+    "terms_used": [
+      "من",
+      "نهاده‌شده",
+      "محتوا",
+      "شهود",
+      "پدیدار",
+      "تعیّن‌",
+      "صورت",
+      "شهودِ عقلی",
+      "وحی"
+    ],
+    "review_notes": "ترجمه تحت‌اللفظی «zugabe» به «اضمحلال» اصلاح شد و معادل دقیق‌تر «افزوده» قرار گرفت."
   },
   {
     "id": "FNW1-p00985",
@@ -16612,8 +16695,19 @@
     "work": "FNW1",
     "edition_ref": "S. 335",
     "de": "Ich hoffe, durch die obige Ableitung des Raumes solchenAbenteuerlichkeiten vorgebaut zu haben. Der Raum ist faktischesBild des Bildes selbst, die aus einem solchen Bilde eben schlecht-hin projicirte Bildweise. Ich habe gezeigt, daß das Wesen desVerstehens darin besteht, das Gesetz und die Gesetzmäßigkeit, diean sich schlechthin Eins sind, zu trennen, und wieder zu verbin-den: sein eigentliches Geschöpf ist darum das zwischen beiden Ein-geschobene; die Bedürftigkeit eines Bandes, und das Setzen ei-nes solchen durch die Folge. Dieses absolute Geschöpf nun desVerstandes, als Bildungskraft, ist es, was durch die faktischeAnschauung als seiend hingestellt wird, und als Raum eben aus-fällt. So gewiß darum das Verstehen ist, ist der Raum, undkann nicht nicht sein; kann auch nicht etwa anders sein; wie dieSinnenwelt wohl anders sein könnte; sondern muß schlechterdingsalso sein, denn er ist Bild des wahrhaft seienden Bildes selber,das da ist so wie es ist. Er liegt darum in der absoluten Grund-form der Erscheinung selbst. Sie darf also nicht hoffen oderwünschen, ihn, in der Ewigkeit etwa, abzustreifen, so gewiß sienicht abstreifen kann ihr eigenes Dasein. Auf eine noch tiefereWeise hängt mit der Grundform der Erscheinung zusammen dasIch. Dies ist die durch die Zerreißung nothwendig gewordeneIdentität des Gesetzes und des faktisch Gesetzmäßigen; also dasunmittelbar durch die Form des Verstehens gesetzte Bild der Er-scheinung selbst in ihrem Sein vor der Zerstreuung. Wer istdenn also dieses Ich, oder falls diese Einheit nach einem freilichhier noch nicht klaren Gesetze sich wieder spaltet, diese Wir?Eben selbst die Erscheinung, das Erste nach Gott, und Einzigeausser Gott! Wer spricht denn da von Menschen, und wasmögen das wohl sein, Menschen? Daß sie nicht Thier sind,nun das versteht sich. Wer hat aber jenseits in der geistigen Welt eine Bestimmung dieses Begriffs? Etwa die Engel derjüdischen Fabel? Warum nicht eben sowohl die Feen der Am-menmährchen? Wie doch solche Leute, bei aller philosophischenMiene, die sie sich geben, oft ehe man sichs versieht, wieder inden plumpsten Aberglauben fallen. So bezeugt mir ein Recen-sent meiner Schriften in den Heidelberger Jahrbüchern seine Ver-wunderung, daß ich bei meinen Deduktionen mich bloß mit denMenschen begnüge, und nicht zu Engeln und Erzengeln aufsteige.Die Kabbalisten hätten mehr Muth gehabt. So mag er sichdenn wundern bis ans Ende der Tage! Wo hat er denn her,daß ich in meiner Deduktion von Menschen rede? Aus seinemeigenen Unverstande hat er es, den er aus Großmuth auch beimir voraussetzen will. Wo habe ich in Schriften oder auf demKatheder das Wort Mensch je in den Mund genommen, ausseretwa, um, wie eben jetzt, die Nichtigkeit und Sinnlosigkeit die-ses Wortes zu zeigen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "امیدوارم با استنتاجِ پیش‌گفته‌ی فضا، راهِ چنین ماجراجویی‌هایی را سد کرده باشم. فضا، تصویرِ واقعه‌مندِ خودِ تصویر است، و شیوه‌ی تصویری است که مطلقاً از چنان تصویری فرافکنی شده است. من نشان داده‌ام که ذاتِ فاهمه در این امر نهفته است که قانون و قانون‌مندی را که ذاتاً مطلقاً یکی هستند، از یکدیگر جدا سازد و بار دیگر به هم پیوند دهد: به همین دلیل، آفریده‌ی اصیلِ فاهمه همان چیزی است که میان آن دو جای گرفته است؛ یعنی نیازمندی به یک پیوند و نهادنِ آن به واسطه نتیجه. این آفریده‌ی مطلقِ فاهمه اکنون به مثابه نیروی تصویرساز، همان چیزی است که به واسطه‌ی شهودِ واقعه‌مند به عنوانِ امری هستنده اقامه می‌شود، و دقیقاً به مثابه فضا بیرون می‌آید. بنابراین، به همان یقین که فاهمه هست، فضا نیز هست، و نمی‌تواند نباشد؛ و همچنین نمی‌تواند به گونه‌ای دیگر باشد؛ چنان‌که جهانِ حسی شاید بتواند به گونه‌ای دیگر باشد؛ بلکه مطلقاً باید چنین باشد، زیرا فضا تصویرِ خودِ تصویرِ به‌راستی هستنده‌ای است که چنان‌که هست، حضور دارد. از این رو، فضا در بنیادین‌ترین صورتِ خودِ پدیدار جای دارد. بنابر این، پدیدار نباید امید داشته باشد یا آرزو کند که مثلاً در ابدیت، آن را از تن به در آورد، به همان یقین که نمی‌تواند هستیِ متعینِ خود را از تن به در آورد. من با روشی حتی عمیق‌تر با بنیادین‌ترین صورتِ پدیدار پیوند دارد. این من همان همانیِ قانون و امرِ قانون‌مندِ واقعه‌مندی است که به واسطه از هم‌گسیختگی ناگزیر شده است؛ بنابراین، من همان تصویرِ خودِ پدیدار در هستیِ آن پیش از پراکندگی است که مستقیماً به واسطه صورتِ فاهمه نهاده شده است. پس این من کیست، یا اگر این وحدت بنا بر قانونی که مسلماً در اینجا هنوز روشن نیست، بار دیگر منشعب شود، این «ما» کیانند؟ خودِ پدیدار، نخستین امر پس از خدا، و تنها امر در بیرون از خداست! پس چه کسی در اینجا از انسان‌ها سخن می‌گوید، و انسان‌ها را چه می‌شود پنداشت؟ اینکه آن‌ها حیوان نیستند، خب این امر خودبه‌خود روشن است. اما چه کسی در آن سوی جهانِ معنوی، تعیّنی از این مفهوم دارد؟ آیا فرشتگانِ افسانه‌ی یهودی‌اند؟ چرا پریانِ قصه دانایانِ دایه نباشند؟ چگونه چنین مردمی، با وجودِ همه نمایِ فلسفی‌شان که به خود می‌گیرند، پیش از آنکه انسان به خود آید، بار دیگر در ابلهانه‌ترین خرافات فرو می‌افتند. چنان‌که یکی از داورانِ نوشته‌های من در «سالنامه‌های هایدلبرگ»، شگفتیِ خود را به من ابراز می‌دارد از اینکه من در استنتاج‌هایم صرفاً به انسان‌ها قانعم و به فرشتگان و فرشتگانِ مقرب صعود نمی‌کنم. کابالیست‌ها جرئتِ بیشتری می‌داشتند. پس بگذارید او تا پایانِ ایام شگفت‌زده بماند! او از کجا آورده است که من در استنتاجِ خود از انسان‌ها سخن می‌گویم؟ او این را از بی‌فهمیِ خود آورده است که از سرِ بزرگواری می‌خواهد آن را در من نیز پیش‌فرض بگیرد. من کجای نوشته‌هایم یا بر کرسیِ استادی، کلمه‌ی انسان را به زبان آورده‌ام، مگر شاید برای اینکه، همین‌طور که اکنون می‌کنم، بطلان و بی‌معناییِ این کلمه را نشان دهم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich hoffe, durch die obige Ableitung des Raumes solchenAbenteuerlichkeiten vorgebaut zu haben. Der Raum ist faktischesBild des Bildes selbst, die aus einem solchen Bilde eben schlecht-hin projicirte Bildweise. Ich habe gezeigt, dass das Wesen desVerstehens darin besteht, das Gesetz und die Gesetzmäßigkeit, diean sich schlechthin Eins sind, zu trennen, und wieder zu verbin-den: sein eigentliches Geschöpf ist darum das zwischen beiden Ein-geschobene; die Bedürftigkeit eines Bandes, und das Setzen ei-nes solchen durch die Folge. Dieses absolute Geschöpf nun desVerstandes, als Bildungskraft, ist es, was durch die faktischeAnschauung als seiend hingestellt wird, und als Raum eben aus-fällt. So gewiß darum das Verstehen ist, ist der Raum, undkann nicht nicht sein; kann auch nicht etwa anders sein; wie dieSinnenwelt wohl anders sein könnte; sondern muß schlechterdingsalso sein, denn er ist Bild des wahrhaft seienden Bildes selber,das da ist so wie es ist. Er liegt darum in der absoluten Grund-form der Erscheinung selbst. Sie darf also nicht hoffen oderwünschen, ihn, in der Ewigkeit etwa, abzustreifen, so gewiß sienicht abstreifen kann ihr eigenes Dasein. Auf eine noch tiefereWeise hängt mit der Grundform der Erscheinung zusammen dasIch. Dies ist die durch die Zerreißung nothwendig gewordeneIdentität des Gesetzes und des faktisch Gesetzmäßigen; also dasunmittelbar durch die Form des Verstehens gesetzte Bild der Er-scheinung selbst in ihrem Sein vor der Zerstreuung. Wer istdenn also dieses Ich, oder falls diese Einheit nach einem freilichhier noch nicht klaren Gesetze sich wieder spaltet, diese Wir?Eben selbst die Erscheinung, das Erste nach Gott, und Einzigeausser Gott! Wer spricht denn da von Menschen, und wasmögen das wohl sein, Menschen? Daß sie nicht Thier sind,nun das versteht sich. Wer hat aber jenseits in der geistigen Welt eine Bestimmung dieses Begriffs? Etwa die Engel derjüdischen Fabel? Warum nicht eben sowohl die Feen der Am-menmährchen? Wie doch solche Leute, bei aller philosophischenMiene, die sie sich geben, oft ehe man sichs versieht, wieder inden plumpsten Aberglauben fallen. So bezeugt mir ein Recen-sent meiner Schriften in den Heidelberger Jahrbüchern seine Ver-wunderung, dass ich bei meinen Deduktionen mich bloß mit denMenschen begnüge, und nicht zu Engeln und Erzengeln aufsteige.Die Kabbalisten hätten mehr Muth gehabt. So mag er sichdenn wundern bis ans Ende der Tage! Wo hat er denn her,dass ich in meiner Deduktion von Menschen rede? Aus seinemeigenen Unverstande hat er es, den er aus Großmuth auch beimir voraussetzen will. Wo habe ich in Schriften oder auf demKatheder das Wort Mensch je in den Mund genommen, ausseretwa, um, wie eben jetzt, die Nichtigkeit und Sinnlosigkeit die-ses Wortes zu zeigen?",
+    "terms_used": [
+      "فاهمه",
+      "نهادن",
+      "شهود",
+      "هستیِ متعین",
+      "من",
+      "پدیدار",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00986",
@@ -16621,8 +16715,15 @@
     "work": "FNW1",
     "edition_ref": "S. 336",
     "de": "XXV. Vortrag. Die Absicht der Klassifikation der Logi-ker ist eine Uebersicht des gesammten Denkens, oder der Nou-mene. Daß dies ein Uebersehbares ist, ist bei uns bewiesen.(Unendlich und unerschöpfbar ist bloß die Anschauung, das un-mittelbare Bild, in der Empirie als formelle Unendlichkeit,als Wiederholen des ist, in der Sittlichkeit erst als qualitativeUnendlichkeit; alles dies aber in der Anschauung gemeinschaftlicheinherschreitend nach dem vollkommen zu erschöpfenden Denkgesetze).",
-    "fa": "",
-    "status": "pending"
+    "fa": "مخاطبه‌ی بیست و پنجم. قصدِ منطقیون از طبقه‌بندی، نمای کلیِ تمام تفکر، یا نومن‌هاست. اینکه این امر قابل‌رؤیت است، نزد ما ثابت شده است. (شهود، یعنی همان تصویر بی‌واسطه، صرفاً بی‌نهایت و پایان‌ناپذیر است؛ در تجربه‌گرایی به مثابه بی‌نهایت صوری، به مثابه تکرارِ «است»، و در زندگی اخلاقی نخست به مثابه بی‌نهایت کیفی؛ اما همه این‌ها در شهود به طور جمعی گام‌به‌گام به دنبال قوانین تفکری که باید به تمامی استوار شوند، پیش می‌روند).",
+    "status": "ai_reviewed",
+    "de_normalized": "XXV. Vortrag. Die Absicht der Klassifikation der Logi-ker ist eine Uebersicht des gesammten Denkens, oder der Nou-mene. Daß dies ein Uebersehbares ist, ist bei uns bewiesen.(Unendlich und unerschöpfbar ist bloß die Anschauung, das un-mittelbare Bild, in der Empirie als formelle Unendlichkeit,als Wiederholen des ist, in der Sittlichkeit erst als qualitativeUnendlichkeit; alles dies aber in der Anschauung gemeinschaftlicheinherschreitend nach dem vollkommen zu erschöpfenden Denkgesetze).",
+    "terms_used": [
+      "شهود",
+      "صوری",
+      "زندگی اخلاقی"
+    ],
+    "review_notes": "Sittlichkeit به زندگی اخلاقی اصلاح شد."
   },
   {
     "id": "FNW1-p00987",
@@ -16630,8 +16731,15 @@
     "work": "FNW1",
     "edition_ref": "S. 336",
     "de": "Wir theilen das Denken in reines, das des Ich, und inempirisches, das des Sinnes; in der Mitte zwischen beidenliegt das Bild des Raumes, und der möglichen Begränzungenin ihm, schlechthin apriorisch, weil der Raum nur ist Bild desabsoluten Bildes, der Folge.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما تفکر را به تفکرِ محض، یعنی تفکرِ من، و تفکرِ تجربی، یعنی تفکرِ حس تقسیم می‌کنیم؛ در میانه‌ی این دو، تصویرِ فضا و امکانِ تعینات در آن جای دارد، که کاملاً پیشینی است، زیرا فضا صرفاً تصویرِ تصویرِ مطلق، یعنی پیوند است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir theilen das Denken in reines, das des Ich, und inempirisches, das des Sinnes; in der Mitte zwischen beidenliegt das Bild des Raumes, und der möglichen Begränzungenin ihm, schlechthin apriorisch, weil der Raum nur ist Bild desabsoluten Bildes, der Folge.",
+    "terms_used": [
+      "من",
+      "تعینات",
+      "پیشینی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00988",
@@ -16639,8 +16747,14 @@
     "work": "FNW1",
     "edition_ref": "S. 336",
     "de": "Wenn wir nun auch bloß empirisch das uns bekannte Den-ken beobachten, so finden wir, daß wir durch die aufgezeigtenDenkweisen das Denken noch keineswegs erschöpft haben. Woherdenn die Begriffe der Art, als da ist: Materie, Pflanze, Stein, Thier, von deren Beobachtung die logische Theorie von den Be-griffen ganz vorzüglich ausgegangen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون اگر تفکری را که برای ما شناخته‌شده است، صرفاً به شیوه‌ای تجربی نیز مشاهده کنیم، درمی‌یابیم که با شیوه‌های تفکرِ نمایانده‌شده، تفکر را به هیچ وجه به پایان نبرده‌ایم. پس مفاهیمِ نوع، از قبیلِ: ماده، گیاه، سنگ، حیوان، از کجا می‌آیند که نظریه‌ی منطقیِ مفاهیم، به وارسیِ آن‌ها به برجسته‌ترین وجهی روی آورده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn wir nun auch bloß empirisch das uns bekannte Den-ken beobachten, so finden wir, dass wir durch die aufgezeigtenDenkweisen das Denken noch keineswegs erschöpft haben. Woherdenn die Begriffe der Art, als da ist: Materie, Pflanze, Stein, Thier, von deren Beobachtung die logische Theorie von den Be-griffen ganz vorzüglich ausgegangen ist.",
+    "terms_used": [
+      "مفاهیم",
+      "ماده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00989",
@@ -16648,8 +16762,16 @@
     "work": "FNW1",
     "edition_ref": "S. 337",
     "de": "Analytisch. 1) Materie u. s. w. sind allerdings Be-griffe, Bestimmungsweisen des absoluten Bildes: denn Pflan-ze, Thier, Pferd, u. s. f., ist ein Was. 2) Der erst angege-bene sinnliche Stoff liegt darin, gewisse Qualitäten der Sinne,des Gesichts, Gefühls, Gehörs, u. s. w.; bestimmte Raumbe-gränzung, Figur. 3) Es ist eine unzertrennliche Einheit solchersinnlichen und räumlichen Qualitäten: das Zusammen machtes erst zu dem Was, zum Thier, zur Pflanze. Woher nun diesZusammen, da wir bei der obigen Ableitung eines sinnlichenBildes überhaupt vielmehr gelehrt haben, ein solches Bild müssemit Ausschließung aller übrigen Sinnesqualitäten durch eine ein-zige unter allen bestimmt sein, was auch gewissermaßen wahrbleiben muß? Inwiefern und in welchem Sinne bleibt es wahr,und in welchem anderen Sinne ist das Gegentheil, die Mehrheitder Merkmale gesetzt? 4) Schon das bloße Zusammen möchteuns darauf führen, wie wir dies Bild eigentlich anzusehen haben;dann aber giebt es auch der bloße Anschein, daß ein ganz ande-res, und für unsere Ansicht neues Element in diesen Begriffenliegt. Alle diese sind ohne Zweifel im ursprünglich faktischenWissen enthalten, und müssen sich darum in einer Deduktion des-selben ergeben. Da sie sich nun in unserer Deduktion nicht er-geben haben; so ist dies ein Beweis, daß wir einen Umstandderselben nicht gehörig erwogen und herausgehoben haben. Wirhaben darum diesen Umstand nachzuholen, und dies ist heute un-ser Geschäft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تحلیلی. ۱) ماده و غیره مسلماً مفاهیم و شیوه‌های تعیّنِ تصویرِ مطلق هستند: زیرا گیاه، حیوان، اسب و غیره، یک «چیستی» است. ۲) ماده‌ی حسیِ نخستینِ ذکرشده در آن قرار دارد، که عبارت است از: کیفیت‌های معینی از حواس، از بینایی، احساس، شنوایی و غیره؛ تعیّنِ معینِ فضا، شکل. ۳) این، یگانگیِ تجزیه‌ناپذیری از چنین کیفیت‌های حسی و فضایی است: هم‌نشینیِ این‌هاست که نخست آن را به «چیستی»، به حیوان و به گیاه تبدیل می‌کند. پس این هم‌نشینی از کجا می‌آید، در حالی که ما در استنتاجِ پیشینِ یک تصویرِ حسی به طور کلی، بیشتر آموخته‌ایم که چنین تصویری باید با طردِ سایر کیفیت‌های حسی، به واسطه یکی از میانِ همگی متعین شود، که البته باید تا حدودی درست باقی بماند؟ تا چه حد و به چه معنایی این امر درست باقی می‌ماند، و به چه معنای دیگری ضدِ آن، یعنی کثرتِ ویژگی‌ها، نهاده شده است؟ ۴) حتی خودِ هم‌نشینیِ محض ممکن است ما را به این سو رهنمون شود که چگونه باید در واقع به این تصویر بنگریم؛ اما در این صورت، ظاهرِ محض نیز وجود دارد که عنصرِ کاملاً متفاوتی، و برای نگاهِ ما نوینی، در این مفاهیم نهفته است. همه این‌ها بی‌شک در دانشِ واقعه‌مندِ اصیل جای دارند و به همین دلیل باید در استنتاجِ آن حاصل شوند. از آنجا که این‌ها در استنتاجِ ما حاصل نشده‌اند، این دلیلی است بر اینکه ما یکی از شرایطِ آن را به درستی وانمود نکرده و برجسته نساخته‌ایم. از این رو، باید این شرط را جبران کنیم، و امروز کارِ ما همین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Analytisch. 1) Materie u. s. w. sind allerdings Be-griffe, Bestimmungsweisen des absoluten Bildes: denn Pflan-ze, Thier, Pferd, u. s. f., ist ein Was. 2) Der erst angege-bene sinnliche Stoff liegt darin, gewisse Qualitäten der Sinne,des Gesichts, Gefühls, Gehörs, u. s. w.; bestimmte Raumbe-gränzung, Figur. 3) Es ist eine unzertrennliche Einheit solchersinnlichen und räumlichen Qualitäten: das Zusammen machtes erst zu dem Was, zum Thier, zur Pflanze. Woher nun diesZusammen, da wir bei der obigen Ableitung eines sinnlichenBildes überhaupt vielmehr gelehrt haben, ein solches Bild müssemit Ausschließung aller übrigen Sinnesqualitäten durch eine ein-zige unter allen bestimmt sein, was auch gewissermaßen wahrbleiben muß? Inwiefern und in welchem Sinne bleibt es wahr,und in welchem anderen Sinne ist das Gegentheil, die Mehrheitder Merkmale gesetzt? 4) Schon das bloße Zusammen möchteuns darauf führen, wie wir dies Bild eigentlich anzusehen haben;dann aber giebt es auch der bloße Anschein, dass ein ganz ande-res, und für unsere Ansicht neues Element in diesen Begriffenliegt. Alle diese sind ohne Zweifel im ursprünglich faktischenWissen enthalten, und müssen sich darum in einer Deduktion des-selben ergeben. Da sie sich nun in unserer Deduktion nicht er-geben haben; so ist dies ein Beweis, dass wir einen Umstandderselben nicht gehörig erwogen und herausgehoben haben. Wirhaben darum diesen Umstand nachzuholen, und dies ist heute un-ser Geschäft.",
+    "terms_used": [
+      "تحلیلی",
+      "ماده",
+      "تعیّن",
+      "یگانگی"
+    ],
+    "review_notes": "تعین به تعیّن اصلاح شد و اصطلاحات تطبیق یافت."
   },
   {
     "id": "FNW1-p00990",
@@ -16657,8 +16779,16 @@
     "work": "FNW1",
     "edition_ref": "S. 337",
     "de": "1) So viel ist klar und bekannt, daß das gesammte faktischeWissen nicht Bild irgend eines Realen ist, sondern bloß Bilddes Bildes, daß in ihm Nichts gebildet ist, denn das Bild über-haupt; was d. Erste wäre. — Sodann ist das innere Wesendes Bildes in seiner absoluten Einheit uns ganz bekannt. Daszwischen das Gesetz und das gesetzmäßige Faktum Eingeschobeneist das absolute Produkt des Bildes. Im Bilde und für dasselbewird, was jenseits desselben ist, und wird zwar nach einemGesetze, als Folge, Genesis. So haben wir es betrachtet, und - 338 aus diesem inneren Stoffe des Bildes haben wir z. B. denRaum, als die im absolut stehenden Bilde niedergelegte absoluteFolge beschrieben und abgeleitet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) این قدر روشن و شناخته‌شده است که کلِ دانشِ واقعه‌مند، تصویرِ هیچ امرِ واقعی نیست، بلکه صرفاً تصویرِ تصویر است، و در آن هیچ‌چیز شکل نگرفته است، مگر خودِ تصویر؛ که امرِ نخستین خواهد بود. ـ سپس، ذاتِ درونیِ تصویر در وحدتِ مطلقِ آن کاملاً برای ما شناخته‌شده است. آنچه میانِ قانون و فاکتِ قانون‌مند جای گرفته است، محصولِ مطلقِ تصویر است. در تصویر و برای آن، آنچه در آن سوی آن است، محقق می‌شود، و این محقق‌شدن همانا به واسطه یک قانون، به مثابه پیوندِ طولی، یعنی پیدایش است. ما آن را چنین ملاحظه کرده‌ایم، و از این ماده‌ی درونیِ تصویر، برای مثال، فضا را به مثابه پیوندِ طولیِ مطلقی که در تصویرِ ایستا فرو نشسته است، توصیف و استنتاج کرده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) So viel ist klar und bekannt, dass das gesammte faktischeWissen nicht Bild irgend eines Realen ist, sondern bloß Bilddes Bildes, dass in ihm Nichts gebildet ist, denn das Bild über-haupt; was d. Erste wäre. — Sodann ist das innere Wesendes Bildes in seiner absoluten Einheit uns ganz bekannt. Daszwischen das Gesetz und das gesetzmäßige Faktum Eingeschobeneist das absolute Produkt des Bildes. Im Bilde und für dasselbewird, was jenseits desselben ist, und wird zwar nach einemGesetze, als Folge, Genesis. So haben wir es betrachtet, und - 338 aus diesem inneren Stoffe des Bildes haben wir z. B. denRaum, als die im absolut stehenden Bilde niedergelegte absoluteFolge beschrieben und abgeleitet.",
+    "terms_used": [
+      "واقعی",
+      "ذات",
+      "وحدت",
+      "ماده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00991",
@@ -16666,8 +16796,17 @@
     "work": "FNW1",
     "edition_ref": "S. 338",
     "de": "(Ganz im Vorbeigehen, und bloß um das Ganze noch klarerzu machen, bemerke ich: in der Darstellung dieses Zerreißens desGesetzes und des Gesetzmäßigen besteht auch der ganze Charakterdes faktischen empirischen Wissens, oder die Empirie; eben da-durch ist es Bild des Bildes, und durchaus keines Realen; inder realen Anschauung des Sittlichen ist das Gesetz und sein Er-folg nicht getrennt, sondern schlechthin in und mit einander.Das Bild selbst richtet sich nach dem Gesetze, und drückt es ausin ihm selber; das Bild unmittelbar. Nur in der Analyse undin der Vergleichung mit dem Empirischen wird beides wieder ge-trennt, und verstanden, daß es Bild sei des Gesetzes, diesesausdrücke; welches Verstehen in den höheren Regionen möglichist nur dadurch, daß im empirischen Wissen das Wesen des Bil-des erkannt worden, um abgezogen werden zu können von der inihm wahrhaft liegenden Realität).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(کاملاً در اثنای راه، و صرفاً برای هرچه روشن‌تر ساختنِ کل، خاطرنشان می‌سازم: در نمایشِ این گسستِ قانون و امرِ قانون‌مند نیز کلِ ویژگیِ دانشِ تجربیِ واقعه‌مند، یا همان تجربه‌گرایی جای دارد؛ دقیقاً به همین دلیل است که آن، تصویرِ تصویر است، و اصلاً تصویرِ هیچ امرِ واقعی نیست؛ در شهودِ واقعیِ زندگی اخلاقی، قانون و دستاوردِ آن از یکدیگر جدا نیستند، بلکه مطلقاً در درونِ یکدیگر و همراهِ یکدیگرند. خودِ تصویر از قانون تبعیت می‌کند و آن را در درونِ خودِ خویش بیان می‌کند؛ تصویرِ بی‌واسطه. تنها در تحلیل و در مقایسه با امرِ تجربی است که هر دو بار دیگر از یکدیگر جدا می‌شوند و فهمیده می‌شوند که این تصویر، تصویرِ قانون است و آن را بیان می‌کند؛ این فهم در نواحیِ عالی‌تر تنها از این طریق ممکن است که در دانشِ تجربی، ذاتِ تصویر شناخته شده باشد تا بتواند از واقعیتی که به راستی در آن جای دارد، کنده شود).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Ganz im Vorbeigehen, und bloß um das Ganze noch klarerzu machen, bemerke ich: in der Darstellung dieses Zerreißens desGesetzes und des Gesetzmäßigen besteht auch der ganze Charakterdes faktischen empirischen Wissens, oder die Empirie; eben da-durch ist es Bild des Bildes, und durchaus keines Realen; inder realen Anschauung des Sittlichen ist das Gesetz und sein Er-folg nicht getrennt, sondern schlechthin in und mit einander.Das Bild selbst richtet sich nach dem Gesetze, und drückt es ausin ihm selber; das Bild unmittelbar. Nur in der Analyse undin der Vergleichung mit dem Empirischen wird beides wieder ge-trennt, und verstanden, dass es Bild sei des Gesetzes, diesesausdrücke; welches Verstehen in den höheren Regionen möglichist nur dadurch, dass im empirischen Wissen das Wesen des Bil-des erkannt worden, um abgezogen werden zu können von der inihm wahrhaft liegenden Realität).",
+    "terms_used": [
+      "شهود",
+      "زندگی اخلاقی",
+      "تحلیل",
+      "ذات",
+      "واقعیتی"
+    ],
+    "review_notes": "Sittlichkeit به زندگی اخلاقی اصلاح شد."
   },
   {
     "id": "FNW1-p00992",
@@ -16675,8 +16814,17 @@
     "work": "FNW1",
     "edition_ref": "S. 338",
     "de": "2) Dieses Werden im Bilde hat sich nun schon oben gezeigtan dem: Ich stelle vor; was ja war das Bild eines Werdensdes Ich aus einem anderen und früheren Zustande des Bewußt-seins; wir haben gezeigt, daß dies bloßes Bild ist, und nichtder Wahrheit gemäß: daß Ich nicht vorstelle, wohl aber, daßes sich verstehe, als vorstellend, und daß dies Werden nur istdas Bild des Verstehens als selbst eines Werdens, da es dochist, und schlechthin ist, so wie die Erscheinung ist, deren absolutformales Sein es ist. Ich hoffe, daß dieser mit vollkommnerKlarheit auseinandergesetzte Punkt Ihnen gegenwärtig ist, undhalte mich dabei nicht auf.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) این شدن در تصویر، اکنون در این امر خود را در بالا نشان داده است: من بازنمود می‌کنم؛ چیزی که در واقع تصویرِ شدنِ یک من از وضعیتی دیگر و پیشینِ آگاهی بود؛ ما نشان داده‌ایم که این صرفاً تصویر است و مطابقِ حقیقت نیست: اینکه من بازنمود نمی‌کند، بلکه این است که خود را به مثابه بازنمودکننده می‌فهمد، و اینکه این شدن صرفاً تصویرِ فهم است به مثابه خودِ یک شدن، در حالی که او هست، و مطلقاً هست، درست همان‌گونه که پدیدار هست، که هستیِ مطلقاً صوریِ آن است. امیدوارم این نکته که با وضوحِ کامل تبیین شده است، در حضورِ شما باشد و من روی آن توقف نمی‌کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Dieses Werden im Bilde hat sich nun schon oben gezeigtan dem: Ich stelle vor; was ja war das Bild eines Werdensdes Ich aus einem anderen und früheren Zustande des Bewußt-seins; wir haben gezeigt, dass dies bloßes Bild ist, und nichtder Wahrheit gemäß: dass Ich nicht vorstelle, wohl aber, dasses sich verstehe, als vorstellend, und dass dies Werden nur istdas Bild des Verstehens als selbst eines Werdens, da es dochist, und schlechthin ist, so wie die Erscheinung ist, deren absolutformales Sein es ist. Ich hoffe, dass dieser mit vollkommnerKlarheit auseinandergesetzte Punkt Ihnen gegenwärtig ist, undhalte mich dabei nicht auf.",
+    "terms_used": [
+      "شدن",
+      "من",
+      "فهم",
+      "پدیدار",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00993",
@@ -16684,8 +16832,18 @@
     "work": "FNW1",
     "edition_ref": "S. 338",
     "de": "3) Hier ist es uns zu thun, und darum habe ich, um desscharfen Gegensatzes willen, diese Erinnerung vorausgeschickt, durch-aus nicht um das Verstehen und das reine Denken, sondern umdas Verstandene; um die materielle und faktische Selbstan-schauung des Ich im sinnlichen Bilde. Das Ich hat schlechthinein Bild seiner selbst im Sinne, und zwar dem inneren. Nunist das Bild in seiner inneren Wesensform ein Werden, nach ei- nem Gesetze. Alles darum, was in diesem Bilde, welches dasIch von sich hat, liegt, Alles, was unmittelbar Gegenstand istdes inneren Sinnes, ist in einem Werden, und bringt dieseForm schlechthin mit sich. — Nehmen Sie es streng, wie esgesagt ist, denn nur so verstehen Sie, wovon die Rede ist. Allefaktische Anschauung, z. B. der durch rothe Farbe begränzteRaum, ist, und wird nicht, denn er ist ein fertiges Faktum ineiner Anschauung. Weil er aber doch nicht ein Sein an sich ist,sondern Bild des Bildes, das Bild aber in seiner Wurzel einWerden ist, so ist er ein Stück aus einem Systeme des Werdens.An sich ist er dies; ob es nun Jemand bemerkt oder nicht. Bilddes Bildes ist die gesammte gegebene Sinnlichkeit, wie sie iminneren Sinne liegt, oder die ganze empirische Welt. Diese, sogewiß sie dies ist, ist Bild eines Werdens der einzelnen Anschau-ungen, nach einem Gesetze, also einer Folge derselben, in wel-cher jedes Folgende Glied eines Vorhergehenden ist, und nichtdiesem Vorhergehendes und wieder Vorhergehendes eines Anderen;in einer gesetzmäßigen Reihe von Folgen, und in dieser Reiheentwickelt sie sich nothwendig, stets ein wirkliches Glied obenlassend, dieses sodann versenkend durch sein folgendes, und soins Unendliche fort: eine unendliche Zeit, bei einer unendlichenSumme der Entwickelung. So ist das Bild nothwendig. Bildeiner solchen Reihe, wie die beschriebene, nennt man nun Zeit.Die empirische Welt entwickelt sich nothwendig in der Zeit, zu-folge des aufgestellten Princips.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) در اینجا کارِ ما — و من این یادآوری را به خاطرِ تقابلِ تندِ آن پیشاپیش فرستادم — اصلاً و ابداً با فاهمه و تفکرِ محض نیست، بلکه با امرِ فهمیده‌شده است؛ با شهودِ نفسانیِ مادی و فاکتیکِ من در تصویرِ حسی. من در حسِ خود، و به‌ویژه در حسِ درونی، به‌طور مطلق تصویری از خویش دارد. حال، تصویر در ذاتِ درونیِ خود، بر طبقِ یک قانون، یک شدن است. بنابراین، هرآنچه در این تصویرِ من از خودش قرار دارد، هرآنچه بلاواسطه موضوعِ حسِ درونی است، در یک شدن قرار دارد، و این صورت را به‌طور مطلق با خود به همراه می‌آورد. — آن را دقیقاً همان‌گونه که گفته شده است بگیرید، زیرا تنها از این طریق است که می‌فهمید سخن از چه چیزی است. هر شهودِ فاکتیک، مثلاً فضای محدودشده توسط رنگِ سرخ، هست و شدن نیست، زیرا آن یک واقعیتِ تمام‌عیار در یک شهود است. اما از آنجا که با این همه، آن یک هستیِ فی‌نفسه نیست، بلکه تصویرِ تصویر است، و تصویر نیز در ریشهٔ خود یک شدن است، پس آن قطعه‌ای از یک نظامِ شدن است. آن فی‌نفسه چنین است؛ خواه کسی متوجه بشود یا نشود. تصویرِ تصویر همان حسیتیِ اعطاشدهٔ سرتاسری است، چنان‌که در حسِ درونی قرار دارد، یا همان کلِ جهانِ تجربی. این جهان، به همین اندازه که چنین است، تصویرِ شدنِ شهودِ منفرد است، بر طبقِ یک قانون، یعنی پیوستاری از آن‌ها، که در آن هر عضوِ پسین، عضوِ پیشینِ خود است، و نه پیشینِ آن و باز پیشینِ دیگری؛ در یک سلسلهٔ قانونی از پیوستارها، و در این سلسله است که آن به‌ناچار توسعه می‌یابد، و پیوسته یک عضوِ واقعی را در بالا باقی می‌گذارد، و سپس آن را به واسطهٔ عضوِ پسینِ خود فرو می‌غلتاند، و همین‌طور تا بی‌پایان ادامه می‌دهد: یک زمانِ بی‌پایان، با جمعی بی‌پایان از تکامل. بدین‌سان تصویر به‌ناچار چنین است. تصویرِ چنین سلسله‌ای، همچون آنچه توصیف شد، اکنون زمان نامیده می‌شود. جهانِ تجربی به‌ناچار در زمان، به تبعِ اصلِ عرضه‌شده، تکامل می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Hier ist es uns zu thun, und darum habe ich, um desscharfen Gegensatzes willen, diese Erinnerung vorausgeschickt, durch-aus nicht um das Verstehen und das reine Denken, sondern umdas Verstandene; um die materielle und faktische Selbstan-schauung des Ich im sinnlichen Bilde. Das Ich hat schlechthinein Bild seiner selbst im Sinne, und zwar dem inneren. Nunist das Bild in seiner inneren Wesensform ein Werden, nach ei- nem Gesetze. Alles darum, was in diesem Bilde, welches dasIch von sich hat, liegt, Alles, was unmittelbar Gegenstand istdes inneren Sinnes, ist in einem Werden, und bringt dieseForm schlechthin mit sich. — Nehmen Sie es streng, wie esgesagt ist, denn nur so verstehen Sie, wovon die Rede ist. Allefaktische Anschauung, z. B. der durch rothe Farbe begränzteRaum, ist, und wird nicht, denn er ist ein fertiges Faktum ineiner Anschauung. Weil er aber doch nicht ein Sein an sich ist,sondern Bild des Bildes, das Bild aber in seiner Wurzel einWerden ist, so ist er ein Stück aus einem Systeme des Werdens.An sich ist er dies; ob es nun Jemand bemerkt oder nicht. Bilddes Bildes ist die gesammte gegebene Sinnlichkeit, wie sie iminneren Sinne liegt, oder die ganze empirische Welt. Diese, sogewiß sie dies ist, ist Bild eines Werdens der einzelnen Anschau-ungen, nach einem Gesetze, also einer Folge derselben, in wel-cher jedes Folgende Glied eines Vorhergehenden ist, und nichtdiesem Vorhergehendes und wieder Vorhergehendes eines Anderen;in einer gesetzmäßigen Reihe von Folgen, und in dieser Reiheentwickelt sie sich nothwendig, stets ein wirkliches Glied obenlassend, dieses sodann versenkend durch sein folgendes, und soins Unendliche fort: eine unendliche Zeit, bei einer unendlichenSumme der Entwickelung. So ist das Bild nothwendig. Bildeiner solchen Reihe, wie die beschriebene, nennt man nun Zeit.Die empirische Welt entwickelt sich nothwendig in der Zeit, zu-folge des aufgestellten Prinzips.",
+    "terms_used": [
+      "فاهمه",
+      "شهود",
+      "فی‌نفسه",
+      "شدن",
+      "صورت",
+      "هستی"
+    ],
+    "review_notes": "اصلاحات واژه‌نامه فعال (فاهمه، شهود، فی‌نفسه، شدن، صورت) اعمال و ترجمه‌های تحت‌اللفظی اصلاح شدند."
   },
   {
     "id": "FNW1-p00994",
@@ -16693,8 +16851,15 @@
     "work": "FNW1",
     "edition_ref": "S. 339",
     "de": "Es ist ein Werden der einzelnen Anschauungen, die für sichbestimmte sind, jede von diesen ist geschlossen, aber das Gesammteist ein Werden. Sie liegen insgesammt in einem einzigen Flussedes Werdens. Ein Werden in einem Gesetze, und zwar demGesetze der Folge, daß z. B. b folgt aus a, und nicht Vorher-gehendes ist von a, aber von c, und nicht Folgendes von c.Denn sie ist eine gesetzliche Folge. Der Raum war Bild dergesammten empirischen Anschauung, also auch der Folge, aberniedergelegt in einem vorgefundenen Sein, wo willkührlich Jedesdem Anderen vor- oder nachgesetzt werden kann: Sie könnenfolgen lassen Ich, Baum, Pferd, oder Baum, Pferd, Ich. So nicht in der Zeit, weil in ihr das Werden gebildet wird als ge-setzliche Folge.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این یک شدنِ شهودِ منفرد است، شهودهایی که برای خود معین هستند، هریک از آن‌ها بسته است، اما مجموع یک شدن است. آن‌ها همگی در یک جریانِ واحدِ شدن قرار دارند. یک شدن در یک قانون، و به‌ویژه قانونِ پیوستار، به این نحو که مثلاً b از a پیروی می‌کند، و پیشینِ a نیست، بلکه از c است، و پسینِ c نیست. زیرا این یک پیوستارِ قانونی است. فضا تصویرِ شهودِ تجربیِ سرتاسری بود، و در نتیجه همچنین تصویرِ پیوستار، اما در یک هستیِ ازپیش‌یافته فروگذارده شده است، جایی که هر چیزی به اختیار می‌تواند پیش یا پس از دیگری گذاشته شود: شما می‌توانید اجازه دهید این‌گونه دنبال شوند: من، درخت، اسب؛ یا درخت، اسب، من. در زمان چنین نیست، زیرا در آن، شدن به‌مثابه پیوستاری قانونی تصویر می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist ein Werden der einzelnen Anschauungen, die für sichbestimmte sind, jede von diesen ist geschlossen, aber das Gesammteist ein Werden. Sie liegen insgesammt in einem einzigen Flussedes Werdens. Ein Werden in einem Gesetze, und zwar demGesetze der Folge, dass z. B. b folgt aus a, und nicht Vorher-gehendes ist von a, aber von c, und nicht Folgendes von c.Denn sie ist eine gesetzliche Folge. Der Raum war Bild dergesammten empirischen Anschauung, also auch der Folge, aberniedergelegt in einem vorgefundenen Sein, wo willkührlich Jedesdem Anderen vor- oder nachgesetzt werden kann: Sie könnenfolgen lassen Ich, Baum, Pferd, oder Baum, Pferd, Ich. So nicht in der Zeit, weil in ihr das Werden gebildet wird als ge-setzliche Folge.",
+    "terms_used": [
+      "شدن",
+      "هستی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد؛ سازگاری با واژه‌نامه حفظ شد."
   },
   {
     "id": "FNW1-p00995",
@@ -16702,8 +16867,15 @@
     "work": "FNW1",
     "edition_ref": "S. 340",
     "de": "4) Dadurch würde nun das Ich zerrissen in so viele einzelneZeitmomente, als sich entwickelten. In allen wird es sich aus-sprechen: ich stelle vor; aber wir haben kein gemeinschaftlichesVorstellen in allen diesen Momenten. Es wäre allemal ein neuesIch, aber kein durch den Zeitwechsel dauerndes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) از این طریق اکنون من در چندين مؤلفهٔ زمانیِ متکثر، به همان اندازه که تکامل می‌یابند، پاره‌پاره می‌شد. در همهٔ آن‌ها خود را ابراز خواهد کرد: من بازنمود می‌کنم؛ اما ما در همهٔ این مؤلفه‌ها هیچ بازنمودِ اشتراکی نداریم. این هر بار یک منِ جدید خواهد بود، اما نه منی که از طریقِ تغییرِ زمانی تداوم داشته باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Dadurch würde nun das Ich zerrissen in so viele einzelneZeitmomente, als sich entwickelten. In allen wird es sich aus-sprechen: ich stelle vor; aber wir haben kein gemeinschaftlichesVorstellen in allen diesen Momenten. Es wäre allemal ein neuesIch, aber kein durch den Zeitwechsel dauerndes.",
+    "terms_used": [
+      "مؤلفه",
+      "من",
+      "بازنمود"
+    ],
+    "review_notes": "اصلاح واژه «Moment» به «مؤلفه» (بر اساس هشدار گرامری برای das Moment) اعمال شد."
   },
   {
     "id": "FNW1-p00996",
@@ -16711,8 +16883,19 @@
     "work": "FNW1",
     "edition_ref": "S. 340",
     "de": "Wie soll es nun kommen zu diesem über allen Zeitwechseldauernden Einen Ich? Sehen wir doch nur zu, wir haben esja schon, wir haben bloß, um durch ein zu reiches Mannigfalti-ges uns nicht zu zerstreuen, uns überhoben, auf diesen Umstandzu attendiren. Denn wir haben eingesehen: das Ich verstehtsich durch den reinen Gedanken als Substanz zu den besonde-ren faktischen Anschauuungen, als seinen Accidenzen, d. h. es ver-steht sich in intellectueller Anschauung als Bild schlechtweg, undin reiner Einheit, alles faktischen Bildes, welches, wie wir jetztsehen, ein Werden ist in einer Zeitfolge. Dies Bild schlechtwegin reiner Einheit alles Werdens ist doch auch faktisch, ausserdemkönnte es sich nicht also intellectuell anschauen; es ist in allemVorstellen ja Vorstellung des Vorstellens. Also es ist schlechthinBild des Einen, allgemeinen Werdens, oder der Zeit, und nurinnerhalb derselben ist es Bild eines besonderen Zeitwechsels, ge-rade so, wie es Bild ist des Einen Raumes, und nur innerhalbdesselben des besonderen Raumes, der Stelle. Es zerreißt alsodas Ich nicht: denn das Eine Bild aller Zeit steht, und dasIch ist selbst dieses Bild, schlechthin dadurch, daß es ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال چگونه قرار است به این منِ واحدِ تداوم‌یافته در برابرِ تمامِ تغییراتِ زمانی برسیم؟ بیایید نگاهی بیندازیم، ما همین حالا هم آن را داریم، ما صرفاً، برای اینکه به واسطهٔ یک کثرتِ بیش‌ازحد غنی پریشان نشویم، از پرداختن به این امر خودداری کرده‌ایم. زیرا ما دریافتیم: من از طریقِ تفکرِ محض، خود را همچون جوهر در برابرِ شهودِ خاصِ فاکتیک، همچون عوارضِ آن می‌فهمد؛ یعنی خود را در شهودِ شهودی (استعلایی) به‌مثابه تصویرِ محض، و در وحدتِ محضِ تمامِ تصویرِ فاکتیک می‌فهمد، تصویری که، همان‌طور که اکنون می‌بینیم، یک شدن در یک پیوستارِ زمانی است. این تصویرِ محض در وحدتِ محضِ تمامِ شدن نیز فاکتیک است، در غیرِ این صورت نمی‌تواند خود را بدین‌سان شهود کند؛ آن در هر بازنمودی در واقع بازنمودِ بازنمود است. بنابراین، آن به‌طور مطلق تصویرِ شدنِ واحد و عام، یا زمان است، و تنها در درونِ آن است که تصویرِ یک تغییرِ زمانیِ خاص است، درست همان‌گونه که تصویرِ فضای واحد است، و تنها در درونِ آن، تصویرِ فضای خاص، یعنی نقطه است. بنابراین، من پاره‌پاره نمی‌شود: زیرا تصویرِ واحدِ تمامِ زمان می‌ایستد، و خودِ من همین تصویر است، صرفاً به این دلیل که هست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie soll es nun kommen zu diesem über allen Zeitwechseldauernden Einen Ich? Sehen wir doch nur zu, wir haben esja schon, wir haben bloß, um durch ein zu reiches Mannigfalti-ges uns nicht zu zerstreuen, uns überhoben, auf diesen Umstandzu attendiren. Denn wir haben eingesehen: das Ich verstehtsich durch den reinen Gedanken als Substanz zu den besonde-ren faktischen Anschauuungen, als seinen Accidenzen, d. h. es ver-steht sich in intellektueller Anschauung als Bild schlechtweg, undin reiner Einheit, alles faktischen Bildes, welches, wie wir jetztsehen, ein Werden ist in einer Zeitfolge. Dies Bild schlechtwegin reiner Einheit alles Werdens ist doch auch faktisch, ausserdemkönnte es sich nicht also intellectuell anschauen; es ist in allemVorstellen ja Vorstellung des Vorstellens. Also es ist schlechthinBild des Einen, allgemeinen Werdens, oder der Zeit, und nurinnerhalb derselben ist es Bild eines besonderen Zeitwechsels, ge-rade so, wie es Bild ist des Einen Raumes, und nur innerhalbdesselben des besonderen Raumes, der Stelle. Es zerreißt alsodas Ich nicht: denn das Eine Bild aller Zeit steht, und dasIch ist selbst dieses Bild, schlechthin dadurch, dass es ist.",
+    "terms_used": [
+      "من",
+      "جوهر",
+      "شهود",
+      "وحدت",
+      "بازنمود",
+      "شدن",
+      "هستی"
+    ],
+    "review_notes": "دقت در برگردان «intellectueller Anschauung» به «شهود عقلی/شهودی» و هماهنگی با واژه‌نامه."
   },
   {
     "id": "FNW1-p00997",
@@ -16720,8 +16903,17 @@
     "work": "FNW1",
     "edition_ref": "S. 340",
     "de": "5) Das Ich ist dies Bild, habe ich gesagt, und erwiesen:keineswegs es bildet dieses Bild, ist des Zeitbildes Bild: diesist zweierlei, und es ist höchst nöthig, es zu unterscheiden. Wennes nun doch etwa aus irgend einem Grunde zu einem solchenBilde kommen sollte, wie hätten wir dies zu erklären? Die Zeitist Folge nach einem absolut faktischen, nicht weiter zu erklären-den Gesetze, einer bloß formalen Nothwendigkeit; denn es ist hierdurchaus nur von der empirischen, darum durchaus unbegreiflichenZeitfolge die Rede; doch aber immer Nothwendigkeit: und sosteht denn das Ich im Setzen der besonderen Anschauung in Absicht ihrer Stelle in der allgemeinen Zeit allerdingsunter einem, hier freilich ihm nur mechanisch gebietendenGesetze: (es ist dadurch bedingt, d. i. nur in dieser Ordnunghat es die faktische Anschauung). Also das Bilden in eine be-stimmte Zeit hinein ist ein Bilden lediglich nach einem Gesetze,ein Denken und Verstehen des Einzelnen nach seiner Zeit-bestimmung. Denn die faktische Anschauung = a ist fertig.Verschlägt es ihr denn Etwas, ob sie in die oder die Zeit fällt?Doch fällt sie in die Zeit, das ist offenbar ein Höheres, alsozufolge eines Denkens derselben, eines Weiterbestimmens einerschon völlig fertigen empirischen Anschauung, ein Verstehen desFaktischen in einer höheren Rücksicht, wie wir oben das Denkenbestimmten. Wenn nun etwa dies Verstehen wieder verstandenwürde, in seiner Form, d. h. abgebildet würde, so würde aller-dings das Bild der Zeit, als bedingend jenes Bild eines Setzensin der Zeit, mit verstanden, und es wäre unter dieser Bedin-gung erklärt, wie es zu einem Bilde der allgemeinen Zeit komme.Lassen Sie uns darum diese Bedingung wohl verstehen. (Eshängt von ihr alles Künftige ab).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) من گفتم و اثبات کردم که من این تصویر است: به هیچ وجه آن این تصویر را تصویر نمی‌کند، بلکه تصویرِ تصویرِ زمانی است: این دو چیز با هم متفاوت است، و بسیار ضروری است که آن‌ها را از یکدیگر تمیز دهیم. اگر اکنون با این همه، بنا به هر دلیلی قرار باشد به چنین تصویری برسیم، چگونه باید این را تبیین کنیم؟ زمان پیوستاری است بر طبقِ یک قانونِ مطلقاً فاکتیک و نامتبینِ دیگر، یعنی یک ضرورتِ صرفاً صوری؛ زیرا در اینجا کاملاً فقط سخن از زمانِ تجربی، و از این‌رو کاملاً ناپذیرفتنیِ پیوستارِ زمانی است؛ اما با این وجود همواره ضرورت است: و از این رو من در نهادنِ شهودِ خاص در خصوصِ جایگاهِ آن در زمانِ عام، مسلماً تحتِ یک قانون قرار دارد که در اینجا البته تنها به‌طور مکانیکی بر آن فرمان می‌راند: (آن از این طریق مشروط است، یعنی تنها در این نظم است که شهودِ فاکتیک را داراست). بنابراین، تصویر کردن در یک زمانِ معین، تصویر کردنی صرفاً بر طبقِ یک قانون است، تفکر و فهمِ امرِ مفرد بر طبقِ تعینِ زمانیِ آن. زیرا شهودِ فاکتیک = a تمام‌عیار است. آیا اصلاً برای آن فرقی می‌کند که در این یا آن زمان واقع شود؟ با این حال، اگر در زمان واقع شود، این آشکارا امری برتر است، بنابراین به تبعِ تفکری دربارهٔ آن، تعینِ بعدیِ یک شهودِ تجربیِ ازپیش‌کاملاً‌تمام‌عیار، یعنی فهمِ امرِ فاکتیک در یک مرتبهٔ بالاتر، چنان‌که ما در بالا تفکر را تعیین کردیم. اکنون اگر این فهم بار دیگر در صورتِ خود فهمیده می‌شد، یعنی تصویر می‌شد، آنگاه البته تصویرِ زمان — به‌مثابه مشروط‌کنندهٔ آن تصویرِ نهادن در زمان — نیز فهمیده می‌شد، و تحتِ این شرط تبیین می‌شد که چگونه به تصویری از زمانِ عام می‌رسد. بنابراین، بگذارید این شرط را به خوبی بفهمیم. (همهٔ امورِ آتی به آن وابسته است).",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Das Ich ist dies Bild, habe ich gesagt, und erwiesen:keineswegs es bildet dieses Bild, ist des Zeitbildes Bild: diesist zweierlei, und es ist höchst nöthig, es zu unterscheiden. Wennes nun doch etwa aus irgend einem Grunde zu einem solchenBilde kommen sollte, wie hätten wir dies zu erklären? Die Zeitist Folge nach einem absolut faktischen, nicht weiter zu erklären-den Gesetze, einer bloß formalen Nothwendigkeit; denn es ist hierdurchaus nur von der empirischen, darum durchaus unbegreiflichenZeitfolge die Rede; doch aber immer Nothwendigkeit: und sosteht denn das Ich im Setzen der besonderen Anschauung in Absicht ihrer Stelle in der allgemeinen Zeit allerdingsunter einem, hier freilich ihm nur mechanisch gebietendenGesetze: (es ist dadurch bedingt, d. i. nur in dieser Ordnunghat es die faktische Anschauung). Also das Bilden in eine be-stimmte Zeit hinein ist ein Bilden lediglich nach einem Gesetze,ein Denken und Verstehen des Einzelnen nach seiner Zeit-bestimmung. Denn die faktische Anschauung = a ist fertig.Verschlägt es ihr denn Etwas, ob sie in die oder die Zeit fällt?Doch fällt sie in die Zeit, das ist offenbar ein Höheres, alsozufolge eines Denkens derselben, eines Weiterbestimmens einerschon völlig fertigen empirischen Anschauung, ein Verstehen desFaktischen in einer höheren Rücksicht, wie wir oben das Denkenbestimmten. Wenn nun etwa dies Verstehen wieder verstandenwürde, in seiner Form, d. h. abgebildet würde, so würde aller-dings das Bild der Zeit, als bedingend jenes Bild eines Setzensin der Zeit, mit verstanden, und es wäre unter dieser Bedin-gung erklärt, wie es zu einem Bilde der allgemeinen Zeit komme.Lassen Sie uns darum diese Bedingung wohl verstehen. (Eshängt von ihr alles Künftige ab).",
+    "terms_used": [
+      "من",
+      "نهادن",
+      "شهود",
+      "تعین",
+      "صورت"
+    ],
+    "review_notes": "اصطلاحات Setzen (نهادن)، Bestimmung (تعین) و Form (صورت) مطابق واژه‌نامه بازبینی و اصلاح شدند."
   },
   {
     "id": "FNW1-p00998",
