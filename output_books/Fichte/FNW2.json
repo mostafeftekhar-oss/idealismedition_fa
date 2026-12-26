@@ -10024,8 +10024,17 @@
     "work": "FNW2",
     "edition_ref": "S. 290",
     "de": "Kurz: absolute Position der Genesis des Daseins des abso-luten Wissens (kein Wort dieser Beschreibung ist überflüssig nachObigem) ist es, was beide Enden des Wissens, das gewöhnliche,und das absolute und transscendentale, vereinigt, und beidedurcheinander erklärt, und in diesen Punkt, als den eigentlichenStandpunkt der W. - L. in specie, haben wir uns hineinzuver-setzen; und hierdurch glaube ich Ihnen denn einen sehr deutlichenBegriff von unserm ganzen bisherigen und künftigen Treibenmitgetheilt zu haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کوتاه سخن: این امر، یعنی «نهادنِ مطلقِ تکوینِ هستیِ متعینِ دانشِ مطلق» (طبق موارد فوق هیچ کلمه‌ای از این توصیف زائد نیست)، همان چیزی است که دو سرِ دانش، یعنی دانشِ متعارف و دانشِ مطلق و استعلایی را با یکدیگر متحد می‌سازد و هر دو را به واسطه یکدیگر تبیین می‌کند؛ و ما باید خود را در این نقطه، به عنوانِ موضعِ اصلیِ دانشِ علمی در نوعِ خود، مستقر سازیم؛ و بدین‌وسیله گمان می‌کنم مفهومی بسیار روشن از تمامیِ فعالیتِ تاکنون و آینده‌مان به شما ارائه کرده باشم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Kurz: absolute Position der Genesis des Daseins des abso-luten Wissens (kein Wort dieser Beschreibung ist überflüssig nachObigem) ist es, was beide Enden des Wissens, das gewöhnliche,und das absolute und transzendentale, vereinigt, und beidedurcheinander erklärt, und in diesen Punkt, als den eigentlichenStandpunkt der W. - L. in specie, haben wir uns hineinzuver-setzen; und hierdurch glaube ich Ihnen denn einen sehr deutlichenBegriff von unserm ganzen bisherigen und künftigen Treibenmitgetheilt zu haben.",
+    "terms_used": [
+      "نهادن",
+      "هستیِ متعین",
+      "دانشِ مطلق",
+      "استعلایی",
+      "تعیین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00573",
@@ -10033,8 +10042,19 @@
     "work": "FNW2",
     "edition_ref": "S. 290",
     "de": "Das gesammte Resultat unserer Lehre ist daher dies: dasDasein schlechthin, wie es Namen haben möge, vom allernie-drigsten bis zum höchsten, dem Dasein des absoluten Wissens, hatseinen Grund nicht in sich selber, sondern in einem absolutenZwecke, und dieser ist, daß das absolute Wissen sein solle.Durch diesen Zweck ist Alles gesetzt und bestimmt; und nur inder Erreichung dieses Zweckes erreicht es und stellt es dar seineeigentliche Bestimmung. Nur im Wissen, und zwar im absolu-ten, ist Werth, und alles Uebrige ohne Werth. Ich habe mitBedacht gesagt im absoluten Wissen, keinesweges in der W. - L. in specie, denn auch sie ist nur der Weg, und hat nur denWerth des Weges, keinesweges einen Werth an sich. Wer hin-aufgekommen ist, der kümmert sich nicht weiter um die Leiter.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ازاین‌رو، تمامیتِ دستاوردِ آموزه‌ی ما چنین است: هستیِ متعین مطلقاً، هر نامی که داشته باشد، از فرودست‌ترین تا بلندپایه‌ترینِ آن‌ها یعنی هستیِ متعینِ دانشِ مطلق، بنیادِ خود را نه در درونِ خود، بلکه در غایتی مطلق دارد، و این غایت آن است که دانشِ مطلق باید باشد. به واسطه این غایت است که همه چیز نهاده و تعیین می‌شود؛ و دانش تنها در تحققِ این غایت است که ذات، رسالت و تعینِ اصلیِ خود را محقق می‌سازد و به نمایش می‌گذارد. تنها در دانش، و البته در دانشِ مطلق، ارزش وجود دارد و هر چیزِ دیگری فاقدِ ارزش است. من عمداً گفتم در دانشِ مطلق، و به‌هیچ‌وجه در دانشِ علمی در نوعِ خود؛ زیرا آن نیز صرفاً راه است، و صرفاً ارزشِ راه را دارد، و به‌هیچ‌وجه ارزشی فی‌نفسه ندارد. هر که بالا رفته است، دیگر به نردبان اعتنایی نمی‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das gesammte Resultat unserer Lehre ist daher dies: dasDasein schlechthin, wie es Namen haben möge, vom allernie-drigsten bis zum höchsten, dem Dasein des absoluten Wissens, hatseinen Grund nicht in sich selber, sondern in einem absolutenZwecke, und dieser ist, dass das absolute Wissen sein solle.Durch diesen Zweck ist Alles gesetzt und bestimmt; und nur inder Erreichung dieses Zweckes erreicht es und stellt es dar seineeigentliche Bestimmung. Nur im Wissen, und zwar im absolu-ten, ist Werth, und alles Uebrige ohne Werth. Ich habe mitBedacht gesagt im absoluten Wissen, keinesweges in der W. - L. in specie, denn auch sie ist nur der Weg, und hat nur denWerth des Weges, keinesweges einen Werth an sich. Wer hin-aufgekommen ist, der kümmert sich nicht weiter um die Leiter.",
+    "terms_used": [
+      "هستیِ متعین",
+      "بنیادِ هستی",
+      "نهاده",
+      "تعیین",
+      "ذات",
+      "تعین",
+      "فی‌نفسه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00574",
@@ -10042,8 +10062,16 @@
     "work": "FNW2",
     "edition_ref": "S. 291",
     "de": "Dieses Resultat: nur das rechte Wissen oder die Weisheithat Werth, ist nun sehr anstößig in unserm bloß auf äussereWerkthätigkeit berechneten Zeitalter, und würde demselben ohneZweifel als eine große Neuerung erscheinen. Merkwürdig ist es,daß diese Lehre gerade die uralte, die des Zeitalters hingegeneine Neuerung ist; wie dies beinahe durchaus der Fall ist beiallem seinem charakteristischen Werk und Wesen. Nicht um, wasin sich erwiesen werden kann, durch Alterthum und Autorität zustützen, sondern um Ihnen beiläufig Gelegenheit zur Vergleichungzu geben, will ich dies erweisen. Im Christenthume, welchesdem Wesen nach noch viel älter sein möchte, als wir annehmen,und wovon ich mehrmals geäussert, daß dasselbe in seinen Quel-len mit der durchgeführten Philosophie vollkommen übereinstimme,besonders in der Urkunde desselben, die ich für die lauterste hal-te, ist der letzte Zweck der, daß der Mensch zum ewigen Le-ben, zum Haben dieses Lebens, und seiner Freude und Selig-keit, in sich selber und aus sich selber, komme. Worin bestehtdenn nun das ewige Leben? Dies ist das ewige Leben, heißtes, daß sie dich, und den du gesandt hast, d. h. bei uns, dasUrgesetz und sein ewiges Bild, erkennen; bloß erkennen;und zwar führt nicht etwa nur dieses Erkennen zum Leben, son-dern es ist das Leben. So ist auch fernerhin, und diesem Prin-cip ganz consequent, in allen Jahrhunderten, und in allen For-men des Christenthums gedrungen worden auf den Glauben,d. h. auf die Lehre der wahren Erkenntniß des Uebersinnlichen,als die Hauptsache und das Wesentliche; erst seit einem halbenJahrhunderte, nach dem fast gänzlichen Untergange wahrer Ge-lehrsamkeit und tiefen Denkens, hat man das Christenthum ineine Klugheitslehre und Klugheitssittenlehre verwandelt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این دستاورد که: تنها دانشِ برحق یا حکمت دارای ارزش است، اکنون در عصرِ ما که صرفاً بر اساسِ فعالیتِ عملیِ بیرونی محاسبه شده، بسیار آزاردهنده است و بدونِ تردید برای آن همچون نوآوری بزرگی جلوه خواهد کرد. جالب توجه است که این آموزه دقیقاْ همان آموزه‌ی کهن است، و در تقابل با آن، این عصر است که نوآوری محسوب می‌شود؛ چنان‌که این امر تقریباً در موردِ تمامیِ آثار و ذاتِ مشخصه‌ی آن برقرار است. من این را نه برای آن اثبات می‌کنم که آنچه را فی‌نفسه قابلِ اثبات است به واسطه کهنگی و مرجعیت تأیید کنم، بلکه تا به بهانه‌ای برای مقایسه دست یافته باشید. در مسیحیت که از حیثِ ذات شاید بسیار کهن‌تر از آن چیزی باشد که ما فرض می‌کنیم، و من بارها اظهار داشته‌ام که آن در سرچشمه‌های خود با فلسفه‌ی تکوین‌یافته کاملاً مطابقت دارد، به ویژه در سندِ آن که من آن را ناب‌ترین می‌دانم، غایتِ نهایی این است که انسان به حیاتِ جاودان، به داشتنِ این حیات، و به سرور و سعادتِ آن، در درونِ خود و از درونِ خود برسد. پس حیاتِ جاودان در چه چیزی خلاصه می‌شود؟ گفته می‌شود: حیاتِ جاودان این است که شما او و کسی را که او فرستاده است، یعنی نزدِ ما، قانونِ بنیادین و تصویرِ جاودانِ آن را بشناسید؛ صرفاً بشناسید؛ و البته نه تنها این شناخت به حیات راه می‌برد، بلکه خودِ حیات است. به همین سان، افزون بر این، و کاملاً متناسب با این اصل، در تمامیِ سده‌ها و در تمامیِ شکل‌های مسیحیت، بر ایمان، یعنی بر آموزه‌ی شناختِ راستینِ امرِ ماورای حس، به عنوانِ مسئله‌ی اصلی و امرِ جوهری اصرار ورزیده شده است؛ تنها از نیم‌قرنِ پیش، پس از زوالِ تقریباً کاملِ دانش‌پژوهیِ راستین و تفکرِ عمیق، مسیحیت را به آموزه‌ای در بابِ کیاست و اخلاقیاتِ کیاست تبدیل کرده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses Resultat: nur das rechte Wissen oder die Weisheithat Werth, ist nun sehr anstößig in unserm bloß auf äussereWerkthätigkeit berechneten Zeitalter, und würde demselben ohneZweifel als eine große Neuerung erscheinen. Merkwürdig ist es,dass diese Lehre gerade die uralte, die des Zeitalters hingegeneine Neuerung ist; wie dies beinahe durchaus der Fall ist beiallem seinem charakteristischen Werk und Wesen. Nicht um, wasin sich erwiesen werden kann, durch Alterthum und Autorität zustützen, sondern um Ihnen beiläufig Gelegenheit zur Vergleichungzu geben, will ich dies erweisen. Im Christenthume, welchesdem Wesen nach noch viel älter sein möchte, als wir annehmen,und wovon ich mehrmals geäussert, dass dasselbe in seinen Quel-len mit der durchgeführten Philosophie vollkommen übereinstimme,besonders in der Urkunde desselben, die ich für die lauterste hal-te, ist der letzte Zweck der, dass der Mensch zum ewigen Le-ben, zum Haben dieses Lebens, und seiner Freude und Selig-keit, in sich selber und aus sich selber, komme. Worin bestehtdenn nun das ewige Leben? Dies ist das ewige Leben, heißtes, dass sie dich, und den du gesandt hast, d. h. bei uns, dasUrgesetz und sein ewiges Bild, erkennen; bloß erkennen;und zwar führt nicht etwa nur dieses Erkennen zum Leben, son-dern es ist das Leben. So ist auch fernerhin, und diesem Prin-cip ganz consequent, in allen Jahrhunderten, und in allen For-men des Christenthums gedrungen worden auf den Glauben,d. h. auf die Lehre der wahren Erkenntnis des Uebersinnlichen,als die Hauptsache und das Wesentliche; erst seit einem halbenJahrhunderte, nach dem fast gänzlichen Untergange wahrer Ge-lehrsamkeit und tiefen Denkens, hat man das Christenthum ineine Klugheitslehre und Klugheitssittenlehre verwandelt.",
+    "terms_used": [
+      "ذات",
+      "فی‌نفسه",
+      "ایمان",
+      "قانون"
+    ],
+    "review_notes": "اصلاح واژه جوهر به ذات برای مطابقت با واژه‌نامه (Wesen -> ذات)."
   },
   {
     "id": "FNW2-p00575",
@@ -10051,8 +10079,16 @@
     "work": "FNW2",
     "edition_ref": "S. 291",
     "de": "Daß bei der rechten und wahrhaft lebendigen Erkenntnißder rechte Wandel sich schon von selbst ergebe, und daß derjeni-ge, dem nun innerlich das Licht aufgegangen, es gar nicht lassenkann, wenn er auch wollen könnte, äusserlich zu leuchten, hat 292 jene Lehre gar nicht vergessen, beizubringen; und unsere Philo-sophie vergißt es eben so wenig. Nur ist ein großer Unterschiedzwischen dem Rechtthun aus so verschiedenen Quellen. Das auseigennütziger Klugheit, oder auch aus Selbstachtung zufolge ei-nes kategorischen Imperativs entsprungene giebt todte und kalteFrüchte, ohne Segen für den Thäter und den Empfänger. Je-ner haßt nach wie vor das Gesetz, und sähe weit lieber, wennes nicht wäre; es kommt daher nie zu einer Freude an sich selbst,und seiner That; und diesen kann nicht begeistern und beleben,was in der Wurzel kein Leben hat. Nur wo das Rechtthun ausklarer Einsicht hervorgeht, geschieht es mit Liebe und Lust, unddie That belohnt sich selber, ihr genügend, und keines Fremdenbedürfend.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه در شناختِ راستین و به راستی زنده، رفتارِ برحق خودبه‌خود حاصل می‌شود، و اینکه کسی که اکنون نور در درونش تابیده است، حتی اگر می‌خواست هم نمی‌توانست از تابشِ بیرونی خودداری ورزد، آن آموزه‌ی پیشین هرگز فراموش نکرده است که تعلیم دهد؛ و فلسفه‌ی ما نیز آن را به همان اندازه فراموش نمی‌کند. فقط میانِ حق‌کردن از چنین سرچشمه‌های متفاوتی، تمایزِ بزرگی وجود دارد. آنچه از کیاستِ خودخواهانه، یا حتی از خوداحترامی متعاقبِ یک امرِ مطلق سرچشمه گرفته باشد، میوه‌هایی مرده و سرد به بار می‌آورد، بدونِ هیچ برکتی برای فاعل و گیرنده. فاعل همچنان از قانون بیزار است و بسیار ترجیح می‌دهد که اگر قانون وجود نداشت؛ ازاین‌رو هرگز به سروری به خود و به فعلِ خود نائل نمی‌شود؛ و آنچه در ریشه‌ی خود فاقدِ حیات است، نمی‌تواند کسی را به شور و حیات درآورد. تنها جایی که حق‌کردن از بصیرتی روشن برمی‌خیزد، با عشق و اشتیاق انجام می‌پذیرد و فعل پاداشِ خویش است، به خودْ قانع است و به هیچ غیر و بیگانه نیازمند نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daß bei der rechten und wahrhaft lebendigen Erkenntnisder rechte Wandel sich schon von selbst ergebe, und dass derjeni-ge, dem nun innerlich das Licht aufgegangen, es gar nicht lassenkann, wenn er auch wollen könnte, äußerlich zu leuchten, hat 292 jene Lehre gar nicht vergessen, beizubringen; und unsere Philo-sophie vergißt es eben so wenig. Nur ist ein großer Unterschiedzwischen dem Rechtthun aus so verschiedenen Quellen. Das auseigennütziger Klugheit, oder auch aus Selbstachtung zufolge ei-nes kategorischen Imperativs entsprungene giebt todte und kalteFrüchte, ohne Segen für den Thäter und den Empfänger. Je-ner haßt nach wie vor das Gesetz, und sähe weit lieber, wennes nicht wäre; es kommt daher nie zu einer Freude an sich selbst,und seiner That; und diesen kann nicht begeistern und beleben,was in der Wurzel kein Leben hat. Nur wo das Rechtthun ausklarer Einsicht hervorgeht, geschieht es mit Liebe und Lust, unddie That belohnt sich selber, ihr genügend, und keines Fremdenbedürfend.",
+    "terms_used": [
+      "نور",
+      "تمایز",
+      "امرِ مطلق",
+      "قانون"
+    ],
+    "review_notes": "اصلاح خطای ترجمه تحت‌اللفظی و انطباق kategorischer Imperativ با امر مطلق."
   },
   {
     "id": "FNW2-p00576",
@@ -10060,8 +10096,11 @@
     "work": "FNW2",
     "edition_ref": "S. 292",
     "de": "Conversatorium.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتگوی علمی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Conversatorium.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00577",
@@ -10069,8 +10108,16 @@
     "work": "FNW2",
     "edition_ref": "S. 292",
     "de": "XXVI. Vortrag. Das absolute Wissen ist objektiv undin seinem Inhalte aufgestellt, und könnte es uns bloß darum zuthun sein, so wäre unsere Arbeit vollendet. Es ist aber nochdie Frage, wie sind wir, die wir dieses Wissen geworden, esgeworden; und falls dies weitere Bedingungen hätte, welchessind diese? Das erstere in allen seinen Bestimmungen dastransscendentale, das andere das gewöhnliche. Unser eigentlicherStandpunkt: die Bedingtheit beider durcheinander.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتارِ بیست‌وششم. دانشِ مطلق به صورتِ عینی و در محتوای خود نهاده شده است، و اگر کارِ ما صرفاً همین‌قدر بود، کارِ ما به انجام رسیده بود. اما این پرسش همچنان باقی است که ما، که به این دانش تبدیل شده‌اند، چگونه به آن تبدیل شده‌ایم؛ و اگر این امر مستلزمِ شرایطِ دیگری است، آن‌ها چه هستند؟ موردِ نخست در تمامیِ تعیّن‌های خود استعلایی است، و موردِ دوم متعارف. موضعِ اصلیِ ما: مشروط‌بودنِ هر دو به واسطه یکدیگر.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXVI. Vortrag. Das absolute Wissen ist objektiv undin seinem Inhalte aufgestellt, und könnte es uns bloß darum zuthun sein, so wäre unsere Arbeit vollendet. Es ist aber nochdie Frage, wie sind wir, die wir dieses Wissen geworden, esgeworden; und falls dies weitere Bedingungen hätte, welchessind diese? Das erstere in allen seinen Bestimmungen dastranszendentale, das andere das gewöhnliche. Unser eigentlicherStandpunkt: die Bedingtheit beider durcheinander.",
+    "terms_used": [
+      "محتوا",
+      "نهاده",
+      "تعیّن‌های",
+      "استعلایی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00578",
@@ -10078,8 +10125,11 @@
     "work": "FNW2",
     "edition_ref": "S. 292",
     "de": "Gedrängt durch die Kürze der Zeit, sattsam, wie ich vor-aussetze, durch das Bisherige geübt, auch das Schwere mitLeichtigkeit aufzufassen, treten wir heute sogleich in den angezeig-ten Mittelpunkt hinein. Es wird darauf desto leichter sein, inden folgenden Stunden, die zwischen diesem Mittelpunkte undden beiden von uns angegebenen Endpunkten noch befindlichenLücken auszufüllen. Daß diese Untersuchung wichtig ist, undganz neue Gegenstände zur Sprache bringt, kündige ich vor-her an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "که به واسطه تنگیِ وقت، و چنان‌که فرض می‌کنم به قدرِ کافی به واسطه مطالبِ پیشین تمرین یافته‌ایم تا اموری دشوار را نیز با سبکی فراگیریم، امروز بلافاصله پا به درونِ نقطه‌ی مرکزیِ نشان‌داده‌شده می‌گذاریم. به همین نسبت آسان‌تر خواهد بود که در ساعاتِ آینده، خلل‌وفرجِ مابینِ این نقطه‌ی مرکزی و دو نقطه‌ی پایانیِ ارائه‌شده توسطِ ما را پر کنیم. پیشاپیش اعلام می‌کنم که این تحقیق مهم است و موضوعاتی کاملاً تازه را به بحث می‌گذارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Gedrängt durch die Kürze der Zeit, sattsam, wie ich vor-aussetze, durch das Bisherige geübt, auch das Schwere mitLeichtigkeit aufzufassen, treten wir heute sogleich in den angezeig-ten Mittelpunkt hinein. Es wird darauf desto leichter sein, inden folgenden Stunden, die zwischen diesem Mittelpunkte undden beiden von uns angegebenen Endpunkten noch befindlichenLücken auszufüllen. Daß diese Untersuchung wichtig ist, undganz neue Gegenstände zur Sprache bringt, kündige ich vor-her an.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00579",
@@ -10087,8 +10137,14 @@
     "work": "FNW2",
     "edition_ref": "S. 292",
     "de": "1) Wie, sage ich, sind wir zu demselben gekommen? Es istwohl klar, daß wir nicht wiederum historisch die Schritte aufge-zählt wissen wollen, die wir gethan haben, und daß dieses ganze Wie keine historische Frage enthält, sondern die Frage de iure.Ohne alles Weitere ist klar, daß wir an dem aufgestellten Wis-sen das absolute Wissen haben, und mit ihm identisch sind, nurunter der Bedingung, daß wir desselben gewiß sind, oder daßwir überhaupt formaliter gewiß sind, und diese formale Ge-wißheit in uns ausdrücken, in Vollziehung desselben. Ausserdemkönnte es nur gewiß sein für einen Andern, ohne darum es füruns zu sein, und wir hätten uns, ungeachtet wir die Worterecht ordentlich nachzusprechen vermöchten, in ihnen doch keines-weges zum Absoluten erhoben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) می‌گویم: چگونه به آن رسیده‌ایم؟ مسلماً روشن است که ما نمی‌خواهیم گام‌هایی را که برداشته‌ایم بار دیگر به نحو تاریخی برشمریم، و اینک کلِ این «چگونه» حاوی هیچ پرسشِ تاریخی‌ای نیست، بلکه پرسشی است حقوقی (de iure). بدونِ هرگونه توضیحِ اضافه‌تری روشن است که ما در بابِ دانشِ ارائه‌شده، همان دانشِ مطلق را دارا هستیم، و با آن این‌همان هستیم، مشروط بر این که تنها به آن یقین داشته باشیم، یا اصلاً به نحو صوری (formaliter) یقین داشته باشیم، و این یقینِ صوری را در درونِ خود، در تحققِ آن، بیان کنیم. در غیر این صورت، این دانش تنها برای فردی دیگر می‌توانست یقین باشد، بدون آنکه از این طریق برای ما باشد، و ما با وجود آنکه قادر بودیم واژه‌ها را به درستی و به تمامی بازگو کنیم، اما به هیچ وجه در آن‌ها خود را به سوی امرِ مطلق برنکشیده بودیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Wie, sage ich, sind wir zu demselben gekommen? Es istwohl klar, dass wir nicht wiederum historisch die Schritte aufge-zählt wissen wollen, die wir gethan haben, und dass dieses ganze Wie keine historische Frage enthält, sondern die Frage de iure.Ohne alles Weitere ist klar, dass wir an dem aufgestellten Wis-sen das absolute Wissen haben, und mit ihm identisch sind, nurunter der Bedingung, dass wir desselben gewiß sind, oder dasswir überhaupt formaliter gewiß sind, und diese formale Ge-wißheit in uns ausdrücken, in Vollziehung desselben. Ausserdemkönnte es nur gewiß sein für einen Andern, ohne darum es füruns zu sein, und wir hätten uns, ungeachtet wir die Worterecht ordentlich nachzusprechen vermöchten, in ihnen doch keines-weges zum Absoluten erhoben.",
+    "terms_used": [
+      "این‌همان",
+      "امرِ مطلق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00580",
@@ -10096,8 +10152,17 @@
     "work": "FNW2",
     "edition_ref": "S. 293",
     "de": "Nun soll dieser aufgestellte Inhalt selber der Ausdruck desabsoluten Wissens, oder der Gewißheit sein. Es sind daher, aufdas Obige mit gedacht, folgende zwei Schlußarten möglich.Wir sind gewiß, daher ist das, was wir in diesem Zustande derGewißheit sagen, gewiß, d. h. Ausdruck der innern Gewißheit:oder: dies ist gewiß, wir sehen es ein; darum sind wir gewiß,oder ausdrückend die Gewißheit. Welche von den beiden Prämis-sen man wählen wolle, so setzt jede das Wesen der Gewißheitals bekannt voraus. Einen von den beiden Schlüssen wollen wirohne Zweifel machen. Wir müssen daher das Wesen des Wis-sens als bekannt voraussetzen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون قرار است خودِ این محتوای ارائه‌شده، بیانِ دانشِ مطلق یا همان یقین باشد. بنابراین، با در نظر گرفتنِ مواردِ پیشین، دو نوع قیاسِ زیر ممکن است. ما یقین داریم، بنابراین آنچه در این حالتِ یقین می‌گوییم یقین است، یعنی بیانِ یقینِ درونی؛ یا اینکه: این یقین است، ما آن را درمی‌یابیم؛ ازاین‌رو ما یقین داریم، یا یقین را بیان می‌کنیم. هر یک از این دو مقدمه را که انسان بخواهد برگزیند، هر کدام ذاتِ یقین را به عنوان امری شناخته‌شده پیش‌فرض می‌گیرند. ما بدون تردید یکی از این دو قیاس را انجام خواهیم داد. بنابراین ناچاریم ذاتِ دانش را به عنوان امری شناخته‌شده پیش‌فرض بگیریم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun soll dieser aufgestellte Inhalt selber der Ausdruck desabsoluten Wissens, oder der Gewissheit sein. Es sind daher, aufdas Obige mit gedacht, folgende zwei Schlussarten möglich.Wir sind gewiß, daher ist das, was wir in diesem Zustande derGewissheit sagen, gewiß, d. h. Ausdruck der innern Gewissheit:oder: dies ist gewiß, wir sehen es ein; darum sind wir gewiß,oder ausdrückend die Gewissheit. Welche von den beiden Prämis-sen man wählen wolle, so setzt jede das Wesen der Gewissheitals bekannt voraus. Einen von den beiden Schlüssen wollen wirohne Zweifel machen. Wir müssen daher das Wesen des Wis-sens als bekannt voraussetzen.",
+    "terms_used": [
+      "محتوا",
+      "قیاس",
+      "مقدمه",
+      "ذات",
+      "پیش‌فرض می‌گیرند"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00581",
@@ -10105,8 +10170,17 @@
     "work": "FNW2",
     "edition_ref": "S. 293",
     "de": "2) Ist es bekannt. Oben bezeichneten wir es als Beruhen indemselben, also Einheit der Qualität. So können wir eshier nicht voraussetzen, denn diese Einheit ist in dem Obigenuns absolut verloren gegangen. Und zwar verloren gegangen aninnerer wesentlicher Qualität, wie im Bilde, oder im Gesetze ei-nes Bildens, welches alle Veränderlichkeit und darum alle Die-selbigkeit oder Qualität in der zweiten Potenz ausschloß. Mitdiesem höhern Begriffe nun mußten wir die Gewißheit hier cha-rakterisiren. Also: sie sei wesentlich immanente in sich Geschlos-senheit (wie oben das absolute Sein).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) آیا این [ذات] شناخته‌شده است؟ در بالا آن را به عنوانِ قرار داشتن در همان [امر] توصیف کردیم، یعنی وحدتِ کیفیت. ازاین‌رو ما نمی‌توانیم آن را در اینجا چنین پیش‌فرض بگیریم، زیرا این وحدت در مواردِ پیشین به تمامی برای ما از دست رفته است. و البته از دست رفته در کیفیتِ ذاتیِ درونی، همچون در تصویر، یا در قانونِ یک تصویرگری، که هرگونه تغییرپذیری و ازاین‌رو هرگونه همانی یا کیفیت را در مرتبه دوم منتفی می‌سازد. اکنون با این مفهومِ عالی‌تر ناچار بودیم یقین را در اینجا توصیف کنیم. بنابراین: بگذارید آن ذاتاً بسته بودنِ درون‌ماندگار به سوی درون باشد (همانندِ هستیِ مطلق در بالا).",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Ist es bekannt. Oben bezeichneten wir es als Beruhen indemselben, also Einheit der Qualität. So können wir eshier nicht voraussetzen, denn diese Einheit ist in dem Obigenuns absolut verloren gegangen. Und zwar verloren gegangen aninnerer wesentlicher Qualität, wie im Bilde, oder im Gesetze ei-nes Bildens, welches alle Veränderlichkeit und darum alle Die-selbigkeit oder Qualität in der zweiten Potenz ausschloß. Mitdiesem höhern Begriffe nun mußten wir die Gewissheit hier cha-rakterisiren. Also: sie sei wesentlich immanente in sich Geschlos-senheit (wie oben das absolute Sein).",
+    "terms_used": [
+      "وحدت",
+      "کیفیت",
+      "مرتبه دوم",
+      "مفهوم",
+      "هستیِ مطلق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00582",
@@ -10114,8 +10188,19 @@
     "work": "FNW2",
     "edition_ref": "S. 293",
     "de": "3) Nun setzen wir einen ursprünglichen Begriff, oder eine Be-schreibung dieser immanenten in sich Geschlossenheit voraus, fürdas Urtheil, das wir fällen wollen: wir sind gewiß. Wie istnun dieser Begriff oder diese Beschreibung ursprünglich möglich?d. h. das Gesetz einer solchen Beschreibung soll aufgestellt, oder - 294 diese Beschreibung selber soll ursprünglich beschrieben, d. h. ebenschlechthin als Urbeschreibung von uns realisirt werden. — Daich in der That hier zu einem höhern Gliede aufsteige, als alledie bisherigen gewesen; so kann ich das Vorzutragende nicht andiese anknüpfen, noch aus ihnen erläutern, sondern ich kann nurrein auf Ihre neuschaffende Anschauung rechnen, die ich bloß zuleiten vermag. Im Zusammenhange wird Alles vollkommen klarwerden, wenn es von den Theilen aus klar zu werden angefan-gen hat. Ich sage: Beschreibung, als solche, ist innerlichimmanente Projektion des Beschriebenen, als solche, d. h. zuvör-derst, keinesweges objektive Projektion per hiatum, sondernProjektion, die unmittelbar in sich selber als Projektion, d. i.als Aeusserlichkeit anerkennt, und sich als solche vernichtet, undso allein, durch diese Vernichtung, Innerlichkeit, Beschriebenessetzt. Mit einem Worte, es ist eben das rein ideale Sehen,oder Anschauen; schlechthin als solches sich durchdringend, in wel-cher Durchdringung ich nicht etwa sage, daß sie an sich sei, son-dern die ich Ihnen, als dem Wir der W. - L., wodurch Sie al-lein dieses Wir werden, anmuthe: Sie durchdringen es aber,wenn Sie es fassen, als sich vernichtend, in dieser Vernichtungaber setzend ein Beschriebenes, und sich setzen, als das Aeussere,aber Vernichtete. X sehen heißt, das Sehen nicht für X hal-ten; also es vernichten, und in dieser Vernichtung eben wirddas Sehen ein Sehen, und entsteht ein Gesehenes schlechthin,wie Sie von X abstrahiren. Dies, was nun in der Anschauungweit tiefer gefaßt werden muß, als ich es mit Worten ausdrü-cken kann, ist, was ich andeuten wollte; es ist das innerste We-sen des reinen Sehens als solchen, das wir daher, so gewißSie meiner Anschauung gefolgt sind, hier wirklich in seinem We-sen realisirt haben. Nun sollte hier sein Beschreibung der Ge-wißheit, als absoluter Geschlossenheit in sich selber. Bleiben wirnur stehen bei der erzeugten Anschauung des reinen Sehens,oder der bloß formalen Beschreibung, so wird sich daraus alleindieser Gehalt, daß sie sei Beschreibung der Gewißheit in sich sel-ber, ableiten lassen. — Was es in dieser Vernichtung seinerselber, in der es doch ist, intuirend projicirt, ist Sein; und da es dies in seinem und vermöge seines unaustilgbaren eigenenWesens projicirt, dieses Wesen aber Aeusserung ist, ein inner-lich sich äusserndes Sein, d. i. ein in sich lebendiges und kräfti-ges Sein. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) اکنون ما یک مفهومِ اصیل، یا توصیفی از این بسته بودنِ درون‌ماندگار به سوی درون را برای حکمی که می‌خواهیم صادر کنیم، پیش‌فرض می‌گیریم: ما یقین داریم. اکنون این مفهوم یا این توصیف چگونه به شکلی اصیل ممکن است؟ یعنی قانونِ چنین توصیفی باید ارائه شود، یا - ۲۹۴ خودِ این توصیف باید به شکلی اصیل توصیف شود، یعنی دقیقاً به مثابهِ توصیفی اصیل از سوی ما محقق گردد. - از آنجا که من در واقع در اینجا به مرتبه‌ای عالی‌تر از تمامِ مرتبه‌های پیشین صعود می‌کنم؛ بنابراین نمی‌توانم مطلبِ قابلِ ارائه را به آن‌ها پیوند دهم و نه از طریقِ آن‌ها تبیین کنم، بلکه تنها می‌توانم به طورِ محض روی شهودِ نوآفرینِ شما حساب کنم که من صرفاً قادر به هدایتِ آن هستم. هنگامی که تبیینِ کل از اجزا آغاز شده باشد، در درونِ این پیوستگی همه چیز کاملاً روشن خواهد گردید. من می‌گویم: توصیف، به عنوانِ توصیف، فرافکنیِ درونیِ درون‌ماندگارِ امرِ توصیف‌شده است، به عنوانِ امرِ توصیف‌شده، یعنی نخست آنکه به هیچ وجه فرافکنیِ ابژکتیو از طریقِ شکاف (per hiatum) نیست، بلکه فرافکنی‌ای است که بلافاصله در درونِ خودش به عنوانِ فرافکنی، یعنی به عنوانِ برونیت شناخته می‌شود، و خود را به عنوانِ امری چنین نابود می‌کند، و بدین‌سان تنها از طریقِ این نابودی است که درونیت و امرِ توصیف‌شده را می‌نهد. به یک کلام، این همان دیدنِ محضِ ایده‌آل است، یا شهود؛ که دقیقاً به عنوانِ چنین امری در درونِ یکدیگر نفوذ می‌کند، که در این نفوذ من این‌گونه نمی‌گویم که این [نفوذ] فی‌نفسه است، بلکه آن را به شما، همچون «ما»ی علمِ معرفت (W. L.) -که شما به واسطهٔ آن تنها همین «ما» می‌گردید- پیشنهاد می‌کنم: اما شما آن را، هنگامی که درک‌اش می‌کنید، به مثابهِ امری خودنابودشونده درمی‌یابید، اما در این نابودی، امری توصیف‌شده را می‌نهید و خود را به عنوانِ امری بیرونی امّا نابودشده می‌نهید. دیدنِ X یعنی دیدن را برای X نگرفتن؛ بنابر این آن را نابود کردن، و در این نابودی است که دیدن تبدیل به یک دیدن می‌شود و امرِ دیده‌شده‌ای صرفاً پدید می‌آید، همان‌گونه که شما از X انتزاع می‌کنید. این امر، که اکنون باید در شهود بسیار عمیق‌تر از آنچه من می‌توانم با واژگان بیان کنم درک شود، همان چیزی است که می‌خواستم به آن اشاره کنم؛ این درونی‌ترین ذاتِ دیدنِ محض به عنوانِ دیدنِ محض است، که ما ازاین‌رو، به همان اندازه که شما به شهودِ من یقیناً اقتدا کرده‌اید، آن را در اینجا به واقع در ذاتِ خود محقق کرده‌ایم. اکنون در اینجا باید توصیفِ یقین به عنوانِ بستگیِ مطلق در درونِ خودش باشد. اگر ما صرفاً در شهودِ تولیدشده‌ی دیدنِ محض یا توصیفِ صرفاً صوری توقف کنیم، به تنهایی از همین امر خواهد بود که این محتوا، که آن توصیفِ یقین در درونِ خودش است، قابلِ استتاج خواهد بود. - آنچه آن در این نابودیِ خود، که در عین حال در آن هست، به نحو شهودی فرافکنی می‌کند، هستی است؛ و از آنجا که آن این کار را در ذاتِ خود و به واسطهٔ ذاتِ فسادناپذیرِ خود فرافکنی می‌کند، اما این ذاتْ ابراز و اظهار است، هستی‌ای که در درونِ خود اظهار می‌شود، یعنی هستی‌ای زنده و توانا در درونِ خود. -",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Nun setzen wir einen ursprünglichen Begriff, oder eine Be-schreibung dieser immanenten in sich Geschlossenheit voraus, fürdas Urteil, das wir fällen wollen: wir sind gewiß. Wie istnun dieser Begriff oder diese Beschreibung ursprünglich möglich?d. h. das Gesetz einer solchen Beschreibung soll aufgestellt, oder - 294 diese Beschreibung selber soll ursprünglich beschrieben, d. h. ebenschlechthin als Urbeschreibung von uns realisirt werden. — Daich in der That hier zu einem höhern Gliede aufsteige, als alledie bisherigen gewesen; so kann ich das Vorzutragende nicht andiese anknüpfen, noch aus ihnen erläutern, sondern ich kann nurrein auf Ihre neuschaffende Anschauung rechnen, die ich bloß zuleiten vermag. Im Zusammenhange wird Alles vollkommen klarwerden, wenn es von den Teilen aus klar zu werden angefan-gen hat. Ich sage: Beschreibung, als solche, ist innerlichimmanente Projektion des Beschriebenen, als solche, d. h. zuvör-derst, keinesweges objektive Projektion per hiatum, sondernProjektion, die unmittelbar in sich selber als Projektion, d. i.als Äußerlichkeit anerkennt, und sich als solche vernichtet, undso allein, durch diese Vernichtung, Innerlichkeit, Beschriebenessetzt. Mit einem Worte, es ist eben das rein ideale Sehen,oder Anschauen; schlechthin als solches sich durchdringend, in wel-cher Durchdringung ich nicht etwa sage, dass sie an sich sei, son-dern die ich Ihnen, als dem Wir der W. - L., wodurch Sie al-lein dieses Wir werden, anmuthe: Sie durchdringen es aber,wenn Sie es fassen, als sich vernichtend, in dieser Vernichtungaber setzend ein Beschriebenes, und sich setzen, als das Aeussere,aber Vernichtete. X sehen heißt, das Sehen nicht für X hal-ten; also es vernichten, und in dieser Vernichtung eben wirddas Sehen ein Sehen, und entsteht ein Gesehenes schlechthin,wie Sie von X abstrahiren. Dies, was nun in der Anschauungweit tiefer gefaßt werden muß, als ich es mit Worten ausdrü-cken kann, ist, was ich andeuten wollte; es ist das innerste We-sen des reinen Sehens als solchen, das wir daher, so gewißSie meiner Anschauung gefolgt sind, hier wirklich in seinem We-sen realisirt haben. Nun sollte hier sein Beschreibung der Ge-wißheit, als absoluter Geschlossenheit in sich selber. Bleiben wirnur stehen bei der erzeugten Anschauung des reinen Sehens,oder der bloß formalen Beschreibung, so wird sich daraus alleindieser Gehalt, dass sie sei Beschreibung der Gewissheit in sich sel-ber, ableiten lassen. — Was es in dieser Vernichtung seinerselber, in der es doch ist, intuirend projicirt, ist Sein; und da es dies in seinem und vermöge seines unaustilgbaren eigenenWesens projicirt, dieses Wesen aber Aeusserung ist, ein inner-lich sich äusserndes Sein, d. i. ein in sich lebendiges und kräfti-ges Sein. —",
+    "terms_used": [
+      "مفهوم",
+      "حکم",
+      "شهود",
+      "برونیت",
+      "فی‌نفسه",
+      "محتوا",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00583",
@@ -10123,8 +10208,21 @@
     "work": "FNW2",
     "edition_ref": "S. 295",
     "de": "(Da ich hier die höchste Klarheit über das Ganze ausgießenzu können glaube, so mache ich folgende Anwendungen: 1) Dasin sich selbst sich als materiale, qualitative Aeusserlichkeit undEmanenz entdeckende Sehen, wie es Jeder also in sich entdeckenkann, wenn er aufmerkt, was Sehen bedeute, vernichtet sichdadurch in sich selber von dem absolut immanenten Sein. Ichsage nicht, und habe nicht bewiesen, daß es dies thue aus irgendeinem Grunde, aber in unserer Person hat es eben der Vor-aussetzung nach dies gethan. 2) In dieser Sichentdeckung imWesen, und Sichvernichtung ist es denn doch, und ist mit sei-ner unveränderlichen Grundbestimmung, als Aeusserung.Das Sein, vor dem es sich vernichtet, ist daher gar kein anderes,als sein eigenes höheres Sein, vor dem das niedere, als Sehenzu objektivirende, vergehet, und dieses sein Sein trägt darumsein ursprüngliches Gepräge des Aeussern, welches, da es nunabsolut geworden ist, sich äussert. 3) Das Sehen wird daherinnerlich und wahrhaft effektive wirkliches Sehen, oder hierbesser, reines Licht, indem es sich, als Sehen, vernichtet: undso wird daher das reine Licht, als absolute innere Sichäusse-rung, Kräftigkeit und Leben, gar nicht, sondern es ist; eswird nur in der Einsicht, und in dieser wird es durch die ab-solute Sichvernichtung des Sehens selber vor dem Sein. 4) In-wieweit nun, und aus welchem Grunde wird das Sehen vernich-tet? Antw.: Weil es Aeusserung ist eines Andern, und einemAndern gegenüber, welches Andere nun in ihm selber, aber ver-möge seiner Selbstvernichtung liegt, als Angeschautes, also dieabsolute Intuition, schlechthin als solche, ist es, die vernichtetwird. 5) Auch in unserer jetzt erzeugten Einsicht in das abso-lute Licht, als ein lebendiges sich Aeussern, ist diese Intuitionvorhanden, und dieselbe ist, in Beziehung auf das innere Wesenund die Wahrheit, zu vernichten, ungeachtet sie faktisch immerbleiben mag. Ihren Ursprung können wir nachweisen, und ha- ben ihn in der dritten Bemerkung nachgewiesen; er liegt in derGenesis dieser Einsicht durch Vernichtung eines Andern. 6) Umnun wieder einen Rückblick auf das Obige zu thun: Die Ein-sicht, welche am Schlusse unseres ersten Theiles so merkwürdigwurde, daß das Sein ein absolut in sich geschlossenes, lebendi-ges und kräftiges esse wäre, war nichts Anderes, als die bloßfaktisch vollzogene absolute Einsicht, deren Genesis wir hier ein-gesehen haben; und zwar war sie faktisch gerade so zu Standegekommen, wie wir einsahen, daß sie zu Stande kommen müsse,durch Abstraktion von Allem, oder faktische Vernichtung aller In-tuition. Auch war unsere damalige Forderung, von der denndoch faktisch nicht weichenden Objektivität, als Resultat der In-tuition, in Beziehuug auf wirkliche Gültigkeit zu abstrahiren,ganz richtig, und sie ist eben bewiesen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(از آنجا که گمان می‌کنم می‌توانم در اینجا بیشترین روشنی را درباره کل بازتاب دهم، کاربردهای زیر را انجام می‌دهم: ۱) دیدنی که در خود به عنوان برونیت و درون‌ماندگاری مادی و کیفی کشف می‌شود، همان‌گونه که هرکس پس می‌تواند آن را در خود کشف کند اگر توجه کند که دیدن چه معنایی دارد، بدین‌سان در درون خود از هستیِ مطلقاً درون‌ماندگار نابود می‌شود. من نمی‌گویم و اثبات نکرده‌ام که این کار را از سرِ هیچ بنیادی انجام می‌دهد، بلکه در شخصِ ما دقیقاً مطابق با پیش‌فرض، چنین کرده است. ۲) در این کشفِ خود در ذات و خودنابودسازی، آن‌جا است و با تعیینِ بنیادی تغییرناپذیرِ خود، به عنوان برون‌شد و ابراز باقی می‌ماند. هستی‌ای که دیدن در برابر آن نابود می‌شود، ازاین‌رو هیچ هستیِ دیگری نیست جز هستیِ برترِ خودِ آن، که هستیِ فروتر، به مثابه امری که باید به عنوان دیدن ابژکتیو شود، در برابر آن زوال می‌یابد، و این هستیِ آن به همین دلیل نشانِ اصیلِ امرِ بیرونی را بر خود دارد، که از آنجا که اکنون مطلق گشته است، ابراز می‌شود. ۳) دیدن ازاین‌رو درونی و به راستی به نحو اثربخشی واقعی می‌گردد، یا در اینجا بهتر است بگوییم روشناییِ محض می‌گردد، به این ترتیب که خود را به عنوان دیدن نابود می‌کند: و ازاین‌رو روشناییِ محض، به عنوان ابرازِ درونیِ مطلقِ خویش، نیرووری و زندگی، اصلاً [چنین چیزی] نمی‌شود، بلکه هست؛ آن تنها در بینش می‌شود، و در این بینش است که این امر از طریق نابودیِ مطلقِ خودِ دیدن در برابر هستی محقق می‌شود. ۴) دیدن تا چه اندازه اکنون، و بر چه بنیادی نابود می‌شود؟ پاسخ: از آنجا که آن ابرازِ دیگری است و در رویارویی با دیگری است، که این دیگری اکنون در درونِ خودِ آن، اما به واسطه خودنابودسازیِ آن، به عنوان امرِ موردِ شهود قرارگرفته جای دارد، بنابراین شهودِ مطلق، دقیقاً به عنوان چنین امری، همان چیزی است که نابود می‌شود. ۵) همچنین در بینشِ اکنون تولیدشده‌ی ما نسبت به روشناییِ مطلق، به عنوانِ ابرازی زنده، این شهود حضور دارد، و این شهود، در رابطه با ذاتِ درونی و حقیقت، باید نابود شود، به رغم اینکه ممکن است به لحاظ واقعی همواره باقی بماند. ما می‌توانیم منشأ آن را نشان دهیم، و آن را در نکته‌ی سوم نشان داده‌ایم؛ منشأ آن در پیدایشِ این بینش از طریقِ نابودیِ دیگری نهفته است. ۶) تا اکنون بار دیگر نگاهی به موارد بالا بیندازیم: بینشی که در پایانِ بخشِ نخستِ ما چنان شگفت‌انگیز شد که هستی، بایستی یک هستیِ مطلقاً در خود بسته، زنده و نیرومند باشد، چیزی نبود جز همان بینشِ مطلقِ صرفاً به نحو واقعی تحقق‌یافته‌ای که ما پیدایشِ آن را در اینجا دریافته بودیم؛ و اتفاقاً آن درست به همان شکلی به انجام رسیده بود که ما دریافتیم باید به انجام برسد، یعنی از طریقِ انتزاع از همه چیز، یا نابودیِ واقعیِ تمامِ شهود. همچنین مطالبه‌ی آن زمانِ ما، مبنی بر انتزاع از ابژکتیویته‌ای که با این وجود به نحو واقعی از دست نمی‌رفت، به عنوانِ حاصلِ شهود، در رابطه با اعتبارِ واقعی، کاملاً درست بود، و این امر هم‌اکنون اثبات شده است).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Da ich hier die höchste Klarheit über das Ganze ausgießenzu können glaube, so mache ich folgende Anwendungen: 1) Dasin sich selbst sich als materiale, qualitative Äußerlichkeit undEmanenz entdeckende Sehen, wie es Jeder also in sich entdeckenkann, wenn er aufmerkt, was Sehen bedeute, vernichtet sichdadurch in sich selber von dem absolut immanenten Sein. Ichsage nicht, und habe nicht bewiesen, dass es dies thue aus irgendeinem Grunde, aber in unserer Person hat es eben der Vor-aussetzung nach dies gethan. 2) In dieser Sichentdeckung imWesen, und Sichvernichtung ist es denn doch, und ist mit sei-ner unveränderlichen Grundbestimmung, als Aeusserung.Das Sein, vor dem es sich vernichtet, ist daher gar kein anderes,als sein eigenes höheres Sein, vor dem das niedere, als Sehenzu objektivirende, vergehet, und dieses sein Sein trägt darumsein ursprüngliches Gepräge des Aeussern, welches, da es nunabsolut geworden ist, sich äussert. 3) Das Sehen wird daherinnerlich und wahrhaft effektive wirkliches Sehen, oder hierbesser, reines Licht, indem es sich, als Sehen, vernichtet: undso wird daher das reine Licht, als absolute innere Sichäusse-rung, Kräftigkeit und Leben, gar nicht, sondern es ist; eswird nur in der Einsicht, und in dieser wird es durch die ab-solute Sichvernichtung des Sehens selber vor dem Sein. 4) In-wieweit nun, und aus welchem Grunde wird das Sehen vernich-tet? Antw.: Weil es Aeusserung ist eines Andern, und einemAndern gegenüber, welches Andere nun in ihm selber, aber ver-möge seiner Selbstvernichtung liegt, als Angeschautes, also dieabsolute Intuition, schlechthin als solche, ist es, die vernichtetwird. 5) Auch in unserer jetzt erzeugten Einsicht in das abso-lute Licht, als ein lebendiges sich Aeussern, ist diese Intuitionvorhanden, und dieselbe ist, in Beziehung auf das innere Wesenund die Wahrheit, zu vernichten, ungeachtet sie faktisch immerbleiben mag. Ihren Ursprung können wir nachweisen, und ha- ben ihn in der dritten Bemerkung nachgewiesen; er liegt in derGenesis dieser Einsicht durch Vernichtung eines Andern. 6) Umnun wieder einen Rückblick auf das Obige zu thun: Die Ein-sicht, welche am Schlusse unseres ersten Teiles so merkwürdigwurde, dass das Sein ein absolut in sich geschlossenes, lebendi-ges und kräftiges esse wäre, war nichts Anderes, als die bloßfaktisch vollzogene absolute Einsicht, deren Genesis wir hier ein-gesehen haben; und zwar war sie faktisch gerade so zu Standegekommen, wie wir einsahen, dass sie zu Stande kommen müsse,durch Abstraktion von Allem, oder faktische Vernichtung aller In-tuition. Auch war unsere damalige Forderung, von der denndoch faktisch nicht weichenden Objektivität, als Resultat der In-tuition, in Beziehuug auf wirkliche Gültigkeit zu abstrahiren,ganz richtig, und sie ist eben bewiesen).",
+    "terms_used": [
+      "برونیت",
+      "درون‌ماندگار",
+      "هستی",
+      "ذات",
+      "ابژکتیو",
+      "شهود",
+      "بینش",
+      "انتزاع",
+      "ابژکتیویته"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00584",
@@ -10132,8 +10230,17 @@
     "work": "FNW2",
     "edition_ref": "S. 296",
     "de": "Fahren wir fort, und bleiben wir aus guten Gründen aufdem erst eingenommenen Standpunkte stehen: Was das Sehen,in jener Vernichtung seiner selber intuirend projicirt, und vonuns, als dergestalt projicirend, genetisch eingesehen wird, istSein, und zwar ein kräftiges Sein. Aber Sein, als solches,oder Objektivität, ist in sich Geschlossenheit, und eine lebendigein sich Geschlossenheit = lebendiges in sich Schließen selbst —(dies ist die neue, Ihnen angemuthete Einsicht) — ein Principdes Herausgehens aus sich selber, welches durch das Erste ver-nichtet wird, daher denn dieses Princip vielmehr ein Trieb zunennen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به راه خود ادامه دهیم، و به دلایلِ خوب در همان موضعِ اختیارشده‌ی نخستین باقی بمانیم: آنچه دیدن، در آن نابودیِ خود به نحو شهودی فرافکنی می‌کند، و از سوی ما، به عنوان چنین فرافکنی‌کننده‌ای، به شکل جنسیتی درک می‌شود، هستی است، و اتفاقاً یک هستیِ نیرومند. اما هستی، به عنوان چنین امری، یا ابژکتیویته، همانا بستگی در درونِ خود است، و یک بستگیِ زنده در درونِ خود = خودِ بسته‌شدنِ زنده در درونِ خود — (این همان بینشِ تازه‌ای است که از شما پیشنهاد می‌شود) — اصلی برای بیرون‌آمدن از درونِ خود، که از طریقِ امرِ نخستین نابود می‌شود، ازاین‌رو این اصل را بسیار بیشتر باید سائق نامید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Fahren wir fort, und bleiben wir aus guten Gründen aufdem erst eingenommenen Standpunkte stehen: Was das Sehen,in jener Vernichtung seiner selber intuirend projicirt, und vonuns, als dergestalt projicirend, genetisch eingesehen wird, istSein, und zwar ein kräftiges Sein. Aber Sein, als solches,oder Objektivität, ist in sich Geschlossenheit, und eine lebendigein sich Geschlossenheit = lebendiges in sich Schließen selbst —(dies ist die neue, Ihnen angemuthete Einsicht) — ein Prinzipdes Herausgehens aus sich selber, welches durch das Erste ver-nichtet wird, daher denn dieses Prinzip vielmehr ein Trieb zunennen ist.",
+    "terms_used": [
+      "شهود",
+      "هستی",
+      "ابژکتیویته",
+      "بینش",
+      "سائق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00585",
@@ -10141,8 +10248,18 @@
     "work": "FNW2",
     "edition_ref": "S. 296",
     "de": "Und so hätten wir denn, was wir suchten, die Beschrei-bung, d. h. eine Lebendigkeit und Construction der Gewißheit,als einer Geschlossenheit in sich selber, aus der bloßen tiefernBeschreibung des Sehens, der Idealität und Anschauung alssolche, realisirt. Es entdeckt sich in dieser Beschreibung eineVierfachheit der Glieder, und diese Aufzählung kann Ihnen dasVorgetragene verdeutlichen. Zuvörderst das Sehen in seinemWesen, als absolute Aeusserlichkeit in Beziehung auf ein Ande-res, dadurch sich vernichtend, und hinschauend in dieser Vernich-tung dieses Andere, als innerlich in sich geschlossenes Sein.Welches zwei Glieder giebt. Bei dieser Zweiheit der Glieder hätte es nun sein Bewenden gehabt, wenn wir nicht hinzuge-fügt hätten, daß, ungeachtet dieser in tantum gültigen Vernich-tung seiner selbst, das Sehen ja doch in der Einsicht der noth-wendigen (ihm) Entstehung eines Seins bleibe, und bleibe, wases unaustilgbar sei, ein inneres Projiciren; daher das Sein seinGepräge, des Lebens und der Aeusserung, an sich tragen müsse.Erwägen Sie dies ein wenig tiefer. Eigentlich ist hier eine dop-pelte Ansicht des Sehens, aus der eine doppelte Ansicht desSeins folgt, oder auch umgekehrt. Sehen, als Intuition, alsoselber intuirt, woraus bloßes, todtes Sein, Sehen seinem in-nern Wesen nach, als absolutes Aeussere, woraus Kräftigkeitund Leben des Seins folgt. Es ist klar, daß im Sein durch-aus Beides in Einem zusammen bestehen soll, lebendige in sichGeschlossenheit, oder in sich Verschließen: daß daher im Wissen,aus welchem das Sein also abgeleitet wird, es ebenfalls zusam-menfallen muß; ein Sichvernichten zufolge der Construction sei-nes Wesens als u. s. w., und ein Projiciren dieses Wesens imSein zufolge dieser Vernichtung seiner selber. Das vierte Gliedendlich, das Princip des Herausgehens aus sich selber, durch Le-bendigkeit und Energie der in sich Geschlossenheit, zugleich gesetztin seinem Sein, und absolut vernichtet in seinem Effekte, ist un-mittelbar klar, und bedarf keines fernern Beweises.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و بدین‌سان ما آنچه را که می‌جستیم، یعنی توصیف را، یعنی سرزندگی و ساختی از یقین را به عنوانِ بستگی‌ای در درونِ خود، از توصیفِ عمیق‌ترِ هستی، ایده‌آلیت و شهود به عنوانِ چنین امری، محقق کرده بودیم. در این توصیف، چهارگانگی‌ای از ارکان آشکار می‌شود، و این برشمردن می‌تواند مطلبِ ارائه شده را برای شما روشن سازد. نخست دیدن در ذاتِ خود، به عنوانِ برونیتِ مطلق در رابطه با دیگری، که از این طریق خود را نابود می‌کند و در این نابودی به این دیگری، به عنوانِ هستی‌ای که در درونِ خود بسته است، نظر می‌افکند؛ که این دو رکن را به دست می‌دهد. اگر ما اضافه نکرده بودیم که، به رغمِ این نابودیِ خودِ خویش که تا همین اندازه معتبر است، دیدن هم‌چنان در بینشِ پیدایشِ ضروریِ (برای آن) یک هستی باقی می‌ماند، و آن چیزی باقی می‌ماند که فسادناپذیر است، یعنی یک فرافکنیِ درونی؛ ازاین‌رو هستی باید نشانِ خود، یعنی نشانِ زندگی و ابراز را در درونِ خود حمل کند، این دوگانگیِ ارکان به پایان می‌رسید. این را اندکی عمیق‌تر بسنجید. در واقع در اینجا نگاهی دوگانه به دیدن وجود دارد که از آن نگاهی دوگانه به هستی نتیجه می‌شود، یا همچنین بالعکس. دیدن، به عنوان شهود، یعنی شهودشده به وسیله‌ی خودش، که از آن هستیِ صرف و مرده حاصل می‌شود؛ و دیدن به حسب ذاتِ درونیِ خود، به عنوان برونیتِ مطلق، که از آن نیرووری و زندگیِ هستی نتیجه می‌شود. روشن است که در هستی مطلقاً باید هر دو در یک چیز با هم برقرار باشند: بستگیِ زنده در درونِ خود، یا در خود بسته‌شدن: که ازاین‌رو در دانش، که هستی از آن بدین‌سان مشتق می‌شود، نیز باید بر هم منطبق شوند؛ یعنی خودنابودسازی به تبعِ ساختِ ذاتِ آن به عنوانِ و غیره، و فرافکنیِ این ذات در هستی به تبعِ این خودنابودسازیِ آن. سرانجام رکنِ چهارم، یعنی اصلِ بیرون‌آمدن از درونِ خود، از طریقِ سرزندگی و انرژیِ بستگی در درونِ خود، که هم‌زمان در هستیِ خود نهاده شده و در اثرِ خود به طور مطلق نابود گشته است، بلافاصله روشن است و به هیچ اثباتِ بیشتری نیاز ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Und so hätten wir denn, was wir suchten, die Beschrei-bung, d. h. eine Lebendigkeit und Construction der Gewissheit,als einer Geschlossenheit in sich selber, aus der bloßen tiefernBeschreibung des Sehens, der Idealität und Anschauung alssolche, realisirt. Es entdeckt sich in dieser Beschreibung eineVierfachheit der Glieder, und diese Aufzählung kann Ihnen dasVorgetragene verdeutlichen. Zuvörderst das Sehen in seinemWesen, als absolute Äußerlichkeit in Beziehung auf ein Ande-res, dadurch sich vernichtend, und hinschauend in dieser Vernich-tung dieses Andere, als innerlich in sich geschlossenes Sein.Welches zwei Glieder giebt. Bei dieser Zweiheit der Glieder hätte es nun sein Bewenden gehabt, wenn wir nicht hinzuge-fügt hätten, dass, ungeachtet dieser in tantum gültigen Vernich-tung seiner selbst, das Sehen ja doch in der Einsicht der noth-wendigen (ihm) Entstehung eines Seins bleibe, und bleibe, wases unaustilgbar sei, ein inneres Projiciren; daher das Sein seinGepräge, des Lebens und der Aeusserung, an sich tragen müsse.Erwägen Sie dies ein wenig tiefer. Eigentlich ist hier eine dop-pelte Ansicht des Sehens, aus der eine doppelte Ansicht desSeins folgt, oder auch umgekehrt. Sehen, als Intuition, alsoselber intuirt, woraus bloßes, todtes Sein, Sehen seinem in-nern Wesen nach, als absolutes Aeussere, woraus Kräftigkeitund Leben des Seins folgt. Es ist klar, dass im Sein durch-aus Beides in Einem zusammen bestehen soll, lebendige in sichGeschlossenheit, oder in sich Verschließen: dass daher im Wissen,aus welchem das Sein also abgeleitet wird, es ebenfalls zusam-menfallen muß; ein Sichvernichten zufolge der Construction sei-nes Wesens als u. s. w., und ein Projiciren dieses Wesens imSein zufolge dieser Vernichtung seiner selber. Das vierte Gliedendlich, das Prinzip des Herausgehens aus sich selber, durch Le-bendigkeit und Energie der in sich Geschlossenheit, zugleich gesetztin seinem Sein, und absolut vernichtet in seinem Effekte, ist un-mittelbar klar, und bedarf keines fernern Beweises.",
+    "terms_used": [
+      "هستی",
+      "ایده‌آلیت",
+      "شهود",
+      "ذات",
+      "برونیت",
+      "بینش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00586",
