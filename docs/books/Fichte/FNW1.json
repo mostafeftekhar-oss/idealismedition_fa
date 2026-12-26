@@ -16921,8 +16921,17 @@
     "work": "FNW1",
     "edition_ref": "S. 341",
     "de": "6) Ich sagte, das Setzen in die Zeit, als ein Bilden inner-halb des schon vollendeten Bildes der faktischen Anschauung, seiein Bilden nach einem besonderen Gesetze; ein Verstehen undWeiterbestimmen des Bildes. Aber es giebt ja kein Verstehen,sondern nur ein Verstehen des Verstehens; so gewiß darum einsolches Verstehen ist, so wird es auch verstanden. Wir brauchendarum gar nicht, wie wir beginnend sagten, jenes Verstehen desVerstehens, und was es mit sich bringt, hypothetisch zusetzen; wir müssen es schlechthin setzen, als integrirenden Be-standtheil des faktischen Wissens selbst, und wie dieses, als ab-solut formales Sein der Erscheinung. Wir haben dadurch, wiesich zeigen wird, sehr Viel gewonnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) من گفتم که نهادن در زمان، به‌مثابهٔ تصویرکردنی در درونِ تصویرِ ازپیش‌کاملاً‌تمام‌عیارِ شهودِ فاکتیک، تصویرکردنی است بر طبقِ یک قانونِ خاص؛ فهم و تعینِ بعدیِ تصویر. اما هیچ فهمی وجود ندارد، بلکه فقط فهمِ فهم وجود دارد؛ به همان اندازه که چنین فهمی وجود دارد، فهمیده نیز می‌شود. ازاین‌رو ما اصلاً نیازی نداریم، چنان‌که آغازین گفتیم، آن فهمِ فهم و آنچه را که با خود به همراه می‌آورد، به‌طور فرضی بنهیم؛ بلکه باید آن را به‌تمامی بنهیم، به‌مثابهٔ مؤلفهٔ تکمیلیِ خودِ معرفتِ فاکتیک، و چون آن، به‌مثابهٔ هستیِ مطلقاً صوریِ پدیدار. از این طریق، چنان‌که نشان داده خواهد شد، بسیار چیزها به دست آورده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "6) Ich sagte, das Setzen in die Zeit, als ein Bilden inner-halb des schon vollendeten Bildes der faktischen Anschauung, seiein Bilden nach einem besonderen Gesetze; ein Verstehen undWeiterbestimmen des Bildes. Aber es giebt ja kein Verstehen,sondern nur ein Verstehen des Verstehens; so gewiß darum einsolches Verstehen ist, so wird es auch verstanden. Wir brauchendarum gar nicht, wie wir beginnend sagten, jenes Verstehen desVerstehens, und was es mit sich bringt, hypothetisch zusetzen; wir müssen es schlechthin setzen, als integrirenden Be-standtheil des faktischen Wissens selbst, und wie dieses, als ab-solut formales Sein der Erscheinung. Wir haben dadurch, wiesich zeigen wird, sehr Viel gewonnen.",
+    "terms_used": [
+      "نهادن",
+      "مؤلفه",
+      "هستی",
+      "پدیدار",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p00999",
@@ -16930,8 +16939,17 @@
     "work": "FNW1",
     "edition_ref": "S. 341",
     "de": "Nur recht verstanden, und gegen Verwechselung sich gesichert!In dem bisher aufgestellten absoluten Verstehen wird verstandendas Ich, als Substanz, schlechthin aller in dieser Region desWissens liegenden Accidenzen. Das Verstehen, von welchem wirgegenwärtig reden, liegt innerhalb dieser Region, und ist bloß eine Weiterbestimmung des ersten. Darum hier wird verstandendas Ich als verstehend: gerade auf dieselbe Weise, wie es obenverstanden wurde als vorstellend. Dieses Verstehen ist ein Gliedaus der Mannigfaltigkeit und Accidentalität: es ist z. B., wiewir dies sogleich werden geltend machen, ein Gegensatz gegen diein ihm verstandene besondere faktische Anschauung. Aber dassubstantielle Ich ist absolute Selbstanschauung alles in ihm dar-gestellten faktischen Werdens, als innerer Sinn; also dies Verste-hen ist ein Gegenstand des innern Sinnes, durch welches nuneinmal schlechthin, und ohne alles begreifliche Gesetz also bestimmtist die Selbstanschauung des Ich von sich selbst. Es ist darumnicht etwa ein solches Verstehen, sondern es wird nur gebildet,damit Bild des Verstehens überhaupt sei, welches sein muß; daaber kein Bild des Verstehens überhaupt sein kann, irgendein bestimmtes Verstehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تنها به‌درستی فهمیده شود، و خود را در برابرِ خلط بیمه کرده باشد! در فهمِ مطلقی که تا اینجا اقامه شده است، من به‌مثابهٔ جوهر، به‌تمامیِ عرض‌های جایگزین در این قلمروِ معرفت فهمیده می‌شود. فهمی که ما در اینجا از آن سخن می‌گوییم، در درونِ همین قلمرو قرار دارد و صرفاً تعینِ بعدیِ فهمِ نخست است. ازاین‌رو در اینجا من به‌مثابهٔ فهمنده فهمیده می‌شود: دقیقاً به همان شیوه که در بالا فهمیده شد به‌مثابهٔ بازنماینده. این فهم، رکنی از کثرت و عَرَضیت است: این فهم، برای نمونه، همان‌طور که بلافاصله آن را به کرسی خواهیم نشاند، تقابلی است در برابرِ شهودِ فاکتیکِ خاصِ فهمیده‌شده در آن. اما منِ جوهری، خودشهودِ مطلقِ هرگونه شدنِ فاکتیکِ بازنموده‌شده در درونِ آن است، به‌مثابهٔ حسِ درونی؛ بنابراین این فهم، موضوعِ حسِ درونی است، که از طریقِ آن یک‌بار برای همیشه به‌تمامی، و بدونِ هرگونه قانونِ قابل‌فهمی، بدین‌سان خودشهودِ من از خودش معین می‌شود. ازاین‌رو این فهم، چنین فهمی نیست، بلکه صرفاً تصویر می‌شود تا تصویرِ فهم به‌طور کلی باشد، که باید باشد؛ اما چون هیچ تصویری از فهم به‌طور کلی نمی‌تواند باشد، [پس] هر فهمِ معینی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nur recht verstanden, und gegen Verwechselung sich gesichert!In dem bisher aufgestellten absoluten Verstehen wird verstandendas Ich, als Substanz, schlechthin aller in dieser Region desWissens liegenden Accidenzen. Das Verstehen, von welchem wirgegenwärtig reden, liegt innerhalb dieser Region, und ist bloß eine Weiterbestimmung des ersten. Darum hier wird verstandendas Ich als verstehend: gerade auf dieselbe Weise, wie es obenverstanden wurde als vorstellend. Dieses Verstehen ist ein Gliedaus der Mannigfaltigkeit und Accidentalität: es ist z. B., wiewir dies sogleich werden geltend machen, ein Gegensatz gegen diein ihm verstandene besondere faktische Anschauung. Aber dassubstantielle Ich ist absolute Selbstanschauung alles in ihm dar-gestellten faktischen Werdens, als innerer Sinn; also dies Verste-hen ist ein Gegenstand des innern Sinnes, durch welches nuneinmal schlechthin, und ohne alles begreifliche Gesetz also bestimmtist die Selbstanschauung des Ich von sich selbst. Es ist darumnicht etwa ein solches Verstehen, sondern es wird nur gebildet,damit Bild des Verstehens überhaupt sei, welches sein muß; daaber kein Bild des Verstehens überhaupt sein kann, irgendein bestimmtes Verstehen.",
+    "terms_used": [
+      "من",
+      "جوهر",
+      "تعین",
+      "شهود",
+      "شدن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01000",
@@ -16939,8 +16957,16 @@
     "work": "FNW1",
     "edition_ref": "S. 342",
     "de": "Ich habe dies erinnert, und bitte Sie es sich einzuschärfen,zuvörderst darum: Das Verstehen, durch welches das Ich ist, ist,habe ich gesagt, und zeigt sich an seinem Resultate: es wird abernicht etwa selbst verstanden, und darin besteht eben das Wesendes faktischen Wissens, daß dies Verstehen des Ich nicht verstan-den werde. Es selbst verstehen, erhebt in höhere Regionen, überalle Fakticität hinaus, über die wir uns hier nicht unterhalten.Das Verstehen eines Verstehens, von dem ich hier rede, ist keinhöheres, sondern ein untergeordnetes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من این را یادآور شدم، و از شما می‌خواهم که آن را در خود ملکهٔ ذهن کنید، نخست به این دلیل: فهمی که من به واسطه‌ٔ آن هست، چنان‌که گفتم، هست و در پیامدِ خود نشان داده می‌شود: اما به‌نحوِ خودآگاه خودش فهمیده نمی‌شود، و ذاتِ معرفتِ فاکتیک دقیقاً در همین امر استوار است که این فهمِ من فهمیده نشود. فهمیدنِ خودِ آن، [آدمی را] به قلمروهای بالاتری ارتقا می‌دهد، فراتر از هرگونه فاکتیسیته، که ما در اینجا درباره‌ٔ آن بحث نمی‌کنیم. فهمِ یک فهم، که من در اینجا از آن سخن می‌گویم، فهمی عالی‌تر نیست، بلکه فرودست است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich habe dies erinnert, und bitte Sie es sich einzuschärfen,zuvörderst darum: Das Verstehen, durch welches das Ich ist, ist,habe ich gesagt, und zeigt sich an seinem Resultate: es wird abernicht etwa selbst verstanden, und darin besteht eben das Wesendes faktischen Wissens, dass dies Verstehen des Ich nicht verstan-den werde. Es selbst verstehen, erhebt in höhere Regionen, überalle Fakticität hinaus, über die wir uns hier nicht unterhalten.Das Verstehen eines Verstehens, von dem ich hier rede, ist keinhöheres, sondern ein untergeordnetes.",
+    "terms_used": [
+      "من",
+      "ذات",
+      "معرفت",
+      "فهم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01001",
@@ -16948,8 +16974,16 @@
     "work": "FNW1",
     "edition_ref": "S. 342",
     "de": "Sodann, um diese Lehre sogleich in einen höheren Zusam-menhang zu erheben, was so eben sich zeigte: ist das gesammtefaktische Wissen Bild des Bildes, vollständiges Bild desselben,so muß es ja durchaus nothwendig auch sein Bild des Verste-hens; denn das gesammte Bilden ist ja nicht bloße Anschauung,sondern die synthetische Einheit beider, des Bildens und des Ver-stehens; und das Bilden ist nur durch den Verstand, und umdesselben willen, wie wir die Sache in höchster Klarheit dargestellthaben. Es versteht sich darum unmittelbar aus dem höchstenPrincipe, das wir hier zuvörderst aus dem Zusammenhange,und als ein Glied des Zusammenhanges ableiteten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سپس، برای آنکه این آموزه را بلافاصله به سیاقی عالی‌تر ارتقا دهیم، آنچه همین الآن آشکار شد: اگر کلِ معرفتِ فاکتیک، تصویرِ تصویر، یعنی تصویرِ کاملِ آن باشد، پس مسلماً کاملاً ضرورت دارد که تصویرِ فهمِ آن نیز باشد؛ زیرا کلِ تصویر کردن صرفاً شهود نیست، بلکه وحدتِ ترکیبیِ هر دوی آن‌هاست، یعنی تصویر کردن و فهمیدن؛ و تصویر کردن تنها به واسطه‌ٔ فاهمه است و به خاطرِ آن، چنان‌که این امر را با بالاترین وضوح عرضه کرده‌ایم. ازاین‌رو این امر مستقیماً از عالی‌ترین اصلی فهمیده می‌شود که ما در اینجا نخست از این سیاق، و به‌مثابهٔ رکنی از این سیاق استنتاج کردیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sodann, um diese Lehre sogleich in einen höheren Zusam-menhang zu erheben, was so eben sich zeigte: ist das gesammtefaktische Wissen Bild des Bildes, vollständiges Bild desselben,so muß es ja durchaus nothwendig auch sein Bild des Verste-hens; denn das gesammte Bilden ist ja nicht bloße Anschauung,sondern die synthetische Einheit beider, des Bildens und des Ver-stehens; und das Bilden ist nur durch den Verstand, und umdesselben willen, wie wir die Sache in höchster Klarheit dargestellthaben. Es versteht sich darum unmittelbar aus dem höchstenPrinzipe, das wir hier zuvörderst aus dem Zusammenhange,und als ein Glied des Zusammenhanges ableiteten.",
+    "terms_used": [
+      "ترکیبی",
+      "شهود",
+      "وحدت",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01002",
@@ -16957,8 +16991,19 @@
     "work": "FNW1",
     "edition_ref": "S. 342",
     "de": "Verstehen ist allemal eines Verstehens Verstehen, eines Bil- dens nach einem Gesetze, Bild; ferner ist es ein Verstehen desIch; also das Ich bildet sich zufolge des aufgestellten Satzes alsbildend nach einem Gesetze. Hier zuvörderst als ordnend undstellend in die allgemeine Zeit die einzelnen Anschauungen; freidurchlaufend, und construirend die Zeit, und setzend in dieselbeein a b c d etc. als antecedens und consequens. Also diesVerstehen ist die bekannte Reproduktion, als welche wir schonhistorisch und in bloß faktischer Anschauung die gesammte gemeineLogik begriffen haben. Sie ist erklärt, und wir sind über sie zueinem merkwürdigen Resultate gelangt, das eine Menge Irrthü-mer über diesen Punkt beseitigt, stammend aus einem nothwen-digen Scheine, dessen Ursprung ich nächstens aufzeigen werde.Die Reproduktion ist gegeben durch das absolut faktische Bild:sie ist in ihrer Bestimmtheit Erscheinung des innern Sinnes.Es ist eine gewisse faktische Anschauung, welche das Ich von sichhat, und der Form nach haben muß, der letzten Bestimmungnach aber gesetzlos hat: Ich reproducire nicht: das ist nicht wahr:auf dem gesammten Standpunkte der bloßen Reproduktion desFaktischen ist gar kein Ich, sondern bloß ein leeres Bild einessolchen. Wahr ist bloß, daß die Erscheinung sich abbildet alsein reproducirendes Ich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فهم، همواره فهمِ یک فهم است، تصویرِ تصویری بر طبقِ یک قانون است؛ افزون بر این، آن فهمِ من است؛ بنابراین من به تبعِ قضیه‌ٔ اقامه‌شده، به‌مثابهٔ تصویرکننده بر طبقِ یک قانون تصویر می‌شود. اینجا نخست، تک‌تکِ شهودها را به‌مثابهٔ نظم‌دهنده و جای‌دهنده در زمانِ عام؛ آزادانه گذرنده، و زمان را سازنده، و a b c d وغیره را به‌مثابهٔ مقدم و تالی در آن می‌نهد. بنابراین این فهم، همان بازتولیدِ شناخته‌شده است که ما پیش‌تر از راهِ تاریخ و در شهودِ صرفاً فاکتیک، کلِ منطقِ عام را بر اساسِ آن درک کرده‌ایم. این [بازتولید] تبیین شده است، و ما در بابِ آن به پیامدی چشمگیر رسیده‌ایم که انبوهی از خطاها را در بابِ این نقطه می‌زداید، خطاهایی که از یک نمودِ ضروری سرچشمه می‌گیرند که من به‌زودی منشأ آن را نشان خواهم داد. بازتولید از طریقِ تصویرِ مطلقاً فاکتیک داده شده است: آن در تعیّنِ خود، پدیدارِ حسِ درونی است. این یک شهودِ فاکتیکِ معین است که من از خود دارد، و به لحاظِ صورت باید داشته باشد، اما به لحاظِ آخرین تعیّن، بی‌قانون آن را داراست: من بازتولید نمی‌کنم: این راست نیست: در سرتاسرِ موضعِ بازتولیدِ صرفِ امرِ فاکتیک، هیچ منی وجود ندارد، بلکه صرفاً تصویری تهی از آن وجود دارد. آنچه راست است صرفاً این است که پدیدار خود را تصویر می‌کند به‌مثابهٔ منی بازتولیدکننده.",
+    "status": "ai_reviewed",
+    "de_normalized": "Verstehen ist allemal eines Verstehens Verstehen, eines Bil- dens nach einem Gesetze, Bild; ferner ist es ein Verstehen desIch; also das Ich bildet sich zufolge des aufgestellten Satzes alsbildend nach einem Gesetze. Hier zuvörderst als ordnend undstellend in die allgemeine Zeit die einzelnen Anschauungen; freidurchlaufend, und construirend die Zeit, und setzend in dieselbeein a b c d etc. als antecedens und consequens. Also diesVerstehen ist die bekannte Reproduktion, als welche wir schonhistorisch und in bloß faktischer Anschauung die gesammte gemeineLogik begriffen haben. Sie ist erklärt, und wir sind über sie zueinem merkwürdigen Resultate gelangt, das eine Menge Irrthü-mer über diesen Punkt beseitigt, stammend aus einem nothwen-digen Scheine, dessen Ursprung ich nächstens aufzeigen werde.Die Reproduktion ist gegeben durch das absolut faktische Bild:sie ist in ihrer Bestimmtheit Erscheinung des innern Sinnes.Es ist eine gewisse faktische Anschauung, welche das Ich von sichhat, und der Form nach haben muß, der letzten Bestimmungnach aber gesetzlos hat: Ich reproducire nicht: das ist nicht wahr:auf dem gesammten Standpunkte der bloßen Reproduktion desFaktischen ist gar kein Ich, sondern bloß ein leeres Bild einessolchen. Wahr ist bloß, dass die Erscheinung sich abbildet alsein reproducirendes Ich.",
+    "terms_used": [
+      "من",
+      "نهادن",
+      "شهود",
+      "نمود",
+      "تعین",
+      "پدیدار",
+      "صورت"
+    ],
+    "review_notes": "اصلاحات جزئی نحو و تطبیق با واژه‌نامه (نهادن/تعین/صورت)"
   },
   {
     "id": "FNW1-p01003",
@@ -16966,8 +17011,25 @@
     "work": "FNW1",
     "edition_ref": "S. 343",
     "de": "7) Ein Verstehen ist gebildet, nur inwiefern es gebildet istin seinem nothwendigen Verhältnisse. Alles Verstehen aber setztvoraus ein faktisch gegebenes Bild, das aus dem Gesetze, dessenAnschauung dem Verstehen desselben zum Grunde liegt, also folgt,mithin auch dieses; im Verstehen wird ein solches faktisches Bildvorausgesetzt, als Bedingung des Verstehens. Hier z. B. dieeinzelne und besondere Erscheinung ist wirklich in diesem Zeitmo-mente, als Wahrnehmung, ehe sie, durch eine scheinbare Besin-nung, auf die Eine allgemeine Zeit bezogen, und in ihr im Ver-hältniß zu anderen Zeiterscheinungen in Absicht des Vor und Nachund des näheren Vor oder Nach geordnet wurde: denn diessind die einzigen Zeitbestimmungen. »Ehe sie, « spricht das Bildder Reproduktion; denn das faktische wird vorausgesetzt. Sowird die gesammte Reproduktion in ihrem Bilde nachgesetzt derursprünglichen Wahrnehmung, als einem vorhergehenden und sie bedingenden Zustande. Wie verhält es sich nun damit in derWahrheit? Durch das Bild der Reproduktion selbst wird einesolche Wahrnehmung vorausgesetzt, weil es eben als Bild einerReproduktion ist: anders aber ausser im Bilde ist ja diese garnicht da; mithin auch nicht ohne Gegensatz. — Es verhält sichganz so mit dem: ich reproducire, wie mit dem: ich stelle vor.Hier erscheint das Bild des Vorstellens als Resultat eines sichBesinnens, und sich Losreißens von einem früher vorhandenenbewußtlosen Bilde. Wir haben gezeigt, daß dies nur Bild istder Evidenz als eines Werdens, und daß ein solches Bild nurmöglich ist in dem sich Anschauen als vorstellendes Ich. Eben sohier: der Schein des sich Losreißens von der Wahrnehmung zurReproduktion ist bloß das Bild der Evidenz im Verstehen derfaktischen Erscheinung. In der Wahrheit ist das aus einem an-schaulichen Gesetze Erfolgende im faktischen Bilde nur durch dasVerstehen des Gesetzes; es ist darum beides durchaus vereinigt:die Reproduktion nicht ohne Wahrnehmung, und umgekehrt dieWahrnehmung nicht ohne Reproduktion. Das gesammte faktischeWissen ist Eins in allen seinen Theilen, und hängt zusammen inder Einheit des Begriffes des Einen Ich, und des Bildes derEinen Zeit. Das erscheinende Wissen hängt bloß davon ab, obdieser oder jener Theil der Accidentalität zum Focus werde, vonwelchem aus alles Uebrige erfaßt wird, ob dieser äussere Sinnoder jener, und diese oder jene Bestimmung desselben; ob dasfaktische Anschauen, oder das Verstehen überhaupt. Im erstenFalle versteht es implicite im Anschauen, im letzten Falle schautes an implicite im Verstehen, und durch das Verstehen hin-durch. Im ersteren Falle erscheint sich das Ich als wahrnehmend,im zweiten als mit Freiheit reproducirend. Welcher dieserGrundpunkte nun Focus werde in diesem bestimmten Zeitmo-mente, ist gesetzlos und durchaus gleichgültig, wenn sie es nuralle werden; denn nur dadurch entsteht ein umfassendes Bildund Begriff des gesammten faktischen Wissens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۷) یک فهم تنها تا آنجا تکوین یافته است که در نسبتِ ضروریِ خود تکوین یافته است. اما هر فهمی پیش‌فرض می‌گیرد تصویریِ فاکتیک‌داده‌شده را که از قانون —که شهودِ آن مبنای فهمِ آن است— تبعیت می‌کند، بنابر این این [تصویر] نیز چنین است؛ در فهم، چنین تصویرِ فاکتیک‌داده‌شده‌ای به‌عنوان شرطِ فهم پیش‌فرض گرفته می‌شود. در اینجا برای مثال، پدیدارِ منفرد و خاص، به‌مثابهٔ ادراک حسی، واقعاً در این مؤلفهٔ زمانی قرار دارد، پیش از آنکه از طریقِ تأملی ظاهری، به یک زمانِ عام ارجاع داده شود و در آن، در نسبت با دیگر پدیدارهای زمانی به قصدِ پیش و پس و پیش یا پسِ نزدیک‌تر مرتب گردد: زیرا اینها تنها تعیّناتِ زمانی‌اند. «پیش از آنکه»، تصویرِ بازتولید بر زبان می‌آورد؛ زیرا امرِ فاکتیک پیش‌فرض گرفته می‌شود. بدین سان، تمامیتِ بازتولید در تصویرِ خود، پس از ادراکِ حسیِ نخستین، همچون حالتی پیشین و مشروط‌کنندهٔ آن قرار داده می‌شود. حال امر در حقیقت چگونه با این امر نسبت دارد؟ از طریقِ خودِ تصویرِ بازتولید، چنین ادراک حسی‌ای پیش‌فرض گرفته می‌شود، زیرا دقیقاً به‌مثابهٔ تصویرِ یک بازتولید است: امّا جز در تصویر، این [ادراک] اصلاً در اینجا حضور ندارد؛ و بنابر این بدونِ تقابل نیز نیست. — امر دقیقاً همین‌طور است با این [گزاره]: من بازتولید می‌کنم، همانندِ این [گزاره]: من بازنمود می‌کنم. در اینجا تصویرِ بازنمود به‌مثابهٔ پیامدِ خودتأمل‌گری و رها ساختنِ خویش از تصویری بی‌سود که پیش‌تر موجود بوده است، پدیدار می‌شود. ما نشان داده‌ایم که این صرفاً تصویرِ بداهت به‌مثابهٔ یک شدن است، و اینکه چنین تصویری تنها در خودآگاهیِ به‌مثابهٔ منِ بازنمودکننده ممکن است. در اینجا نیز به همین منوال است: نمودِ رها ساختنِ خویش از ادراک حسی به سوی بازتولید، صرفاً تصویرِ بداهت در فهمِ پدیدارِ فاکتیک است. در حقیقت، آنچه از یک قانونِ شهودی نتیجه می‌شود در تصویرِ فاکتیک تنها از طریقِ فهمِ آن قانون است؛ به همین دلیل، هر دو کاملاً با یکدیگر متحدند: بازتولید بدونِ ادراک حسی نیست، و به‌عکس، ادراک حسی بدونِ بازتولید نیست. تمامیتِ دانشِ فاکتیک در تمامی اجزای خود یکی است و در وحدتِ مفهومِ منِ واحد و تصویرِ زمانِ واحد به هم پیوسته است. دانشِ پدیدارشونده صرفاً به این بستگی دارد که آیا این یا آن جزءِ تصادفی‌بودن به کانونی تبدیل شود که از طریقِ آن همه‌چیزِ دیگر درک می‌شود، آیا این حسِ بیرونی است یا آن، و این یا آن تعیّنِ آن؛ آیا شهودِ فاکتیک است یا فهم به‌طور کلی. در موردِ نخست، آن [دانش] ضمنی در شهود می‌فهمد، در موردِ دوم، آن را در فهم و از خلالِ فهم شهود می‌کند. در موردِ نخست، من خود را به‌مثابهٔ ادراک‌کننده می‌نمایاند، و در دومین مورد، به‌مثابهٔ بازتولیدکننده با آزادی. اینکه کدام‌یک از این نقاطِ بنیادی در این مؤلفهٔ زمانیِ معین به کانون تبدیل شود، بی‌قانون و کاملاً علی‌السویه است، به شرط آنکه همگی به آن تبدیل شوند؛ زیرا تنها از این طریق است که تصویری فراگیر و مفهومی از تمامیتِ دانشِ فاکتیک پدید می‌آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "7) Ein Verstehen ist gebildet, nur inwiefern es gebildet istin seinem nothwendigen Verhältnisse. Alles Verstehen aber setztvoraus ein faktisch gegebenes Bild, das aus dem Gesetze, dessenAnschauung dem Verstehen desselben zum Grunde liegt, also folgt,mithin auch dieses; im Verstehen wird ein solches faktisches Bildvorausgesetzt, als Bedingung des Verstehens. Hier z. B. dieeinzelne und besondere Erscheinung ist wirklich in diesem Zeitmo-mente, als Wahrnehmung, ehe sie, durch eine scheinbare Besin-nung, auf die Eine allgemeine Zeit bezogen, und in ihr im Ver-hältniß zu anderen Zeiterscheinungen in Absicht des Vor und Nachund des näheren Vor oder Nach geordnet wurde: denn diessind die einzigen Zeitbestimmungen. »Ehe sie, « spricht das Bildder Reproduktion; denn das faktische wird vorausgesetzt. Sowird die gesammte Reproduktion in ihrem Bilde nachgesetzt derursprünglichen Wahrnehmung, als einem vorhergehenden und sie bedingenden Zustande. Wie verhält es sich nun damit in derWahrheit? Durch das Bild der Reproduktion selbst wird einesolche Wahrnehmung vorausgesetzt, weil es eben als Bild einerReproduktion ist: anders aber ausser im Bilde ist ja diese garnicht da; mithin auch nicht ohne Gegensatz. — Es verhält sichganz so mit dem: ich reproducire, wie mit dem: ich stelle vor.Hier erscheint das Bild des Vorstellens als Resultat eines sichBesinnens, und sich Losreißens von einem früher vorhandenenbewußtlosen Bilde. Wir haben gezeigt, dass dies nur Bild istder Evidenz als eines Werdens, und dass ein solches Bild nurmöglich ist in dem sich Anschauen als vorstellendes Ich. Eben sohier: der Schein des sich Losreißens von der Wahrnehmung zurReproduktion ist bloß das Bild der Evidenz im Verstehen derfaktischen Erscheinung. In der Wahrheit ist das aus einem an-schaulichen Gesetze Erfolgende im faktischen Bilde nur durch dasVerstehen des Gesetzes; es ist darum beides durchaus vereinigt:die Reproduktion nicht ohne Wahrnehmung, und umgekehrt dieWahrnehmung nicht ohne Reproduktion. Das gesammte faktischeWissen ist Eins in allen seinen Teilen, und hängt zusammen inder Einheit des Begriffes des Einen Ich, und des Bildes derEinen Zeit. Das erscheinende Wissen hängt bloß davon ab, obdieser oder jener Teil der Accidentalität zum Focus werde, vonwelchem aus alles Uebrige erfaßt wird, ob dieser äussere Sinnoder jener, und diese oder jene Bestimmung desselben; ob dasfaktische Anschauen, oder das Verstehen überhaupt. Im erstenFalle versteht es implicite im Anschauen, im letzten Falle schautes an implicite im Verstehen, und durch das Verstehen hin-durch. Im ersteren Falle erscheint sich das Ich als wahrnehmend,im zweiten als mit Freiheit reproducirend. Welcher dieserGrundpunkte nun Focus werde in diesem bestimmten Zeitmo-mente, ist gesetzlos und durchaus gleichgültig, wenn sie es nuralle werden; denn nur dadurch entsteht ein umfassendes Bildund Begriff des gesammten faktischen Wissens.",
+    "terms_used": [
+      "فهم",
+      "مؤلفهٔ زمانی",
+      "ادراک حسی",
+      "تعیّنات",
+      "بازتولید",
+      "بازنمود",
+      "شدن",
+      "نمود",
+      "پدیدار",
+      "شهود",
+      "مفهوم",
+      "من",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح واژگان کلیدی از جمله مؤلفهٔ زمانی و رفع خطاهای تایپی (کانون به‌جای کونون)."
   },
   {
     "id": "FNW1-p01004",
@@ -16975,8 +17037,16 @@
     "work": "FNW1",
     "edition_ref": "S. 344",
     "de": "So viel über das faktische Bild eines Verstehens des Ichüberhaupt, welches wir hier angeheftet haben an die Zeit. Esentsteht aus dieser Anwendung für unsere Uebersicht der neue - 345 Begriff der Zeit, und ihrer Formen, des antecedens undconsequens; denn andere Formen hat sie nicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تا اینجا در بابِ تصویرِ فاکتیکِ فهمِ من به‌طور کلی، که آن را در اینجا به زمان پیوند زده‌ایم. از این کاربرد، برای چشم‌اندازِ خود، مفهومِ جدیدِ زمان و صورِ آن، یعنی مقدم و تالی پدید می‌آید؛ زیرا زمان صورِ دیگری ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "So viel über das faktische Bild eines Verstehens des Ichüberhaupt, welches wir hier angeheftet haben an die Zeit. Esentsteht aus dieser Anwendung für unsere Uebersicht der neue - 345 Begriff der Zeit, und ihrer Formen, des antecedens undconsequens; denn andere Formen hat sie nicht.",
+    "terms_used": [
+      "فهم",
+      "من",
+      "مفهوم",
+      "صور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01005",
@@ -16984,8 +17054,18 @@
     "work": "FNW1",
     "edition_ref": "S. 345",
     "de": "8) In dieser Zeitordnung war das als bestimmendes GesetzAngeschaute lediglich ein formales, Nothwendigkeit überhaupt,ohne allen sichtbaren Grund. Die Folge der Erscheinungen isteine bestimmte; diese Bestimmtheit aber ist eben schlechthin undunmittelbar faktisch. Dies ist bloß die Form des Verstehens.Das qualitative Bild des Verstehens müßte geben die Anschauungeines bestimmten Gesetzes, aus welchem eine solche Qualität desfaktischen Bildes verstanden würde. Das reale Bild der Erschei-nung ist bestimmt durch das Gesetz des qualitativen Seins derErscheinung, wie wir wissen, ein solches Bild wird verstanden,heißt: ein qualitatives Gesetz wird angeschaut, zufolge dessen esalso ist. Nun kommt es hier zwar durchaus nicht zu einem sol-chen realen Bilde des Seins, und eben so wenig zu einem Ver-stehen eines solchen Bildes, aber zum vollständigen Bilde des Bil-des muß es kommen, und darum auch zum formalen Bilde diesesVerstehens, was ja das rechte und eigentliche Verstehen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۸) در این نظمِ زمانی، آنچه به‌مثابهٔ قانونِ تعی‌ن‌بخش شهود شده بود، صرفاً صورتی بود، ضرورت به‌طور کلی، بدون هیچ بنیادِ مرئی. توالیِ پدیدارها معین است؛ اما این تعیّن صرفاً و بی‌واسطه فاکتیک است. این صرفاً صورتِ فهم است. تصویرِ کیفیِ فهم باید شهودِ یک قانونِ معین را به دست دهد که بر اساسِ آن، چنین کیفیتی از تصویرِ فاکتیک فهمیده شود. تصویرِ واقعیِ پدیدار توسطِ قانونِ هستیِ کیفیِ پدیدار تعیین می‌شود، چنان‌که می‌دانیم، اینکه چنین تصویری فهمیده شود، بدین معناست: یک قانونِ کیفی شهود می‌شود که بر حسبِ آن، چنین است. حال در اینجا هرچند امر به‌هیچ‌وجه به چنین تصویرِ واقعیِ هستی نمی‌رسد، و به‌همین‌منوال به فهمِ چنین تصویری نیز نمی‌رسد، امّا ناگزیر باید به تصویرِ کاملِ تصویر برسد، و از این رو همچنین به تصویرِ صوریِ این فهم، که همان فهمِ راستین و اصیل است.",
+    "status": "ai_reviewed",
+    "de_normalized": "8) In dieser Zeitordnung war das als bestimmendes GesetzAngeschaute lediglich ein formales, Nothwendigkeit überhaupt,ohne allen sichtbaren Grund. Die Folge der Erscheinungen isteine bestimmte; diese Bestimmtheit aber ist eben schlechthin undunmittelbar faktisch. Dies ist bloß die Form des Verstehens.Das qualitative Bild des Verstehens müßte geben die Anschauungeines bestimmten Gesetzes, aus welchem eine solche Qualität desfaktischen Bildes verstanden würde. Das reale Bild der Erschei-nung ist bestimmt durch das Gesetz des qualitativen Seins derErscheinung, wie wir wissen, ein solches Bild wird verstanden,heißt: ein qualitatives Gesetz wird angeschaut, zufolge dessen esalso ist. Nun kommt es hier zwar durchaus nicht zu einem sol-chen realen Bilde des Seins, und eben so wenig zu einem Ver-stehen eines solchen Bildes, aber zum vollständigen Bilde des Bil-des muß es kommen, und darum auch zum formalen Bilde diesesVerstehens, was ja das rechte und eigentliche Verstehen ist.",
+    "terms_used": [
+      "شهود",
+      "تعیّن",
+      "صورت",
+      "فهم",
+      "پدیدار",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01006",
@@ -16993,8 +17073,20 @@
     "work": "FNW1",
     "edition_ref": "S. 345",
     "de": "Zuvörderst müssen wir dies recht fassen: — Es ist gesetztein Doppeltes, eine faktische Anschauung, die da selbst ist, undihr objektives Ist bei sich führt: sodann eine Construirbarkeit desqualitativen Inhalts dieser Anschauung, ein Werdenlassen dersel-ben in einer Reproduktion; welches letztere selbst ein sinnlich an-schaubares ist. — Sehen wir das Erste an, so hat die Anschau-ung die Einheit und Geschlossenheit des Bildes; welche Ein-heit nun recht gut zu bestimmen ist; es ist die Einheit des Zeit-moments: der Anschauung, wie schon oben der synthetische Grundder Qualität des Raumes überhaupt und der sinnlichen Qualitätkein anderer war. Sehen wir auf das Zweite, so ist diese Ein-heit ein Mannigfaltiges, das werden kann in der Construction,und zu einem anderen hinzugesetzt werden kann aus den vorlie-genden sinnlichen Grundqualitäten. Also eine solche Anschauung,als Bild eines Denkens, ist nothwendig ein Mannigfaltiges vonsinnlichen Qualitäten (ein Anderes liegt hier der Reproduktiongar nicht offen:) die nur in dieser Vereinigung eine Anschauung,und gerade diese faktische Anschauung ausmachen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست باید این امر را به درستی دریابیم: — امری دوگانه وضع شده است، شهودی فاکتیک که خود حضور دارد و «هستیِ» ابژکتیوِ خود را به همراه دارد: سپس قابلیتِ ساخته‌شدنِ محتوای کیفیِ این شهود، یعنی به شدن درآوردنِ آن در یک بازتولید؛ که خودِ این [بازتولید] امری حسی‌شهودپذیر است. — اگر به امرِ نخست بنگریم، شهود دارای وحدت و انسجامِ تصویر است؛ وحدتی که اکنون بسیار خوب می‌توان آن را تعیین کرد؛ این وحدتِ مؤلفهٔ زمانی است: شهود، چنان‌که پیش‌تر نیز بنیادِ ترکیبیِ کیفیتِ فضا به‌طور کلی و کیفیتِ حسی هیچ بنیادِ دیگری نداشت. اگر به امرِ دوم بنگریم، این وحدت یک کثیر است که می‌تواند در ساخت‌وساز به صیرورت درآید، و از بنیادهای کیفیِ حسیِ موجود به امری دیگر افزوده شود. بنابراین چنین شهودی، به‌مثابهٔ تصویرِ یک تفکر، ضرورتاً کثیری از کیفیت‌های حسی است (چیزِ دیگری در اینجا اصلاً بر روی بازتولید گشوده نیست): که تنها در این اتحاد، یک شهود و دقیقاً همین شهودِ فاکتیک را می‌سازند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst müssen wir dies recht fassen: — Es ist gesetztein Doppeltes, eine faktische Anschauung, die da selbst ist, undihr objektives Ist bei sich führt: sodann eine Construirbarkeit desqualitativen Inhalts dieser Anschauung, ein Werdenlassen dersel-ben in einer Reproduktion; welches letztere selbst ein sinnlich an-schaubares ist. — Sehen wir das Erste an, so hat die Anschau-ung die Einheit und Geschlossenheit des Bildes; welche Ein-heit nun recht gut zu bestimmen ist; es ist die Einheit des Zeit-moments: der Anschauung, wie schon oben der synthetische Grundder Qualität des Raumes überhaupt und der sinnlichen Qualitätkein anderer war. Sehen wir auf das Zweite, so ist diese Ein-heit ein Mannigfaltiges, das werden kann in der Construction,und zu einem anderen hinzugesetzt werden kann aus den vorlie-genden sinnlichen Grundqualitäten. Also eine solche Anschauung,als Bild eines Denkens, ist nothwendig ein Mannigfaltiges vonsinnlichen Qualitäten (ein Anderes liegt hier der Reproduktiongar nicht offen:) die nur in dieser Vereinigung eine Anschauung,und gerade diese faktische Anschauung ausmachen.",
+    "terms_used": [
+      "شهود",
+      "ابژکتیو",
+      "محتوا",
+      "شدن",
+      "بازتولید",
+      "مؤلفهٔ زمانی",
+      "ترکیبی",
+      "صیرورت"
+    ],
+    "review_notes": "اصلاح مؤلفهٔ زمانی و انطباق دقیق با واژه‌نامه."
   },
   {
     "id": "FNW1-p01007",
