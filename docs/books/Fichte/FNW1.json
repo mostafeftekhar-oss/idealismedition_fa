@@ -17221,8 +17221,16 @@
     "work": "FNW1",
     "edition_ref": "S. 348",
     "de": "Wir haben hier zwei verschiedene Arten des Denkens; eskommt Alles darauf an, daß man den Unterschied beider rechtgenau fasse. Zuvörderst bleibt hier, um uns nicht zu zerstreuen,und unser Objekt rein zu haben, der Theil, der die Reproduktionbetrifft, vor der Hand ganz weg, und es ist nur die Rede vonder weiteren Bestimmung der unmittelbar faktischen Anschauung.Auf die erste Weise zeigt sich, (ist in der Anschauung desselbenniedergelegt,) am Objekte in seiner äusseren Form, das Re-sultat der Anschauung eines Gesetzes, das der Folge in derZeit, ohne jedoch, daß das Objekt selbst in seinem Innern da-durch auf irgend eine Weise bestimmt sei. Im Gegentheil mußauf die zweite Weise durch das Denken oder durch die Anschau-ung des Gesetzes, das Objekt der faktischen Anschauung in seinemInnern bestimmt sein, nur durch jene Anschauung des Gesetzes;und zufolge derselben, und des in ihm ausgedrückten Gesetzes solles innerlich ein solches sein, wie es ist, und gefunden wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما در اینجا دو نوع مختلف از تفکر داریم؛ همه چیز بر سر آن است که انسان تمایز میان آن دو را به دقتی درست دریابد. نخست، برای اینکه پراکنده نشویم و ابژهٔ خود را به‌خالصانه داشته باشیم، بخشی که مربوط به بازتولید است موقتاً کاملاً کنار گذاشته می‌شود و فقط سخن از تعینِ بیشترِ شهودِ بی‌واسطهٔ فاکتیک است. به طریقهٔ نخست نشان داده می‌شود (که در شهودِ همان [شیء] مستقر است) بر روی ابژه در صورتِ بیرونی‌اش، نتیجهٔ شهودِ یک قانون، یعنی قانونِ توالی در زمان، بدون اینکه با وجود این، خودِ ابژه در باطنِ خود از این طریق به هیچ وجهی متعین شده باشد. برعکس، به طریقهٔ دوم باید به واسطهٔ تفکر یا به واسطهٔ شهودِ قانون، ابژهٔ شهودِ فاکتیک در باطنِ خود متعین شده باشد، فقط به واسطهٔ همان شهودِ قانون؛ و بر طبقِ آن، و به واسطهٔ قانونِ بیان‌شده در آن، [ابژه] باید در باطن چنان باشد که هست و یافت می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben hier zwei verschiedene Arten des Denkens; eskommt Alles darauf an, dass man den Unterschied beider rechtgenau fasse. Zuvörderst bleibt hier, um uns nicht zu zerstreuen,und unser Objekt rein zu haben, der Teil, der die Reproduktionbetrifft, vor der Hand ganz weg, und es ist nur die Rede vonder weiteren Bestimmung der unmittelbar faktischen Anschauung.Auf die erste Weise zeigt sich, (ist in der Anschauung desselbenniedergelegt,) am Objekte in seiner äusseren Form, das Re-sultat der Anschauung eines Gesetzes, das der Folge in derZeit, ohne jedoch, dass das Objekt selbst in seinem Innern da-durch auf irgend eine Weise bestimmt sei. Im Gegentheil mußauf die zweite Weise durch das Denken oder durch die Anschau-ung des Gesetzes, das Objekt der faktischen Anschauung in seinemInnern bestimmt sein, nur durch jene Anschauung des Gesetzes;und zufolge derselben, und des in ihm ausgedrückten Gesetzes solles innerlich ein solches sein, wie es ist, und gefunden wird.",
+    "terms_used": [
+      "ابژه",
+      "شهود",
+      "صورت",
+      "تعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01016",
@@ -17230,8 +17238,13 @@
     "work": "FNW1",
     "edition_ref": "S. 348",
     "de": "So viel im Allgemeinen; jetzt an das Besondere. (DieseUntersuchung ist nicht eigentlich an sich schwer, sie ist nur neu,weil diese Region des Wissens kaum jemals gründlich untersuchtworden ist, und es bedarf eigentlich bloß der Genauigkeit imOrdnen der Principien, die uns sehr bekannt und geläufig sind).",
-    "fa": "",
-    "status": "pending"
+    "fa": "این اندازه در کلیت؛ اکنون به سراغ امر خاص می‌رویم. (این پژوهش در اصل فی‌نفسه دشوار نیست، بلکه فقط جدید است، زیرا این قلمرو از معرفت تقریباً هرگز به عمق پژوهش نشده است، و در اصل صرفاً نیازمندِ دقت در نظم‌دادن به اصولی است که برای ما بسیار شناخته‌شده و آشنا هستند).",
+    "status": "ai_reviewed",
+    "de_normalized": "So viel im Allgemeinen; jetzt an das Besondere. (DieseUntersuchung ist nicht eigentlich an sich schwer, sie ist nur neu,weil diese Region des Wissens kaum jemals gründlich untersuchtworden ist, und es bedarf eigentlich bloß der Genauigkeit imOrdnen der Prinzipien, die uns sehr bekannt und geläufig sind).",
+    "terms_used": [
+      "فی‌نفسه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01017",
@@ -17239,8 +17252,16 @@
     "work": "FNW1",
     "edition_ref": "S. 348",
     "de": "1) Das Bild eines solchen Denkens kommt vor in einer ge-schlossenen und vollendeten faktischen Anschauung des äusserenSinnes, die sich ausspricht: es ist nicht, es wird. Es ist darumklar, daß in der Anschauung, von der wir reden, nicht etwa einwirkliches Denken vorkommen kann; denn dies ist nur das Bildeines Folgerns, also eines Werdens und Flusses. Der Satz kanndarum nur bedeuten: das Angeschaute ist niedergelegtes Produkt des Denkens; es für sich betrachtet ist schlechthin, und ist schlecht-hin so, wie es ist ex ipso facto: wenn es aber erklärt wer-den sollte, so würde es sich durchaus nicht anders ansehen lassen,denn als Produkt des Denkens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) تصویرِ چنین تفکری در یک شهودِ فاکتیکِ بسته و کامل از حسِ بیرونی ظاهر می‌شود که چنین بیان می‌کند: هست، نیست، می‌شود. از همین رو روشن است که در شهودی که درباره‌اش سخن می‌گوییم، به هیچ وجه یک تفکرِ واقعی نمی‌تواند رخ دهد؛ زیرا این امر صرفاً تصویرِ یک استنتاج، و در نتیجهٔ آن، یک شدن و جریان است. از این رو قضیه فقط می‌تواند به این معنا باشد: امرِ شهودشده محصولِ مستقرشدهٔ تفکر است؛ آن [امر] به نوبهٔ خود فی‌نفسه مطلقاً هست، و مطلقاً چنان است که هست ex ipso facto: اما اگر قرار باشد تبیین شود، آنگاه به هیچ وجه به گونه‌ای دیگر جلوه نخواهد کرد، مگر به‌مثابهٔ محصولِ تفکر.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Das Bild eines solchen Denkens kommt vor in einer ge-schlossenen und vollendeten faktischen Anschauung des äusserenSinnes, die sich ausspricht: es ist nicht, es wird. Es ist darumklar, dass in der Anschauung, von der wir reden, nicht etwa einwirkliches Denken vorkommen kann; denn dies ist nur das Bildeines Folgerns, also eines Werdens und Flusses. Der Satz kanndarum nur bedeuten: das Angeschaute ist niedergelegtes Produkt des Denkens; es für sich betrachtet ist schlechthin, und ist schlecht-hin so, wie es ist ex ipso facto: wenn es aber erklärt wer-den sollte, so würde es sich durchaus nicht anders ansehen lassen,denn als Produkt des Denkens.",
+    "terms_used": [
+      "شهود",
+      "شدن",
+      "محصول",
+      "فی‌نفسه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01018",
@@ -17248,8 +17269,16 @@
     "work": "FNW1",
     "edition_ref": "S. 349",
     "de": "Deutlicher: es läßt sich nur ansehen als Produkt des Den-kens: was heißt das? Denken ist Folgerung aus einem Gesetze,als der Prämisse. Das eigentliche Produkt des Denkens ist dar-um die Folge. Es läßt sich Etwas ansehen nur als Produktdes Denkens heißt darum, es läßt sich nur als Folge ansehen.Nun aber vergessen Sie nicht, (denn davon hängt die ganze be-abzweckte Einsicht ab,) daß diese Folge sein soll in einem durch-aus in sich geschlossenen und vollständigen Bilde, dasdarum nicht etwa aus sich herausgeht zur Anschauung eines An-deren, als seines Grundes. (Dies gäbe ein wirklich angeschau-tes Denken, nicht ein bloßes Produkt). Die Folge ist innerhalbder Anschauung heißt: Grund und Folge liegen beide in ihr;also es liegt in ihr gewiß, falls es nämlich zur Unterscheidungkäme, ein anschaubares Mannigfaltige, das aufs Wenigste einzwiefaches sein muß, und insbesondere läßt jedes sich ansehen,und muß sich ansehen lassen als die Folge des andern, und dar-um auch jedes als den Grund des andern. Kurz, es gäbe dieAbleitung der sehr bekannten, und von uns oft bei anderen Ge-legenheiten beschriebenen organischen Einheit des Mannig-faltigen, in welcher durch das Gesetztsein des Einen Theilsschlechthin alle übrigen Theile gesetzt sind als seine Folge, unddieses Eine doch wieder gesetzt ist als Folge jedes Möglichen derübrigen. Diese innere Gemeinschaft und absolute Wechselwir-kung der Folge, wodurch allein die organische Einheit desMannigfaltigen entsteht, ist das gesuchte Bild. Es versteht sichwohl, daß, falls dies Bild in absoluter Form erscheint, das aufdiese Weise vereinigte Mannigfaltige ein unendliches sein muß.Was d. Erste wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "روشن‌تر: [شیء] فقط می‌تواند به‌مثابهٔ محصولِ تفکر جلوه کند: این یعنی چه؟ تفکر استنتاج از یک قانون، به‌مثابهٔ مقدمه است. از این رو محصولِ اصیلِ تفکر همان نتیجه است. اینکه چیزی فقط می‌تواند به‌مثابهٔ محصولِ تفکر جلوه کند، بدین معناست که فقط می‌توان آن را به‌مثابهٔ نتیجه در نظر گرفت. اما اکنون فراموش نکنید (زیرا تمامِ بینشِ مقصود به آن وابسته است) که این نتیجه باید در تصویری سراسر در خود بسته و کامل باشد که از این رو، به فرض مثال، به سوی شهودی بیرون نمی‌رود که چیزی غیر از بنیادِ خود باشد. (این امر یک تفکرِ واقعاً شهودشده را به دست خواهد داد، نه صرفاً یک محصول). اینکه نتیجه در درونِ شهود است یعنی: بنیاد و نتیجه هر دو در آن قرار دارند؛ بنابراین، یقیناً در آن قرار دارد، مبادا که کار به تمایز بکشد، یک متکثرِ قابلِ شهود که دست‌کم باید دووجهی باشد، و به ویژه هر یک اجازه دارد که به نظر برسد، و باید اجازه داشته باشد که به‌مثابهٔ نتیجهٔ دیگری، و از این رو هر یک به‌مثابهٔ بنیادِ دیگری به نظر برسد. خلاصه اینکه، این امر استنتاجِ وحدتِ ارگانیکِ بسیار شناخته‌شده و بارها توصیف‌شدهٔ متکثر توسطِ ما را به دست خواهد داد که در آن، به واسطهٔ قانون‌مندبودنِ مطلقِ یک جزء، تمامِ اجزای دیگر به‌مثابهٔ نتیجهٔ آن گذاشته [تعین] می‌شوند، و با این وجود این یک جزء دوباره به‌مثابهٔ نتیجهٔ هر یک از اجزای ممکنِ دیگر گذاشته می‌شود. این اشتراکِ درونی و کنشِ متقابلِ مطلقِ نتیجه، که به واسطهٔ آن تنها وحدتِ ارگانیکِ متکثر پدید می‌آید، همان تصویرِ جست‌وجوشده است. بدیهی است که اگر این تصویر در صورتِ مطلق پدیدار شود، متکثرِ متحدشده به این واسطه باید یک متکثرِ نامتناهی باشد. این نخستینِ [مورد] خواهد بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Deutlicher: es läßt sich nur ansehen als Produkt des Den-kens: was heißt das? Denken ist Folgerung aus einem Gesetze,als der Prämisse. Das eigentliche Produkt des Denkens ist dar-um die Folge. Es läßt sich Etwas ansehen nur als Produktdes Denkens heißt darum, es läßt sich nur als Folge ansehen.Nun aber vergessen Sie nicht, (denn davon hängt die ganze be-abzweckte Einsicht ab,) dass diese Folge sein soll in einem durch-aus in sich geschlossenen und vollständigen Bilde, dasdarum nicht etwa aus sich herausgeht zur Anschauung eines An-deren, als seines Grundes. (Dies gäbe ein wirklich angeschau-tes Denken, nicht ein bloßes Produkt). Die Folge ist innerhalbder Anschauung heißt: Grund und Folge liegen beide in ihr;also es liegt in ihr gewiß, falls es nämlich zur Unterscheidungkäme, ein anschaubares Mannigfaltige, das aufs Wenigste einzwiefaches sein muß, und insbesondere läßt jedes sich ansehen,und muß sich ansehen lassen als die Folge des andern, und dar-um auch jedes als den Grund des andern. Kurz, es gäbe dieAbleitung der sehr bekannten, und von uns oft bei anderen Ge-legenheiten beschriebenen organischen Einheit des Mannig-faltigen, in welcher durch das Gesetztsein des Einen Teilsschlechthin alle übrigen Teile gesetzt sind als seine Folge, unddieses Eine doch wieder gesetzt ist als Folge jedes Möglichen derübrigen. Diese innere Gemeinschaft und absolute Wechselwir-kung der Folge, wodurch allein die organische Einheit desMannigfaltigen entsteht, ist das gesuchte Bild. Es versteht sichwohl, dass, falls dies Bild in absoluter Form erscheint, das aufdiese Weise vereinigte Mannigfaltige ein unendliches sein muß.Was d. Erste wäre.",
+    "terms_used": [
+      "شهود",
+      "بنیاد",
+      "وحدت",
+      "صورت"
+    ],
+    "review_notes": "ترجمه «دوپهلو» برای zwiefaches به «دوجهی» اصلاح شد تا با معنای فلسفی متکثر تناسب بهتری داشته باشد."
   },
   {
     "id": "FNW1-p01019",
@@ -17257,8 +17286,21 @@
     "work": "FNW1",
     "edition_ref": "S. 349",
     "de": "2) Ein solches Bild ist nun in der That das, was wir wol-len, ein faktisches Bild des Denkens. Zuvörderst ist in einemsolchen Bilde eben die Folge, als das absolute Erzeugniß desDenkens, aller aus allen, der nothwendige Zusammenhang der- selben, der kein Einzelnes herausfallen läßt, das, was die An-schauung schlechtweg mit sich bringt, um Eine zu sein in derMannigfaltigkeit, und was die Anschauung eben selbst schlechtwegist. Doch ist diese Folge hier nicht, wie in dem Bilde des Rau-mes, die ganze Anschauung; sondern sie ist, in ihrer Bestimmt-heit, Grund, und ist lebendig hingeschaut als Grund eines An-deren, eben dieser Mannigfaltigkeit in der faktischen Einheit derAnschauung. Durch das Bild einer solchen Einheit, d. i. einersolchen Folge des Mannigfaltigen ist ja das Mannigfaltige selbstin der Anschauung gesetzt. Von diesem Bilde der organischenEinheit, und einer solchen organischen Einheit innerhalb derForm der Folge geht das Ganze aus, und das Mannigfaltige istselbst die nothwendige Folge jener Einheit. Etwas, das durchseine absolute Form sich als Denken bewährt, wird hingeschautals Grund eines Hingeschauten, der Glieder, welche zu einanderin dem Verhältnisse der wechselseitigen Folge stehen. Die An-schauung, von der wir reden, ist darum unmittelbar, und in dereigentlichen Wurzel ihres Seins Anschauung eines Denkens,eines durchaus bestimmten Folgerns und Verknüpfens, das jadoch, weil es in faktischer Anschauung ist, der Form des Wer-dens entbehrt; und dadurch, daß sie dies ist, sind ihre übrigenTheile schlechthin gesetzt. Eines Denkens, welches nicht etwaauch ausserdem noch ist, und sich zuträgt; das wäre Allem, waswir aufgestellt haben, durchaus zuwider; das Bild eines solchenDenkens ist schlechthin, als zum absolut formalen Sein der Er-scheinung gehörig, und integrirender Bestandtheil derselben, unddas darin Gebildete, das Denken, ist nur in und zufolge diesesBildes; daher erhält es auch die ihm eigentlich widersprechendeForm des Nichtwerdens. Bild eines Denkens muß so sein: Bildeines solchen Denkens, weil es kein Bild des Denkens über-haupt geben kann; es ist schlechthin, so gewiß die Erscheinungist, es wird nicht. Oder mit anderen Worten: die sinnlichenQualitäten und Räume kommen nicht bloß in unmittelbarer An-schauung, sondern auch in einem, sie nach einer Regel vereini-genden Denkbilde vor.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) چنین تصویری اکنون در حقیقت همان چیزی است که ما می‌خواهیم، یعنی یک تصویرِ فاکتیک از تفکر. نخست اینکه، در چنین تصویری دقیقاً همان نتیجه، به‌مثابهٔ فرآوردهٔ مطلقِ تفکر، یعنی نتیجهٔ همه از همه، و پیوستگیِ ضروریِ آن‌ها که هیچ جزءِ منفردی را بیرون نمی‌گذارد، وجود دارد؛ همان چیزی که شهود مطلقاً با خود به همراه دارد تا در تکثر یکی باشد، و آنچه خودِ شهود مطلقاً هست. با این حال، این نتیجه در اینجا، مانند تصویرِ فضا، کلِ شهود نیست؛ بلکه در تعینِ خود، بنیاد است، و به شکلی زنده به‌مثابهٔ بنیادِ امرِ دیگری شهود می‌شود، یعنی همین تکثر در وحدتِ فاکتیکِ شهود. به واسطهٔ تصویرِ چنین وحدتی، یعنی چنین نتیجه‌ای از تکثر، است که خودِ تکثر در شهود گذاشته [تعین یافته] است. کل از این تصویرِ وحدتِ ارگانیک، و چنین وحدتِ ارگانیکی در درونِ صورتِ نتیجه آغاز می‌شود، و خودِ تکثر، نتیجهٔ ضروریِ آن وحدت است. چیزی که به واسطهٔ صورتِ مطلقِ خود خویش را به‌مثابهٔ تفکر به اثبات می‌رساند، به‌مثابهٔ بنیادِ یک امرِ شهودشده شهود می‌شود، یعنی اعضایی که نسبت به یکدیگر در رابطهٔ نتیجهٔ متقابل قرار دارند. شهودی که ما از آن سخن می‌گوییم از این رو بی‌واسطه، و در ریشهٔ اصلیِ هستیِ خود، شهودِ یک تفکر است، یعنی یک استنتاج و پیوندِ کاملاً معین که با وجود این، از آنجا که در شهودِ فاکتیک است، فاقدِ صورتِ شدن است؛ و به واسطهٔ اینکه این‌چنین است، بخش‌های دیگرِ آن مطلقاً گذاشته می‌شوند. تفکری که به فرض مثال، به نحو دیگری نیز نیست و روی نمی‌دهد؛ این امر با هر آنچه ما اقامه کرده‌ایم کاملاً در تضاد خواهد بود؛ تصویرِ چنین تفکری مطلقاً هست، کما اینکه متعلق به هستیِ مطلقاً صوریِ پدیدار است، و مؤلفهٔ ذاتیِ آن است، و آنچه در آن صورت‌بندی شده، یعنی تفکر، فقط در این تصویر و بر طبقِ آن است؛ از این رو آن [تفکر] نیز صورتِ تناقض‌آمیزِ «عدمِ شدن» را به خود می‌گیرد. تصویرِ تفکر باید چنین باشد: تصویرِ چنین تفکری، زیرا هیچ تصویرِ تفکری به‌طور کلی نمی‌تواند وجود داشته باشد؛ آن مطلقاً هست، به همان اندازه که پدیدار هست، و شدن ندارد. یا به عبارت دیگر: کیفیت‌ها و فضاهای حسی نه صرفاً در شهودِ بی‌واسطه، بلکه در یک تصویرِ فکری که آن‌ها را بر طبقِ قاعده‌ای متحد می‌کند نیز ظاهر می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Ein solches Bild ist nun in der That das, was wir wol-len, ein faktisches Bild des Denkens. Zuvörderst ist in einemsolchen Bilde eben die Folge, als das absolute Erzeugniß desDenkens, aller aus allen, der nothwendige Zusammenhang der- selben, der kein Einzelnes herausfallen läßt, das, was die An-schauung schlechtweg mit sich bringt, um Eine zu sein in derMannigfaltigkeit, und was die Anschauung eben selbst schlechtwegist. Doch ist diese Folge hier nicht, wie in dem Bilde des Rau-mes, die ganze Anschauung; sondern sie ist, in ihrer Bestimmt-heit, Grund, und ist lebendig hingeschaut als Grund eines An-deren, eben dieser Mannigfaltigkeit in der faktischen Einheit derAnschauung. Durch das Bild einer solchen Einheit, d. i. einersolchen Folge des Mannigfaltigen ist ja das Mannigfaltige selbstin der Anschauung gesetzt. Von diesem Bilde der organischenEinheit, und einer solchen organischen Einheit innerhalb derForm der Folge geht das Ganze aus, und das Mannigfaltige istselbst die nothwendige Folge jener Einheit. Etwas, das durchseine absolute Form sich als Denken bewährt, wird hingeschautals Grund eines Hingeschauten, der Glieder, welche zu einanderin dem Verhältnisse der wechselseitigen Folge stehen. Die An-schauung, von der wir reden, ist darum unmittelbar, und in dereigentlichen Wurzel ihres Seins Anschauung eines Denkens,eines durchaus bestimmten Folgerns und Verknüpfens, das jadoch, weil es in faktischer Anschauung ist, der Form des Wer-dens entbehrt; und dadurch, dass sie dies ist, sind ihre übrigenTeile schlechthin gesetzt. Eines Denkens, welches nicht etwaauch ausserdem noch ist, und sich zuträgt; das wäre Allem, waswir aufgestellt haben, durchaus zuwider; das Bild eines solchenDenkens ist schlechthin, als zum absolut formalen Sein der Er-scheinung gehörig, und integrirender Bestandtheil derselben, unddas darin Gebildete, das Denken, ist nur in und zufolge diesesBildes; daher erhält es auch die ihm eigentlich widersprechendeForm des Nichtwerdens. Bild eines Denkens muß so sein: Bildeines solchen Denkens, weil es kein Bild des Denkens über-haupt geben kann; es ist schlechthin, so gewiß die Erscheinungist, es wird nicht. Oder mit anderen Worten: die sinnlichenQualitäten und Räume kommen nicht bloß in unmittelbarer An-schauung, sondern auch in einem, sie nach einer Regel vereini-genden Denkbilde vor.",
+    "terms_used": [
+      "شهود",
+      "فرآورده",
+      "تعین",
+      "بنیاد",
+      "صورت",
+      "هستی",
+      "شدن",
+      "مؤلفه",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW1-p01020",
