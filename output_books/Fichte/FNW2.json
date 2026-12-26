@@ -10628,8 +10628,18 @@
     "work": "FNW2",
     "edition_ref": "S. 310",
     "de": "2) Nun haben Wir doch in unserm eben vollzogenen Ge-schäfte die Eine Vernunft, als das sich innerlich intuirend Ma-chen, allerdings objektivirt und intuirt: aber wir sahen ein, daßwir davon abstrahiren müssen, wenn wir die Vernunft als dasEine erkennen wollen, auch sind wir uns bewußt, daß wir aller-dings davon abstrahiren können, d. h. obwohl wir faktisch unsdessen nicht zu entledigen vermögen, es gar wohl als nicht ansich gültig denken können. Nun wird auf diesem Wege die Ver-nunft wirklich eingesehen, d. h. sie geht, als das ursprünglichesich Machen, in unserm nachmachenden Bilde völlig auf; es istdemnach unmittelbar in uns selber dasselbe Verhältniß, was wirerst objektiv aufgestellt haben; wir oder die Vernunft stehen nichtmehr, weder in jener objektivirten Vernunft, noch in der subjek-tivirten; — denn davon gerade ist ja zu abstrahiren, — sondernrein im Mittelpunkte des absolut effektiven sich Machens; dieVernunft ist durchaus lebendig in sich selber aufgegangen, undzu einem innern Ich, Umkreise und Mittelpunkte geworden inder W. - L. — denn hier ist die W. - L. — wie es gefordert wurde;und dies ist geschehen durchaus durch die Abstraktion. Die abso-lute Vernunft ist das absolute (durchgeführte) Intelligiren ih-rer selber, und Selbstintelligiren, als solches, ist Vernunft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) اکنون ما در کارِ به‌تازگی به انجام‌رسانده‌ی خود، عقلِ واحد را، به عنوانِ ساختنِ خود به شیوه‌ای درونی شهودکننده، مسلماً عینیت‌بخشیده و شهود کرده‌ایم: اما دریافتیم که اگر بخواهیم عقل را به عنوانِ امرِ واحد بشناسیم، باید از آن انتزاع کنیم؛ همچنین آگاهیم که مسلماً می‌توانیم از آن انتزاع کنیم، یعنی هرچند به طور واقعی قادر نیستیم خود را از آن خلاص کنیم، اما بسیار خوب می‌توانیم آن را به عنوانِ امری که فی‌نفسه معتبر نیست، بیندیشیم. اکنون از این راه است که عقل به تمامی درک می‌شود، یعنی به عنوانِ ساختنِ اصیلِ خود، در تصویرِ بازسازنده‌ی ما کاملاً محقق می‌گردد؛ بنابراین، درست در درونِ خودِ ما همان نسبتی وجود دارد که نخست آن را به شکلی عینی برقرار کرده‌ایم؛ ما یا عقل، دیگر نه در آن عقلِ عینیت‌یافته قرار داریم و نه در عقلِ ذهنیت‌یافته، — زیرا دقیقاً باید از این امر انتزاع کرد، — بلکه خالصانه در مرکزِ ثقلِ ساختنِ مطلقاً مؤثر قرار داریم؛ عقل به‌تمامی در درونِ خودِ خویش زنده تحقق یافته و، چنان‌که مطالبه می‌شد، در W. - L. (آموزه دانش) به یک منِ درونی، به محیط و مرکزِ ثقل تبدیل گشته است؛ — زیرا در اینجا W. - L. است؛ — و این کار به‌تمامی از طریقِ انتزاع رخ داده است. عقلِ مطلق، هوش‌ورزیِ مطلقِ (به انجام‌رسانده‌ی) خودِ خویش است، و خودـهوش‌ورزی، به عنوانِ چنین امری، عقل است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Nun haben Wir doch in unserm eben vollzogenen Ge-schäfte die Eine Vernunft, als das sich innerlich intuirend Ma-chen, allerdings objektivirt und intuirt: aber wir sahen ein, dasswir davon abstrahiren müssen, wenn wir die Vernunft als dasEine erkennen wollen, auch sind wir uns bewußt, dass wir aller-dings davon abstrahiren können, d. h. obwohl wir faktisch unsdessen nicht zu entledigen vermögen, es gar wohl als nicht ansich gültig denken können. Nun wird auf diesem Wege die Ver-nunft wirklich eingesehen, d. h. sie geht, als das ursprünglichesich Machen, in unserm nachmachenden Bilde völlig auf; es istdemnach unmittelbar in uns selber dasselbe Verhältniß, was wirerst objektiv aufgestellt haben; wir oder die Vernunft stehen nichtmehr, weder in jener objektivirten Vernunft, noch in der subjek-tivirten; — denn davon gerade ist ja zu abstrahiren, — sondernrein im Mittelpunkte des absolut effektiven sich Machens; dieVernunft ist durchaus lebendig in sich selber aufgegangen, undzu einem innern Ich, Umkreise und Mittelpunkte geworden inder W. - L. — denn hier ist die W. - L. — wie es gefordert wurde;und dies ist geschehen durchaus durch die Abstraktion. Die abso-lute Vernunft ist das absolute (durchgeführte) Intelligiren ih-rer selber, und Selbstintelligiren, als solches, ist Vernunft.",
+    "terms_used": [
+      "عقل",
+      "من",
+      "فی‌نفسه",
+      "انتزاع",
+      "عینیت",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00608",
@@ -10637,8 +10647,17 @@
     "work": "FNW2",
     "edition_ref": "S. 310",
     "de": "Diese dermalen erzeugte Absolutheit der Vernunft, oder dieW. - L. kann ich nun selber wieder objektiviren, oder ich kann sienicht objektiviren, indem ich von der Objektivität, die ohne meinZuthun sich faktisch einstellt, abstrahire. Thue ich das Letztere,so ist hier Alles zu Ende, und die Vernunft in sich geschlossen.Ueberlasse ich mich dem Erstern, so überlasse ich mich einem blo-ßen Faktum, das rein abgeschnitten ist, und ohne alles Prin-cip. Aus der Vernunft geht es nicht hervor, denn aus ihr gehtnur hervor das hier Abgeleitete; und eben so wenig aus einemAndern, denn es ist eben absolut nur faktisch. Es ist daherschlechthin unbegreiflich, d. h. Principlos, und ihm einmal hinge-geben, bleibt mir Nichts übrig, als mich ihm zu überlassen. Esist reine, ledigliche Erscheinung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این مطلق‌بودگیِ عقل که هم‌اکنون تولید شده است، یا همان W. - L. را من اکنون خود بار دیگر می‌توانم عینیت بخشم، یا می‌توانم آن را عینیت نبخشم، بدین طریق که از عینیت‌ای که بدونِ دخالتِ من به طور واقعی پدید می‌آید، انتزاع می‌کنم. اگر کارِ دوم را انجام دهم، در اینجا همه‌چیز به پایان می‌رسد و عقل در درونِ خود بسته است. اگر خود را به کارِ نخست بسپارم، خود را به پدیداری محض می‌سپارم که کاملاً بریده شده و بدونِ هرگونه اصلِ بنیادین است. این امر از عقل ناشی نمی‌شود، زیرا تنها امرِ مشتق‌شده در اینجا از آن ناشی می‌شود؛ و به همین نسبت از هیچ امرِ دیگری نیز ناشی نمی‌شود، زیرا دقیقاً به شکلی مطلق صرفاً واقعیت است. از این رو، این امر مطلقاً غیرقابل‌درک است، یعنی فاقدِ اصلِ بنیادین است، و چون یک‌بار تسلیمِ آن شوم، برایم چیزی باقی نمی‌ماند جز اینکه خود را به آن بسپارم. این امر پدیداری خالص و صرف است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese dermalen erzeugte Absolutheit der Vernunft, oder dieW. - L. kann ich nun selber wieder objektiviren, oder ich kann sienicht objektiviren, indem ich von der Objektivität, die ohne meinZuthun sich faktisch einstellt, abstrahire. Thue ich das Letztere,so ist hier Alles zu Ende, und die Vernunft in sich geschlossen.Ueberlasse ich mich dem Erstern, so überlasse ich mich einem blo-ßen Faktum, das rein abgeschnitten ist, und ohne alles Prin-cip. Aus der Vernunft geht es nicht hervor, denn aus ihr gehtnur hervor das hier Abgeleitete; und eben so wenig aus einemAndern, denn es ist eben absolut nur faktisch. Es ist daherschlechthin unbegreiflich, d. h. Prinziplos, und ihm einmal hinge-geben, bleibt mir Nichts übrig, als mich ihm zu überlassen. Esist reine, ledigliche Erscheinung.",
+    "terms_used": [
+      "عقل",
+      "اصلِ بنیادین",
+      "پدیدار",
+      "واقعیت",
+      "انتزاع"
+    ],
+    "review_notes": "اصلاح Realität به واقعیت و تطبیق با واژه‌نامه"
   },
   {
     "id": "FNW2-p00609",
@@ -10646,8 +10665,19 @@
     "work": "FNW2",
     "edition_ref": "S. 310",
     "de": "3) Ich will mich ihm hingeben. Objektivire ich nun dieseAbsolutheit, so erscheint sie mir als ein objektiver Zustand, zu welchem ich mich durch freie Abstraktion eben von meinem erstenObjektiviren der Vernunft erhebe. Ich will mich hingeben: esliegt mir daher in der Erscheinung ein objektiv fertiges Ich, alsUrgrund, und Urbedingung dieses Zustandes. (Bewußtsein, undSelbstbewußtsein, als Urfaktum, zu Grunde liegend aller andernFakticität. Wieder abgeleitet und gerechtfertigt dasjenige, dessenGültigkeit bis jetzt durchaus geläugnet wurde). Was Ich an sichist, weiß ich aus der obigen Vernunfterkenntniß sehr wohl, brau-che es nicht aus der Erscheinung zu erfahren, die mir auch überdas Wesen desselben nie Auskunft geben würde. » Es ist Resul-tat des sich Machens der Vernunft. Mithin, — ein hoch wich-tiger Schluß, und der einzig mögliche, wenn selbst die Erschei-nung wieder auf die Vernunft zurückgeführt wird, — ist die Er-scheinung selber ein, nur mir, dem absolut durch die Erscheinungprojicirten Ich, unzugängliches sich Machen der Vernunft, ur-sprünglicher Vernunft-Effekt, und zwar als Ich. (Im Ich, alssolchem, allein liegt das Gepräge des Vernunft-Effektes). Reinin der Erscheinung aber, = dem mir nur in seinem Prin-cip unzugänglichen Vernunft-Effekt, liegt, 1) daß ich schlechthinabstrahiren müsse, falls es zu jenem Bewußtsein kommen soll,2) daß ich dieses könne, oder auch nicht; also, daß ich frei sei.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) می‌خواهم تسلیمِ آن شوم. اکنون اگر این مطلق‌بودگی را عینیت بخشم، این امر به عنوانِ وضعیتی عینی بر من ظاهر می‌شود که از طریقِ انتزاعِ آزاد، دقیقاً از نخستین عینیت‌بخشیِ خود به عقل، به آن عروج می‌کنم. می‌خواهم تسلیم شوم: از این رو، در پدیدار،ْ منی به لحاظِ عینی تمام‌عیار، به عنوانِ بنیادِ نخستین و شرطِ نخستینِ این وضعیت در برابرِ من قرار دارد. (آگاهی و خودآگاهی، به عنوانِ واقعیتِ نخستین، شالوده‌ی تمامِ واقعیت‌های دیگر است. بار دیگر اشتقاق‌یافته و موجه می‌شود آن چیزی که اعتبارِ آن تا بدین‌جا به‌تمامی انکار می‌شد). اینکه من فی‌نفسه چیست، از شناختِ پیشینِ عقل بسیار خوب می‌دانم، و نیازی ندارم آن را از پدیدار تجربه کنم، پدیداری که هرگز هیچ‌گونه اطلاعی درباره‌ی ذاتِ آن نیز به من نمی‌داد. » این نتیجه‌ی ساختنِ عقل است. از این رو، — قیاسی بسیار مهم، و تنها قیاسِ ممکن، حتی اگر پدیدار بار دیگر به عقل ارجاع داده شود، — خودِ پدیدار، ساختنی از عقل است که تنها بر منِ — منی که به طور مطلق توسط پدیدار فرافکنده شده است — غیرقابل‌دسترسی است، یعنی اثرِ اصیلِ عقل، و البته به عنوانِ من. (تنها در من، به عنوانِ چنین امری، اثرِ مُهرِ اثرِ عقل قرار دارد). اما خالصانه در پدیدار، = یعنی در اثرِ عقل که تنها در اصلِ بنیادینِ خود برای من غیرقابل‌دسترسی است، این امر جای دارد که: ۱) من باید به طور مطلق انتزاع کنم، در صورتی که قرار است به آن آگاهی رسید، ۲) که من می‌توانم چنین کنم یا نکنم؛ بنابراین، این که من آزادم.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Ich will mich ihm hingeben. Objektivire ich nun dieseAbsolutheit, so erscheint sie mir als ein objektiver Zustand, zu welchem ich mich durch freie Abstraktion eben von meinem erstenObjektiviren der Vernunft erhebe. Ich will mich hingeben: esliegt mir daher in der Erscheinung ein objektiv fertiges Ich, alsUrgrund, und Urbedingung dieses Zustandes. (Bewußtsein, undSelbstbewußtsein, als Urfaktum, zu Grunde liegend aller andernFakticität. Wieder abgeleitet und gerechtfertigt dasjenige, dessenGültigkeit bis jetzt durchaus geläugnet wurde). Was Ich an sichist, weiß ich aus der obigen Vernunfterkenntniß sehr wohl, brau-che es nicht aus der Erscheinung zu erfahren, die mir auch überdas Wesen desselben nie Auskunft geben würde. » Es ist Resul-tat des sich Machens der Vernunft. Mithin, — ein hoch wich-tiger Schluss, und der einzig mögliche, wenn selbst die Erschei-nung wieder auf die Vernunft zurückgeführt wird, — ist die Er-scheinung selber ein, nur mir, dem absolut durch die Erscheinungprojicirten Ich, unzugängliches sich Machen der Vernunft, ur-sprünglicher Vernunft-Effekt, und zwar als Ich. (Im Ich, alssolchem, allein liegt das Gepräge des Vernunft-Effektes). Reinin der Erscheinung aber, = dem mir nur in seinem Prin-cip unzugänglichen Vernunft-Effekt, liegt, 1) dass ich schlechthinabstrahiren müsse, falls es zu jenem Bewußtsein kommen soll,2) dass ich dieses könne, oder auch nicht; also, dass ich frei sei.",
+    "terms_used": [
+      "قیاس",
+      "پدیدار",
+      "فی‌نفسه",
+      "عقل",
+      "من",
+      "ذات",
+      "اصلِ بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00610",
@@ -10655,8 +10685,17 @@
     "work": "FNW2",
     "edition_ref": "S. 311",
     "de": "4) Was entsteht mir, laut der Aussage der Erscheinung,durch die Abstraktion? Die Vernunft als absolut Eins: dies ent-steht, und erscheint als entstehend. Aber alles Entstehen er-scheint als solches nur an seinem Gegentheil: das Gegentheil derabsoluten Einheit, die in diesem Gegensatze eben wiederum quali-tative Einheit wird, ist absolute Mannigfaltigkeit und Ver-änderlichkeit. Soll daher diese Einheit genetisch erscheinen,so muß in der Erscheinung das Bewußtsein, wovon abstrahirendausgegangen wird, erscheinen als ein absolut Wandelbares undMannigfaltiges, welches das erste Grundgesetz wäre: und dieerste Anwendung unseres Grundsatzes: soll es zur W. - L. kom-men, d. i. soll die W. - L. eben ein Sichmachen, eine Genesis sein,so muß ein solches und solches Bewußtsein gesetzt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) بنا بر گفته‌ی پدیدار، چه چیزی از طریقِ انتزاع برای من پدید می‌آید؟ عقل به عنوانِ وحدتِ مطلق: این امر پدید می‌آید، و به عنوانِ در حالِ پیدایش ظاهر می‌شود. اما هر پیدایشی به عنوانِ چنین امری تنها در نزدِ ضدِ خود ظاهر می‌شود: ضدِ وحدتِ مطلقی که باز در همین تقابل به وحدتِ کیفی بدل می‌شود، کثرتِ مطلق و تغییرپذیری است. از این رو، اگر قرار است این وحدت به شیوه‌ای تکوینی پدیدار گردد، باید در پدیدارْ آگاهی‌ای که انتزاع از آن آغاز می‌شود، به عنوانِ امری مطلقاً تغییرپذیر و کثیر ظاهر شود، که این همان اصلِ بنیادینِ نخستین خواهد بود: و کاربردِ نخستینِ اصلِ بنیادینِ ما: اگر قرار است به W. - L. برسیم، یعنی اگر قرار است W. - L. خود یک ساختن، یک تکوین باشد، باید چنین آگاهی‌ای گذاشته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Was entsteht mir, laut der Aussage der Erscheinung,durch die Abstraktion? Die Vernunft als absolut Eins: dies ent-steht, und erscheint als entstehend. Aber alles Entstehen er-scheint als solches nur an seinem Gegentheil: das Gegentheil derabsoluten Einheit, die in diesem Gegensatze eben wiederum quali-tative Einheit wird, ist absolute Mannigfaltigkeit und Ver-änderlichkeit. Soll daher diese Einheit genetisch erscheinen,so muß in der Erscheinung das Bewußtsein, wovon abstrahirendausgegangen wird, erscheinen als ein absolut Wandelbares undMannigfaltiges, welches das erste Grundgesetz wäre: und dieerste Anwendung unseres Grundsatzes: soll es zur W. - L. kom-men, d. i. soll die W. - L. eben ein Sichmachen, eine Genesis sein,so muß ein solches und solches Bewußtsein gesetzt werden.",
+    "terms_used": [
+      "عقل",
+      "وحدت",
+      "اصلِ بنیادین",
+      "پدیدار",
+      "انتزاع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00611",
@@ -10664,8 +10703,16 @@
     "work": "FNW2",
     "edition_ref": "S. 311",
     "de": "5) Das Ich des Bewußtseins in der Erscheinung ist un-begreiflicher Vernunft-Effekt zuvörderst der Materie nach. Diese Unbegreiflichkeit als solche tritt ein in dem ursprünglichen, derGenesis vorauszusetzenden, schlechthin wandelbaren, und durch un-endliche Mannigfaltigkeit ablaufenden Bewußtsein, ausdrücklichals unbegreifliches, d. h, als reales. Realität in der Erschei-nung = ursprünglichem Vernunft-Effekte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) منِ آگاهی در پدیدار، پیش از هر چیز به لحاظِ ماده، اثرِ غیرقابل‌درکِ عقل است. این عدمِ قابلیتِ درک به عنوانِ چنین امری، در آگاهیِ اصیلِ پیش‌فرض‌گرفته‌شده برای تکوین، آگاهیِ مطلقاً تغییرپذیری که از طریقِ کثرتِ لایمتناهی جریان دارد، به صراحت به عنوانِ امری غیرقابل‌درک، یعنی به عنوانِ امری واقعی وارد می‌شود. واقعیت در پدیدار = اثرِ اصیلِ عقل.",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Das Ich des Bewußtseins in der Erscheinung ist un-begreiflicher Vernunft-Effekt zuvörderst der Materie nach. Diese Unbegreiflichkeit als solche tritt ein in dem ursprünglichen, derGenesis vorauszusetzenden, schlechthin wandelbaren, und durch un-endliche Mannigfaltigkeit ablaufenden Bewußtsein, ausdrücklichals unbegreifliches, d. h, als reales. Realität in der Erschei-nung = ursprünglichem Vernunft-Effekte.",
+    "terms_used": [
+      "ماده",
+      "پدیدار",
+      "عقل",
+      "واقعیت"
+    ],
+    "review_notes": "اصلاح Realität به واقعیت"
   },
   {
     "id": "FNW2-p00612",
@@ -10673,8 +10720,17 @@
     "work": "FNW2",
     "edition_ref": "S. 312",
     "de": "6) Das Ich des Bewußtseins ist Vernunft-Effekt in der be-greiflichen, und von uns oben sehr wohl begriffenen Form diesesEffektes, in den aufgestellten vier Gliedern. Nun haben wirdiese vier Glieder insgesammt aufgestellt, nur inwiefern wir dieVernunft als innere Einheit durchdrangen, welches als genetischeAbstraktion, eben so wie oben die äussere Einheit, die innereMannigfaltigkeit, als ursprünglicher Vernunft-Effekt in derErscheinung voraussetzte. — Die innere absolute Mannig-faltigkeit und Abgetrenntheit müßte nothwendig aber im Man-gel des Zusammenhanges der Einsicht dieser vier Glieder, alsoin ihrer Auffassung als gesonderter Principe bestehen: und da hät-ten wir nun in absolut nothwendiger Verschiedenheit der Prin-cipe, vier Grundprincipien;",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) منِ آگاهی، اثرِ عقل است در صورتِ قابل‌درکِ این اثر، صورتِ پدیدآورده‌شده‌ای که در بالا توسطِ ما بسیار خوب درک شده است، در چهار رکنِ برپاشده. اکنون ما این چهار رکن را همگی با هم برپا کرده‌ایم، تنها از این حیث که عقل را همچون وحدتِ درونی درنوردیده‌ایم، امری که به عنوانِ انتزاعِ تکوینی، دقیقاً همانندِ وحدتِ بیرونیِ در بالا، کثرتِ درونی را به عنوانِ اثرِ اصیلِ عقل در پدیدار پیش‌فرض می‌گرفت. — اما کثرتِ درونیِ مطلق و جدایی، به‌ضرورت در فقدانِ پیوندِ درکِ این چهار رکن، یعنی در فهمِ آن‌ها به عنوانِ اصولی مجزا، برقرار خواهد بود؛ و در این صورت ما اکنون در تفاوتِ مطلقاً ضروریِ اصول، چهار اصلِ بنیادینِ نخستین خواهیم داشت؛",
+    "status": "ai_reviewed",
+    "de_normalized": "6) Das Ich des Bewußtseins ist Vernunft-Effekt in der be-greiflichen, und von uns oben sehr wohl begriffenen Form diesesEffektes, in den aufgestellten vier Gliedern. Nun haben wirdiese vier Glieder insgesammt aufgestellt, nur inwiefern wir dieVernunft als innere Einheit durchdrangen, welches als genetischeAbstraktion, eben so wie oben die äussere Einheit, die innereMannigfaltigkeit, als ursprünglicher Vernunft-Effekt in derErscheinung voraussetzte. — Die innere absolute Mannig-faltigkeit und Abgetrenntheit müßte nothwendig aber im Man-gel des Zusammenhanges der Einsicht dieser vier Glieder, alsoin ihrer Auffassung als gesonderter Prinzipe bestehen: und da hät-ten wir nun in absolut nothwendiger Verschiedenheit der Prin-cipe, vier Grundprincipien;",
+    "terms_used": [
+      "صورت",
+      "عقل",
+      "وحدت",
+      "پدیدار",
+      "اصلِ بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00613",
