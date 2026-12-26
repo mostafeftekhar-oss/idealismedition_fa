@@ -10528,8 +10528,15 @@
     "work": "FNW2",
     "edition_ref": "S. 307",
     "de": "Die absolute Erscheinung oder Genesis ist aufgestellt; dasGesetz, sie abzuleiten, und aus ihr abzuleiten, ist gleichfallsaufgestellt, und es kann nun an die Ableitung gegangen werden.Hierbei werde ich mich nun durchaus an die Gränze einer phi-losophia prima, als welche ich diesen Vortrag der W. - L. be-trachtet haben will, halten: nur hinstellend die ersten Grundun-terschiede der Erscheinung, welche in ihrer Einheit den Begriffder innern Erscheinung als solcher, ausmachen, ohne alle weitereFortbestimmung derselben. In dieser Arbeit kann ich nun ent-weder ausführlich zu Werke gehen, in diesem Falle vermag ichnicht in dieser Woche zu enden, oder kurz und streng die Haupt-punkte durchdringend in einem einzigen Vortrage: und dann be-darf ich mehr Zeit zur Vorbereitung auf diesen Vortrag. Ichziehe das Letztere vor, und ersuche Sie, mir zu erlauben, denmorgenden Vortrag auszusetzen, womit ich den Freitag endigenwerde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پدیدارِ مطلق یا تکوین اقامه شده است؛ قانونِ استنتاجِ آن، و استنتاجِ آن از خودش نیز اقامه شده است، و اکنون می‌توان به استنتاج پرداخت. در اینجا من کاملاً به مرزهای یک فلسفهٔ نخستین پایبند خواهم ماند، که می‌خواهم این سخنرانی از علمِ معرفت را چنین در نظر گرفته باشند: من صرفاً نخستین تمایزاتِ بنیادیِ پدیدار را اقامه می‌کنم که در وحدتِ خود، مفهومِ پدیدارِ درونی را به عنوانِ پدیدار تشکیل می‌دهند، بدونِ هیچ تعیینِ پیشینِ بیشترِ آن. در این کار من اکنون می‌توانم یا به تفصیل عمل کنم، که در این صورت در این هفته قادر به اتمامِ آن نخواهم بود، یا به اختصار و به طرزی سخت‌گیرانه با نفوذ در نکاتِ اصلی در یک سخنرانیِ واحد: و در این صورت به زمانِ بیشتری برای آمادگی جهتِ این سخنرانی نیاز دارم. من موردِ دوم را ترجیح می‌دهم، و از شما درخواست می‌کنم به من اجازه دهید سخنرانیِ فردا را به تعویق بیندازم، و با آن کار را در روز جمعه به پایان خواهم رساند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die absolute Erscheinung oder Genesis ist aufgestellt; dasGesetz, sie abzuleiten, und aus ihr abzuleiten, ist gleichfallsaufgestellt, und es kann nun an die Ableitung gegangen werden.Hierbei werde ich mich nun durchaus an die Gränze einer phi-losophia prima, als welche ich diesen Vortrag der W. - L. be-trachtet haben will, halten: nur hinstellend die ersten Grundun-terschiede der Erscheinung, welche in ihrer Einheit den Begriffder innern Erscheinung als solcher, ausmachen, ohne alle weitereFortbestimmung derselben. In dieser Arbeit kann ich nun ent-weder ausführlich zu Werke gehen, in diesem Falle vermag ichnicht in dieser Woche zu enden, oder kurz und streng die Haupt-punkte durchdringend in einem einzigen Vortrage: und dann be-darf ich mehr Zeit zur Vorbereitung auf diesen Vortrag. Ichziehe das Letztere vor, und ersuche Sie, mir zu erlauben, denmorgenden Vortrag auszusetzen, womit ich den Freitag endigenwerde.",
+    "terms_used": [
+      "پدیدار",
+      "وحدت",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00602",
@@ -10537,8 +10544,16 @@
     "work": "FNW2",
     "edition_ref": "S. 308",
     "de": "XXVIII. Vortrag. So standen wir: die Vernunft istschlechthin Grund ihres eigenen Daseins, in eigener Objektivität,für sich selber, und darin eben besteht ihr ursprüngliches Leben.Ich setze voraus, daß dieser an sich unscheinbare Satz Ihnen inaller seiner Wichtigkeit aus den vorigen, und besonders aus derletzten Stunde bekannt sei. Dieses ohne Zweifel sahen wir nunein, selber intuirend und objektivirend die Vernunft, — als daslogische Subjekt des Satzes, — welche nun nach uns weiter sichselber objektiviren soll — als sein Prädikat. Hier ist die Ver-nunft zweimal der Zahl nach, einmal in uns, einmal ausseruns. Ich frage, welches ist nun die Eine absolute? d. h. ist et-wa unser Projiciren Resultat des ursprünglichen Projicirens deräussern Vernunft, wovon wir reden, so daß wir selbst sagten,das, was wir wären; oder ist die äusserlich projicirte VernunftResultat ihres reinen unmittelbaren Sichprojicirens in uns? Esist mit einem Worte die Vernunft in Duplicität, als Subjektund als Objekt; beides absolut, und diese Duplicität muß weg-gebracht werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سخنرانیِ بیست‌وهشتم. وضعِ ما چنین بود: عقل به‌طور محض بنیادِ هستیِ متعینِ خود است، در عینیتِ خویش، برای خودِ خویش، و حیاتِ اصیلِ آن دقیقاً در همین امر است. من فرض را بر این می‌گذارم که این حکم که در خود نامشخص به نظر می‌رسد، با تمامِ اهمیتِ خود از جلساتِ پیشین، و به‌ویژه از جلسهٔ گذشته برای شما شناخته شده است. بی‌تردید این را اکنون درک کردیم، در حالی که خودِ عقل را شهود می‌کنیم و عینی می‌سازیم — به عنوانِ موضوعِ منطقیِ حکم — که اکنون طبقِ نظرِ ما باید بیشتر خود را عینی سازد — به عنوانِ محمولِ آن. در اینجا عقل به لحاظِ عدد دو بار وجود دارد، یک بار در درونِ ما، یک بار در بیرونِ ما. من می‌پرسم، اکنون کدام‌یک عقلِ مطلقِ واحد است؟ یعنی، آیا فرافکنیِ ما نتیجهٔ فرافکنیِ اصیلِ عقلِ بیرونی است که از آن سخن می‌گوییم، به طوری که ما خودمان آنچه را می‌گفتیم که هستیم؛ یا عقلِ فرافکنده شده‌ی بیرونی نتیجه‌ی فرافکنیِ مستقیم و محضِ آن در درونِ ماست؟ به یک کلمه، عقل در دوگانگی است، به عنوانِ سوژه (فاعل شناسا) و به عنوانِ ابژه (متعلق شناسایی)؛ هر دو مطلق، و این دوگانگی باید از میان برداشته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "XXVIII. Vortrag. So standen wir: die Vernunft istschlechthin Grund ihres eigenen Daseins, in eigener Objektivität,für sich selber, und darin eben besteht ihr ursprüngliches Leben.Ich setze voraus, dass dieser an sich unscheinbare Satz Ihnen inaller seiner Wichtigkeit aus den vorigen, und besonders aus derletzten Stunde bekannt sei. Dieses ohne Zweifel sahen wir nunein, selber intuirend und objektivirend die Vernunft, — als daslogische Subjekt des Satzes, — welche nun nach uns weiter sichselber objektiviren soll — als sein Prädikat. Hier ist die Ver-nunft zweimal der Zahl nach, einmal in uns, einmal ausseruns. Ich frage, welches ist nun die Eine absolute? d. h. ist et-wa unser Projiciren Resultat des ursprünglichen Projicirens deräussern Vernunft, wovon wir reden, so dass wir selbst sagten,das, was wir wären; oder ist die äußerlich projicirte VernunftResultat ihres reinen unmittelbaren Sichprojicirens in uns? Esist mit einem Worte die Vernunft in Duplicität, als Subjektund als Objekt; beides absolut, und diese Duplicität muß weg-gebracht werden.",
+    "terms_used": [
+      "عقل",
+      "هستیِ متعین",
+      "سوژه (فاعل شناسا)",
+      "ابژه (متعلق شناسایی)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00603",
@@ -10546,8 +10561,16 @@
     "work": "FNW2",
     "edition_ref": "S. 308",
     "de": "1) Dieses ganze Dasein können wir am Besten mit der schonoben gebrauchten und erwiesenen Formel charakterisiren: die Ver-nunft macht sich selber schlechthin intuirend. Ich sage, siemacht sich, keinesweges, sie ist intuirend; beim Sein hebt esdie Intuition durchaus nicht an, und inwiefern es dabei anzu-heben schien, so muß davon abstrahirt werden. Ich sage, siemacht sich schlechthin, d. h., daß wir uns indessen also ausdrü-cken: dieses Machen ist ihr keinesweges zufällig, sondern durch-aus und schlechthin nothwendig; ihr Sein gesetzt, ist dies, unddarin geht ihr Sein auf. Es ist dies durchaus ihr eigener un-mittelbarer und unabtrennlicher Effekt. (Alle diese Sätze sindleicht, wenn man sie nur in der Strenge des energischen Denkensnimmt. Wankend und verblaßt genommen, sind sie verwirrend,und führen zu Nichts).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) کلِ این هستیِ متعین را می‌توانیم به بهترین وجه با فرمولِ پیش‌تر به‌کاررفته و اثبات‌شده توصیف کنیم: عقل با شهودِ محضِ خود، خود را می‌سازد. من می‌گویم، او خود را می‌سازد، به هیچ وجه چنین نیست که او شهودکننده باشد؛ در مقامِ هستی، شهود به هیچ وجه آغاز نمی‌شود، و تا آنجا که به نظر می‌رسید در آنجا آغاز شود، باید از آن انتزاع کرد. من می‌گویم، او خود را به‌طور محض می‌سازد، یعنی به این معنا که ما خود را بدین‌گونه بیان می‌کنیم: این ساختن به هیچ وجه برای او تصادفی نیست، بلکه کاملاً و به‌طور محض ضروری است؛ با فرضِ هستیِ او، این امر حاصل می‌شود، و هستیِ او در آن به سرانجام می‌رسد. این دقیقاً اثرِ مستقیم و تفکیک‌ناپذیرِ خودِ اوست. (اگر این احکام را صرفاً با سخت‌گیریِ تفکرِ نیرومند در نظر بگیرید، همه آسان هستند. اگر متزلزل و رنگ‌باخته در نظر گرفته شوند، گمراه‌کننده هستند و به نیستی منجر می‌شوند).",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Dieses ganze Dasein können wir am Besten mit der schonoben gebrauchten und erwiesenen Formel charakterisiren: die Ver-nunft macht sich selber schlechthin intuirend. Ich sage, siemacht sich, keinesweges, sie ist intuirend; beim Sein hebt esdie Intuition durchaus nicht an, und inwiefern es dabei anzu-heben schien, so muß davon abstrahirt werden. Ich sage, siemacht sich schlechthin, d. h., dass wir uns indessen also ausdrü-cken: dieses Machen ist ihr keinesweges zufällig, sondern durch-aus und schlechthin nothwendig; ihr Sein gesetzt, ist dies, unddarin geht ihr Sein auf. Es ist dies durchaus ihr eigener un-mittelbarer und unabtrennlicher Effekt. (Alle diese Sätze sindleicht, wenn man sie nur in der Strenge des energischen Denkensnimmt. Wankend und verblaßt genommen, sind sie verwirrend,und führen zu Nichts).",
+    "terms_used": [
+      "هستیِ متعین",
+      "عقل",
+      "هستی",
+      "نیستی"
+    ],
+    "review_notes": "اصلاح نیستی به جای نیستی (عدم) برای رعایت واژه‌نامه"
   },
   {
     "id": "FNW2-p00604",
@@ -10555,8 +10578,17 @@
     "work": "FNW2",
     "edition_ref": "S. 308",
     "de": "In diesem sich schlechthin, in wirklicher Lebendigkeit undExistenz intuirend Machen besteht nun das rein an sich klare unddurchsichtige Licht (= Vernunft), erhaben über alle objektivi-rende Intuition, als selber ihr Grund, und füllt nun durchaus den Hiatus zwischen Objekt und Subjekt, vernichtet daher beide.Dieses Sichmachen ist eben inneres Leben und Thätigkeit; undzwar Thätigkeit des Sichmachens, also ein sich zur ThätigkeitMachen. Es entsteht hier zugleich eine absolute Urthätigkeitund Bewegung, als an sich: und ein Machen oder Nachmachendieser Urthätigkeit, als ihr Bild. (Das Erste erklärt ursprüng-lich die sich selbstmachende und ergebende Evidenz, die uns nochin allen Untersuchungen ergriffen hat; das Zweite unsere Nach-construction derselben, wie es uns auch noch immer erschienen ist).Nun aber haben wir hier nicht zu stehen, weder in der Einen,noch in der Andern, sondern in dem Mittelpunkte zwischen bei-den, eben dem absoluten, effektiven Sichmachen ohne alles an-dere Machen oder Intuition. Daß wir auch das wieder objek-tiviren, davon ist zu abstrahiren, und die Gültigkeit dieser Intui-tion durchaus nicht zuzugeben, indem wir ausserdem Subjektivesund Objektives gar nicht ursprünglich erklärten, sondern es nurfaktisch hinsetzten. Dies ist die Vernunft, so gewiß sie ist: aber sieist schlechthin; nun ist sie ein unmittelbares sich Machen; also siesetzt ab, sich seiend, objektive, und sich machend, objektive: dasstehende Objekt und das stehende Subjekt, die erst in Frage kom-men; keines durch das andere, wie wir Anfangs meinten, sondernbeide durch denselben ursprünglichen Wesenseffekt im Mittelpunkte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در این خود-ساختنِ به‌طور محض شهودکننده، در زنده‌بودن و فعلیتِ واقعی، نور (= عقلِ) محضاً در خود روشن و شفاف قرار دارد، فراتر از هر شهودِ عینی‌سازنده‌ای، به عنوانِ بنیادِ خودِ آن، و اکنون به‌طور کامل شکافِ میانِ ابژه و سوژه را پر می‌کند، و از این رو هر دو را نابود می‌کند. این خود-ساختن دقیقاً همان حیاتِ درونی و فعالیت است؛ و البته فعالیتِ خود-ساختن، یعنی ساختنِ خود برای فعالیت. در اینجا هم‌زمان یک فعالیتِ اصیلِ مطلق و جنبش پدید می‌آید، به عنوانِ امری در خود: و ساختن یا بازساختنِ این فعالیتِ اصیل، به عنوانِ تصویرِ آن. (موردِ نخست به طریقی اصیل وضوحی را تبیین می‌کند که خود را می‌سازد و حاصل می‌کند، و ما را هنوز در تمامِ بررسی‌ها درگیر کرده است؛ موردِ دوم بازسازیِ ما از آن را تبیین می‌کند، همان‌گونه که همواره بر ما ظاهر شده است). اما اکنون ما نباید در اینجا بایستیم، نه در موردِ نخست و نه در موردِ دوم، بلکه در نقطهٔ تعادلِ میانِ هر دو، یعنی همان خود-ساختنِ مطلق و اثربخش بدونِ هیچ ساختنِ دیگر یا شهودی. این که ما آن را نیز بار دیگر عینی می‌سازیم، امری است که باید از آن انتزاع کرد، و به هیچ وجه نباید اعتبارِ این شهود را پذیرفت، زیرا گذشته از این، ما امورِ ذهنی و عینی را به نحو اصیل تبیین نکردیم، بلکه صرفاً به نحو واقعه‌وار آن را قرار دادیم. این است عقل، به همان اندازه که یقینی است: اما او به‌طور محض هست؛ حال او یک خود-ساختنِ بی‌واسطه است؛ بنابراین او، در حالی که خود هست، به نحو عینی وضع می‌کند، و در حالی که خود را می‌سازد، به نحو عینی وضع می‌کند: ابژهٔ ایستا و سوژهٔ ایستا، که تازه موضوعِ بحث قرار می‌گیرند؛ هیچ‌کدام به واسطهٔ دیگری نیست، همان‌گونه که در ابتدا می‌پنداشتیم، بلکه هر دو به واسطهٔ همان اثرِ ذاتیِ اصیل در نقطهٔ تعادل هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "In diesem sich schlechthin, in wirklicher Lebendigkeit undExistenz intuirend Machen besteht nun das rein an sich klare unddurchsichtige Licht (= Vernunft), erhaben über alle objektivi-rende Intuition, als selber ihr Grund, und füllt nun durchaus den Hiatus zwischen Objekt und Subjekt, vernichtet daher beide.Dieses Sichmachen ist eben inneres Leben und Thätigkeit; undzwar Thätigkeit des Sichmachens, also ein sich zur ThätigkeitMachen. Es entsteht hier zugleich eine absolute Urthätigkeitund Bewegung, als an sich: und ein Machen oder Nachmachendieser Urthätigkeit, als ihr Bild. (Das Erste erklärt ursprüng-lich die sich selbstmachende und ergebende Evidenz, die uns nochin allen Untersuchungen ergriffen hat; das Zweite unsere Nach-construction derselben, wie es uns auch noch immer erschienen ist).Nun aber haben wir hier nicht zu stehen, weder in der Einen,noch in der Andern, sondern in dem Mittelpunkte zwischen bei-den, eben dem absoluten, effektiven Sichmachen ohne alles an-dere Machen oder Intuition. Daß wir auch das wieder objek-tiviren, davon ist zu abstrahiren, und die Gültigkeit dieser Intui-tion durchaus nicht zuzugeben, indem wir ausserdem Subjektivesund Objektives gar nicht ursprünglich erklärten, sondern es nurfaktisch hinsetzten. Dies ist die Vernunft, so gewiß sie ist: aber sieist schlechthin; nun ist sie ein unmittelbares sich Machen; also siesetzt ab, sich seiend, objektive, und sich machend, objektive: dasstehende Objekt und das stehende Subjekt, die erst in Frage kom-men; keines durch das andere, wie wir Anfangs meinten, sondernbeide durch denselben ursprünglichen Wesenseffekt im Mittelpunkte.",
+    "terms_used": [
+      "در خود",
+      "نور",
+      "عقل",
+      "ابژه",
+      "سوژه"
+    ],
+    "review_notes": "اصلاح «فی‌نفسه» به «در خود» طبق واژه‌نامه فعال (Ansichsein)"
   },
   {
     "id": "FNW2-p00605",
@@ -10564,8 +10596,15 @@
     "work": "FNW2",
     "edition_ref": "S. 309",
     "de": "Nun ist der Effekt, durch den es ein stehendes Objekt hin-wirft, derselbe, durch den es das objektive Leben hinwarf; daherfällt dieses objektive Leben, die Urconstruction, der objektivenVernunft anheim, und der Effekt, durch den es das stehendeSubjekt hinwarf, ist derselbe, durch den es das Bilden, als Bil-den, hinwarf; dieses Bilden fällt daher dem Subjekte anheim.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون، اثری که به واسطهٔ آن، [عقل] یک ابژهٔ ایستا را بیرون می‌افکند، همان اثری است که به واسطهٔ آن، حیاتِ عینی را بیرون افکند؛ از این رو، این حیاتِ عینی، یعنی تکوینِ اولیه، نصیبِ عقلِ عینی می‌شود، و اثری که به واسطهٔ آن، سوژهٔ ایستا را بیرون افکند، همان اثری است که به واسطهٔ آن، تصویرگری را به عنوانِ تصویرگری بیرون افکند؛ از این رو، این تصویرگری نصیبِ سوژه می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun ist der Effekt, durch den es ein stehendes Objekt hin-wirft, derselbe, durch den es das objektive Leben hinwarf; daherfällt dieses objektive Leben, die Urconstruction, der objektivenVernunft anheim, und der Effekt, durch den es das stehendeSubjekt hinwarf, ist derselbe, durch den es das Bilden, als Bil-den, hinwarf; dieses Bilden fällt daher dem Subjekte anheim.",
+    "terms_used": [
+      "ابژه",
+      "عقل",
+      "سوژه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00606",
@@ -10573,8 +10612,15 @@
     "work": "FNW2",
     "edition_ref": "S. 309",
     "de": "Resultat: die Vernunft, als ein unmittelbar inneressich intuirend Machen, — und in sofern absolute Einheit ih-res Effektes, — zerfällt, in dem Leben dieses Machens inSein, und Machen: in Machen des Seins, als gemachten undnicht gemachten, und des Machens, als gleichfalls ursprüngli-chen, und nicht ursprünglichen, d. h. nachgebildeten: und dieseDisjunktion, also ausgedrückt, wie wir sie eben ausdrückten, istdie absolut ursprüngliche.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نتیجه: عقل، به عنوانِ یک خود-ساختنِ شهودکنندهٔ به‌طور بی‌واسطه درونی، — و از این رو وحدتِ مطلقِ اثرِ خود، — در حیاتِ این ساختن، به هستی و ساختن منشعب می‌شود: به ساختنِ هستی، به عنوانِ امری ساخته‌شده و ساخته‌نشده، و ساختنِ ساختن، به عنوانِ امری به همان سان اصیل و غیرِاصیل، یعنی بازتولیدشده: و این انفصال، به گونه‌ای بیان شده که همین‌اکنون آن را بیان کردیم، کاملاً اصیل و اولیه است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Resultat: die Vernunft, als ein unmittelbar inneressich intuirend Machen, — und in sofern absolute Einheit ih-res Effektes, — zerfällt, in dem Leben dieses Machens inSein, und Machen: in Machen des Seins, als gemachten undnicht gemachten, und des Machens, als gleichfalls ursprüngli-chen, und nicht ursprünglichen, d. h. nachgebildeten: und dieseDisjunktion, also ausgedrückt, wie wir sie eben ausdrückten, istdie absolut ursprüngliche.",
+    "terms_used": [
+      "عقل",
+      "وحدت",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p00607",
