@@ -6018,8 +6018,16 @@
     "work": "FNW3",
     "edition_ref": "S. 117",
     "de": "Die Welt ist Gottes Bild, und wie diese ist, ist sein Bildganz, und kann nie werden: es kann kein neues Sein geschaffenwerden, wiewohl allerdings das ewige Sein allmälig sich entwi-ckelt zum Bewußtsein. Was haben dagegen diese für einen Gottund für eine Welt? Eine Welt, die fertig ist und für sich be-steht ohne Gott; wenn man die Lehren Einiger scharf ansieht,durch einen Teufel. Einen Gott, der irgend einmal in der Zeit(das sind eben ihre Wunder) willkührlich eingreift in die Welt,und Etwas in ihr hervorbringt, das doch wieder nicht eigentlichin sie hineinkommt, indem es nicht einmal in den Begriff der-selben eintritt, sondern das aufbehalten werden muß als Anden-ken eines leeren Faktums (das sind ihre Geheimnisse). Esist einzusehen, daß sie bei dieser Lage ihrer Sachen gegen dasRichteramt der Vernunft protestiren müssen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "جهان تصویرِ خداست، و چنان‌که این جهان است، تصویرِ او نیز کاملاً چنین است و هرگز نمی‌تواند چنین شود: هیچ هستیِ نوینی نمی‌تواند آفریده شود، هرچند که هستیِ ازلی به تدریج به سوی خودآگاهی توسعه می‌یابد. در مقابل، اینان چه خدا و چه جهانی دارند؟ جهانی که تمام و کمال است و بدون خدا به خودیِ خود برقرار است؛ و اگر به آموزه‌های برخی با دقت نگریسته شود، این جهان به واسطهٔ یک شیطان [برقرار است]. خدایی که زمانی در زمان (و این همان معجزاتِ آن‌هاست) به شکلی دلخواه در جهان دخالت می‌کند، و چیزی را در آن پدید می‌آورد که با وجود این، باز هم به‌راستی به درونِ آن راه نمی‌یابد، چرا که حتی به مفهومِ آن نیز وارد نمی‌شود، بلکه باید به عنوانِ یادگاری از یک واقعیتِ تهی (و این همان اسرارِ آن‌هاست) نگه‌داشته شود. روشن است که آن‌ها با این وضعیتِ امورِ خود ناچارند علیه مقامِ داوریِ عقل اعتراض کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Welt ist Gottes Bild, und wie diese ist, ist sein Bildganz, und kann nie werden: es kann kein neues Sein geschaffenwerden, wiewohl allerdings das ewige Sein allmälig sich entwi-ckelt zum Bewußtsein. Was haben dagegen diese für einen Gottund für eine Welt? Eine Welt, die fertig ist und für sich be-steht ohne Gott; wenn man die Lehren Einiger scharf ansieht,durch einen Teufel. Einen Gott, der irgend einmal in der Zeit(das sind eben ihre Wunder) willkührlich eingreift in die Welt,und Etwas in ihr hervorbringt, das doch wieder nicht eigentlichin sie hineinkommt, indem es nicht einmal in den Begriff der-selben eintritt, sondern das aufbehalten werden muß als Anden-ken eines leeren Faktums (das sind ihre Geheimnisse). Esist einzusehen, dass sie bei dieser Lage ihrer Sachen gegen dasRichteramt der Vernunft protestiren müssen.",
+    "terms_used": [
+      "هستی",
+      "خودآگاهی",
+      "مفهوم",
+      "عقل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00353",
@@ -6027,8 +6035,13 @@
     "work": "FNW3",
     "edition_ref": "S. 117",
     "de": "Die Anwendung davon auf die Steigerung des Symbolsläßt sich leicht machen, und ist im Vorbeigehen schon gemacht.Ich sagte: diese Untersuchung sei besonders zeitgemäß, weil derAberglaube noch gar nicht sterben will, sondern durch eine Artvon Reaction wieder lauter geworden zu sein scheint, und manbesonders auch unter Protestanten viel Ungebührliches über Kircheund ihre Gewalt sprechen hört.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کاربردِ این امر در خصوصِ تشدیدِ نماد به‌آسانی انجام می‌گیرد، و در ضمن نیز گذرا بیان شده است. گفتم: این پژوهش به این دلیل به‌ویژه بهنگام است که خرافات هنوز به هیچ وجه نمی‌خواهد بمیرد، بلکه به نظر می‌رسد از طریقِ نوعی واکنش دوباره سر و صدای زیادی به پا کرده است، و به‌ویژه در میانِ پروتستان‌ها نیز می‌شنویم که سخنانی نامناسب دربارهٔ کلیسا و اقتدارِ آن بر زبان رانده می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Anwendung davon auf die Steigerung des Symbolsläßt sich leicht machen, und ist im Vorbeigehen schon gemacht.Ich sagte: diese Untersuchung sei besonders zeitgemäß, weil derAberglaube noch gar nicht sterben will, sondern durch eine Artvon Reaction wieder lauter geworden zu sein scheint, und manbesonders auch unter Protestanten viel Ungebührliches über Kircheund ihre Gewalt sprechen hört.",
+    "terms_used": [
+      "پژوهش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00354",
@@ -6036,8 +6049,13 @@
     "work": "FNW3",
     "edition_ref": "S. 118",
     "de": "Nachdem ich auch über diesen Punkt, der oft zur Beängsti-gung der Gewissen gereichen mag, mich ausgesprochen, und, soviel ich weiß, Nichts von Bedeutung, was hierher gehört, mehrübrig ist, schließe ich diese Vorlesungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس از آنکه دربارهٔ این نکته نیز که چه‌بسا مایهٔ بیم و هراسِ وجدان‌ها گردد سخن گفتم، و تا جایی که می‌دانم دیگر هیچ نکتهٔ مهمی که متعلق به اینجا باشد باقی نمانده است، این درس‌گفتارها را به پایان می‌برم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nachdem ich auch über diesen Punkt, der oft zur Beängsti-gung der Gewissen gereichen mag, mich ausgesprochen, und, soviel ich weiß, Nichts von Bedeutung, was hierher gehört, mehrübrig ist, schließe ich diese Vorlesungen.",
+    "terms_used": [
+      "وجدان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00355",
@@ -6045,8 +6063,17 @@
     "work": "FNW3",
     "edition_ref": "S. 121",
     "de": "Jede reine Wissenschaft betrachtet ihr Objekt bloß nach seinemBegriffe a priori; ohne Rücksicht zu nehmen auf die zufälligenUnterschiede, die entweder in der ursprünglichen Verschiedenheitder einzelnen, unter dem Objektsbegriffe enthaltenen Individuen,oder in dem Gebrauche oder Mißbrauche der Freiheit durch die-selben beruhen; welche letztere gewisse Neigungen und Gewohn-heiten hervorgebracht haben kann. So muß auch die Moral ver-fahren und so hat es die unsrige gethan. Sie stellt den Men-schen überhaupt, d. i. das Naturwesen auf, in welchem ein Na-turtrieb sich befindet, und bezieht auf ihn das Sittengesetz derVernunft, ohne ihm schon eine bestimmte Stellung zur Sittlich-keit, weder durch Nachgiebigkeit gegen diesen Naturtrieb, nochdurch Aufnahme derselben in seinen Charakter zuzuschreiben. DieMoral empfängt ihn ganz rein aus der Hand der Natur.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هر علمِ محضی، ابژهٔ خود را صرفاً بر اساسِ مفهومِ آن به صورتِ پیشینی ملاحظه می‌کند؛ بدون آنکه توجهی به تفاوت‌های تصادفی بکند که یا در تفاوتِ اصیلِ افرادِ منفردِ مندرج در زیرِ مفهومِ ابژه، یا در کاربرد یا سوءاستفاده از آزادی توسطِ آن‌ها بنیاد دارند؛ تفاوت‌هایی که دومیِ آن‌ها چه‌بسا تمایلات و عاداتِ معینی را پدید آورده باشد. اخلاق نیز باید چنین عمل کند و اخلاقِ ما نیز چنین کرده است. اخلاق، انسان به‌طور کلی، یعنی موجودِ طبیعی‌ای را که در آن غریزه‌ای طبیعی قرار دارد، مطرح می‌سازد و قانونِ اخلاقیِ عقل را بر او اِستناد می‌دهد، بدون آنکه از هم‌اکنون جایگاهِ معینی در بابِ اخلاقیات عینی، نه از طریقِ تسلیم در برابرِ این غریزهٔ طبیعی و نه از طریقِ پذیرشِ آن در سرشتِ خویش، به او نسبت دهد. اخلاق، او را کاملاً ناب از دستِ طبیعت دریافت می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jede reine Wissenschaft betrachtet ihr Objekt bloß nach seinemBegriffe a priori; ohne Rücksicht zu nehmen auf die zufälligenUnterschiede, die entweder in der ursprünglichen Verschiedenheitder einzelnen, unter dem Objektsbegriffe enthaltenen Individuen,oder in dem Gebrauche oder Mißbrauche der Freiheit durch die-selben beruhen; welche letztere gewisse Neigungen und Gewohn-heiten hervorgebracht haben kann. So muß auch die Moral ver-fahren und so hat es die unsrige gethan. Sie stellt den Men-schen überhaupt, d. i. das Naturwesen auf, in welchem ein Na-turtrieb sich befindet, und bezieht auf ihn das Sittengesetz derVernunft, ohne ihm schon eine bestimmte Stellung zur Sittlich-keit, weder durch Nachgiebigkeit gegen diesen Naturtrieb, nochdurch Aufnahme derselben in seinen Charakter zuzuschreiben. DieMoral empfängt ihn ganz rein aus der Hand der Natur.",
+    "terms_used": [
+      "ابژه",
+      "مفهوم",
+      "پیشینی",
+      "آزادی",
+      "عقل"
+    ],
+    "review_notes": "اصلاح خطای ترجمه «Wissenschaft» از «علمِ مربی‌ای» به «علمِ محض» متناسب با متن."
   },
   {
     "id": "FNW3-p00356",
@@ -6054,8 +6081,16 @@
     "work": "FNW3",
     "edition_ref": "S. 121",
     "de": "Ebenso macht es, daß ich dieses Beispiel, an welchem ichmeine Begriffe am Besten erläutern kann, daneben stelle, diephilosophische Rechtslehre. Sie nimmt die Menschenüberhaupt als bloße Naturwesen, und fragt: wie der Gebrauchder Freiheit derselben sich in ihrem gegenseitigen Verhältniß ver-tragen möge, ohne auf vorhergehende Verabredungen, auf eineschon bestehende Verfassung derselben, bei welcher vielleicht dieVernunft nicht durchgängig zu Rathe gezogen worden, ihre Ab-sicht zu nehmen. Daher entsteht jene Kluft zwischen Theorieund Praxis oder ihre unmittelbare Anwendung im Leben. Diereine Wissenschaft, wenn sie gebraucht und das Vorhandene nach ihr bestimmt werden soll, paßt nicht: jenes schließt sich an ihretheoretischen Sätze nicht an; sie erscheint unpraktisch.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین این امر سبب می‌شود که من این مثال را که به کمکِ آن می‌توانم مفاهیمِ خود را به بهترین وجه توضیح دهم، یعنی دانشِ حقوقِ فلسفی را، در کنارِ آن قرار دهم. این دانش، انسان‌ها را به‌طور کلی به مثابهٔ موجوداتِ طبیعیِ صرف در نظر می‌گیرد و می‌پرسد: کاربردِ آزادیِ آن‌ها چگونه می‌تواند در رابطهٔ متقابلِ خود با یکدیگر سازگار باشد، بدون آنکه قصدِ خود را متوجهِ توافقاتِ پیشین یا قانون اساسیِ ازپیش‌موجودی کند که چه‌بسا عقل در آن به‌طور سرتاسری به مشاوره فراخوانده نشده باشد. از همین رو، آن شکاف میانِ نظریه و عمل یا کاربردِ بی‌واسطهٔ آن‌ها در زندگی پدید می‌آید. علمِ محض، هنگامی که به کار گرفته شود و قرار باشد امرِ موجود بر اساسِ آن تعیین شود، سازگار نیست: آن امرِ دوم به گزاره‌های نظریِ آن پیوند نمی‌خورد؛ و چنین به نظر می‌رسد که غیرعملی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ebenso macht es, dass ich dieses Beispiel, an welchem ichmeine Begriffe am Besten erläutern kann, daneben stelle, diephilosophische Rechtslehre. Sie nimmt die Menschenüberhaupt als bloße Naturwesen, und fragt: wie der Gebrauchder Freiheit derselben sich in ihrem gegenseitigen Verhältniß ver-tragen möge, ohne auf vorhergehende Verabredungen, auf eineschon bestehende Verfassung derselben, bei welcher vielleicht dieVernunft nicht durchgängig zu Rathe gezogen worden, ihre Ab-sicht zu nehmen. Daher entsteht jene Kluft zwischen Theorieund Praxis oder ihre unmittelbare Anwendung im Leben. Diereine Wissenschaft, wenn sie gebraucht und das Vorhandene nach ihr bestimmt werden soll, paßt nicht: jenes schließt sich an ihretheoretischen Sätze nicht an; sie erscheint unpraktisch.",
+    "terms_used": [
+      "مفاهیم",
+      "آزادی",
+      "حق",
+      "عقل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00357",
@@ -6063,8 +6098,14 @@
     "work": "FNW3",
     "edition_ref": "S. 122",
     "de": "Dies gereicht nun der Wissenschaft gar nicht zum Nachtheil;und nur der reine Unverstand, der weder weiß, was Theorie,noch was Praxis ist, und der überhaupt Nichts weiß, kann esihr zum Vorwurf machen. Sie paßt freilich nicht auf dasjenige,worauf sie nicht gerechnet hat, und worauf sie, so gewiß sie reineWissenschaft ist, nicht rechnen soll. — Der Theoretiker sagt mitRecht, wenn man klagt: es passe sein Ergebniß nicht auf dieWelt; — ich rede auch gar nicht von Euch und Euerer Welt;denn Ihr und Eure Welt taugt allzumal nicht viel. Ihr wollt,daß Alles bleibe, wie es ist, und Alles gehe, wie es gehen mag:und wenn Ihr dies wollt, so laßt nur Alles seinen Gang gehen,und belästigt wenigstens den Philosophen nicht mit Euren Fra-gen. Laßt ihm seine Schulphilosophie als eine Uebung des Scharf-sinnes, — denn für Euch kann sie allerdings nichts weiter sein,— gelten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این امر به هیچ وجه آسیبی به علم نمی‌رساند؛ و تنها فاهمهٔ محض، که نه می‌داند نظریه چیست و نه عمل چیست، و اساساً هیچ‌چیز نمی‌داند، می‌تواند آن را به عنوانِ ایرادی بر آن وارد سازد. علم البته با آن چیزی که روی آن حساب نکرده است و به طوری که یقین داریم به عنوانِ علمِ محض نباید روی آن حساب کند، سازگار نیست. — نظریه‌پرداز به حق می‌گوید، هنگامی که شکایت می‌شود که دستاوردِ او با جهان سازگار نیست: — من اصلاً از شما و جهانِ شما سخن نمی‌گویم؛ زیرا شما و جهانِ‌تان روی‌هم‌رفته چندان ارزشی ندارید. شما می‌خواهید که همهٔ چیزها چنان‌که هستند باقی بمانند، و همهٔ چیزها چنان‌که می‌خواهند جریان یابند: و اگر این را می‌خواهید، بگذارید تنها هر چیزی روندِ خود را طی کند و حداقل، فیلسوف را با پرسش‌های خود آزار ندهید. بگذارید فلسفهٔ مدرسه‌ایِ او به عنوانِ تمرینی برای تیزهوشی — چرا که برای شما مسلماً نمی‌تواند چیزِ بیشتری باشد — معتبر بماند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies gereicht nun der Wissenschaft gar nicht zum Nachtheil;und nur der reine Unverstand, der weder weiß, was Theorie,noch was Praxis ist, und der überhaupt Nichts weiß, kann esihr zum Vorwurf machen. Sie paßt freilich nicht auf dasjenige,worauf sie nicht gerechnet hat, und worauf sie, so gewiß sie reineWissenschaft ist, nicht rechnen soll. — Der Theoretiker sagt mitRecht, wenn man klagt: es passe sein Ergebniß nicht auf dieWelt; — ich rede auch gar nicht von Euch und Euerer Welt;denn Ihr und Eure Welt taugt allzumal nicht viel. Ihr wollt,dass Alles bleibe, wie es ist, und Alles gehe, wie es gehen mag:und wenn Ihr dies wollt, so laßt nur Alles seinen Gang gehen,und belästigt wenigstens den Philosophen nicht mit Euren Fra-gen. Laßt ihm seine Schulphilosophie als eine Uebung des Scharf-sinnes, — denn für Euch kann sie allerdings nichts weiter sein,— gelten.",
+    "terms_used": [
+      "فاهمه",
+      "حق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00358",
@@ -6072,8 +6113,16 @@
     "work": "FNW3",
     "edition_ref": "S. 122",
     "de": "Dennoch soll der Meinung des wahren Philosophen nach dieWissenschaft allerdings in's Leben eingeführt werden, und — dadas reine Naturleben sich wohl nirgends mehr finden möchte, —in irgend einen bestimmten empirischen Zustand desselben. Esentsteht sonach die Aufgabe für den Philosophen, zu zeigen, wiedie Forderungen der Vernunft in einem bestimmten empirischen,gegebenen Zusammenhange von Voraussetzungen realisirt werdenkönnen; und die Wissenschaft, die diese Aufgabe löst, liegt zwi-schen der reinen Wissenschaft und der bloßen Erfahrung, Historie,mitten inne; und füllt die Kluft zwischen Theorie und Praxis, —so weit sie nämlich wissenschaftlich überhaupt gefüllt werdenkann. Ich mache die letztere Bedingung mit Absicht. Jene ver-mittelnde Wissenschaft nämlich, inwiefern sie denn doch den Cha-rakter der Wissenschaftlichkeit erhalten soll, also ein bestimmtes,durch ihre Form zu erschöpfendes Objekt hat, kann nicht aufdas Zufällige und Unbestimmbare Rücksicht nehmen. Es bleibtdaher der Beurtheilung des Praktikers immer ein großes Feldübrig; die vermittelnde Wissenschaft leitet ihn nur und giebt dieBrücke der zwei verschiedenen Welten an. Da aber die Lücke dennoch bleibt, muß er sich selbst durch gesunde Beurtheilunghelfen, welche eben kunstgemäß auszubilden, Sache der theoreti-schen und der vermittelnden Wissenschaft ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این وجود، بنا بر رأیِ فیلسوفِ راستین، علم البته باید در زندگی وارد شود، و — از آنجا که زندگیِ طبیعیِ محض احتمالاً در هیچ‌کجا دیگر یافت نمی‌شود — در یکی از وضعیت‌های تجربیِ معینِ آن. بنابراین، این وظیفه برای فیلسوف پدید می‌آید که نشان دهد چگونه مطالباتِ عقل می‌توانند در یک پیوندِ تجربی و داده‌شدهٔ معین از پیش‌فرض‌ها تحقق یابند؛ و علمی که این وظیفه را حل می‌کند، در میانِ علمِ محض و تجربهٔ صرف یعنی تاریخ جای دارد؛ و شکاف میانِ نظریه و عمل را — تا جایی که به‌طور علمی اصلاً پرشدنی باشد — پر می‌کند. من این شرطِ اخیر را عامدانه مطرح می‌کنم. علمِ میانجی‌گرِ مذکور، از آنجا که با وجود این باید کاراکترِ علمیتِ خود را حفظ کند، یعنی ابژه‌ای معین دارد که باید از طریقِ صورتِ خود به اتمام برسد، نمی‌تواند ملاحظهٔ امرِ تصادفی و غیرقابل‌تعیین را بکند. از این رو، همواره میدانِ بزرگی برای داوریِ عمل‌گرا باقی می‌ماند؛ علمِ میانجی‌گر تنها او را هدایت می‌کند و پلِ دو جهانِ متفاوت را نشان می‌دهد. اما از آنجا که شکاف با وجود این باقی می‌ماند، او باید به وسیلهٔ داوریِ سالمی به خود یاری رساند که پرورشِ هنرمندانهٔ آن دقیقاً کارِ علمِ نظری و علمِ میانجی‌گر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dennoch soll der Meinung des wahren Philosophen nach dieWissenschaft allerdings in's Leben eingeführt werden, und — dadas reine Naturleben sich wohl nirgends mehr finden möchte, —in irgend einen bestimmten empirischen Zustand desselben. Esentsteht sonach die Aufgabe für den Philosophen, zu zeigen, wiedie Forderungen der Vernunft in einem bestimmten empirischen,gegebenen Zusammenhange von Voraussetzungen realisirt werdenkönnen; und die Wissenschaft, die diese Aufgabe löst, liegt zwi-schen der reinen Wissenschaft und der bloßen Erfahrung, Historie,mitten inne; und füllt die Kluft zwischen Theorie und Praxis, —so weit sie nämlich wissenschaftlich überhaupt gefüllt werdenkann. Ich mache die letztere Bedingung mit Absicht. Jene ver-mittelnde Wissenschaft nämlich, inwiefern sie denn doch den Cha-rakter der Wissenschaftlichkeit erhalten soll, also ein bestimmtes,durch ihre Form zu erschöpfendes Objekt hat, kann nicht aufdas Zufällige und Unbestimmbare Rücksicht nehmen. Es bleibtdaher der Beurtheilung des Praktikers immer ein großes Feldübrig; die vermittelnde Wissenschaft leitet ihn nur und giebt dieBrücke der zwei verschiedenen Welten an. Da aber die Lücke dennoch bleibt, muß er sich selbst durch gesunde Beurtheilunghelfen, welche eben kunstgemäß auszubilden, Sache der theoreti-schen und der vermittelnden Wissenschaft ist.",
+    "terms_used": [
+      "عقل",
+      "ابژه",
+      "صورت",
+      "میانجی‌گر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00359",
@@ -6081,8 +6130,14 @@
     "work": "FNW3",
     "edition_ref": "S. 123",
     "de": "Das die Anwendung der reinen Rechtslehre auf bestimmtevorhandene Staatsverfassungen Vermittelnde heißt Politik: dasdie Anwendung der reinen Moral auf den empirischen CharakterVermittelnde, in so weit dies möglich ist, heißt Ascetik.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه کاربردِ دانشِ حقوقِ محض را بر قانون اساسی‌های موجودِ معین میانجی‌گری می‌کند، سیاست نامیده می‌شود: و آنچه کاربردِ اخلاقِ محض را بر کاراکترِ تجربی میانجی‌گری می‌کند، تا جایی که این امر ممکن باشد، نسک‌گرایی نامیده می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das die Anwendung der reinen Rechtslehre auf bestimmtevorhandene Staatsverfassungen Vermittelnde heißt Politik: dasdie Anwendung der reinen Moral auf den empirischen CharakterVermittelnde, in so weit dies möglich ist, heißt Ascetik.",
+    "terms_used": [
+      "حق",
+      "میانجی‌گری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00360",
@@ -6090,8 +6145,14 @@
     "work": "FNW3",
     "edition_ref": "S. 123",
     "de": "Inwiefern es möglich ist, sage ich: es ist nämlich ein gro-ßer Unterschied zwischen dem, was die Politik zu leisten hat,und demjenigen, was man etwa der Ascetik zumuthen könnte;und durch Aufstellung dieses Unterschiedes denke ich meinen Be-griff von der letzteren klarer zu machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از آنجا که این امر ممکن است، می‌گویم: در واقع تفاوت بزرگی میان آنچه سیاست باید انجام دهد و آنچه شاید بتوان از نسک‌گرایی توقع داشت وجود دارد؛ و گمان می‌کنم با طرح این تمایز، مفهوم خود را از نسک‌گرایی روشن‌تر می‌سازم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Inwiefern es möglich ist, sage ich: es ist nämlich ein gro-ßer Unterschied zwischen dem, was die Politik zu leisten hat,und demjenigen, was man etwa der Ascetik zumuthen könnte;und durch Aufstellung dieses Unterschiedes denke ich meinen Be-griff von der letzteren klarer zu machen.",
+    "terms_used": [
+      "تمایز",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00361",
@@ -6099,8 +6160,15 @@
     "work": "FNW3",
     "edition_ref": "S. 123",
     "de": "Die Politik soll den Weg nachweisen, wie man einen be-stimmten Staat zur einzig vernunftmäßigen rechtlichen Verfassungnach und nach hinleiten kann. Ebenso sollte die Ascetik im Ge-gensatze den Weg nachzuweisen haben, wie man Andere oder sichallmählig zur moralischen Gesinnung hinführen könnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سیاست باید راهی را نشان دهد که چگونه می‌توان یک دولت معین را به‌تدریج به سوی تنها قانون اساسی عقلانیِ منطبق با حق هدایت کرد. به همین سیاق، نسک‌گرایی نیز در تقابل با آن باید راهی را نشان دهد که چگونه می‌توان دیگران یا خود را به‌تدریج به سوی منش اخلاقی رهنمون شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Politik soll den Weg nachweisen, wie man einen be-stimmten Staat zur einzig vernunftmäßigen rechtlichen Verfassungnach und nach hinleiten kann. Ebenso sollte die Ascetik im Ge-gensatze den Weg nachzuweisen haben, wie man Andere oder sichallmählig zur moralischen Gesinnung hinführen könnte.",
+    "terms_used": [
+      "عقلانی",
+      "حق",
+      "تقابل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00362",
@@ -6108,8 +6176,16 @@
     "work": "FNW3",
     "edition_ref": "S. 123",
     "de": "Aber da zeigt sich ein großer Unterschied. Die Staatskunsthat es nämlich nicht mit dem eigentlich freien Willen des Men-schen zu thun, sondern mit diesem Willen, inwiefern er durchBewegungsgründe aus der Natur angetrieben werden kann; in-wiefern er gleichsam ein Theil in der Kette des Naturmechanis-mus ist. Nur die vernünftige Selbstliebe vorausgesetzt, ohnewelche der Mensch auch nicht einmal fähig ist, unter Andern zuleben, und nicht unter ihnen geduldet werden darf, sondern vonihnen abgesperrt werden muß, — hat die Staatskunst durchZwangsmittel, durch nachtheilige Folgen, die sie aus widerrecht-lichen Handlungen entstehen läßt, u. s. w., den Willen der Men-schen in ihrer Gewalt. Es ist nämlich gar nicht darum zu thun,aus welchem Beweggrunde der Bürger also handelt, wie sie esvorschreibt, sondern wie er handelt. Sie beabsichtigt nur Lega-lität, keinesweges Moralität. Er ist sonach, da hier einRechtszwang vorhanden ist, auch ein stätiger Weg, eine fortlau-fende Linie, die sich berechnen läßt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما در اینجا تفاوت بزرگی آشکار می‌شود. هنر کشورداری در واقع سر و کاری با ارادهٔ به‌راستی آزاد انسان ندارد، بلکه با این اراده سر و کار دارد از آن جهت که می‌تواند توسط انگیزه‌های برخاسته از طبیعت به حرکت درآید؛ از آن جهت که او به نوعی بخشی از زنجیرهٔ مکانیسم طبیعت است. هنر کشورداری تنها با فرض خوددوستیِ عقلانی — که بدون آن انسان اصلاً قادر نیست در میان دیگران زندگی کند و نباید در میان آنان تحمل شود، بلکه باید از آنان طرد گردد — ارادهٔ انسان‌ها را به واسطهٔ ابزارهای اجباری، پیامدهای زیان‌باری که از اعمال مغایر با حق ناشی می‌شود و غیره در اختیار خود می‌گیرد. در واقع اصلاً مسئله این نیست که شهروند از روی چه انگیزه‌ای به همان گونه‌ای که کشورداری تجویز می‌کند عمل می‌کند، بلکه مسئله این است که چگونه عمل می‌کند. او تنها قانون‌گرایی را مد نظر دارد، و به هیچ وجه اخلاق فردی را. بنابراین، از آنجا که در اینجا اجبار حقوقی وجود دارد، مسیری پیوسته و خطی مداوم نیز هست که قابل محاسبه است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber da zeigt sich ein großer Unterschied. Die Staatskunsthat es nämlich nicht mit dem eigentlich freien Willen des Men-schen zu thun, sondern mit diesem Willen, inwiefern er durchBewegungsgründe aus der Natur angetrieben werden kann; in-wiefern er gleichsam ein Teil in der Kette des Naturmechanis-mus ist. Nur die vernünftige Selbstliebe vorausgesetzt, ohnewelche der Mensch auch nicht einmal fähig ist, unter Andern zuleben, und nicht unter ihnen geduldet werden darf, sondern vonihnen abgesperrt werden muß, — hat die Staatskunst durchZwangsmittel, durch nachtheilige Folgen, die sie aus widerrecht-lichen Handlungen entstehen läßt, u. s. w., den Willen der Men-schen in ihrer Gewalt. Es ist nämlich gar nicht darum zu thun,aus welchem Beweggrunde der Bürger also handelt, wie sie esvorschreibt, sondern wie er handelt. Sie beabsichtigt nur Lega-lität, keinesweges Moralität. Er ist sonach, da hier einRechtszwang vorhanden ist, auch ein stätiger Weg, eine fortlau-fende Linie, die sich berechnen läßt.",
+    "terms_used": [
+      "اراده",
+      "آزاد",
+      "حق",
+      "اخلاق فردی"
+    ],
+    "review_notes": "اصلاح تطبیق با واژه‌نامه برای Moralität به اخلاق فردی."
   },
   {
     "id": "FNW3-p00363",
@@ -6117,8 +6193,15 @@
     "work": "FNW3",
     "edition_ref": "S. 123",
     "de": "Ganz anders ist es mit dem Zwecke der Moral. Sie hatdie Freiheit, als solche, zum Objekt: das Gute muß geschehen, schlechthin um sein selbst willen, und aus gar keiner andern Ursache.Dieser Entschluß ist nun etwas absolut Erstes; er läßt anNichts sich anknüpfen als Zweites, wie ein Bewirktes als seineUrsache. Er muß aus der Seele der Menschen selbst hervorge-hen, und läßt sich nicht von Außen in ihm hervorbringen; wiesich durch Androhungen von Strafe allerdings der Entschluß inihm hervorbringen läßt, Etwas überhaupt nur zu thun oder nichtzu thun. Ebenso wenig läßt er sich durch den Menschen selbstnach einer Regel in sich selbst hervorbringen, eben darum, weiler nichts Zweites (Motivirtes) im Gemüthe ist. So lange erihn nicht hat, kennt er ihn nicht einmal: er ist für ihn über-haupt gar nicht da. Es giebt demnach zur moralischen Gesin-nung gar keine stricte Linie aus vorhergehenden Zuständen undGesinnungen; man kommt zu ihr nur durch einen Sprung inein absolut anderes, der Naturgesinnung gänzlich entgegengesetz-tes Gebiet. Sonach wäre eine Ascetik in jenem Sinne schlecht-hin unmöglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "وضعیت غایت اخلاق کاملاً متفاوت است. اخلاق، آزادی را به عنوان آزادی، به عنوان ابژه خود دارد: خیر باید رخ دهد، مطلقاً به خاطر خودِ آن، و به هیچ وجه به هیچ علت دیگری. این تصمیم‌گیری اکنون امری است مطلقاً نخستین؛ این امر اجازه نمی‌دهد که به عنوان امری دوم، همچون معلولی به عنوان علتِ خود، به چیزی پیوند زده شود. این امر باید از درون روان خودِ انسان‌ها سرچشمه گیرد و نمی‌تواند از بیرون در او ایجاد شود؛ همان‌طور که به‌طریق‌اولاد به واسطهٔ تهدید به مجازات می‌توان تصمیم به انجام دادن یا ندادن چیزی به طور کلی را در او ایجاد کرد. به همان نسبت نیز این امر به واسطهٔ خودِ انسان و مطابق با قاعده‌ای در درون خودش قابل ایجاد نیست، دقیقاً به این دلیل که هیچ امر دومی (انگیزش‌یافته‌ای) در ذهن نیست. تا زمانی که انسان آن را ندارد، حتی آن را نمی‌شناسد: آن امر اصلاً برای او وجود ندارد. بنابراین برای منش اخلاقی هیچ خط محکمی از وضعیت‌ها و منش‌های پیشین وجود ندارد؛ انسان تنها از طریق جهشی به قلمرویی کاملاً متفاوت و سراسر مخالف با منش طبیعی به آن دست می‌یابد. بر این اساس، نسک‌گرایی در آن معنا مطلقاً غیرممکن خواهد بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ganz anders ist es mit dem Zwecke der Moral. Sie hatdie Freiheit, als solche, zum Objekt: das Gute muß geschehen, schlechthin um sein selbst willen, und aus gar keiner andern Ursache.Dieser Entschluß ist nun etwas absolut Erstes; er läßt anNichts sich anknüpfen als Zweites, wie ein Bewirktes als seineUrsache. Er muß aus der Seele der Menschen selbst hervorge-hen, und läßt sich nicht von Außen in ihm hervorbringen; wiesich durch Androhungen von Strafe allerdings der Entschluß inihm hervorbringen läßt, Etwas überhaupt nur zu thun oder nichtzu thun. Ebenso wenig läßt er sich durch den Menschen selbstnach einer Regel in sich selbst hervorbringen, eben darum, weiler nichts Zweites (Motivirtes) im Gemüthe ist. So lange erihn nicht hat, kennt er ihn nicht einmal: er ist für ihn über-haupt gar nicht da. Es giebt demnach zur moralischen Gesin-nung gar keine stricte Linie aus vorhergehenden Zuständen undGesinnungen; man kommt zu ihr nur durch einen Sprung inein absolut anderes, der Naturgesinnung gänzlich entgegengesetz-tes Gebiet. Sonach wäre eine Ascetik in jenem Sinne schlecht-hin unmöglich.",
+    "terms_used": [
+      "آزادی",
+      "ابژه",
+      "نیستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00364",
@@ -6126,8 +6209,13 @@
     "work": "FNW3",
     "edition_ref": "S. 124",
     "de": "Ferner ist zwischen dem juridisch Rechten und moralisch Rech-ten der große Unterschied, daß das Erstere ein Mannigfaltigesist, und ein Fortschreiten von einer nicht ganz rechten, jedochauch nicht ganz unrechten Verfassung zu einer gerechtern, undvon dieser aus nach einem gesetzlich weiter treibenden Principe zueiner noch gerechteren Statt findet; — das moralisch Rechte aberschlechthin nur Eins ist, und es darin kein mehr oder minderRechtes giebt. — Die letztere Behauptung leidet auch nach Al-lem, was im gegenwärtigen Collegio darüber gesagt ist, keinenZweifel. Zur Erläuterung und Bewährung des Erstern muß ichaber Etwas hinzusetzen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، میان حقِ حقوقی و حقِ اخلاقی این تفاوت بزرگ وجود دارد که اولی امری متکثر است و در آن پیشروی از یک قانون اساسیِ نه کاملاً حق، اما همچنین نه کاملاً بی‌حق، به سوی قانون اساسی‌ای عادل‌تر، و از آنجا بر اساس اصلی که به لحاظ قانونی بیشتر پیش می‌رود به سوی قانون اساسی‌ای حتی عادل‌تر رخ می‌دهد؛ — در حالی که حقِ اخلاقی مطلقاً تنها یکی است و در آن هیچ حقِ بیشتر یا کمتری وجود ندارد. — ادعای اخیر نیز پس از هر آنچه در درس‌گفتار کنونی دربارهٔ آن گفته شده است، هیچ تردیدی را برنمی‌تابد. اما برای توضیح و اثبات امر نخستین باید چیزی را بیفزایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner ist zwischen dem juridisch Rechten und moralisch Rech-ten der große Unterschied, dass das Erstere ein Mannigfaltigesist, und ein Fortschreiten von einer nicht ganz rechten, jedochauch nicht ganz unrechten Verfassung zu einer gerechtern, undvon dieser aus nach einem gesetzlich weiter treibenden Prinzipe zueiner noch gerechteren Statt findet; — das moralisch Rechte aberschlechthin nur Eins ist, und es darin kein mehr oder minderRechtes giebt. — Die letztere Behauptung leidet auch nach Al-lem, was im gegenwärtigen Collegio darüber gesagt ist, keinenZweifel. Zur Erläuterung und Bewährung des Erstern muß ichaber Etwas hinzusetzen.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00365",
@@ -6135,8 +6223,16 @@
     "work": "FNW3",
     "edition_ref": "S. 124",
     "de": "Absolut unrecht im juridischen Sinne ist nur dies, daß garkeine bürgerliche Verfassung sei; (und um ganz bestimmt michauszudrücken, will ich, ungeachtet es hier nicht einfließt, hinzu-setzen, daß es Menschen giebt, die ohne ihr Verschulden, d. h.ohne Verbrechen, rechtlos sind). Die allererste Anforderung istsonach die, daß auf irgend eine Weise, so gut es sich will thunlassen, irgend eine Rechtsverfassung zu Stande gebracht werde.In diesem Zustande ist der Form nach juridisches Recht, obgleich - 125 etwa, der Materie nach, dies Recht wieder das höchste Unrechtsein mag. Dennoch die schlechteste ist besser als keine. Nun sollallerdings von Stund an darauf gedacht und gearbeitet werden,sie der einzig vernunftmäßigen entgegenzuführen: aber allenthal-ben, wo dies nicht weiter gehen würde, ohne die bestehende Ver-fassung ganz umzukehren, darf nicht weiter gegangen werden: esist juridisch recht, daß temporär dieses Unrecht bleibe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مطلقاً بی‌حق در معنای حقوقی تنها این است که هیچ قانون اساسی مدنی وجود نداشته باشد؛ (و برای آنکه کاملاً مشخص سخن بگویم، با وجود آنکه در اینجا موضوعیت ندارد، می‌خواهم بیفزایم که انسان‌هایی هستند که بدون تقصیر خودشان، یعنی بدون جرم، فاقد حقند). پس نخستین مطالبه این است که به هر نحو ممکن، هر اندازه که بتوان به انجام رساند، یک قانون اساسیِ حقوقی محقق گردد. در این وضعیت، به لحاظ صورت، حقِ حقوقی وجود دارد، هرچند — به لحاظ ماده — شاید این حق بار دیگر عین بی‌حقیِ محض باشد. با وجود این، بدترینِ آن‌ها نیز بهتر از هیچ است. اکنون البته از همین لحظه باید اندیشید و تلاش کرد تا آن را به سوی تنها قانون اساسیِ عقلانی رهنمون شد؛ اما در هر کجایی که این امر نتواند بدون واژگونی کاملِ قانون اساسیِ موجود پیش‌تر رود، نباید فراتر رفت: این امر حقوقاً حق است که این بی‌حقی موقتاً باقی بماند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Absolut unrecht im juridischen Sinne ist nur dies, dass garkeine bürgerliche Verfassung sei; (und um ganz bestimmt michauszudrücken, will ich, ungeachtet es hier nicht einfließt, hinzu-setzen, dass es Menschen giebt, die ohne ihr Verschulden, d. h.ohne Verbrechen, rechtlos sind). Die allererste Anforderung istsonach die, dass auf irgend eine Weise, so gut es sich will thunlassen, irgend eine Rechtsverfassung zu Stande gebracht werde.In diesem Zustande ist der Form nach juridisches Recht, obgleich - 125 etwa, der Materie nach, dies Recht wieder das höchste Unrechtsein mag. Dennoch die schlechteste ist besser als keine. Nun sollallerdings von Stund an darauf gedacht und gearbeitet werden,sie der einzig vernunftmäßigen entgegenzuführen: aber allenthal-ben, wo dies nicht weiter gehen würde, ohne die bestehende Ver-fassung ganz umzukehren, darf nicht weiter gegangen werden: esist juridisch recht, dass temporär dieses Unrecht bleibe.",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "عقلانی",
+      "حق"
+    ],
+    "review_notes": "رعایت جفت اصطلاحی ماده (Stoff) و صورت (Form)."
   },
   {
     "id": "FNW3-p00366",
@@ -6144,8 +6240,13 @@
     "work": "FNW3",
     "edition_ref": "S. 125",
     "de": "So ist es in der Sittenlehre nicht: da giebt es keine Ver-günstigung, das Schlechtere zu thun, wo man das Bessere weiß;entweder man muß ganz sittlich sein, oder man ist es gar nicht.— Es giebt hier, wie gesagt, kein Fortschreiten vom Gutenzum Besseren; sonach wäre auch in dieser Hinsicht eine Ascetikunmöglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در آموزهٔ اخلاق چنین نیست: در آنجا هیچ اذن و مجوزی برای انجام دادن امر فروتر آنگاه که انسان امر برتر را می‌داند وجود ندارد؛ انسان یا باید سراسر اهل اخلاق باشد، یا اصلاً چنین نیست. — همان‌گونه که گفته شد، در اینجا هیچ پیشروی‌ای از خیر به سوی بهتر وجود ندارد؛ بنابراین در این ارتباط نیز نسک‌گرایی غیرممکن خواهد بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "So ist es in der Sittenlehre nicht: da giebt es keine Ver-günstigung, das Schlechtere zu thun, wo man das Bessere weiß;entweder man muß ganz sittlich sein, oder man ist es gar nicht.— Es giebt hier, wie gesagt, kein Fortschreiten vom Gutenzum Besseren; sonach wäre auch in dieser Hinsicht eine Ascetikunmöglich.",
+    "terms_used": [
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "اصلاح Sittenlehre به «آموزهٔ اخلاق» مطابق واژه‌نامه."
   },
   {
     "id": "FNW3-p00367",
@@ -6153,8 +6254,14 @@
     "work": "FNW3",
     "edition_ref": "S. 125",
     "de": "Was bleibt demnach — noch immer die Ascetik betrachtet,wie wir angefangen haben, als sich verhaltend zur reinen Moral,wie Politik sich verhält zur reinen Rechtslehre, — was bleibt dochetwa für sie übrig?",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین چه چیزی — همچنان با در نظر گرفتن نسک‌گرایی همان‌گونه که آغاز کردیم، به عنوان نسبتش با اخلاقِ محض، همچنان‌که سیاست نسبت به آموزهٔ حقِ محض نسبت دارد — چه چیزی برای آن باقی می‌ماند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Was bleibt demnach — noch immer die Ascetik betrachtet,wie wir angefangen haben, als sich verhaltend zur reinen Moral,wie Politik sich verhält zur reinen Rechtslehre, — was bleibt dochetwa für sie übrig?",
+    "terms_used": [
+      "آموزهٔ حق",
+      "اخلاق"
+    ],
+    "review_notes": "اصلاح Rechtslehre به «آموزهٔ حق» مطابق واژه‌نامه."
   },
   {
     "id": "FNW3-p00368",
