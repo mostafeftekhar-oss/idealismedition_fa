@@ -898,8 +898,16 @@
     "work": "FNW3",
     "edition_ref": "S. 12",
     "de": "Nun sage ich ferner, setzt ein solches Bewußtsein, wie dasbeschriebene, Mancherlei voraus. Es setzt für seine eigene Mög-lichkeit mehrere andere Glieder, die es darum durch sein absolutesSein, durch die absolute Aufnahme der Causalität des Begriffsin die Form des Bewußtseins, mit sich bringt. Welches sinddiese vorausgesetzten oder mittelbar gesetzten Glieder? Gliederin plurali für's Erste: auf Einheit werden wir sie späterhinauch zurückführen. Dies ist dermalen unsere der obigen Frage:über die Form des Bewußtseins überhaupt, untergeordnete Auf-gabe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون به‌علاوه می‌گویم، چنین آگاهی‌ای، همچون آگاهیِ توصیف‌شده، اموری چند را پیش‌فرض می‌گیرد. این آگاهی برای امکانِ خودش چندین رکنِ دیگر را پیش‌فرض می‌گیرد که به‌واسطه‌ی هستیِ مطلقِ خود، از طریقِ پذیرشِ مطلقِ علیتِ مفهوم در صورتِ آگاهی، آن‌ها را با خود می‌آورد. این ارکانِ پیش‌فرض‌شده یا به‌طور واسطه‌ای وضع‌شده کدامند؟ ارکانی در جمع نخست: بعداً آن‌ها را نیز به وحدت بازخواهیم گرداند. این در حال حاضر وظیفه‌ی فرعیِ ما در برابرِ پرسشِ فوق است: درباره‌ی صورتِ آگاهی به‌طور کلی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun sage ich ferner, setzt ein solches Bewußtsein, wie dasbeschriebene, Mancherlei voraus. Es setzt für seine eigene Mög-lichkeit mehrere andere Glieder, die es darum durch sein absolutesSein, durch die absolute Aufnahme der Causalität des Begriffsin die Form des Bewußtseins, mit sich bringt. Welches sinddiese vorausgesetzten oder mittelbar gesetzten Glieder? Gliederin plurali für's Erste: auf Einheit werden wir sie späterhinauch zurückführen. Dies ist dermalen unsere der obigen Frage:über die Form des Bewußtseins überhaupt, untergeordnete Auf-gabe.",
+    "terms_used": [
+      "مفهوم",
+      "صورت",
+      "آگاهی",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00058",
@@ -907,8 +915,18 @@
     "work": "FNW3",
     "edition_ref": "S. 12",
     "de": "1) Der Begriff bestimmt (laut der Aussage des Bewußtseins,welche Formel ich nicht immer hinzusetzen mag, und darum vonIhnen erwarte, daß Sie es hinzudenken) schlechthin sich selbst zurwirklichen Causalität, erhebend die bloße Möglichkeit einer solchenzur Wirklichkeit. Es bedarf darum einer solchen Selbstbestimmungdes Begriffes, und ohne dasselbe, durch sein bloßes Sein, ister nicht Grund. Wohl aber ist er durch sein bloßes Sein Ver-mögen, ein solcher Grund zu werden durch absolute Selbstbe- stimmung. Er ist darum durch sein bloßes Sein in der Formdes Bewußtseins, — Leben überhaupt, formales Leben,das schlechthin durch sich ein wirkliches und sich äusserndes Lebenwerden kann. Ein absolut freies Leben, lebendig sich zu äussernoder auch nicht. Das Letztere scharf genommen. Dieses sichAeussern oder nicht sich Aeussern liegt darin, daß es durch dasbloße Sein nur formales Leben ist, Vermögen der Selbstbestim-mung und nicht mehr.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) مفهوم (بنا بر گفته‌ی آگاهی، که فرمولِ آن را شاید همواره دوست نداشته باشم اضافه کنم، و بنابراین از شما انتظار دارم که آن را در ذهنتان لحاظ کنید) بالاستقلال خود را به سوی علیتِ بالفعل تعیین می‌کند، و صرفِ امکانِ چنین علیتی را به فعلیت ارتقا می‌دهد. بنابراین، چنین خودتعیینی‌ای از مفهوم مورد نیاز است، و بدونِ آن، از طریقِ صرفِ هستیِ خویش، او بنیاد نیست. اما او از طریقِ صرفِ هستیِ خویش قوه است تا از طریقِ خودتعیینیِ مطلق به چنین بنیادی بدل شود. بنابراین، او از طریقِ صرفِ هستیِ خویش در صورتِ آگاهی است — زندگی به‌طور کلی، زندگیِ صوری، که بالاستقلال از طریقِ خویش می‌تواند به زندگی‌ای بالفعل و خودابرازگر بدل شود. یک زندگیِ مطلقاً آزاد، که به‌گونه‌ای زنده خود را ابراز کند یا نکند. دومی به دقت در نظر گرفته شود. این خود را ابراز کردن یا نکردن در این نهفته است که آن از طریقِ صرفِ هستی صرفاً زندگیِ صوری است، قوهٔ خودتعیینی است و نه بیشتر.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Der Begriff bestimmt (laut der Aussage des Bewußtseins,welche Formel ich nicht immer hinzusetzen mag, und darum vonIhnen erwarte, dass Sie es hinzudenken) schlechthin sich selbst zurwirklichen Causalität, erhebend die bloße Möglichkeit einer solchenzur Wirklichkeit. Es bedarf darum einer solchen Selbstbestimmungdes Begriffes, und ohne dasselbe, durch sein bloßes Sein, ister nicht Grund. Wohl aber ist er durch sein bloßes Sein Ver-mögen, ein solcher Grund zu werden durch absolute Selbstbe- stimmung. Er ist darum durch sein bloßes Sein in der Formdes Bewußtseins, — Leben überhaupt, formales Leben,das schlechthin durch sich ein wirkliches und sich äusserndes Lebenwerden kann. Ein absolut freies Leben, lebendig sich zu äussernoder auch nicht. Das Letztere scharf genommen. Dieses sichAeussern oder nicht sich Aeussern liegt darin, dass es durch dasbloße Sein nur formales Leben ist, Vermögen der Selbstbestim-mung und nicht mehr.",
+    "terms_used": [
+      "مفهوم",
+      "فعلیت",
+      "خودتعیینی",
+      "بنیاد",
+      "قوه",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00059",
@@ -916,8 +934,15 @@
     "work": "FNW3",
     "edition_ref": "S. 13",
     "de": "Durch dieses Glied der Voraussetzung wird nun der Begriffmit Leben synthesirt und concrescirt damit. Er wird demzufolgevon Leben durchdrungen, es wird ein schlechthin lebendiger Be-griff, ein begreifendes, d. i. nach der Form des Begriffs einher-gehendes Leben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از طریقِ این رکنِ پیش‌فرض، اکنون مفهوم با زندگی تألیف می‌شود و با آن به هم می‌آمیزد. در نتیجه، مفهوم توسطِ زندگی درنوردیده می‌شود، و به مفهومی مطلقاً زنده بدل می‌گردد، زندگی‌ای درک‌کننده، یعنی زندگی‌ای که مطابق با صورتِ مفهوم پیش می‌رود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Durch dieses Glied der Voraussetzung wird nun der Begriffmit Leben synthesirt und concrescirt damit. Er wird demzufolgevon Leben durchdrungen, es wird ein schlechthin lebendiger Be-griff, ein begreifendes, d. i. nach der Form des Begriffs einher-gehendes Leben.",
+    "terms_used": [
+      "تألیف",
+      "مفهوم",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00060",
@@ -925,8 +950,16 @@
     "work": "FNW3",
     "edition_ref": "S. 13",
     "de": "a) Ich sagte: die durch ein mögliches Faktum des Bewußt-seins der Causalität eines Begriffs vorausgesetzten Glieder wür-den sich hinterher auch wohl in eine Einheit fassen lassen. Ichwill nur gleich erinnern, daß diese Einheit, und in ihr die ganzeEinheitsform des Bewußtseins eines Begriffs in seiner Causalität,sich gefunden hat; es ist die Aufnahme desselben in die Form derLebendigkeit, und die Synthesis des Begriffs mit derselben. Wasdie Form des Bewußtseins zum Behuf einer Anschauung derCausalität des Begriffs schlechthin zu dem Begriffe hinzusetzt, isteben das Leben, wie auch aus der Causalität wohl unmittelbarhervorgehen möchte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف) گفتم: ارکانی که توسطِ یک امرِ واقعِ ممکنِ آگاهی از علیتِ یک مفهوم پیش‌فرض گرفته شده‌اند، بعداً احتمالاً خواهند توانست در یک وحدت جای گیرند. من فقط می‌خواهم بلافاصله یادآوری کنم که این وحدت، و کلِ صورتِ وحدتِ آگاهیِ یک مفهوم در علیتِ آن در درونِ آن، یافته شده است؛ این همان پذیرشِ مفهوم در صورتِ زندگی و تألیفِ مفهوم با آن است. آنچه که صورتِ آگاهی به‌منظورِ شهودی از علیتِ مفهوم بالاستقلال به مفهوم می‌افزاید، همانا زندگی است، کما اینکه ممکن است به‌خوبی بلافاصله از علیت نیز ناشی شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "a) Ich sagte: die durch ein mögliches Faktum des Bewußt-seins der Causalität eines Begriffs vorausgesetzten Glieder wür-den sich hinterher auch wohl in eine Einheit fassen lassen. Ichwill nur gleich erinnern, dass diese Einheit, und in ihr die ganzeEinheitsform des Bewußtseins eines Begriffs in seiner Causalität,sich gefunden hat; es ist die Aufnahme desselben in die Form derLebendigkeit, und die Synthesis des Begriffs mit derselben. Wasdie Form des Bewußtseins zum Behuf einer Anschauung derCausalität des Begriffs schlechthin zu dem Begriffe hinzusetzt, isteben das Leben, wie auch aus der Causalität wohl unmittelbarhervorgehen möchte.",
+    "terms_used": [
+      "وحدت",
+      "صورت",
+      "تألیف",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00061",
@@ -934,8 +967,18 @@
     "work": "FNW3",
     "edition_ref": "S. 13",
     "de": "b) Hier wird ein Hauptpunkt der W. - L. zur Klarheit erho-ben. Es ist eine der schwierigsten Aufgaben der W. - L., zu zei-gen, wie das bloß formale Leben eine bestimmte Qualität bekom-me, und woher? Wie die Erscheinung nicht überhaupt Erschei-nung sei, sondern Erscheinung eines schlechthin durch sich be-stimmten, des absoluten Gottes. Hier findet es sich. Durch denabsoluten Inhalt des reinen Begriffs, und durch das Con-cresciren mit ihm erhält das Leben diesen Inhalt: des Begriffs,welcher seine Begriffsform wohl auch nur durch das Sichbegreifender Erscheinung bekommen mag, und von dem darum rein bleibtder Inhalt, das Qualitative, als Bestimmung des reinen Lebens.Ich kann Ihnen kaum sagen, von welchem Vortheile es für Ihre klare Einsicht in die Wissenschaftslehre sein wird, wenn Sie die-ses recht fassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب) در اینجا یکی از نقاطِ اصلیِ آموزهٔ دانش به روشنی ارتقا می‌یابد. این یکی از دشوارترین وظایفِ آموزهٔ دانش است که نشان دهد چگونه زندگیِ صرفاً صوری، کیفیتی معین به دست می‌آورد، و از کجا؟ چگونه پدیدار اصلاً پدیدار نیست، بلکه پدیدارِ خدای مطلقِ بالاستقلال تعیین‌شده است. در اینجا این امر یافت می‌شود. از طریقِ محتوای مطلقِ مفهومِ محض، و از طریقِ درهم‌آمیختن با آن، زندگی این محتوا را دریافت می‌کند: محتوای مفهومی که شاید صورتِ مفهومیِ خود را نیز صرفاً از طریقِ خوددرک‌کنندگیِ پدیدار به دست آورده باشد، و محتوا، یعنی امرِ کیفی، به‌عنوانِ تعینِ زندگیِ محض، پاک و دست‌نخورده از آن باقی می‌ماند. من به سختی می‌توانم به شما بگویم که این امر چه سودی برای بینشِ روشنِ شما نسبت به آموزهٔ دانش خواهد داشت، اگر این را به درستی دریابید.",
+    "status": "ai_reviewed",
+    "de_normalized": "b) Hier wird ein Hauptpunkt der W. - L. zur Klarheit erho-ben. Es ist eine der schwierigsten Aufgaben der W. - L., zu zei-gen, wie das bloß formale Leben eine bestimmte Qualität bekom-me, und woher? Wie die Erscheinung nicht überhaupt Erschei-nung sei, sondern Erscheinung eines schlechthin durch sich be-stimmten, des absoluten Gottes. Hier findet es sich. Durch denabsoluten Inhalt des reinen Begriffs, und durch das Con-cresciren mit ihm erhält das Leben diesen Inhalt: des Begriffs,welcher seine Begriffsform wohl auch nur durch das Sichbegreifender Erscheinung bekommen mag, und von dem darum rein bleibtder Inhalt, das Qualitative, als Bestimmung des reinen Lebens.Ich kann Ihnen kaum sagen, von welchem Vortheile es für Ihre klare Einsicht in die Wissenschaftslehre sein wird, wenn Sie die-ses recht fassen.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "پدیدار",
+      "محتوا",
+      "مفهوم",
+      "صورت",
+      "تعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00062",
@@ -943,8 +986,17 @@
     "work": "FNW3",
     "edition_ref": "S. 14",
     "de": "2) Dieses Leben also des Begreifens bestimmt sich selbst schlecht-hin: wozu? Zur wirklichen Causalität, die denn auch zufolgeder Selbstbestimmung und mit ihr unmittelbar eintritt — (so er-scheint es nämlich laut der Aussage des Bewußtseins;) — alsein Uebergang eben von Vermögen zu einer solchen Causalität,zur Wirklichkeit derselben. Also das Vermögen zu wirklicherCausalität wird vorausgesetzt, und zwar als gesetzt durch dasbloße Sein des Begriffs. Das Leben ist die Möglichkeit, realesPrincip zu sein schlechtweg. Es ist also reales Princip überhaupt,in formaler Bedeutung: in formaler sage ich, d. h. nicht, daßes wirklich dies sei, sondern daß es dies durch die bloße Selbst-bestimmung werden könne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) پس این زندگیِ درک کردن، بالاستقلال خود را تعیین می‌کند: به چه چیزی؟ به علیتِ بالفعل، که به دنبالِ خودتعیینی و بلافاصله با آن نیز محقق می‌شود — (زیرا چنین به نظر می‌رسد بنا بر گفته‌ی آگاهی؛) — همچون گذاری از قوه به چنین علیت و به فعلیتِ آن. بنابراین، قوهٔ علیتِ بالفعل پیش‌فرض گرفته می‌شود، و از آنجا که به عنوانِ امری وضع‌شده از سویِ صرفِ هستیِ مفهوم است، زندگی، امکانِ اصلِ واقعی بودن بالاستقلال است. بنابراین، زندگی اصلی واقعی است به‌طور کلی، به معنای صوری: به معنای صوری می‌گویم، یعنی نه اینکه واقعاً چنین باشد، بلکه اینکه می‌تواند از طریقِ صرفِ خودتعیینی چنین شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Dieses Leben also des Begreifens bestimmt sich selbst schlecht-hin: wozu? Zur wirklichen Causalität, die denn auch zufolgeder Selbstbestimmung und mit ihr unmittelbar eintritt — (so er-scheint es nämlich laut der Aussage des Bewußtseins;) — alsein Uebergang eben von Vermögen zu einer solchen Causalität,zur Wirklichkeit derselben. Also das Vermögen zu wirklicherCausalität wird vorausgesetzt, und zwar als gesetzt durch dasbloße Sein des Begriffs. Das Leben ist die Möglichkeit, realesPrinzip zu sein schlechtweg. Es ist also reales Prinzip überhaupt,in formaler Bedeutung: in formaler sage ich, d. h. nicht, dasses wirklich dies sei, sondern dass es dies durch die bloße Selbst-bestimmung werden könne.",
+    "terms_used": [
+      "خودتعیینی",
+      "فعلیت",
+      "قوه",
+      "مفهوم",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00063",
@@ -952,8 +1004,18 @@
     "work": "FNW3",
     "edition_ref": "S. 14",
     "de": "Es kommt darauf an, klarer als es gewöhnlich geschieht,einzusehen: was reales Princip sei. Man erklärt es gewöhnlich,als Grund eines Seins, der Welt, u. s. f. Heben wir die Un-tersuchung dabei an. Wenn nun dieses Grundsein vollendet seinwird, was wird denn Neues sein, das vorher nicht war? Eswird da stehen ausser dem Begriffe und seinem Leben ein Abdruckdesselben und seiner Wirksamkeit, der vorher nicht da stand, indemder Begriff war bloß in ihm selber. Dieses wird jetzt dastehenausser ihm. Was heißt das? Es wird dastehen in einer bloßleidenden objektiven Anschauung, also wir kommen auf die obigeFormel zurück: der Begriff in einer seiner Formen, als reinerBegriff, ist Grund seiner selbst in einer andern Form, der objek-tiven, wo er sich betrachtet als bloßes Abbild eines von ihm un-abhängigen Seins. Also: der Begriff ist Grund seiner selbst,heißt: er setzt ausser sich ab in einem objektiven Sein sein inneresSein: und er hat ein Vermögen, realiter Grund zu sein, heißt:er hat das Vermögen, ein Bild, das das Gepräge seines innerenWesens trägt, ausser sich hinzustellen; er ist eine absolut freie,reale und objektive Kraft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سخن بر سر این است که روشن‌تر از آنچه معمولاً رخ می‌دهد، درک کنیم: اصلِ واقعی چیست. انسان آن را معمولاً به عنوانِ بنیادِ یک هستی، جهان و غیره تبیین می‌کند. بیایید کاوش را از اینجا آغاز کنیم. هنگامی که این بنیادبودن کامل گردد، چه چیزِ تازه‌ای خواهد بود که پیش‌تر نبود؟ در آنجا، در کنارِ مفهوم و زندگیِ آن، نقشی از آن و از کارآمدیِ آن قرار خواهد گرفت که پیش‌تر در آنجا قرار نداشت، چرا که مفهوم صرفاً در خودش بود. این اکنون در خارج از او قرار خواهد گرفت. این یعنی چه؟ این در یک شهودِ عینیِ صرفاً پذیرنده قرار خواهد گرفت، بنابراین ما به فرمولِ بالا بازمی‌گردیم: مفهوم در یکی از صورت‌هایش، به عنوانِ مفهومِ محض، بنیادِ خودش در صورتی دیگر است، یعنی صورتِ عینی، جایی که خود را به عنوانِ تصویرِ صرفِ یک هستیِ مستقل از خود ملاحظه می‌کند. بنابراین: اینکه مفهوم بنیادِ خودش است، یعنی: او هستیِ درونیِ خود را در یک هستیِ عینی در خارج از خود می‌نهد؛ و اینکه او قوه‌ای دارد که realiter بنیاد باشد، یعنی: او قوه‌ای دارد تا تصویری را که نشانِ جوهرِ درونی‌اش را بر پیشانی دارد، در خارج از خود مستقر سازد؛ او نیرویی مطلقاً آزاد، واقعی و عینی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es kommt darauf an, klarer als es gewöhnlich geschieht,einzusehen: was reales Prinzip sei. Man erklärt es gewöhnlich,als Grund eines Seins, der Welt, u. s. f. Heben wir die Un-tersuchung dabei an. Wenn nun dieses Grundsein vollendet seinwird, was wird denn Neues sein, das vorher nicht war? Eswird da stehen ausser dem Begriffe und seinem Leben ein Abdruckdesselben und seiner Wirksamkeit, der vorher nicht da stand, indemder Begriff war bloß in ihm selber. Dieses wird jetzt dastehenausser ihm. Was heißt das? Es wird dastehen in einer bloßleidenden objektiven Anschauung, also wir kommen auf die obigeFormel zurück: der Begriff in einer seiner Formen, als reinerBegriff, ist Grund seiner selbst in einer andern Form, der objek-tiven, wo er sich betrachtet als bloßes Abbild eines von ihm un-abhängigen Seins. Also: der Begriff ist Grund seiner selbst,heißt: er setzt ausser sich ab in einem objektiven Sein sein inneresSein: und er hat ein Vermögen, realiter Grund zu sein, heißt:er hat das Vermögen, ein Bild, das das Gepräge seines innerenWesens trägt, ausser sich hinzustellen; er ist eine absolut freie,reale und objektive Kraft.",
+    "terms_used": [
+      "بنیاد",
+      "هستی",
+      "مفهوم",
+      "شهود",
+      "صورت",
+      "قوه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00064",
@@ -961,8 +1023,16 @@
     "work": "FNW3",
     "edition_ref": "S. 14",
     "de": "In Summa: Leben ist das Vermögen, sich selbst in-nerlich zu bestimmen, und zufolge dieser Selbstbestimmung Grundzu sein, absolut schöpferischer eines Seins ausser sich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "العذار: زندگی قوه‌ی خودتعیینیِ درونی است، و به تبعِ این خودتعیینی، بنیاد بودن است؛ بنیادِ مطلقاً خلاقِ یک هستی در خارج از خود.",
+    "status": "ai_reviewed",
+    "de_normalized": "In Summa: Leben ist das Vermögen, sich selbst in-nerlich zu bestimmen, und zufolge dieser Selbstbestimmung Grundzu sein, absolut schöpferischer eines Seins ausser sich.",
+    "terms_used": [
+      "قوه",
+      "خودتعیینی",
+      "بنیاد",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00065",
@@ -970,8 +1040,20 @@
     "work": "FNW3",
     "edition_ref": "S. 15",
     "de": "3) Wir haben bisher, wie Sie bemerken müssen, beschrieben,was aus der Form eines Grundseins des Begriffs überhaupt aufdas Bewußtsein folgt. Wir haben aber gänzlich davon abstrahirt,daß dieser Begriff ja stets ein qualitativ bestimmter, solcher ist.Dieser bestimmte Begriff soll Grund sein, mit einer lebendigen,sich selbst bestimmenden und freien Seinsschöpferischen Kraft ver-sehen. Was folgt nun daraus für die Form des Bewußt-seins? Dies wird von jetzt an die Frage sein, um die Haupt-aufgabe über die Form des Bewußtseins einer Causalität desBegriffs vollständig zu lösen. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) همان‌طور که حتماً متوجه شده‌اید، ما تا اینجا آنچه را که از صورتِ یک بنیادِ هستیِ مفهوم به طور کلی بر آگاهی مترتب می‌شود، توصیف کرده‌ایم. اما ما کاملاً از این نکته صرف‌نظر کرده‌ایم که این مفهوم همواره مفهومی کیفاً معین است. این مفهوم معین باید بنیاد باشد، و به نیرویی زنده، خودتعیین‌گر و آزادِ هستی‌آفرین مجهز باشد. اکنون چه چیزی از اینجا برای صورتِ آگاهی نتیجه می‌شود؟ از این به بعد، این پرسش، مسئله‌ی اصلی خواهد بود تا تکلیفِ پیرامونِ صورتِ آگاهیِ علیتِ مفهوم به طور کامل حل شود. —",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Wir haben bisher, wie Sie bemerken müssen, beschrieben,was aus der Form eines Grundseins des Begriffs überhaupt aufdas Bewußtsein folgt. Wir haben aber gänzlich davon abstrahirt,dass dieser Begriff ja stets ein qualitativ bestimmter, solcher ist.Dieser bestimmte Begriff soll Grund sein, mit einer lebendigen,sich selbst bestimmenden und freien Seinsschöpferischen Kraft ver-sehen. Was folgt nun daraus für die Form des Bewußt-seins? Dies wird von jetzt an die Frage sein, um die Haupt-aufgabe über die Form des Bewußtseins einer Causalität desBegriffs vollständig zu lösen. —",
+    "terms_used": [
+      "صورت",
+      "بنیاد هستی",
+      "مفهوم",
+      "آگاهی",
+      "خودتعیین‌گر",
+      "آزاد",
+      "هستی‌آفرین",
+      "علیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00066",
@@ -979,8 +1061,17 @@
     "work": "FNW3",
     "edition_ref": "S. 15",
     "de": "Es ist klar, daß die vorausgesetzte Kraft sich nicht über-haupt nur bestimmt, Grund zu sein, von dem, wovon es etwaGrund werden kann, so daß in der Selbstbestimmung nur dieForm der Handlung liege, d. h. die Kraft nur formaliterfrei sei, was aber aus der Freiheit erfolge, in einem anderweiti-gen Gesetze liege: — wie, was Ihnen bekannt ist, eine solchebloß formale Freiheit vorkommt in aller Reflexion, wo das ge-bundene Sehen sich eben frei macht aus seiner Gebundenheit,aber das neue Sehen, nicht durch die Freiheit des Sehens selbstgebildet wird, sondern demselben durch ein anderes Gesetz gegebenist. Ist es hier etwa auch nur so, wie in der Reflexion, daßdas im Vermögen gebundene Leben durch absolute Selbstbestim-mung sich nur frei mache aus dieser Gebundenheit, und daß das,was erfolge, eben in einem anderen Gesetze liege? So sieht eswenigstens bis jetzt aus, und unsere Darstellung, so weit siegekommen ist, läßt einen solchen Gedanken übrig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "روشن است که نیروی پیش‌فرض‌شده صرفاً به‌طور کلی خود را تعیین نمی‌کند تا بنیادِ آن چیزی باشد که شاید بتواند بنیادِ آن گردد، به‌گونه‌ای که در خودتعیینی صرفاً صورتِ کنش جای داشته باشد، یعنی نیرو صرفاً به‌لحاظ صوری آزاد باشد، اما آنچه از این آزادی حاصل می‌شود، در قانون دیگری قرار داشته باشد: — همان‌گونه که می‌دانید، چنین آزادیِ صرفاً صوری‌ای در هرگونه تأملی رخ می‌دهد که در آن، دیدِ مقید دقیقاً خود را از قیدِ خود رها می‌سازد، اما دیدِ جدید، نه از طریقِ آزادیِ خودِ دید، بلکه از طریقِ قانونِ دیگری به آن اعطا شده است. آیا در اینجا نیز وضع به همان‌گونه‌ای است که در تأمل، یعنی آیا زندگیِ مقید در قوه، از طریقِ خودتعیینیِ مطلق، صرفاً خود را از این قید رها می‌سازد، و آنچه حاصل می‌شود دقیقاً در قانونِ دیگری قرار دارد؟ دست‌کم تا اینجا اوضاع چنین به نظر می‌رسد، و ارائهٔ ما، تا آنجا که پیش آمده است، چنین اندیشه‌ای را باقی می‌گذارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist klar, dass die vorausgesetzte Kraft sich nicht über-haupt nur bestimmt, Grund zu sein, von dem, wovon es etwaGrund werden kann, so dass in der Selbstbestimmung nur dieForm der Handlung liege, d. h. die Kraft nur formaliterfrei sei, was aber aus der Freiheit erfolge, in einem anderweiti-gen Gesetze liege: — wie, was Ihnen bekannt ist, eine solchebloß formale Freiheit vorkommt in aller Reflexion, wo das ge-bundene Sehen sich eben frei macht aus seiner Gebundenheit,aber das neue Sehen, nicht durch die Freiheit des Sehens selbstgebildet wird, sondern demselben durch ein anderes Gesetz gegebenist. Ist es hier etwa auch nur so, wie in der Reflexion, dassdas im Vermögen gebundene Leben durch absolute Selbstbestim-mung sich nur frei mache aus dieser Gebundenheit, und dass das,was erfolge, eben in einem anderen Gesetze liege? So sieht eswenigstens bis jetzt aus, und unsere Darstellung, so weit siegekommen ist, läßt einen solchen Gedanken übrig.",
+    "terms_used": [
+      "بنیاد",
+      "خودتعیینی",
+      "صورت",
+      "تأمل",
+      "قوه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00067",
@@ -988,8 +1079,19 @@
     "work": "FNW3",
     "edition_ref": "S. 15",
     "de": "Wie verhält es sich also? Ein bestimmter Begriff istGrund: zur Causalität nach diesem bestimmt sich selbst dasLeben. Ein solches bestimmtes Produkt = a, negirend allesmögliche Nicht = a, tritt ein in die Selbstbestimmung, und dieserzufolge in den Akt. Es folgt daraus zuvörderst, daß die Kraft inbeider Rücksicht, sowohl als Princip des Seins, wie als Principder eigenen inneren Selbstbestimmung, sei auch materialiter undqualitativ frei, bestimmbar ins Unendliche zur Hervorbringungder gerade beabsichtigten Wirkung. Deutlich gefaßt: Das Qua-litative ist organische Einheit eines Mannigfaltigen. Ist Eins 16 - dieser mannigfaltigen Theile anders, so ist das Ganze anders.Die Kraft muß also schlechthin jedes der mannigfaltigen Theilebestimmen können, und durch sie bestimmbar sein; welches dasErste und Niedrigere wäre. (Es folgt daraus gleichwohl viel: sogründet sich zuletzt die Organisation und Artikulation des mensch-lichen Körpers auf diesen SatzVergl. System der Sittenlehre 1798; S. 162.. Dies im Vorbeigehen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس اوضاع از چه قرار است؟ یک مفهومِ معین، بنیاد است: زندگی در جهتِ علیت بر اساسِ این مفهوم، خود را تعیین می‌کند. چنین محصولِ معینی = الف، در حالی که هرگونه «غیرِ الف»ِ ممکنی را نفی می‌کند، واردِ خودتعیینی می‌شود، و به تبعِ آن واردِ عمل می‌گردد. از این امر نخست نتیجه می‌شود که نیرو از هر دو حیث، هم به عنوانِ اصلِ هستی و هم به عنوانِ اصلِ خودتعیینیِ درونیِ خویش، به‌لحاظ مادی و کیفی نیز آزاد است و تا بی‌نهایت برای پدیدآوردنِ همان تأثیری که قصد شده قابلِ تعیین است. به بیانِ روشن: امرِ کیفی، وحدتِ ارگانیکِ یک کثرت است. اگر حتی یکی از این اجزای کثیر متفاوت باشد، کل متفاوت خواهد بود. بنابراین نیرو باید بتواند مطلقاً هر یک از اجزای کثیر را تعیین کند و از طریقِ آن‌ها قابلِ تعیین باشد؛ که این امر، [بخشِ] نخستین و پایین‌تر خواهد بود. (با این حال، مطالبِ زیادی از این امر نتیجه می‌شود: سازمان‌دهی و تفکیکِ بدنِ انسان نیز در نهایت بر همین حکم استوار است [قس. آموزهٔ اخلاق ۱۷۹۸، ص. ۱۶۲]. این مطلب را در گذر گفتیم).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie verhält es sich also? Ein bestimmter Begriff istGrund: zur Causalität nach diesem bestimmt sich selbst dasLeben. Ein solches bestimmtes Produkt = a, negirend allesmögliche Nicht = a, tritt ein in die Selbstbestimmung, und dieserzufolge in den Akt. Es folgt daraus zuvörderst, dass die Kraft inbeider Rücksicht, sowohl als Prinzip des Seins, wie als Prinzipder eigenen inneren Selbstbestimmung, sei auch materialiter undqualitativ frei, bestimmbar ins Unendliche zur Hervorbringungder gerade beabsichtigten Wirkung. Deutlich gefaßt: Das Qua-litative ist organische Einheit eines Mannigfaltigen. Ist Eins 16 - dieser mannigfaltigen Teile anders, so ist das Ganze anders.Die Kraft muß also schlechthin jedes der mannigfaltigen Teilebestimmen können, und durch sie bestimmbar sein; welches dasErste und Niedrigere wäre. (Es folgt daraus gleichwohl viel: sogründet sich zuletzt die Organisation und Artikulation des mensch-lichen Körpers auf diesen SatzVergl. System der Sittenlehre 1798; S. 162.. Dies im Vorbeigehen).",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "علیت",
+      "خودتعیینی",
+      "محصول",
+      "هستی",
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00068",
@@ -997,8 +1099,17 @@
     "work": "FNW3",
     "edition_ref": "S. 16",
     "de": "4) Es muß darum mit der sich bestimmenden Freiheit durch-aus vereinigt und verschmolzen sein ein Vorbild für das hervor-zubringende Produkt a. Dieses Vorbild müßte in der Gewalt undin dem Besitze der Freiheit sein, meine ich, darauf kommt esan. Dies ist der nervus decidendi, um eben danach die Kraftzu bestimmen. Um es mit einem gewöhnlichen, durch dieses erstklar zu machenden Ausdrucke zu bezeichnen: die Freiheit muß die-ses Vorbild haben. Nun liegt dieses Vorbild schlechthin unddurchaus bestimmt in dem vorausgesetzten, reinen und absolutenBegriffe. Dieser sonach als Vorbild der Selbstbestimmung undHandlung müßte im Besitze der freien Kraft sein. Die freieKraft selbst, als solche (dies trifft zum Ziele), müßte ihn construi-ren, und die synthetische Einheit desselben sein, denn sie soll janach ihm construiren die Selbstbestimmung und die Handlungdurch reale Kraft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) از همین رو، الگویی برای محصولِ الف که باید پدید آورده شود، باید کاملاً با آزادیِ خودتعیین‌گر متحد و منسجم باشد. منظورم این است که این الگو باید در اقتدار و در تملکِ آزادی باشد، مسئله بر سرِ همین است. این همان nervus decidendi است تا دقیقاً بر اساسِ آن، نیرو را تعیین کنیم. برای بیانِ آن با عبارتی معمولی که قرار است از طریقِ همین عبارت روشن شود: آزادی باید این الگو را داشته باشد. حال، این الگو به شکلی مطلق و تمام‌عیار به‌صورتِ معین در مفهومِ پیش‌فرض‌شده، پاک و مطلق جای دارد. از این رو، این مفهوم به عنوانِ الگوی خودتعیینی و کنش، باید در تملکِ نیروی آزاد می‌بود. خودِ نیروی آزاد، به عنوانِ چنین نیرویی (این به هدف اصابت می‌کند)، باید آن را بسازد و وحدتِ ترکیبیِ آن باشد، زیرا قرار است که طبقِ آن، خودتعیینی و کنش را به واسطهٔ نیروی واقعی بسازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Es muß darum mit der sich bestimmenden Freiheit durch-aus vereinigt und verschmolzen sein ein Vorbild für das hervor-zubringende Produkt a. Dieses Vorbild müßte in der Gewalt undin dem Besitze der Freiheit sein, meine ich, darauf kommt esan. Dies ist der nervus decidendi, um eben danach die Kraftzu bestimmen. Um es mit einem gewöhnlichen, durch dieses erstklar zu machenden Ausdrucke zu bezeichnen: die Freiheit muß die-ses Vorbild haben. Nun liegt dieses Vorbild schlechthin unddurchaus bestimmt in dem vorausgesetzten, reinen und absolutenBegriffe. Dieser sonach als Vorbild der Selbstbestimmung undHandlung müßte im Besitze der freien Kraft sein. Die freieKraft selbst, als solche (dies trifft zum Ziele), müßte ihn construi-ren, und die synthetische Einheit desselben sein, denn sie soll janach ihm construiren die Selbstbestimmung und die Handlungdurch reale Kraft.",
+    "terms_used": [
+      "محصول",
+      "آزادی",
+      "خودتعیینی",
+      "مفهوم",
+      "وحدت ترکیبی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00069",
@@ -1006,8 +1117,20 @@
     "work": "FNW3",
     "edition_ref": "S. 16",
     "de": "Fassen Sie es scharf, wozu ich Ihnen gute Handreichungthun will, denn es ist für die S. - L. und für die Philosophieüberhaupt wichtig, über diesen Punkt ins Klare zu kommen, wo-zu hier der Ort ist. Nicht wahr: die Handlung wenigstens istorganische Einheit einer Mannigfaltigkeit, und die Kraft ist dasBestimmende und Richtende dieser Mannigfaltigkeit, nach derEinheit, die sie, die Kraft, schon anschaut und überschaut. SetzenSie, in dieser Mannigfaltigkeit liege α β γ δ. So ist klar, daßdie reale Kraft sich bestimmen müsse aus α gerade zu β, undschlechthin nicht zu einem möglichen — β, aus β zu γ, und nichtzu einem — γ, u. s. f. Dies könnte sie nun nur nach einemVorbilde, in welchem die, durch die Handlung erst successiv her-vorzubringenden α β γ δ u. s. f. schon vollendet, und in ihrer 17 - Einheit aufgefaßt wären, und sie, die reale Kraft, wäre darumdie synthetische Einheit dieser Elemente in zwei Rücksichten, idea-liter und im Bilde, und dies Bild wäre vollendet, und realiter,als hervorbringende Kraft des Nachbildes im Sein, welche letztereKraft in ihrer Succession sich richtete nach der ersteren, sie zer-fiele also in eine Zweiheit, in ein Handeln und Schauen. Siemüßte ferner in einem höheren Blicke sich als diese synthetischeEinheit in dem Bilde, und als diese synthetische Einheit im rea-len Wirken umfassen, indem in diesem höheren Bilde die letzterenach der ersteren bestimmt werden sollte. Es ist mit einem Worteeine Kraft, der ein immerfort sie begleitendes Auge eingesetzt ist.Absolute Identität des Sehens und Lebens ist Ich: also das Le-ben des Begriffs der Causalität nähme im Bewußtsein nothwen-dig an die Ichform, und er verwandelte sich in der Causalitätin ein solches.",
-    "fa": "",
-    "status": "pending"
+    "fa": "موضوع را به‌دقت درک کنید، و من می‌خواهم در این راه یاری‌تان کنم، زیرا این امر برای «آموزهٔ اخلاق» و برای فلسفه به طور کلی مهم است که در همین‌جا تکلیفِ این نکته را که جای طرحِ آن است، روشن کنیم. مگر چنین نیست که کنش، دست‌کم وحدتِ ارگانیکِ یک کثرت است، و نیرو تعیین‌کننده و هدایت‌گرِ این کثرت است، مطابقِ وحدتی که آن نیرو پیشاپیش آن را شهود و نظاره می‌کند؟ فرض کنید در این کثرت، α β γ δ جای داشته باشد. پس روشن است که نیروی واقعی باید خود را از α درست به سمتِ β و مطلقاً نه به سمتِ یک «— β»ِ ممکن، از β به سمتِ γ و نه به سمتِ یک «— γ»ِ ممکن، و الی آخر تعیین کند. این کار را از روی الگویی می‌توانست انجام دهد که در آن، α β γ δ و غیره که تازه باید به‌طور متوالی از طریقِ کنش پدید آیند، از پیش کامل گشته و در وحدتِ خود درک شده باشند؛ و بنابراین نیروی واقعی، وحدتِ ترکیبیِ این عناصر از دو حیث می‌بود: آرمانی و در قالبِ تصویر، و این تصویر کامل می‌بود، و به‌لحاظ واقعی به عنوانِ نیروی پدیدآورندهٔ تصویرِ ثانوی در هستی، که این نیروی اخیر در توالیِ خود از اولی پیروی می‌کرد، پس به دوگانیت تجزیه می‌شد: به یک عمل و یک شهود. افزون بر این، نیرو باید در نگاهی برتر، خود را به عنوانِ این وحدتِ ترکیبی در تصویر و به عنوانِ این وحدتِ ترکیبی در اثرگذاریِ واقعی دربرمی‌گرفت، به طوری که در این تصویرِ برتر، دومی باید بر اساسِ اولی تعیین می‌شد. به یک کلام، این نیرویی است که چشمی پیوسته همراه با آن، در آن تعبیه شده است. این‌همانیِ مطلقِ دیدن و زندگی همان «من» است: بنابراین زندگیِ مفهومِ علیت در آگاهی، ضرورتاً صورتِ «من» را به خود می‌گرفت و در علیت به چنین چیزی تبدیل می‌شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Fassen Sie es scharf, wozu ich Ihnen gute Handreichungthun will, denn es ist für die S. - L. und für die Philosophieüberhaupt wichtig, über diesen Punkt ins Klare zu kommen, wo-zu hier der Ort ist. Nicht wahr: die Handlung wenigstens istorganische Einheit einer Mannigfaltigkeit, und die Kraft ist dasBestimmende und Richtende dieser Mannigfaltigkeit, nach derEinheit, die sie, die Kraft, schon anschaut und überschaut. SetzenSie, in dieser Mannigfaltigkeit liege α β γ δ. So ist klar, dassdie reale Kraft sich bestimmen müsse aus α gerade zu β, undschlechthin nicht zu einem möglichen — β, aus β zu γ, und nichtzu einem — γ, u. s. f. Dies könnte sie nun nur nach einemVorbilde, in welchem die, durch die Handlung erst successiv her-vorzubringenden α β γ δ u. s. f. schon vollendet, und in ihrer 17 - Einheit aufgefaßt wären, und sie, die reale Kraft, wäre darumdie synthetische Einheit dieser Elemente in zwei Rücksichten, idea-liter und im Bilde, und dies Bild wäre vollendet, und realiter,als hervorbringende Kraft des Nachbildes im Sein, welche letztereKraft in ihrer Succession sich richtete nach der ersteren, sie zer-fiele also in eine Zweiheit, in ein Handeln und Schauen. Siemüßte ferner in einem höheren Blicke sich als diese synthetischeEinheit in dem Bilde, und als diese synthetische Einheit im rea-len Wirken umfassen, indem in diesem höheren Bilde die letzterenach der ersteren bestimmt werden sollte. Es ist mit einem Worteeine Kraft, der ein immerfort sie begleitendes Auge eingesetzt ist.Absolute Identität des Sehens und Lebens ist Ich: also das Le-ben des Begriffs der Causalität nähme im Bewußtsein nothwen-dig an die Ichform, und er verwandelte sich in der Causalitätin ein solches.",
+    "terms_used": [
+      "آموزهٔ اخلاق",
+      "وحدت ترکیبی",
+      "هستی",
+      "این‌همانی",
+      "من",
+      "علیت",
+      "آگاهی",
+      "صورت"
+    ],
+    "review_notes": "اصلاح واژه «فرم» به «صورت» بر اساس واژه‌نامه هگل/فیشته."
   },
   {
     "id": "FNW3-p00070",
@@ -1015,8 +1138,21 @@
     "work": "FNW3",
     "edition_ref": "S. 17",
     "de": "Kraft, der ein Auge eingesetzt ist, ist der eigentliche Cha-rakter des Ich, der Freiheit, der Geistigkeit. Wer davon sichein recht lebendiges Bild zu verschaffen, dieses festzuhalten, undes allen seinen Urtheilen über Dinge dieser Art zu Grunde zulegen weiß, der hat viel gewonnen. Die Sehe begleitet dieKraft: wie sie fortfließt über α β γ δ, ist sie unmittelbar ebenalso sichtbar. Sie leitet die Kraft: sie sieht den Weg, den dieKraft zu beschreiben hat, ehe denn sie ihn beschreibt; sie sieht einβ, während das Vollziehen noch bei α ist, u. s. f. Sie be-stimmt die Kraft durch ihre Leitung: eben wie diese Sehe, diekräftige und lebendige, sich fortbewegt durch α β γ δ u. s. f.,folgt die reale Kraft ihr unmittelbar, indem die reale Kraft ebensie, die Sehe selbst ist, und in der realen Lebensform. Das ebenheißt, und so soll genommen werden der Satz: der Begriff istunmittelbar Grund: die Sehe ist unmittelbar und durch sichselbst schöpferisches Leben: die Realität wird in der That hinge-sehen; hingesehen, sage ich, ohne Anwendung irgend einesanderen Organs, als Realität hingesehen, nicht etwa als bloßesBild, indem sie eben Realität ist für die andere objektive An-schauungsform.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نیرویی که چشمی در آن تعبیه شده است، ویژگی اصیلِ «من»، «آزادی» و «روحانیت» است. هرکس بداند چگونه تصویری کاملاً زنده از این امر برای خود فراهم آورد، آن را استوار نگاه دارد و آن را مبنای تمامِ احکامِ خود دربارهٔ چیزهایی از این دست قرار دهد، چیزِ زیادی به دست آورده است. بینایی، نیرو را همراهی می‌کند: همچنان که نیرو در امتدادِ α β γ δ جریان می‌یابد، به همان اندازه نیز بلافاصله قابلِ دیدن است. بینایی، نیرو را هدایت می‌کند: بینایی راهی را که نیرو باید طی کند، پیش از آنکه آن را طی کند، می‌بیند؛ بینایی β را می‌بیند، در حالی که تحقق‌بخشیدن هنوز در α است، و الی آخر. بینایی، نیرو را از طریقِ هدایتِ خود تعیین می‌کند: دقیقاً همان‌طور که این بیناییِ توانمند و زنده در امتدادِ α β γ δ و غیره به جلو حرکت می‌کند، نیروی واقعی نیز بلافاصله از آن پیروی می‌کند، به طوری که خودِ نیروی واقعی همان بینایی است و در قالبِ حیاتِ واقعی قرار دارد. دقیقاً این است معنای این گزاره و چنین باید در نظر گرفته شود که: مفهوم، بلافاصله «بنیاد» است: بینایی بلافاصله و از طریقِ خود، حیاتِ آفریننده است؛ واقعیت در واقع دیده می‌شود؛ دیده می‌شود، می‌گویم، بدونِ به کارگیریِ هیچ اندامی جز واقعیت، به عنوانِ واقعیت دیده می‌شود، نه به عنوانِ تصویری صرف، چرا که واقعیت برای فرمِ دیگرِ شهودِ ابژکتیو است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Kraft, der ein Auge eingesetzt ist, ist der eigentliche Cha-rakter des Ich, der Freiheit, der Geistigkeit. Wer davon sichein recht lebendiges Bild zu verschaffen, dieses festzuhalten, undes allen seinen Urteilen über Dinge dieser Art zu Grunde zulegen weiß, der hat viel gewonnen. Die Sehe begleitet dieKraft: wie sie fortfließt über α β γ δ, ist sie unmittelbar ebenalso sichtbar. Sie leitet die Kraft: sie sieht den Weg, den dieKraft zu beschreiben hat, ehe denn sie ihn beschreibt; sie sieht einβ, während das Vollziehen noch bei α ist, u. s. f. Sie be-stimmt die Kraft durch ihre Leitung: eben wie diese Sehe, diekräftige und lebendige, sich fortbewegt durch α β γ δ u. s. f.,folgt die reale Kraft ihr unmittelbar, indem die reale Kraft ebensie, die Sehe selbst ist, und in der realen Lebensform. Das ebenheißt, und so soll genommen werden der Satz: der Begriff istunmittelbar Grund: die Sehe ist unmittelbar und durch sichselbst schöpferisches Leben: die Realität wird in der That hinge-sehen; hingesehen, sage ich, ohne Anwendung irgend einesanderen Organs, als Realität hingesehen, nicht etwa als bloßesBild, indem sie eben Realität ist für die andere objektive An-schauungsform.",
+    "terms_used": [
+      "من",
+      "آزادی",
+      "روحانیت",
+      "حکم",
+      "بنیاد",
+      "شهود",
+      "ابژکتیو",
+      "واقعیت",
+      "مفهوم"
+    ],
+    "review_notes": "اصلاح واژه «آزمادی» به «آزادی» مطابق واژه‌نامه (Freiheit)."
   },
   {
     "id": "FNW3-p00071",
@@ -1024,8 +1160,16 @@
     "work": "FNW3",
     "edition_ref": "S. 18",
     "de": "Wir hatten den Satz zu analysiren, der Begriff ist Grundder Welt mit dem Bewußtsein, daß er es sei. Die Analyse selbstwar leicht, dagegen kam es nun darauf an, dieses Verhältniß derCausalität des Begriffs zu zeigen, wie es durch die Form desBewußtseins verändert werde. Wir fanden:",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما باید این گزاره را تحلیل می‌کردیم که «مفهوم، بنیادِ جهان است»، با این آگاهی که مفهوم چنین چیزی هست. خودِ تحلیل آسان بود، در مقابل اکنون مسئله این بود که این نسبتِ علیتِ مفهوم را نشان دهیم که چگونه از طریقِ فرمِ آگاهی دگرگون می‌شود. ما دریافتیم:",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir hatten den Satz zu analysiren, der Begriff ist Grundder Welt mit dem Bewußtsein, dass er es sei. Die Analyse selbstwar leicht, dagegen kam es nun darauf an, dieses Verhältniß derCausalität des Begriffs zu zeigen, wie es durch die Form desBewußtseins verändert werde. Wir fanden:",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "علیت",
+      "فرم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00072",
@@ -1033,8 +1177,18 @@
     "work": "FNW3",
     "edition_ref": "S. 18",
     "de": "1) Durch die nothwendige Form des Bildes wird der Be-griff zu einem sich selbstbestimmenden Leben; und das unmittelbareProdukt der Anschauung war die Möglichkeit des Grundseins.Der Begriff war also durch sein bloßes Sein nicht Grund, son-dern Vermögen, Grund zu werden durch Selbstbestimmung. DerBegriff ist also absolut freie, reale Kraft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) از طریقِ فرمِ ضروریِ تصویر، مفهوم به حیاتی خودتعیین‌شونده بدل می‌شود؛ و محصولِ بی‌واسطهٔ شهود، امکانِ بنیادبودن بود. بنابراین مفهوم از طریقِ هستیِ صرفِ خود، بنیاد نبود، بلکه «قوه» بود تا از طریقِ خودتعیینی، بنیاد گردد. پس مفهوم، نیرویی مطلقاً آزاد و واقعی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Durch die nothwendige Form des Bildes wird der Be-griff zu einem sich selbstbestimmenden Leben; und das unmittelbareProdukt der Anschauung war die Möglichkeit des Grundseins.Der Begriff war also durch sein bloßes Sein nicht Grund, son-dern Vermögen, Grund zu werden durch Selbstbestimmung. DerBegriff ist also absolut freie, reale Kraft.",
+    "terms_used": [
+      "مفهوم",
+      "خودتعیینی",
+      "شهود",
+      "بنیاد",
+      "قوه",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00073",
@@ -1042,8 +1196,21 @@
     "work": "FNW3",
     "edition_ref": "S. 18",
     "de": "2) Nun ist aber nicht der Begriff überhaupt Grund, sondernallemal ein qualitativ bestimmter Begriff: die Kraft zerfielalso nothwendig in eine Zweiheit, ideales und reales Vermö-gen zugleich, Identität des Schauens und Handelns, also Ich.Kraft, der ein Auge eingesetzt ist, welches von ihr unzertrenn-lich; Kraft eines Auges, dies ist der Charakter des Ich undder Geistigkeit. Die Sehe begleitet, leitet und bestimmt dieKraft. Selbstbestimmung ist also = einer Verwandlung seinerselbst als eines bloß idealen Princips in ein reales, d. i. in einein objektives Sehen schaffendes: (also Verwandlung des Be-griffs aus seiner reinen Form in die objektive).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) اما اکنون این مفهوم به نحو عام نیست که بنیاد است، بلکه همواره مفهومی با تعینِ کیفی است: بنابراین نیرو به ناچار به دوگانیتی تجزیه شد، که هم‌زمان قوه‌ای ایده‌آل و واقعی، یعنی این‌همانیِ نظاره و کنش، یعنی همان «من» است. نیرویی که چشمی در آن تعبیه شده که از آن جداشدنی نیست؛ نیرویِ یک چشم، این است ویژگیِ «من» و روحانیت. بینایی، نیرو را همراهی، هدایت و تعیین می‌کند. پس خودتعیینی برابر است با دگرگونیِ خویش به عنوانِ اصلی صرفاً ایده‌آل به اصلی واقعی، یعنی به اصلی که بیناییِ ابژکتیو می‌آفریند: (بنابراین دگرگونیِ مفهوم از فرمِ محضِ خود به فرمِ ابژکتیو).",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Nun ist aber nicht der Begriff überhaupt Grund, sondernallemal ein qualitativ bestimmter Begriff: die Kraft zerfielalso nothwendig in eine Zweiheit, ideales und reales Vermö-gen zugleich, Identität des Schauens und Handelns, also Ich.Kraft, der ein Auge eingesetzt ist, welches von ihr unzertrenn-lich; Kraft eines Auges, dies ist der Charakter des Ich undder Geistigkeit. Die Sehe begleitet, leitet und bestimmt dieKraft. Selbstbestimmung ist also = einer Verwandlung seinerselbst als eines bloß idealen Prinzips in ein reales, d. i. in einein objektives Sehen schaffendes: (also Verwandlung des Be-griffs aus seiner reinen Form in die objektive).",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "قوه",
+      "این‌همانی",
+      "من",
+      "روحانیت",
+      "خودتعیینی",
+      "ابژکتیو",
+      "فرم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00074",
@@ -1051,8 +1218,13 @@
     "work": "FNW3",
     "edition_ref": "S. 18",
     "de": "Fahren wir jetzt in der Analyse fort.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون در تحلیلِ خود ادامه می‌دهیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Fahren wir jetzt in der Analyse fort.",
+    "terms_used": [
+      "تحلیل"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00075",
@@ -1060,8 +1232,21 @@
     "work": "FNW3",
     "edition_ref": "S. 18",
     "de": "Das Hauptprodukt der Form des Bewußtseins ist formalesPrincip, Leben, im Sinne des Vermögens. Ein im Be-wußtsein gesetztes, ruhendes und stehendes Sein: ein rein ange-schautes und auf den Credit der Anschauung vorhandenes Objek-tives, in objektiver Anschauungsform. Bloßes Vermögen, alsGrund einer Welt, und dieses unmittelbar sich anschauend, alsseiend objektiv, da seiend, aber durchaus gestaltlos. Die Formdes objektiven Bewußtseins, irgend ein gegebenes Sein ist da;aber kein anderes, als das Ich, das auch gar keine objektive Ge-stalt hat, sondern bloßes Princip sein soll eines zu erwartendenobjektiven Seins. — Vollzieht nun dieses Princip seine Freiheitund wird Grund; so wird entstehen ein anderes objektives Sein ausser dem Ich, dessen Schöpfer das Ich ist. Es ist alsoWeltschöpfer, und der Begriff durch dasselbe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "محصولِ اصلیِ فرمِ آگاهی، اصلی صوری، یعنی حیات، به معنایِ قوه است. هسته‌ای نهاده‌شده در آگاهی، ایستا و ثابت: ابژه‌ای که صرفاً شهود شده و به اعتبارِ شهود موجود است، در فرمِ شهودِ ابژکتیو. قوه‌ای صرف، به عنوانِ بنیادِ یک جهان، و این قوه در حالی که بلافاصله خود را به مثابهٔ ابژکتیوِ هستنده شهود می‌کند، در آنجا هست، اما سراسر بی‌شکل است. فرمِ آگاهیِ ابژکتیو، هر هستیِ داده‌شده‌ای که باشد، در آنجا حضور دارد؛ اما هیچ هستیِ دیگری جز «من» حضور ندارد که آن هم هیچ‌گونه شکلِ ابژکتیوی ندارد، بلکه باید صرفاً اصلِ یک هستیِ ابژکتیوِ موردِ انتظار باشد. — حال اگر این اصل، آزادیِ خود را به انجام رساند و به بنیاد تبدیل شود؛ هستیِ ابژکتیوِ دیگری در بیرون از «من» پدید خواهد آمد که آفریننده‌اش «من» است. پس «من» جهان‌آفرین است، و مفهوم نیز از طریقِ آن چنین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Hauptprodukt der Form des Bewußtseins ist formalesPrinzip, Leben, im Sinne des Vermögens. Ein im Be-wußtsein gesetztes, ruhendes und stehendes Sein: ein rein ange-schautes und auf den Credit der Anschauung vorhandenes Objek-tives, in objektiver Anschauungsform. Bloßes Vermögen, alsGrund einer Welt, und dieses unmittelbar sich anschauend, alsseiend objektiv, da seiend, aber durchaus gestaltlos. Die Formdes objektiven Bewußtseins, irgend ein gegebenes Sein ist da;aber kein anderes, als das Ich, das auch gar keine objektive Ge-stalt hat, sondern bloßes Prinzip sein soll eines zu erwartendenobjektiven Seins. — Vollzieht nun dieses Prinzip seine Freiheitund wird Grund; so wird entstehen ein anderes objektives Sein ausser dem Ich, dessen Schöpfer das Ich ist. Es ist alsoWeltschöpfer, und der Begriff durch dasselbe.",
+    "terms_used": [
+      "فرم",
+      "قوه",
+      "ابژه",
+      "شهود",
+      "بنیاد",
+      "هستی",
+      "من",
+      "آزادی",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00076",
@@ -1069,8 +1254,23 @@
     "work": "FNW3",
     "edition_ref": "S. 19",
     "de": "Die objektive Anschauung des gegebenen Seins bekommtdarum eigentlich zwei verschiedene Sphären: die des Ich, alsbloßen Princips aller Objektivität; insofern ist sie die Form desBewußtseins des Begriffs als Grund. Sodann die eines Nicht-Ich, Ausser-Ich: ein solches Bewußtsein muß durch das Ich,als Leben des Begriffs hervorgebracht werden, und insofern hängtdas objektive Bewußtsein sowohl, daß überhaupt eins ist, alswas in demselben enthalten ist, ab von der Vollziehung der Prin-cipheit des Ich. (Wir haben hierdurch eine Belehrung gewonnen,die theils für die S. - L. wesentlich ist, theils aber auch über dasganze Bewußtsein, mit dem sich die Philosophie beschäftigt, Lichtgiebt, indem hier leicht die tiefste Ansicht sich ergeben dürfte.Nämlich: 1) das absolute, reine Sehen ist Grund des objek-tiven. 2) Dies ist es auf doppelte Weise, theils, daß es alsdieser Grund überhaupt ins Bewußtsein tritt, als objektive Ich-Anschauung: theils, daß es wirklich Grund wird, die Anschau-ung des Nicht-Ich, als Produkt und Abdruck des Ich, und ver-mittelst desselben des reinen Begriffs, hervorbringt und vermittelt).",
-    "fa": "",
-    "status": "pending"
+    "fa": "شهودِ ابژکتیوِ هستیِ داده‌شده از این رو در واقع دو قلمروِ مختلف به دست می‌آورد: قلمروِ «من»، به عنوانِ اصلِ صرفِ تمامیِ ابژکتیویته؛ از این رو این قلمرو، فرمِ آگاهیِ مفهوم به عنوانِ بنیاد است. سپس قلمروِ یک «نامن» (غیرمن)، در بیرون از من: چنین آگاهی‌ای باید از طریقِ «من» به عنوانِ حیاتِ مفهوم پدید آورده شود، و از این منظر، آگاهیِ ابژکتیو، هم از این حیث که اصلاً وجود دارد و هم از این حیث که چه چیزی در آن درج شده است، به تحققِ اصل‌بودگیِ «من» وابسته است. (ما از این طریق آموزشی به دست آورده‌ایم که از سویی برای «آموزهٔ اخلاق» بسیار اساسی است، و از سوی دیگر همچنین دربارهٔ کلِ آگاهی که فلسفه با آن سر و کار دارد، روشنایی می‌بخشد، چرا که در اینجا به آسانی عمیق‌ترین بینش ممکن است حاصل شود. یعنی: ۱) بیناییِ مطلق و محض، بنیادِ ابژکتیو است. ۲) این امر به دو طریق رخ می‌دهد: از سویی اینکه این بینایی به عنوانِ این بنیاد اصلاً واردِ آگاهی می‌شود، به عنوانِ شهودِ ابژکتیوِ من: از سوی دیگر اینکه این بینایی حقیقتاً بنیاد می‌شود و شهودِ نامن را به عنوانِ محصول و اثرِ من، و به واسطهٔ آن، به عنوانِ مفهومِ محض پدید می‌آورد و میانجی‌گری می‌کند).",
+    "status": "ai_reviewed",
+    "de_normalized": "Die objektive Anschauung des gegebenen Seins bekommtdarum eigentlich zwei verschiedene Sphären: die des Ich, alsbloßen Prinzips aller Objektivität; insofern ist sie die Form desBewußtseins des Begriffs als Grund. Sodann die eines Nicht-Ich, Ausser-Ich: ein solches Bewußtsein muß durch das Ich,als Leben des Begriffs hervorgebracht werden, und insofern hängtdas objektive Bewußtsein sowohl, dass überhaupt eins ist, alswas in demselben enthalten ist, ab von der Vollziehung der Prin-cipheit des Ich. (Wir haben hierdurch eine Belehrung gewonnen,die theils für die S. - L. wesentlich ist, theils aber auch über dasganze Bewußtsein, mit dem sich die Philosophie beschäftigt, Lichtgiebt, indem hier leicht die tiefste Ansicht sich ergeben dürfte.Nämlich: 1) das absolute, reine Sehen ist Grund des objek-tiven. 2) Dies ist es auf doppelte Weise, theils, dass es alsdieser Grund überhaupt ins Bewußtsein tritt, als objektive Ich-Anschauung: theils, dass es wirklich Grund wird, die Anschau-ung des Nicht-Ich, als Produkt und Abdruck des Ich, und ver-mittelst desselben des reinen Begriffs, hervorbringt und vermittelt).",
+    "terms_used": [
+      "شهود",
+      "هستی",
+      "من",
+      "ابژکتیو",
+      "ابژکتیویته",
+      "فرم",
+      "مفهوم",
+      "بنیاد",
+      "نامن",
+      "غیرمن",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00077",
@@ -1078,8 +1278,16 @@
     "work": "FNW3",
     "edition_ref": "S. 19",
     "de": "Ein Ich ist gefunden, als das stehende und feste Leben desBegriffs, der Einheitspunkt seines Lebens. Dieses dar-um auch der eigentliche Standpunkt der S. - L. Wir müssenalso von nun an ersehen und analysiren aus dem Standpunktedieses also erkannten und abgeleiteten Ich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "یک «من» به عنوانِ حیاتِ ایستا و استوارِ مفهوم، یعنی نقطهٔ وحدتِ حیاتِ آن، یافته شده است. به همین دلیل، این امر همچنین موضعِ اصیلِ «آموزهٔ اخلاق» است. بنابراین ما از این پس باید از موضعِ این «منِ» شناخته‌شده و استنتاج‌شده بدین‌سان، بنگریم و تحلیل کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ein Ich ist gefunden, als das stehende und feste Leben desBegriffs, der Einheitspunkt seines Lebens. Dieses dar-um auch der eigentliche Standpunkt der S. - L. Wir müssenalso von nun an ersehen und analysiren aus dem Standpunktedieses also erkannten und abgeleiteten Ich.",
+    "terms_used": [
+      "من",
+      "مفهوم",
+      "وحدت",
+      "تحلیل"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00078",
