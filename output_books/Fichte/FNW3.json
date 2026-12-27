@@ -1295,8 +1295,22 @@
     "work": "FNW3",
     "edition_ref": "S. 19",
     "de": "1) Wir haben gesehen: das Ich hat den Begriff, ist in ihmdas subjektiv Anschauende, und die synthetische Einheit des Man-nigfaltigen in ihm durch sein bloßes Sein, indem es nur ist dasLeben jenes Begriffs. Zum Grunde nach ihm aber muß es,falls es dazu kommen soll, schlechthin durch sich selbst sich be-stimmen; und dieses ist es nicht durch sein bloßes Sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) ما دیده‌ایم: «من» مفهوم را دارد، در آن سوژهٔ شهودکننده است، و وحدتِ ترکیبیِ کثرت در آن از طریقِ صرفِ هستیِ خودش محقق می‌شود، چرا که آن صرفاً حیاتِ همان مفهوم است. اما در مقامِ بنیادِ آن، اگر قرار باشد چنین چیزی رخ دهد، «من» باید به تمامه از طریقِ خویشتن‌اش به خود تعیّن ببخشد؛ و این کار را از طریقِ صرفِ هستیِ خود انجام نمی‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Wir haben gesehen: das Ich hat den Begriff, ist in ihmdas subjektiv Anschauende, und die synthetische Einheit des Man-nigfaltigen in ihm durch sein bloßes Sein, indem es nur ist dasLeben jenes Begriffs. Zum Grunde nach ihm aber muß es,falls es dazu kommen soll, schlechthin durch sich selbst sich be-stimmen; und dieses ist es nicht durch sein bloßes Sein.",
+    "terms_used": [
+      "من",
+      "مفهوم",
+      "سوژه",
+      "شهودکننده",
+      "وحدتِ ترکیبی",
+      "کثرت",
+      "هستی",
+      "حیات",
+      "بنیاد",
+      "خودتعیینی"
+    ],
+    "review_notes": "اصلاح ترجمه zum Grunde nach ihm به «در مقامِ بنیادِ آن» و اصلاح تطابق نحوی."
   },
   {
     "id": "FNW3-p00079",
@@ -1304,8 +1318,19 @@
     "work": "FNW3",
     "edition_ref": "S. 19",
     "de": "Die Synthesis des Begriffs mit dem der absoluten Selbst-bestimmung, als eines Faktums, heißt Wollen: das Vermögen 20 — der absoluten Selbstbestimmung in Beziehung auf einen Begriff,Wille, Willensvermögen überhaupt. Das Ich darumkann wollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تألیفِ مفهوم با مفهومِ خودتعیینیِ مطلق، به عنوانِ یک امرِ واقع، خواستن نامیده می‌شود: قوهٔ — خودتعیینیِ مطلق در رابطه با یک مفهوم، اراده، قوهٔ اراده به طورِ عام. بنابراین «من» می‌تواند بخواهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Synthesis des Begriffs mit dem der absoluten Selbst-bestimmung, als eines Faktums, heißt Wollen: das Vermögen 20 — der absoluten Selbstbestimmung in Beziehung auf einen Begriff,Wille, Willensvermögen überhaupt. Das Ich darumkann wollen.",
+    "terms_used": [
+      "تألیف",
+      "مفهوم",
+      "خودتعیینی",
+      "امر واقع",
+      "قوه",
+      "اراده",
+      "من"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00080",
@@ -1313,8 +1338,22 @@
     "work": "FNW3",
     "edition_ref": "S. 20",
     "de": "(Zur Erhöhung der Deutlichkeit beantworten wir noch fol-gende Frage: Ist dieser Willensakt eine Anschauung oder ein Ge-danke? In seinem innern Sein ist durchaus kein Mannigfalti-ges; er ist die absolute Vollziehung, ohne Hinderniß, absoluteEinheit. Auch weiß es das Ich unmittelbar und ohne alle Ver-mittelung, daß es das ist: es ist die reine Durchdringung desSeins und des Bildes, und insofern Gedanke; doch ist es inder Anschauung absoluter Uebergang von einem Standpunkte, demidealen, zum entgegengesetzten, dem realen, und so Synthesiseiner Zweiheit, und insofern Anschauung; intellektuelle An-schauung könnte man es nennen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(برای افزایشِ وضوح، به این پرسشِ دیگر پاسخ می‌دهیم: آیا این کنشِ ارادی یک شهود است یا یک اندیشه؟ در هستیِ درونیِ آن اصلاً هیچ کثری وجود ندارد؛ آن تحققِ مطلق است، بدونِ مانع، وحدتی مطلق. همچنین «من» به طورِ بی‌واسطه و بدونِ هیچ واسطه‌ای می‌داند که آن همین است: آن نفوذِ نابِ هستی و تصویر است، و از این رو اندیشه است؛ با این حال، در شهود، گذارِ مطلقی است از یک موضع، یعنی موضعِ ایده‌آل، به موضعِ متقابلِ آن، یعنی موضعِ رئال، و بدین‌سان تألیفِ یک ثنویت است، و از این رو شهود است؛ می‌توان آن را شهودِ عقلی نامید).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Zur Erhöhung der Deutlichkeit beantworten wir noch fol-gende Frage: Ist dieser Willensakt eine Anschauung oder ein Ge-danke? In seinem innern Sein ist durchaus kein Mannigfalti-ges; er ist die absolute Vollziehung, ohne Hinderniß, absoluteEinheit. Auch weiß es das Ich unmittelbar und ohne alle Ver-mittelung, dass es das ist: es ist die reine Durchdringung desSeins und des Bildes, und insofern Gedanke; doch ist es inder Anschauung absoluter Uebergang von einem Standpunkte, demidealen, zum entgegengesetzten, dem realen, und so Synthesiseiner Zweiheit, und insofern Anschauung; intellektuelle An-schauung könnte man es nennen).",
+    "terms_used": [
+      "شهود",
+      "اندیشه",
+      "هستی",
+      "کثرت",
+      "تحقق",
+      "وحدت",
+      "من",
+      "بی‌واسطه",
+      "تألیف",
+      "شهود عقلی"
+    ],
+    "review_notes": "اصلاح املایی «هیچ‌وواسطگی» به «هیچ واسطه‌ای» و یکدستسازی اصطلاحات."
   },
   {
     "id": "FNW3-p00081",
@@ -1322,8 +1361,21 @@
     "work": "FNW3",
     "edition_ref": "S. 20",
     "de": "Also — das beschriebene Ich kann wollen, und es ist frei,zu wollen, oder auch nicht. Will man dies Freiheit des Willensnennen, so mag man es; nur muß es recht verstanden werden,und zwar also: das Ich ist nicht frei, den Begriff zu haben oderauch nicht; den hat es durch sein bloßes Sein, und es ist bloßdessen ideales Leben. Wohl aber ist es frei, d. h. es hängt vonseiner absoluten Selbstbestimmung innerhalb seines schon gegebenenSeins ab, sich zum Grundsein zu bestimmen. Die Hinzufügungdieser Selbstbestimmung ist Wollen: es ist darum frei, überhauptzu wollen oder auch nicht; sein Sein ist indifferent für den Wil-len, und es liegt in ihm weder, daß der Wille sei, noch daß ernicht sei. Es will nicht, heißt: es bleibt im Zustande der bloßidealen Beschauung und Construction; und dies kann es.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین — «منِ» توصیف‌شده می‌تواند بخواهد، و آزاد است که بخواهد یا نخواهد. اگر کسی بخواهد این را آزادیِ اراده بنامد، می‌تواند چنین کند؛ تنها باید آن را به درستی فهمید، و دقیقاً به این معنا: «من» آزاد نیست که مفهوم را داشته باشد یا نداشته باشد؛ آن را از طریقِ صرفِ هستیِ خود دارد، و صرفاً حیاتِ ایده‌آلِ آن است. اما مسلماً آزاد است، یعنی بستگی به خودتعیینیِ مطلقِ خود در درونِ هستیِ ازپیش‌موجودِ خویش دارد تا خود را برای بنیادِ هستی تعیین کند. افزودنِ این خودتعیینی همان خواستن است: از این رو آن آزاد است که به طورِ کلی بخواهد یا نخواهد؛ هستیِ آن نسبت به اراده بی‌تفاوت است، و در آن نه این حکم وجود دارد که اراده باشد و نه اینکه نباشد. اینکه «نمی‌خواهد» یعنی: در حالتِ صرفاً بصیرت و سازندگیِ ایده‌آل باقی می‌ماند؛ و این کار از دستِ آن برمی‌آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also — das beschriebene Ich kann wollen, und es ist frei,zu wollen, oder auch nicht. Will man dies Freiheit des Willensnennen, so mag man es; nur muß es recht verstanden werden,und zwar also: das Ich ist nicht frei, den Begriff zu haben oderauch nicht; den hat es durch sein bloßes Sein, und es ist bloßdessen ideales Leben. Wohl aber ist es frei, d. h. es hängt vonseiner absoluten Selbstbestimmung innerhalb seines schon gegebenenSeins ab, sich zum Grundsein zu bestimmen. Die Hinzufügungdieser Selbstbestimmung ist Wollen: es ist darum frei, überhauptzu wollen oder auch nicht; sein Sein ist indifferent für den Wil-len, und es liegt in ihm weder, dass der Wille sei, noch dass ernicht sei. Es will nicht, heißt: es bleibt im Zustande der bloßidealen Beschauung und Construction; und dies kann es.",
+    "terms_used": [
+      "من",
+      "آزادی",
+      "اراده",
+      "مفهوم",
+      "هستی",
+      "حیات",
+      "خودتعیینی",
+      "بنیادِ هستی",
+      "خواستن"
+    ],
+    "review_notes": "اصلاح ترجمه Grundsein به «بنیادِ هستی» مطابق واژه‌نامه."
   },
   {
     "id": "FNW3-p00082",
@@ -1331,8 +1383,21 @@
     "work": "FNW3",
     "edition_ref": "S. 20",
     "de": "Keineswegs aber heißt der Satz, der Wille sei qualitativfrei, überhaupt zu wollen, und sodann dieses oder ein anderes.Denn 1) Wille und Freiheit ist nur der Uebergang vom Idealenzum Realen, also aus dem Zustande eines Begriffs zur Realisa-tion desselben. Freiheit ist nur Causalität des Begriffs: einSatz, der ehemals freilich nicht wohl begriffen worden, den aberschon Kant gut erwiesen hat. 2) Der Wille ist qualitativ frei,müßte darum heißen: es liegen ihm vor mehrere Begriffe, derenGrund er sein kann, unter ihnen frei wählend. Dies aber ist in unserer Voraussetzung unmöglich: da ist gegeben ein bestimm-ter Begriff, und ausser ihm keiner, und dieses bestimmten Be-griffs Grund ist er, oder ist es nicht. Ist er es nicht, so ist erüberhaupt nicht Grund, und will überhaupt nicht. Es setzt übereine Menge Verwirrungen hinweg, sich diesen Begriff von derviel beredeten Freiheit des Willens zu verschaffen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این حکم به هیچ وجه به این معنا نیست که اراده از لحاظِ کیفی آزاد است تا به طورِ کلی بخواهد، و سپس این یا آن چیز را بخواهد. زیرا ۱) اراده و آزادی صرفاً گذار از ایده‌آل به رئال است، یعنی از حالتِ یک مفهوم به تحققِ آن. آزادی صرفاً علیتِ مفهوم است: حکمی که البته در گذشته به درستی درک نشده بود، اما کانت پیش‌تر آن را به خوبی اثبات کرده است. ۲) آزادیِ اراده از نظر کیفی، اگر قرار باشد چنین باشد، باید بدین معنا باشد: چندین مفهوم در برابرِ آن قرار دارند که می‌تواند مبنای آن‌ها باشد، و در میانِ آن‌ها آزادانه دست به انتخاب بزند. اما این امر در پیش‌فرضِ ما ناممکن است: در آنجا یک مفهومِ معین داده شده است، و در بیرون از آن هیچ مفهومِ دیگری وجود ندارد، و اراده یا مبنای این مفهومِ معین هست یا نیست. اگر مبنای آن نباشد، اصلاً مبنا نیست، و اصلاً نمی‌خواهد. کنار گذاشتنِ این تصور از آزادیِ اراده که بسیار درباره‌اش سخن رفته است، انبوهی از سردرگمی‌ها را برطرف می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Keineswegs aber heißt der Satz, der Wille sei qualitativfrei, überhaupt zu wollen, und sodann dieses oder ein anderes.Denn 1) Wille und Freiheit ist nur der Uebergang vom Idealenzum Realen, also aus dem Zustande eines Begriffs zur Realisa-tion desselben. Freiheit ist nur Causalität des Begriffs: einSatz, der ehemals freilich nicht wohl begriffen worden, den aberschon Kant gut erwiesen hat. 2) Der Wille ist qualitativ frei,müßte darum heißen: es liegen ihm vor mehrere Begriffe, derenGrund er sein kann, unter ihnen frei wählend. Dies aber ist in unserer Voraussetzung unmöglich: da ist gegeben ein bestimm-ter Begriff, und ausser ihm keiner, und dieses bestimmten Be-griffs Grund ist er, oder ist es nicht. Ist er es nicht, so ist erüberhaupt nicht Grund, und will überhaupt nicht. Es setzt übereine Menge Verwirrungen hinweg, sich diesen Begriff von derviel beredeten Freiheit des Willens zu verschaffen.",
+    "terms_used": [
+      "اراده",
+      "آزادی",
+      "ایده‌آل",
+      "رئال",
+      "مفهوم",
+      "تحقق",
+      "علیت",
+      "کانت",
+      "مبنا"
+    ],
+    "review_notes": "اصلاح ترجمه جمله مربوط به Der Wille ist qualitativ frei, müßte darum heißen برای روانی و وفاداری به متن."
   },
   {
     "id": "FNW3-p00083",
@@ -1340,8 +1405,20 @@
     "work": "FNW3",
     "edition_ref": "S. 21",
     "de": "Wir abstrahiren hier nämlich gänzlich von dem Gebiete derEmpirie, d. i. einem nicht durch die Freiheit hervorgebrachtenobjektiven Sein. Das Ich ist uns durchaus nur das bildendeund kräftige Leben des reinen Begriffs, und ein anderes Ich ken-nen wir nicht: (und wie wohl wir daran für die Reinheit undFaßlichkeit unserer Wissenschaft gethan haben, diesen Gang zunehmen, wird sich immer mehr zeigen. Wer das Empirische hier,und in die Willenslehre einmischt, der sagt vielleicht: es gebezwei Begriffe im Falle eines Wollens, den reinen, und den, welchender empirische Naturtrieb giebt. Demnach sei die Selbstbestim-mung frei, dem Einen zu folgen, oder dem andern; und so seidenn der Wille auch qualitativ frei, es sei eine Freiheit derWahl zwischen dem eigennützigen und uneigennützigen Triebe, wiesie alles dieses höchst verkehrter Weise wohl nennen. Hieraufantworte ich, daß diesen nur das entgeht, wie auf dem empiri-schen Gebiete und unter Herrschaft des Triebes ganz und garkein Wollen und keine Freiheit und Selbstbestimmung ist, sonderneine bloße Bestimmtheit durch faktisches Gesetz; daß darum dasganze Vorgeben in seinem Principe nichtig ist; und es bei dervon uns aufgestellten Behauptung bleibt).",
-    "fa": "",
-    "status": "pending"
+    "fa": "زیرا در اینجا ما به کلی از قلمروِ تجربی، یعنی یک هستیِ ابژکتیوِ تولیدنشده از طریقِ آزادی، انتزاع می‌کنیم. «من» نزدِ ما تماماً صرفاً حیاتِ سازنده و نیرومندِ مفهومِ ناب است، و ما «منِ» دیگری را نمی‌شناسیم: (و اینکه ما برای خلوصِ وضوحِ علمِ خود چه اندازه کارِ درستی کرده‌ایم که این مسیر را برگزیده‌ایم، بیش از پیش آشکار خواهد شد. هر کس که امرِ تجربی را در اینجا و در آموزهٔ اراده دخالت دهد، شاید بگوید: در صورتِ خواستن، دو مفهوم وجود دارد، یکی مفهومِ ناب، و دیگری مفهومی که سائقِ طبیعیِ تجربی به دست می‌دهد. بر اساسِ این فرض، خودتعیینی آزاد است تا از یکی پیروی کند یا از دیگری؛ و بدین‌سان اراده نیز از نظرِ کیفی آزاد است، و این آزادیِ انتخاب میانِ سائقِ خودخواهانه و غیرخودخواهانه است، چنان‌که آن‌ها همهٔ این‌ها را به شیوه‌ای بسیار نادرست نامگذاری می‌کنند. در پاسخ به این می‌گویم که از دیدِ چنین کسانی پنهان می‌ماند که چگونه در قلمروِ تجربی و تحتِ حاکمیتِ سائق، هیچ‌گونه خواستن و هیچ‌گونه آزادی و خودتعیینی وجود ندارد، بلکه صرفاً یک تعین‌یافتگی از طریقِ قانونِ واقعی وجود دارد؛ از این رو تمامِ این ادعا در اصلِ خود باطل است؛ و ادعای مطرح‌شده توسطِ ما پابرجا می‌ماند).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir abstrahiren hier nämlich gänzlich von dem Gebiete derEmpirie, d. i. einem nicht durch die Freiheit hervorgebrachtenobjektiven Sein. Das Ich ist uns durchaus nur das bildendeund kräftige Leben des reinen Begriffs, und ein anderes Ich ken-nen wir nicht: (und wie wohl wir daran für die Reinheit undFaßlichkeit unserer Wissenschaft gethan haben, diesen Gang zunehmen, wird sich immer mehr zeigen. Wer das Empirische hier,und in die Willenslehre einmischt, der sagt vielleicht: es gebezwei Begriffe im Falle eines Wollens, den reinen, und den, welchender empirische Naturtrieb giebt. Demnach sei die Selbstbestim-mung frei, dem Einen zu folgen, oder dem andern; und so seidenn der Wille auch qualitativ frei, es sei eine Freiheit derWahl zwischen dem eigennützigen und uneigennützigen Triebe, wiesie alles dieses höchst verkehrter Weise wohl nennen. Hieraufantworte ich, dass diesen nur das entgeht, wie auf dem empiri-schen Gebiete und unter Herrschaft des Triebes ganz und garkein Wollen und keine Freiheit und Selbstbestimmung ist, sonderneine bloße Bestimmtheit durch faktisches Gesetz; dass darum dasganze Vorgeben in seinem Prinzipe nichtig ist; und es bei dervon uns aufgestellten Behauptung bleibt).",
+    "terms_used": [
+      "قلمرو تجربی",
+      "هستی ابژکتیو",
+      "آزادی",
+      "من",
+      "مفهوم ناب",
+      "سائق",
+      "خودتعیینی",
+      "اراده"
+    ],
+    "review_notes": "تأیید شد؛ استفاده دقیق از «سائق» مطابق واژه‌نامه."
   },
   {
     "id": "FNW3-p00084",
@@ -1349,8 +1426,24 @@
     "work": "FNW3",
     "edition_ref": "S. 21",
     "de": "Das Ich hat den Begriff idealiter durch sein Sein: zumrealen Grundsein nach ihm bedarf es der Selbstbestimmung; dieSynthesis der absoluten Selbstbestimmung mit dem idealen Be-sitze des Begriffs ist ein Wollen; ist dies ein Faktum? Es er-scheint allerdings so, und das Wesen der Wollung beruht darauf,daß sie als Faktum erscheine. Im Grunde aber ist es durchdas Bewußtsein des Begriffs von sich selbst gesetzt. Hier ist alsoein absolutes Zusammentreffen des Idealen und Realen; das ein-zige unmittelbare Faktum dieser Unzertrennlichkeit; darum der 22 Vereinigungspunkt der beiden Welten, aus welchem in einergründlichen Philosophie sich alle Beziehungen derselben auf einan-der müssen ableiten, und darauf zurückführen lassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«من» مفهوم را به صورتِ ایده‌آل از طریقِ هستیِ خود دارد: برای مبنای هستیِ رئالِ پس از آن، نیازمندِ خودتعیینی است؛ تألیفِ خودتعیینیِ مطلق با تملکِ ایده‌آلِ مفهوم همان خواستن است؛ آیا این یک امرِ واقع است؟ البته چنین به نظر می‌رسد، و ذاتِ خواستن بر این استوار است که به عنوانِ یک امرِ واقع پدیدار شود. اما در بنیاد، این امر از طریقِ آگاهیِ مفهوم از خودش وضع شده است. بنابراین در اینجا یک تلاقیِ مطلقِ میانِ ایده‌آل و رئال وجود دارد؛ تنها امرِ واقعِ بی‌واسطهٔ این جدایی‌ناپذیری؛ و از این رو نقطهٔ وحدتِ دو جهان است، که در یک فلسفهٔ بنیانی باید تمامِ مناسباتِ آن‌ها با یکدیگر از آن استنتاج شود و به آن بازگردانده شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Ich hat den Begriff idealiter durch sein Sein: zumrealen Grundsein nach ihm bedarf es der Selbstbestimmung; dieSynthesis der absoluten Selbstbestimmung mit dem idealen Be-sitze des Begriffs ist ein Wollen; ist dies ein Faktum? Es er-scheint allerdings so, und das Wesen der Wollung beruht darauf,dass sie als Faktum erscheine. Im Grunde aber ist es durchdas Bewußtsein des Begriffs von sich selbst gesetzt. Hier ist alsoein absolutes Zusammentreffen des Idealen und Realen; das ein-zige unmittelbare Faktum dieser Unzertrennlichkeit; darum der 22 Vereinigungspunkt der beiden Welten, aus welchem in einergründlichen Philosophie sich alle Beziehungen derselben auf einan-der müssen ableiten, und darauf zurückführen lassen.",
+    "terms_used": [
+      "من",
+      "مفهوم",
+      "ایده‌آل",
+      "هستی",
+      "رئال",
+      "خودتعیینی",
+      "تألیف",
+      "خواستن",
+      "امر واقع",
+      "ذات",
+      "بنیاد",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00085",
@@ -1358,8 +1451,16 @@
     "work": "FNW3",
     "edition_ref": "S. 22",
     "de": "2) Das Ich ist frei, zu wollen oder auch nicht, darum imletzteren Falle zu verbleiben im bloßen Zustande der Idealität.Ein anderes Wollen, denn das nach dem Begriffe, giebt es nicht.Dies ist der Hauptpunkt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) «من» آزاد است که بخواهد یا نخواهد، و بنابراین در حالتِ دوم در وضعیتِ صرفِ ایده‌آلیت باقی بماند. خواستنِ دیگری، جز آن که مطابقِ مفهوم باشد، وجود ندارد. این نکتهٔ اصلی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Das Ich ist frei, zu wollen oder auch nicht, darum imletzteren Falle zu verbleiben im bloßen Zustande der Idealität.Ein anderes Wollen, denn das nach dem Begriffe, giebt es nicht.Dies ist der Hauptpunkt.",
+    "terms_used": [
+      "من",
+      "آزادی",
+      "ایده‌آلیت",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00086",
@@ -1367,8 +1468,11 @@
     "work": "FNW3",
     "edition_ref": "S. 22",
     "de": "Weiter.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ادامه.",
+    "status": "ai_reviewed",
+    "de_normalized": "Weiter.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00087",
@@ -1376,8 +1480,18 @@
     "work": "FNW3",
     "edition_ref": "S. 22",
     "de": "1) Es ist vollkommen klar geworden, daß das Ich mit seinemidealen Leben und seiner realen objektiven Kraft nichts Anderesist, als das Leben des begründenden Begriffs selbst. Es ist nichtEtwas an sich, und ein eigenes Leben, sondern es ist nur diesesBegriffes Leben und Kraft. Nun führt freilich in dieser Selbst-anschauung der Begriff als solcher bloß sein ideales Leben schlecht-hin als im Ich lebend mit sich, nicht aber seinen realen Effekt.Um auch diesen ihm in der Anschauung zu geben, dazu ist dieFreiheit des Ich da, die ja Nichts ist, als das Bildungsmittelder Causalität des Begriffs als eines absoluten, aus, von unddurch sich selbst Grund seienden. Das Ich darum, als freiesund selbstständiges betrachtet, — es ist dies aber nur als Kraftder Selbstbestimmung, — ist dazu da, um dem Begriffe seineCausalität zu verschaffen; und lediglich dies ist seine Bestimmung,der Zweck seines Daseins: darum es soll wollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) کاملاً روشن شده است که «من» با زندگی ایده‌آل و نیروی عینی و واقعیِ خود، چیزی جز خودِ زندگیِ مفهومِ بنیادگذار نیست. آن چیزی فی‌نفسه و دارای زندگیِ متعلق به خود نیست، بلکه صرفاً زندگی و نیروی همین مفهوم است. اکنون البته در این خود‌شهود، مفهوم به عنوانِ چنین چیزی، صرفاً زندگیِ ایده‌آلِ خود را به‌طور مطلق به عنوانِ امری زندگانی‌بخش در درونِ «من» به همراه دارد، اما اثرِ واقعیِ خود را به همراه ندارد. برای اینکه این اثر نیز در شهود به آن داده شود، آزادیِ «من» در آنجا حضور دارد که چیزی نیست جز وسیلهٔ تکوینِ علیتِ مفهوم به عنوانِ امری مطلق که از خود، به واسطهٔ خود و در خود بنیاد است. از این رو، «من» -که به عنوانِ امری آزاد و مستقل در نظر گرفته می‌شود، و البته این امر صرفاً به عنوانِ نیروی خودتعیینی است- در آنجا حضور دارد تا علیتِ را برای مفهوم فراهم سازد؛ و صرفاً این است رسالتِ آن، و غایتِ هستیِ متعینِ آن: از این رو که باید بخواهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Es ist vollkommen klar geworden, dass das Ich mit seinemidealen Leben und seiner realen objektiven Kraft nichts Anderesist, als das Leben des begründenden Begriffs selbst. Es ist nichtEtwas an sich, und ein eigenes Leben, sondern es ist nur diesesBegriffes Leben und Kraft. Nun führt freilich in dieser Selbst-anschauung der Begriff als solcher bloß sein ideales Leben schlecht-hin als im Ich lebend mit sich, nicht aber seinen realen Effekt.Um auch diesen ihm in der Anschauung zu geben, dazu ist dieFreiheit des Ich da, die ja Nichts ist, als das Bildungsmittelder Causalität des Begriffs als eines absoluten, aus, von unddurch sich selbst Grund seienden. Das Ich darum, als freiesund selbstständiges betrachtet, — es ist dies aber nur als Kraftder Selbstbestimmung, — ist dazu da, um dem Begriffe seineCausalität zu verschaffen; und lediglich dies ist seine Bestimmung,der Zweck seines Daseins: darum es soll wollen.",
+    "terms_used": [
+      "من",
+      "خود‌شهود",
+      "مفهوم",
+      "فی‌نفسه",
+      "خودتعیینی",
+      "هستیِ متعین"
+    ],
+    "review_notes": "اصلاح واژه زیان‌مند به زندگانی‌بخش بر اساس بافت متن فلسفی."
   },
   {
     "id": "FNW3-p00088",
@@ -1385,8 +1499,11 @@
     "work": "FNW3",
     "edition_ref": "S. 22",
     "de": "Nervus probandi.",
-    "fa": "",
-    "status": "pending"
+    "fa": "عصبِ برهان (Nervus probandi).",
+    "status": "ai_reviewed",
+    "de_normalized": "Nervus probandi.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00089",
@@ -1394,8 +1511,16 @@
     "work": "FNW3",
     "edition_ref": "S. 22",
     "de": "Durch das Grundsein des Begriffs ist ein freies und selbst-ständiges Ich gesetzt, und um desselben willen. Wird nun durchdasselbe der Begriff nicht Grund, so ist es vergebens gesetzt.Das Setzen desselben hatte eine Absicht, die der Begriff durchsich nicht erreichen konnte, und diese Absicht ist nicht erreicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به واسطهٔ بنیادبودگیِ مفهوم، یک «منِ» آزاد و مستقل نهاده شده است، و به خاطرِ همان. اکنون اگر مفهوم به واسطهٔ آن بنیاد نگردد، پس بیهوده نهاده شده است. نهشِ آن دارای غایتی بود که مفهوم به واسطهٔ خود نمی‌توانست به آن دست یابد، و این غایت حاصل نشده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Durch das Grundsein des Begriffs ist ein freies und selbst-ständiges Ich gesetzt, und um desselben willen. Wird nun durchdasselbe der Begriff nicht Grund, so ist es vergebens gesetzt.Das Setzen desselben hatte eine Absicht, die der Begriff durchsich nicht erreichen konnte, und diese Absicht ist nicht erreicht.",
+    "terms_used": [
+      "بنیادبودگی",
+      "من",
+      "نهاده",
+      "نهش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00090",
@@ -1403,8 +1528,16 @@
     "work": "FNW3",
     "edition_ref": "S. 22",
     "de": "(Es ist hier der ursprüngliche Erzeugungsort des BegriffsZweck, Absicht, Bestimmung, Sollen u. dgl., über diees gewöhnlich auch an klarer Erkenntniß fehlt. Hier sehen wirihn werden. Ein ideales Sein (ein Begriff, dem Nichts ent-spricht,) setzt sich ab, und verwandelt sich in ein objektives undreales Sein, das da Princip werde des ihm entsprechenden. 1)Das ideale Sein setzt sich ab schlechthin im realen. Das Ich 23 ist ganz und gar der Ausdruck und Stellvertreter des Begriffs,um ihm zu verschaffen, was er durch sich, als ideales, nicht ver-mag. Das Ich ist also real, was der Begriff ideal ist; durch-aus nur entstanden durch diese Absetzung: also in der That ab-gesehen, heraus- und hingesehen. 2) Der Grund und derSinn dieses Hinsehens ist der, daß das Ich erschaffe das Ent-sprechende; dies ist der Sinn des Absehens, oder die Absicht.Einen solchen Begriff nun im Denken zu construiren, das istnicht die Schwierigkeit. Nur das ist's, einzusehen, daß ein sol-cher construirt werden müsse, sein absolut ihm entsprechendes Ver-hältniß, und seine Realität habe. Dies sieht man freilich nurein auf dem Standpunkte, wo man das Bild in der That alsdas Erste und Ursprüngliche, und als den Grund der Welt be-greift, und dieses Verhältniß sich deutlich macht. — Wem dasobjektive Sein das Erste ist, wie in der Naturphilosophie, kanneinen solchen Begriff nie fassen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(اینجا محلِ پیدایشِ اصیلِ مفهومِ غایت، مقصود، رسالت، باید و امثالهم است، که دربارهٔ آنها معمولاً شناختِ روشنی نیز وجود ندارد. در اینجا می‌بینیم که آن تحقق می‌یابد. یک هستیِ ایده‌آل (مفهومی که هیچ‌چیز با آن مطابقت ندارد)، خود را رسوب می‌دهد و به یک هستیِ عینی و واقعی تبدیل می‌شود که به اصلِ چیزِ متناظر با خود بدل گردد. ۱) هستیِ ایده‌آل به‌طور مطلق در هستیِ واقعی رسوب می‌کند. «من» سراسر بیان و نمایندهٔ مفهوم است تا آنچه را که مفهوم به عنوانِ امری ایده‌آل به تنهایی قادر به انجامش نیست، برایش فراهم سازد. بنابر این، «من» به نحو واقعی همان چیزی است که مفهوم به نحو ایده‌آل است؛ و صرفاً و منحصراً از طریقِ همین رسوب‌گذاری پدید آمده است: بنابراین در واقع دورنگریسته شده، به بیرون نگریسته شده و به سوی آن نگریسته شده است. ۲) بنیاد و معنای این نگریستن به این است که «من» امرِ متناظر را خلق کند؛ این است معنای دورنگریستن، یا همان مقصود. حال ساختنِ چنین مفهومی در تفکر، دشواریِ کار نیست. بلکه تنها این است که انسان درک کند که چنین مفهومی باید ساخته شود، و رابطهٔ کاملاً متناظر با آن و واقعیتِ خود را داشته باشد. این امر را البته انسان صرفاً در آن موضعی درک می‌کند که در آن، تصویر را در واقع به عنوانِ امرِ نخستین و اصیل، و به عنوانِ بنیادِ جهان درک می‌کند، و این رابطه را برای خود روشن می‌سازد. — کسی که هستیِ عینی برای او امرِ نخستین است، همانندِ فلسفهٔ طبیعت، هرگز نمی‌تواند چنین مفهومی را درک کند).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Es ist hier der ursprüngliche Erzeugungsort des BegriffsZweck, Absicht, Bestimmung, Sollen u. dgl., über diees gewöhnlich auch an klarer Erkenntnis fehlt. Hier sehen wirihn werden. Ein ideales Sein (ein Begriff, dem Nichts ent-spricht,) setzt sich ab, und verwandelt sich in ein objektives undreales Sein, das da Prinzip werde des ihm entsprechenden. 1)Das ideale Sein setzt sich ab schlechthin im realen. Das Ich 23 ist ganz und gar der Ausdruck und Stellvertreter des Begriffs,um ihm zu verschaffen, was er durch sich, als ideales, nicht ver-mag. Das Ich ist also real, was der Begriff ideal ist; durch-aus nur entstanden durch diese Absetzung: also in der That ab-gesehen, heraus- und hingesehen. 2) Der Grund und derSinn dieses Hinsehens ist der, dass das Ich erschaffe das Ent-sprechende; dies ist der Sinn des Absehens, oder die Absicht.Einen solchen Begriff nun im Denken zu construiren, das istnicht die Schwierigkeit. Nur das ist's, einzusehen, dass ein sol-cher construirt werden müsse, sein absolut ihm entsprechendes Ver-hältniß, und seine Realität habe. Dies sieht man freilich nurein auf dem Standpunkte, wo man das Bild in der That alsdas Erste und Ursprüngliche, und als den Grund der Welt be-greift, und dieses Verhältniß sich deutlich macht. — Wem dasobjektive Sein das Erste ist, wie in der Naturphilosophie, kanneinen solchen Begriff nie fassen).",
+    "terms_used": [
+      "هستیِ ایده‌آل",
+      "هستیِ عینی",
+      "من",
+      "فلسفهٔ طبیعت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00091",
@@ -1412,8 +1545,16 @@
     "work": "FNW3",
     "edition_ref": "S. 23",
     "de": "2) Das Ich soll wollen nach dem vorausgesetzten Begriffe.Dieses Soll ist das innere Wesen, und der Sinn seines Daseins.(Das Dasein des Ich geht selbst im reinen Begriffe auf: dieserist sein qualitativer Inhalt, und sein Dasein ist nur die Fassungdieses Begriffs in einem objektiven Bewußtsein).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) «من» باید مطابقِ مفهومِ پیشاساخته بخواهد. این باید، ذاتِ درونی و معنای هستیِ متعینِ آن است. (هستیِ متعینِ «من» حتی در مفهومِ محض نیز به انجام می‌رسد: این مفهوم، محتوای کیفیِ آن است، و هستیِ متعینِ آن صرفاً عبارت است از دربرگرفتنِ این مفهوم در یک آگاهیِ عینی).",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Das Ich soll wollen nach dem vorausgesetzten Begriffe.Dieses Soll ist das innere Wesen, und der Sinn seines Daseins.(Das Dasein des Ich geht selbst im reinen Begriffe auf: dieserist sein qualitativer Inhalt, und sein Dasein ist nur die Fassungdieses Begriffs in einem objektiven Bewußtsein).",
+    "terms_used": [
+      "من",
+      "هستیِ متعین",
+      "محتوای کیفی",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00092",
@@ -1421,8 +1562,16 @@
     "work": "FNW3",
     "edition_ref": "S. 23",
     "de": "Das haben nun wir eingesehen, die Philosophirenden, wor-auf nicht viel ankommt. Zur objektiven Darstellung einer S. - L.kommt es darauf an, zu wissen, ob das abgeleitete Ich selbst aufdiesem Standpunkte dies einsehen müsse? Ich sage: ja. DerBeweis ist entscheidend für die richtige Einsicht in das Wesen derSittlichkeit: aber er bedarf scharfer Unterscheidung und Zusammen-fassung und dies wäre etwa sein Schwieriges: aber er ist sehr kurz undeinfach. a) Die Causalität des Begriffs, seiner selbst, nicht etwa ei-nes Fremden an seiner Stelle, soll zum Bewußtsein kommen; so istgesetzt, und dies ist der Satz, den wir zu analysiren haben. SeineCausalität, wirklich und in der That, nicht etwa die bloße For-derung seiner Causalität, sein Treiben nach einer Causalität, u. dgl.b) Nun ist der Begriff wirklich und in der That Grund nurim Absetzen eines Ich zu dieser Bestimmung. c) Dieses Grund-sein, die absolute Bestimmung des Ich, oder das Soll, muß 21 — darum wirklich eintreten in's Bewußtsein, und zwar als Grunddes weiter folgenden Gliedes, der Selbstbestimmung oder desWollens; ausserdem ist nicht der Begriff selbst eingetreten alsGrund in das Bewußtsein. Das Ich muß darum sich bewußtsein seiner Bestimmung, als Grund seines Daseins, dies zu wol-len und zu vollbringen, und es muß sich bewußt sein, daß eslediglich dieser Einsicht zufolge wolle; ausserdem ist das Bewußt-sein nicht Bewußtsein des Begriffs als unmittelbaren Grundes,sondern eines Andern.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این را اکنون ما، یعنی فیلسوفان، درک کرده‌ایم که اهمیتِ چندانی ندارد. اما برای ارائهٔ عینیِ یک S. - L.، مهم آن است که بدانیم آیا «منِ» مشتق نیز باید در این موضع این امر را درک کند؟ من می‌گویم: آری. این برهان برای درکِ درستِ ذاتِ اخلاقیات قاطع است: اما نیازمندِ تمایزِ دقیق و جمع‌بندی است و این شاید بخشِ دشوارِ آن باشد: ولی بسیار کوتاه و ساده است. الف) علیتِ مفهوم، یعنی علیتِ خودِ آن، و نه به‌هیچ‌وجه علیتِ امری بیگانه به جای آن، باید به آگاهی برسد؛ چنین چیزی نهاده شده است، و این همان قضیه‌ای است که باید آن را تحلیل کنیم. علیتِ آن، به نحو واقعی و فی‌الواقع، و نه صرفاً مطالبهٔ علیتِ آن، یا تقلا و کوششِ آن در پیِ علیت و امثالِ آن. ب) اکنون مفهوم صرفاً در رسوب‌دادنِ یک «من» برای این تعیّن است که به نحو واقعی و فی‌الواقع بنیاد است. ج) این بنیادبودگی، یعنی تعیّنِ مطلقِ «من»، یا همان باید، باید -بنابراین- به‌واقع واردِ آگاهی شود، و آن هم به عنوانِ بنیادِ ارکانِ بعدیِ ادامهٔ مسیر، یعنی خودتعیینی یا خواستن؛ در غیراین‌صورت، خودِ مفهوم به عنوانِ بنیاد واردِ آگاهی نشده است. بنابراین «من» باید نسبت به تعیّنِ خود به عنوانِ بنیادِ هستیِ متعینِ خود آگاه باشد تا این را بخواهد و به انجام برساند، و باید آگاه باشد که صرفاً به تبعِ همین بینش است که می‌خواهد؛ در غیراین‌صورت، آگاهی، آگاهیِ مفهوم به عنوانِ بنیادِ بی‌واسطه نیست، بلکه آگاهیِ امرِ دیگری است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das haben nun wir eingesehen, die Philosophirenden, wor-auf nicht viel ankommt. Zur objektiven Darstellung einer S. - L.kommt es darauf an, zu wissen, ob das abgeleitete Ich selbst aufdiesem Standpunkte dies einsehen müsse? Ich sage: ja. DerBeweis ist entscheidend für die richtige Einsicht in das Wesen derSittlichkeit: aber er bedarf scharfer Unterscheidung und Zusammen-fassung und dies wäre etwa sein Schwieriges: aber er ist sehr kurz undeinfach. a) Die Causalität des Begriffs, seiner selbst, nicht etwa ei-nes Fremden an seiner Stelle, soll zum Bewußtsein kommen; so istgesetzt, und dies ist der Satz, den wir zu analysiren haben. SeineCausalität, wirklich und in der That, nicht etwa die bloße For-derung seiner Causalität, sein Treiben nach einer Causalität, u. dgl.b) Nun ist der Begriff wirklich und in der That Grund nurim Absetzen eines Ich zu dieser Bestimmung. c) Dieses Grund-sein, die absolute Bestimmung des Ich, oder das Soll, muß 21 — darum wirklich eintreten in's Bewußtsein, und zwar als Grunddes weiter folgenden Gliedes, der Selbstbestimmung oder desWollens; ausserdem ist nicht der Begriff selbst eingetreten alsGrund in das Bewußtsein. Das Ich muß darum sich bewußtsein seiner Bestimmung, als Grund seines Daseins, dies zu wol-len und zu vollbringen, und es muß sich bewußt sein, dass eslediglich dieser Einsicht zufolge wolle; ausserdem ist das Bewußt-sein nicht Bewußtsein des Begriffs als unmittelbaren Grundes,sondern eines Andern.",
+    "terms_used": [
+      "من",
+      "تعیّن",
+      "خودتعیینی",
+      "هستیِ متعین"
+    ],
+    "review_notes": "اصلاح اخلاقیات عینی به اخلاقیات بر اساس واژه‌نامه."
   },
   {
     "id": "FNW3-p00093",
@@ -1430,8 +1579,14 @@
     "work": "FNW3",
     "edition_ref": "S. 24",
     "de": "Nochmals so: das Grundsein des Begriffs hat folgendeGlieder, in einer solchen Folge: der Begriff setzt sich ab in einemidealen Bilde seiner selbst nebst einer realen, aber freien Kraftder Vollziehung. Dies ist das erste Glied: dieses Glied mußwieder als Grund zusammenhangen mit dem folgenden, der sichBestimmung der freien Kraft, oder des Wollens. Dieses Grund-sein tritt ins Bewußtsein ein, heißt: diese Glieder alle, als inder aufgezeigten Folge befindlich, treten ein ins Bewußtsein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بار دیگر به همین ترتیب: بنیادبودگیِ مفهوم دارای ارکانِ زیر است، به چنین ترتیبی: مفهوم خود را در تصویری ایده‌آل از خودش به همراهِ نیرویی واقعی امّا آزاد برای تحقق رسوب می‌دهد. این رکنِ نخست است: این رکن باید بار دیگر به عنوانِ بنیاد با رکنِ بعدی، یعنی تعیّنِ نیروی آزاد یا خواستن، پیوند یابد. این که این بنیادبودگی واردِ آگاهی می‌شود بدین معناست که: همگیِ این ارکان، به عنوانِ قرارداشتن در توالیِ نمایانده‌شده، واردِ آگاهی می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nochmals so: das Grundsein des Begriffs hat folgendeGlieder, in einer solchen Folge: der Begriff setzt sich ab in einemidealen Bilde seiner selbst nebst einer realen, aber freien Kraftder Vollziehung. Dies ist das erste Glied: dieses Glied mußwieder als Grund zusammenhangen mit dem folgenden, der sichBestimmung der freien Kraft, oder des Wollens. Dieses Grund-sein tritt ins Bewußtsein ein, heißt: diese Glieder alle, als inder aufgezeigten Folge befindlich, treten ein ins Bewußtsein.",
+    "terms_used": [
+      "مفهوم",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00094",
@@ -1439,8 +1594,17 @@
     "work": "FNW3",
     "edition_ref": "S. 24",
     "de": "Es folgt daraus Zweierlei: 1) der vorausgesetzte Begriff trittunmittelbar durch sein Sein ein ins Bewußtsein, mit der hinzu-gefügten Forderung an das Ich, daß es soll. (Mit dem beglei-tenden Merkmale eines kategorischen Imperativs, um Kantstreffender Formel mich zu bedienen). Denn in der That undWahrheit ist dieser Begriff Grund eines Ich, dadurch, daß er rea-ler Grund ist, lediglich damit dieses Ich sich vollziehe. So ist's.Nun muß sein Grundsein eintreten in's Bewußtsein: dieses Sollmuß darum nothwendig eintreten und tritt ein, so gewiß derBegriff ein begründender ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این امر دو چیز نتیجه می‌شود: ۱) مفهوم پیش‌فرض‌گرفته‌شده بلافاصله از طریقِ هستیِ خود واردِ آگاهی می‌شود، همراه با این مطالبهٔ افزوده شده بر من که «باید چنین باشد». (برای آنکه از فرمول دقیقِ کانت بهره جویم، با مشخصهٔ همراهِ یک امر مطلق). زیرا در واقع و حقیقت، این مفهوم بنیادِ یک من است، به این واسطه که آن بنیادی واقعی است، صرفاً بدین منظور که این من تحقق یابد. چنین است. اکنون بنیادبودگیِ آن باید واردِ آگاهی شود: این «باید» به همین دلیل به ناچار باید وارد شود و وارد می‌شود، به همان اندازه که یقین است که مفهوم، امری بنیادگذار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es folgt daraus Zweierlei: 1) der vorausgesetzte Begriff trittunmittelbar durch sein Sein ein ins Bewußtsein, mit der hinzu-gefügten Forderung an das Ich, dass es soll. (Mit dem beglei-tenden Merkmale eines kategorischen Imperativs, um Kantstreffender Formel mich zu bedienen). Denn in der That undWahrheit ist dieser Begriff Grund eines Ich, dadurch, dass er rea-ler Grund ist, lediglich damit dieses Ich sich vollziehe. So ist's.Nun muß sein Grundsein eintreten in's Bewußtsein: dieses Sollmuß darum nothwendig eintreten und tritt ein, so gewiß derBegriff ein begründender ist.",
+    "terms_used": [
+      "مفهوم",
+      "من",
+      "امر مطلق",
+      "بنیاد",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00095",
@@ -1448,8 +1612,19 @@
     "work": "FNW3",
     "edition_ref": "S. 24",
     "de": "a) Wir haben oben einen Unterschied gemacht zwischen dem,was in dem hier entstehenden Ich liegt durch sein bloßes Sein,und dem, wozu es einer Selbstbestimmung bedarf, innerhalb sei-nes gegebenen Seins. In Absicht des ersten fanden wir: es hatschlechthin durch sein Sein den Begriff, ist seine freie synthetischeEinheit, nämlich dem Inhalte nach. Jetzt tritt hinzu: und die-ser Begriff ist begleitet und durchdrungen von dem Charakter desSoll, und schlechthin damit vereinigt, auch durch das bloße Sein, ohne alles weitere im Bewußtsein erscheinende Zuthun desIch. Dies habe ich noch zur vollkommnen Deutlichkeit hinzufü-gen wollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف) ما در بالا تمایزی قائل شدیم میان آنچه از طریقِ صرفِ هستیِ خود در منِ پدیدارشده در اینجا جای دارد، و آنچه [من] درونِ هستیِ داده‌شده‌اش برای آن به خودتعیینی نیازمند است. در خصوصِ موردِ نخست دریافتیم: من کمال مطلقاً از طریقِ هستیِ خود، مفهوم را داراست، [و] وحدتِ تألیفیِ آزادِ آن است، یعنی به لحاظِ محتوا. اکنون این امر اضافه می‌گردد: و این مفهوم با ویژگیِ «باید» همراه و آکنده است، و مطلقاً با آن متحد گشته است، آن هم از طریقِ صرفِ هستی، بدونِ هیچ‌گونه دخالتِ بیشترِ من که در آگاهی پدیدار شود. من خواسته‌ام این را نیز برای وضوحِ کامل اضافه کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "a) Wir haben oben einen Unterschied gemacht zwischen dem,was in dem hier entstehenden Ich liegt durch sein bloßes Sein,und dem, wozu es einer Selbstbestimmung bedarf, innerhalb sei-nes gegebenen Seins. In Absicht des ersten fanden wir: es hatschlechthin durch sein Sein den Begriff, ist seine freie synthetischeEinheit, nämlich dem Inhalte nach. Jetzt tritt hinzu: und die-ser Begriff ist begleitet und durchdrungen von dem Charakter desSoll, und schlechthin damit vereinigt, auch durch das bloße Sein, ohne alles weitere im Bewußtsein erscheinende Zuthun desIch. Dies habe ich noch zur vollkommnen Deutlichkeit hinzufü-gen wollen.",
+    "terms_used": [
+      "تمایز",
+      "هستی",
+      "خودتعیینی",
+      "مفهوم",
+      "وحدت",
+      "تألیفی",
+      "محتوا"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00096",
@@ -1457,8 +1632,18 @@
     "work": "FNW3",
     "edition_ref": "S. 25",
     "de": "b) Der in sich bestimmte Begriff trägt diesen formalen Cha-rakter, sage ich. Bei Kant sieht es zuweilen aus, (und wie erselbst darüber gedacht, möchte schwer auszumitteln sein,) auch istes fast allenthalben so verstanden worden, als ob jener Begriffeben ein kategorischer Imperativ und damit vollendet sei. Diesist ganz unrichtig, und wenn man tiefer nachsieht, ohne Sinn.Darum wurde es nach dieser sehr richtigen, formalen Bestimmungdie Aufgabe der Philosophie, auf eine reale S. = L. zu denken,jenem leeren Begriffe einen Inhalt zu verschaffen; und die W. =L. hat seit ihrer Entstehung sich diese Aufgabe gestellt, und siebearbeitet. Freilich kann die bloße S. = L. über diesen Inhaltnichts weiter sagen, als daß eben einer sei, jener Begriff mithinnicht ein leerer und bloß formaler kategorischer Imperativ sei.Welches er sei, darüber muß sie Jeden an sein eigenes sittlichesBewußtsein verweisen. Erst die höher liegende Gotteslehre, oderauch die W. = L., zeigt, daß er sei das Bild Gottes. — Daßbei Kant die Sache diese Ansicht erhielt, kam daher, weil er auchdas Princip der S. = L. nicht auf dem Wege der Spekulationund Deduktion, sondern empirisch, in seinem eigenen hochsittlichenBewußtsein, gefunden hatte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب) می‌گویم که مفهومِ تعیّن‌یافته در درونِ خود، این ویژگیِ صوری را حمل می‌کند. نزدِ کانت گاهی چنین به نظر می‌رسد (و اینکه او خود دربارهٔ آن چگونه اندیشیده است دشوار بتوان دریافت)، و همچنین تقریباً همه‌جا چنین فهمیده شده است که گویی آن مفهوم همان امر مطلق است و با آن کامل گشته است. این کاملاً نادرست است، و اگر عمیق‌تر بنگریم، بی‌معناست. از این رو، پس از این تعیّنِ صوریِ بسیار درست، وظیفهٔ فلسفه این شد که به یک علم‌العلومِ واقعی بیندیشد، تا محتوایی به آن مفهومِ تهی ببخشد؛ و علم‌العلوم از زمانِ پیدایشِ خود این وظیفه را بر دوشِ خود نهاده و روی آن کار کرده است. البته که صرفِ علم‌العلوم نمی‌تواند دربارهٔ این محتوا چیزی بیشتر از این بگوید که صرفاً محتوایی وجود دارد، و در نتیجه آن مفهوم، یک امر مطلقِ تهی و صرفاً صوری نیست. اینکه این محتوا چیست، در این باب [علم‌العلوم] باید هر کس را به آگاهیِ اخلاقیِ خودش ارجاع دهد. نخست خداشناسیِ متعالی‌تر، یا همان علم‌العلوم نشان می‌دهد که آن [محتوا] تصویرِ خداست. اینکه این موضوع نزدِ کانت چنین بینشی به دست آورد، از آنجا ناشی می‌شد که او اصلِ علم‌العلوم را نیز نه از راهِ استدلالِ نظری و استنتاج، بلکه به گونه‌ای تجربی در آگاهیِ بسیار اخلاقیِ خودش یافته بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "b) Der in sich bestimmte Begriff trägt diesen formalen Cha-rakter, sage ich. Bei Kant sieht es zuweilen aus, (und wie erselbst darüber gedacht, möchte schwer auszumitteln sein,) auch istes fast allenthalben so verstanden worden, als ob jener Begriffeben ein kategorischer Imperativ und damit vollendet sei. Diesist ganz unrichtig, und wenn man tiefer nachsieht, ohne Sinn.Darum wurde es nach dieser sehr richtigen, formalen Bestimmungdie Aufgabe der Philosophie, auf eine reale S. = L. zu denken,jenem leeren Begriffe einen Inhalt zu verschaffen; und die W. =L. hat seit ihrer Entstehung sich diese Aufgabe gestellt, und siebearbeitet. Freilich kann die bloße S. = L. über diesen Inhaltnichts weiter sagen, als dass eben einer sei, jener Begriff mithinnicht ein leerer und bloß formaler kategorischer Imperativ sei.Welches er sei, darüber muß sie Jeden an sein eigenes sittlichesBewußtsein verweisen. Erst die höher liegende Gotteslehre, oderauch die W. = L., zeigt, dass er sei das Bild Gottes. — Daßbei Kant die Sache diese Ansicht erhielt, kam daher, weil er auchdas Prinzip der S. = L. nicht auf dem Wege der Spekulationund Deduktion, sondern empirisch, in seinem eigenen hochsittlichenBewußtsein, gefunden hatte.",
+    "terms_used": [
+      "مفهوم",
+      "تعیّن",
+      "صورت",
+      "امر مطلق",
+      "محتوا",
+      "آگاهی"
+    ],
+    "review_notes": "اصلاح ارجاع به آگاهی اخلاقی مطابق واژه‌نامه (حذف 'عینی' اضافی)."
   },
   {
     "id": "FNW3-p00097",
@@ -1466,8 +1651,19 @@
     "work": "FNW3",
     "edition_ref": "S. 25",
     "de": "2) Der Satz, daß der Wille sich ansehen müsse als begründetdurch das Soll, ist gleichbedeutend mit dem: daß das Ichsich finden müsse als wollend durchaus und schlecht-hin, weil es soll, aus diesem Grunde: (nicht etwa aus einemanderen; denn ein anderer ist hier auch nicht zu denken). —Dies muß also sein, und ergiebt sich als nothwendig aus derAnalyse, weil der Begriff als Grund eintreten soll in das Be-wußtsein. — Deutlicher: es tritt hier ein neues Mittelglied ein.Unmittelbar ist der Begriff nicht Grund des Willens; denn dasreale Leben ist frei in Beziehung auf das Wollen, und schlecht-hin schöpferischer Anfang; der Wille soll aber auch nicht absoluterAnfang und das Schöpferische sein, sondern Princip. Dazwischentritt der vermittelnde Begriff des Soll, der absoluten Be- stimmung; also die Einsicht oder das Bild des Wesens, derBegriff, wird Grund der Selbstbestimmung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) این حکم که اراده باید خود را به عنوانِ بنیادیافته از سویِ «باید» بنگرد، هم‌ارز است با این حکم: اینکه من باید خود را بیابد به عنوانِ اراده‌کننده سراسر و مطلقاً، چون که باید، از این بنیاد: (نه به واسطهٔ بنیادی دیگر؛ چرا که بنیادِ دیگری را در اینجا نیز نمی‌توان متصور شد). — پس این باید چنین باشد، و از تحلیل به عنوانِ امری ضروری حاصل می‌گردد، زیرا مفهوم باید به عنوانِ بنیاد واردِ آگاهی شود. — واضح‌تر: در اینجا یک میانجیِ تازه وارد می‌شود. مفهوم بلافاصله بنیادِ اراده نیست؛ زیرا زندگیِ واقعی در نسبت با خواستن آزاد است، و آغازگری است مطلقاً خلاق؛ امّا اراده نیز نباید آغازگرِ مطلق و امرِ خلاق باشد، بلکه باید اصل باشد. در میانِ این دو، مفهومِ میانجیِ «باید» یا همان تعیّنِ مطلق وارد می‌شود؛ بنابراین بینش یا تصویرِ ذات، یعنی مفهوم، بنیادِ خودتعیینی می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Der Satz, dass der Wille sich ansehen müsse als begründetdurch das Soll, ist gleichbedeutend mit dem: dass das Ichsich finden müsse als wollend durchaus und schlecht-hin, weil es soll, aus diesem Grunde: (nicht etwa aus einemanderen; denn ein anderer ist hier auch nicht zu denken). —Dies muß also sein, und ergiebt sich als nothwendig aus derAnalyse, weil der Begriff als Grund eintreten soll in das Be-wußtsein. — Deutlicher: es tritt hier ein neues Mittelglied ein.Unmittelbar ist der Begriff nicht Grund des Willens; denn dasreale Leben ist frei in Beziehung auf das Wollen, und schlecht-hin schöpferischer Anfang; der Wille soll aber auch nicht absoluterAnfang und das Schöpferische sein, sondern Prinzip. Dazwischentritt der vermittelnde Begriff des Soll, der absoluten Be- stimmung; also die Einsicht oder das Bild des Wesens, derBegriff, wird Grund der Selbstbestimmung.",
+    "terms_used": [
+      "بنیاد",
+      "من",
+      "تحلیل",
+      "مفهوم",
+      "میانجی",
+      "ذات",
+      "خودتعیینی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00098",
@@ -1475,8 +1671,25 @@
     "work": "FNW3",
     "edition_ref": "S. 26",
     "de": "Die nun erweiterte Folge des Grundseins des Begriffs gehtnun einher also: der Begriff, in der Form des absoluten Seinsgedacht, wird schlechthin durch sich Grund eines Ich, d. i. einesAbbildes und Ausdruckes seiner selbst in objektiver Form des Be-wußtseins. In diesem Ich, und in dem bloßen Sein und Wesendesselben ist er gleichfalls, subjekt-objektives Bild seiner selbst,als Begriff, mit dem Zusatze, daß das Ich bestimmt sei, ihn zuwollen. (Im Ich ist er im Bilde, also mit der Bestimmungdes Ich im Bilde, er wird gebildet als einer, den das Ich zuwollen bestimmt sei). Dieses Bild der Bestimmung des Ich sollnun unmittelbar seine wirkliche Bestimmtheit werden. Aber-mals stehen Ideales und Reales in dem Verhältnisse wie Grundund Folge, Princip und Principiat von einander: und zwar hieralso, daß sie unmittelbar dasselbe Eine Objekt zum Einigungs-punkte haben, nämlich das Ich; dieses Ich, welches ideales Se-hen ist, soll werden reales Sein, und zwar in dem Verhältnisse,daß es als reales Sein Principiat ist seines idealen Sehens. DasBild der Bestimmung des Ich soll werden sein wirkliches Sein:das Bild soll unmittelbar durch sich selbst sich zum Sein machen.Bild aber und Sein sind hier nur unterschieden wie Nichtprincipund Princip, Negation und Position; das Bild seiner Bestim-mung soll dem Ich Motion seines Willens werden. (Motion istein Begriff, der unmittelbar erkannt wird als Grund des wirkli-chen Wollens, wie hier der des Soll, oder der der Bestimmung:es ist ein Begriff vom wollenden).",
-    "fa": "",
-    "status": "pending"
+    "fa": "توالیِ اکنون گسترش‌یافتهٔ بنیادبودگیِ مفهوم اکنون چنین پیش می‌رود: مفهوم، که در صورتِ هستیِ مطلق اندیشیده شده است، مطلقاً از طریقِ خود بنیادِ یک من می‌گردد، یعنی بنیادِ تصویری و بازنوشتی از خودش در صورتِ عینیِ آگاهی. در این من، و در هستی و ذاتِ صرفِ آن نیز، او تصویری سوژه-ابژه‌ای از خودش است، به عنوانِ مفهوم، با این افزوده که من تعیّن یافته است تا آن را بخواهد. (او در من در قالبِ تصویر است، بنابر این با تعیّنِ من در قالبِ تصویر، او به عنوانِ کسی شکل می‌گیرد که من تعیّن یافته است تا او را بخواهد). این تصویرِ تعیّنِ من اکنون باید بلافاصله به تعیّنِ فعلیِ خود بدل گردد. بار دیگر، ایده‌آل و رئال در آن نسبتِ میانِ بنیاد و پیامد، اصل و اصل‌پذیر از یکدیگر قرار دارند: و در اینجا به گونه‌ای که آنها بلافاصله همان یک ابژه را به عنوانِ نقطهٔ وحدت دارا هستند، یعنی من؛ این من، که بینشِ ایده‌آل است، باید به هستیِ واقعی بدل گردد، و آن هم در آن نسبتی که به عنوانِ هستیِ واقعی، اصل‌پذیرِ بینشِ ایده‌آلِ خویش است. تصویرِ تعیّنِ من باید هستیِ فعلیِ آن گردد: تصویر باید بلافاصله از طریقِ خودِ خویش خود را به هستی بدل سازد. امّا تصویر و هستی در اینجا تنها همانندِ غیرِاصل و اصل، سلب و ایجاب از یکدیگر تمایز یافته‌اند؛ تصویرِ تعیّنِ آن باید برای من تحرکِ اراده‌اش گردد. (تحرک مفهومی است که بلافاصله به عنوانِ بنیادِ ارادهٔ فعلی شناخته می‌شود، همان‌گونه که در اینجا [بنیادِ] «باید» یا [بنیادِ] «تعیّن» است: این مفهومی است از امرِ اراده‌کننده).",
+    "status": "ai_reviewed",
+    "de_normalized": "Die nun erweiterte Folge des Grundseins des Begriffs gehtnun einher also: der Begriff, in der Form des absoluten Seinsgedacht, wird schlechthin durch sich Grund eines Ich, d. i. einesAbbildes und Ausdruckes seiner selbst in objektiver Form des Be-wußtseins. In diesem Ich, und in dem bloßen Sein und Wesendesselben ist er gleichfalls, subjekt-objektives Bild seiner selbst,als Begriff, mit dem Zusatze, dass das Ich bestimmt sei, ihn zuwollen. (Im Ich ist er im Bilde, also mit der Bestimmungdes Ich im Bilde, er wird gebildet als einer, den das Ich zuwollen bestimmt sei). Dieses Bild der Bestimmung des Ich sollnun unmittelbar seine wirkliche Bestimmtheit werden. Aber-mals stehen Ideales und Reales in dem Verhältnisse wie Grundund Folge, Prinzip und Prinzipiat von einander: und zwar hieralso, dass sie unmittelbar dasselbe Eine Objekt zum Einigungs-punkte haben, nämlich das Ich; dieses Ich, welches ideales Se-hen ist, soll werden reales Sein, und zwar in dem Verhältnisse,dass es als reales Sein Prinzipiat ist seines idealen Sehens. DasBild der Bestimmung des Ich soll werden sein wirkliches Sein:das Bild soll unmittelbar durch sich selbst sich zum Sein machen.Bild aber und Sein sind hier nur unterschieden wie Nichtprincipund Prinzip, Negation und Position; das Bild seiner Bestim-mung soll dem Ich Motion seines Willens werden. (Motion istein Begriff, der unmittelbar erkannt wird als Grund des wirkli-chen Wollens, wie hier der des Soll, oder der der Bestimmung:es ist ein Begriff vom wollenden).",
+    "terms_used": [
+      "مفهوم",
+      "صورت",
+      "هستی",
+      "من",
+      "ذات",
+      "سوژه",
+      "ابژه",
+      "تعیّن",
+      "بنیاد",
+      "وحدت",
+      "سلب",
+      "ایجاب",
+      "تمایز"
+    ],
+    "review_notes": "اصلاح واژه «فرم» به «صورت» مطابق واژه‌نامه."
   },
   {
     "id": "FNW3-p00099",
@@ -1484,8 +1697,16 @@
     "work": "FNW3",
     "edition_ref": "S. 26",
     "de": "Also dieses folgt, dies muß in einem Bewußtsein vorkom-men, worin der Begriff als Grund vorkommt: Zufolge derVorstellung des Soll oder seiner Bestimmung, solldas Ich wollen; dieses Soll soll ihm als Grund desWillensaktes im Bewußtsein vorschweben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین این امر نتیجه می‌شود، این باید در آگاهی‌ای رخ دهد که در آن مفهوم به عنوانِ بنیاد رخ می‌دهد: به تبعِ تصورِ «باید» یا تعیّنِ آن، من باید بخواهد؛ این «باید» باید به عنوانِ بنیادِ کنشِ ارادی در آگاهی پیش چشمِ آن شناور باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also dieses folgt, dies muß in einem Bewußtsein vorkom-men, worin der Begriff als Grund vorkommt: Zufolge derVorstellung des Soll oder seiner Bestimmung, solldas Ich wollen; dieses Soll soll ihm als Grund desWillensaktes im Bewußtsein vorschweben.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "تعیّن",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00100",
