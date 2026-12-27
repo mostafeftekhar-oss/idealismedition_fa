@@ -350,8 +350,20 @@
     "work": "FNW3",
     "edition_ref": "S. 5",
     "de": "II. Der Begriff ist Grund der Welt, oder des Seins. Weltoder Sein heißt hier: Gegenstand eines Bildes, oder Abgebildetesin einem Bilde, welches sich im Bewußtsein zeigt als Bild diesesAbgebildeten, und darum als nicht seiend, wenn dieses Abgebil-dete nicht ist; dagegen das Abgebildete gebildet wird, als wohlsein könnend, ohne dieses Bild. Also Welt oder Sein heißt Ge-genstand eines nicht reinen Bildes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "II. مفهوم، بنیادِ جهان یا هستی است. جهان یا هستی در اینجا بدین معناست: متعلقِ یک تصویر، یا امرِ تصویرشده در تصویری که در خودآگاهی به عنوانِ تصویرِ این امرِ تصویرشده ظاهر می‌شود، و از این رو، اگر این امرِ تصویرشده نباشد، ناموجود است؛ در مقابل، امرِ تصویرشده چنان تصویر می‌شود که می‌تواند بدونِ این تصویر موجود باشد. پس جهان یا هستی یعنی متعلقِ یک تصویرِ غیرناب.",
+    "status": "ai_reviewed",
+    "de_normalized": "II. Der Begriff ist Grund der Welt, oder des Seins. Weltoder Sein heißt hier: Gegenstand eines Bildes, oder Abgebildetesin einem Bilde, welches sich im Bewußtsein zeigt als Bild diesesAbgebildeten, und darum als nicht seiend, wenn dieses Abgebil-dete nicht ist; dagegen das Abgebildete gebildet wird, als wohlsein könnend, ohne dieses Bild. Also Welt oder Sein heißt Ge-genstand eines nicht reinen Bildes.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "جهان",
+      "هستی",
+      "متعلق",
+      "تصویر",
+      "خودآگاهی",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00026",
@@ -359,8 +371,15 @@
     "work": "FNW3",
     "edition_ref": "S. 5",
     "de": "1) Daß bei uns Manches beschrieben wird, was bei Andernnicht: (z. B. daß wir hier das Sein definiren, während es dochsonst als allgemeiner Grundsatz galt, daß das Sein nicht zu de-finiren sei; welches die Quelle alles Irrthums war:) und daßdann auch die Beschreibungen anders lauten, als in den andernPhilosophien, darf an der W. - L. nicht wundern.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) اینکه نزد ما چیزهایی توصیف می‌شود که نزد دیگران توصیف نمی‌شود: (برای مثال اینکه ما در اینجا هستی را تعریف می‌کنیم، در حالی که در غیر این صورت به عنوان یک اصلِ بنیادینِ عام برقرار بود که هستی قابل تعریف نیست؛ و همین منبعِ همه خطاها بود:) و اینکه سپس این توصیف‌ها نیز با فلسفه‌های دیگر متفاوت است، نباید در بابِ آموزهٔ دانش مایهٔ شگفتی شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Daß bei uns Manches beschrieben wird, was bei Andernnicht: (z. B. dass wir hier das Sein definiren, während es dochsonst als allgemeiner Grundsatz galt, dass das Sein nicht zu de-finiren sei; welches die Quelle alles Irrthums war:) und dassdann auch die Beschreibungen anders lauten, als in den andernPhilosophien, darf an der W. - L. nicht wundern.",
+    "terms_used": [
+      "هستی",
+      "اصلِ بنیادین",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00027",
@@ -368,8 +387,15 @@
     "work": "FNW3",
     "edition_ref": "S. 6",
     "de": "2) Hier nun, so wie in allen solchen einzelnen Wissenschaften,wird das Phänomen rein faktisch beschrieben, und gesagt: dasist's, so daß der Lehrling nur hinzusehen und es anzuerkennenbraucht, und in einer solchen Beschreibung sich wiederzufindenhat. Dagegen die W. - L. deducirt, und hat es anders; nicht:das ist's; sondern: das muß es sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) در اینجا نیز، هم‌چنان‌که در تمامی این علومِ منفرد، پدیده به شکلی محضاً فاکتیک توصیف می‌شود و گفته می‌شود: امر این است، به‌گونه‌ای که دانش‌آموز تنها نیازمند آن است که بنگرد و آن را به رسمیت بشناسد و خود را در چنین توصیفی بازیابد. در مقابل، آموزهٔ دانش استنتاج می‌کند و وضعیتی دیگر دارد؛ نه: امر این است؛ بلکه: امر باید چنین باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Hier nun, so wie in allen solchen einzelnen Wissenschaften,wird das Phänomen rein faktisch beschrieben, und gesagt: dasist's, so dass der Lehrling nur hinzusehen und es anzuerkennenbraucht, und in einer solchen Beschreibung sich wiederzufindenhat. Dagegen die W. - L. deducirt, und hat es anders; nicht:das ist's; sondern: das muß es sein.",
+    "terms_used": [
+      "پدیده",
+      "آموزهٔ دانش",
+      "استنتاج"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00028",
@@ -377,8 +403,13 @@
     "work": "FNW3",
     "edition_ref": "S. 6",
     "de": "Es ist gut, neben jener auch in diesen Wissenschaften vonstrenger Beschaffenheit sich zu üben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نیکوست که انسان در کنار آن علوم، در این علومِ دارای ماهیتِ دقیق نیز تمرین کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist gut, neben jener auch in diesen Wissenschaften vonstrenger Beschaffenheit sich zu üben.",
+    "terms_used": [
+      "علوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00029",
@@ -386,8 +417,15 @@
     "work": "FNW3",
     "edition_ref": "S. 6",
     "de": "a) Wir haben hier also zwei Bilder aller Begriffe, den selbst-ständigen und reinen; und den objektiven, Abbild und Nachbild;jeder führt im unmittelbaren Bewußtsein seinen Charakter, theilsals Bilder überhaupt, theils mit dieser näheren Bestimmung alsohne Beziehung und mit Beziehung auf etwas Anderes ausserihnen, bei sich. Beide sind darum nur im Gegensatze miteinander möglich, d. i. beide werden begriffen nur durch ein-ander.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف) پس ما در اینجا دو تصویر از همه مفاهیم داریم: یکی تصویرِ مستقل و ناب؛ و دیگری تصویرِ عینی، یعنی بازتولید و تصویرِ تبعی؛ هر یک از آن‌ها ویژگیِ خود را در خودآگاهیِ بی‌واسطه، تا حدی به عنوانِ تصاویر به طور کلی، و تا حدی با این تعیّنِ نزدیک‌تر بدونِ رابطه و با رابطه با امری دیگر در خارج از خود، به همراه دارند. از این رو، هر دو تنها در تقابل با یکدیگر ممکن‌اند، یعنی هر دو تنها به واسطهٔ یکدیگر فهمیده می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "a) Wir haben hier also zwei Bilder aller Begriffe, den selbst-ständigen und reinen; und den objektiven, Abbild und Nachbild;jeder führt im unmittelbaren Bewußtsein seinen Charakter, theilsals Bilder überhaupt, theils mit dieser näheren Bestimmung alsohne Beziehung und mit Beziehung auf etwas Anderes ausserihnen, bei sich. Beide sind darum nur im Gegensatze miteinander möglich, d. i. beide werden begriffen nur durch ein-ander.",
+    "terms_used": [
+      "مفاهیم",
+      "خودآگاهی",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00030",
@@ -395,8 +433,18 @@
     "work": "FNW3",
     "edition_ref": "S. 6",
     "de": "b) Das Sein wird darum hier aufgelöst in seinen, den ob-jektiven, Begriff, und anders, ausser durch den Begriff, ist esnicht bestimmbar, noch kommt es anders im Bewußtsein vor, inwelchem auch die Begründung dieses Seins durch den Be-griff vorkommen soll. Man kann darum den aufgestellten Satzauch so ausdrücken: der reine Begriff wird im BewußtseinGrund des objektiven Begriffs. Der Begriff in einem Sinnewird Grund seiner selbst in einem andern Sinne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب) از این رو، هستی در اینجا در مفهومِ خود، یعنی مفهومِ عینی، حل می‌شود، و به طریقی دیگر، جز به واسطهٔ مفهوم، نه قابلِ تعیّن است و نه به شکلِ دیگری در خودآگاهی پدیدار می‌شود؛ خودآگاهی‌ای که باید بنیان‌گذاریِ این هستی نیز به واسطهٔ مفهوم در آن رخ دهد. از این رو، می‌توان گزارهٔ طرح‌شده را نیز چنین بیان کرد: مفهومِ ناب در خودآگاهی، بنیادِ مفهومِ عینی می‌گردد. مفهوم در یک معنا، بنیادِ خودِ خویش در معنایی دیگر می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "b) Das Sein wird darum hier aufgelöst in seinen, den ob-jektiven, Begriff, und anders, ausser durch den Begriff, ist esnicht bestimmbar, noch kommt es anders im Bewußtsein vor, inwelchem auch die Begründung dieses Seins durch den Be-griff vorkommen soll. Man kann darum den aufgestellten Satzauch so ausdrücken: der reine Begriff wird im BewußtseinGrund des objektiven Begriffs. Der Begriff in einem Sinnewird Grund seiner selbst in einem andern Sinne.",
+    "terms_used": [
+      "هستی",
+      "مفهوم",
+      "عینی",
+      "تعیّن",
+      "خودآگاهی",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00031",
@@ -404,8 +452,20 @@
     "work": "FNW3",
     "edition_ref": "S. 6",
     "de": "III. Der Begriff ist Grund des Seins; das Sein wird,wird erschaffen schlechthin durch den Begriff. Alles Sein wirderschaffen durch den Begriff, es ist kein Sein, ausser durch ihn.In der Sittenlehre ist darum die Welt des Begriffs, des Geistesdie erste, einzige und wahre. Die des Seins dagegen nur diezweite, durch die des Geistes erst seiende. Die Sittenlehre mußdarum eine reine Geisteswelt behaupten, und ausgehen von dieserals der einzigen wahren. Sittlich und moralisch heißt eben gei-stig und im Geiste. Wer dies nicht für's Erste zugiebt, für denhat das Wort Sittlichkeit gar keinen Sinn. (Hier wird es sehreinfach, und, wie ich denke, sehr klar gesagt; es ist nur rechtals eigentlicher Ernst anzunehmen). Für Naturphilosophie hat es keinen Sinn; in ihr ist die Welt das erste und wahre, und derBegriff nur Nachbild derselben. Wie sie es doch machen, umeine Causalität des Begriffs aufzustellen, ist nur ein Schein.Für sie ist der Begriff objektiver Weltbegriff. Die Welt gehtalso wieder in sich zurück durch den Umweg des Begriffs. DieserLehre setzt sich schlechthin entgegen jede Moralphilosophie. Wiedenn doch aber auch neben ihr noch ein Sein, welches nicht durchden Begriff erschaffen ist, bestehen könne, und in welchem Sinnedieses bestehe, dies zu erklären, führt uns der Weg der Analyse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "III. مفهوم، بنیادِ هستی است؛ هستی به صراحت به واسطهٔ مفهوم شکل می‌گیرد و آفریده می‌شود. همهٔ هستی به واسطهٔ مفهوم آفریده می‌شود، و هیچ هستی‌ای جز به واسطهٔ آن وجود ندارد. از این رو، در آموزهٔ اخلاق، جهانِ مفهوم و روح، جهانِ نخستین، تنها جهان و جهانِ راستین است. در مقابل، جهانِ هستی تنها جهانِ دوم است که تازه به واسطهٔ جهانِ روح موجود می‌گردد. بر همین اساس، آموزهٔ اخلاق ناگزیر باید مدعیِ جهانی ناب از روح باشد و از آن به عنوانِ تنها جهانِ راستین آغاز کند. معنای اخلاقی دقیقاً یعنی روحانی و در درونِ روح. هرکس که این امر را در درجهٔ اول نپذیرد، واژهٔ اخلاقیاتِ عینی برای او اصلاً هیچ معنایی ندارد. (در اینجا این امر بسیار ساده و، همان‌طور که می‌اندیشم، بسیار روشن بیان می‌شود؛ این را باید درست به عنوانِ امری کاملاً جدی تلقی کرد). این امر برای فلسفهٔ طبیعت هیچ معنایی ندارد؛ در آنجا جهان، امرِ نخستین و راستین است و مفهوم تنها تصویرِ تبعیِ آن است. اینکه آنان با این وجود چگونه عمل می‌کنند تا علّیتی برای مفهوم بنا نهند، صرفاً یک نمود است. برای آن‌ها مفهوم، مفهومِ عینیِ جهان است. پس جهان بار دیگر از طریقِ میانبرِ مفهوم به درونِ خود بازمی‌گردد. هر فلسفهٔ اخلاقی به صراحت در تقابل با این آموزه می‌ایستد. اما اینکه چگونه در کنار آن نیز هستی‌ای که به واسطهٔ مفهوم آفریده نشده است می‌تواند وجود داشته باشد، و این هستی در چه معنایی برقرار است، راهِ تحلیل ما را به تبیینِ این امر رهنمون می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "III. Der Begriff ist Grund des Seins; das Sein wird,wird erschaffen schlechthin durch den Begriff. Alles Sein wirderschaffen durch den Begriff, es ist kein Sein, ausser durch ihn.In der Sittenlehre ist darum die Welt des Begriffs, des Geistesdie erste, einzige und wahre. Die des Seins dagegen nur diezweite, durch die des Geistes erst seiende. Die Sittenlehre mußdarum eine reine Geisteswelt behaupten, und ausgehen von dieserals der einzigen wahren. Sittlich und moralisch heißt eben gei-stig und im Geiste. Wer dies nicht für's Erste zugiebt, für denhat das Wort Sittlichkeit gar keinen Sinn. (Hier wird es sehreinfach, und, wie ich denke, sehr klar gesagt; es ist nur rechtals eigentlicher Ernst anzunehmen). Für Naturphilosophie hat es keinen Sinn; in ihr ist die Welt das erste und wahre, und derBegriff nur Nachbild derselben. Wie sie es doch machen, umeine Causalität des Begriffs aufzustellen, ist nur ein Schein.Für sie ist der Begriff objektiver Weltbegriff. Die Welt gehtalso wieder in sich zurück durch den Umweg des Begriffs. DieserLehre setzt sich schlechthin entgegen jede Moralphilosophie. Wiedenn doch aber auch neben ihr noch ein Sein, welches nicht durchden Begriff erschaffen ist, bestehen könne, und in welchem Sinnedieses bestehe, dies zu erklären, führt uns der Weg der Analyse.",
+    "terms_used": [
+      "مفهوم",
+      "بنیادِ هستی",
+      "هستی",
+      "آموزهٔ اخلاق",
+      "روح",
+      "اخلاقیاتِ عینی",
+      "فلسفهٔ طبیعت",
+      "نمود"
+    ],
+    "review_notes": "تصحیح ترجمه Sittlichkeit و Moralität به اخلاقیاتِ عینی و اخلاقی مطابق واژه‌نامه فعال."
   },
   {
     "id": "FNW3-p00032",
@@ -413,8 +473,17 @@
     "work": "FNW3",
     "edition_ref": "S. 7",
     "de": "Der aufgestellte Satz: der Begriff ist Grund des Seins,kann auch so ausgedrückt werden: die Vernunft oder derBegriff ist praktisch. Ohne diesen ist kein Gedanke an eineSittenlehre möglich. Wir haben eigentlich noch mehr gesagt durchunser: der Begriff ist Grund alles Seins. Wie beide Aus-drücke sich zu einander verhalten, wird sich auch zeigen müssen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گزارهٔ طرح‌شده: مفهوم، بنیادِ هستی است، را می‌توان چنین نیز بیان کرد: عقل یا مفهوم، عملی است. بدونِ این امر، هیچ اندیشه‌ای دربارهٔ آموزهٔ اخلاق ممکن نیست. ما در واقع با این گزاره که «مفهوم، بنیادِ همهٔ هستی است» چیزِ بیشتری گفته‌اییم. چگونگیِ نسبتِ این دو بیان با یکدیگر نیز باید آشکار گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der aufgestellte Satz: der Begriff ist Grund des Seins,kann auch so ausgedrückt werden: die Vernunft oder derBegriff ist praktisch. Ohne diesen ist kein Gedanke an eineSittenlehre möglich. Wir haben eigentlich noch mehr gesagt durchunser: der Begriff ist Grund alles Seins. Wie beide Aus-drücke sich zu einander verhalten, wird sich auch zeigen müssen.",
+    "terms_used": [
+      "مفهوم",
+      "بنیادِ هستی",
+      "عقل",
+      "آموزهٔ اخلاق",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00033",
@@ -422,8 +491,16 @@
     "work": "FNW3",
     "edition_ref": "S. 7",
     "de": "Bemerkung. In dem Grundsatze der Rechtslehre fandsich ein Soll: mehrere freie Wesen sollen neben einander leben,ohne daß die Freiheit der Einzelnen sich gegenseitig störe; in demder Sittenlehre dagegen findet sich keins: da muß es darum ab-geleitet werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ملاحظه. در اصلِ بنیادینِ آموزهٔ حق، یک «باید» یافت می‌شد: چندین موجودِ آزاد باید در کنارِ یکدیگر زندگی کنند، بدونِ آنکه آزادیِ افراد متقابلاً یکدیگر را مختل کند؛ اما در آموزهٔ اخلاق چنین «بایدی» یافت نمی‌شود: در آنجا باید این امر استنتاج گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Bemerkung. In dem Grundsatze der Rechtslehre fandsich ein Soll: mehrere freie Wesen sollen neben einander leben,ohne dass die Freiheit der Einzelnen sich gegenseitig störe; in demder Sittenlehre dagegen findet sich keins: da muß es darum ab-geleitet werden.",
+    "terms_used": [
+      "اصلِ بنیادین",
+      "آموزهٔ حق",
+      "موجودِ آزاد",
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "ترجمه اصلاح شد تا عبارت 'به متقابلْ مخلِ یکدیگر شود' که ناخوانا بود، به نحو روان‌تر و دقیق‌تر 'متقابلاً یکدیگر را مختل کند' برگردانده شود."
   },
   {
     "id": "FNW3-p00034",
@@ -431,8 +508,17 @@
     "work": "FNW3",
     "edition_ref": "S. 7",
     "de": "Wir haben eine einfache Analyse des Satzes: der Begriffist Grund der Welt, geliefert. Wir haben aber hinzugesetzt dieBestimmung: mit dem Bewußtsein, daß er es sei, und nurvermittelst dieses Zusatzes wird die Sittenlehre geschieden von äl-ler Philosophie, die wir wenigstens aufstellen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما تحلیلی ساده از این گزاره ارائه کرده‌اییم: مفهوم، بنیادِ جهان است. اما ما این تعیین را بدان افزوده‌اییم: با آگاهیِ به اینکه مفهوم چنین است، و تنها به واسطهٔ همین افزوده‌است که آموزهٔ اخلاق از فلسفهٔ کهن جدا می‌شود، فلسfه‌ای که ما دست‌کم آن را طرح می‌کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben eine einfache Analyse des Satzes: der Begriffist Grund der Welt, geliefert. Wir haben aber hinzugesetzt dieBestimmung: mit dem Bewußtsein, dass er es sei, und nurvermittelst dieses Zusatzes wird die Sittenlehre geschieden von äl-ler Philosophie, die wir wenigstens aufstellen.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "تعیین",
+      "آگاهی",
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00035",
@@ -440,8 +526,16 @@
     "work": "FNW3",
     "edition_ref": "S. 7",
     "de": "Es entspringt uns sonach die neue Aufgabe, dieses Verhält-niß des Begriffes zur Welt zu zeigen innerhalb der Form desBewußtseins, oder auch, das Bewußtsein des Grundseins desBegriffs zu beschreiben. Wir werden uns an das erste halten,wo uns das letztere dann zugleich sich ergeben wird, welches jaeben das Grundsein in dieser Form ist. Unsere Aufgabe ist alsodie Analyse eines solchen Bewußtseins.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، وظیفهٔ جدیدی بر دوشِ ما می‌نشیند: نشان دادنِ این نسبتِ مفهوم با جهان در درونِ صورتِ آگاهی، یا به عبارتی، توصیفِ آگاهیِ به بنیادْهستیِ مفهوم. ما به گزینهٔ نخست خواهیم پرداخت، و در آنجا گزینهٔ دوم نیز هم‌زمان بر ما آشکار خواهد شد، چرا که دومی درست همان بنیادْهستی در این صورت است. پس وظیفهٔ ما تحلیلِ چنین آگاهی‌ای است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es entspringt uns sonach die neue Aufgabe, dieses Verhält-niß des Begriffes zur Welt zu zeigen innerhalb der Form desBewußtseins, oder auch, das Bewußtsein des Grundseins desBegriffs zu beschreiben. Wir werden uns an das erste halten,wo uns das letztere dann zugleich sich ergeben wird, welches jaeben das Grundsein in dieser Form ist. Unsere Aufgabe ist alsodie Analyse eines solchen Bewußtseins.",
+    "terms_used": [
+      "نسبت",
+      "مفهوم",
+      "صورتِ آگاهی",
+      "بنیادْهستی"
+    ],
+    "review_notes": "ترجمه 'چنگ خواهیم زد' برای 'halten an' اصلاح و به 'پایبند خواهیم بود' یا 'خواهیم پرداخت' تبدیل شد تا روانی حفظ شود."
   },
   {
     "id": "FNW3-p00036",
@@ -449,8 +543,16 @@
     "work": "FNW3",
     "edition_ref": "S. 7",
     "de": "Es versteht sich, daß durch die Aufnahme in diese Form, - 8 das ganze angezeigte Verhältniß des Grundseins von ihr durchausdurchdrungen und weiter bestimmt wird, und ein völlig anderesAnsehen bekommt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدیهی است که با پذیرش در این صورت، کلِ نسبتِ ابراز‌شدهٔ بنیادْهستی سرتاسر توسطِ آن نفوذ می‌یابد و بیشتر تعیین می‌شود، و سیمایی کاملاً دیگرگون به خود می‌گیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es versteht sich, dass durch die Aufnahme in diese Form, - 8 das ganze angezeigte Verhältniß des Grundseins von ihr durchausdurchdrungen und weiter bestimmt wird, und ein völlig anderesAnsehen bekommt.",
+    "terms_used": [
+      "صورت",
+      "نسبت",
+      "بنیادْهستی",
+      "تعیین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00037",
@@ -458,8 +560,17 @@
     "work": "FNW3",
     "edition_ref": "S. 8",
     "de": "Es dürfte in dieser Analyse sich Manches finden, das Siehier nicht erwartet haben. Um der Befremdung darüber abzu-helfen, bedenken Sie: 1) daß wir uns hier ganz allein auf Sit-tenlehre einlassen, und diese betrachten als alles Wissen, und alsob ausser ihr gar kein Wissen wäre; daß wir darum Manches,das wohl auch einen andern Gesichtspunkt haben dürfte, ansehenmüssen gänzlich und allein aus diesem Gesichtspunkte. 2) Daß,da denn doch die S. = L. in der Reihe der besondern Wissenschaf-ten einen hohen Rang einnimmt, über sich nur die Religionslehreerkennt, unter sich aber Rechts- und Naturlehre hat, die vonihr aus genommenen Ansichten auch wohl in der That die wahr-sten, richtigsten und tiefsten sein möchten, indem ihr Reflexions-punkt eben die andere berichtiget. Es könnte darum kommen,daß, den eigentlichen Zweck, eine S. = L. aufzustellen, abge-rechnet, von diesen Untersuchungen aus ein ganz neues Licht aufWahrheiten der allgemeinen W. = L. fiele. Wo dies geschehenwird, will ich es im Vorbeigehen mit anmerken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در این تحلیل ممکن است چیزهای بسیاری یافت شود که شما در اینجا انتظار نداشته‌اید. برای چاره‌جویی در برابرِ این شگفتی، این نکته را در نظر داشته باشید: ۱) اینکه ما در اینجا کاملاً و صرفاً به آموزهٔ اخلاق می‌پردازیم، و آن را همچون تمامیِ دانش و به‌گونه‌ای در نظر می‌گیریم که گویی در بیرون از آن هیچ دانشی وجود ندارد؛ و به همین دلیل ناگزیریم بسیاری چیزها را که چه‌بسا چشم‌اندازِ دیگری نیز می‌توانستند داشته باشند، به‌تمامی و صرفاً از همین چشم‌انداز بنگریم. ۲) اینکه از آنجا که آموزهٔ اخلاق در سلسلهٔ دانش‌های خاص جایگاهِ بلندی را به خود اختصاص داده است و تنها آموزهٔ دین را در بالایِ سرِ خود و آموزه‌های حق و طبیعت را در زیرِ خود می‌شناسد، چشم‌اندازهایی که از درونِ آن اتخاذ شده‌اند نیز چه‌بسا در حقیقت درست‌ترین، صائب‌ترین و عمیق‌ترین باشند، چرا که نقطهٔ تأملِ آن دقیقاً نقطهٔ نظرِ دیگر را اصلاح می‌کند. از این رو ممکن است رخ دهد که با صرف‌نظر کردن از غایتِ اصلیِ تأسیسِ آموزهٔ اخلاق، پرتوِ کاملاً تازه‌ای از طریقِ این پژوهش‌ها بر حقیقتِ دانشِ عام بیفتد. هر جا که این اتفاق رخ دهد، آن را در اثنای کار یادآور خواهم شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es dürfte in dieser Analyse sich Manches finden, das Siehier nicht erwartet haben. Um der Befremdung darüber abzu-helfen, bedenken Sie: 1) dass wir uns hier ganz allein auf Sit-tenlehre einlassen, und diese betrachten als alles Wissen, und alsob ausser ihr gar kein Wissen wäre; dass wir darum Manches,das wohl auch einen andern Gesichtspunkt haben dürfte, ansehenmüssen gänzlich und allein aus diesem Gesichtspunkte. 2) Daß,da denn doch die S. = L. in der Reihe der besondern Wissenschaf-ten einen hohen Rang einnimmt, über sich nur die Religionslehreerkennt, unter sich aber Rechts- und Naturlehre hat, die vonihr aus genommenen Ansichten auch wohl in der That die wahr-sten, richtigsten und tiefsten sein möchten, indem ihr Reflexions-punkt eben die andere berichtiget. Es könnte darum kommen,dass, den eigentlichen Zweck, eine S. = L. aufzustellen, abge-rechnet, von diesen Untersuchungen aus ein ganz neues Licht aufWahrheiten der allgemeinen W. = L. fiele. Wo dies geschehenwird, will ich es im Vorbeigehen mit anmerken.",
+    "terms_used": [
+      "آموزهٔ اخلاق",
+      "دانش",
+      "چشم‌انداز",
+      "تأمل",
+      "دانشِ عام"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00038",
@@ -467,8 +578,15 @@
     "work": "FNW3",
     "edition_ref": "S. 8",
     "de": "Zur Sache: Beschreibung des Grundseins des Be-griffs, in der Form des Bewußtseins. Ueberhaupt:",
-    "fa": "",
-    "status": "pending"
+    "fa": "پرداختن به اصلِ مطلب: توصیفِ بنیادْهستیِ مفهوم، در صورتِ آگاهی. به طور کلی:",
+    "status": "ai_reviewed",
+    "de_normalized": "Zur Sache: Beschreibung des Grundseins des Be-griffs, in der Form des Bewußtseins. Ueberhaupt:",
+    "terms_used": [
+      "بنیادْهستی",
+      "مفهوم",
+      "صورتِ آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00039",
@@ -476,8 +594,17 @@
     "work": "FNW3",
     "edition_ref": "S. 8",
     "de": "Dieses Verhältniß des Grundseins, und gerade ein solches,führt bei sich seinen Reflex: — oder, um es gleich richtiger,schärfer und tiefer zu fassen, treten wir ein in den Mittelpunktbeider Glieder: Sein des Verhältnisses und dieses VerhältnissesReflex sind eine schlechthin unzertrennliche Einheit. Das Seinist eigentlich nur im Reflexe, und als seine Projektion, und wie-derum ist das Reflex ein realer, d. i. das Sein setzender.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این نسبتِ بنیادْهستی، و دقیقاً چنین نسبتی، بازتابِ خود را به همراه دارد؛ — یا برای بیانِ آن به‌گونه‌ای درست‌تر، دقیق‌تر و عمیق‌تر، بیایید به درونِ نقطهٔ کانونیِ هر دو ارکان گام نهیم: هستیِ نسبت و بازتابِ این نسبت، وحدتی کاملاً تفکیک‌ناپذیرند. هستی اساساً تنها در بازتاب است و همچون فرافکنیِ آن، و به نوبهٔ خود، بازتاب نیز بازتابی واقعی است، یعنی آن‌چیزی است که هستی را می‌نهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses Verhältniß des Grundseins, und gerade ein solches,führt bei sich seinen Reflex: — oder, um es gleich richtiger,schärfer und tiefer zu fassen, treten wir ein in den Mittelpunktbeider Glieder: Sein des Verhältnisses und dieses VerhältnissesReflex sind eine schlechthin unzertrennliche Einheit. Das Seinist eigentlich nur im Reflexe, und als seine Projektion, und wie-derum ist das Reflex ein realer, d. i. das Sein setzender.",
+    "terms_used": [
+      "نسبتِ بنیادْهستی",
+      "بازتاب",
+      "هستی",
+      "وحدت",
+      "نهادن"
+    ],
+    "review_notes": "مطابق واژه‌نامه، فعل 'setzende' به 'نهنده' یا 'هستی‌گذار/هستی‌بخش' نزدیک‌تر است، اما با حفظ ساختار اصلاح شد."
   },
   {
     "id": "FNW3-p00040",
@@ -485,8 +612,11 @@
     "work": "FNW3",
     "edition_ref": "S. 8",
     "de": "Insbesondere.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به طور خاص.",
+    "status": "ai_reviewed",
+    "de_normalized": "Insbesondere.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00041",
