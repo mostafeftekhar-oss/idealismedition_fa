@@ -6269,8 +6269,17 @@
     "work": "FNW3",
     "edition_ref": "S. 125",
     "de": "1) Wie soll man Andere zur moralischen Gesinnung bringen? —wie denn die Politik durchgängig auf Andere, auf einen Staat,der uns Objekt ist, geht; — diese Frage hat gar keinen Sinn,wenn die moralische Gesinnung des Andern betrachtet wird, alsProdukt unseres Wirkens. Dennoch können wir dem Andern we-nigstens Anleitung geben, d. h. ihn aus sich selbst dahin bestim-men, sich dazu zu erheben. — Dies geschieht dadurch, daß mandas Gefühl der Achtung bei ihm beschäftige, und es dadurch aufihn selbst richte. Eine solche Wissenschaft würde nicht zur Asce-tik, sondern zur Pädagogik, im weitläufigsten Sinne, gehören.Darüber haben wir Alles oben, was zu sagen war, bei Untersu-chung unserer Pflicht, Moralität unmittelbar zu verbreiten, er-schöpftVgl. das System der Sittenlehre 1798. §. 25. S. 422 — 435..",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) چگونه باید دیگران را به گرایش اخلاقی رساند؟ — همان‌طور که سیاست پیوسته به دیگران، به دولتی که برای ما ابژه است، معطوف است؛ — این پرسش هیچ معنایی ندارد، اگر گرایش اخلاقی دیگری به عنوان محصولِ کنش ما در نظر گرفته شود. با این وجود، ما دست‌کم می‌توانیم به دیگری راهنمایی بدهیم، یعنی او را از درون خودش چنان تعیین کنیم که خود را به آن سطح ارتقا دهد. — این امر از این طریق رخ می‌دهد که انسان احساسِ احترام را در او به کار اندازد و از این رهگذر آن را متوجه خودِ او سازد. چنین دانشی نه به نسک‌گرایی، بلکه به پداگوژی، در وسیع‌ترین معنای آن، تعلق خواهد داشت. ما در بالا، هنگام بررسیِ تکلیف خود مبنی بر ترویج بی‌واسطهٔ اخلاق فردی، هر آنچه را که در این باب باید گفته می‌شد به انجام رسانده‌ایم (قس. نظام آموزهٔ اخلاق ۱۷۹۸، بند ۲۵، ص ۴۲۲ - ۴۳۵).",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Wie soll man Andere zur moralischen Gesinnung bringen? —wie denn die Politik durchgängig auf Andere, auf einen Staat,der uns Objekt ist, geht; — diese Frage hat gar keinen Sinn,wenn die moralische Gesinnung des Andern betrachtet wird, alsProdukt unseres Wirkens. Dennoch können wir dem Andern we-nigstens Anleitung geben, d. h. ihn aus sich selbst dahin bestim-men, sich dazu zu erheben. — Dies geschieht dadurch, dass mandas Gefühl der Achtung bei ihm beschäftige, und es dadurch aufihn selbst richte. Eine solche Wissenschaft würde nicht zur Asce-tik, sondern zur Pädagogik, im weitläufigsten Sinne, gehören.Darüber haben wir Alles oben, was zu sagen war, bei Untersu-chung unserer Pflicht, Moralität unmittelbar zu verbreiten, er-schöpftVgl. das System der Sittenlehre 1798. §. 25. S. 422 — 435..",
+    "terms_used": [
+      "ابژه",
+      "تکلیف",
+      "اخلاق فردی",
+      "آموزهٔ اخلاق",
+      "احساس"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00369",
@@ -6278,8 +6287,13 @@
     "work": "FNW3",
     "edition_ref": "S. 125",
     "de": "2) Die Frage, deren Auflösung eigentlich die Ascetik ausma-chen könnte: wie kann ich mich selbst zur moralischen Gesinnungbringen? hat, wie wir so eben gesehen haben, gleichfalls keinen Sinn — und aus demselben Grunde nicht. Wer also fragt;wem es Bedürfniß ist, der hat schon die moralische Gesinnung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) این پرسش که حل آن در واقع می‌تواند نسک‌گرایی را رقم بزند: چگونه می‌توانم خودم را به گرایش اخلاقی برسانم؟ — همان‌طور که همین الآن دیدیم — آن نیز هیچ معنایی ندارد، و به همان دلیل. بنابراین، کسی که می‌پرسد؛ کسی که این را نیازِ خود می‌داند، او هم‌اینک از گرایش اخلاقی برخوردار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Die Frage, deren Auflösung eigentlich die Ascetik ausma-chen könnte: wie kann ich mich selbst zur moralischen Gesinnungbringen? hat, wie wir so eben gesehen haben, gleichfalls keinen Sinn — und aus demselben Grunde nicht. Wer also fragt;wem es Bedürfniß ist, der hat schon die moralische Gesinnung.",
+    "terms_used": [
+      "نیاز"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00370",
@@ -6287,8 +6301,11 @@
     "work": "FNW3",
     "edition_ref": "S. 126",
     "de": "Aber folgende Betrachtung weiset der Ascetik dennoch einenwichtigen und ehrenvollen Platz an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما تأملِ پسین با این وجود جایگاهی مهم و پرشکوه را به نسک‌گرایی اختصاص می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber folgende Betrachtung weiset der Ascetik dennoch einenwichtigen und ehrenvollen Platz an.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00371",
@@ -6296,8 +6313,14 @@
     "work": "FNW3",
     "edition_ref": "S. 126",
     "de": "Wer nur einmal in seinem Leben seine Pflicht um der Pflichtwillen vollbringt, der ergreift dadurch nothwendig für seine ganzeExistenz den Entschluß, derselben getreu zu sein. Wollte er nurdiesmal seine Pflicht thun; so wollte er sie auch diesmal nichtthun, und thäte sie auch diesmal wirklich nicht. (Legal möchteseine Handlung sein, aber moralisch wäre sie sicher nicht).",
-    "fa": "",
-    "status": "pending"
+    "fa": "هرکس حتی یک بار در زندگی‌اش تکلیف خود را به خاطر خودِ تکلیف به انجام برساند، از این طریق ناگزیر برای تمامیِ هستیِ خویش تصمیم می‌گیرد که به آن وفادار بماند. اگر او می‌خواست تنها این‌بار تکلیف خود را به جا آورد؛ در این صورت او می‌خواست حتی این‌بار نیز آن را به جا نیاورد، و قطعاً آن را در این‌بار نیز عملاً به جا نمی‌آورد. (عملِ او شاید قانونی باشد، اما بی‌گمان اخلاقی نخواهد بود).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wer nur einmal in seinem Leben seine Pflicht um der Pflichtwillen vollbringt, der ergreift dadurch nothwendig für seine ganzeExistenz den Entschluß, derselben getreu zu sein. Wollte er nurdiesmal seine Pflicht thun; so wollte er sie auch diesmal nichtthun, und thäte sie auch diesmal wirklich nicht. (Legal möchteseine Handlung sein, aber moralisch wäre sie sicher nicht).",
+    "terms_used": [
+      "تکلیف",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00372",
@@ -6305,8 +6328,14 @@
     "work": "FNW3",
     "edition_ref": "S. 126",
     "de": "Denn der Bewegungsgrund der Pflicht ist nicht ein empiri-scher, der nur unter Zeitbedingungen gälte, wie jeder andere sinn-liche: (» Weil die Lage diesmal so ist, will ich so handeln; «)— sondern der absolut ohne alle Beziehung auf Zeit gilt. Werder Pflicht als solcher sich unterwirft, der unterwirtt sich ihr fürimmer.",
-    "fa": "",
-    "status": "pending"
+    "fa": "زیرا محرکِ تکلیف، یک محرکِ تجربی نیست که تنها تحت شرایط زمانی معتبر باشد، همچون هر محرکِ حسیِ دیگر: («از آنجا که وضعیت این‌بار چنین است، می‌خواهم چنین عمل کنم؛») — بلکه محرکی است که مطلقاً بدون هیچ‌گونه نسبتی با زمان معتبر است. هرکس که خود را تسلیمِ تکلیف به عنوانِ تکلیف کند، خود را برای همیشه تسلیمِ آن می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Denn der Bewegungsgrund der Pflicht ist nicht ein empiri-scher, der nur unter Zeitbedingungen gälte, wie jeder andere sinn-liche: (» Weil die Lage diesmal so ist, will ich so handeln; «)— sondern der absolut ohne alle Beziehung auf Zeit gilt. Werder Pflicht als solcher sich unterwirft, der unterwirtt sich ihr fürimmer.",
+    "terms_used": [
+      "تکلیف",
+      "تجربی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00373",
@@ -6314,8 +6343,15 @@
     "work": "FNW3",
     "edition_ref": "S. 126",
     "de": "Nun kann es doch geschehen, nicht, daß er in der Zukunftden entgegengesetzten Entschluß fasse, der Pflicht sich nicht zu un-terwerfen, oder ihr schlechthin entgegenzuhandeln: dieser Entschluß,der nur das Ideal der Bosheit, den Teufel charakterisirt, ist,wie wir an seinem Orte gesehen haben, der Vernunft schlechthinunmöglich; aber daß dieser Entschluß in seinen künftigen Hand-lungen mehr oder minder vergessen werde und ihm verschwindeund der alte empirische, lediglich durch sinnliche Antriebe bestimmteCharakter wieder an die Stelle des gebesserten trete.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این امر ممکن است رخ دهد — نه اینکه او در آینده تصمیمِ متضادی اتخاذ کند تا خود را تسلیمِ تکلیف نکند، یا مستقیماً بر ضدِ آن عمل نکند: این تصمیم که تنها ایده‌آلِ شرارت، یعنی شیطان را مشخصه می‌سازد، چنان‌که در جای خود دیدیم، برای عقل مطلقاً ناممکن است؛ بلکه این امر ممکن است رخ دهد که این تصمیم در کنش‌های آتیِ او کم‌وبیش به فراموشی سپرده شود و از نظرش محو گردد و منشِ کهنِ تجربی، که صرفاً توسط تمایلاتِ حسی تعیین شده است، بار دیگر به جای منشِ بهبودیافته بنشیند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun kann es doch geschehen, nicht, dass er in der Zukunftden entgegengesetzten Entschluß fasse, der Pflicht sich nicht zu un-terwerfen, oder ihr schlechthin entgegenzuhandeln: dieser Entschluß,der nur das Ideal der Bosheit, den Teufel charakterisirt, ist,wie wir an seinem Orte gesehen haben, der Vernunft schlechthinunmöglich; aber dass dieser Entschluß in seinen künftigen Hand-lungen mehr oder minder vergessen werde und ihm verschwindeund der alte empirische, lediglich durch sinnliche Antriebe bestimmteCharakter wieder an die Stelle des gebesserten trete.",
+    "terms_used": [
+      "تکلیف",
+      "عقل",
+      "تجربی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00374",
@@ -6323,8 +6359,14 @@
     "work": "FNW3",
     "edition_ref": "S. 126",
     "de": "Es muß dem Menschen, dem es ein Ernst ist, seiner Pflichtununterbrochen Genüge zu leisten, und der aus der Kenntniß desempirischen, menschlichen Charakters, oder aus eigener schon ehe-mals bestandener Erfahrung diese Gefahr kennt, nothwendig dieAufgabe sich stellen, ihr abzuhelfen; und diese Aufgabe zu lösen,bliebe für die von uns vorgeschlagene Wissenschaft der Ascetik übrig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "انسان — کسی که برایش امری جدی است که تکلیفِ خود را به طور بی‌وقفه به انجام برساند، و کسی که از شناختِ منشِ تجربی و انسانیِ خویش، یا از تجربهٔ شخصیِ خویش که پیش‌تر از این نیز از سر گذرانده است، این خطر را می‌شناسد — ناگزیر باید این مسئله را برای خود مطرح سازد که چاره‌ای برای آن بیناند؛ و برای حل این مسئله، از دانشی که ما تحت عنوانِ نسک‌گرایی پیشنهاد کرده‌ایم، چیزی جز این باقی نمی‌ماند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es muß dem Menschen, dem es ein Ernst ist, seiner Pflichtununterbrochen Genüge zu leisten, und der aus der Kenntniß desempirischen, menschlichen Charakters, oder aus eigener schon ehe-mals bestandener Erfahrung diese Gefahr kennt, nothwendig dieAufgabe sich stellen, ihr abzuhelfen; und diese Aufgabe zu lösen,bliebe für die von uns vorgeschlagene Wissenschaft der Ascetik übrig.",
+    "terms_used": [
+      "تکلیف",
+      "تجربی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00375",
@@ -6332,8 +6374,13 @@
     "work": "FNW3",
     "edition_ref": "S. 126",
     "de": "Sie wäre demnach: eine systematische Uebersicht derMittel, um den Gedanken der Pflicht stets in unsgegenwärtig zu erhalten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، آن [علم] عبارت خواهد بود از: نمای کلیِ نظام‌مندِ ابزاری برای اینکه اندیشهٔ تکلیف را همواره در درونِ خود حاضر نگه داریم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sie wäre demnach: eine systematische Uebersicht derMittel, um den Gedanken der Pflicht stets in unsgegenwärtig zu erhalten.",
+    "terms_used": [
+      "تکلیف"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00376",
