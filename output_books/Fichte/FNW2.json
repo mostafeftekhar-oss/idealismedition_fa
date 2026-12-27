@@ -25142,8 +25142,15 @@
     "work": "FNW2",
     "edition_ref": "S. 585",
     "de": "Dritter Fall. Es sind wohl Unternehmer da undErfinder, aber kein Privat-Kapital, weder im Land-gelde, noch Münze. So tritt das Kapital des Staates unmit-telbar dazwischen. Der Unternehmer kann beim Staate ein Dar-leihn machen, auf dieselben Bedingungen, die wir bei den beidenersten Fällen festsetzten. Doch kann es ihm der Staat borgen,nur gegen Prüfung. Auch der Kapitalist kann sehr wohl dasUnternehmen vorher prüfen, ehe er sein Kapital dazu giebt; undthut er es nicht, so handelt er nicht so besonnen. Aber er magsein Kapital immer wagen, der Staat kann weit weniger wagen.Vom Zins wird kaum die Rede sein können, wozu soll der Staat Zins nehmen? wohl aber von Verkürzung der Frist des ausschlie-ßenden Gewinnes. Dieses wird abgemacht durch einen von bei-den Seiten wohl überlegten Contract.",
-    "fa": "",
-    "status": "pending"
+    "fa": "موردِ سوم. کارآفرینان و مخترعان وجود دارند، اما هیچ سرمایهٔ خصوصی‌ای، نه به پولِ ارضی و نه به سکه، در کار نیست. بنابراین، سرمایهٔ دولت مستقیماً میانجی‌گری می‌کند. کارآفرین می‌تواند از دولت وامی دریافت کند، بر همان شرایطی که در دو موردِ نخست تعیین کردیم. با این حال، دولت می‌تواند آن را به او قرض دهد، تنها مشروط به بررسی. همچنین سرمایه‌گذار می‌تواند پیش از اینکه سرمایهٔ خود را به آن اختصاص دهد، بسیار به خوبی شرکت را بررسی کند؛ و اگر چنین نکند، چندان بااحتیاط عمل نکرده است. اما او هرچند می‌تواند سرمایهٔ خود را به خطر بیندازد، دولت بسیار کمتر می‌تواند دست به ریسک بزند. از سود به سختی می‌توان سخنی به میان آورد، چرا دولت باید سود بگیرد؟ اما قطعاً سخن از کوتاه‌مدت کردنِ مهلتِ سودِ انحصاری خواهد بود. این امر از طریقِ قراردادی که از سوی هر دو طرف به خوبی اندیشیده شده است، فیصله می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dritter Fall. Es sind wohl Unternehmer da undErfinder, aber kein Privat-Kapital, weder im Land-gelde, noch Münze. So tritt das Kapital des Staates unmit-telbar dazwischen. Der Unternehmer kann beim Staate ein Dar-leihn machen, auf dieselben Bedingungen, die wir bei den beidenersten Fällen festsetzten. Doch kann es ihm der Staat borgen,nur gegen Prüfung. Auch der Kapitalist kann sehr wohl dasUnternehmen vorher prüfen, ehe er sein Kapital dazu giebt; undthut er es nicht, so handelt er nicht so besonnen. Aber er magsein Kapital immer wagen, der Staat kann weit weniger wagen.Vom Zins wird kaum die Rede sein können, wozu soll der Staat Zins nehmen? wohl aber von Verkürzung der Frist des ausschlie-ßenden Gewinnes. Dieses wird abgemacht durch einen von bei-den Seiten wohl überlegten Contract.",
+    "terms_used": [
+      "حق",
+      "دولت",
+      "قرارداد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01462",
@@ -25151,8 +25158,14 @@
     "work": "FNW2",
     "edition_ref": "S. 586",
     "de": "Es giebt in der Verbesserung des Ackerbaues und des Kunst-fleißes eine gewisse Stufenfolge. Erst muß gesundes und reinesKorn gewonnen werden, bevor man Garten-Kräuter und feineGemüse baut; erst ein festes und dauerhaftes Tuch bereitet wer-den, ehe man feine, mit Gold und Silber durchwirkte Seiden-stoffe fabricirt, und so vieles Andre, was hier noch zu bemerkenwäre, und was Jeder aus seiner Kenntniß leicht hinzusetzen kann.Es muß bei Begünstigung solcher Unternehmungen dies eineHauptrücksicht des Staates sein; Projekte, die nicht an der Ta-ges-Ordnung sind, muß er zurückweisen; dagegen solche, diedurch sie so recht begehrt werden, begünstigen. Unmittelbar kannder Staat nicht eingreifen in die Industrie; nur die öffentlichenArbeiten fallen ihm anheim, und diese leitet er: der Acker dage-gen und die Gewerbe sind vertheilt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در بهبودِ کشاورزی و هنرورزی، توالی و سلسله‌مراتبِ معینی وجود دارد. نخست باید غلهٔ سالم و خالص به دست آید، پیش از آنکه گیاهانِ باغی و سبزیجاتِ لطیف کشت شوند؛ نخست باید پارچه‌ای محکم و بادوام آماده شود، پیش از آنکه پارچه‌های ابریشمیِ لطیفِ درهم‌تنیده با طلا و نقره ساخته شوند، و بسیار چیزهای دیگر که در اینجا شایستهٔ ذکر است و هر کس می‌تواند به آسانی از دانشِ خود به آن بیفزاید. هنگامِ ترغیبِ چنین ابتکاراتی، این امر باید از دغدغه‌های اصلیِ دولت باشد: پروژه‌هایی را که در دستورِ کار نیستند، باید پس بزند؛ در مقابل، پروژه‌هایی را که بدین‌وسیله به حق مطالبه می‌شوند، ترغیب کند. دولت نمی‌تواند مستقیماً در صنعت دخالت کند؛ تنها کارهای عمومی بر عهدهٔ او می‌افتد و او آن‌ها را هدایت می‌کند: در مقابل، زمینِ زراعی و پیشه‌ها میانِ افراد تقسیم شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es giebt in der Verbesserung des Ackerbaues und des Kunst-fleißes eine gewisse Stufenfolge. Erst muß gesundes und reinesKorn gewonnen werden, bevor man Garten-Kräuter und feineGemüse baut; erst ein festes und dauerhaftes Tuch bereitet wer-den, ehe man feine, mit Gold und Silber durchwirkte Seiden-stoffe fabricirt, und so vieles Andre, was hier noch zu bemerkenwäre, und was Jeder aus seiner Kenntniß leicht hinzusetzen kann.Es muß bei Begünstigung solcher Unternehmungen dies eineHauptrücksicht des Staates sein; Projekte, die nicht an der Ta-ges-Ordnung sind, muß er zurückweisen; dagegen solche, diedurch sie so recht begehrt werden, begünstigen. Unmittelbar kannder Staat nicht eingreifen in die Industrie; nur die öffentlichenArbeiten fallen ihm anheim, und diese leitet er: der Acker dage-gen und die Gewerbe sind vertheilt.",
+    "terms_used": [
+      "دولت",
+      "صنعت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01463",
@@ -25160,8 +25173,15 @@
     "work": "FNW2",
     "edition_ref": "S. 586",
     "de": "(Die Domänen sind noch ein Ueberrest aus dem beschriebe-nen Zustande, da der Staat ein Bund der Landeigenthümer,und der Regent der größte Gutsbesitzer war). Doch kann erAckerbauschulen haben, die zugleich die Vor-Wirthschaft präsen-sentiren, so wie auch mechanische Kunstdeputationen, die in diesemFache dasselbe leisten, und in diesen kann er seine Versuche undUnternehmungen ausführen. Ausserdem kann er auch leiten, gradevon diesem Departements aus, und mit dem Lichte derselben,durch Belehrung, durch Aufforderungen, und durch aufgestelltePreise; Alles nach der angegebenen Grundregel, denn ausserdemwürde er Treibhausfrüchte erhalten, und wir bekämen die pre-tiösesten Ananas, ehe wir gesunde Kartoffeln hätten, und ga-lonnirte Kleider, ohne daß wir ein tüchtiges Hemd hätten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "(املاکِ دولتی هم‌چنان بازمانده‌ای از وضعیتِ توصیف‌شده هستند، آن‌گاه که دولت اتحادی از زمین‌داران بود و حاکم بزرگ‌ترین صاحبِ ملک به شمار می‌رفت). با این حال، دولت می‌تواند مدارسِ کشاورزی داشته باشد که هم‌زمان پیش‌نمونهٔ اقتصادِ زراعی را ارائه دهند، و نیز هیئت‌های علمیِ مکانیکی که در این حوزه همان کار را انجام دهند، و در این‌هاست که او می‌تواند آزمایش‌ها و ابتکاراتِ خود را به اجرا درآورد. افزون بر این، او می‌تواند هدایت را نیز بر عهده گیرد، دقیقاً از طریقِ همین دپارتمان‌ها و با روشناییِ آن‌ها، از راهِ آموزش، فراخوان‌ها، و قیمت‌های تعیین‌شده؛ همه چیز بر اساسِ قاعدهٔ بنیادینِ ذکر شده، زیرا در غیرِ این صورت او میوه‌های گلخانه‌ای به دست خواهد آورد و ما پیش از آنکه سیب‌زمینیِ سالمی داشته باشیم، باارزش‌ترین آناناس‌ها را خواهیم داشت، و لباس‌های منگوله‌دار و گالون‌دوزی‌شده را خواهیم داشت بی‌آنکه پیراهنِ درستی داشته باشیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "(Die Domänen sind noch ein Ueberrest aus dem beschriebe-nen Zustande, da der Staat ein Bund der Landeigenthümer,und der Regent der größte Gutsbesitzer war). Doch kann erAckerbauschulen haben, die zugleich die Vor-Wirthschaft präsen-sentiren, so wie auch mechanische Kunstdeputationen, die in diesemFache dasselbe leisten, und in diesen kann er seine Versuche undUnternehmungen ausführen. Ausserdem kann er auch leiten, gradevon diesem Departements aus, und mit dem Lichte derselben,durch Belehrung, durch Aufforderungen, und durch aufgestelltePreise; Alles nach der angegebenen Grundregel, denn ausserdemwürde er Treibhausfrüchte erhalten, und wir bekämen die pre-tiösesten Ananas, ehe wir gesunde Kartoffeln hätten, und ga-lonnirte Kleider, ohne dass wir ein tüchtiges Hemd hätten.",
+    "terms_used": [
+      "فراخوان",
+      "بنیاد",
+      "روشنایی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01464",
@@ -25169,8 +25189,15 @@
     "work": "FNW2",
     "edition_ref": "S. 586",
     "de": "In Summa: Alles beruht darauf, daß der Staat 1) ei-nen Begriff vom menschlichen Wohlstande habe, und von denMitteln, denselben zu erhöhen, und von den wichtigen Folgendieser Mittel. 2) Daß er in jedem Zeitpunkte den eigentlichenund wahren Zustand seiner Nation, und ihren Standpunkt injener Rücksicht genau kenne. Das Erste, als ein Apriorisches, ist ihm ohne Zweifel anzumuthen. Das Zweite ergiebt sich ausder Verfassung, indem er den Zustand des Ackerbaues und derGewerbe, und des Resultates derselben, der Handlung, die erselbst treibt, immerfort übersieht, und von Zeit zu Zeit genöthigtist, sich genaue Rechenschaft darüber abzulegen, indem er diePreise der Waaren machen muß. An Gewalt, der National-In-dustrie die Richtung zu geben, fehlt es ihm gar nicht, indemohne seinen Willen keine Hand im Staate zu diesem Zwecke sichregt, und er stets eine Summe von Kräften zur freien Verfü-gung hat, die er auch beliebig vermehren oder vermindern kann.Vor dem Heere der Officianten, und der Arbeit und Schreibereiderselben, die dies herbeiführen würde, fürchte man sich nicht.Es käme noch auf die Berechnung an, um zu zeigen, daß auchin dieser Rücksicht diese Verfassung gegen die gewöhnlichen Staa-ten ersparen würde. Denn eine Arbeit, die in einer bestimmtenOrdnung und Folge einhergeht, und keinen Schritt zurück thut,liefert in kürzerer Zeit ganz ein andres Produkt, als eine solche,bei der es immer stockte und die immer wieder zurücknehmenmuß und ändern, so daß man zuletzt gar nicht weiß, was daübrig bleibt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "خلاصه اینکه: همه‌چیز بر این پایه استوار است که دولت ۱) مفهومی از رفاهِ انسانی داشته باشد، و از ابزارهای ارتقای آن، و از پیامدهای مهمِ این ابزارها. ۲) اینکه در هر مقطع زمانی، وضعیتِ واقعی و حقیقیِ ملتِ خود و جایگاهِ آن را در آن نسبت به دقت بشناسد. موردِ نخست، به عنوانِ امری پیشینی، بی‌شک از او انتظار می‌رود. موردِ دوم از قانون اساسی حاصل می‌شود، چرا که او وضعیتِ کشاورزی، پیشه‌ها و نتایجِ آن‌ها یعنی دادوستدی را که خود هدایت می‌کند، پیوسته از نظر می‌گذراند و هر از چند گاهی ناگزیر است حسابِ دقیقی از آن به دست دهد، از آن رو که باید قیمتِ کالاها را تعیین کند. در قدرت‌بخشیدن و جهت‌دهی به صنعتِ ملی، هیچ‌گونه کاستی‌ای ندارد، چرا که بدونِ ارادهٔ او هیچ دستی در دولت برای این منظور به حرکت درنمی‌آید و او همواره مجموعه‌ای از نیروها را در اختیارِ آزادِ خود دارد که می‌تواند آن‌ها را به دلخواه افزایش یا کاهش دهد. از سپاهِ کارمندانِ رسمی و کار و نامه‌نگاریِ آن‌ها که این امر به بار خواهد آورد، نباید ترسید. تنها محاسبه‌ای لازم بود تا نشان دهد که در این نسبت نیز این قانون اساسی در مقایسه با دولت‌های معمولی پس‌انداز خواهد کرد. زیرا کاری که با نظم و توالیِ مشخصی پیش می‌رود و هیچ گامی به عقب برنمی‌دارد، در زمانی کوتاه‌تر فرآورده‌ای کاملاً متفاوت نسبت به کاری تحویل می‌دهد که در آن همواره وقفه ایجاد می‌شود و پیوسته ناگزیر است عقب‌نشینی کند و تغییر دهد، به‌گونه‌ای که در نهایت آدم اصلاً نمی‌داند چه چیزی باقی می‌ماند.",
+    "status": "ai_reviewed",
+    "de_normalized": "In Summa: Alles beruht darauf, dass der Staat 1) ei-nen Begriff vom menschlichen Wohlstande habe, und von denMitteln, denselben zu erhöhen, und von den wichtigen Folgendieser Mittel. 2) Daß er in jedem Zeitpunkte den eigentlichenund wahren Zustand seiner Nation, und ihren Standpunkt injener Rücksicht genau kenne. Das Erste, als ein Apriorisches, ist ihm ohne Zweifel anzumuthen. Das Zweite ergiebt sich ausder Verfassung, indem er den Zustand des Ackerbaues und derGewerbe, und des Resultates derselben, der Handlung, die erselbst treibt, immerfort übersieht, und von Zeit zu Zeit genöthigtist, sich genaue Rechenschaft darüber abzulegen, indem er diePreise der Waaren machen muß. An Gewalt, der National-In-dustrie die Richtung zu geben, fehlt es ihm gar nicht, indemohne seinen Willen keine Hand im Staate zu diesem Zwecke sichregt, und er stets eine Summe von Kräften zur freien Verfü-gung hat, die er auch beliebig vermehren oder vermindern kann.Vor dem Heere der Officianten, und der Arbeit und Schreibereiderselben, die dies herbeiführen würde, fürchte man sich nicht.Es käme noch auf die Berechnung an, um zu zeigen, dass auchin dieser Rücksicht diese Verfassung gegen die gewöhnlichen Staa-ten ersparen würde. Denn eine Arbeit, die in einer bestimmtenOrdnung und Folge einhergeht, und keinen Schritt zurück thut,liefert in kürzerer Zeit ganz ein andres Produkt, als eine solche,bei der es immer stockte und die immer wieder zurücknehmenmuß und ändern, so dass man zuletzt gar nicht weiß, was daübrig bleibt.",
+    "terms_used": [
+      "مفهوم",
+      "فرآورده",
+      "دولت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01465",
@@ -25178,8 +25205,14 @@
     "work": "FNW2",
     "edition_ref": "S. 587",
     "de": "(Denn bisjetzt ist durchaus nur vom Handel zwischen Bür-gern desselben Staates die Rede gewesen, und wir haben obenwegen der Ausmittelung eines bleibenden Werthes des Metall-geldes auf diesen Abschnitt vertröstet).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(زیرا تا اینجا اکیداً فقط سخن از دادوستد میانِ شهروندانِ همان دولت بوده است و ما در بالا به سببِ تعیینِ ارزشِ پایدارِ پولِ فلزی، شما را به این بخش ارجاع دادیم).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Denn bisjetzt ist durchaus nur vom Handel zwischen Bür-gern desselben Staates die Rede gewesen, und wir haben obenwegen der Ausmittelung eines bleibenden Werthes des Metall-geldes auf diesen Abschnitt vertröstet).",
+    "terms_used": [
+      "دولت",
+      "ارزش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01466",
@@ -25187,8 +25220,14 @@
     "work": "FNW2",
     "edition_ref": "S. 587",
     "de": "1) Was man nicht braucht, ist umsonst zu theuer. Es darfkeine Waare des Auslandes in Umlauf kommen, welche der Staatnicht auf dieser Stufe der Kultur bedarf, und haben soll, undwelche nicht, ganz unabhängig davon, daß sie im Auslande ist,ohne dies in die Berechnung der nothwendigen Gewerbe eingehenmüßte. Alles muß sich naturgemäß entwickeln. Etwas brau-chen wollen, weil man hört, Andre haben es, ist ein Gelü- sten, der Vernunft zuwider; Prahlerei, Eitelkeit, kurz, nichtsAchtbares.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) آنچه نیاز نیست، بی‌جهت گران است. هیچ کالایی از خارج نباید به چرخش و گردش درآید که دولت در این مرحله از فرهنگ و تمدن به آن نیاز ندارد و نباید داشته باشد، و کالایی که کاملاً مستقل از اینکه در خارج قرار دارد، بدونِ آن در محاسبهٔ پیشه‌های ضروری جای نمی‌گرفت. همه‌چیز باید به شکلی طبیعی توسعه یابد. خواستِ نیازمندی به چیزی از آن رو که شنیده می‌شود دیگران آن را دارند، هوس و میلی است ضدِ عقل؛ خودنمایی، غرور و به خلاصه هیچ چیزِ محترمی در آن نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Was man nicht braucht, ist umsonst zu theuer. Es darfkeine Waare des Auslandes in Umlauf kommen, welche der Staatnicht auf dieser Stufe der Kultur bedarf, und haben soll, undwelche nicht, ganz unabhängig davon, dass sie im Auslande ist,ohne dies in die Berechnung der nothwendigen Gewerbe eingehenmüßte. Alles muß sich naturgemäß entwickeln. Etwas brau-chen wollen, weil man hört, Andre haben es, ist ein Gelü- sten, der Vernunft zuwider; Prahlerei, Eitelkeit, kurz, nichtsAchtbares.",
+    "terms_used": [
+      "عقل",
+      "دولت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01467",
@@ -25196,8 +25235,14 @@
     "work": "FNW2",
     "edition_ref": "S. 588",
     "de": "2) Dieser Handel mit dem Auslande muß zurückgeführt wer-den, und Tauschhandel sein. Was sonst? Soll er ein Kau-fen mit Geld sein, so würde der Eine Staat leer an Geld wer-den (im Durchschnitte ist das Metallgeld vertheilt), es sei denn,der Staat habe Bergbau-Ertrag, der über den gewöhnlichenDurchschnitt des Geldes hinausläuft, so ist das Hingeben desedlen Metalls für Waare in der That Tauschhandel, Produk-tenhandel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) این دادوستد با خارج باید بازگردانده شود و دادوستدی پایاپای باشد. چه چیزِ دیگری؟ اگر قرار باشد خرید با پول باشد، یک دولت از پول تهی خواهد شد (به طورِ میانگین پولِ فلزی توزیع شده است)، مگر اینکه دولت درآمدِ معدن‌کاوی‌ای داشته باشد که از میانگینِ معمولِ پول فراتر رود؛ در این صورت، واگذاریِ فلزِ گران‌بها در قبالِ کالا در واقع همان دادوستدِ پایاپای و دادوستدِ فرآورده‌هاست.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Dieser Handel mit dem Auslande muß zurückgeführt wer-den, und Tauschhandel sein. Was sonst? Soll er ein Kau-fen mit Geld sein, so würde der Eine Staat leer an Geld wer-den (im Durchschnitte ist das Metallgeld vertheilt), es sei denn,der Staat habe Bergbau-Ertrag, der über den gewöhnlichenDurchschnitt des Geldes hinausläuft, so ist das Hingeben desedlen Metalls für Waare in der That Tauschhandel, Produk-tenhandel.",
+    "terms_used": [
+      "فرآورده",
+      "دولت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01468",
@@ -25205,8 +25250,14 @@
     "work": "FNW2",
     "edition_ref": "S. 588",
     "de": "3) Beiden Theilen muß nach unserm Maaßstabe die Waare,die sie im Tausche erhalten, dadurch wohlfeiler werden, d. i. mitweniger Aufwand von Zeit in dem verkaufenden Staate erzeugtwerden, als sie es in dem kaufenden könnte. Und dies muß derFall von beiden Seiten sein. (Dies kann geschehen durch klima-tische Vortheile, durch besondere Richtung einer Nation auf einegewisse Kunstfertigkeit u. dergl.). Es versteht sich, den weiterenTransport noch abgerechnet. Auch abgerechnet einen andren Nach-theil (wovon sogleich), muß der Gedanke dieses Handels und dieSorge dafür sich begründen, und bezahlen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) بر اساسِ معیارِ ما، کالایی که هر دو طرف در دادوستد دریافت می‌کنند باید از این طریق ارزان‌تر باشد، یعنی با صرفِ زمانِ کمتری در دولتِ فروشنده تولید شده باشد تا اینکه در دولتِ خریدار می‌توانست تولید شود. و این باید از هر دو سو وضعیتِ کار باشد. (این امر می‌تواند از طریقِ مزایای اقلیمی، جهت‌گیریِ ویژهٔ یک ملت به سوی هنرورزیِ خاص و امثالِ آن رخ دهد). ناگفته پیداست، با کسر کردنِ حمل‌ونقلِ بیشتر. همچنین با کسر کردنِ زیانی دیگر (که بلافاصله از آن سخن خواهیم گفت)، اندیشهٔ این دادوستد و مراقبت از آن باید بنیاد یابد و هزینهٔ آن پرداخت شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Beiden Teilen muß nach unserm Maßstabe die Waare,die sie im Tausche erhalten, dadurch wohlfeiler werden, d. i. mitweniger Aufwand von Zeit in dem verkaufenden Staate erzeugtwerden, als sie es in dem kaufenden könnte. Und dies muß derFall von beiden Seiten sein. (Dies kann geschehen durch klima-tische Vortheile, durch besondere Richtung einer Nation auf einegewisse Kunstfertigkeit u. dergl.). Es versteht sich, den weiterenTransport noch abgerechnet. Auch abgerechnet einen andren Nach-theil (wovon sogleich), muß der Gedanke dieses Handels und dieSorge dafür sich begründen, und bezahlen.",
+    "terms_used": [
+      "بنیاد",
+      "دولت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01469",
@@ -25214,8 +25265,15 @@
     "work": "FNW2",
     "edition_ref": "S. 588",
     "de": "Folgerung. Dieser geringere Aufwand an Arbeit ist derNationalwohlstand der beiden handelnden Staaten. Diesen tau-schen sie jetzt aus mit Gewinn für beide, zu beiderseitigem hö-heren Nationalwohlstand. Denn dieses ist der Handelsgewinn,Erhöhung des Weltwohlstandes durch den Handel der Staatenund Theilung des Nationalwohlstandes, der hervorgeht aus die-ser Theilung nach demselben Gesetze, wie aus der Theilung derArbeitszweige im Staate der Nationalwohlstand entstand. Unterdieser Bedingung ist also die Idee des Handels höchst bedeutend:und daher die Begeisterung für denselben. Man wirft mir mitUnrecht vor, ich sei ein Feind des Handels; Sie hören es ja,wie ich es bin.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نتیجه. این صرفِ کارِ کمتر، همان رفاهِ ملیِ دو دولتِ دادوستدکننده است. آن‌ها اکنون این را با سود برای هر دو، به سوی رفاهِ ملیِ عالیِ دوجانبه مبادله می‌کنند. زیرا این همان سودِ تجاری است: افزایشِ رفاهِ جهانی از طریقِ تجارتِ دولت‌ها و تقسیمِ رفاهِ ملی که از این تقسیم، بر اساسِ همان قانون ناشی می‌شود که رفاهِ ملی از تقسیمِ شاخه‌های کار در دولت پدید آمد. بنابراین، تحتِ این شرط، ایدهٔ تجارت بسیار معنادار است: و از این روست شور و اشتیاق برای آن. به ناحق به من نسبت می‌دهند که من دشمنِ تجارت هستم؛ شما خود می‌شنوید که چگونه [دوستِ آن] هستم.",
+    "status": "ai_draft",
+    "de_normalized": "Folgerung. Dieser geringere Aufwand an Arbeit ist derNationalwohlstand der beiden handelnden Staaten. Diesen tau-schen sie jetzt aus mit Gewinn für beide, zu beiderseitigem hö-heren Nationalwohlstand. Denn dieses ist der Handelsgewinn,Erhöhung des Weltwohlstandes durch den Handel der Staatenund Teilung des Nationalwohlstandes, der hervorgeht aus die-ser Teilung nach demselben Gesetze, wie aus der Teilung derArbeitszweige im Staate der Nationalwohlstand entstand. Unterdieser Bedingung ist also die Idee des Handels höchst bedeutend:und daher die Begeisterung für denselben. Man wirft mir mitUnrecht vor, ich sei ein Feind des Handels; Sie hören es ja,wie ich es bin.",
+    "terms_used": [
+      "Idee",
+      "Nationalwohlstand",
+      "Handel"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01470",
@@ -25223,8 +25281,14 @@
     "work": "FNW2",
     "edition_ref": "S. 588",
     "de": "4) Diese erforderlichen Berechnungen, ob es nöthig sei, einProdukt vom Auslande einzutauschen, und ob man es wohlfeilerdadurch haben kann, als wenn man es selbst verfertigt, kannnur der Staat machen, der das Ganze übersieht. Also der aus-aus: wärtige Handel fällt ganz ihm anheim, so wie aller Handel.Daß er nicht des Gewinns bedarf, also die Preise zu stellen hat,wie sie seinen sonstigen Berechnungen gemäß sind, versteht sich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) این محاسباتِ لازم که آیا لازم است کالایی از خارج مبادله شود و آیا از این طریق می‌توان آن را ارزان‌تر از زمانی که خود آن را می‌سازیم به دست آورد، تنها توسطِ دولتی انجام می‌شود که کل را زیرِ نظر دارد. بنابراین تجارتِ خارجی کاملاً به عهدهٔ او می‌افتد، همان‌طور که تمامِ تجارت [چنین است]. ناگفته پیداست که او نیازی به سود ندارد، بنابراین باید قیمت‌ها را چنان تعیین کند که با سایر محاسباتِ او مطابقت داشته باشند.",
+    "status": "ai_draft",
+    "de_normalized": "4) Diese erforderlichen Berechnungen, ob es nöthig sei, einProdukt vom Auslande einzutauschen, und ob man es wohlfeilerdadurch haben kann, als wenn man es selbst verfertigt, kannnur der Staat machen, der das Ganze übersieht. Also der aus-aus: wärtige Handel fällt ganz ihm anheim, so wie aller Handel.Daß er nicht des Gewinns bedarf, also die Preise zu stellen hat,wie sie seinen sonstigen Berechnungen gemäß sind, versteht sich.",
+    "terms_used": [
+      "Staat",
+      "Handel"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01471",
@@ -25232,8 +25296,15 @@
     "work": "FNW2",
     "edition_ref": "S. 589",
     "de": "5) Jedoch wird der handelnde Staat und seine Nation dadurchabhängig von einer Macht, die nicht in seiner Gewalt steht, indoppelter Hinsicht: theils in Erlangung der Waare, die ernimmt. Die Nation gewöhnt sich an dieselbe, der freie Staathebt den Handel auf, und den Bürgern ist ihr Recht genom-men. Theils im Absatze der Waare, die er dagegen giebt. DieArbeit der Bürger ist auf den Absatz an das Ausland berechnet.Wenn nun der Handel aufhört, so wird diesen für das Auslandarbeitenden Bürgern ihre Nahrung entzogen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) با وجود این، دولتِ دادوستدکننده و ملتِ آن از این طریق، در دو وجه به قدرتی وابسته می‌شوند که در اختیارِ آن نیست: نخست در به‌دست‌آوردنِ کالایی که [دولت] آن را می‌گیرد. ملت به آن عادت می‌کند، دولتِ آزاد تجارت را متوقف می‌کند، و حق از شهروندان سلب می‌شود. دوم در فروشِ کالایی که [دولت] در ازای آن می‌دهد. کارِ شهروندان بر اساسِ فروش به خارج محاسبه شده است. حال اگر تجارت متوقف شود، خوراک از این شهروندانی که برای خارج کار می‌کنند، سلب می‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "5) Jedoch wird der handelnde Staat und seine Nation dadurchabhängig von einer Macht, die nicht in seiner Gewalt steht, indoppelter Hinsicht: theils in Erlangung der Waare, die ernimmt. Die Nation gewöhnt sich an dieselbe, der freie Staathebt den Handel auf, und den Bürgern ist ihr Recht genom-men. Teils im Absatze der Waare, die er dagegen giebt. DieArbeit der Bürger ist auf den Absatz an das Ausland berechnet.Wenn nun der Handel aufhört, so wird diesen für das Auslandarbeitenden Bürgern ihre Nahrung entzogen.",
+    "terms_used": [
+      "Recht",
+      "Staat",
+      "Nation"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01472",
@@ -25241,8 +25312,15 @@
     "work": "FNW2",
     "edition_ref": "S. 589",
     "de": "Gegen das Erste müßte sich der Staat also schützen: er müßtejede Waare denn doch im Lande verfertigen lassen, die Cours hat;er müßte keinen in das System einschlagenden Arbeitszweig ganzeingehen lassen. a) Zur Ausmittelung des wahren Preises, dendiese Waare haben würde, wenn man sie im Lande verfertigte.b) Damit, wenn der Fall eintritt, daß das Ausland dieselbenicht mehr austauschen will, dieser Zweig nur stärker besetzt zuwerden braucht. c) Die durch solche Stockung des Handels ent-stehenden theureren Preise können auf zwei Weisen vermiedenwerden. Entweder, daß der Staat, um den Preis des Auslan-des verkaufend, sie theurer einkauft, als verkauft. (Ein Rest deralten Denkart würde sein, wenn man mir einwürfe, daß derStaat ja dabei verlöre. Ist denn unser Staat so ein armer,bedrängter, und stets auf dem halben Bankerutte stehender? Ichdenke, er wird es wohl an den Abgaben wieder einziehen, waser verliert). Oder, was ich für besser halten würde (falls nurder Schleichhandel der Privatpersonen zu verhüten ist), er ver-kauft die Waare um den Preis, um den sie im Lande gewonnenwerden würde. Da bedarf es auf den Fall des Stockens desauswärtigen Handels keine Veränderung des Preises. Da ziehter also den Handelsgewinn. Was soll er denn damit machen?Er wird ihn darum wohl an den Abgaben schwinden lassen, undso wird allerdings auf dieselbe Weise die Vermehrung des Natio-nalwohlstandes durch den Handel eingetreten sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دولت باید در برابرِ امرِ نخست از خود محافظت کند: او باید هر کالایی را که نرخ دارد، به هر حال در داخلِ کشور بگذارد ساخته شود؛ او نباید اجازه دهد هیچ شاخهٔ کاریِ مرتبط با این سیستم کاملاً از بین برود. الف) برای به‌دست‌آوردنِ قیمتِ واقعی‌ای که این کالا می‌داشت، اگر انسان آن را در کشور می‌ساخت. ب) تا اینکه اگر این وضعیت رخ دهد که خارج دیگر نخواهد آن را مبادله کند، این شاخه تنها نیاز به اشغالِ قوی‌تر داشته باشد. ج) قیمت‌های گران‌تری که از چنین ایستاییِ تجارت پدید می‌آیند، می‌توانند به دو روش اجتناب شوند. نخست اینکه دولت، به منظورِ فروش به قیمتِ خارج، آن را گران‌تر از آنچه می‌فروشد، بخرد. (اگر کسی به من خرده بگیرد که دولت از این طریق ضرر می‌کند، این بقایای طرز تفکرِ کهنه خواهد بود. آیا دولتِ ما چنین دولتِ فقیر، دردمند و همیشه در آستانهٔ ورشکستگی‌ای است؟ من فکر می‌کنم او آنچه را که از دست می‌دهد، احتمالاً دوباره از طریقِ مالیات‌ها وصول خواهد کرد). یا آنچه من بهتر می‌دانم (مشروط بر اینکه تنها از قاچاقِ اشخاصِ خصوصی جلوگیری شود)، او کالا را به همان قیمتی می‌فروشد که در داخلِ کشور به دست می‌آمد. در آن صورت، در صورتِ ایستاییِ تجارتِ خارجی، هیچ تغییری در قیمت لازم نیست. بنابراین در اینجا او سودِ تجاری را برمی‌دارد. پس او باید با آن چه کند؟ او احتمالاً آن را از طریقِ مالیات‌ها محو خواهد کرد، و بدین سان افزایشِ رفاهِ ملی به یقین از همان راهِ تجارت تحقق یافته خواهد بود.",
+    "status": "ai_draft",
+    "de_normalized": "Gegen das Erste müßte sich der Staat also schützen: er müßtejede Waare denn doch im Lande verfertigen lassen, die Cours hat;er müßte keinen in das System einschlagenden Arbeitszweig ganzeingehen lassen. a) Zur Ausmittelung des wahren Preises, dendiese Waare haben würde, wenn man sie im Lande verfertigte.b) Damit, wenn der Fall eintritt, dass das Ausland dieselbenicht mehr austauschen will, dieser Zweig nur stärker besetzt zuwerden braucht. c) Die durch solche Stockung des Handels ent-stehenden theureren Preise können auf zwei Weisen vermiedenwerden. Entweder, dass der Staat, um den Preis des Auslan-des verkaufend, sie theurer einkauft, als verkauft. (Ein Rest deralten Denkart würde sein, wenn man mir einwürfe, dass derStaat ja dabei verlöre. Ist denn unser Staat so ein armer,bedrängter, und stets auf dem halben Bankerutte stehender? Ichdenke, er wird es wohl an den Abgaben wieder einziehen, waser verliert). Oder, was ich für besser halten würde (falls nurder Schleichhandel der Privatpersonen zu verhüten ist), er ver-kauft die Waare um den Preis, um den sie im Lande gewonnenwerden würde. Da bedarf es auf den Fall des Stockens desauswärtigen Handels keine Veränderung des Preises. Da ziehter also den Handelsgewinn. Was soll er denn damit machen?Er wird ihn darum wohl an den Abgaben schwinden lassen, undso wird allerdings auf dieselbe Weise die Vermehrung des Natio-nalwohlstandes durch den Handel eingetreten sein.",
+    "terms_used": [
+      "Staat",
+      "Handel",
+      "Nationalwohlstand"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01473",
@@ -25250,8 +25328,13 @@
     "work": "FNW2",
     "edition_ref": "S. 590",
     "de": "Was das Zweite, die Stockung des Absatzes, betrifft, somuß er diese Arbeitszweige um so viel eingehen lassen, als siefür den Absatz an das Ausland arbeiteten. Für's Erste sogarnoch Etwas mehr, um den Ueberschuß, den die, die nun einmalnichts Andres arbeiten können, liefern, zu übertragen. Ich hoffe,die Waaren halten sich; von dieser Natur sind sie allerdings, dasie im auswärtigen Handel eintreten. Sollte Etwas dabei ver-loren gehen, so muß der Gewinn des Handels auch dieses Wag-niß übertragen. Dies war der oben (S. 588. № 3.) angedeu-tete Nachtheil, der hier erledigt ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در آنچه به دومین مورد، یعنی ایستاییِ فروش مربوط می‌شود، او باید اجازه دهد این شاخه‌های کار به همان میزانی از بین بروند که آن‌ها برای فروش به خارج کار می‌کردند. حتی برای بارِ نخست کمی بیشتر، تا مازادی را که کسانی که اکنون دیگر نمی‌توانند کارِ دیگری بکارند، تحویل می‌دهند، منتقل کند. من امیدوارم کالاها دوام بیاورند؛ آن‌ها از این طبیعت هستند که در تجارتِ خارجی وارد می‌شوند. اگر چیزی در این میان از دست برود، سودِ تجارت باید این ریسک را نیز پوشش دهد. این همان زیانی بود که در بالا (ص ۵۸۸، شماره ۳) به آن اشاره شد و در اینجا حل و فصل شد.",
+    "status": "ai_draft",
+    "de_normalized": "Was das Zweite, die Stockung des Absatzes, betrifft, somuß er diese Arbeitszweige um so viel eingehen lassen, als siefür den Absatz an das Ausland arbeiteten. Für's Erste sogarnoch Etwas mehr, um den Ueberschuß, den die, die nun einmalnichts Andres arbeiten können, liefern, zu übertragen. Ich hoffe,die Waaren halten sich; von dieser Natur sind sie allerdings, dasie im auswärtigen Handel eintreten. Sollte Etwas dabei ver-loren gehen, so muß der Gewinn des Handels auch dieses Wag-niß übertragen. Dies war der oben (S. 588. № 3.) angedeu-tete Nachtheil, der hier erledigt ist.",
+    "terms_used": [
+      "Handel"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01474",
@@ -25259,8 +25342,13 @@
     "work": "FNW2",
     "edition_ref": "S. 590",
     "de": "Man setze, daß einer der handelnden Staaten solches Me-tallgeld führt, so ist das Verhältniß dies: was die Waare, dieich im Tausch erhalte, in Geld werth ist, das ist auch die Waareeines Landes, die ich dagegen austausche, werth, und da diese,zu dem Scheffel Korn, und der Scheffel Korn zu allen andernWaaren ein bestimmtes Verhältniß hat, so ist der Scheffel Kornso viel im Gelde werth, als diese Waare gegen den ScheffelKorn werth ist. Dieser Preis ist der ganz richtige. Ich kannallen meinen Bürgern, die Geld haben, erlauben, den auswär-tigen Handel selbst zu führen, falls ich um den Preis des Aus-landes verkaufe. Was im Auslande mit Vortheil zu kaufen ist,verkaufe ich eben so: was nicht mit Vortheil zu kaufen ist, wer-den sie da nicht holen, sondern, denk ich, lieber im Inlande,wo es wohlfeiler ist. So wird das Metallgeld zum unnützenLiegen verurtheilt, und dem Staate zum Austausche, eben umden rechten Preis im Landgelde nach und nach zugeführt werden.Es wird nun Waare, und wir haben eine treffliche Waare ge-wonnen, für den Privatmann, der sie bezahlen kann, und aufdie Ewigkeit seiner Familie rechnet, oder auch für den ewigenStaat, der diese Rechnung mit mehr Sicherheit macht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فرض کنید یکی از دولت‌های دادوستدکننده چنین پولِ فلزی‌ای را به کار ببرد، نسبت چنین خواهد بود: آنچه کالایی که من در دادوستد دریافت می‌کنم به پول می‌ارزد، کالای کشوری نیز که من در ازای آن مبادله می‌کنم به همان اندازه می‌ارزد، و از آنجا که این کالا با بوشِ گندم، و بوشِ گندم با تمامِ کالاهای دیگر نسبتِ مشخصی دارد، پس بوشِ گندم به همان اندازه به پول می‌ارزد که این کالا در برابرِ بوشِ گندم می‌ارزد. این قیمت کاملاً درست است. من می‌توانم به تمامِ شهروندانم که پول دارند اجازه دهم خودشان تجارتِ خارجی را هدایت کنند، مشروط بر اینکه به قیمتِ خارج بفروشم. آنچه را می‌توان با سود خرید، به همان شکل می‌فروشم: آنچه را نمی‌توان با سود خرید، آن‌ها از آنجا نخواهند آورد، بلکه گمان می‌کنم ترجیح می‌دهند در داخلِ کشور، جایی که ارزان‌تر است، تهیه کنند. بدین ترتیب، پولِ فلزی به ماندنِ بی‌فایده محکوم می‌شود، و به تدریج برای دادوستد، دقیقاً به منظورِ [تأمینِ] قیمتِ درست در پولِ ملی، به دولت تحویل داده خواهد شد. اینک کالا می‌شود، و ما کالایی عالی به دست آورده‌ایم، برای فردِ خصوصی‌ای که می‌تواند آن را بپردازد و روی ابدیتِ خانواده‌اش حساب می‌کند، یا همچنین برای دولتِ جاودانی که این حساب را با امنیتِ بیشتری انجام می‌دهد.",
+    "status": "ai_draft",
+    "de_normalized": "Man setze, dass einer der handelnden Staaten solches Me-tallgeld führt, so ist das Verhältniß dies: was die Waare, dieich im Tausch erhalte, in Geld werth ist, das ist auch die Waareeines Landes, die ich dagegen austausche, werth, und da diese,zu dem Scheffel Korn, und der Scheffel Korn zu allen andernWaaren ein bestimmtes Verhältniß hat, so ist der Scheffel Kornso viel im Gelde werth, als diese Waare gegen den ScheffelKorn werth ist. Dieser Preis ist der ganz richtige. Ich kannallen meinen Bürgern, die Geld haben, erlauben, den auswär-tigen Handel selbst zu führen, falls ich um den Preis des Aus-landes verkaufe. Was im Auslande mit Vortheil zu kaufen ist,verkaufe ich eben so: was nicht mit Vortheil zu kaufen ist, wer-den sie da nicht holen, sondern, denk ich, lieber im Inlande,wo es wohlfeiler ist. So wird das Metallgeld zum unnützenLiegen verurtheilt, und dem Staate zum Austausche, eben umden rechten Preis im Landgelde nach und nach zugeführt werden.Es wird nun Waare, und wir haben eine treffliche Waare ge-wonnen, für den Privatmann, der sie bezahlen kann, und aufdie Ewigkeit seiner Familie rechnet, oder auch für den ewigenStaat, der diese Rechnung mit mehr Sicherheit macht.",
+    "terms_used": [
+      "Staat"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01475",
@@ -25268,8 +25356,13 @@
     "work": "FNW2",
     "edition_ref": "S. 591",
     "de": "Kehren wir jetzt zu unsrer ursprünglichen Untersuchung überden Eigenthumsvertrag zurück.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون به پژوهشِ نخستینِ خود دربارهٔ قراردادِ ملکی بازمی‌گردیم.",
+    "status": "ai_draft",
+    "de_normalized": "Kehren wir jetzt zu unsrer ursprünglichen Untersuchung überden Eigenthumsvertrag zurück.",
+    "terms_used": [
+      "Eigentum"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01476",
@@ -25277,8 +25370,15 @@
     "work": "FNW2",
     "edition_ref": "S. 591",
     "de": "Es hat sich uns ein Eigenthum ergeben von sehr verschiede-ner Natur: relatives und absolutes. Der Staat hat Jedem seinTheil Arbeit als Eigenthum, aber nur als relatives Eigenthum,für die ausschließliche Bearbeitung zugetheilt; dem Landmannseinen Acker, dem Künstler sein Gewerbe. Er nimmt immerfortalles Uebriggebliebene von dem eigenen Bedürfnisse, die Produktedes Producenten, und die Fabrikate und Arbeit des Künstlers inAnspruch für den nothwendigen Tausch, zufolge des im Staats-vertrage enthaltenen Grundsatzes: Jeder muß leben könnendurch seine Arbeit und muß arbeiten, um leben zu können. Solange also Korn beim Landbauer und Tuch beim Tuchmacher ist,muß getauscht werden. Nun aber ist jedem Bürger, der seineAbgaben an den Staat richtig bezahlt hat, das absolute unein-geschränkte Eigenthum dessen, was ihm übrig bleibt zufolge desStaatsvertrages, zugesichert.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مالکیتی با طبیعتِ بسیار متفاوت بر ما آشکار شده است: نسبی و مطلق. دولت سهمِ کارِ هر کس را به عنوانِ ملک، اما صرفاً به عنوانِ ملکی نسبی، برای کارِ انحصاری تخصیص داده است؛ به کشاورز کشتزارش را، به پیشه‌ور پیشه‌اش را. او پیوسته تمامِ باقیماندهٔ نیازِ شخصی، محصولاتِ تولیدگر، و مصنوعات و کارِ پیشه‌ور را برای دادوستدِ ضروری مطالبه می‌کند، پیروِ اصلِ بنیادینی که در قراردادِ دولتی گنجانده شده است: هر کس باید بتواند از طریقِ کارِ خود زندگی کند و باید کار کند تا بتواند زندگی کند. بنابراین مادامی که گندم نزدِ کشاورز است و پارچه نزدِ پارچه‌باف، باید دادوستد انجام گیرد. اما اکنون به هر شهروندی که مالیات‌های خود را به دولت به درستی پرداخت کرده است، مالکیتِ مطلقِ بی‌چون‌وچرا و نامحدودی از آنچه پیروِ قراردادِ دولتی برایش باقی می‌ماند، تضمین شده است.",
+    "status": "ai_draft",
+    "de_normalized": "Es hat sich uns ein Eigenthum ergeben von sehr verschiede-ner Natur: relatives und absolutes. Der Staat hat Jedem seinTeil Arbeit als Eigenthum, aber nur als relatives Eigenthum,für die ausschließliche Bearbeitung zugetheilt; dem Landmannseinen Acker, dem Künstler sein Gewerbe. Er nimmt immerfortalles Uebriggebliebene von dem eigenen Bedürfnisse, die Produktedes Producenten, und die Fabrikate und Arbeit des Künstlers inAnspruch für den nothwendigen Tausch, zufolge des im Staats-vertrage enthaltenen Grundsatzes: Jeder muß leben könnendurch seine Arbeit und muß arbeiten, um leben zu können. Solange also Korn beim Landbauer und Tuch beim Tuchmacher ist,muß getauscht werden. Nun aber ist jedem Bürger, der seineAbgaben an den Staat richtig bezahlt hat, das absolute unein-geschränkte Eigenthum dessen, was ihm übrig bleibt zufolge desStaatsvertrages, zugesichert.",
+    "terms_used": [
+      "Grundsatz",
+      "Eigentum",
+      "Staat"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01477",
@@ -25286,8 +25386,17 @@
     "work": "FNW2",
     "edition_ref": "S. 591",
     "de": "Aber der Staat nimmt jenes Uebriggebliebene nicht in Ab-sicht seiner Form als Uebriggebliebenes und Eigenthum in An-spruch, sondern um der Materie willen, weil an der MaterieAlle Anspruch haben, indem sie für die Erhaltung des LebensAller nothwendig ist. Die Form dagegen ist sein, die Freiheitvon der Arbeit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما دولت آن باقی‌مانده را نه به اعتبارِ صورتِ آن به عنوانِ چیزی باقی‌مانده و ملک مطالبه می‌کند، بلکه به خاطرِ مادهٔ آن، زیرا همه بر سرِ ماده ادعا دارند، چرا که آن برای بقای زندگیِ همگان ضروری است. در مقابل، صورت از آنِ اوست، آزادی از کار.",
+    "status": "ai_draft",
+    "de_normalized": "Aber der Staat nimmt jenes Uebriggebliebene nicht in Ab-sicht seiner Form als Uebriggebliebenes und Eigenthum in An-spruch, sondern um der Materie willen, weil an der MaterieAlle Anspruch haben, indem sie für die Erhaltung des LebensAller nothwendig ist. Die Form dagegen ist sein, die Freiheitvon der Arbeit.",
+    "terms_used": [
+      "Staat",
+      "Eigenthum",
+      "Materie",
+      "Form",
+      "Freiheit"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01478",
@@ -25295,8 +25404,20 @@
     "work": "FNW2",
     "edition_ref": "S. 591",
     "de": "Es müßten daher Form und Materie geschieden werden, undder Staat müßte die Materie in Anspruch nehmen können, ohnedadurch die Form zu berühren. Es müßte also eine bloße Formdes Eigenthums, ein bloßes Zeichen desselben geben, das allesNützliche und Zweckmäßige im Staate bezeichnete, ohne doch selbstdie geringste Zweckmäßigkeit zu haben, indem es ausserdem derStaat für den öffentlichen Gebrauch in Anspruch zu nehmen be-rechtigt sein würde. Dies ist aber das Geld; dieses Geld, dasJeder für seine Arbeit erhält, ist nun sein absolutes und reinesEigenthum: die Freiheit, seine Freiheit zu brauchen, wie erwill, auf welches absolute Eigenthum der Staat gar keinRecht mehr hat. Jedes Stück Geld, das ich besitze, ist zugleichdas Zeichen, daß ich allen meinen bürgerlichen Verbindlichkeiten ein Genüge gethan habe. Ich bin hierüber der Aufsicht desStaates gänzlich entzogen. Abgaben vom Geldbesitze sindvöllig absurd; alles Geld ist seiner Natur nach schon vergeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین باید صورت و ماده از یکدیگر تفکیک شوند و دولت باید بتواند ماده را مطالبه کند بدون آنکه از این طریق صورت را دستخوشِ تغییر کند. پس باید صورتِ صرفی از ملک، یعنی نشانهٔ محضِ آن وجود می‌داشت که همهٔ امورِ مفید و غایت‌مند را در دولت نشانه‌گذاری کند، بی‌آنکه خود کمترین غایت‌مندی‌ای داشته باشد، در حالی که دولت علاوه بر این مجاز خواهد بود آن را برای استفادهٔ عمومی مطالبه کند. اما این همان پول است؛ این پولی که هر کس برای کارِ خود دریافت می‌کند، اکنون ملکِ مطلق و نابِ اوست: آزادیِ به کارگیریِ آزادیِ خویش، هر طور که بخواهد، و دولت دیگر هیچ‌گونه حقی بر این ملکِ مطلق ندارد. هر قطعه پولی که در اختیار دارم، هم‌زمان نشانهٔ آن است که من تعهداتِ مدنیِ خود را به کمال به انجام رسانیده‌ام. من از نظارتِ دولت در این باب کاملاً معاف شده‌ام. مالیات‌ستانی از داراییِ نقدی کاملاً مضحک است؛ همهٔ پول بنا به طبیعتِ خود از پیش واگذار شده است.",
+    "status": "ai_draft",
+    "de_normalized": "Es müßten daher Form und Materie geschieden werden, undder Staat müßte die Materie in Anspruch nehmen können, ohnedadurch die Form zu berühren. Es müßte also eine bloße Formdes Eigenthums, ein bloßes Zeichen desselben geben, das allesNützliche und Zweckmäßige im Staate bezeichnete, ohne doch selbstdie geringste Zweckmäßigkeit zu haben, indem es ausserdem derStaat für den öffentlichen Gebrauch in Anspruch zu nehmen be-rechtigt sein würde. Dies ist aber das Geld; dieses Geld, dasJeder für seine Arbeit erhält, ist nun sein absolutes und reinesEigenthum: die Freiheit, seine Freiheit zu brauchen, wie erwill, auf welches absolute Eigenthum der Staat gar keinRecht mehr hat. Jedes Stück Geld, das ich besitze, ist zugleichdas Zeichen, dass ich allen meinen bürgerlichen Verbindlichkeiten ein Genüge gethan habe. Ich bin hierüber der Aufsicht desStaates gänzlich entzogen. Abgaben vom Geldbesitze sindvöllig absurd; alles Geld ist seiner Natur nach schon vergeben.",
+    "terms_used": [
+      "Form",
+      "Materie",
+      "Staat",
+      "Zweckmäßigkeit",
+      "Eigenthum",
+      "Geld",
+      "Freiheit",
+      "Recht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01479",
@@ -25304,8 +25425,15 @@
     "work": "FNW2",
     "edition_ref": "S. 592",
     "de": "Der Staat ist zufolge des Bürgervertrags schuldig, das ab-solute Eigenthum zu schützen, und Jedem die Sicherheit dessel-ben zu garantiren. Nun sind aber alle diese Dinge, die wirals absolutes Eigenthum bezeichnet haben, und besonders das Geldvon der Art, daß das Eigenthum davon in Beziehung auf ein-zelne Personen gar nicht bestimmt werden kann. Wie dieser be-stimmte Thaler mein gehöre und keinem Andern, läßt sich nichtentscheiden; denn alle Thaler sehen einander gleich, und sollenes, weil sie bestimmt sind, ihre Eigenthümer ohne weitere For-malität zu wechseln.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دولت پیروِ قراردادِ شهروندی موظف است از ملکِ مطلق محافظت کند و امنیتِ آن را به هر کس تضمین نماید. اما اکنون همهٔ این چیزهایی که ما آن‌ها را به عنوانِ ملکِ مطلق توصیف کرده‌ایم، و به ویژه پول، از چنان سنخی هستند که ملکِ حاصل از آن‌ها در رابطه با اشخاصِ فردی به هیچ وجه قابلِ تعیین نیست. اینکه این تالرِ مشخص متعلق به من است و نه به هیچ‌کسِ دیگر، قابلِ تشخیص نیست؛ زیرا همهٔ تالرها شبیهِ یکدیگرند و باید چنین باشند، چرا که مقرر شده‌اند بدونِ تشریفاتِ بیشتر، صاحبانِ خود را تغییر دهند.",
+    "status": "ai_draft",
+    "de_normalized": "Der Staat ist zufolge des Bürgervertrags schuldig, das ab-solute Eigenthum zu schützen, und Jedem die Sicherheit dessel-ben zu garantiren. Nun sind aber alle diese Dinge, die wirals absolutes Eigenthum bezeichnet haben, und besonders das Geldvon der Art, dass das Eigenthum davon in Beziehung auf ein-zelne Personen gar nicht bestimmt werden kann. Wie dieser be-stimmte Thaler mein gehöre und keinem Andern, läßt sich nichtentscheiden; denn alle Thaler sehen einander gleich, und sollenes, weil sie bestimmt sind, ihre Eigenthümer ohne weitere For-malität zu wechseln.",
+    "terms_used": [
+      "Staat",
+      "Bürgervertrag",
+      "Eigenthum"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01480",
@@ -25313,8 +25441,15 @@
     "work": "FNW2",
     "edition_ref": "S. 592",
     "de": "Auch kann der Staat gar nicht Notiz davon nehmen, wieviel baares Geld u. dergl. Jeder besitze, und wenn er könnte,darf er nicht, der Staatsbürger braucht dieses nicht zu dulden;denn er ist in dieser Rücksicht über alle Aufsicht des Staateshinaus. Wie soll nun der Staat schützen, was er nicht kennt,noch kennen soll, und was seiner Natur nach ganz unbestimmbarist? Er müßte es unbestimmt, d. i. überhaupt schützen.Zu diesem Behuf aber müßte es an etwas Bestimmtes ange-knüpft und damit unzertrennlich verbunden werden, welches, dadiese Gegenstände ihr ganz eignes, und ihnen allein zukommen-des Recht haben, ausdrücklich als Inbegriff alles absoluten, demStaate selbst unverletzlichen und seiner Aufsicht gänzlich entzoge-nen Eigenthums wäre. Dieses Bestimmte müßte ein solches sein,das sichtbar, bekannt, und durch die Person des Eigenthümersbestimmbar wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین دولت اصلاً نمی‌تواند آگاهی یابد که هر کس چه مقدار پولِ نقد و امثال آن در اختیار دارد، و اگر هم می‌توانست، اجازه ندارد، و شهروند نیازی ندارد این را تحمل کند؛ زیرا او در این رابطه فراتر از هرگونه نظارتِ دولت قرار دارد. حال دولت چگونه باید از چیزی محافظت کند که نه آن را می‌شناسد و نه باید بشناسد، و بنا به طبیعتِ خود کاملاً نامشخص است؟ او باید از آن به گونه‌ای نامشخص، یعنی به‌طور کلی محافظت کند. اما بدین منظور باید به چیزی مشخص پیوند زده شود و با آن به گونه‌ای تفکیک‌ناپذیر متصل گردد که، از آنجا که این موضوعات دارایِ حقِ کاملاً ویژه و مختصِ به خود هستند، صراحتاً به عنوانِ مجموعهٔ تمامِ ملکِ مطلقی تلقی شود که برای خودِ دولت مصون‌ازتعرض و کاملاً به دور از نظارتِ آن است. این چیزِ مشخص باید چنان باشد که مرئی، شناخته‌شده و از طریقِ شخصِ مالک قابلِ تعیین باشد.",
+    "status": "ai_draft",
+    "de_normalized": "Auch kann der Staat gar nicht Notiz davon nehmen, wieviel baares Geld u. dergl. Jeder besitze, und wenn er könnte,darf er nicht, der Staatsbürger braucht dieses nicht zu dulden;denn er ist in dieser Rücksicht über alle Aufsicht des Staateshinaus. Wie soll nun der Staat schützen, was er nicht kennt,noch kennen soll, und was seiner Natur nach ganz unbestimmbarist? Er müßte es unbestimmt, d. i. überhaupt schützen.Zu diesem Behuf aber müßte es an etwas Bestimmtes ange-knüpft und damit unzertrennlich verbunden werden, welches, dadiese Gegenstände ihr ganz eignes, und ihnen allein zukommen-des Recht haben, ausdrücklich als Inbegriff alles absoluten, demStaate selbst unverletzlichen und seiner Aufsicht gänzlich entzoge-nen Eigenthums wäre. Dieses Bestimmte müßte ein solches sein,das sichtbar, bekannt, und durch die Person des Eigenthümersbestimmbar wäre.",
+    "terms_used": [
+      "Staat",
+      "Recht",
+      "Eigenthum"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01481",
@@ -25322,8 +25457,14 @@
     "work": "FNW2",
     "edition_ref": "S. 592",
     "de": "Dieses Bestimmte, an welches das Unbestimmte angeknüpftwird, kann Zweierlei sein. Nämlich, der Staat hat Jedem,nachdem er die Staatslasten getragen, den Gebrauch der selbsterbauten, fabricirten oder erkauften Güter zugestanden. Durchden unmittelbaren, vom Staate zugestandenen Gebrauch wird sonach ein Eigenthum im Staate bezeichnet und bestimmt. WasJemand unmittelbar gebraucht, davon ist vorauszusetzen, daß esihm gehöre, bis das Gegentheil erwiesen ist; denn es ist in ei-nem wohl verwalteten Staate anzunehmen, daß er gegen denWillen des Gesetzes gar nicht zum Gebrauch gekommen wäre.Aber durch den unmittelbaren Gebrauch wird Etwas mit demKörper verknüpft. Was also Jemand in den Händen, auf undam Leibe hat, ist sein Eigenthum, und ist dadurch als solchesbezeichnet. Nun ist aber nicht nur das, was ich unmittelbargebrauche, sondern auch was ich für den künftigen Gebrauch be-stimme, mein absolutes Eigenthum. Es ist aber mir nicht zu-zumuthen, daß ich das Alles stets auf dem Leibe trage. Esmuß daher ein Surrogat des Leibes geben, durch welches das,was damit verknüpft ist, als mein Eigenthum bezeichnet werde.So Etwas nennen wir das Haus. (Gehäuse im weitestenSinne, Zimmer, Kasten, Koffer u. dergl.). Mein Haus über-haupt steht unmittelbar unter dem Schutze und der Garantie desStaates, und dadurch denn auch unmittelbar Alles, was darinist. Gegen gewaltsamen Einbruch bürgt der Staat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این چیزِ مشخصی که چیزِ نامشخص به آن پیوند زده می‌شود، می‌تواند دو چیز باشد. یعنی دولت، پس از آنکه بارهای دولتی را به دوش کشیده، به هر کس استفاده از اموالِ خودساخته، ساخته‌شده یا خریداری‌شده را اعطا کرده است. از این رو، از طریقِ استفادهٔ مستقیمِ اعطا شده از سوی دولت، ملکی در دولت نشانه‌گذاری و تعیین می‌شود. آنچه شخص مستقیماً به کار می‌برد، باید فرض کرد که متعلق به اوست، تا زمانی که خلافِ آن ثابت شود؛ زیرا در دولتی به نیکی اداره‌شده باید پذیرفت که او بر خلافِ ارادهٔ قانون اصلاً به استفاده از آن دست نیافته بوده است. اما از طریقِ استفادهٔ مستقیم، چیزی با بدن پیوند می‌خورد. بنابراین آنچه هر کس در دست‌ها، بر تن و به همراهِ خود دارد، ملکِ اوست و بدین‌وسیله به عنوانِ چنین ملکی نشانه‌گذاری شده است. اما اکنون نه تنها آنچه من مستقیماً به کار می‌برم، بلکه آنچه برای استفادهٔ آینده نیز تعیین می‌کنم، ملکِ مطلقِ من است. با این حال، از من توقع نمی‌رود که همهٔ این‌ها را همواره بر تنِ خود حمل کنم. بنابراین باید بدلِ (سوروگاتِ) تن وجود داشته باشد که به واسطهٔ آن، آنچه با آن پیوند خورده است، به عنوانِ ملکِ من نشانه‌گذاری شود. ما چنین چیزی را خانه می‌نامیم. (مسکن در وسیع‌ترین معنای آن، اتاق، صندوق، چمدان و امثال آن). خانهٔ من به طور کلی مستقیماً تحتِ حفاظت و تضمینِ دولت است، و از این رو به طور مستقیم هر آنچه درونِ آن است نیز چنین است. دولت در برابرِ ورودِ به عنف تضمین می‌دهد.",
+    "status": "ai_draft",
+    "de_normalized": "Dieses Bestimmte, an welches das Unbestimmte angeknüpftwird, kann Zweierlei sein. Nämlich, der Staat hat Jedem,nachdem er die Staatslasten getragen, den Gebrauch der selbsterbauten, fabricirten oder erkauften Güter zugestanden. Durchden unmittelbaren, vom Staate zugestandenen Gebrauch wird sonach ein Eigenthum im Staate bezeichnet und bestimmt. WasJemand unmittelbar gebraucht, davon ist vorauszusetzen, dass esihm gehöre, bis das Gegentheil erwiesen ist; denn es ist in ei-nem wohl verwalteten Staate anzunehmen, dass er gegen denWillen des Gesetzes gar nicht zum Gebrauch gekommen wäre.Aber durch den unmittelbaren Gebrauch wird Etwas mit demKörper verknüpft. Was also Jemand in den Händen, auf undam Leibe hat, ist sein Eigenthum, und ist dadurch als solchesbezeichnet. Nun ist aber nicht nur das, was ich unmittelbargebrauche, sondern auch was ich für den künftigen Gebrauch be-stimme, mein absolutes Eigenthum. Es ist aber mir nicht zu-zumuthen, dass ich das Alles stets auf dem Leibe trage. Esmuß daher ein Surrogat des Leibes geben, durch welches das,was damit verknüpft ist, als mein Eigenthum bezeichnet werde.So Etwas nennen wir das Haus. (Gehäuse im weitestenSinne, Zimmer, Kasten, Koffer u. dergl.). Mein Haus über-haupt steht unmittelbar unter dem Schutze und der Garantie desStaates, und dadurch denn auch unmittelbar Alles, was darinist. Gegen gewaltsamen Einbruch bürgt der Staat.",
+    "terms_used": [
+      "Staat",
+      "Eigenthum"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01482",
@@ -25331,8 +25472,16 @@
     "work": "FNW2",
     "edition_ref": "S. 593",
     "de": "Aber der Staat weiß nicht, und soll nicht wissen, was dar-in ist. Die einzelnen Gegenstände als solche stehen also untermeinem eignen Schutze und unter meiner eignen absoluten Herr-schaft, so wie Alles, was ich in meinem Hause thue. Die Auf-sicht des Staats geht bis zum Schlosse, und von da geht diemeinige an. Das Schloß ist die Gränzscheidung der Staatsge-walt und der Privatgewalt. Dafür sind Schlösser, um dieSelbstbeschützung möglich zu machen. In meinem Hause bin ichselbst dem Staate heilig und unverletzlich. Er hat dort keineInspektion, kein Recht, Rechenschaft zu fordern; denn gänzlicheFreiheit vom Staate heißt eben absolutes Eigenthum. Er darfmich darin in Civilsachen nicht angreifen, sondern muß warten,bis er mich auf öffentlichem Boden findet. Wodurch jedochdieses Hausrecht verloren wird, wird sich in der Lehre der Cri-minalgesetzgebung zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما دولت نمی‌داند، و نباید بداند، چه چیزی در آن قرار دارد. بنابراین اشیاءِ فردی به عنوانِ چنین اشیایی تحتِ حفاظتِ خودِ من و تحتِ اقتدارِ مطلقِ خودِ من قرار دارند، درست مانندِ هر آنچه در خانهٔ خود انجام می‌دهم. نظارتِ دولت تا دمِ قفل پیش می‌رود و از آنجا نظارتِ من آغاز می‌شود. قفل، مرزِ جداییِ قدرتِ دولتی و قدرتِ خصوصی است. قفل‌ها برای این هستند که خود-محافظتی را ممکن سازند. من در خانه‌ام در برابرِ دولت نیز مقدس و مصون‌ازتعرض هستم. او در آنجا هیچ بازرسی و هیچ حقی برای بازخواست ندارد؛ زیرا آزادیِ کامل از دولت دقیقاً به معنایِ ملکِ مطلق است. او نمی‌تواند در امورِ مدنی در آنجا به من تعرض کند، بلکه باید منتظر بماند تا مرا در زمینِ عمومی بیابد. با این حال، اینکه این حقِ خانه از چه طریق از دست می‌رود، در درس‌گفتارهای قوانینِ کیفری نشان داده خواهد شد.",
+    "status": "ai_draft",
+    "de_normalized": "Aber der Staat weiß nicht, und soll nicht wissen, was dar-in ist. Die einzelnen Gegenstände als solche stehen also untermeinem eignen Schutze und unter meiner eignen absoluten Herr-schaft, so wie Alles, was ich in meinem Hause thue. Die Auf-sicht des Staats geht bis zum Schlosse, und von da geht diemeinige an. Das Schloß ist die Gränzscheidung der Staatsge-walt und der Privatgewalt. Dafür sind Schlösser, um dieSelbstbeschützung möglich zu machen. In meinem Hause bin ichselbst dem Staate heilig und unverletzlich. Er hat dort keineInspektion, kein Recht, Rechenschaft zu fordern; denn gänzlicheFreiheit vom Staate heißt eben absolutes Eigenthum. Er darfmich darin in Civilsachen nicht angreifen, sondern muß warten,bis er mich auf öffentlichem Boden findet. Wodurch jedochdieses Hausrecht verloren wird, wird sich in der Lehre der Cri-minalgesetzgebung zeigen.",
+    "terms_used": [
+      "Staat",
+      "Freiheit",
+      "Eigenthum",
+      "Recht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01483",
