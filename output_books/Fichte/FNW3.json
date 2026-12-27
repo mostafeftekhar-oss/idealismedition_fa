@@ -107,8 +107,17 @@
     "work": "FNW3",
     "edition_ref": "S. VI",
     "de": "Unter den Fragmenten philosophischen Inhalts möchteich dem Aufsatze über den thierischen Magnetismus(a. d. Jahre 1813) das meiste Gewicht beilegen; er zeigtden Mittelpunkt der idealistischen Ansicht am Tiefsten, auchnach den Seiten und Bestimmungen, die an ihm noch feh-len und weiterer Ausführung bedürfen. — Die Predigtüber die Bedeutung des Abendmahls (nach Lucas 22,14. 15.) ist aufgenommen, um einer Aufforderung zu ge-nügen, welche aus der, wie die Lebensbeschreibung erwähn-te, im Nachlasse vorgefundenen Sammlung von Kanzelvor-trägen aus Fichte's früherer Zeit, einige Proben wünschte.Diese ist aus der großen Zahl derselben ausgewählt wor-den, weil ihre Auffassung der Lehre vom Abendmahle undihre homiletische Behandlung dieses Dogma auch jetzt nochneu und nicht ohne charakteristisches Gepräge zu sein schien.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از میان پاره‌نوشته‌های دارای مضمون فلسفی، می‌خواهم بیشترین اهمیت را به مقاله‌ی مربوط به مغناطیس حیوانی (از سال 1813) قائل شوم؛ این مقاله کانون دیدگاه ایده‌آلیستی را عمیق‌تر از همه نشان می‌دهد، حتی از منظر آن جنبه‌ها و تعیّن‌هایی که هنوز در آن کم است و به پرداخت بیشتری نیاز دارد. — خطابه درباره‌ی معنای عشای ربانی (برگرفته از انجیل لوقا، 22، 14 و 15) به این دلیل گنجانده شده است تا پاسخگوی فراخوانی باشد که خواهان نمونه‌هایی از مجموعه‌ی خطابه از دوران پیشین فیشته بود که، چنان‌که زندگینامه ذکر می‌کند، در میان آثار به‌جا‌مانده یافت شده بود. این خطابه از میان شمار فراوانِ آن‌ها برگزیده شده است، زیرا درک آن از آموزه‌ی عشای ربانی و رویکرد همیلیتی‌اش نسبت به این دوگما حتی اکنون نیز تازه به نظر می‌رسد و فاقد نشانه‌ی مشخصه‌ای نیست.",
+    "status": "ai_draft",
+    "de_normalized": "Unter den Fragmenten philosophischen Inhalts möchteich dem Aufsatze über den thierischen Magnetismus(a. d. Jahre 1813) das meiste Gewicht beilegen; er zeigtden Mittelpunkt der idealistischen Ansicht am Tiefsten, auchnach den Seiten und Bestimmungen, die an ihm noch feh-len und weiterer Ausführung bedürfen. — Die Predigtüber die Bedeutung des Abendmahls (nach Lucas 22,14. 15.) ist aufgenommen, um einer Aufforderung zu ge-nügen, welche aus der, wie die Lebensbeschreibung erwähn-te, im Nachlasse vorgefundenen Sammlung von Kanzelvor-trägen aus Fichte's früherer Zeit, einige Proben wünschte.Diese ist aus der großen Zahl derselben ausgewählt wor-den, weil ihre Auffassung der Lehre vom Abendmahle undihre homiletische Behandlung dieses Dogma auch jetzt nochneu und nicht ohne charakteristisches Gepräge zu sein schien.",
+    "terms_used": [
+      "Inhalt",
+      "Ansicht",
+      "Bestimmungen",
+      "Aufforderung",
+      "Lehre"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00010",
@@ -116,8 +125,13 @@
     "work": "FNW3",
     "edition_ref": "S. VI",
     "de": "Die Mittheilung der politischen Fragmente über deut-sche Geschichte, deutsch-europäische Verfassungen u. s. w.muß einstweilen — vertagt werden! Vielleicht gelingt esuns einst, mit einem früheren politischen Werke von Fichtein Verbindung sie vollständig zu geben. Statt dessen istder im Jahre 1807 zu Königsberg geschriebene und daselbstin der Zeitschrift: Vesta, zuerst abgedruckte Aufsatz überMachiavelli hier aufgenommen worden. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ابلاغ پاره‌نوشته‌های سیاسی درباره‌ی تاریخ آلمان، قانون اساسی آلمان و اروپا و غیره باید موقتاً — به تأخیر بیفتد! شاید روزی ما را دست دهد که آن‌ها را به‌طور کامل در پیوند با اثری سیاسی از فیشته در دوران گذشته ارائه دهیم. به جای آن، مقاله‌ی مربوط به ماکیاولی که در سال 1807 در کونیگسبرگ نگاشته شده و در همان‌جا در نشریه‌ی «وستا» برای نخستین بار به چاپ رسیده بود، در اینجا گنجانده شده است. —",
+    "status": "ai_draft",
+    "de_normalized": "Die Mittheilung der politischen Fragmente über deut-sche Geschichte, deutsch-europäische Verfassungen u. s. w.muß einstweilen — vertagt werden! Vielleicht gelingt esuns einst, mit einem früheren politischen Werke von Fichtein Verbindung sie vollständig zu geben. Statt dessen istder im Jahre 1807 zu Königsberg geschriebene und daselbstin der Zeitschrift: Vesta, zuerst abgedruckte Aufsatz überMachiavelli hier aufgenommen worden. —",
+    "terms_used": [
+      "Inhalt"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00011",
@@ -125,8 +139,14 @@
     "work": "FNW3",
     "edition_ref": "S. VI",
     "de": "Dies, was den Inhalt des gegenwärtigen Bandesangeht. In Betreff des in den beiden ersten Enthaltenenist mir von verschiedenen, und zwar den beachtenswerthe-sten Seiten die Aeußerung zugekommen, wie schwierig dasVerständniß desselben sei, und welche Mühe es koste, sichin den Gedankengang des Philosophen hineinzuversetzen. Wenn mir diese Aeusserungen, wie schon eine Andeutungin der Vorrede zum ersten Bande zeigt, nicht ganz uner-wartet waren; so ließ sich doch voraussetzen, daß es auchAndern ebenso gelingen würde, sich im Verständnisse jenerVorlesungen zu befestigen, wie es dem Herausgeber schon infrühern Jahren gelungen war. So hätte es bei dem er-sten Hervortreten dieser Werke unziemend erscheinen kön-nen, Erklärungen und erleichternde Hülfsmittel für ihrStudium namhaft zu machen; jetzt, da dies Bedürfnißdeutlich zu Tage liegt, und der Mangel an Aneignungskraftvon Seiten des Publikums sogar der Verbreitung und demEinflusse der Werke Eintrag thun könnte: nimmt der Her-ausgeber keinen Anstand, auf die in seinen eigenen Schrif-ten enthaltenen Erläuterungen über die Wissenschaftslehre(in den Beiträgen zur Charakteristik der neuernPhilosophie, S. 280 — 317 und in der Lebensbe-schreibung, Thl. I. S. 230 — 254 und S. 409 — 428)ausdrücklich hinzuweisen, welche dem Publikum vielleichtdarum verständlicher sein werden, weil sie die Wissenschafts-lehre in ihrem Verhältniß zu den andern Systemen derGegenwart darstellen und ihren unverlierbaren Platz in der-selben nachweisen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این است آنچه به مضمون جلد کنونی مربوط می‌شود. در ارتباط با آنچه در دو جلد نخست مندرج است، از سوی جهات مختلف و در واقع قابل‌توجه‌ترین آن‌ها این اظهارنظر به من رسید که فهم آن چقدر دشوار است و چه زحمتی می‌برد تا آدم خود را در روند فکری فیلسوف جای دهد. اگر این اظهارات، چنان‌که اشاره‌ای در مقدمه‌ی جلد نخست نشان می‌دهد، برای من چندان غیرمنتظره نبودند؛ با این حال می‌توان پیش‌فرض گرفت که دیگران نیز همان‌قدر موفق خواهند شد که در فهم آن سخنرانی‌ها استوار گردند، همان‌طور که ناشر پیش‌تر در سال‌های جوانی موفق شده بود. بنابراین، در هنگام ظهور نخستینِ این آثار، شاید نام بردن از توضیحات و ابزارهای کمکیِ تسهیل‌کننده برای مطالعه‌ی آن‌ها نامناسب به نظر می‌رسید؛ اکنون که این نیاز به‌وضوح آشکار است و فقدان نیروی استملاک از سوی مخاطبان حتی می‌تواند به گسترش و تأثیر این آثار لطمه بزند، ناشر ابایی ندارد که صراحتاً به توضیحاتِ مندرج در نوشته‌های خودِ او درباره‌ی آموزهٔ دانش (در مقالات برای مشخصه‌ی فلسفه جدید، ص 280 تا 317 و در زندگینامه، بخش اول، ص 230 تا 254 و ص 409 تا 428) اشاره کند، که شاید به این دلیل برای مخاطبان قابل‌فهم‌تر باشند که آموزهٔ دانش را در نسبت آن با دیگر سیستم‌های عصر حاضر به نمایش می‌گذارند و جایگاه سلب‌ناپذیر آن را در درون این سیستم‌ها اثبات می‌کنند.",
+    "status": "ai_draft",
+    "de_normalized": "Dies, was den Inhalt des gegenwärtigen Bandesangeht. In Betreff des in den beiden ersten Enthaltenenist mir von verschiedenen, und zwar den beachtenswerthe-sten Seiten die Aeußerung zugekommen, wie schwierig dasVerständniß desselben sei, und welche Mühe es koste, sichin den Gedankengang des Philosophen hineinzuversetzen. Wenn mir diese Aeusserungen, wie schon eine Andeutungin der Vorrede zum ersten Bande zeigt, nicht ganz uner-wartet waren; so ließ sich doch voraussetzen, dass es auchAndern ebenso gelingen würde, sich im Verständnisse jenerVorlesungen zu befestigen, wie es dem Herausgeber schon infrühern Jahren gelungen war. So hätte es bei dem er-sten Hervortreten dieser Werke unziemend erscheinen kön-nen, Erklärungen und erleichternde Hülfsmittel für ihrStudium namhaft zu machen; jetzt, da dies Bedürfnißdeutlich zu Tage liegt, und der Mangel an Aneignungskraftvon Seiten des Publikums sogar der Verbreitung und demEinflusse der Werke Eintrag thun könnte: nimmt der Her-ausgeber keinen Anstand, auf die in seinen eigenen Schrif-ten enthaltenen Erläuterungen über die Wissenschaftslehre(in den Beiträgen zur Charakteristik der neuernPhilosophie, S. 280 — 317 und in der Lebensbe-schreibung, Thl. I. S. 230 — 254 und S. 409 — 428)ausdrücklich hinzuweisen, welche dem Publikum vielleichtdarum verständlicher sein werden, weil sie die Wissenschafts-lehre in ihrem Verhältniß zu den andern Systemen derGegenwart darstellen und ihren unverlierbaren Platz in der-selben nachweisen.",
+    "terms_used": [
+      "Inhalt",
+      "Wissenschaftslehre"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00012",
@@ -134,8 +154,11 @@
     "work": "FNW3",
     "edition_ref": "S. VII",
     "de": "Wegen der vielen, zum Theil sinnstörenden Druckfeh-ler, welche auch den zweiten und dritten Theil entstellen,bitte ich das Publikum, mich und auch den Verleger zuentschuldigen. Sie sind durch die Entfernung des Druck-ortes und manche nicht zu beseitigende Hindernisse entstan-den, werden aber das Verständniß nicht hindern, wenndie Leser sich der freilich nicht kleinen Mühe unterziehenwollen, sie vor dem Lesen zu verbessern.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌خاطر خطاهای چاپی فراوان، که تا حدی معنا را مخدوش می‌کنند و بخش دوم و سوم را نیز زشت ساخته‌اند، از مخاطبان خواهم خواست که من و همچنین ناشر را معذور بدارند. آن‌ها از دور بودن محل چاپ و موانع بسیارِ برطرف‌ناشدنی پدید آمده‌اند، اما فهم اثر را مانع نخواهند شد، مشروط بر اینکه خوانندگان خود را متحمل زحمتِ البته نه چندان اندکِ اصلاح آن‌ها پیش از خواندن بکنند.",
+    "status": "ai_draft",
+    "de_normalized": "Wegen der vielen, zum Teil sinnstörenden Druckfeh-ler, welche auch den zweiten und dritten Teil entstellen,bitte ich das Publikum, mich und auch den Verleger zuentschuldigen. Sie sind durch die Entfernung des Druck-ortes und manche nicht zu beseitigende Hindernisse entstan-den, werden aber das Verständniß nicht hindern, wenndie Leser sich der freilich nicht kleinen Mühe unterziehenwollen, sie vor dem Lesen zu verbessern.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00013",
@@ -143,8 +166,11 @@
     "work": "FNW3",
     "edition_ref": "S. VII",
     "de": "Und so möge dieses Werk, welches von unserer Seite mit Liebe und Sorgfalt unternommen worden, eine gleicheLiebe und wachsende Theilnahme finden, auf daß, wennman eine allgemeine und ziemlich unbestimmte Huldigungdem Namen Fichte's wohl darzubringen gewohnt ist,diese einer deutlichen Einsicht von seiner wissenschaftlichenBedeutung und von der scharfbestimmten Stelle, welche erunter den Philosophen der Gegenwart einnimmt, endlichPlatz mache.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و بدین‌سان، باشد که این اثر، که از سوی ما با عشق و دقت آغاز شده است، عشقی برابر و توجهی رو به رشد بیابد؛ تا اگر به تقدیم ستایشی عمومی و نسبتاً نامتعین به نام فیشته عادت شده است، این ستایش سرانجام جای خود را به بینشی روشن از اهمیت علمی او و از جایگاه دقیقاً معین‌شده‌ای بدهد که او در میان فیلسوفانِ عصر حاضر اشغال می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "Und so möge dieses Werk, welches von unserer Seite mit Liebe und Sorgfalt unternommen worden, eine gleicheLiebe und wachsende Teilnahme finden, auf dass, wennman eine allgemeine und ziemlich unbestimmte Huldigungdem Namen Fichte's wohl darzubringen gewohnt ist,diese einer deutlichen Einsicht von seiner wissenschaftlichenBedeutung und von der scharfbestimmten Stelle, welche erunter den Philosophen der Gegenwart einnimmt, endlichPlatz mache.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00014",
@@ -152,8 +178,11 @@
     "work": "FNW3",
     "edition_ref": "S. VIII",
     "de": "Düsseldorf im Septbr. 1835.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دوسلدورف، سپتامبر 1835.",
+    "status": "ai_draft",
+    "de_normalized": "Düsseldorf im Septbr. 1835.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00015",
@@ -161,8 +190,11 @@
     "work": "FNW3",
     "edition_ref": "S. VIII",
     "de": "Der Herausgeber.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ناشر.",
+    "status": "ai_draft",
+    "de_normalized": "Der Herausgeber.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00016",
@@ -170,8 +202,17 @@
     "work": "FNW3",
     "edition_ref": "S. 3",
     "de": "Die Sittenlehre ist besondere philosophische Wissenschaft,nicht die Philosophie oder W. = L. selbst. Sie geht darum ausvon einem Faktum, so und so ist's; ohne sich weiter um den Be-weis zu bekümmern. Der Beweis und die Ableitung desselbenaus einem Ganzen liegt der W. = L. ob. Es bleibt dies hier dar-um nur eine Voraussetzung, und die Sittenlehre ist die Auf-stellung dessen, was aus dieser Voraussetzung folgt. Allerdingsdarum ist sie Ableitung, und zwar eine philosophische; Wissens-lehre, Theorie eines Faktums des Bewußtseins. Daß sieaber sei die Analyse einer bloßen Voraussetzung, darf sie nichtaus der Acht lassen, denn dadurch gewinnt sie viel an Deutlich-keit und an Begränzung ihrer Sphäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آموزهٔ اخلاق، دانشی فلسفیِ خاص است، نه خودِ فلسفه یا آموزهٔ دانش. از این رو، آن از یک فاکت آغاز می‌شود، به این صورت و آن صورت است؛ بدون اینکه بیشتر نگران اثبات باشد. اثبات و استنتاج آن از یک کل بر عهده‌ی آموزهٔ دانش است. بنابراین، این امر در اینجا تنها یک پیش‌فرض باقی می‌ماند و آموزهٔ اخلاق عبارت است از عرضه‌ی آنچه از این پیش‌فرض نتیجه می‌شود. البته به همین خاطر، آن یک استنتاج است، و اتفاقاً استنتاجی فلسفی؛ آموزهٔ دانش، نظریه‌ی یک فاکتِ خودآگاهی است. اما نباید از نظر دور دارد که آن تحلیلِ یک پیش‌فرضِ محض است، زیرا از این طریق آن در وضوح و در محدودسازیِ قلمرو خود بسیار چیزها به دست می‌آورد.",
+    "status": "ai_draft",
+    "de_normalized": "Die Sittenlehre ist besondere philosophische Wissenschaft,nicht die Philosophie oder W. = L. selbst. Sie geht darum ausvon einem Faktum, so und so ist's; ohne sich weiter um den Be-weis zu bekümmern. Der Beweis und die Ableitung desselbenaus einem Ganzen liegt der W. = L. ob. Es bleibt dies hier dar-um nur eine Voraussetzung, und die Sittenlehre ist die Auf-stellung dessen, was aus dieser Voraussetzung folgt. Allerdingsdarum ist sie Ableitung, und zwar eine philosophische; Wissens-lehre, Theorie eines Faktums des Bewußtseins. Daß sieaber sei die Analyse einer bloßen Voraussetzung, darf sie nichtaus der Acht lassen, denn dadurch gewinnt sie viel an Deutlich-keit und an Begränzung ihrer Sphäre.",
+    "terms_used": [
+      "Sittenlehre",
+      "Wissenschaftslehre",
+      "Form",
+      "Einheit",
+      "Inhalt"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00017",
@@ -179,8 +220,16 @@
     "work": "FNW3",
     "edition_ref": "S. 3",
     "de": "I. Faktum der Sittenlehre: — der Begriff ist Grund derWelt, mit dem absoluten Bewußtsein, daß er es sei:(d. i. mit dem Reflexe dieses Verhältnisses).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱. فاکتِ آموزهٔ اخلاق: — مفهوم، بنیادِ جهان است، همراه با آگاهیِ مطلقی از اینکه او خودِ آن است: (یعنی با بازتابِ این نسبت).",
+    "status": "ai_reviewed",
+    "de_normalized": "I. Faktum der Sittenlehre: — der Begriff ist Grund derWelt, mit dem absoluten Bewußtsein, dass er es sei:(d. i. mit dem Reflexe dieses Verhältnisses).",
+    "terms_used": [
+      "آموزهٔ اخلاق",
+      "مفهوم",
+      "بنیاد",
+      "بازتاب"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00018",
@@ -188,8 +237,13 @@
     "work": "FNW3",
     "edition_ref": "S. 3",
     "de": "Mit der Analyse dieser Behauptung haben wir es zu thun:Wie ist dieselbe möglich? was setzt sie voraus? und was istin ihr enthalten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما با تحلیلِ این ادعا سر و کار داریم: چگونه این ادعا ممکن است؟ چه چیزی را پیش‌فرض می‌گیرد؟ و چه چیزی در آن درج است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Mit der Analyse dieser Behauptung haben wir es zu thun:Wie ist dieselbe möglich? was setzt sie voraus? und was istin ihr enthalten?",
+    "terms_used": [
+      "تحلیل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00019",
@@ -197,8 +251,15 @@
     "work": "FNW3",
     "edition_ref": "S. 3",
     "de": "1) Der Begriff, im Gegensatze mit der Welt; ein bloßesBild, dem durchaus Nichts entspricht, und welches als ein sol-ches, dem Nichts entspricht, sich dem Bewußtsein darstellt. Alsoauf dieses im Begriffe, auf das absolut bildliche, sehen wirhier im Begriffe. Begriff bedeutet uns also ein reines selbst-ständiges Bild, nicht Abbild oder Nachbild, absolut erstes, nichtzweites. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) مفهوم، در تقابل با جهان؛ تصویری محض، که هیچ‌چیز بر آن منطبق نیست، و به عنوان چنین چیزی که هیچ‌چیز بر آن منطبق نیست، خود را بر آگاهی عرضه می‌کند. بنابراین، در اینجا در مفهوم، بر همین امرِ درونِ مفهوم، یعنی بر امرِ مطلقاً تصویری نظر داریم. از این رو، مفهوم برای ما به معنای تصویری ناب و خودمختار است، نه تصویرِ منقول یا بازتصویر، بلکهری مطلق است، نه ثانوی. —",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Der Begriff, im Gegensatze mit der Welt; ein bloßesBild, dem durchaus Nichts entspricht, und welches als ein sol-ches, dem Nichts entspricht, sich dem Bewußtsein darstellt. Alsoauf dieses im Begriffe, auf das absolut bildliche, sehen wirhier im Begriffe. Begriff bedeutet uns also ein reines selbst-ständiges Bild, nicht Abbild oder Nachbild, absolut erstes, nichtzweites. —",
+    "terms_used": [
+      "مفهوم",
+      "جهان",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00020",
@@ -206,8 +267,16 @@
     "work": "FNW3",
     "edition_ref": "S. 4",
     "de": "2) Nicht Abbild der Welt, deren Grund er sein soll, dennderen Grund soll er ja sein; sie ist darum nicht, ohne daß erihr Grund wird: sie ist darum nicht etwa dadurch, daß er ist,sondern nur, wie er Grund wird, und dadurch, daß er es wird,wird sie sein. Wir können die Welt, oder das Sein, derenGrund er sein soll, hier betrachten als alle Welt oder Sein,als das absolute, einzig mögliche Sein, indem wenigstens dieSittenlehre kein anderes kennt als das durch den Begriff begrün-dete Sein. 3) Eben so wenig ist er Nachbild etwa einer anderenWelt oder Seins, denn dann wäre nicht eigentlich der BegriffGrund der Welt; er wäre überhaupt nicht das erste, sonderndiese andere und höhere Welt wäre, vermittelst des Begriffs unddadurch, daß sie hindurchgeht durch den Begriff, Grund dieserniedern Welt. So Etwas ist aber in dem aufgestellten Satzenicht gesetzt. Dieser Satz a) geht nicht über sich selbst hinaus,sich für einen bedingten und relativen erklärend, sondern er isthier absolut, und beschreibt so eben die Gränze unserer Wissen-schaft. Er kennt Begriff und Welt nur in diesem Verhältnisse.b) Wenn er darum von Grund redet, so meint er absolutenGrund, erstes und selbstständiges Princip.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) نه تصویرِ منقولِ جهانی که باید بنیادِ آن باشد، چرا که او علی‌الاصول باید بنیادِ آن باشد؛ از این رو جهان وجود ندارد مگر اینکه او بنیادِ آن گردد: پس جهان از این راه وجود ندارد که او هست، بلکه تنها به این نحو که او چگونه بنیاد می‌گردد، و از طریقِ اینکه او چنین بنیاد می‌شود، جهان خواهد بود. ما می‌توانیم جهان، یا هستی را که او باید بنیادِ آن باشد، در اینجا به عنوانِ کلِ جهان یا هستی، به عنوانِ هستیِ مطلق و تنها هستیِ ممکن در نظر بگیریم، چرا که دست‌کم آموزهٔ اخلاق هیچ هستیِ دیگری را جز هستیِ بنیادگشته از سویِ مفهوم نمی‌شناسد. ۳) همچنین او به هیچ‌وجه بازتصویرِ جهان یا هستیِ دیگری نیست، زیرا در آن صورت در واقع مفهومْ بنیادِ جهان نبود؛ او اساساً امرِ نخستین نبود، بلکه این جهانِ دیگر و برتر می‌بود که به واسطه‌ی مفهوم و از طریقِ گذرِ آن از درونِ مفهوم، بنیادِ این جهانِ فروتر می‌گردید. امری چنین در گزارهٔ مطروحه وضع نشده است. این گزاره الف) فراتر از خود نمی‌رود تا خود را مشروط و نسبی اعلام کند، بلکه در اینجا مطلق است و دقیقاً مرزِ علمِ ما را توصیف می‌کند. او مفهوم و جهان را تنها در همین نسبت می‌شناسد. ب) بنابراین هنگامی که از بنیاد سخن می‌گوید، منظورْ بنیادِ مطلق، اصلِ نخستین و خودمختار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Nicht Abbild der Welt, deren Grund er sein soll, dennderen Grund soll er ja sein; sie ist darum nicht, ohne dass erihr Grund wird: sie ist darum nicht etwa dadurch, dass er ist,sondern nur, wie er Grund wird, und dadurch, dass er es wird,wird sie sein. Wir können die Welt, oder das Sein, derenGrund er sein soll, hier betrachten als alle Welt oder Sein,als das absolute, einzig mögliche Sein, indem wenigstens dieSittenlehre kein anderes kennt als das durch den Begriff begrün-dete Sein. 3) Eben so wenig ist er Nachbild etwa einer anderenWelt oder Seins, denn dann wäre nicht eigentlich der BegriffGrund der Welt; er wäre überhaupt nicht das erste, sonderndiese andere und höhere Welt wäre, vermittelst des Begriffs unddadurch, dass sie hindurchgeht durch den Begriff, Grund dieserniedern Welt. So Etwas ist aber in dem aufgestellten Satzenicht gesetzt. Dieser Satz a) geht nicht über sich selbst hinaus,sich für einen bedingten und relativen erklärend, sondern er isthier absolut, und beschreibt so eben die Gränze unserer Wissen-schaft. Er kennt Begriff und Welt nur in diesem Verhältnisse.b) Wenn er darum von Grund redet, so meint er absolutenGrund, erstes und selbstständiges Prinzip.",
+    "terms_used": [
+      "بنیاد",
+      "آموزهٔ اخلاق",
+      "هستی",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00021",
@@ -215,8 +284,15 @@
     "work": "FNW3",
     "edition_ref": "S. 4",
     "de": "Darum, wie wir sagten!, das Sein, welches aus dem Be-griffe erschaffen ist, ist der Sittenlehre alles Sein, und ausserihm keines.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، چنان‌که گفتیم!، هستی‌ای که از مفهوم آفریده شده است، برای آموزهٔ اخلاق تمامِ هستی است، و بیرون از آن هیچ هستی‌ای نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Darum, wie wir sagten!, das Sein, welches aus dem Be-griffe erschaffen ist, ist der Sittenlehre alles Sein, und ausserihm keines.",
+    "terms_used": [
+      "هستی",
+      "مفهوم",
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00022",
@@ -224,8 +300,17 @@
     "work": "FNW3",
     "edition_ref": "S. 4",
     "de": "Wohl mag sich in der ganzen Philosophie nachher finden, daßdieser Begriff oder dieses als selbstständig und produktiv gesetzteBild ist auf die unter b) beschriebene Weise Abbild eines höherenSeins, und einer anderen Welt. So findet sich's wirklich inder W. - L., daß er sei das Bild Gottes. Aber die Sitten-lehre kann und soll davon Nichts wissen: auf dem Reflexions-standpunkte, wo sie steht, ist er dies nicht; nur diesen aberspricht die Sittenlehre aus, und eine andere Behandlung derWissenschaften ist Verwirrung. Die S. - L. muß von Gott Nichtswissen, sondern den Begriff selbst für's Absolute halten, da nurbis zu ihm ihre Reflexion reicht. Dies habe ich in doppelterRücksicht bemerkt: 1) als wissenschaftliche Maxime für die Rein-heit und Absonderung der Wissenschaften, 2) um dadurch zu zeigen, daß S. - L. nicht Philosophie sei, und daß eine Philoso-phie, deren höchstes Princip nur die Sittlichkeit ist, nicht zu Endegekommen ist. (So bei Kant).",
-    "fa": "",
-    "status": "pending"
+    "fa": "چه بسا بعدها در سراسرِ فلسفه معلوم شود که این مفهوم یا این تصویرِ وضع‌شده به عنوانِ امری خودمختار و تولیدگر، به شیوه‌ی توصیف‌شده در بند ب) تصویرِ منقولِ یک هستیِ برتر و جهانی دیگر است. چنان‌که در آموزهٔ دانش واقعاً چنین یافت می‌شود که او تصویرِ خداست. اما آموزهٔ اخلاق نمی‌تواند و نباید هیچ‌چیز درباره‌ی این امر بداند: در موضعِ تأمل که آموزهٔ اخلاق در آن قرار دارد، او این نیست؛ اما آموزهٔ اخلاق تنها همین [موضعِ نخست] را بیان می‌کند، و رویکردی دیگر به علوم، آشفتگی است. آموزهٔ اخلاق نباید هیچ‌چیز درباره‌ی خدا بداند، بلکه باید خودِ مفهوم را امرِ مطلق بداند، چرا که تأملِ آن تنها تا خودِ مفهوم می‌رسد. من این نکته را از دو منظر خاطرنشان کرده‌ام: ۱) به عنوانِ اصل عملی (شخصی) علمی برای خلوص و تفکیکِ علوم، ۲) تا از این طریق نشان دهم که آموزهٔ اخلاق، فلسفه نیست، و اینکه فلسفه‌ای که عالی‌ترین اصلِ آن صرفاً اخلاقیاتِ عینی است، به پایان نرسیده است. (همچنان‌که در نزد کانت).",
+    "status": "ai_reviewed",
+    "de_normalized": "Wohl mag sich in der ganzen Philosophie nachher finden, dassdieser Begriff oder dieses als selbstständig und produktiv gesetzteBild ist auf die unter b) beschriebene Weise Abbild eines höherenSeins, und einer anderen Welt. So findet sich's wirklich inder W. - L., dass er sei das Bild Gottes. Aber die Sitten-lehre kann und soll davon Nichts wissen: auf dem Reflexions-standpunkte, wo sie steht, ist er dies nicht; nur diesen aberspricht die Sittenlehre aus, und eine andere Behandlung derWissenschaften ist Verwirrung. Die S. - L. muß von Gott Nichtswissen, sondern den Begriff selbst für's Absolute halten, da nurbis zu ihm ihre Reflexion reicht. Dies habe ich in doppelterRücksicht bemerkt: 1) als wissenschaftliche Maxime für die Rein-heit und Absonderung der Wissenschaften, 2) um dadurch zu zeigen, dass S. - L. nicht Philosophie sei, und dass eine Philoso-phie, deren höchstes Prinzip nur die Sittlichkeit ist, nicht zu Endegekommen ist. (So bei Kant).",
+    "terms_used": [
+      "اصل عملی (شخصی)",
+      "آموزهٔ اخلاق",
+      "تأمل",
+      "اخلاقیاتِ عینی",
+      "تولیدگر"
+    ],
+    "review_notes": "تصحیح کاربرد اصطلاح اخلاقیات عینی در برابر Sittlichkeit و رعایت دقیق واژه‌نامه برای Maxime."
   },
   {
     "id": "FNW3-p00023",
@@ -233,8 +318,15 @@
     "work": "FNW3",
     "edition_ref": "S. 5",
     "de": "Sodann wollen wir gleich noch dies hier mitnehmen. DieS. - L. betrachtet den Begriff in einem möglichen Bewußt-sein, in welchem derselbe als Begriff oder Bild vorkommt, dar-um zu subsumiren ist unter den Begriff des Bildes überhaupt,der vorliegende Begriff ist darum mehr als bloßes Bild, Exempelund Darstellung eines Bildes; er ist bestimmtes, qualita-tives, so und so beschaffenes Bild.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سپس می‌خواهیم بلافاصله این نکته را نیز در اینجا با خود همراه سازیم. آموزهٔ اخلاق، مفهوم را در یک آگاهیِ ممکن در نظر می‌گیرد که در آن، مفهومِ مذکور به عنوانِ مفهوم یا تصویر پدیدار می‌شود، و از این رو باید زیرِ مفهومِ تصویر به طور عام مندرج شود؛ مفهومِ پیش‌رو از این رو چیزی بیش از تصویری محض، نمونه و نمایشِ یک تصویر است؛ او تصویری مشخص، کیفی و دارای این‌همانی و کیفیتِ معین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sodann wollen wir gleich noch dies hier mitnehmen. DieS. - L. betrachtet den Begriff in einem möglichen Bewußt-sein, in welchem derselbe als Begriff oder Bild vorkommt, dar-um zu subsumiren ist unter den Begriff des Bildes überhaupt,der vorliegende Begriff ist darum mehr als bloßes Bild, Exempelund Darstellung eines Bildes; er ist bestimmtes, qualita-tives, so und so beschaffenes Bild.",
+    "terms_used": [
+      "آموزهٔ اخلاق",
+      "مفهوم",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00024",
@@ -242,8 +334,15 @@
     "work": "FNW3",
     "edition_ref": "S. 5",
     "de": "Die S. - L. stellt also auf ein reines und absolutes Bild,oder Gesicht, ohne alles Entsprechende, wie es gesagt worden.Wer eine S. - L. behauptet, und Sittlichkeit, der behaupteteine absolut selbstständige Bilderwelt, und muß sie behaupten,und ich habe besonders deswegen die Sache so einfach und einzelnhingestellt, damit man dieses einmal für immer einsehe. Für dieSittlichkeit ist der Geist das Erste und allein Wahre, und ausdiesem und nach diesem wird ihr erst die Welt. Wie man, ohnedieses anzunehmen, auch nur von Sittlichkeit sprechen könne,weiß ich nicht. Doch wird diese Bemerkung sogleich klarer wer-den, und ich verspare darum das Weitere darauf.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین آموزهٔ اخلاق، تصویری ناب و مطلق، یا چشم‌اندازی را عرضه می‌کند، بدونِ هرگونه امرِ منطبق‌شونده‌ای، چنان‌که گفته شد. هرکس که مدعیِ آموزهٔ اخلاق و اخلاقیاتِ عینی باشد، مدعیِ جهانی تصویری و مطلقاً خودمختار است و ناگزیر باید آن را ادعا کند، و من به همین دلیلِ ویژه، امر را تا این حد ساده و مجزا طرح کرده‌ام تا همگان یک‌بار برای همیشه این را دریابند. برای اخلاقیاتِ عینی، روح امرِ نخستین و تنها امرِ راستین است، و جهان تازه از او و بر طبقِ او برایش حاصل می‌شود. اینکه چگونه می‌توان بدونِ پذیرشِ این امر، حتی از اخلاقیاتِ عینی سخن گفت، من نمی‌دانم. با این حال، این ملاحظه بلافاصله روشن‌تر خواهد شد و من از این رو ادامه‌ی آن را به تعویق می‌اندازم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die S. - L. stellt also auf ein reines und absolutes Bild,oder Gesicht, ohne alles Entsprechende, wie es gesagt worden.Wer eine S. - L. behauptet, und Sittlichkeit, der behaupteteine absolut selbstständige Bilderwelt, und muß sie behaupten,und ich habe besonders deswegen die Sache so einfach und einzelnhingestellt, damit man dieses einmal für immer einsehe. Für dieSittlichkeit ist der Geist das Erste und allein Wahre, und ausdiesem und nach diesem wird ihr erst die Welt. Wie man, ohnedieses anzunehmen, auch nur von Sittlichkeit sprechen könne,weiß ich nicht. Doch wird diese Bemerkung sogleich klarer wer-den, und ich verspare darum das Weitere darauf.",
+    "terms_used": [
+      "آموزهٔ اخلاق",
+      "اخلاقیاتِ عینی",
+      "روح"
+    ],
+    "review_notes": "اصلاح Sittlichkeit به اخلاقیاتِ عینی جهت تفکیک دقیق از Moralität."
   },
   {
     "id": "FNW3-p00025",
