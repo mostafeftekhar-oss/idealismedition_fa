@@ -6388,8 +6388,14 @@
     "work": "FNW3",
     "edition_ref": "S. 127",
     "de": "Daß bei dem festen Vorsatze, unsere Pflicht zu thun, wirdoch im Einzelnen sie unterlassen, kann eigentlich nur zweierleiGründe haben:",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه با وجود تصمیم قاطع بر انجامِ تکلیفِ خود، باز هم در موارد خاص آن را فروگذار می‌کنیم، در واقع فقط می‌توانند دو دلیل داشته باشند:",
+    "status": "ai_draft",
+    "de_normalized": "Daß bei dem festen Vorsatze, unsere Pflicht zu thun, wirdoch im Einzelnen sie unterlassen, kann eigentlich nur zweierleiGründe haben:",
+    "terms_used": [
+      "Pflicht",
+      "Gründe"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00377",
@@ -6397,8 +6403,15 @@
     "work": "FNW3",
     "edition_ref": "S. 127",
     "de": "Entweder nämlich man gedenkt bei einer unmoralischenHandlung überhaupt nicht an Pflicht, vergißt seinen Entschlußalso ganz und gar; oder man denkt zwar an ihn, aber nurflüchtig und so ohne Energie, daß er nicht zur That wird, oderjene That nicht verhindert.",
-    "fa": "",
-    "status": "pending"
+    "fa": "یعنی یا اینکه در اثنای یک کنشِ غیرأخلاقی اصلاً به تکلیف نمی‌اندیشیم و بنابراین تصمیمِ خود را کاملاً به فراموشی می‌سپاریم؛ یا اینکه هرچند به آن می‌اندیشیم، اما چنان گذرا و بی‌قدرت است که به فعل تبدیل نمی‌شود یا مانع آن فعل نمی‌گردد.",
+    "status": "ai_draft",
+    "de_normalized": "Entweder nämlich man gedenkt bei einer unmoralischenHandlung überhaupt nicht an Pflicht, vergißt seinen Entschlußalso ganz und gar; oder man denkt zwar an ihn, aber nurflüchtig und so ohne Energie, dass er nicht zur That wird, oderjene That nicht verhindert.",
+    "terms_used": [
+      "Pflicht",
+      "That",
+      "Handlung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00378",
@@ -6406,8 +6419,19 @@
     "work": "FNW3",
     "edition_ref": "S. 127",
     "de": "Ueber den ersten Fall ist wenig zu sagen. Ein Begriff, dernun einmal nicht da ist, kann auch nicht wirken: es kann ausihm Nichts erfolgen; es ist, als wenn er überhaupt nicht vorhan-den wäre. Hier wird der empirische Beweggrund, der Natur-trieb, die besondere Entschließung und vermittelst ihrer die Hand-lung bestimmen. — Der zweite Zustand muß erklärt werden;und ich kann ihn nur bestimmt erkennen, wenn ich ihn transscenden-tal nehme. Man denkt in demselben zwar an seine Pflicht; aberman faßt sie nur mit der Einbildungskraft, nur halb und wieim Traume, weil zwischen entgegengesetzten Richtungen geschwanktwird. Es ist eine kalte, todte, kraftlose Empfindung! Es istein kraftloses Denken, das gar nicht zum Wollen wird; nurder Naturtrieb entscheidet in diesem Falle allemal, weil er dereinzige Bestimmungstrieb ist, ohne Anwendung der Freiheit, —das einzig Entscheidende, wenn nicht aus der Sphäre des Sitt-lichen eine andere Kraft eintritt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دربارهٔ موردِ نخست سخنِ چندانی نیست. مفهومی که اصلاً در آنجا حضور ندارد، نمی‌تواند اثری نیز داشته باشد: هیچ‌چیز از آن پدید نمی‌آید؛ چنان است که گویی اصلاً وجود نداشته است. در اینجا، محرکِ تجربی، سائقِ طبیعی، تصمیمِ خاص و به‌واسطهٔ آن‌ها کنش، تعیین‌کننده خواهد بود. — حالتِ دوم باید تبیین شود؛ و من تنها زمانی می‌توانم آن را به‌طور معین بشناسم که آن را استعلایی در نظر بگیرم. در این حالت، انسان هرچند به تکلیفِ خود می‌اندیشد، اما آن را تنها با قوهٔ تخیل، به‌شکلی نیمه‌کاره و همانندِ خواب درک می‌کند، زیرا میان جهت‌گیری‌های متضاد در نوسان است. این یک احساسِ سرد، مرده و تهی از نیرو است! این یک تفکرِ کم‌قدرت است که هرگز به اراده تبدیل نمی‌شود؛ در این حالت، تنها سائقِ طبیعی است که همواره تصمیم می‌گیرد، چرا که آن تنها سائقِ تعیین‌کننده است، بدون به‌کارگیریِ آزادی، — و این تنها عاملِ قاطع است، مگر آنکه نیرویی دیگر از قلمروِ اخلاقیات عینی وارد شود.",
+    "status": "ai_draft",
+    "de_normalized": "Ueber den ersten Fall ist wenig zu sagen. Ein Begriff, dernun einmal nicht da ist, kann auch nicht wirken: es kann ausihm Nichts erfolgen; es ist, als wenn er überhaupt nicht vorhan-den wäre. Hier wird der empirische Beweggrund, der Natur-trieb, die besondere Entschließung und vermittelst ihrer die Hand-lung bestimmen. — Der zweite Zustand muß erklärt werden;und ich kann ihn nur bestimmt erkennen, wenn ich ihn transscenden-tal nehme. Man denkt in demselben zwar an seine Pflicht; aberman faßt sie nur mit der Einbildungskraft, nur halb und wieim Traume, weil zwischen entgegengesetzten Richtungen geschwanktwird. Es ist eine kalte, todte, kraftlose Empfindung! Es istein kraftloses Denken, das gar nicht zum Wollen wird; nurder Naturtrieb entscheidet in diesem Falle allemal, weil er dereinzige Bestimmungstrieb ist, ohne Anwendung der Freiheit, —das einzig Entscheidende, wenn nicht aus der Sphäre des Sitt-lichen eine andere Kraft eintritt.",
+    "terms_used": [
+      "Pflicht",
+      "Empfindung",
+      "Naturtrieb",
+      "transscendental",
+      "Freiheit",
+      "Sittlichen",
+      "Bestimmungstrieb"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00379",
@@ -6415,8 +6439,11 @@
     "work": "FNW3",
     "edition_ref": "S. 127",
     "de": "Wie ist nun dem Letzteren abzuhelfen? — Finden wirdies, so wird sich zugleich darin die Frage beantworten lassen:wie ist dem Ersteren abzuhelfen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون چگونه باید به یاریِ موردِ مؤخر شتافت؟ — اگر این را بیابیم، به‌تبع آن این پرسش نیز پاسخ خواهد یافت که: چگونه باید به یاریِ موردِ مقدم شتافت؟",
+    "status": "ai_draft",
+    "de_normalized": "Wie ist nun dem Letzteren abzuhelfen? — Finden wirdies, so wird sich zugleich darin die Frage beantworten lassen:wie ist dem Ersteren abzuhelfen?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00380",
@@ -6424,8 +6451,17 @@
     "work": "FNW3",
     "edition_ref": "S. 127",
     "de": "Zuvörderst: — ob nur die Einbildungskraft es ist, welcheden Pflichtbegriff aufstellte, kann der Mensch wissen. Denn wenner leichtsinnig, ohne bestimmte volle Ueberzeugung, ohne das obenbeschriebene Gefühl der Ueberzeugung, sich entscheidet und han-delt; so ist sie es nur. Ferner steht es ganz in der Freiheit, die-sen Begriff jedesmal zur völligen Klarheit zu erheben, und sichdes Entschlusses und des Handelns zu enthalten, bevor nicht die Ueberzeugung da ist, die sich durch das beschriebene Gefühl äus-sert. Also er hätte den Begriff der Pflicht (auch in jedem be-sondern Falle) in der Einbildungskraft zum bestimmten und ener-gischen Bewußtsein erheben sollen; und er hätte zugleich es ge-konnt. — Man kann sagen: es ist Pflicht, dies zu thun.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست: — اینکه آیا تنها قوهٔ تخیل است که مفهومِ تکلیف را پدید می‌آورد، انسان می‌تواند آن را بداند. زیرا اگر او با سبک‌سری، بدونِ باوری معین و کامل، بدونِ احساسِ باورِ توصیف‌شده در بالا، تصمیم بگیرد و عمل کند؛ پس صرفاً همان قوهٔ تخیل است. افزون بر این، کاملاً در اختیارِ آزادیِ اوست که این مفهوم را هر بار به روشن‌گریِ کامل برساند، و پیش از آنکه باوری پدید آید که از طریقِ احساسِ توصیف‌شده آشکار می‌شود، از تصمیم‌گیری و عمل خودداری ورزد. بنابراین، او می‌بایست مفهومِ تکلیف را (حتی در هر موردِ خاصی) در قوهٔ تخیل به آگاهیِ معین و پُرشوری ارتقا می‌داد؛ و در عین حال توانِ انجامِ آن را نیز داشت. — می‌توان گفت: انجامِ این کار یک تکلیف است.",
+    "status": "ai_draft",
+    "de_normalized": "Zuvörderst: — ob nur die Einbildungskraft es ist, welcheden Pflichtbegriff aufstellte, kann der Mensch wissen. Denn wenner leichtsinnig, ohne bestimmte volle Ueberzeugung, ohne das obenbeschriebene Gefühl der Ueberzeugung, sich entscheidet und han-delt; so ist sie es nur. Ferner steht es ganz in der Freiheit, die-sen Begriff jedesmal zur völligen Klarheit zu erheben, und sichdes Entschlusses und des Handelns zu enthalten, bevor nicht die Ueberzeugung da ist, die sich durch das beschriebene Gefühl äus-sert. Also er hätte den Begriff der Pflicht (auch in jedem be-sondern Falle) in der Einbildungskraft zum bestimmten und ener-gischen Bewußtsein erheben sollen; und er hätte zugleich es ge-konnt. — Man kann sagen: es ist Pflicht, dies zu thun.",
+    "terms_used": [
+      "Pflichtbegriff",
+      "Gefühl",
+      "Freiheit",
+      "Begriff",
+      "Pflicht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00381",
@@ -6433,8 +6469,15 @@
     "work": "FNW3",
     "edition_ref": "S. 128",
     "de": "Sonach fällt der letzte Grund solcher Unsittlichkeit mit unterden ersten. Man vergißt seine Pflicht zu thun in beiden Fäl-len: entweder überhaupt den Gedanken an die Pflicht, oder denin der Einbildungskraft uns vorschwebenden Gedanken einer be-stimmten Pflicht zur vollständigen Klarheit zu erheben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بر این اساس، دلیلِ واپسینِ چنین بی‌اخلاقی‌ای با دلیلِ نخست درمی‌آمیزد. در هر دو مورد، انسان فراموش می‌کند که تکلیفِ خود را انجام دهد: یا اصلاً اندیشهٔ مربوط به تکلیف را، یا اندیشه‌یِ مربوط به یک تکلیفِ معین را که در قوهٔ تخیل در برابرِ دیدگانِ ما شناور است، از یاد می‌برد تا به روشن‌گریِ کامل ارتقا دهد.",
+    "status": "ai_draft",
+    "de_normalized": "Sonach fällt der letzte Grund solcher Unsittlichkeit mit unterden ersten. Man vergißt seine Pflicht zu thun in beiden Fäl-len: entweder überhaupt den Gedanken an die Pflicht, oder denin der Einbildungskraft uns vorschwebenden Gedanken einer be-stimmten Pflicht zur vollständigen Klarheit zu erheben.",
+    "terms_used": [
+      "Unsittlichkeit",
+      "Pflicht",
+      "Einbildungskraft"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00382",
@@ -6442,8 +6485,14 @@
     "work": "FNW3",
     "edition_ref": "S. 128",
     "de": "Die bestimmtere Aufgabe der Ascetik wäre sonach die: Mit-tel zu finden, um sich seiner Pflicht stets zu erinnern.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، وظیفه یا مسأله‌یِ معین‌ترِ ریاضت‌کشی (Ascetik) این خواهد بود: یافتنِ ابزاری برای اینکه انسان همواره تکلیفِ خود را به یاد آورد.",
+    "status": "ai_draft",
+    "de_normalized": "Die bestimmtere Aufgabe der Ascetik wäre sonach die: Mit-tel zu finden, um sich seiner Pflicht stets zu erinnern.",
+    "terms_used": [
+      "Ascetik",
+      "Pflicht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00383",
@@ -6451,8 +6500,15 @@
     "work": "FNW3",
     "edition_ref": "S. 128",
     "de": "Zuvörderst — daß, wenn man sich in beiden Rücksichten ih-rer nur bestimmt erinnert, sie überlegt und in's Auge faßt, mansich durch sie bestimmen lasse, hängt nicht ab von irgend einemgeistigen oder natürlichen Mechanismus, sondern zugleich von derFreiheit. Denkt man den intelligibeln Menschen als in dieZeit fallend, wie man eigentlich nicht soll, hier aber wohl kann:so muß jeder pflichtmäßige Entschluß etwas ganz Neues und Er-stes, kein Glied einer Kette, sondern Anfang einer neuen sein.Daß also der Entschluß wirklich hervorgebracht werde, läßt sichdurch kein äusseres Mittel erreichen; er ist etwas Absolutes,schlechthin eintretend aus der intelligibeln Welt in die zeitliche:und hierüber bleibt es bei der gestrigen Erklärung. — Einesolche Theorie kann daher die Ascetik auch nicht enthalten, undinsofern bleibt sie immer noch unerklärt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست — اینکه اگر انسان در هر دو جهت، تکلیفِ خود را به‌طور معین به یاد آورد، درباره‌یِ آن بیندیشد و آن را در برابرِ دیدگان قرار دهد، و اجازه دهد که آن تکلیف او را تعیین کند، این امر به هیچ‌گونه مکانیسمِ ذهنی یا طبیعی وابسته نیست، بلکه هم‌زمان به آزادی وابسته است. اگر انسانِ معقول را چونان موجودی واقع در زمان بیندیشیم — چنان‌که نباید در واقع چنین کرد، اما در اینجا می‌توان چنین کرد — پس هر تصمیمِ مبتنی بر تکلیفی باید چیزی کاملاً تازه و نخستین باشد، نه حلقه‌ای از یک زنجیره، بلکه آغازِ زنجیره‌ای جدید. بنابراین، اینکه تصمیم به‌واقع تحقق یابد، با هیچ ابزارِ بیرونی‌ای قابل دستیابی نیست؛ آن چیزی مطلق است که به‌طور محض از جهانِ معقول (intelligibeln) به درونِ جهانِ زمانی وارد می‌شود: و در این باب، همان تبیینِ دیروزی به قوتِ خود باقی می‌ماند. — از این رو، چنین نظریه‌ای نمی‌تواند شاملِ ریاضت‌کشی نیز باشد، و از این منظر آن همچنان تبیین‌ناشده باقی می‌ماند.",
+    "status": "ai_draft",
+    "de_normalized": "Zuvörderst — dass, wenn man sich in beiden Rücksichten ih-rer nur bestimmt erinnert, sie überlegt und in's Auge faßt, mansich durch sie bestimmen lasse, hängt nicht ab von irgend einemgeistigen oder natürlichen Mechanismus, sondern zugleich von derFreiheit. Denkt man den intelligibeln Menschen als in dieZeit fallend, wie man eigentlich nicht soll, hier aber wohl kann:so muß jeder pflichtmäßige Entschluß etwas ganz Neues und Er-stes, kein Glied einer Kette, sondern Anfang einer neuen sein.Daß also der Entschluß wirklich hervorgebracht werde, läßt sichdurch kein äusseres Mittel erreichen; er ist etwas Absolutes,schlechthin eintretend aus der intelligibeln Welt in die zeitliche:und hierüber bleibt es bei der gestrigen Erklärung. — Einesolche Theorie kann daher die Ascetik auch nicht enthalten, undinsofern bleibt sie immer noch unerklärt.",
+    "terms_used": [
+      "Pflicht",
+      "Freiheit",
+      "intelligibeln"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00384",
