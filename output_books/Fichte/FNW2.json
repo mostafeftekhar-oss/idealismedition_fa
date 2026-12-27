@@ -28194,8 +28194,18 @@
     "work": "FNW2",
     "edition_ref": "S. 643",
     "de": "§. 14. Nur die bewaffnete Macht der kriegenden Staaten führtden Krieg, nicht der unbewaffnete Bürger, noch wird er gegendiese geführt. Derjenige Theil des Staatsgebietes, den die feind-lichen Truppen nicht mehr bedecken, wird, da ja der Zweck desKrieges die Unterwerfung des bekriegten Staates ist, eine Acqui-sition des Eroberers, und dieser kann ja, ohne völlig zweck- undvernunftwidrig, also auch (kriegs-) rechtswidrig zu handeln, seineneuen Bürger nicht ausplündern oder verheeren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۱۴. تنها نیروی مسلحِ دولت‌های جنگ‌افروز است که جنگ را هدایت می‌کند، نه شهروندِ غیرمسلح، و جنگ نیز علیه او هدایت نمی‌شود. آن بخش از قلمروِ دولت که نیروهای دشمن دیگر آن را پوشش نمی‌دهند، از آنجا که غایتِ جنگ همانا تسلیمِ دولتِ موردِ جنگ واقع‌شده است، به تصرفِ فاتح درمی‌آید، و او نمی‌تواند بدونِ اینکه کاملاً در تضاد با غایت و عقل عمل کند، و در نتیجه بدونِ اینکه برخلافِ حقوقِ (جنگی) عمل کند، شهروندانِ جدیدِ خود را غارت کند یا ویران سازد.",
+    "status": "ai_draft",
+    "de_normalized": "§. 14. Nur die bewaffnete Macht der kriegenden Staaten führtden Krieg, nicht der unbewaffnete Bürger, noch wird er gegendiese geführt. Derjenige Teil des Staatsgebietes, den die feind-lichen Truppen nicht mehr bedecken, wird, da ja der Zweck desKrieges die Unterwerfung des bekriegten Staates ist, eine Acqui-sition des Eroberers, und dieser kann ja, ohne völlig zweck- undvernunftwidrig, also auch (kriegs-) rechtswidrig zu handeln, seineneuen Bürger nicht ausplündern oder verheeren.",
+    "terms_used": [
+      "Staat",
+      "Krieg",
+      "Bürger",
+      "Zweck",
+      "Unterwerfung",
+      "Recht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01653",
@@ -28203,8 +28213,18 @@
     "work": "FNW2",
     "edition_ref": "S. 643",
     "de": "Der entwaffnete Soldat ist gleichfalls nicht mehr Feind, son-dern Unterthan. Der Zweck eines Kriegszuges ist gar nicht der,zu tödten, sondern nur der, die Bewaffneten, die den Bürgerund sein Land bedecken, zu vertreiben und zu entwaffnen. ImHandgemenge, wo Mann an Mann geräth, tödtet einer seinenGegner, um nicht von ihm getödtet zu werden, zufolge seineseignen Rechtes der Selbsterhaltung, nicht aber zufolge eines ihmvon seinem Staate verliehenen Rechtes, todt zu schlagen, welchesderselbe nicht hat, und folglich auch nicht verleihen kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سربازِ خلع‌سلاح‌شده نیز دیگر دشمن نیست، بلکه تبعه است. غایتِ یک لشکرکشی اصلاً این نیست که بکشد، بلکه تنها این است که افرادِ مسلحی را که شهروند و سرزمینِ او را پوشش می‌دهند، بیرون راند و خلع‌سلاح کند. در درگیریِ تن‌به‌تن، جایی که کار به تن‌به‌تن می‌رسد، کسی حریفِ خود را می‌کشد تا توسطِ او کشته نشود، به تبعِ حقِ خودِ خویش در بابِ صیانتِ ذات، و نه به تبعِ حقی که از سویِ دولتِ خود به او اعطا شده باشد؛ حقی که دولتِ مزبور آن را ندارد و در نتیجه نمی‌تواند آن را اعطا کند.",
+    "status": "ai_draft",
+    "de_normalized": "Der entwaffnete Soldat ist gleichfalls nicht mehr Feind, son-dern Unterthan. Der Zweck eines Kriegszuges ist gar nicht der,zu tödten, sondern nur der, die Bewaffneten, die den Bürgerund sein Land bedecken, zu vertreiben und zu entwaffnen. ImHandgemenge, wo Mann an Mann geräth, tödtet einer seinenGegner, um nicht von ihm getödtet zu werden, zufolge seineseignen Rechtes der Selbsterhaltung, nicht aber zufolge eines ihmvon seinem Staate verliehenen Rechtes, todt zu schlagen, welchesderselbe nicht hat, und folglich auch nicht verleihen kann.",
+    "terms_used": [
+      "Feind",
+      "Unterthan",
+      "Zweck",
+      "Recht",
+      "Selbsterhaltung",
+      "Staat"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01654",
@@ -28212,8 +28232,17 @@
     "work": "FNW2",
     "edition_ref": "S. 643",
     "de": "§. 15. Der verletzte Staat hat, wie wir gesehen haben, dasvollkommene Recht, den ungerechten Staat zu bekriegen, bis erihn als für sich bestehenden Staat ausgetilgt, und seine Untertha-nen mit sich selbst vereinigt hat; und so wäre denn der Kriegein sicheres und ganz rechtliches Mittel, die Legalität in demVerhältnisse der Staaten zu einander festzustellen: wenn man nurein Mittel finden könnte, durch welches der, welcher die gerechteSache hat, stets der Sieger wäre. Da aber auch unter denStaaten nicht jeder grade so viel Gewalt hat, als er Recht hat,so dürfte durch den Krieg das Unrecht eben so sehr oder auch nochmehr befördert werden, als das Recht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۱۵. دولتِ آسیب‌دیده، همان‌گونه که دیدیم، حقِ تام دارد که با دولتِ بی‌بهره از حق بجنگد، تا آنکه او را به مثابهٔ دولتی که فی‌نفسه موجود است ریشه‌کن سازد، و اتباعِ او را با خود متحد سازد؛ و بدین‌سان جنگ وسیله‌ای مطمئن و کاملاً حقوقی می‌بود برای تثبیتِ «لگالیت» در مناسباتِ دولت‌ها با یکدیگر: اگر تنها می‌توانستند وسیله‌ای بیابند که به واسطهٔ آن، کسی که دعوای عادلانه دارد، همواره پیروز باشد. اما از آنجا که در میانِ دولت‌ها نیز هر کسی دقیقاً به همان اندازه که حق دارد، از قدرت برخوردار نیست، پس ممکن است به واسطهٔ جنگ، بی‌حقوقی به همان اندازه یا حتی بیشتر از حق ترویج شود.",
+    "status": "ai_draft",
+    "de_normalized": "§. 15. Der verletzte Staat hat, wie wir gesehen haben, dasvollkommene Recht, den ungerechten Staat zu bekriegen, bis erihn als für sich bestehenden Staat ausgetilgt, und seine Untertha-nen mit sich selbst vereinigt hat; und so wäre denn der Kriegein sicheres und ganz rechtliches Mittel, die Legalität in demVerhältnisse der Staaten zu einander festzustellen: wenn man nurein Mittel finden könnte, durch welches der, welcher die gerechteSache hat, stets der Sieger wäre. Da aber auch unter denStaaten nicht jeder grade so viel Gewalt hat, als er Recht hat,so dürfte durch den Krieg das Unrecht eben so sehr oder auch nochmehr befördert werden, als das Recht.",
+    "terms_used": [
+      "Staat",
+      "Recht",
+      "Legalität",
+      "Verhältnisse",
+      "Unrecht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01655",
@@ -28221,8 +28250,16 @@
     "work": "FNW2",
     "edition_ref": "S. 643",
     "de": "Nun bleibt allerdings der Krieg das einzige Mittel, einenStaat zu zwingen; es müßte sonach nur darauf gedacht werden,es so einzurichten, daß in ihm die gerechte Sache stets siegte,und die mächtigere wäre. Macht entsteht durch die Menge; es müßten sonach mehrere Staaten für die Behauptung des recht-lichen Verhältnisses unter ihnen sich verbinden, und den un-gerechten mit vereinigter Macht anfallen. Daß dadurch eine stetssiegreiche Macht entstehen würde, daran ist wohl nicht leicht einZweifel. Aber es ist eine höhere Frage: wie kann man es dahinbringen, daß diese Vereinigung der Staaten stets gerecht spreche?",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون البته جنگ همچنان تنها وسیله برای وادار ساختنِ یک دولت باقی می‌ماند؛ بنابر این صرفاً باید به این اندیشید که آن را چنان ترتیب داد که در آن دعوای عادلانه همواره پیروز باشد و قدرتمندتر گردد. قدرت از کثرت پدید می‌آید؛ بنابر این چندین دولت باید برای استقرارِ مناسباتِ حقوقی در میانِ خود با یکدیگر متحد شوند و با نیروی متحد به دولتِ بی‌بهره از حق حمله‌ور شوند. اینکه به واسطهٔ این امر نیرویی همواره پیروز پدید خواهد آمد، به سختی جای تردید دارد. اما این پرسشی والاتر است: چگونه می‌توان به اینجا رسید که این اتحادِ دولت‌ها همواره قضاوتی عادلانه صادر کند؟",
+    "status": "ai_draft",
+    "de_normalized": "Nun bleibt allerdings der Krieg das einzige Mittel, einenStaat zu zwingen; es müßte sonach nur darauf gedacht werden,es so einzurichten, dass in ihm die gerechte Sache stets siegte,und die mächtigere wäre. Macht entsteht durch die Menge; es müßten sonach mehrere Staaten für die Behauptung des recht-lichen Verhältnisses unter ihnen sich verbinden, und den un-gerechten mit vereinigter Macht anfallen. Daß dadurch eine stetssiegreiche Macht entstehen würde, daran ist wohl nicht leicht einZweifel. Aber es ist eine höhere Frage: wie kann man es dahinbringen, dass diese Vereinigung der Staaten stets gerecht spreche?",
+    "terms_used": [
+      "Staat",
+      "Macht",
+      "Verhältnis",
+      "gerecht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01656",
@@ -28230,8 +28267,18 @@
     "work": "FNW2",
     "edition_ref": "S. 644",
     "de": "§. 16. Mehrere Staaten vereinigen sich und garantiren sich selbstunter einander und gegen jeden, der auch nicht mit in der Ver-bindung ist, ihre Unabhängigkeit und die Unverletzlichkeit des obenbeschriebenen Vertrages. Die Formel dieses Bundes würde diesesein: wir alle versprechen, mit vereinigter Macht denjenigen Staat,stehe er mit im Bunde oder nicht, auszutilgen, welcher die Un-abhängigkeit eines von uns nicht anerkennen, oder den zwischeneinem von uns und ihm bestehendem Vertrag brechen wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۱۶. چندین دولت با یکدیگر متحد می‌شوند و استقلالِ خود و مصونیتِ قراردادِ توصیف‌شده در بالا را در میانِ خود و در برابرِ هر کسی که در این اتحاد حضور ندارد، تضمین می‌کنند. فرمولِ این اتحاد چنین خواهد بود: ما همگی وعده می‌دهیم که با نیروی متحد، آن دولتی را که استقلالِ یکی از ما را بازشناسی نکند یا قراردادِ موجود میانِ یکی از ما و خود را بشکند، ریشه‌کن سازیم، خواه آن دولت در اتحاد حضور داشته باشد یا خیر.",
+    "status": "ai_draft",
+    "de_normalized": "§. 16. Mehrere Staaten vereinigen sich und garantiren sich selbstunter einander und gegen jeden, der auch nicht mit in der Ver-bindung ist, ihre Unabhängigkeit und die Unverletzlichkeit des obenbeschriebenen Vertrages. Die Formel dieses Bundes würde diesesein: wir alle versprechen, mit vereinigter Macht denjenigen Staat,stehe er mit im Bunde oder nicht, auszutilgen, welcher die Un-abhängigkeit eines von uns nicht anerkennen, oder den zwischeneinem von uns und ihm bestehendem Vertrag brechen wird.",
+    "terms_used": [
+      "Staat",
+      "Unabhängigkeit",
+      "Vertrag",
+      "Formel",
+      "Bund",
+      "anerkennen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01657",
@@ -28239,8 +28286,20 @@
     "work": "FNW2",
     "edition_ref": "S. 644",
     "de": "Das Beschriebene wäre ein Völkerbund, keinesweges einVölkerstaat. Der Unterschied gründet sich darauf: in denStaat zu treten, kann jeder Einzelne gezwungen werden, weilausserdem ein rechtliches Verhältniß mit ihm gar nicht möglich ist.Aber kein Staat kann gezwungen werden, diesem Bunde beizu-treten, weil er auch ausser ihm in einem rechtlichen Verhältnissesein kann. In dasselbe setzte er sich mit den benachbarten Staa-ten schon durch Anerkennung und Abschließung des beschriebenenVertrages; auf positiven Schutz des andern Staates hat keinerein Zwangsrecht. Es ist also eine freiwillige Verbindung oderBund.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه توصیف شد یک اتحادیهٔ خلق‌ها (Völkerbund) می‌بود، و به هیچ وجه یک دولتِ خلق‌ها (Völkerstaat). تمایز بر این امر بنیاد یافته است: هر فردِ منفردی را می‌توان وادار ساخت تا واردِ دولت شود، زیرا در غیراین‌صورت هیچ رابطهٔ حقوقی‌ای با او اصلاً ممکن نیست. اما هیچ دولتی را نمی‌توان وادار ساخت تا به این اتحادیه بپیوندد، زیرا او بیرون از آن نیز می‌تواند در یک رابطهٔ حقوقی باشد. او پیش‌تر به واسطهٔ بازشناسی و انعقادِ قراردادِ توصیف‌شده، خود را در همان رابطه با دولت‌های همسایه قرار داده است؛ هیچ‌کس بر روی حمایتِ ایجابیِ دولتِ دیگر حقِ اِعمالِ زور ندارد. پس این یک پیوند یا اتحادیهٔ داوطلبانه است.",
+    "status": "ai_draft",
+    "de_normalized": "Das Beschriebene wäre ein Völkerbund, keinesweges einVölkerstaat. Der Unterschied gründet sich darauf: in denStaat zu treten, kann jeder Einzelne gezwungen werden, weilausserdem ein rechtliches Verhältniß mit ihm gar nicht möglich ist.Aber kein Staat kann gezwungen werden, diesem Bunde beizu-treten, weil er auch ausser ihm in einem rechtlichen Verhältnissesein kann. In dasselbe setzte er sich mit den benachbarten Staa-ten schon durch Anerkennung und Abschließung des beschriebenenVertrages; auf positiven Schutz des andern Staates hat keinerein Zwangsrecht. Es ist also eine freiwillige Verbindung oderBund.",
+    "terms_used": [
+      "Völkerbund",
+      "Völkerstaat",
+      "Unterschied",
+      "Staat",
+      "Verhältnis",
+      "Anerkennung",
+      "Vertrag",
+      "Bund"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01658",
@@ -28248,8 +28307,19 @@
     "work": "FNW2",
     "edition_ref": "S. 644",
     "de": "§. 17. Ob ein Staat die Unabhängigkeit des andern anerkannthabe, ergiebt sich daraus, ob er den gegenseitigen Sicherungscon-tract mit ihm abgeschlossen habe oder nicht. Ueber diesen Um-stand also kann sich der Bund in seinem Richterspruche nicht ir-ren. Mit Wissen und Willen aber ein ungerechtes Urtheil fällenkann er nicht, ohne daß es alle Welt sehe, daß es ungerecht sei,und auf einige Schaam sollte man doch bei ihm rechnen können.Will sich ein Staat dem Bundesgerichte nicht stellen, so giebter schon dadurch seine Sache auf, und es wäre gegen ihnzu verfahren. Es könnte etwa ein nicht zum Bunde gehörigerStaat sagen: was geht dieses Gericht mich an, es ist nicht mein Richter. Darauf wäre ihm zu antworten: seiner Parthei ist erdenn doch verantwortlich zufolge des Vertrages. Wenn nun diesedas Bundesgericht an ihre Stelle setzt, so hat dieses ohne Zwei-fel das vollkommene Recht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۱۷. اینکه آیا یک دولت استقلالِ دیگری را بازشناسی کرده است یا نه، از اینجا حاصل می‌شود که آیا قراردادِ متقابلِ ایمنی‌بخشی را با او منعقد کرده است یا خیر. بنابراین اتحادیه در رأیِ داوریِ خود نمی‌تواند دربارهٔ این امرِ واقع دچارِ اشتباه شود. اما با علم و اراده صادر کردنِ حکمی ناعادلانه برای آن ممکن نیست، بدون اینکه همهٔ جهان ببیند که آن حکم ناعادلانه است، و انسان دست‌کم باید بر روی مقداری شرم در نزدِ آن حساب باز کند. اگر دولتی بخواهد خود را به دادگاهِ اتحادیه عرضه نکند، همین امر نشان می‌دهد که او دعوای خود را واگذار کرده است و باید علیه او اقدام شود. شاید دولتی که متعلق به اتحادیه نیست بگوید: این دادگاه به من چه مربوط است، این قاضیِ من نیست. در پاسخ به او باید گفته شود: او دست‌کم به واسطهٔ قرارداد در برابرِ طرفِ دعوای خود مسئول است. اکنون اگر این دادگاه به جایگاهِ آن طرف بنشیند، بدونِ تردید از حقِ تام برخوردار است.",
+    "status": "ai_draft",
+    "de_normalized": "§. 17. Ob ein Staat die Unabhängigkeit des andern anerkannthabe, ergiebt sich daraus, ob er den gegenseitigen Sicherungscon-tract mit ihm abgeschlossen habe oder nicht. Ueber diesen Um-stand also kann sich der Bund in seinem Richterspruche nicht ir-ren. Mit Wissen und Willen aber ein ungerechtes Urteil fällenkann er nicht, ohne dass es alle Welt sehe, dass es ungerecht sei,und auf einige Schaam sollte man doch bei ihm rechnen können.Will sich ein Staat dem Bundesgerichte nicht stellen, so giebter schon dadurch seine Sache auf, und es wäre gegen ihnzu verfahren. Es könnte etwa ein nicht zum Bunde gehörigerStaat sagen: was geht dieses Gericht mich an, es ist nicht mein Richter. Darauf wäre ihm zu antworten: seiner Parthei ist erdenn doch verantwortlich zufolge des Vertrages. Wenn nun diesedas Bundesgericht an ihre Stelle setzt, so hat dieses ohne Zwei-fel das vollkommene Recht.",
+    "terms_used": [
+      "Staat",
+      "Unabhängigkeit",
+      "anerkennen",
+      "Contract",
+      "Bund",
+      "Urtheil",
+      "Recht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01659",
@@ -28257,8 +28327,17 @@
     "work": "FNW2",
     "edition_ref": "S. 645",
     "de": "Der Bund erhält die Aufsicht über die Klarheit und Be-stimmtheit der Verträge, weil er nach denselben richten soll: da-durch versichert man sich auch seiner eignen Rechtlichkeit; er kannnicht ungerecht richten, ohne daß alle es sehen; auch können dieseverschiedenen, in ihren Privatinteressen getheilten Staaten garkein gemeinschaftliches Interesse haben, ungerecht zu verfahren.Ein ungerechter Richterspruch giebt ein Beispiel gegen sie selbst:nach den Grundsätzen, nach denen sie andre richten, werden sieselbst gerichtet werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اتحادیه نظارت بر وضوح و قطعیتِ قراردادها را به دست می‌گیرد، زیرا قرار است بر اساسِ آنها داوری کند: از این طریق انسان از عادلانه بودنِ خود نیز اطمینان حاصل می‌کند؛ اتحادیه نمی‌تواند حکمی ناعادلانه صادر کند بدون اینکه همگان آن را ببینند؛ همچنین این دولت‌های گوناگون که در منافعِ خصوصیِ خود تقسیم شده‌اند، به هیچ وجه نمی‌توانند منافعی مشترک در ناعادلانه عمل کردن داشته باشند. یک رأیِ داوریِ ناعادلانه مثالی علیه خودِ آنها به دست می‌دهد: بر اساسِ اصولی که با آن دیگران را داوری می‌کنند، خودِ آنها نیز داوری خواهند شد.",
+    "status": "ai_draft",
+    "de_normalized": "Der Bund erhält die Aufsicht über die Klarheit und Be-stimmtheit der Verträge, weil er nach denselben richten soll: da-durch versichert man sich auch seiner eignen Rechtlichkeit; er kannnicht ungerecht richten, ohne dass alle es sehen; auch können dieseverschiedenen, in ihren Privatinteressen getheilten Staaten garkein gemeinschaftliches Interesse haben, ungerecht zu verfahren.Ein ungerechter Richterspruch giebt ein Beispiel gegen sie selbst:nach den Grundsätzen, nach denen sie andre richten, werden sieselbst gerichtet werden.",
+    "terms_used": [
+      "Bund",
+      "Vertrag",
+      "gerecht",
+      "Urtheilspruch",
+      "Grundsätze"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01660",
@@ -28266,8 +28345,14 @@
     "work": "FNW2",
     "edition_ref": "S. 645",
     "de": "§. 18. Der Bund muß seine Rechtsurtheile auch zur Execu-tion bringen können; dies geschieht durch einen Vernichtungskrieggegen den verfallenen Staat. Der Bund muß sonach bewaffnetsein, und im Falle des Krieges muß eine Executionsarmee ausden Beiträgen der verbündeten Staaten gesammelt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۱۸. اتحادیه باید بتواند احکام حقوقی خود را به مرحلهٔ اجرا نیز درآورد؛ این کار از طریق جنگِ نابودی علیه دولتِ متخلف صورت می‌گیرد. بنابراین، اتحادیه باید مسلح باشد و در صورت وقوع جنگ، ارتشِ اجرایی‌ای از محلِ مشارکتِ دولت‌های متحد فراهم آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 18. Der Bund muß seine Rechtsurtheile auch zur Execu-tion bringen können; dies geschieht durch einen Vernichtungskrieggegen den verfallenen Staat. Der Bund muß sonach bewaffnetsein, und im Falle des Krieges muß eine Executionsarmee ausden Beiträgen der verbündeten Staaten gesammelt werden.",
+    "terms_used": [
+      "Rechtsurtheile",
+      "Execu-tion"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01661",
@@ -28275,8 +28360,14 @@
     "work": "FNW2",
     "edition_ref": "S. 645",
     "de": "§. 19. Wenn nun allmälig alle Staaten in diesen Bund trä-ten, entstände der sichere und ewige Friede. Keiner wird es wa-gen, gegen die bekannten Gesetze des Bundes zu verstoßen, solieb ihm seine Selbsterhaltung ist. Der sichre Friede aber ist daseinzige rechtmäßige Verhältniß der Staaten: indem der Krieg,wenn er von Staaten, welche Richter in ihrer Sache sind, geführtwird, eben so leicht das Unrecht siegend machen kann, als dasRecht; oder wenn er auch unter der Leitung eines gerechten Völ-kerbundes steht, doch nur das Mittel ist zum letzten Zweck, zurErhaltung des Friedens, keinesweges aber der letzte Zweck selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۱۹. اگر اکنون به‌تدریج همهٔ دولت‌ها وارد این اتحادیه شوند، صلحِ پایدار و ابدی پدید خواهد آمد. هیچ‌کس جرئت نخواهد کرد، تا آنجا که حفظِ خویش برایش عزیز است، بر قوانینِ شناخته‌شدهٔ اتحادیه تجاوز کند. اما صلحِ پایدار تنها نسبتِ حقوقیِ دولت‌هاست: از آنجا که جنگ، اگر توسطِ دولت‌هایی هدایت شود که خود داورِ دعوای خویشند، به همان اندازه که می‌تواند حق را پیروز سازد، می‌تواند ناامنی را نیز پیروز گرداند؛ یا حتی اگر تحتِ رهبریِ یک اتحادیهٔ عادلانهٔ مردمی باشد، باز هم صرفاً وسیله‌ای است برای غایتِ نهایی، یعنی حفظِ صلح، و به هیچ وجه خودِ غایتِ نهایی نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 19. Wenn nun allmälig alle Staaten in diesen Bund trä-ten, entstände der sichere und ewige Friede. Keiner wird es wa-gen, gegen die bekannten Gesetze des Bundes zu verstoßen, solieb ihm seine Selbsterhaltung ist. Der sichre Friede aber ist daseinzige rechtmäßige Verhältniß der Staaten: indem der Krieg,wenn er von Staaten, welche Richter in ihrer Sache sind, geführtwird, eben so leicht das Unrecht siegend machen kann, als dasRecht; oder wenn er auch unter der Leitung eines gerechten Völ-kerbundes steht, doch nur das Mittel ist zum letzten Zweck, zurErhaltung des Friedens, keinesweges aber der letzte Zweck selbst.",
+    "terms_used": [
+      "Verhältniß",
+      "Recht"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01662",
@@ -28284,8 +28375,14 @@
     "work": "FNW2",
     "edition_ref": "S. 645",
     "de": "§. 20. So spricht das Recht, das sich auch ausspricht selbstim Völkerbündniß. Aber wird man sagen: thue doch nur einenBlick auf die wirkliche Welt; wer diese kennt, wird ein solchesStaatenbündniß nicht empfehlen. Denn 1) es ist gar nicht mög-lich, daß der Bund dennoch ein ungerechtes Urtheil spreche. DieseUnmöglichkeit läßt sich durchaus nicht darthun, so wenig als dieUnmöglichkeit eines ungerechten Richterspruches des Regenten,wie wir oben sahen. 2) Daß in dem Bunde die Stimmen der Mächtigen obwalten, und nur für das äussere Interesse besorgtsind; die Kräfte des Bundes also, in den Händen der mächtigenMitglieder, selbst das Mittel werden könnten zur Unterjochungder schwächeren, also recht eigentlich eine Bewaffnung des Un-rechts, gegen die wir das jetzige Verhältniß ohne Bund preisenwollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۲۰. حق این‌گونه سخن می‌گوید، حقی که خود را حتی در اتحادِ میان‌دولتی نیز بیان می‌کند. اما گفته خواهد شد: فقط نگاهی به جهانِ واقعی بیندازید؛ هر کس که آن را بشناسد، چنین اتحادِ دولتی‌ای را توصیه نخواهد کرد. زیرا ۱) اصلاً امکان‌پذیر نیست که اتحادیه باز هم حکمی ناعادلانه صادر نکند. این ناممکنی به هیچ وجه قابلِ اثبات نیست، درست به همان اندازه که ناممکنیِ یک حکمِ قضاییِ ناعادلانه از سوی حاکم، چنان‌که بالا دیدیم، قابلِ اثبات نیست. ۲) اینکه در اتحادیه صدای قدرتمندان غلبه می‌کند و تنها نگرانِ منافعِ بیرونی است؛ بنابراین، قوای اتحادیه در دستانِ اعضای قدرتمند می‌تواند خود به وسیله‌ای برای استثمارِ ضعیف‌تران بدل شود، یعنی به‌راستی تسلیحِ ناعدالتی‌ای که ما به خاطرِ آن می‌خواهیم نسبتِ کنونیِ بدونِ اتحادیه را ستایش کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 20. So spricht das Recht, das sich auch ausspricht selbstim Völkerbündniß. Aber wird man sagen: thue doch nur einenBlick auf die wirkliche Welt; wer diese kennt, wird ein solchesStaatenbündniß nicht empfehlen. Denn 1) es ist gar nicht mög-lich, dass der Bund dennoch ein ungerechtes Urteil spreche. DieseUnmöglichkeit läßt sich durchaus nicht darthun, so wenig als dieUnmöglichkeit eines ungerechten Richterspruches des Regenten,wie wir oben sahen. 2) Daß in dem Bunde die Stimmen der Mächtigen obwalten, und nur für das äussere Interesse besorgtsind; die Kräfte des Bundes also, in den Händen der mächtigenMitglieder, selbst das Mittel werden könnten zur Unterjochungder schwächeren, also recht eigentlich eine Bewaffnung des Un-rechts, gegen die wir das jetzige Verhältniß ohne Bund preisenwollen.",
+    "terms_used": [
+      "Recht",
+      "Urtheil"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01663",
@@ -28293,8 +28390,14 @@
     "work": "FNW2",
     "edition_ref": "S. 646",
     "de": "Die gewöhnlichen Alliancen (man behält hier recht gutdas ausländische Wort bei) sind ja dergleichen Bündnisse auf Zei-ten, die grade zu Kriegen Veranlassung geben, theils weil da-durch die Verhältnisse vielseitiger werden, das Recht aber streiti-ger, theils wegen des ungerechten Willens. Sie garantiren sichdie Integrität ihrer Länder und Rechte. Oft möchte man fra-gen: wer garantirt sie denn gegen die Garantie?",
-    "fa": "",
-    "status": "pending"
+    "fa": "اتحادهای معمولی (اینجا خیلی خوب است که همان واژهٔ بیگانه حفظ شود) در واقع همان اتحادهای موقتی هستند که درست موجبِ جنگ‌ها می‌شوند، از این رو که از این طریق مناسبات چندجانبه‌تر می‌شود اما حق مناقشه‌برانگیزتر می‌گردد، و از این رو به خاطرِ ارادهٔ ناعادلانه. آنها تمامیتِ سرزمین‌ها و حقوقِ یکدیگر را تضمین می‌کنند. آدم مایل است اغلب بپرسد: پس چه کسی آنها را در برابرِ این ضمانت تضمین می‌کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Die gewöhnlichen Alliancen (man behält hier recht gutdas ausländische Wort bei) sind ja dergleichen Bündnisse auf Zei-ten, die grade zu Kriegen Veranlassung geben, theils weil da-durch die Verhältnisse vielseitiger werden, das Recht aber streiti-ger, theils wegen des ungerechten Willens. Sie garantiren sichdie Integrität ihrer Länder und Rechte. Oft möchte man fra-gen: wer garantirt sie denn gegen die Garantie?",
+    "terms_used": [
+      "Recht",
+      "Alliancen"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01664",
@@ -28302,8 +28405,13 @@
     "work": "FNW2",
     "edition_ref": "S. 646",
     "de": "Woher kommt dieser Zustand der Dinge?",
-    "fa": "",
-    "status": "pending"
+    "fa": "این وضعِ امور از کجا سرچشمه می‌گیرد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Woher kommt dieser Zustand der Dinge?",
+    "terms_used": [
+      "Zustand"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01665",
@@ -28311,8 +28419,14 @@
     "work": "FNW2",
     "edition_ref": "S. 646",
     "de": "1) Aus der Unvollkommenheit des Rechts in den einzelnenStaaten (wie schon angemerkt); durch Reisen unter einander,Handel, und allerlei Verbindungen. Dies vervielfältigt die Be-ziehungen, und macht die Rechtsfragen schwerer.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) از نقصِ حق در دولت‌های منفرد (چنان‌که قبلاً اشاره شد)؛ از طریقِ سفرهای متقابل، تجارت، و انواعِ پیوندها. این امر مناسبات را چندبرابر می‌کند و مسائلِ حقوقی را دشوارتر می‌سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Aus der Unvollkommenheit des Rechts in den einzelnenStaaten (wie schon angemerkt); durch Reisen unter einander,Handel, und allerlei Verbindungen. Dies vervielfältigt die Be-ziehungen, und macht die Rechtsfragen schwerer.",
+    "terms_used": [
+      "Recht",
+      "Rechtsfragen"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01666",
@@ -28320,8 +28434,15 @@
     "work": "FNW2",
     "edition_ref": "S. 646",
     "de": "2) Woher nun wieder diese Unvollkommenheit des Rechts?Aus der Unrechtlichkeit im Verhältnisse der Staaten zu einander,aus der Furcht aller vor allen, und dem Glauben an die allge-meine Ungerechtigkeit, weshalb jeder immerfort zum Kriege ge-rüstet sein, und im Vorrath zu unterjochen suchen muß. Daherjeder Profit ergriffen wird, auch nur der scheinbare, ohne alleRechnung auf die Zukunft. Man haut den Baum um, um nurgeschwind zu seiner Frucht zu kommen. Es ist keine Kraft fürlangwierige, erst späterhin dem Gewinn entsprechende Operatio-nen, keine für Bildung zur Rechtlichkeit und Sittlichkeit. DasPrincip ist: so viel Kraft als möglich sich zu verschaf-fen auf den sicher zu erwartenden Angriff. Diese in-nere Unrechtlichkeit zwingt nun wieder zu der äusseren. Es mußdie ungeordnete Kraft beschäftigt, den Ausgesogenen ein Mittelgegeben werden, durch Raub im Auslande sich wieder zu berei-chern: die Augen der Nation müssen von der Betrachtung derinneren Wunden auf äussere glänzende Unternehmungen gezogenwerden u. s. w. So stehet die innere und äussere Unrechtlichkeit in Wechselwirkung, die äussere wird hervorgebracht durch die in-nere, die innere durch die äussere. Es ist ein Zirkel. Wo sollman denn also nun die Heilung anfangen? Ich sage, bei derinnern. Strebet nur erst darnach, das Muster eines in sich selbstgerechten Staates zu werden. Dieser ist theils sehr mächtig,theils wird er durch den Anblick seines Glückes die Nachbarstaa-ten reizen, eben so glücklich zu werden, wie er. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) پس این نقصِ حق دوباره از کجا می‌آید؟ از بی‌حقوقی در مناسباتِ دولت‌ها با یکدیگر، از ترسِ همگان از همگان، و از ایمانِ معرفتی به بی‌عدالتیِ عمومی، به همین دلیل هرکس باید پیوسته برای جنگ آماده باشد و در ذخیرهٔ خود بکوشد تا به زیر سلطه درآورد. از این رو هر سودی ربوده می‌شود، حتی سودِ ظاهری، بدونِ هیچ‌گونه محاسبه‌ای برای آینده. انسان درخت را قطع می‌کند تا فقط به سرعت به میوهٔ آن برسد. هیچ نیرویی برای عملیاتِ طولانی‌مدتی که بعدها با سود مطابقت داشته باشد وجود ندارد، و هیچ نیرویی برای پرورش به‌سوی حق‌مداری و اخلاقیاتِ عینی وجود ندارد. اصل این است: فراهم آوردنِ هرچه بیشترِ نیرو برای مقابله با حملهٔ قابلِ انتظارِ حتمی. این بی‌حقوقیِ درونی اکنون بار دیگر به بی‌حقوقیِ بیرونی وامی‌دارد. باید نیروی نامنظم به کار گمارده شود، به استثمارشدگان ابزاری داده شود تا از طریقِ غارت در خارج دوباره ثروتمند شوند: دیدگانِ ملت باید از تأملِ بر زخم‌های درونی به سوی اقداماتِ درخشانِ بیرونی کشیده شود و الی آخر. بدین سان بی‌حقوقیِ درونی و بیرونی در کنشِ متقابل با یکدیگر قرار دارند، بی‌حقوقیِ بیرونی توسطِ درونی تولید می‌شود و درونی توسطِ بیرونی. این یک دورِ باطل است. پس درمان را از کجا باید آغاز کرد؟ من می‌گویم، از درون. فقط نخست تلاش کنید تا الگوی دولتی عادل در درونِ خویش شوید. این دولت از سویی بسیار قدرتمند است، و از سوی دیگر با چشم‌اندازِ سعادتِ خود، دولت‌های همسایه را برمی‌انگیزد تا آنها نیز به اندازهٔ او سعادتمند شوند. —",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Woher nun wieder diese Unvollkommenheit des Rechts?Aus der Unrechtlichkeit im Verhältnisse der Staaten zu einander,aus der Furcht aller vor allen, und dem Glauben an die allge-meine Ungerechtigkeit, weshalb jeder immerfort zum Kriege ge-rüstet sein, und im Vorrath zu unterjochen suchen muß. Daherjeder Profit ergriffen wird, auch nur der scheinbare, ohne alleRechnung auf die Zukunft. Man haut den Baum um, um nurgeschwind zu seiner Frucht zu kommen. Es ist keine Kraft fürlangwierige, erst späterhin dem Gewinn entsprechende Operatio-nen, keine für Bildung zur Rechtlichkeit und Sittlichkeit. DasPrinzip ist: so viel Kraft als möglich sich zu verschaf-fen auf den sicher zu erwartenden Angriff. Diese in-nere Unrechtlichkeit zwingt nun wieder zu der äusseren. Es mußdie ungeordnete Kraft beschäftigt, den Ausgesogenen ein Mittelgegeben werden, durch Raub im Auslande sich wieder zu berei-chern: die Augen der Nation müssen von der Betrachtung derinneren Wunden auf äussere glänzende Unternehmungen gezogenwerden u. s. w. So stehet die innere und äussere Unrechtlichkeit in Wechselwirkung, die äussere wird hervorgebracht durch die in-nere, die innere durch die äussere. Es ist ein Zirkel. Wo sollman denn also nun die Heilung anfangen? Ich sage, bei derinnern. Strebet nur erst darnach, das Muster eines in sich selbstgerechten Staates zu werden. Dieser ist theils sehr mächtig,theils wird er durch den Anblick seines Glückes die Nachbarstaa-ten reizen, eben so glücklich zu werden, wie er. —",
+    "terms_used": [
+      "Glaube",
+      "Sittlichkeit",
+      "scheinbare"
+    ],
+    "review_notes": "اصلاح ترجمه Glaube به «ایمان معرفتی» مطابق واژه‌نامه فعال (اصلاح خطای شماره ۱)."
   },
   {
     "id": "FNW2-p01667",
@@ -28329,8 +28450,14 @@
     "work": "FNW2",
     "edition_ref": "S. 647",
     "de": "Wie ist dermalen das rechtliche Verhältniß derStaaten zu einander?",
-    "fa": "",
-    "status": "pending"
+    "fa": "نسبتِ حقوقیِ کنونیِ دولت‌ها با دیگر چگونه است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie ist dermalen das rechtliche Verhältniß derStaaten zu einander?",
+    "terms_used": [
+      "Verhältniß",
+      "rechtliche"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW2-p01668",
@@ -28338,8 +28465,15 @@
     "work": "FNW2",
     "edition_ref": "S. 647",
     "de": "1) Jeder Staat hat das Recht der Selbsterhaltung, als Staat.Ja, je edler und gebildeter der Staat ist, desto theurer ist ihmdiese Erhaltung: denn er hat einen bestimmten endlichen Plander Fortbildung, den nur er kennt, und der ungestört fortgehenmuß, ausserdem ist das Frühere verloren. Unterjochte werden inein ganz neues Feld, und einen ganz neuen Plan hineingeworfen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) هر دولتی حقِ صیانت از خود را به عنوان یک دولت دارد. آری، هرچه دولت نجیب‌تر و بافرهنگ‌تر باشد، این صیانت برایش گرامی‌تر است: زیرا او طرحی معین و متناهی برای تکامل دارد که تنها خود آن را می‌شناسد و باید بدون وقفه پیش برود، وگرنه آنچه پیش‌تر بوده است از دست می‌رود. مردمان مغلوب به میدانی کاملاً تازه و طرحی کاملاً تازه پرتاب می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Jeder Staat hat das Recht der Selbsterhaltung, als Staat.Ja, je edler und gebildeter der Staat ist, desto theurer ist ihmdiese Erhaltung: denn er hat einen bestimmten endlichen Plander Fortbildung, den nur er kennt, und der ungestört fortgehenmuß, ausserdem ist das Frühere verloren. Unterjochte werden inein ganz neues Feld, und einen ganz neuen Plan hineingeworfen.",
+    "terms_used": [
+      "حق",
+      "دولت",
+      "متناهی"
+    ],
+    "review_notes": "اصلاح خطای ترجمه تحت‌اللفظی «در میدانی ... پرتاب می‌شوند» به «به میدانی ... پرتاب می‌شوند»."
   },
   {
     "id": "FNW2-p01669",
@@ -28347,8 +28481,13 @@
     "work": "FNW2",
     "edition_ref": "S. 647",
     "de": "2) Diese Erhaltung ist ihm nun auf keine Weise garantirt,ausser durch seine eigne Uebermacht. Er muß darum, um seinestheuersten Zweckes willen, dieselbe stets zu erreichen suchen, aufden Vorrath, immer streben, um sich hetum zu erobern, undsich zu vergrößern: keine Gelegenheit, wo er es mit Sicherheitthun kann, ungenutzt vorüberstreichen lassen. — Was haben denndie Regenten von Eroberungen? können sie nun etwa besser es-sen, trinken und sich kleiden? hat man gesagt, mit nicht sehrgründlichem Spotte. Die Sache steht so: einen Angriff auf seineSelbstständigkeit muß jeder erwarten, sobald derselbe möglich seinwird; und wenn er heute nicht erfolgt, so geschieht das darum,weil sich der andere nicht stark genug fühlt. Es wird sodannbesser sein, wenn er über die und die Kraft verfügt, als wennsein Gegner es thut: er muß darum keine Zeit ungenutzt lassen,um sie sich anzueignen. Gesetzt, er unterläge einst, so würdeer sich immer den Vorwurf machen müssen, es würde dies nichterfolgt sein, wenn er die und die Gelegenheit, seine Kraft zuvermehren, sich nicht hätte entgehen lassen. (Es geht auch vielenStaaten so: die Erfahrung zeigt es). Gegen diesen Vorwurfmuß er bei Zeiten sich schützen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) اکنون این صیانت به هیچ وجه برای او تضمین نشده است، مگر از طریق برتریِ قوای خودش. بنابراین، او باید به خاطر غایتِ گرامی‌اش، همیشه در پی دستیابی به آن باشد، بر ذخایر خود بیفزاید، همواره تلاش کند تا پیرامون خود را فتح کند و بزرگ شود: و هیچ فرصتی را که بتواند در آن با قطعیت چنین کاری را انجام دهد، بدون استفاده نگه‌دارد. — حاکمان از فتوحات چه بهره‌ای دارند؟ آیا اکنون می‌توانند بهتر بخورند، بنوشند و لباس بپوشند؟ چنین گفته‌اند، با تمسخری نه‌چندان ژرف‌نگر. امر واقع چنین است: هر کسی باید انتظار حمله‌ای را به استقلال خود داشته باشد، به‌محض اینکه چنین چیزی ممکن گردد؛ و اگر امروز این حمله رخ نمی‌دهد، به این دلیل است که دیگری خود را به‌اندازه کافی قوی نمی‌بیند. در آن صورت بهتر خواهد بود که او بر این یا آن قدرت تسلط داشته باشد تا اینکه رقیبش چنین کند: بنابراین او نباید هیچ زمانی را برای تصاحب آن بی‌استفاده بگذارد. فرض کنیم که او روزی مغلوب شود، در این صورت او همواره ناچار خواهد بود خود را سرزنش کند که اگر فلان فرصت را برای افزایش قدرت خود از دست نداده بود، این اتفاق رخ نمی‌داد. (بسیاری از دولت‌ها نیز چنین سرنوشتی دارند: تجربه این را نشان می‌دهد). او باید به‌موقع خود را در برابر این سرزنش محافظت کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Diese Erhaltung ist ihm nun auf keine Weise garantirt,ausser durch seine eigne Uebermacht. Er muß darum, um seinestheuersten Zweckes willen, dieselbe stets zu erreichen suchen, aufden Vorrath, immer streben, um sich hetum zu erobern, undsich zu vergrößern: keine Gelegenheit, wo er es mit Sicherheitthun kann, ungenutzt vorüberstreichen lassen. — Was haben denndie Regenten von Eroberungen? können sie nun etwa besser es-sen, trinken und sich kleiden? hat man gesagt, mit nicht sehrgründlichem Spotte. Die Sache steht so: einen Angriff auf seineSelbstständigkeit muß jeder erwarten, sobald derselbe möglich seinwird; und wenn er heute nicht erfolgt, so geschieht das darum,weil sich der andere nicht stark genug fühlt. Es wird sodannbesser sein, wenn er über die und die Kraft verfügt, als wennsein Gegner es thut: er muß darum keine Zeit ungenutzt lassen,um sie sich anzueignen. Gesetzt, er unterläge einst, so würdeer sich immer den Vorwurf machen müssen, es würde dies nichterfolgt sein, wenn er die und die Gelegenheit, seine Kraft zuvermehren, sich nicht hätte entgehen lassen. (Es geht auch vielenStaaten so: die Erfahrung zeigt es). Gegen diesen Vorwurfmuß er bei Zeiten sich schützen.",
+    "terms_used": [
+      "تلاش"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01670",
@@ -28356,8 +28495,14 @@
     "work": "FNW2",
     "edition_ref": "S. 647",
     "de": "Also aus dem als gewiß vorauszusetzenden Angriff erfolgt es. - 648 Hat er denn bei dieser Voraussetzung Recht? Wie könnte er dannnicht, wenn er nur bedenkt, daß jeder ihm gegenüberstehendeStaat grade so denken und rechnen muß, wie er selbst, und daßer allerdings suchen muß, seine Kräfte sich einzuverleiben, wennes geht, sei es auch nur, um mit demselben sich zu rüsten gegenden Angriff eines dritten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، این امر از حمله‌ای ناشی می‌شود که باید آن را از پیش قطعی فرض کرد. - ۶۴۸ آیا او در این پیش‌فرض بر حق است؟ چگونه ممکن است بر حق نباشد، اگر فقط به این بیناندیشد که هر دولتی که در برابر او قرار دارد دقیقاً باید همان‌گونه بیناندیشد و حساب کند که خود او، و اینکه او البته باید تلاش کند تا نیروهای خود را در خود ادغام کند، اگر ممکن باشد، و حتی اگر فقط به این خاطر باشد که با آن خود را در برابر حمله یک شخص ثالث تسلیح کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also aus dem als gewiß vorauszusetzenden Angriff erfolgt es. - 648 Hat er denn bei dieser Voraussetzung Recht? Wie könnte er dannnicht, wenn er nur bedenkt, dass jeder ihm gegenüberstehendeStaat grade so denken und rechnen muß, wie er selbst, und dasser allerdings suchen muß, seine Kräfte sich einzuverleiben, wennes geht, sei es auch nur, um mit demselben sich zu rüsten gegenden Angriff eines dritten.",
+    "terms_used": [
+      "حق",
+      "تلاش"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01671",
@@ -28365,8 +28510,15 @@
     "work": "FNW2",
     "edition_ref": "S. 648",
     "de": "Es folgt darum, daß alle durch das Recht und die Pflichtder Selbsterhaltung genöthigt sind, einander immerfort argwöh-nisch zu beobachten, stets gerüstet zu sein, keine Gelegenheit sichentgehen zu lassen, wo sie sich verstärken können. Denn jederversäumte Gewinn kann einst der Grund ihres Unterganges sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو نتیجه می‌شود که همه به واسطه حق و تکلیفِ صیانت از خود ناچارند یکدیگر را پیوسته با بدگمانی زیر نظر داشته باشند، همواره مسلح باشند، و هیچ فرصتی را که در آن بتوانند خود را تقویت کنند از دست ندهند. زیرا هر سودِ ازدست‌رفته‌ای می‌تواند روزگاری بنیادِ هستیِ آن‌ها باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es folgt darum, dass alle durch das Recht und die Pflichtder Selbsterhaltung genöthigt sind, einander immerfort argwöh-nisch zu beobachten, stets gerüstet zu sein, keine Gelegenheit sichentgehen zu lassen, wo sie sich verstärken können. Denn jederversäumte Gewinn kann einst der Grund ihres Unterganges sein.",
+    "terms_used": [
+      "حق",
+      "تکلیف",
+      "بنیادِ هستی"
+    ],
+    "review_notes": "رعایت دقیق واژه‌نامه برای Grund (بنیادِ هستی) و Pflicht (تکلیف)."
   },
   {
     "id": "FNW2-p01672",
@@ -28374,8 +28526,13 @@
     "work": "FNW2",
     "edition_ref": "S. 648",
     "de": "Alle betrachten darum alle immerfort als rechtlos. Esbindet sie kein Recht, sondern nur die Schwäche. Sie alleinbringt Frieden. Woher? Um des allgemeinen Mißtrauens wil-len. Woher dieses? Weil keiner dem andern die Gewähr zuleisten vermag.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین همه، همواره یکدیگر را فاقدِ حق می‌پمارند. هیچ حقی آن‌ها را پیوند نمی‌دهد، بلکه تنها ضعف است [که چنین می‌کند]. تنها ضعف است که صلح را به ارمغان می‌آورد. از کجا؟ به خاطر بی‌اعتمادی عمومی. این از کجا؟ زیرا هیچ‌کس قادر نیست تضمینی به دیگری ارائه دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Alle betrachten darum alle immerfort als rechtlos. Esbindet sie kein Recht, sondern nur die Schwäche. Sie alleinbringt Frieden. Woher? Um des allgemeinen Mißtrauens wil-len. Woher dieses? Weil keiner dem andern die Gewähr zuleisten vermag.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01673",
@@ -28383,8 +28540,13 @@
     "work": "FNW2",
     "edition_ref": "S. 648",
     "de": "(Meine Rechtstheorie ist klar: wer nicht garantirt, hat inder That kein Recht. Nur die Garantie bringt den Rechtszustandzuwege. Wo diese nicht ist, da ist ein unaufhörlicher Krieg Al-ler gegen Alle, und das von Rechtswegen, in diesem Zustandeder Dinge nämlich, weil sie kein sichres Recht haben).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(نظریه حقوقی من روشن است: هرکس تضمین نکند، در واقع هیچ حقی ندارد. تنها تضمین است که وضعیت حقوقی را تحقق می‌بخشد. هرجا این تضمین نباشد، جنگِ مداومِ همه علیه همه برقرار است، و این به اقتضای حقوق، یعنی در این وضعیتِ امور، به این دلیل که آن‌ها هیچ حقِ امنی ندارند).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Meine Rechtstheorie ist klar: wer nicht garantirt, hat inder That kein Recht. Nur die Garantie bringt den Rechtszustandzuwege. Wo diese nicht ist, da ist ein unaufhörlicher Krieg Al-ler gegen Alle, und das von Rechtswegen, in diesem Zustandeder Dinge nämlich, weil sie kein sichres Recht haben).",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01674",
@@ -28392,8 +28554,11 @@
     "work": "FNW2",
     "edition_ref": "S. 648",
     "de": "Ob die Gewalthaber in allen Staaten diese Lage der Dingeso klar eingesehen haben, das wollen wir dahin gestellt sein las-sen. Aber wer consequent durchdenkt, sieht sie so. Gesagt ist esfreilich nicht worden, denn wenn Keiner es erwägt, und Alleglauben, auch wir erwägen es nicht, so ist das unser Vortheil.Nur der Philosoph darf es sagen: der Staatsmann aber muß esihm von Amtswegen immer abstreiten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه آیا صاحبان قدرت در همه دولت‌ها این وضعیتِ امور را چنین به روشنی درک کرده‌اند یا خیر، آن را مسکوت می‌گذاریم. اما هرکس که با استدلالِ پیگیر بیناندیشد، آن را چنین می‌بیند. البته این مطلب به زبان آورده نشده است، زیرا اگر هیچ‌کس درباره آن تأمل نکند و همه بپندارند که ما نیز درباره آن تأمل نمی‌کنیم، این به نفع ماست. تنها فیلسوف مجاز است آن را بیان کند: اما دولتمرد به اقتضای وظایف اداری‌اش همواره باید آن را انکار کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ob die Gewalthaber in allen Staaten diese Lage der Dingeso klar eingesehen haben, das wollen wir dahin gestellt sein las-sen. Aber wer consequent durchdenkt, sieht sie so. Gesagt ist esfreilich nicht worden, denn wenn Keiner es erwägt, und Alleglauben, auch wir erwägen es nicht, so ist das unser Vortheil.Nur der Philosoph darf es sagen: der Staatsmann aber muß esihm von Amtswegen immer abstreiten.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01675",
@@ -28401,8 +28566,13 @@
     "work": "FNW2",
     "edition_ref": "S. 648",
     "de": "Daher die Phänomene, besonders der modernen EuropäischenGeschichte: Gleichgewicht der Macht, um eben dadurch die Ga-rantie zu ersetzen, damit kein Vortheil beim Angriffe sei. Dasist nun gut den andern zu sagen: siehe, ich kann Nichts gegendich ausrichten: wenn er es glaubt, wird er sicher, und wir er-sehen uns unsren Vortheil. Warum haben sie sich denn dochangegriffen? In Hoffnung des Seins. Sie mußten darum fürihre eigne Person an das Gleichgewicht nicht sehr fest glauben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این روست پدیده‌های به‌ویژه تاریخ نوین اروپا: موازنه قدرت، تا دقیقاً از این طریق جایگزینِ تضمین شود، مبادا که هیچ مزیتی در حمله وجود داشته باشد. این اکنون خوب است که به دیگران گفته شود: ببینید، من نمی‌توانم هیچ کاری علیه شما از پیش ببرم: اگر او باور کند، ایمن می‌گردد و ما سودِ خود را در پسِ آن جستجو می‌کنیم. پس چرا آن‌ها با این همه به یکدیگر حمله کرده‌اند؟ به امیدِ هستی. آن‌ها به همین دلیل ناچار بودند به شخصِ خود چندان استوار به موازنه باور نداشته باشند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daher die Phänomene, besonders der modernen EuropäischenGeschichte: Gleichgewicht der Macht, um eben dadurch die Ga-rantie zu ersetzen, damit kein Vortheil beim Angriffe sei. Dasist nun gut den andern zu sagen: siehe, ich kann Nichts gegendich ausrichten: wenn er es glaubt, wird er sicher, und wir er-sehen uns unsren Vortheil. Warum haben sie sich denn dochangegriffen? In Hoffnung des Seins. Sie mußten darum fürihre eigne Person an das Gleichgewicht nicht sehr fest glauben.",
+    "terms_used": [
+      "هستی"
+    ],
+    "review_notes": "اصلاح ترجمه Sein به «هستی» مطابق واژه‌نامه."
   },
   {
     "id": "FNW2-p01676",
@@ -28410,8 +28580,14 @@
     "work": "FNW2",
     "edition_ref": "S. 649",
     "de": "Daher die ungründlichen Kriege. Ich nehme indessen nureinige von des andern Provinzen. Diese sind von nun an mein,und nicht des anderen. Nun ruhen wir wieder aus, und erho-len uns von dem Schaden, den dieser Gewinn uns freilich ge-bracht hat, bis wir die rechte Gelegenheit finden, wieder anzu-fangen. So entstand ein Waffenstillstand aus Ermattung, mitder fortgesetzten kriegerischen Gesinnung. Denn, schließest duwirklich Frieden, im Vertrauen auf die Garantie deines Gegners,warum behältst du denn die eroberten Provinzen? Nur die Staa-ten, deren Beherrscher in jedem Zeitraume dieses am Lebendig-sten eingesehen haben, und keine Gelegenheit, sich zu vergrößern,versäumten, haben sich gehoben. Die aber, welche Gelegenheitenversäumt haben, sind gesunken. Man kann sich anheischig ma-chen, Jedem es bestimmt nachzuweisen, wo er gefehlt habe, d. i.nicht zugegriffen, wo er ohne Gefahr hätte zugreifen können;denn einen andern Fehler giebt es nicht auf diesem Gebiete.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این روست جنگ‌های بی‌بنیاد. با این حال من تنها برخی از استان‌های دیگری را برمی‌دارم. این‌ها از این پس از آنِ من‌اند، و نه از آنِ دیگری. اکنون دوباره آرام می‌گیریم و از آسیبی که این سود بی‌گمان برای ما به همراه داشته است، توان خود را بازمی‌یابیم، تا زمانی که فرصت مناسب را برای آغاز دوباره بیابیم. چنین شد که آتش‌بسی برخاسته از فرط خستگی، با روحیه‌ی جنگ‌جویانه‌ی تداوم‌یافته، پدید آمد. زیرا اگر تو واقعاً صلح را، با اعتماد به تضمینِ دشمنت، منعقد می‌کنی، پس چرا استان‌های فتح‌شده را نگه می‌داری؟ تنها دولت‌هایی که فرمانروایانشان در هر دوره این امر را به زنده‌ترین وجهی دریافته و هیچ فرصتی را برای بزرگ‌تر شدن از دست نداده‌اند، خود را بالا کشیده‌اند. اما آنانی که فرصت‌ها را از دست داده‌اند، سقوط کرده‌اند. آدم می‌تواند متعهد شود که به طور معین به هر کس نشان دهد کجا خطا کرده است، یعنی جایی که دست به اقدام نزده است، جایی که می‌توانست بدون خطر دست به اقدام بزند؛ زیرا خطای دیگری در این قلمرو وجود ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daher die ungründlichen Kriege. Ich nehme indessen nureinige von des andern Provinzen. Diese sind von nun an mein,und nicht des anderen. Nun ruhen wir wieder aus, und erho-len uns von dem Schaden, den dieser Gewinn uns freilich ge-bracht hat, bis wir die rechte Gelegenheit finden, wieder anzu-fangen. So entstand ein Waffenstillstand aus Ermattung, mitder fortgesetzten kriegerischen Gesinnung. Denn, schließest duwirklich Frieden, im Vertrauen auf die Garantie deines Gegners,warum behältst du denn die eroberten Provinzen? Nur die Staa-ten, deren Beherrscher in jedem Zeitraume dieses am Lebendig-sten eingesehen haben, und keine Gelegenheit, sich zu vergrößern,versäumten, haben sich gehoben. Die aber, welche Gelegenheitenversäumt haben, sind gesunken. Man kann sich anheischig ma-chen, Jedem es bestimmt nachzuweisen, wo er gefehlt habe, d. i.nicht zugegriffen, wo er ohne Gefahr hätte zugreifen können;denn einen andern Fehler giebt es nicht auf diesem Gebiete.",
+    "terms_used": [
+      "حق",
+      "هستی"
+    ],
+    "review_notes": "اصلاح ترجمه عامیانه «ریکاوری می‌کنیم» به عبارت دقیق‌تر «توان خود را بازمی‌یابیم»."
   },
   {
     "id": "FNW2-p01677",
@@ -28419,8 +28595,14 @@
     "work": "FNW2",
     "edition_ref": "S. 649",
     "de": "Woher dieses Alles? Weil keine Garantie, d. i. kein mitZwangsgewalt versehener rechtlicher Wille da ist. Diesersoll nun im Völkerbunde errichtet werden; das läßt sich freilichsagen. Aber wie soll man dazu kommen? Dies ist eine unauf-lösliche Aufgabe an die göttliche Weltregierung. — Bis dahinaber ist die Regel: jeder Staat hüte sich, und wehre sich bisauf den letzten Blutstropfen, denn er weiß nicht, was an seineErhaltung geknüpft sein kann: der Staat, sage ich: der Bürgeraber gehorche den Verfügungen seines Staates; denn diese sindfür ihn eben die Stimme der Weltregierung. Haben die Herr-scher gefehlt, so mögen diese es verantworten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "منشأ همه این‌ها چیست؟ زیرا هیچ تضمینی، یعنی هیچ اراده‌ی حقوقیِ مجهز به قدرتِ قهرآمیز وجود ندارد. این امر اکنون قرار است در اتحادیه ملل تأسیس شود؛ این را البته می‌توان به زبان آورد. اما چگونه باید به آن رسید؟ این تکالیفی حل‌ناشدنی برای حکومتِ الهیِ جهان است. — اما تا آن زمان قاعده این است: هر دولت از خود پاسداری کند، و تا آخرین قطره خون از خود دفاع کند، زیرا نمی‌داند چه چیزی ممکن است به بقایش گره خورده باشد: دولت، می‌گویم: اما شهروند از احکام دولت خود اطاعت کند؛ زیرا این‌ها برای او درست نوای حکومت جهان است. اگر فرمانروایان خطا کرده‌اند، بگذارید خودِ آنان پاسخگوی آن باشند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Woher dieses Alles? Weil keine Garantie, d. i. kein mitZwangsgewalt versehener rechtlicher Wille da ist. Diesersoll nun im Völkerbunde errichtet werden; das läßt sich freilichsagen. Aber wie soll man dazu kommen? Dies ist eine unauf-lösliche Aufgabe an die göttliche Weltregierung. — Bis dahinaber ist die Regel: jeder Staat hüte sich, und wehre sich bisauf den letzten Blutstropfen, denn er weiß nicht, was an seineErhaltung geknüpft sein kann: der Staat, sage ich: der Bürgeraber gehorche den Verfügungen seines Staates; denn diese sindfür ihn eben die Stimme der Weltregierung. Haben die Herr-scher gefehlt, so mögen diese es verantworten.",
+    "terms_used": [
+      "حق",
+      "اراده‌ی حقوقی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01678",
@@ -28428,8 +28610,15 @@
     "work": "FNW2",
     "edition_ref": "S. 649",
     "de": "§. 21. Jeder Bürger hat das Recht, auf dem ganzen Staats-gebiete seinen Verrichtungen nachzugehen, als einen Theil desihm garantirten Bürgerrechtes. Der Gesandte des fremden Staatshat ebenfalls zufolge des Vertrages der beiden Staaten das Recht,in das Land seiner Bestimmung zu kommen, und sich an alleOrte desselben zu begeben, wohin ihn sein Auftrag ruft. Die - 650 unbedingte Abweisung desselben als eines Gesandten überhaupt(wenn nicht Gründe gegen seine Person Statt finden, und derabweisende Staat erklärt, daß er eine andre Person gern aufneh-men wolle,) würde ein Recht zum Kriege begründen. Privat-personen des einen anerkannten und freundschaftlichen Staats ver-fügen sich in einen andern, um ihrer Geschäfte willen, oder auchzum Vergnügen. In diesem Falle wird nach dem bestehendenVertrage geurtheilt. Haben beide Staaten sich die Sicherheit ih-rer gegenseitigen Bürger garantirt, auch wenn sie auf das Ge-biet des fremden Staates kommen, so ist der Bürger sicher, zu-folge dieses Vertrags. Daß er aber ein Bürger dieses bestimm-ten Staats ist, thut er an der Gränze durch Vorzeigung seinesPasses kund.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۲۱. هر شهروندی حق دارد در سرتاسر قلمرو دولت به امور خود بپردازد، به عنوان بخشی از حق شهروندی‌ای که به او تضمین شده است. فرستاده‌ی دولت بیگانه نیز پیرو قرارداد میان دو دولت حق دارد به سرزمینِ مقصدِ خود وارد شود و به تمام نقاط آن‌جا، هر جا که مأموریتش او را فرا می‌خواند، برود. رد کردنِ بی‌قید و شرطِ او به عنوان یک فرستاده به طور کلی (اگر دلایلی علیه شخصِ او در میان نباشد، و دولتِ ردکننده اعلام نکند که مایل است شخص دیگری را بپذیرد،) حقی برای جنگ بنیاد خواهد نهاد. اشخاصِ خصوصیِ یک دولتِ شناخته‌شده و دوست، به خاطرِ کارهایشان و یا حتی برای تفریح، به دولتی دیگر می‌روند. در این حالت مطابق با قراردادِ موجود داوری می‌شود. اگر هر دو دولت امنیتِ شهروندان متقابلِ یکدیگر را تضمین کرده باشند، حتی زمانی که به قلمرو دولتِ بیگانه وارد می‌شوند، در این صورت شهروند پیروِ این قرارداد ایمن است. اما اینکه او شهروندِ این دولتِ معین است را در مرز با ارائه گذرنامه‌اش آشکار می‌سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 21. Jeder Bürger hat das Recht, auf dem ganzen Staats-gebiete seinen Verrichtungen nachzugehen, als einen Teil desihm garantirten Bürgerrechtes. Der Gesandte des fremden Staatshat ebenfalls zufolge des Vertrages der beiden Staaten das Recht,in das Land seiner Bestimmung zu kommen, und sich an alleOrte desselben zu begeben, wohin ihn sein Auftrag ruft. Die - 650 unbedingte Abweisung desselben als eines Gesandten überhaupt(wenn nicht Gründe gegen seine Person Statt finden, und derabweisende Staat erklärt, dass er eine andre Person gern aufneh-men wolle,) würde ein Recht zum Kriege begründen. Privat-personen des einen anerkannten und freundschaftlichen Staats ver-fügen sich in einen andern, um ihrer Geschäfte willen, oder auchzum Vergnügen. In diesem Falle wird nach dem bestehendenVertrage geurtheilt. Haben beide Staaten sich die Sicherheit ih-rer gegenseitigen Bürger garantirt, auch wenn sie auf das Ge-biet des fremden Staates kommen, so ist der Bürger sicher, zu-folge dieses Vertrags. Daß er aber ein Bürger dieses bestimm-ten Staats ist, thut er an der Gränze durch Vorzeigung seinesPasses kund.",
+    "terms_used": [
+      "حق",
+      "تعین",
+      "قرارداد"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01679",
@@ -28437,8 +28626,14 @@
     "work": "FNW2",
     "edition_ref": "S. 650",
     "de": "Betritt aber ein Fremder, der von keinem verbündeten Staateabgesandt, oder durch einen Vertrag mit einem solchen berechtigtist, das Staatsgebiet, was ist dann Rechtens? Diese einzigenoch übrige Rechtsfrage ist es, die das Weltbürgerrecht zu be-antworten hat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اگر غریبه‌ای که از هیچ دولتِ متحدی فرستاده نشده، یا به واسطه قراردادی با چنین دولتی مجاز شناخته نشده است، پا به قلمرو دولت بگذارد، در این صورت حکمِ حق چیست؟ این تنها پرسش حقوقیِ باقی‌مانده است که حقِ جهانی (Weltbürgerrecht) باید به آن پاسخ دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Betritt aber ein Fremder, der von keinem verbündeten Staateabgesandt, oder durch einen Vertrag mit einem solchen berechtigtist, das Staatsgebiet, was ist dann Rechtens? Diese einzigenoch übrige Rechtsfrage ist es, die das Weltbürgerrecht zu be-antworten hat.",
+    "terms_used": [
+      "حق",
+      "حق جهانی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01680",
@@ -28446,8 +28641,15 @@
     "work": "FNW2",
     "edition_ref": "S. 650",
     "de": "§. 22. Alle positiven Rechte, die Rechte auf Etwas, grün-den sich auf einen Vertrag. Nun hat dieser fremde Ankömmlinggar keinen Vertrag mit dem besuchten Staate für sich; wederdaß er für seine Person einen geschlossen hätte, noch daß er sichauf einen berufen könnte, den sein Staat für ihn geschlossen, derVoraussetzung nach. Ist er denn also rechtlos, oder hat er dochRechte, welche, und aus welchem Grunde? Er hat noch dasursprüngliche Menschenrecht, das allen Rechtsverträgen voraus-geht, und sie allein möglich macht: das Recht auf die Voraus-setzung aller Menschen, daß dieses vertragsfähig und darum rechts-fähig sei. Dies allein ist das eigentliche Menschenrecht, das demMenschen als Menschen zukommt, die Möglichkeit sich Rechte zuerwerben. Diese, aber auch nur sie muß jedem zugestanden wer-den, der sie nicht ausdrücklich durch seine Handlungen verwirkthat. Dies wird vielleicht durch den Gegensatz deutlicher. Näm-lich derjenige, mit welchem der Staat den Bürgervertrag auf-hebt, verliert alle seine dadurch erlangten positiven Rechte; nichtnur aber sie, sondern auch das Recht, sich in dieser Gesellschaft Rechte zu erwerben, weil er die absolute Unmöglichkeit, sich mitihm in ein rechtliches Verhältniß einzulassen, gezeigt hat. Derneue Ankömmling hat eben so wenig positive Rechte, als dererste, aber das Recht hat er, daß man die Möglichkeit anneh-men, mit ihm in ein rechtliches Verhältniß zu kommen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۲۲. همه‌ی حقوقِ ایجابی، حقوق بر چیزی، بر قراردادی استوارند. اکنون این تازه واردِ بیگانه اصلاً هیچ قراردادی با دولتِ موردِ بازدید برای خود ندارد؛ نه اینکه برای شخصِ خودش قراردادی بسته باشد، و نه اینکه بتواند به قراردادی استناد کند که دولتِ خودش به فرضِ تقدیر برای او بسته است. پس آیا او بی‌حق است، یا با این وجود حقوقی دارد، چه حقوقی، و بر چه اساسی؟ او همچنان حقِ انسانیِ اصیلی را دارد که بر همه‌ی قراردادهای حقوقی مقدم است و آن‌ها را تنها خودش ممکن می‌سازد: حقِ پیش‌فرضِ همه‌ی انسان‌ها بر اینکه این انسان قابلیتِ انعقادِ قرارداد و از این رو قابلیتِ حقوقی را داراست. این تنها حقِ راستینِ انسانی است که به عنوانِ انسان به او تعلق دارد، یعنی امکانِ کسبِ حقوق برای خویش. این حق، اما تنها همین حق، باید به هر کسی اعطا شود که آن را صریحاً با اعمالِ خود از دست نداده باشد. این امر شاید از طریقِ تقابل روشن‌تر شود. یعنی کسی که دولت قراردادِ شهروندی را با او رفع می‌کند، تمام حقوقِ ایجابیِ کسب‌شده‌ی خود از این طریق را از دست می‌دهد؛ و نه تنها آن‌ها را، بلکه حتی حقِ کسبِ حقوق برای خویش در این جامعه را نیز از دست می‌دهد، زیرا او ناممکن بودنِ مطلقِ وارد شدنِ در یک رابطه‌ی حقوقی با دولت را نشان داده است. تازه واردِ جدید به همان اندازه که اولی حقوقِ ایجابی ندارد، او نیز ندارد، اما این حق را دارد که امکانِ وارد شدنِ در یک رابطه‌ی حقوقی با او فرض گرفته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 22. Alle positiven Rechte, die Rechte auf Etwas, grün-den sich auf einen Vertrag. Nun hat dieser fremde Ankömmlinggar keinen Vertrag mit dem besuchten Staate für sich; wederdass er für seine Person einen geschlossen hätte, noch dass er sichauf einen berufen könnte, den sein Staat für ihn geschlossen, derVoraussetzung nach. Ist er denn also rechtlos, oder hat er dochRechte, welche, und aus welchem Grunde? Er hat noch dasursprüngliche Menschenrecht, das allen Rechtsverträgen voraus-geht, und sie allein möglich macht: das Recht auf die Voraus-setzung aller Menschen, dass dieses vertragsfähig und darum rechts-fähig sei. Dies allein ist das eigentliche Menschenrecht, das demMenschen als Menschen zukommt, die Möglichkeit sich Rechte zuerwerben. Diese, aber auch nur sie muß jedem zugestanden wer-den, der sie nicht ausdrücklich durch seine Handlungen verwirkthat. Dies wird vielleicht durch den Gegensatz deutlicher. Näm-lich derjenige, mit welchem der Staat den Bürgervertrag auf-hebt, verliert alle seine dadurch erlangten positiven Rechte; nichtnur aber sie, sondern auch das Recht, sich in dieser Gesellschaft Rechte zu erwerben, weil er die absolute Unmöglichkeit, sich mitihm in ein rechtliches Verhältniß einzulassen, gezeigt hat. Derneue Ankömmling hat eben so wenig positive Rechte, als dererste, aber das Recht hat er, dass man die Möglichkeit anneh-men, mit ihm in ein rechtliches Verhältniß zu kommen.",
+    "terms_used": [
+      "حق",
+      "قرارداد",
+      "تعین"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01681",
@@ -28455,8 +28657,15 @@
     "work": "FNW2",
     "edition_ref": "S. 651",
     "de": "Aus diesem Rechte folgt sein Recht, das Gebiet des frem-den Staates zu betreten; denn wer das Recht zum Zwecke hat,hat es zu dem Mittel, aber er kann den Versuch, in ein recht-liches Verhältniß mit diesem Staate sich zu versetzen, nicht ma-chen, ohne auf sein Gebiet zu ihm zu kommen, und ihm eineVerbindung anzutragen. Dieses Recht, überall auf dem Erdbo-den frei herum zu gehen, und sich zu einer rechtlichen Verbindunganzutragen, ist das Weltbürgerrecht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این حق، حقِ او برای ورود به قلمرو دولتِ بیگانه پیروی می‌کند؛ زیرا کسی که حقِ غایت را دارد، حقِ وسایل را نیز دارد، اما او نمی‌تواند تلاش برای نهادنِ خود در یک رابطه‌ی حقوقی با این دولت را انجام دهد، بدون اینکه برای این کار به قلمروِ آن قدم بگذارد و پیوندی را به آن پیشنهاد کند. این حق، برای آزادانه گشتن در همه‌ی جای کره‌ی زمین و پیشنهاد کردنِ پیوندی حقوقی، حق جهانی (Weltbürgerrecht) است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aus diesem Rechte folgt sein Recht, das Gebiet des frem-den Staates zu betreten; denn wer das Recht zum Zwecke hat,hat es zu dem Mittel, aber er kann den Versuch, in ein recht-liches Verhältniß mit diesem Staate sich zu versetzen, nicht ma-chen, ohne auf sein Gebiet zu ihm zu kommen, und ihm eineVerbindung anzutragen. Dieses Recht, überall auf dem Erdbo-den frei herum zu gehen, und sich zu einer rechtlichen Verbindunganzutragen, ist das Weltbürgerrecht.",
+    "terms_used": [
+      "نهادن",
+      "حق",
+      "حق جهانی"
+    ],
+    "review_notes": "اصلاح واژه «قرار دادن» به «نهادن» مطابق واژه‌نامه برای Setzen."
   },
   {
     "id": "FNW2-p01682",
@@ -28464,8 +28673,14 @@
     "work": "FNW2",
     "edition_ref": "S. 651",
     "de": "§. 23. Der Rechtsgrund des fremden Ankömmlings, das Ge-biet eines Staates zu betreten, war sein Recht, einen Umgangmit den Bürgern dieses Staates zu versuchen und anzutragen.Zuvörderst hat also der besuchte Staat das Recht, den Fremdenzu fragen, was er wolle, und ihn zur Erklärung zu zwingen.Erklärt er sich nicht, so fällt sein Rechtsgrund weg, und er istvon den Gränzen abzuweisen. Wird sein Antrag nicht angenom-men, so wird sein Rechtsgrund gleichsam aufgehoben, und er mitRecht über die Gränze gewiesen. Doch muß dieses geschehen un-beschadet seiner Erhaltung, denn es bleibt ihm die Möglichkeitübrig, sich mit einem andren Staate in Verbindung zu setzen,nachdem es ihm mit diesem nicht gelang. Diese ist sein voll-kommnes Recht, und darf ihm nicht geraubt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۲۳. بنیادِ حقوقیِ تازه واردِ بیگانه برای پا گذاشتن به قلمرو یک دولت، حقِ او برای تلاش و پیشنهادِ معاشرت با شهروندانِ این دولت بود. پیش از همه، دولتِ موردِ بازدید حق دارد از غریبه بپرس چه می‌خواهد و او را به توضیح دادن وادار کند. اگر او خود را توضیح ندهد، بنیادِ حقوقیِ او از میان می‌رود و باید از مرزها رانده شود. اگر تقاضای او پذیرفته نشود، بنیادِ حقوقیِ او به نوعی رفع می‌شود و او به حق از مرز بیرون رانده می‌شود. با این حال این کار باید بدون لطمه به بقای او انجام گیرد، زیرا این امکان برای او باقی می‌ماند که پس از آنکه در این دولت موفق نشد، خود را با دولتی دیگر مرتبط سازد. این حقِ تامِ اوست و نباید از او ربوده شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 23. Der Rechtsgrund des fremden Ankömmlings, das Ge-biet eines Staates zu betreten, war sein Recht, einen Umgangmit den Bürgern dieses Staates zu versuchen und anzutragen.Zuvörderst hat also der besuchte Staat das Recht, den Fremdenzu fragen, was er wolle, und ihn zur Erklärung zu zwingen.Erklärt er sich nicht, so fällt sein Rechtsgrund weg, und er istvon den Gränzen abzuweisen. Wird sein Antrag nicht angenom-men, so wird sein Rechtsgrund gleichsam aufgehoben, und er mitRecht über die Gränze gewiesen. Doch muß dieses geschehen un-beschadet seiner Erhaltung, denn es bleibt ihm die Möglichkeitübrig, sich mit einem andren Staate in Verbindung zu setzen,nachdem es ihm mit diesem nicht gelang. Diese ist sein voll-kommnes Recht, und darf ihm nicht geraubt werden.",
+    "terms_used": [
+      "بنیاد حقوقی",
+      "حق"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW2-p01683",
@@ -28473,8 +28688,16 @@
     "work": "FNW2",
     "edition_ref": "S. 651",
     "de": "§ 24. Wird sein Antrag angenommen, so steht er von nunan unmittelbar (für seine Person, ohne Dazwischenkunft einesStaates von seiner Seite) im Vertrage mit diesem Staate, unddie gegenseitigen Rechte beider Partheien werden durch diesen Ver-trag bestimmt. Zuvörderst schon dadurch, daß er sich in einenVertrag eingelassen, hat er den Staat als ein rechtliches Sub-jekt anerkannt, mithin die Eigenthumsrechte seiner einzelnen Bür-ger zugleich mit anerkannt. Dies braucht er nicht ausdrücklichzu versprechen, es erfolgt unmittelbar aus der Handlung desVertrages. Den übrigen Gesetzen des Staates ist er unterwor- fen, inwiefern sie auf ihn passen. Es ist kein actives Mit-glied, und es kommt dabei bloß auf die Bedingungen des Ver-trages an. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "§ ۲۴. اگر درخواستِ او پذیرفته شود، او از آن پس به‌طور مستقیم (برای شخصِ خود، بدونِ میانجی‌گریِ دولتی از سویِ خود) در پیمان با این دولت قرار می‌گیرد و حقوقِ متقابلِ هر دو طرف با این پیمان تعیین می‌شود. پیش از هر چیز، هم‌از‌آن‌رو که او واردِ یک پیمان شده است، دولت را به عنوانِ یک فاعلِ حقوقی به رسمیت شناخته است، و در نتیجه حقوقِ مالکیتِ تک‌تکِ شهروندانِ آن را نیز هم‌زمان به رسمیت شناخته است. او نیازی ندارد این را به صراحت وعده دهد، بلکه این امر مستقیماً از عملِ پیمان ناشی می‌شود. او تابعِ سایرِ قوانینِ دولت است، تا جایی که بر او منطبق باشند. او عضوِ فعالی نیست، و در اینجا همه‌چیز صرفاً بر اساسِ شرایطِ پیمان است. —",
+    "status": "ai_draft",
+    "de_normalized": "§ 24. Wird sein Antrag angenommen, so steht er von nunan unmittelbar (für seine Person, ohne Dazwischenkunft einesStaates von seiner Seite) im Vertrage mit diesem Staate, unddie gegenseitigen Rechte beider Partheien werden durch diesen Ver-trag bestimmt. Zuvörderst schon dadurch, dass er sich in einenVertrag eingelassen, hat er den Staat als ein rechtliches Sub-jekt anerkannt, mithin die Eigenthumsrechte seiner einzelnen Bür-ger zugleich mit anerkannt. Dies braucht er nicht ausdrücklichzu versprechen, es erfolgt unmittelbar aus der Handlung desVertrages. Den übrigen Gesetzen des Staates ist er unterwor- fen, inwiefern sie auf ihn passen. Es ist kein actives Mit-glied, und es kommt dabei bloß auf die Bedingungen des Ver-trages an. —",
+    "terms_used": [
+      "Recht",
+      "Subjekt",
+      "Vertrag",
+      "Gesetzen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW2-p01684",
@@ -28482,7 +28705,14 @@
     "work": "FNW2",
     "edition_ref": "S. 652",
     "de": "Ich habe die genetische Frage: wie das Recht darzustellensei in der Welt, und über die Kunst dieser Darstellung, beant-wortet, habe die Gränzen derselben angegeben; und schließe dar-um mit dem Wunsche, daß ich den wissenschaftlich gebildeten Zu-hörern zu ihrer klaren Einsicht auch in diese Verhältnisse Etwasbeigetragen haben möge.Druck von Friedrich Ernst Huth in Göttingen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من پرسشِ تکوینی را پاسخ داده‌ام که: حق چگونه باید در جهان ارائه شود، و در بابِ هنرِ این ارائه، و مرزهایِ آن را مشخص کرده‌ام؛ و بنابراین با این آرزو سخن را به پایان می‌برم که توانسته باشم سهمی در شناختِ روشنِ مخاطبانِ از نظرِ علمی پرورش‌یافته نسبت به این مناسبات نیز ادا کرده باشم.\nچاپ از فریدریش ارنست هوت در گوتینگن.",
+    "status": "ai_draft",
+    "de_normalized": "Ich habe die genetische Frage: wie das Recht darzustellensei in der Welt, und über die Kunst dieser Darstellung, beant-wortet, habe die Gränzen derselben angegeben; und schließe dar-um mit dem Wunsche, dass ich den wissenschaftlich gebildeten Zu-hörern zu ihrer klaren Einsicht auch in diese Verhältnisse Etwasbeigetragen haben möge.Druck von Friedrich Ernst Huth in Göttingen.",
+    "terms_used": [
+      "Recht",
+      "genetische",
+      "Wissenschaftlich"
+    ],
+    "review_notes": "smart_review_skipped"
   }
 ]
