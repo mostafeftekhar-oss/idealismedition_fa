@@ -5929,8 +5929,17 @@
     "work": "FNW3",
     "edition_ref": "S. 114",
     "de": "1) Sehe und Gefühl ist ein absoluter Gegensatz. Die Phi-losophie muß es darum wagen, den Menschen aus jener Sphäredes Gefühls loszureißen, auf jede Gefahr, ausserdem kommt eszu ihr nicht. Sie ist rein theoretisch, das Symbol muß sie hy-pothetisch verlassen. Wie kann es nun ein Mensch, bei Sittlich-keit, wagen, einem Anderen Philosophie vorzutragen? Dies ge-schieht auch eigentlich nicht. Der sittliche Begriff ringt nachKlarheit, und so nach Philosophie, und bricht in diesem Ringendurch; also nicht die äussere Freiheit, sondern der Begriff selbstthut es im Individuum. Ein solches sieht sich sodann nach äusse-rer Belehrung und Nachhülfe um. Der Trieb nach Philosophiemuß in Jedem selbst entstehen, und wird bei aller Belehrung vor- ausgesetzt. Ausserdem kommt es nie dazu, und der Mensch bleibtso kirchengläubig oder so sinnlich und ungläubig, als er vorherwar. Im letztern Falle kann sein Unglaube nur Worte bekom-men; dieser augenblickliche Schade und Aergerniß, den kein Ein-zelner auf sich nehmen dürfte, ist denn doch in der großen Haus-haltung der göttlichen Vorsehung keiner, und sie, die es ange-richtet hat durch jenen Trieb, wird es verantworten. Ein Klarerund Ungläubiger hat immer mehr Werth, als ein Dumpfer undStumpfer an sich, und im Ganzen. Der Unglaube entwickelt sichallemal seiner Vernichtung entgegen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) بصیرت و احساس، تقابلی مطلق است. بنابراین، فلسفه باید جرأت کند که انسان را از آن قلمرو احساس رها سازد، به هر خطری که شده؛ زیرا در غیر این صورت، فلسفه به سراغ او نمی‌آید. فلسفه محضاً نظری است و باید نماد را به شیوه‌ای فرضی ترک کند. اکنون چگونه ممکن است انسانی در مقام برخورداری از اخلاقیات، جرأت کند که به دیگری فلسفه ارائه دهد؟ این کار در واقع نیز رخ نمی‌دهد. مفهوم اخلاقی در پی وضوح تقلا می‌کند و بدین‌سان در پی فلسفه است، و در این تقلا راه خود را می‌گشاید؛ بنابراین، نه آزادی بیرونی، بلکه خود مفهوم است که این کار را در فرد به انجام می‌رساند. پس از آن، چنین فردی به دنبال آموزش و یاری بیرونی می‌گردد. سائقِ فلسفه‌ورزی باید در درون هرکس پدید آید و در تمامی آموزش‌ها پیش‌فرض گرفته می‌شود. افزون بر این، هرگز کار به اینجا نمی‌رسد و انسان همان‌قدر کلیساپذیر یا همان‌قدر حسی و بی‌ایمان می‌ماند که پیش از آن بود. در حالت اخیر، بی‌ایمانی او تنها می‌تواند به کلمات درآید؛ این آسیب و آزردگیِ لحظه‌ای که هیچ فردی نباید بار آن را بر دوش بگیرد، در تدبیر بزرگِ تقدیر الهی هیچ است، و تقدیر الهی که آن را از طریق همان سائق به بار آورده است، پاسخگوی آن خواهد بود. انسانی که روشن‌بین و بی‌ایمان است، همیشه ارزشی بیشتر از انسانی دارد که فی‌نفسه و در کلیت، کندذهن و کودن است. بی‌ایمانی همواره در تقابل با نابودیِ خویش توسعه می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Sehe und Gefühl ist ein absoluter Gegensatz. Die Phi-losophie muß es darum wagen, den Menschen aus jener Sphäredes Gefühls loszureißen, auf jede Gefahr, ausserdem kommt eszu ihr nicht. Sie ist rein theoretisch, das Symbol muß sie hy-pothetisch verlassen. Wie kann es nun ein Mensch, bei Sittlich-keit, wagen, einem Anderen Philosophie vorzutragen? Dies ge-schieht auch eigentlich nicht. Der sittliche Begriff ringt nachKlarheit, und so nach Philosophie, und bricht in diesem Ringendurch; also nicht die äussere Freiheit, sondern der Begriff selbstthut es im Individuum. Ein solches sieht sich sodann nach äusse-rer Belehrung und Nachhülfe um. Der Trieb nach Philosophiemuß in Jedem selbst entstehen, und wird bei aller Belehrung vor- ausgesetzt. Ausserdem kommt es nie dazu, und der Mensch bleibtso kirchengläubig oder so sinnlich und ungläubig, als er vorherwar. Im letztern Falle kann sein Unglaube nur Worte bekom-men; dieser augenblickliche Schade und Aergerniß, den kein Ein-zelner auf sich nehmen dürfte, ist denn doch in der großen Haus-haltung der göttlichen Vorsehung keiner, und sie, die es ange-richtet hat durch jenen Trieb, wird es verantworten. Ein Klarerund Ungläubiger hat immer mehr Werth, als ein Dumpfer undStumpfer an sich, und im Ganzen. Der Unglaube entwickelt sichallemal seiner Vernichtung entgegen.",
+    "terms_used": [
+      "احساس",
+      "سائق",
+      "آزادی",
+      "مفهوم",
+      "فی‌نفسه"
+    ],
+    "review_notes": "اصلاح «اخلاقیات عینی» به «اخلاقیات» مطابق با متن مبدأ و واژه‌نامه."
   },
   {
     "id": "FNW3-p00348",
@@ -5938,8 +5947,17 @@
     "work": "FNW3",
     "edition_ref": "S. 115",
     "de": "2) Der sittliche Glaube ist es, wo es zu wahrer Philosophiekommt, der sich selbst zur Klarheit und zum Triebe des Sehen-wollens entwickelt. Philosophie setzt ihn voraus: sie muß schonhaben das Objekt, das sie sehen will im klaren Lichte. Aberder sittliche Glaube kommt in das faktische Dasein nur durchOffenbarung, Inspiration. Alle Philosophie darum, obwohl siein Absicht der Form weghebt durchaus über alle Kirche, gehtdennoch ihrem faktischen Sein nach aus von der Kirche und ihremPrincip, der Offenbarung. Der Philosoph ist darum und bleibtMitglied der Kirche, denn er ist im Schoße der Kirche nothwen-dig erzeugt, und von ihr ausgegangen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) ایمانِ اخلاقی همان چیزی است که در آن کار به فلسفه حقیقی می‌رسد، ایمانی که خود را به سوی وضوح و سائقِ دیدن‌خواستن توسعه می‌دهد. فلسفه آن را پیش‌فرض می‌گیرد: فلسفه باید از پیش ابزاری را که می‌خواهد در روشناییِ روشن ببیند، در اختیار داشته باشد. اما ایمانِ اخلاقی تنها از طریق وحی (آشکارگی) و الهام به هستیِ متعینِ فاکتیک درمی‌آید. ازاین‌رو، هر فلسفه‌ای، هرچند از حیثِ صورت به تمامی فراتر از هر کلیسایی رفع می‌شود، با این حال از حیث هستیِ فاکتیکِ خود از کلیسا و اصلِ آن، یعنی وحی (آشکارگی)، آغاز می‌کند. به همین دلیل، فیلسوف عضو کلیسا است و باقی می‌ماند، زیرا او به ناچار در دامن کلیسا زاده شده و از آن برخاسته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Der sittliche Glaube ist es, wo es zu wahrer Philosophiekommt, der sich selbst zur Klarheit und zum Triebe des Sehen-wollens entwickelt. Philosophie setzt ihn voraus: sie muß schonhaben das Objekt, das sie sehen will im klaren Lichte. Aberder sittliche Glaube kommt in das faktische Dasein nur durchOffenbarung, Inspiration. Alle Philosophie darum, obwohl siein Absicht der Form weghebt durchaus über alle Kirche, gehtdennoch ihrem faktischen Sein nach aus von der Kirche und ihremPrinzip, der Offenbarung. Der Philosoph ist darum und bleibtMitglied der Kirche, denn er ist im Schoße der Kirche nothwen-dig erzeugt, und von ihr ausgegangen.",
+    "terms_used": [
+      "ایمان",
+      "سائق",
+      "هستیِ متعین",
+      "صورت",
+      "وحی (آشکارگی)"
+    ],
+    "review_notes": "اصلاح «ایمان اخلاقی عینی» به «ایمان اخلاقی» و «هستیِ وقایع‌مند» به «هستیِ متعین» مطابق واژه‌نامه."
   },
   {
     "id": "FNW3-p00349",
@@ -5947,8 +5965,17 @@
     "work": "FNW3",
     "edition_ref": "S. 115",
     "de": "3) Man hat gefragt: ob die Vernunft (die Vernünftigkeitoder die Philosophie) Richterin sei in Glaubenssachen, und derPrüfstein der Richtigkeit aller vorgeblichen Offenbarung: und un-geachtet jetzt wohl alle Gebildeten über die zu gebende Antworteinig sein dürften, so scheint es doch oft an Muth zu fehlen,geradezu und unumwunden die Meinung auszusprechen. Ichglaube aber, daß es darauf ankommt, dies klar auszusprechen,und daß ich, Ihnen gegenüber, die Sie, falls Sie sich überzeu-gen, es weiter verbreiten sollen, es aussprechen muß. Die Prä-missen der zu gebenden Antwort sind schon hingestellt. Enthältdie Philosophie die gesammte sittliche Erkenntniß, als den mög-lichen Inhalt aller Offenbarungen, aller Symbole und alles Kir-chenglaubens, in organischer Einheit und vollendeter Klarheit; soleidet es keinen Zweifel, daß die Philosophie, die dies nur in der That ist, höchste Richterin ist, und daß Alles, was ihr wi-derspricht, irrig sei, und durch den Fortschritt allmälig aufgege-ben und losgelöst werden muß. In sofern ist die Lehre der Phi-losophie über das Uebersinnliche der reine lautere Glaube, zu wel-chem hinauf alle Kirchenlehre und alles Symbol im Fortlaufe derZeiten gehoben werden muß.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) این پرسش مطرح شده است که: آیا عقل (خردورزی یا فلسفه) قاضیِ امورِ ایمانی و سنگ محکِ درستیِ هرگونه وحیِ (آشکارگیِ) ادعایی هست یا خیر؛ و با اینکه اکنون احتمالاً همه افرادِ تحصیل‌کرده در خصوص پاسخِ پیش‌رو هم‌نظرند، اما به نظر می‌رسد که اغلب جرأت آن وجود ندارد که این نظر را صراحتاً و بدون پرده‌پوشی بر زبان آورند. اما من بر این باورم که مسئله در گروِ بر زبان آوردنِ صریحِ این امر است، و اینکه من در برابرِ شما ـ که اگر متقاعد شوید باید آن را بیشتر گسترش دهید ـ باید آن را به زبان بیاورم. مقدماتِ پاسخِ پیش‌رو از پیش نهاده شده‌اند. اگر فلسفه، کلِ شناختِ اخلاقی را به عنوان محتوای ممکنِ تمامِ وحی‌ها، تمامِ نمادها و تمامِ ایمانِ کلیسایی، در وحدتِ ارگانیک و وضوحِ کامل در خود جای دهد؛ در این صورت جای هیچ تردیدی باقی نمی‌ماند که فلسفه‌ای که صرفاً در عمل چنین است، عالی‌ترین قاضی است و هر آنچه با آن در تضاد باشد، باطل است و باید به مرور زمان از طریق پیشرفت، وانهاده و رها شود. بدین‌لحاظ، آموزه فلسفه درباره امرِ ماوراءالطبیعی، همان ایمانِ ناب و خالص است که تمامی آموزه‌های کلیسایی و تمامی نمادها در جریانِ زمان باید به سوی آن بالا کشیده شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Man hat gefragt: ob die Vernunft (die Vernünftigkeitoder die Philosophie) Richterin sei in Glaubenssachen, und derPrüfstein der Richtigkeit aller vorgeblichen Offenbarung: und un-geachtet jetzt wohl alle Gebildeten über die zu gebende Antworteinig sein dürften, so scheint es doch oft an Muth zu fehlen,geradezu und unumwunden die Meinung auszusprechen. Ichglaube aber, dass es darauf ankommt, dies klar auszusprechen,und dass ich, Ihnen gegenüber, die Sie, falls Sie sich überzeu-gen, es weiter verbreiten sollen, es aussprechen muß. Die Prä-missen der zu gebenden Antwort sind schon hingestellt. Enthältdie Philosophie die gesammte sittliche Erkenntnis, als den mög-lichen Inhalt aller Offenbarungen, aller Symbole und alles Kir-chenglaubens, in organischer Einheit und vollendeter Klarheit; soleidet es keinen Zweifel, dass die Philosophie, die dies nur in der That ist, höchste Richterin ist, und dass Alles, was ihr wi-derspricht, irrig sei, und durch den Fortschritt allmälig aufgege-ben und losgelöst werden muß. In sofern ist die Lehre der Phi-losophie über das Uebersinnliche der reine lautere Glaube, zu wel-chem hinauf alle Kirchenlehre und alles Symbol im Fortlaufe derZeiten gehoben werden muß.",
+    "terms_used": [
+      "عقل",
+      "وحی (آشکارگی)",
+      "محتوای",
+      "وحدتِ ارگانیک",
+      "ایمان"
+    ],
+    "review_notes": "تأیید شد. سازگار با واژه‌نامه."
   },
   {
     "id": "FNW3-p00350",
@@ -5956,8 +5983,17 @@
     "work": "FNW3",
     "edition_ref": "S. 116",
     "de": "Die diesem Satze widersprechen, nehmen entweder ihn, be-sonders das Wort Philosophie und Vernunft in ihm, in eineranderen Bedeutung. Ihnen ist Vernunft und Philosophie dasbloße Raisonnir-Vermögen über die Sinnenwelt, weil eine an-dere Art des Raisonnements ihnen noch gar nicht vorgekommenist, und sie urtheilen nach ihrer Erfahrung. Was jene nur ir-gend Böses über die Blindheit dieses bloß sinnlichen Verstandesüber Uebersinnliches sagen mögen, geben wir zu, und sagen esmit ihnen, und haben es unter Andern auch in diesen Vorlesun-gen gesagt, so entschieden, als sie wollen. Sie setzen voraus,daß dies eine ganz andere Welt sei, ohne allen Zusammenhang,ohne Vereinigungsbrücke, und daß man durch kein bloßes Com-biniren, Fortschließen und Klarmachen des Sinnlichen hineinkom-me; daß man durch ein Wunder, durch einen Sprung hinübergehoben werden müsse: wir geben dies zu und predigen es, wiesie. Auch gestehen wir ein, daß es zur wahren Philosophie ohnediese Erhebung nicht kommen kann, und daß diese selbst auf demfaktischen Boden der Offenbarung ruhe. Darin aber, daß Philo-sophie Nichts sei, als jenes Combiniren des sinnlichen Begriffs,sind wir mit ihnen uneinig, und können sie bloß bitten, darübersich bessere Kenntnisse anzuschaffen, und nicht immerfort in denTag hinein zu reden von dem ihnen schlechterdings Fremden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کسانی که با این گزاره مخالفت می‌کنند، یا آن را، به‌ویژه واژه‌های فلسفه و عقل را در آن، با معنایی دیگر به کار می‌برند. برای آن‌ها عقل و فلسفه، همان قوه صرفِ استدلال‌ورزی درباره جهان حسی است، چرا که گونه‌ای دیگر از استدلال‌ورزی هنوز اصلاً به چشم آن‌ها نخورده است، و آن‌ها بر اساس تجربه خود داوری می‌کنند. هر بدیِ دیگری که آنان درباره کوریِ این فاهمه صرفاً حسی نسبت به امور ماوراءالطبیعی بر زبان آورند، ما آن را می‌پذیریم و همراه با خودِ آن‌ها بیان می‌کنیم، و در این سخنرانی‌ها نیز، در میانِ دیگر امور، آن را با قاطعیتِ تمام بیان کرده‌ایم. آن‌ها پیش‌فرض می‌گیرند که این جهانی کاملاً متفاوت است، بدون هیچ‌گونه پیوند، بدون هیچ پلِ پیوندی، و اینکه انسان با هیچ‌گونه ترکیب‌سازیِ صرف، استنتاج رو به جلو و روشن‌سازیِ امر حسی به درون آن راه نمی‌یابد؛ و اینکه انسان باید با معجزه‌ای، با جهشی به آن سوی بالا کشیده شود: ما نیز این را می‌پذیریم و مانند آنان تبلیغ می‌کنیم. همچنین اعتراف می‌کنیم که فلسفه حقیقی بدون این صعود نمی‌تواند تحقق یابد و اینکه خودِ این صعود بر بسترِ فاکتیکِ وحی (آشکارگی) استوار است. اما در این امر که فلسفه چیزی جز همان ترکیب‌سازیِ مفهومِ حسی نیست، با آن‌ها اختلاف نظر داریم و فقط می‌توانیم از آن‌ها بخواهیم که دانشِ بهتری در این باره کسب کنند و پیوسته و بی‌هدف درباره امری که مطلقاً برایشان بیگانه است، سخن نگویند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die diesem Satze widersprechen, nehmen entweder ihn, be-sonders das Wort Philosophie und Vernunft in ihm, in eineranderen Bedeutung. Ihnen ist Vernunft und Philosophie dasbloße Raisonnir-Vermögen über die Sinnenwelt, weil eine an-dere Art des Raisonnements ihnen noch gar nicht vorgekommenist, und sie urtheilen nach ihrer Erfahrung. Was jene nur ir-gend Böses über die Blindheit dieses bloß sinnlichen Verstandesüber Uebersinnliches sagen mögen, geben wir zu, und sagen esmit ihnen, und haben es unter Andern auch in diesen Vorlesun-gen gesagt, so entschieden, als sie wollen. Sie setzen voraus,dass dies eine ganz andere Welt sei, ohne allen Zusammenhang,ohne Vereinigungsbrücke, und dass man durch kein bloßes Com-biniren, Fortschließen und Klarmachen des Sinnlichen hineinkom-me; dass man durch ein Wunder, durch einen Sprung hinübergehoben werden müsse: wir geben dies zu und predigen es, wiesie. Auch gestehen wir ein, dass es zur wahren Philosophie ohnediese Erhebung nicht kommen kann, und dass diese selbst auf demfaktischen Boden der Offenbarung ruhe. Darin aber, dass Philo-sophie Nichts sei, als jenes Combiniren des sinnlichen Begriffs,sind wir mit ihnen uneinig, und können sie bloß bitten, darübersich bessere Kenntnisse anzuschaffen, und nicht immerfort in denTag hinein zu reden von dem ihnen schlechterdings Fremden.",
+    "terms_used": [
+      "عقل",
+      "فلسفه",
+      "قوه",
+      "فاهمه",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد. تفکیک عقل و فاهمه رعایت شده است."
   },
   {
     "id": "FNW3-p00351",
@@ -5965,8 +6001,16 @@
     "work": "FNW3",
     "edition_ref": "S. 116",
     "de": "Diejenigen aber, welche unserm wohl und richtig verstande-nen Satze widersprechen, was müßten diese voraussetzen? Gotthat geredet, sagen sie, was soll der Mensch da noch weiter rich-ten? und das ist die letzte Höhe ihres Autoritätsbeweises. Siebesinnen sich nicht, daß Jeder, der nicht selbst dabei war, alsdies geschah, wohl an ihrer eigenen, oder an ihrer Zeugen Glaub-würdigkeit zweifeln kann, und daß er keineswegs Gott, sondern nur sie der Lüge oder des Irrthums züchtigt. Können sie sichdenn nie besinnen, daß sie ja nicht selbst Gott sind oder werden?Und wie steht es mit der Aussage, die sie uns in Gottes Namenaufbinden wollen, wenn sie ein der Vernunft Unbegreifliches, einGeheimniß enthielte? Sie nehmen an, daß Gott anders zu unssprechen könne, als durch sein ewiges Wort, durch welchesdie Welt geschaffen ist, sein absolutes Bild; daß er erscheinenkönne, oder auch nicht, und so erscheinen könne, oder anders:und daß dieses göttliche Bild nicht sein absolutes Kriterium beisich führe; das Kriterium eben der Vernunft, welches die Philo-sophie selbst in der faktischen Erscheinung ist. Nehmen an, odervielmehr nehmen nicht an; denn dergleichen Begriffe sind nochnie in die dicke Finsterniß ihres Aberglaubens gedrungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما کسانی که با گزاره‌ی به دقت و درستی فهمیده‌شده‌ی ما مخالفت می‌کنند، چه چیزی را باید پیش‌فرض بگیرند؟ آن‌ها می‌گویند: خدا سخن گفته است، انسان دیگر در اینجا چه داوری‌ای باید بکند؟ و این آخرین مرتبه‌ی دلیلِ مرجعیتِ آن‌هاست. آن‌ها به این امر نمی‌اندیشند که هر کس دیگری که خودش در آنجا حضور نداشته است هنگامی که این رویداد رخ داده، به‌خوبی می‌تواند در اعتبارِ باورِ خودِ آن‌ها یا گواهانشان تردید کند، و او به‌هیچ‌وجه خدا، بلکه فقط آن‌ها را به جرم دروغ یا خطا تنبیه می‌کند. آیا آن‌ها هرگز نمی‌توانند به این بیندیشند که خودشان خدا نیستند و نمی‌شوند؟ و وضعِ آن دعوی‌ای که آن‌ها می‌خواهند به نام خدا بر دوشِ ما بگذارند، اگر حاویِ امری ناشناختنی برای عقل و رازی باشد، چگونه خواهد بود؟ آن‌ها فرض می‌کنند که خدا می‌تواند به شیوه‌ای دیگر با ما سخن بگوید، نه از طریقِ کلامِ ازلیِ خود که جهان به واسطه آن آفریده شده است، یعنی تصویرِ مطلقِ خود؛ اینکه او می‌تواند ظاهر شود یا نشود، و بدین‌سان یا به گونه‌ای دیگر ظاهر شود؛ و اینکه این تصویرِ الهی معیارِ مطلقِ خود را به همراه ندارد؛ یعنی همان معیارِ عقل که فلسفه خود در پدیدارِ فاکتیک است. آن‌ها چنین چیزی را فرض می‌کنند، یا بهتر است بگوییم فرض نمی‌کنند؛ زیرا چنین مفاهیمی هنوز به تاریکیِ غلیظِ خرافاتِ آن‌ها نفوذ نکرده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diejenigen aber, welche unserm wohl und richtig verstande-nen Satze widersprechen, was müßten diese voraussetzen? Gotthat geredet, sagen sie, was soll der Mensch da noch weiter rich-ten? und das ist die letzte Höhe ihres Autoritätsbeweises. Siebesinnen sich nicht, dass Jeder, der nicht selbst dabei war, alsdies geschah, wohl an ihrer eigenen, oder an ihrer Zeugen Glaub-würdigkeit zweifeln kann, und dass er keineswegs Gott, sondern nur sie der Lüge oder des Irrthums züchtigt. Können sie sichdenn nie besinnen, dass sie ja nicht selbst Gott sind oder werden?Und wie steht es mit der Aussage, die sie uns in Gottes Namenaufbinden wollen, wenn sie ein der Vernunft Unbegreifliches, einGeheimniß enthielte? Sie nehmen an, dass Gott anders zu unssprechen könne, als durch sein ewiges Wort, durch welchesdie Welt geschaffen ist, sein absolutes Bild; dass er erscheinenkönne, oder auch nicht, und so erscheinen könne, oder anders:und dass dieses göttliche Bild nicht sein absolutes Kriterium beisich führe; das Kriterium eben der Vernunft, welches die Philo-sophie selbst in der faktischen Erscheinung ist. Nehmen an, odervielmehr nehmen nicht an; denn dergleichen Begriffe sind nochnie in die dicke Finsterniß ihres Aberglaubens gedrungen.",
+    "terms_used": [
+      "عقل",
+      "فلسفه",
+      "پدیدار",
+      "مفاهیمی"
+    ],
+    "review_notes": "تأیید شد. تطابق کامل با واژه‌نامه و اصول ویراستاری."
   },
   {
     "id": "FNW3-p00352",
