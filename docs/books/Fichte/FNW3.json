@@ -624,8 +624,18 @@
     "work": "FNW3",
     "edition_ref": "S. 8",
     "de": "1) Das Grundsein eines Etwas, wie hier des Begriffs, er-scheint im unmittelbaren Bewußtsein (der Anschauung) als einUebergang von einem Nichtsein, nämlich nicht Grundsein, zu ei-nem Sein, nämlich dem Grundsein, der Causalität. Wie über-all, so setzt sich auch hier die Anschauung in die Genesis des An-geschauten, sie sieht es werden und hervorgehen aus dem Nicht- sein: dem Grundsein setzt sie nothwendig, um es anschaulich zumachen, das Nicht-Grundsein voraus, und sie selbst ist das Bildeines Mittels zwischen beiden, eines Ueberganges von dem Ei-nen zum Andern. — Wie Ihnen hier angemuthet wird, in un-mittelbarer Anschauung selbst zu finden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) بنیادبودِ یک چیز، مانند اینجا یعنی مفهوم، در آگاهی بی‌واسطه (شهود) به مثابه گذاری از یک نیستی، یعنی عدمِ بنیادبود، به یک هستی، یعنی بنیادبود و علیت، پدیدار می‌شود. همانند همه‌جا، اینجا نیز شهود خود را در پیدایشِ شیءِ شهودشده قرار می‌دهد، و آن را در حالِ شدن و برآمدن از نیستی می‌بیند: شهود، برای آنکه بنیادبود را شهودپذیر سازد، به‌ناچار «عدمِ بنیادبود» را پیش‌فرض می‌گیرد، و خودْ تصویرِ واسطه‌ای میان آن دو، یعنی گذاری از یکی به دیگری است. — چنان‌که اینجا از شما توقع می‌رود که آن را در خودِ شهودِ بی‌واسطه بیابید.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Das Grundsein eines Etwas, wie hier des Begriffs, er-scheint im unmittelbaren Bewußtsein (der Anschauung) als einUebergang von einem Nichtsein, nämlich nicht Grundsein, zu ei-nem Sein, nämlich dem Grundsein, der Causalität. Wie über-all, so setzt sich auch hier die Anschauung in die Genesis des An-geschauten, sie sieht es werden und hervorgehen aus dem Nicht- sein: dem Grundsein setzt sie nothwendig, um es anschaulich zumachen, das Nicht-Grundsein voraus, und sie selbst ist das Bildeines Mittels zwischen beiden, eines Ueberganges von dem Ei-nen zum Andern. — Wie Ihnen hier angemuthet wird, in un-mittelbarer Anschauung selbst zu finden.",
+    "terms_used": [
+      "بنیادبود",
+      "مفهوم",
+      "شهود",
+      "نیستی",
+      "هستی",
+      "شدن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00042",
@@ -633,8 +643,18 @@
     "work": "FNW3",
     "edition_ref": "S. 9",
     "de": "Der Begriff schaut sich an als Grund, heißt darum: erschaut sich an in einem Akte des Grundseins, setzt einen solchenAkt zu seinem Sein hinzu, als eben das sich Fortreißen von derNegation zu Position. Akt; so läßt sich auch sehr treffend dieVermittelung des Seins mit dem Nichtsein, der Uebergang, aus-drücken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مفهوم خود را به مثابه بنیاد شهود می‌کند، یعنی: خود را در عملی از بنیادبود شهود می‌کند، چنین عملی را به هستیِ خود می‌افزاید، درست به مثابه همان برکشیده‌شدنِ از سلبیّت به ایجاب. عمل؛ بدین‌سان بسیار به‌جا می‌توان میانجی‌گری هستی با نیستی، یعنی گذار را بیان کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Begriff schaut sich an als Grund, heißt darum: erschaut sich an in einem Akte des Grundseins, setzt einen solchenAkt zu seinem Sein hinzu, als eben das sich Fortreißen von derNegation zu Position. Akt; so läßt sich auch sehr treffend dieVermittelung des Seins mit dem Nichtsein, der Uebergang, aus-drücken.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "شهود",
+      "هستی",
+      "نیستی",
+      "گذار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00043",
@@ -642,8 +662,16 @@
     "work": "FNW3",
     "edition_ref": "S. 9",
     "de": "So und in dieser Form würde der Begriff die Begeben-heit seines Grundseins anschauen, und eigentlich es durch dieseAnschauung zu einer Begebenheit machen. Also das objektiv An-geschaute und Vorfindliche würde sich ändern: übergehen vonNichtcausalität des Begriffs zur Causalität desselben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین‌سان و در این صورت، مفهوم رویدادِ بنیادبودِ خود را شهود خواهد کرد، و در واقع از راهِ این شهود، آن را به یک رویداد بدل خواهد ساخت. بنابراین، آنچه به عینه شهود شده و پیش‌افتاده است دگرگون خواهد شد: یعنی از بی‌علیتیِ مفهوم به علیتِ آن گذار خواهد کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "So und in dieser Form würde der Begriff die Begeben-heit seines Grundseins anschauen, und eigentlich es durch dieseAnschauung zu einer Begebenheit machen. Also das objektiv An-geschaute und Vorfindliche würde sich ändern: übergehen vonNichtcausalität des Begriffs zur Causalität desselben.",
+    "terms_used": [
+      "صورت",
+      "مفهوم",
+      "شهود",
+      "گذار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00044",
@@ -651,8 +679,15 @@
     "work": "FNW3",
     "edition_ref": "S. 9",
     "de": "2) Was höher liegt, und durch das Erste erst eingeleitet wer-den sollte: der Begriff ist schlechthin durch sich selbst Grund,der Voraussetzung nach; denn ausserdem wäre er nicht Grund.In dem Begriffe des Grundseins liegt das aus sich, von sich,durch sich unmittelbar; wic Jeder, der den Begriff des Grundesnur versteht, es so versteht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) آنچه در مرتبه‌ای بالاتر قرار دارد و باید نخستین‌بار از طریقِ امرِ نخست مقدمهٔ آن چیده می‌شد: مفهوم، از لحاظِ پیش‌فرض، به ناگزیر و به‌تنهایی از طریقِ خودش بنیاد است؛ زیرا در غیر این صورت بنیاد نمی‌بود. در مفهومِ بنیادبود، این امر نهفته است که [بنیاد] از خود، از سوی خود و به واسطهٔ خود و به‌طور بی‌واسطه [است]؛ همچنان‌که هرکس که صرفاً مفهومِ بنیاد را درک کند، آن را چنین درک می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Was höher liegt, und durch das Erste erst eingeleitet wer-den sollte: der Begriff ist schlechthin durch sich selbst Grund,der Voraussetzung nach; denn ausserdem wäre er nicht Grund.In dem Begriffe des Grundseins liegt das aus sich, von sich,durch sich unmittelbar; wic Jeder, der den Begriff des Grundesnur versteht, es so versteht.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "بنیادبود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00045",
@@ -660,8 +695,19 @@
     "work": "FNW3",
     "edition_ref": "S. 9",
     "de": "Der Begriff schaut sich an als Grund, heißt also: er schautsich an als in sich selbst übergehend von der Unbestimmtheitzum Grundsein, zu der Bestimmtheit dazu, und zwar alsübergehend auf diese Weise; nicht etwa durch ein Anderes, wel-ches denn ja auch kein Uebergehen wäre, kein aktives und selbst-thätiges; sondern schlechthin durch sich selbst: darum der Be-griff schaut sich an als durch sich selbst Grund, heißt: er schautsich an als sich selbstbestimmend zum Grundsein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مفهوم خود را به مثابه بنیاد شهود می‌کند، یعنی: خود را به مثابهٔ امری شهود می‌کند که از نامتعینی به سوی بنیادبود، و به سوی تعیّن گذر می‌کند، و به این ترتیب گذر می‌کند؛ نه به واسطهٔ امری دیگر، که در این صورت دیگر اصلاً گذاری نمی‌بود، گذاری فعال و خودبنیاد؛ بلکه به تمامی از طریقِ خودش: از این روست که «مفهوم خود را به مثابه بنیاد از طریقِ خودش شهود می‌کند» یعنی: خود را به مثابهٔ امری که خود را به سوی بنیادبود خودتعیین می‌کند، شهود می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Begriff schaut sich an als Grund, heißt also: er schautsich an als in sich selbst übergehend von der Unbestimmtheitzum Grundsein, zu der Bestimmtheit dazu, und zwar alsübergehend auf diese Weise; nicht etwa durch ein Anderes, wel-ches denn ja auch kein Uebergehen wäre, kein aktives und selbst-thätiges; sondern schlechthin durch sich selbst: darum der Be-griff schaut sich an als durch sich selbst Grund, heißt: er schautsich an als sich selbstbestimmend zum Grundsein.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "شهود",
+      "نامتعینی",
+      "بنیادبود",
+      "تعیّن",
+      "خودتعیین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00046",
@@ -669,8 +715,18 @@
     "work": "FNW3",
     "edition_ref": "S. 9",
     "de": "Der Begriff wird darum in dem unmittelbaren Bewußtseinseines Grundseins zu einem sich bestimmenden: nicht etwadem Inhalte des Begriffs nach; denn dieser wird schlechthinvorausgesetzt, — sondern zum Grundsein; schlechthin durch sichselbst sich von der Möglichkeit des Grundseins zu der Wirklichkeitdesselben fortreißend, sich erschaffend eben absolut zu dieser Wirk- - 10 lichkeit: welche Selbstbestimmung nun wieder angeschaut wird alsseiend der Grund des objektiven Uebergehens in der Begebenheit,von welcher ich unter 1) redete.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، مفهوم در آگاهیِ بی‌واسطهٔ بنیادبودِ خویش به امری خودتعیین‌گر مبدل می‌شود: البته نه از جهتِ محتوایِ مفهوم؛ زیرا این محتوا به تمامی پیش‌فرض گرفته می‌شود، — بلکه از جهتِ بنیادبود؛ و این کار را به تمامی از طریقِ خودش انجام می‌دهد و خود را از امکانِ بنیادبود به سوی فعلیتِ آن برمی‌کشد و مطلقاً خود را برای رسیدن به همین فعلیت می‌آفریند: که این خودتعیینی اکنون بار دیگر به مثابهٔ بنیادِ گذارِ عینی در آن رویدادی شهود می‌شود که من در بند ۱) از آن سخن گفتم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Begriff wird darum in dem unmittelbaren Bewußtseinseines Grundseins zu einem sich bestimmenden: nicht etwadem Inhalte des Begriffs nach; denn dieser wird schlechthinvorausgesetzt, — sondern zum Grundsein; schlechthin durch sichselbst sich von der Möglichkeit des Grundseins zu der Wirklichkeitdesselben fortreißend, sich erschaffend eben absolut zu dieser Wirk- - 10 lichkeit: welche Selbstbestimmung nun wieder angeschaut wird alsseiend der Grund des objektiven Uebergehens in der Begebenheit,von welcher ich unter 1) redete.",
+    "terms_used": [
+      "مفهوم",
+      "محتوا",
+      "بنیادبود",
+      "فعلیت",
+      "خودتعیینی",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00047",
@@ -678,8 +734,13 @@
     "work": "FNW3",
     "edition_ref": "S. 10",
     "de": "Jetzt zusammengedrängte und scharfe Analyse des Bisherigen,wobei Ihnen angemuthet wird, daß Sie dieselbe mitmachen, undvon ihrer Richtigkeit sich überzeugen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینک تحلیلی فشرده و دقیق از مطالبِ تاکنونی، و از شما توقع می‌رود که در آن همراهی کنید و به درستیِ آن یقین حاصل نمایید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jetzt zusammengedrängte und scharfe Analyse des Bisherigen,wobei Ihnen angemuthet wird, dass Sie dieselbe mitmachen, undvon ihrer Richtigkeit sich überzeugen.",
+    "terms_used": [
+      "تحلیل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00048",
@@ -687,8 +748,18 @@
     "work": "FNW3",
     "edition_ref": "S. 10",
     "de": "Der Begriff schaut sich an als Grundseiend, heißt: erschaut sich an als übergehend von der Unthätigkeit und Unwirk-samkeit zur Wirksamkeit. Dies ist eine Begebenheit, durch welchedie Wirksamkeit und die Nichtwirksamkeit mit einander verknüpftwerden; in ihr wird die Anschauung leidend mit fortgerissen vondem Ersten zum Zweiten durch den Uebergangspunkt. Nun istwiederum der Begriff Grund dieser Begebenheit, durch absoluteSelbstbestimmung zur Wirksamkeit, welche die absolut schö-pferische Erhebung der bloßen Möglichkeit zur Wirksamkeit ent-hält. Dieser zweite Uebergang, der ein ganz anderer ist, wirdauch angeschaut, beide Haupttheile der Anschauung werden aberwieder verknüpft, wie Grund und Folge, wie Ersehenes aus ei-nem absolut Gesehenen, und das ganze Bewußtsein ist fünffach,bestehend aus zwei Haupttheilen, deren jeder als Uebergang seinezwei Theile hat: welche beiden Haupttheile verknüpft werdendurch ein fünftes Glied.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مفهوم خود را به مثابه دارایِ بنیادبود شهود می‌کند، یعنی: خود را به مثابه امری شهود می‌کند که از بی‌عملی و بی‌اثری به سوی اثرگذاری گذر می‌کند. این رویدادی است که به واسطهٔ آن اثرگذاری و بی‌اثری با یکدیگر پیوند می‌یابند؛ در این رویداد، شهود به‌گونه‌ای منفعل و از طریق نقطهٔ گذار، از اولی به سوی دومی برکشیده می‌شود. اکنون بار دیگر مفهوم، بنیادِ این رویداد است، به واسطهٔ خودتعیینیِ مطلق به سوی اثرگذاری، که دربردارندهٔ عروجِ مطلقاً خلاقانهٔ امکانِ محض به سوی اثرگذاری است. این گذارِ دوم، که گذاری کاملاً متفاوت است نیز شهود می‌شود، اما هر دو بخشِ اصلیِ شهود بار دیگر پیوند می‌یابند، همچون بنیاد و پیامد، همچون امری بازشناخته‌شده از امری که مطلقاً دیده شده است، و کلِ آگاهی پنج‌گانه است، و از دو بخشِ اصلی تشکیل شده است که هر یک به عنوان گذار، دو بخشِ خود را دارد: و این دو بخشِ اصلی به واسطهٔ یک حلقهٔ پنجم به یکدیگر پیوند می‌یابند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Begriff schaut sich an als Grundseiend, heißt: erschaut sich an als übergehend von der Unthätigkeit und Unwirk-samkeit zur Wirksamkeit. Dies ist eine Begebenheit, durch welchedie Wirksamkeit und die Nichtwirksamkeit mit einander verknüpftwerden; in ihr wird die Anschauung leidend mit fortgerissen vondem Ersten zum Zweiten durch den Uebergangspunkt. Nun istwiederum der Begriff Grund dieser Begebenheit, durch absoluteSelbstbestimmung zur Wirksamkeit, welche die absolut schö-pferische Erhebung der bloßen Möglichkeit zur Wirksamkeit ent-hält. Dieser zweite Uebergang, der ein ganz anderer ist, wirdauch angeschaut, beide Haupttheile der Anschauung werden aberwieder verknüpft, wie Grund und Folge, wie Ersehenes aus ei-nem absolut Gesehenen, und das ganze Bewußtsein ist fünffach,bestehend aus zwei Haupttheilen, deren jeder als Uebergang seinezwei Teile hat: welche beiden Haupttheile verknüpft werdendurch ein fünftes Glied.",
+    "terms_used": [
+      "مفهوم",
+      "بنیادبود",
+      "شهود",
+      "بنیاد",
+      "خودتعیینی",
+      "امکان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00049",
@@ -696,8 +767,16 @@
     "work": "FNW3",
     "edition_ref": "S. 10",
     "de": "Wir finden also eine absolute Schöpferkraft des Bewußtseinsoder des Bildes, und dies giebt ein Beispiel zu der in der Logikvorgetragenen Lehre von der Veränderung der ursprünglichen Er-scheinung durch die Sicherscheinung und ihre Form.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، ما به قوه‌ی خلاقه‌ی مطلقِ آگاهی یا تصویر برمی‌خوریم، و این نمونه‌ای برای آموزه‌ای به‌دست می‌دهد که در منطق مطرح شده است، یعنی آموزه‌ی تغییرِ پدیدارِ نخستین به واسطه‌ی خودِ پدیدار و صورتِ آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir finden also eine absolute Schöpferkraft des Bewußtseinsoder des Bildes, und dies giebt ein Beispiel zu der in der Logikvorgetragenen Lehre von der Veränderung der ursprünglichen Er-scheinung durch die Sicherscheinung und ihre Form.",
+    "terms_used": [
+      "قوه",
+      "آگاهی",
+      "پدیدار",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00050",
@@ -705,8 +784,18 @@
     "work": "FNW3",
     "edition_ref": "S. 10",
     "de": "Dies der eigentliche Mittelpunkt dieser Anschauung, daswirkliche Grundsein. Was nun die Anschauung, oder die Formdes unmittelbaren Bildes, Reflexes, eigentlich liefert, ist einebloße Möglichkeit des Grundseins, ein terminus a quo fürdie Wirklichkeit des Grundseins. (Vermögen und Möglichkeitsind nichts Wirkliches, sondern nur, was wir der Wirklichkeitvorherdenken, um sie in die Reihe unsers Denkens aufzunehmen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "این کانونِ اصلیِ این شهود است، یعنی همان بنیادِ هستیِ واقعی. اما آنچه شهود، یا صورتِ تصویرِ بی‌واسطه و بازتاب، در واقع ارائه می‌دهد، امکانی محض برای بنیادِ هستی است، یعنی یک terminus a quo (مبدأ حرکت) برای فعلیتِ بنیادِ هستی. (قوه و امکان هیچ امرِ فعلی نیستند، بلکه تنها همان چیزی هستند که ما پیشاپیش برای فعلیت می‌اندیشیم تا آن را در سلسله‌ی تفکرِ خود جای دهیم).",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies der eigentliche Mittelpunkt dieser Anschauung, daswirkliche Grundsein. Was nun die Anschauung, oder die Formdes unmittelbaren Bildes, Reflexes, eigentlich liefert, ist einebloße Möglichkeit des Grundseins, ein terminus a quo fürdie Wirklichkeit des Grundseins. (Vermögen und Möglichkeitsind nichts Wirkliches, sondern nur, was wir der Wirklichkeitvorherdenken, um sie in die Reihe unsers Denkens aufzunehmen).",
+    "terms_used": [
+      "شهود",
+      "صورت",
+      "بنیادِ هستی",
+      "فعلیت",
+      "قوه",
+      "امکان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00051",
@@ -714,8 +803,14 @@
     "work": "FNW3",
     "edition_ref": "S. 10",
     "de": "Prägen Sie sich das Gesagte wohl ein; wir werden hernachunsere Aufmerksamkeit werfen auf die freilich durch die bloßeSichtbarkeit herbeigeführte Möglichkeit des Grundseins.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه گفته شد را به خوبی در خاطر بسپارید؛ ما در ادامه توجه خود را معطوف خواهیم کرد به امکانِ بنیادِ هستی که البته به واسطه‌ی دیده‌بودنِ محض پدید آمده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Prägen Sie sich das Gesagte wohl ein; wir werden hernachunsere Aufmerksamkeit werfen auf die freilich durch die bloßeSichtbarkeit herbeigeführte Möglichkeit des Grundseins.",
+    "terms_used": [
+      "امکان",
+      "بنیادِ هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00052",
@@ -723,8 +818,11 @@
     "work": "FNW3",
     "edition_ref": "S. 11",
     "de": "Jetzt eine Bemerkung zur Verdeutlichung des Folgenden, undder ganzen gegenwärtigen Untersuchung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون نکته‌ای برای روشن‌سازیِ ادامه و کلِ پژوهشِ حاضر.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jetzt eine Bemerkung zur Verdeutlichung des Folgenden, undder ganzen gegenwärtigen Untersuchung.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00053",
@@ -732,8 +830,14 @@
     "work": "FNW3",
     "edition_ref": "S. 11",
     "de": "Wir haben gesagt: der Begriff, der Begriff selbst, und keinAnderes etwa an seiner Stelle, ist Grund; und man mag unswohl zutrauen, daß dies besonders in einer Formel, in derenAnalyse eine ganze Wissenschaft bestehen soll, nicht nur metapho-risch und bildlich geredet ist, sondern eben buchstäblich zu verste-hen sei.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما گفته‌ایم: مفهوم، خودِ مفهوم، و هیچ چیزِ دیگری به جای آن، بنیاد است؛ و حتماً می‌توانند به ما اعتماد کنند که این امر، به‌ویژه در قالبی که تحلیلِ آن باید تمامیِ یک علم را تشکیل دهد، سخنی صرفاً استعاری و تمثیلی نیست، بلکه باید دقیقا به معنای حرفی‌اش فهمیده شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben gesagt: der Begriff, der Begriff selbst, und keinAnderes etwa an seiner Stelle, ist Grund; und man mag unswohl zutrauen, dass dies besonders in einer Formel, in derenAnalyse eine ganze Wissenschaft bestehen soll, nicht nur metapho-risch und bildlich geredet ist, sondern eben buchstäblich zu verste-hen sei.",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00054",
@@ -741,8 +845,21 @@
     "work": "FNW3",
     "edition_ref": "S. 11",
     "de": "Gegen diesen buchstäblichen Sinn sträubt sich nun der ge-meine Verstand, er geht ihm gar nicht ein, er überhört ihn, undsetzt gleich etwas ganz Anderes an die Stelle des Gesagten. DerBegriff ist Grund; nun, denkt er, das versteht sich, nicht unmit-telbar; ein Begriff ist ja ein todter Gedanke; sollen denn Ge-danken, wie Kant einmal sehr naiv fragt, wieder denken, undhier sogar handeln? Sondern er ist Grund vermittelst einer den-kenden und kräftigen Substanz, etwa in dem Menschen. Wermöchte doch dies so gröblich mißverstehen! So hat man auchwohl die Kantische Formel: die Vernunft ist praktisch, genom-men und sie dadurch um ihren Sinn gebracht. (Es war auchwohl Kanten selbst nicht immer gegenwärtig, wie sie zu nehmensei). Wenn nun gar dazu gesetzt wird, wie bei uns: im Be-wußtsein, so ist die Umdeutung vollends fertig. Im Bewußt-sein, — das habe nur ich, also in meinem Bewußtsein kommtder Begriff so vor, durch mich, durch irgend ein Ich, und ver-mittelst desselben ist er Grund. Aber wie denn, wenn geradedie Prämisse dieses Schlusses die eigentliche Grundverkehrtheitwäre? Wie, wenn nicht das Ich Bewußtsein, sondern das Be-wußtsein das Ich hätte, und aus sich erzeugte? Ein Gedanke,vor dem die W. - L. nicht eben erschrickt! Und wie, wenn geradedas von uns aufgestellte Princip der S. - L. einer der Punktewäre, wo man dies am Schlagendsten einsehen könnte: würde manda nicht durch ein so voreiliges Ueberspringen sich um die ganzeuns zugedachte Belehrung bringen? Wie, wenn der Begriff,von dem wir reden, es selbst wäre, der die Form des Bewußt-seins und in ihm die Form eines Ich, einer denkenden und kräf-tigen Substanz annähme; müßten wir nicht erst zusehen, wie er - 12 dies machte, diese Verwandlung erlitte, und darum für's Erstedie Formel buchstäblich nehmen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "فاهمهٔ عام در برابرِ این معنای حرفی مقاومت می‌کند، اصلاً آن را درک نمی‌کند، آن را نشنیده می‌گیرد، و بلافاصله چیزی کاملاً متفاوت را به جای آنچه گفته شده است می‌نشاند. مفهوم بنیاد است؛ او می‌اندیشد، خب، این روشن است، نه به شکلی بی‌واسطه؛ مگر نه اینکه یک مفهوم اندیشه‌ای مرده است؟ مگر قرار است اندیشه‌ها، همان‌گونه که کانت روزی بسیار ساده‌لوحانه می‌پرسد، بار دیگر بیندیشند، و در اینجا حتی عمل کنند؟ بلکه مفهوم به واسطهٔ جوهری اندیشمند و نیرومند، مثلاً در انسان، بنیاد است. چه کسی ممکن است این را چنین به زمختی سوءتفاهم کند! همچنین فرمولِ کانتی: «عقل عملی است» را نیز به همین ترتیب گرفته‌اند و بدین‌وسیله معنای آن را از بین برده‌اند. (خودِ کانت نیز همیشه در حضورِ ذهن نداشت که این فرمول چگونه باید درک شود). و اگر حتی چیزی بر آن افزوده شود، چنان‌که نزدِ ماست: در آگاهی، آن‌گاه بازتعریف کاملاً تکمیل می‌شود. در آگاهی — که آن را تنها من دارم، بنابراین در آگاهیِ من است که مفهوم از طریقِ من، از طریقِ هر «منِ» دیگری پدیدار می‌شود و به واسطهٔ آن بنیاد است. اما چه می‌شود اگر دقیقا مقدمهٔ این قیاس، خودِ انحرافِ بنیادین باشد؟ چه می‌شود اگر نه «من» دارایِ آگاهی، بلکه آگاهی دارایِ «من» باشد و آن را از درونِ خود تولید کند؟ اندیشه‌ای که دانش‌شناسی [Wissenschaftslehre] از آن نمی‌ترسد! و چه می‌شود اگر دقیقا اصلِ اقامه‌شده توسطِ ما در نظریهٔ علم یکی از نقاطی باشد که در آن بتوان این امر را به کوبنده‌ترین شکل دریافت: آیا انسان با چنین جستِ زدنِ پیش‌دستانه‌ای خود را از تمامیِ آموزشی که برای او در نظر گرفته شده است محروم نمی‌سازد؟ چه می‌شود اگر مفهومی که ما از آن سخن می‌گوییم، خودِ آن چیزی باشد که صورتِ آگاهی و در درونِ آن، صورتِ یک «من» و یک جوهرِ اندیشمند و نیرومند را به خود می‌گیرد؛ آیا نخست نباید ببینیم که او چگونه این کار را انجام می‌دهد، چگونه این تحول را متحمل می‌شود، و از این رو برای بارِ نخست، فرمول را به معنای حرفی‌اش بگیریم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Gegen diesen buchstäblichen Sinn sträubt sich nun der ge-meine Verstand, er geht ihm gar nicht ein, er überhört ihn, undsetzt gleich etwas ganz Anderes an die Stelle des Gesagten. DerBegriff ist Grund; nun, denkt er, das versteht sich, nicht unmit-telbar; ein Begriff ist ja ein todter Gedanke; sollen denn Ge-danken, wie Kant einmal sehr naiv fragt, wieder denken, undhier sogar handeln? Sondern er ist Grund vermittelst einer den-kenden und kräftigen Substanz, etwa in dem Menschen. Wermöchte doch dies so gröblich mißverstehen! So hat man auchwohl die Kantische Formel: die Vernunft ist praktisch, genom-men und sie dadurch um ihren Sinn gebracht. (Es war auchwohl Kanten selbst nicht immer gegenwärtig, wie sie zu nehmensei). Wenn nun gar dazu gesetzt wird, wie bei uns: im Be-wußtsein, so ist die Umdeutung vollends fertig. Im Bewußt-sein, — das habe nur ich, also in meinem Bewußtsein kommtder Begriff so vor, durch mich, durch irgend ein Ich, und ver-mittelst desselben ist er Grund. Aber wie denn, wenn geradedie Prämisse dieses Schlusses die eigentliche Grundverkehrtheitwäre? Wie, wenn nicht das Ich Bewußtsein, sondern das Be-wußtsein das Ich hätte, und aus sich erzeugte? Ein Gedanke,vor dem die W. - L. nicht eben erschrickt! Und wie, wenn geradedas von uns aufgestellte Prinzip der S. - L. einer der Punktewäre, wo man dies am Schlagendsten einsehen könnte: würde manda nicht durch ein so voreiliges Ueberspringen sich um die ganzeuns zugedachte Belehrung bringen? Wie, wenn der Begriff,von dem wir reden, es selbst wäre, der die Form des Bewußt-seins und in ihm die Form eines Ich, einer denkenden und kräf-tigen Substanz annähme; müßten wir nicht erst zusehen, wie er - 12 dies machte, diese Verwandlung erlitte, und darum für's Erstedie Formel buchstäblich nehmen?",
+    "terms_used": [
+      "فاهمه",
+      "مفهوم",
+      "بنیاد",
+      "عقل",
+      "من",
+      "آگاهی",
+      "قیاس",
+      "جوهر",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00055",
@@ -750,8 +867,14 @@
     "work": "FNW3",
     "edition_ref": "S. 12",
     "de": "Das eben heißt's, was ich immer sage: Philosophie ist einreines Denken, das aber vernehmen die Menschen in der Regelgar nicht, darum verstehen sie keine Philosophie, d. h. was manihnen auch sagen mag, fassen sie gleich in den unmittelbaren An-schauungsformen auf, wie das gegebene Beispiel lehrt; diese sindihnen Faktum, statt daß sie dieselben für's Erste davon abhaltensollten, um in die Genesis derselben einzutreten und zu sehen,wie der reine Gedanke mit ihnen zusammenhängt und in sie ein-gekleidet wird, in welcher Einsicht eben die Philosophie besteht.Soviel im Allgemeinen. Jetzt zur Sache.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این دقیقا همان چیزی است که من همیشه می‌گویم: فلسفه تفکری ناب است، اما انسان‌ها معمولاً آن را دریافت نمی‌کنند، از این رو هیچ فلسفه‌ای را نمی‌فهمند، یعنی هر چه به آن‌ها گفته شود را فوراً در صورتهای شهودِ بی‌واسطه درک می‌کنند، همان‌گونه که مثالِ ارائه‌شده می‌آموزد؛ این صورت‌ها برای آن‌ها حکمِ امرِ واقع [Faktum] را دارد، به‌جای آنکه برای بارِ نخست از آن‌ها فاصله بگیرند تا واردِ تکوینِ [Genesis] آن‌ها شوند و ببینند که تفکرِ ناب چگونه با آن‌ها پیوند می‌یابد و در آن‌ها جامه‌ی تحقق می‌پذیرد؛ بصیرتی که فلسفه دقیقا در آن خلاصه می‌شود. این از این، به طور کلی. اکنون به سراغِ اصلِ مطلب می‌رویم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das eben heißt's, was ich immer sage: Philosophie ist einreines Denken, das aber vernehmen die Menschen in der Regelgar nicht, darum verstehen sie keine Philosophie, d. h. was manihnen auch sagen mag, fassen sie gleich in den unmittelbaren An-schauungsformen auf, wie das gegebene Beispiel lehrt; diese sindihnen Faktum, statt dass sie dieselben für's Erste davon abhaltensollten, um in die Genesis derselben einzutreten und zu sehen,wie der reine Gedanke mit ihnen zusammenhängt und in sie ein-gekleidet wird, in welcher Einsicht eben die Philosophie besteht.Soviel im Allgemeinen. Jetzt zur Sache.",
+    "terms_used": [
+      "شهود",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00056",
@@ -759,8 +882,15 @@
     "work": "FNW3",
     "edition_ref": "S. 12",
     "de": "Wir fanden: Sich bewußtsein des Begriffs in seiner Causa-lität ist unmittelbare innere Anschauung der absoluten Selbstbe-stimmung zur Causalität, der nun eine solche Causalität in derobjektiven Anschauung unmittelbar entspricht, und aus ihr folgt.Dies ist der Kern und Mittelpunkt dieses Bewußtseins, in seineroben beschriebenen Fünffachheit: das Faktum des Bewußtseins.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما دریافتیم: آگاهی یافتن از مفهوم در علیتِ آن، شهودِ درونیِ بی‌واسطه‌ی خودتعیینیِ مطلق به سوی علیت است، که اکنون چنین علیتی در شهودِ عینی بلافاصله با آن مطابقت دارد و از آن پیروی می‌کند. این است هسته و کانونِ این آگاهی، در پنج‌گانگی‌ای که در بالا توصیف شد: امرِ واقعِ [Faktum] آگاهی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir fanden: Sich bewußtsein des Begriffs in seiner Causa-lität ist unmittelbare innere Anschauung der absoluten Selbstbe-stimmung zur Causalität, der nun eine solche Causalität in derobjektiven Anschauung unmittelbar entspricht, und aus ihr folgt.Dies ist der Kern und Mittelpunkt dieses Bewußtseins, in seineroben beschriebenen Fünffachheit: das Faktum des Bewußtseins.",
+    "terms_used": [
+      "مفهوم",
+      "شهود",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00057",
