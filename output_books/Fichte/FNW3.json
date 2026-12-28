@@ -13954,8 +13954,14 @@
     "work": "FNW3",
     "edition_ref": "S. 308",
     "de": "Ein Paroxysmus, der Punkt 12 kommen sollte, kommt 28Minuten eher, die Gründe, im Gebrauche der Mittel, werdenangegeben. Er ist ½ zwei vorüber, wie angekündigt. Sie ver-ordnet sich das Bett, weil ihre Poren so geöffnet seien, daß siesich erkälten und enrhumiren könne »für's Leben«: speiset dar- auf mit dem besten Appetit, und ist sehr lustig, spricht viel,fast zu viel. (Alles Zeichen zweideutiger Ueberreizung!)",
-    "fa": "",
-    "status": "pending"
+    "fa": "یک حمله، که قرار بود ساعت ۱۲ بیاید، ۲۸ دقیقه زودتر می‌آید، دلایل آن، در استفاده از وسایل، ذکر می‌شوند. او همان‌طور که اعلام شده بود، ساعت یک و نیم گذشته است. او خودش دستور استراحت در رختخواب را می‌دهد، چرا که منافذ پوستش چنان باز شده‌اند که می‌تواند «برای تمام عمر» سرما بخورد و دچار نزله شود: پس از آن با اشتهای فراوان غذا می‌خورد، و بسیار شاد است، زیاد صحبت می‌کند، تقریباً بیش از حد. (همه نشانه‌های تحریک بیش‌ازحدِ دوپهلو!)",
+    "status": "ai_draft",
+    "de_normalized": "Ein Paroxysmus, der Punkt 12 kommen sollte, kommt 28Minuten eher, die Gründe, im Gebrauche der Mittel, werdenangegeben. Er ist ½ zwei vorüber, wie angekündigt. Sie ver-ordnet sich das Bett, weil ihre Poren so geöffnet seien, dass siesich erkälten und enrhumiren könne »für's Leben«: speiset dar- auf mit dem besten Appetit, und ist sehr lustig, spricht viel,fast zu viel. (Alles Zeichen zweideutiger Ueberreizung!)",
+    "terms_used": [
+      "Verstand",
+      "Zustande"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00889",
@@ -13963,8 +13969,13 @@
     "work": "FNW3",
     "edition_ref": "S. 309",
     "de": "In der Krise nach dem Paroxysmus befürchtet sie eine Brust-entzündung. D. 24. bleibt sie von 9 Uhr Morgens bis 8 UhrAbends im Zustande, spricht darin mit dem Magnetiseur.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در بحرانِ پس از حمله، او از التهاب سینه بیم دارد. روز ۲۴ام از ساعت ۹ صبح تا ۸ شب در حالت [مذکور] می‌ماند و در آن حالت با مگنتیزور صحبت می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "In der Krise nach dem Paroxysmus befürchtet sie eine Brust-entzündung. D. 24. bleibt sie von 9 Uhr Morgens bis 8 UhrAbends im Zustande, spricht darin mit dem Magnetiseur.",
+    "terms_used": [
+      "Zustande"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00890",
@@ -13972,8 +13983,13 @@
     "work": "FNW3",
     "edition_ref": "S. 309",
     "de": "Um 6 Uhr werde die angekündigte Revolution im Blute sein,dann werde sie hell sehen. So geschieht's, sie spricht ihm dannMuth ein. Die Revolution mache sich durch eine allgemeine undreichliche Ausdünstung. Plexus solaire; clairvoyance parlui? Nein, sie bleibt auch die Nacht in dem Zustande. Desandern Tages um 7 Uhr findet er sie noch darin; sie badet indiesem Zustande bis ¾ auf 9 Uhr. Dictirt dann ihr Testamentfür's übrige Leben, speist noch mit ihm, und nimmt einen rüh-renden Abschied. Sie werde ihn nicht mehr sehen: im Wachensei es das nicht. So bezeugt sie auch des Nachmittags. End-lich ¼ auf 6 erweckt er sie, nachdem er sie erst ihre Thränenabtrocknen läßt. Ihr Schlaf hat 32 Stunden gedauert, in wel-chem Zustande sie alle Mahlzeiten gemacht, zu Bette gegangen,gebadet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ساعت ۶ انقلابِ اعلام‌شده در خون رخ خواهد داد، سپس او روشن‌بینی خواهد یافت. چنین می‌شود، او سپس به او دلداری می‌دهد. انقلاب خود را از طریق تعریقی عمومی و فراوان نمایان می‌کند. شبکه خورشیدی؛ آیا روشن‌بینی توسط اوست؟ نه، او حتی شب را نیز در همان حالت می‌ماند. روز بعد ساعت ۷ صبح او را همچنان در همان حالت می‌یابد؛ او در این حالت تا ساعت سه ربع به نه حمام می‌کند. سپس وصیت‌نامه خود را برای باقی‌مانده عمرش دیکته می‌کند، باز هم با او غذا می‌خورد، و وداعی تکان‌دهنده می‌کند. او دیگر او را نخواهد دید: در بیداری چنین نیست. بعدازظهر نیز چنین گواهی می‌دهد. سرانجام ساعت یک ربع به شش او را بیدار می‌کند، پس از آنکه ابتدا اجازه می‌دهد اشک‌هایش را پاک کند. خواب او ۳۲ ساعت به طول انجامیده است، در حالی که در این حالت تمام وعده‌های غذایی را خورده، به رختخواب رفته، حمام کرده است.",
+    "status": "ai_draft",
+    "de_normalized": "Um 6 Uhr werde die angekündigte Revolution im Blute sein,dann werde sie hell sehen. So geschieht's, sie spricht ihm dannMuth ein. Die Revolution mache sich durch eine allgemeine undreichliche Ausdünstung. Plexus solaire; clairvoyance parlui? Nein, sie bleibt auch die Nacht in dem Zustande. Desandern Tages um 7 Uhr findet er sie noch darin; sie badet indiesem Zustande bis ¾ auf 9 Uhr. Dictirt dann ihr Testamentfür's übrige Leben, speist noch mit ihm, und nimmt einen rüh-renden Abschied. Sie werde ihn nicht mehr sehen: im Wachensei es das nicht. So bezeugt sie auch des Nachmittags. End-lich ¼ auf 6 erweckt er sie, nachdem er sie erst ihre Thränenabtrocknen läßt. Ihr Schlaf hat 32 Stunden gedauert, in wel-chem Zustande sie alle Mahlzeiten gemacht, zu Bette gegangen,gebadet.",
+    "terms_used": [
+      "Zustande"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00891",
@@ -13981,8 +13997,13 @@
     "work": "FNW3",
     "edition_ref": "S. 309",
     "de": "Denselben Abend d. 25. um 10 Uhr scheitern alle Versuche,sie in den Zustand zu bringen. — Puysegür setzt hinzu: erverschweige Aussprüche von ihr, die mit einer höhern Ordnungder Dinge zusammenhingen, und welche, selbst einfach erzählt,man lächerlich finden würde. Empfiehlt sehr die magnetisirtenBäume, angemessen dem Alter des Patienten; hohe Bäume,hartes Holz, stark bebuscht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همان شبِ ۲۵ام ساعت ۱۰ تمام تلاش‌ها برای درآوردن او به آن حالت با شکست مواجه می‌شود. — پونی‌سگور می‌افزاید: او اظهاراتی از او را ناگفته می‌گذارد که با نظم برتری از اشیاء مرتبط بودند، و اگر حتی به‌سادگی نقل می‌شدند، انسان آن‌ها را مضحک می‌یافت. درختان مگنتیزه را بسیار توصیه می‌کند، متناسب با سن بیمار؛ درختان بلند، چوب سخت، پربوته.",
+    "status": "ai_draft",
+    "de_normalized": "Denselben Abend d. 25. um 10 Uhr scheitern alle Versuche,sie in den Zustand zu bringen. — Puysegür setzt hinzu: erverschweige Aussprüche von ihr, die mit einer höhern Ordnungder Dinge zusammenhingen, und welche, selbst einfach erzählt,man lächerlich finden würde. Empfiehlt sehr die magnetisirtenBäume, angemessen dem Alter des Patienten; hohe Bäume,hartes Holz, stark bebuscht.",
+    "terms_used": [
+      "Zustande"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00892",
@@ -13990,8 +14011,11 @@
     "work": "FNW3",
     "edition_ref": "S. 309",
     "de": "S. 341 sagt der Verfasser: ohne sie würde ihm den 21.August ein Schlagfluß den halben Unterleib gelähmt haben, undden 23. er todt gewesen sein, das sagt sie ihm voraus im März1809.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۳۴۱ نویسنده می‌گوید: بدون او در ۲۱ اوت یک سکته مغزی نیمی از پایین‌تنه او را فلج می‌کرد، و در ۲۳ اوت مرده بود، این را او در مارس ۱۸۰۹ به او پیش‌گویی می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "S. 341 sagt der Verfasser: ohne sie würde ihm den 21.August ein Schlagfluß den halben Unterleib gelähmt haben, undden 23. er todt gewesen sein, das sagt sie ihm voraus im März1809.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00893",
@@ -13999,8 +14023,13 @@
     "work": "FNW3",
     "edition_ref": "S. 309",
     "de": "S. 392. Consultation einer Somnambüle über einen ab-wesenden Kranken, vermittelst einiger ausgerissener Haare (besserals abgeschnittene), und einer, einige Tage am Halse getragenenGlasplatte. Agnes heilt ihn, und giebt Rechenschaft über Tem-perament, Gewohnheiten, Krankheit des jungen Menschen. Die-ser kommt, auf ihn wirkt der Magnetiseur Nichts. Man be- handelt ihn unter Aufsicht der Agnes, als diese aufhört, Som-nambüle zu werden, unter der einer Andern, Marie Claude.Da P. durch Krankheit verhindert wird, wird die Mutter desjungen Menschen angewiesen, selbst jenes Mädchen zu magneti-siren. Diese will zu viel wissen, fragt zu viel, nach MarieClaude's Ausdruck, sie will die Heilung ihres Sohnes schnell,verwirrt den Instinkt. So geängstet giebt sie eine trügende An-zeige. P. verbietet, sich derselben weiter zu bedienen, und giebtder Mutter den Abschied.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۳۹۲. مشاوره با یک خوابگرد درباره یک بیمار غایب، به واسطه چند تار موی کنده شده (بهتر از موهای چیده شده)، و یک صفحه شیشه‌ای که چند روز به گردن آویخته شده است. اگنس او را درمان می‌کند، و گزارشی درباره خلق‌وخو، عادت‌ها، و بیماری آن جوان می‌دهد. این شخص می‌آید، بر او مگنتیزور هیچ تأثیری نمی‌گذارد. او تحت نظارت اگنس درمان می‌شود، هنگامی که او از خوابگرد شدن بازمی‌ماند، تحت نظارت دیگری، ماری کلود. از آنجا که پ. به دلیل بیماری منع می‌شود، به مادر آن جوان دستور داده می‌شود که خود آن دختر را مگنتیزه کند. این زن می‌خواهد بیش از حد بداند، بیش از حد سؤال می‌کند، به بیان ماری کلود، او درمان پسرش را به سرعت می‌خواهد، غریزه را آشفته می‌کند. او که چنین بیمناک شده، نشانیِ فریبنده‌ای می‌دهد. پ. نهی می‌کند که دیگر از آن استفاده شود، و با مادر وداع می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "S. 392. Consultation einer Somnambüle über einen ab-wesenden Kranken, vermittelst einiger ausgerissener Haare (besserals abgeschnittene), und einer, einige Tage am Halse getragenenGlasplatte. Agnes heilt ihn, und giebt Rechenschaft über Tem-perament, Gewohnheiten, Krankheit des jungen Menschen. Die-ser kommt, auf ihn wirkt der Magnetiseur Nichts. Man be- handelt ihn unter Aufsicht der Agnes, als diese aufhört, Som-nambüle zu werden, unter der einer Andern, Marie Claude.Da P. durch Krankheit verhindert wird, wird die Mutter desjungen Menschen angewiesen, selbst jenes Mädchen zu magneti-siren. Diese will zu viel wissen, fragt zu viel, nach MarieClaude's Ausdruck, sie will die Heilung ihres Sohnes schnell,verwirrt den Instinkt. So geängstet giebt sie eine trügende An-zeige. P. verbietet, sich derselben weiter zu bedienen, und giebtder Mutter den Abschied.",
+    "terms_used": [
+      "Nichts"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00894",
@@ -14008,8 +14037,11 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "Dies um die Schädlichkeit des Einflusses eines Magneti-seurs zu zeigen. — —",
-    "fa": "",
-    "status": "pending"
+    "fa": "این به منظور نشان دادن مضراتِ تأثیرِ یک مگنتیزور است. — —",
+    "status": "ai_draft",
+    "de_normalized": "Dies um die Schädlichkeit des Einflusses eines Magneti-seurs zu zeigen. — —",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00895",
@@ -14017,8 +14049,11 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "Alexandre Hébert, traité par Puysegur le 16. Juin.1812. (Beispiel einer sehr zweideutigen magnetischen Krankheits-geschichte).",
-    "fa": "",
-    "status": "pending"
+    "fa": "الکساندر ابرت، درمان‌شده توسط پونی‌سگور در ۱۶ ژوئن ۱۸۱۲. (نمونه‌ای از یک تاریخچه بیماری مغناطیسی بسیار دوپهلو).",
+    "status": "ai_draft",
+    "de_normalized": "Alexandre Hébert, traité par Puysegur le 16. Juin.1812. (Beispiel einer sehr zweideutigen magnetischen Krankheits-geschichte).",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00896",
@@ -14026,8 +14061,15 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "Convulsionen, Weinen, ohne Evidenz des Zustandes nach derGenesung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تشنج‌ها، گریه، بدون وضوح وضعیت پس از بهبودی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Convulsionen, Weinen, ohne Evidenz des Zustandes nach derGenesung.",
+    "terms_used": [
+      "تشنج‌ها",
+      "وضعیت",
+      "بهبودی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00897",
@@ -14035,8 +14077,15 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "S. 13. Prophezeiht im magnetischen Schlafe, er werdeerst in 8 Tagen um 4 Uhr einen Paroxysmus haben, und hatihn gleich am andern Morgen. Wird durch die bloße Handauf-legung des Magnetiseur in dem heftigsten Paroxysmus bekräftigt:étendu sur son lit, il sembloit s'y être endormi paisible-ment: Petit à petit il sortit de sa stupeur etc, Sitôt qu'ils'en apperçut, il témoigna de la honte et d'un air timideil s'en fut à sa table reprendre le livre, qui l'avait pré-cédemment occupé.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۱۳. در خواب مغناطیسی پیش‌بینی می‌کند که او تازه در ۸ روز آینده سر ساعت ۴ دچار حمله (پاروکسیسم) خواهد شد، و درست در همان روز بعد صبح دچار آن می‌شود. با صرفِ دست‌گذاریِ مُغناطیس‌گر بر روی او در شدیدترین حالت حمله تقویت می‌شود: روی تخت خود دراز کشیده بود، به نظر می‌رسید آرام به خواب رفته است: کم‌کم از رخوت خود بیرون آمد و غیره، به محض اینکه متوجه آن شد، شرمندگی بروز داد و با شمایلی خجالتی به سراغ میز خود رفت تا کتابی را که پیش‌تر مشغولش بود، دوباره بردارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 13. Prophezeiht im magnetischen Schlafe, er werdeerst in 8 Tagen um 4 Uhr einen Paroxysmus haben, und hatihn gleich am andern Morgen. Wird durch die bloße Handauf-legung des Magnetiseur in dem heftigsten Paroxysmus bekräftigt:étendu sur son lit, il sembloit s'y être endormi paisible-ment: Petit à petit il sortit de sa stupeur etc, Sitôt qu'ils'en apperçut, il témoigna de la honte et d'un air timideil s'en fut à sa table reprendre le livre, qui l'avait pré-cédemment occupé.",
+    "terms_used": [
+      "خواب مغناطیسی",
+      "حمله",
+      "مُغناطیس‌گر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00898",
@@ -14044,8 +14093,14 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "S. 30 ff. Die unruhige Nacht. Sehr verdächtig, P. läßtsich zu viel aufbinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۳۰ به بعد. شب ناآرام. بسیار مشکوک، پ. اجازه می‌دهد هر دروغ و باطلی را به او قالب کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 30 ff. Die unruhige Nacht. Sehr verdächtig, P. läßtsich zu viel aufbinden.",
+    "terms_used": [
+      "شب ناآرام",
+      "مشکوک"
+    ],
+    "review_notes": "روان‌سازی ترجمه عامیانه آلمانی"
   },
   {
     "id": "FNW3-p00899",
@@ -14053,8 +14108,14 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "S. 40. Auch in der Sache scheint Malice zu sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۴۰. در این امر نیز به نظر می‌رسد بدجنسى‌ای در کار باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 40. Auch in der Sache scheint Malice zu sein.",
+    "terms_used": [
+      "امر",
+      "بدجنسى"
+    ],
+    "review_notes": "اصلاح تطابق با متن اصلی"
   },
   {
     "id": "FNW3-p00900",
@@ -14062,8 +14123,14 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "S. 42. » Nicht schreiben, nicht auswendig lernen soll er. «Will Tischler werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۴۲. «نباید بنویسد، نباید حفظ کند.» می‌خواهد درودگر شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 42. » Nicht schreiben, nicht auswendig lernen soll er. «Will Tischler werden.",
+    "terms_used": [
+      "درودگر",
+      "شدن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00901",
@@ -14071,8 +14138,14 @@
     "work": "FNW3",
     "edition_ref": "S. 310",
     "de": "S. 49. Er sei blind. 8 Tage werde er es bleiben: beioffenen Augen. Wir wollen sehen. Auch sagt er das ausserdem magnetischen Schlafe. Macht dann doch die Reise nachParis. S. 34 ist auf der Reise lustig, interessirt sich für Alles,was er sieht. Er sieht also. Wie leicht ist dieser P. zu be-trügen!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۴۹. او کور است. ۸ روز کور خواهد ماند: با چشمان باز. خواهیم دید. او این را در خارج از خواب مغناطیسی نیز می‌گوید. با این حال سفر به پاریس را انجام می‌دهد. ص. ۳۴ در طول سفر شاد است، به هر چیزی که می‌بیند علاقه‌مند است. پس او می‌بیند. چقدر فریب دادن این P. آسان است!",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 49. Er sei blind. 8 Tage werde er es bleiben: beioffenen Augen. Wir wollen sehen. Auch sagt er das ausserdem magnetischen Schlafe. Macht dann doch die Reise nachParis. S. 34 ist auf der Reise lustig, interessirt sich für Alles,was er sieht. Er sieht also. Wie leicht ist dieser P. zu be-trügen!",
+    "terms_used": [
+      "خواب مغناطیسی",
+      "سفر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00902",
@@ -14080,8 +14153,14 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "S. 68. Gall, erst in Rapport gesetzt, findet keinen Un-terschied im Pulse des Magnetisirten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۶۸. گال، که تازه در رابطه (راپورت) قرار گرفته است، هیچ تفاوتی در نبض فرد مغناطیس‌زده پیدا نمی‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 68. Gall, erst in Rapport gesetzt, findet keinen Un-terschied im Pulse des Magnetisirten.",
+    "terms_used": [
+      "رابطه",
+      "مغناطیس‌زده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00903",
@@ -14089,8 +14168,14 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "Gänzlicher Mangel an Erinnerungsvermögen? Ist das im-mer so, daß er am anderen Tage seinen vorigen vergessen hat,wie war denn die frühere Begebenheit etwas Besonderes?",
-    "fa": "",
-    "status": "pending"
+    "fa": "نبودِ کامل قوه حافظه؟ آیا همیشه چنین است که او روز بعد، روز پیشین خود را فراموش کرده است، پس رویداد پیشین چگونه چیز ویژه‌ای بوده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Gänzlicher Mangel an Erinnerungsvermögen? Ist das im-mer so, dass er am anderen Tage seinen vorigen vergessen hat,wie war denn die frühere Begebenheit etwas Besonderes?",
+    "terms_used": [
+      "قوه حافظه",
+      "رویداد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00904",
@@ -14098,8 +14183,11 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "S. 79. Ist selbst der Mangel an Gedächtniß Verstellung,weil er nicht auswendig lernen will, und sich einbildet, daß manihm das Gedächtniß mit dem Gehirn ausgerissen? Offenbar ister eigensinnig und unartig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص ۷۹. آیا حتی کمبود حافظه تظاهر است، از آن رو که او نمی‌خواهد از بر کند، و به خیال خود می‌پندارد که حافظه او را همراه با مغز از جا کنده و بیرون آورده‌اند؟ آشکارا او لجباز و بدرفتار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 79. Ist selbst der Mangel an Gedächtniß Verstellung,weil er nicht auswendig lernen will, und sich einbildet, dass manihm das Gedächtniß mit dem Gehirn ausgerissen? Offenbar ister eigensinnig und unartig.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00905",
@@ -14107,8 +14195,11 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "Er redet über seine Krankheit, wie die bonne ihm darübergesprochen haben mag. — Kurz, unkritische Beobachtung!",
-    "fa": "",
-    "status": "pending"
+    "fa": "او درباره بیماری خود سخن می‌گوید، آن‌چنان که دایه (bonne) ممکن است درباره آن با او سخن گفته باشد. — خلاصه کلام، مشاهده غیرانتقادی!",
+    "status": "ai_reviewed",
+    "de_normalized": "Er redet über seine Krankheit, wie die bonne ihm darübergesprochen haben mag. — Kurz, unkritische Beobachtung!",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00906",
@@ -14116,8 +14207,14 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "Jenes fluide universel! ob es nicht in mein System derWissenschaftslehre eben als das letzte Objektive der Erscheinung,freilich als ein nothwendiges Noumen, in welchem sich jedochSubjektives und Objektives, Denkendes und Gedachtes vereinigt,eingehen sollte? Es ist z. B. Einheit der Mannigfaltigkeit inder Bewegung der Wirksamkeit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن سیال عام! آیا این نباید در سیستم علم‌العلومِ من، دقیقاً به مثابه آخرین امرِ ابژیتیوِ پدیدار، البته به عنوان یک نومنِ ضروری — که در آن با وجود این، امر سوبژکتیو و ابژکتیو، اندیشنده و اندیشیده با یکدیگر متحد می‌شوند — راه یابد؟ آن، برای نمونه، وحدت کثرت در جنبشِ فعالیت است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jenes fluide universel! ob es nicht in mein System derWissenschaftslehre eben als das letzte Objektive der Erscheinung,freilich als ein nothwendiges Noumen, in welchem sich jedochSubjektives und Objektives, Denkendes und Gedachtes vereinigt,eingehen sollte? Es ist z. B. Einheit der Mannigfaltigkeit inder Bewegung der Wirksamkeit.",
+    "terms_used": [
+      "پدیدار",
+      "وحدت"
+    ],
+    "review_notes": "تأیید اصطلاحات پدیدار و وحدت بر اساس واژه‌نامه."
   },
   {
     "id": "FNW3-p00907",
@@ -14125,8 +14222,11 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "Ob der Magnetiseur durch seine Gewalt über den Magneti-sirten nicht etwas Uebeles thun könne, gelöst durch die Somnam-bülen selbst. Er könne nicht: sie würden seinen bösen Sinnmerken, übel werden, aufwachen. (Läßt sich wohl hören. DasGefühl der Selbsterhaltung wird erwachen. Bestätigt durch neu-ere Bemerkungen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا مگنتیزور به واسطه قدرت خود بر شخصِ مگنتیزه شده نمی‌تواند کاری ناپسند انجام دهد، امری که توسط خودِ خواب‌گردها حل‌وفصل می‌شود؟ او نمی‌تواند: آن‌ها قصد شرورانه او را درخواهند یافت، بدحال خواهند شد، بیدار خواهند گشت. (به گوش معقول می‌رسد. احساس صیانت از خود بیدار خواهد شد. با ملاحظات جدیدتر تأیید می‌شود).",
+    "status": "ai_reviewed",
+    "de_normalized": "Ob der Magnetiseur durch seine Gewalt über den Magneti-sirten nicht etwas Uebeles thun könne, gelöst durch die Somnam-bülen selbst. Er könne nicht: sie würden seinen bösen Sinnmerken, übel werden, aufwachen. (Läßt sich wohl hören. DasGefühl der Selbsterhaltung wird erwachen. Bestätigt durch neu-ere Bemerkungen).",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00908",
@@ -14134,8 +14234,11 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "Agnes Rémont, von den Folgen eines Falles auf denKopf geheilt. Ueber die Kraft der Somnambülen, die Krank-heiten Anderer zu entdecken, erklärt sie sich im magneti-schen Zustande so: c'est une sensation véritable, que j'é-prouve dans un endroit correspondant à la partie,qui souffre chez celui, que je touche; ma main va na-turellement se porter à l'endroit de son mal.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگنس رمون، از پیامدهای ضربه سر شفا یافته است. او درباره توانایی خواب‌گردها در کشف بیماری‌های دیگران، خود را در حالت مغناطیسی چنین تبیین می‌کند: c'est une sensation véritable, que j'éprouve dans un endroit correspondant à la partie, qui souffre chez celui, que je touche; ma main va naturellement se porter à l'endroit de son mal.",
+    "status": "ai_reviewed",
+    "de_normalized": "Agnes Rémont, von den Folgen eines Falles auf denKopf geheilt. Ueber die Kraft der Somnambülen, die Krank-heiten Anderer zu entdecken, erklärt sie sich im magneti-schen Zustande so: c'est une sensation véritable, que j'é-prouve dans un endroit correspondant à la partie,qui souffre chez celui, que je touche; ma main va na-turellement se porter à l'endroit de son mal.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00909",
@@ -14143,8 +14246,11 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "So in Beziehung auf sich selbst erklärt dieselbe es für keinprévoir, sondern pressentir.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین در رابطه با خودش، او همان را نه پیش‌بینی (prévoir)، بلکه پیش‌احساس (pressentir) می‌داند.",
+    "status": "ai_reviewed",
+    "de_normalized": "So in Beziehung auf sich selbst erklärt dieselbe es für keinprévoir, sondern pressentir.",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی برای روانی نحو فارسی."
   },
   {
     "id": "FNW3-p00910",
@@ -14152,8 +14258,11 @@
     "work": "FNW3",
     "edition_ref": "S. 311",
     "de": "Die absolute Trennung beider Zustände habe P. ohne Aus-nahme gefunden. Das alles sei nur im kranken Zustande. DemGeheilten bliebe eine Zeitlang die Fähigkeit, in den Schlaf ver-setzt zu werden, nicht aber die Gabe der Weissagung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پ. جدایی مطلقِ هر دو حالت را بدون استثنا یافته است. همه این‌ها تنها در حالت بیماری رخ می‌دهد. برای شخصِ شفا یافته تا مدتی قابلیتِ به خواب برده شدن باقی می‌ماند، اما موهبت پیشگویی نه.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die absolute Trennung beider Zustände habe P. ohne Aus-nahme gefunden. Das alles sei nur im kranken Zustande. DemGeheilten bliebe eine Zeitlang die Fähigkeit, in den Schlaf ver-setzt zu werden, nicht aber die Gabe der Weissagung.",
+    "terms_used": [],
+    "review_notes": "اصلاح افتادگی و ترتیب اجزای جمله فرعی در نحو فارسی."
   },
   {
     "id": "FNW3-p00911",
@@ -14161,8 +14270,11 @@
     "work": "FNW3",
     "edition_ref": "S. 312",
     "de": "Magnetisirtes Wasser sei dem Wassersüchtigen sehr gut:heilsamer noch als das Magnetisiren selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آب مگنتیزه شده برای شخص دچار استسقا بسیار نیکوست: حتی از خودِ عمل مگنتیزه کردن نیز شفابخش‌تر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Magnetisirtes Wasser sei dem Wassersüchtigen sehr gut:heilsamer noch als das Magnetisiren selbst.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00912",
@@ -14170,8 +14282,14 @@
     "work": "FNW3",
     "edition_ref": "S. 312",
     "de": "S. 108. Gute Kritik des Mesmerischen und von ihm stam-menden Verfahrens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۱۰۸. نقد نیکوی روشِ مِسمری و رویه‌های برخاسته از آن.",
+    "status": "ai_draft",
+    "de_normalized": "S. 108. Gute Kritik des Mesmerischen und von ihm stam-menden Verfahrens.",
+    "terms_used": [
+      "Kritik",
+      "Verfahren"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00913",
@@ -14179,8 +14297,15 @@
     "work": "FNW3",
     "edition_ref": "S. 312",
     "de": "Gänzlich geheilt sei Keiner, der für Magnetismus empfäng-lich bleibe, besonders weil dieser verborgene Krankheiten enthülleund verfrühe. — Mittheilung der Ansteckungsstoffe an die mag-netisirenden Kranken. Uebrigens haben P's Kranke sehr sonder-bare Humoralpathologien, ganz gleichend seinen eigenen medici-nischen Vorstellungen. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "هیچ‌کس که نسبت به مغناطیس‌گرایی مستعد بماند، به تمامی درمان نمی‌شود، به‌ویژه از آن رو که این امر بیماری‌های پنهان را آشکار و پیش‌رس می‌کند. — انتقال مواد مسری به بیماران مغناطیسی‌شده. افزون بر این، بیمارانِ P. پاتولوژی‌های اخلاطی بسیار غریبی دارند که کاملاً شبیه به بازنمودهای پزشکیِ خودش است. —",
+    "status": "ai_draft",
+    "de_normalized": "Gänzlich geheilt sei Keiner, der für Magnetismus empfäng-lich bleibe, besonders weil dieser verborgene Krankheiten enthülleund verfrühe. — Mittheilung der Ansteckungsstoffe an die mag-netisirenden Kranken. Uebrigens haben P's Kranke sehr sonder-bare Humoralpathologien, ganz gleichend seinen eigenen medici-nischen Vorstellungen. —",
+    "terms_used": [
+      "Magnetismus",
+      "kranke",
+      "Vorstellungen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00914",
@@ -14188,8 +14313,14 @@
     "work": "FNW3",
     "edition_ref": "S. 312",
     "de": "Petetin médecin à LyonPetetin mémoire sur la découverte des phénomè-nes, que présentent la catalepsie et le somnambu-lisme, Lyon 1787..",
-    "fa": "",
-    "status": "pending"
+    "fa": "پِتِتَن، پزشک در لیون؛ یادداشتِ پِتِتَن درباره کشف پدیده‌هایی که کاتالپسی و خواب‌گردی عرضه می‌دارند، لیون ۱۷۸۷.",
+    "status": "ai_draft",
+    "de_normalized": "Petetin médecin à LyonPetetin mémoire sur la découverte des phénomè-nes, que présentent la catalepsie et le somnambu-lisme, Lyon 1787..",
+    "terms_used": [
+      "catalepsie",
+      "somnambulisme"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00915",
@@ -14197,8 +14328,15 @@
     "work": "FNW3",
     "edition_ref": "S. 312",
     "de": "S. 225. Abenteuerliche Begebenheit zwischen Baron v. B.und seiner Nichte. Zeuge Arzt Boissière zu Nantes. Der On-kel magnetisirt ohne seinen Willen, um zu spotten, seine nichtkranke Nichte. (Dies gegen die Analogie). Sie sieht ihn in sei-ner Abwesenheit zu Nantes, den Rock, den er anzieht, die Hin-dernisse, die er auf dem Wege hat, den Streit, den er bekommt,weiß gegen die Versicherung des allein erscheinenden Arztes, des-sen ihr unbekannte Person sie auch beschrieben hat, daß der On-kel angekommen. Schreiber des Berichts Segrettier, proprie-taire à Nantes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۲۵. رویداد ماجراجویانه میان بارون فون ب. و برادرـ‌زاده‌اش. شاهد: پزشک بواسی‌یر در نانت. عمو برای تمسخر، برادرزادهِ غیربیمار خود را بی‌آنکه اراده کند، مغناطیسی می‌کند. (این بر خلاف قیاس است). او عمو را در غیابش در نانت می‌بیند، رداهایی را که او بر تن می‌کند، موانعی را که در راه دارد، مجادله‌ای را که برایش پیش می‌آید، در برابرِ اطمینانِ پزشکِ تک‌افتاده‌ای که شخصِ ناشناسِ او را نیز توصیف کرده است، بازمی‌شناسد و می‌داند که عمو رسیده است. نویسنده گزارش: سگرتیه، مالک در نانت.",
+    "status": "ai_draft",
+    "de_normalized": "S. 225. Abenteuerliche Begebenheit zwischen Baron v. B.und seiner Nichte. Zeuge Arzt Boissière zu Nantes. Der On-kel magnetisirt ohne seinen Willen, um zu spotten, seine nichtkranke Nichte. (Dies gegen die Analogie). Sie sieht ihn in sei-ner Abwesenheit zu Nantes, den Rock, den er anzieht, die Hin-dernisse, die er auf dem Wege hat, den Streit, den er bekommt,weiß gegen die Versicherung des allein erscheinenden Arztes, des-sen ihr unbekannte Person sie auch beschrieben hat, dass der On-kel angekommen. Schreiber des Berichts Segrettier, proprie-taire à Nantes.",
+    "terms_used": [
+      "magnetisirt",
+      "Willen",
+      "Analogie"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00916",
@@ -14206,8 +14344,15 @@
     "work": "FNW3",
     "edition_ref": "S. 312",
     "de": "S. 310. Tardy de Montravel meldet aus Valence: eineSomnambüle befragt, ob sie über entfernte Kranke Rechenschaftgeben könne, sagt, daß dies durch 8tägige Tragung eines Gla-ses, welches der Kranke eben so lange auf der Herzgrube getra-gen, möglich sein werde. Die Duchesse v. B. schreibt indes-sen an Tardy, um ihn zu consultiren. Er läßt sie ein solchesGlas tragen: der Graf v. B. überbringt es. Die Somnambüle,nachdem sie es getragen, sagt aus: die Duchesse habe Giftbekommen, habe so und so gekränkelt. Alles das bestätigt GrafB. aus den Berichten der Aerzte. Uebrigens fühlt die Somnam-büle seit der Zeit dieselben Schmerzen, welche die Duchesse fühlen soll. Die Geschichte ist hier zu Ende. Die Fortse-tzung wäre zu wünschen. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۳۱۰. تاردی دو مونراول از والانس گزارش می‌کند: خواب‌گردی پرسش‌شود که آیا می‌تواند درباره بیمارانِ دوردست حساب پس بدهد، می‌گوید که این امر از طریقِ ۸ روز حملِ جامی ممکن خواهد شد که بیمار دقیقاً همان مقدار را روی گودیِ قلب حمل کرده است. دوشس فون ب. در این میان به تاردی می‌نویسد تا با او مشورت کند. او اجازه می‌دهد که دوشس چنین جامی را حمل کند: کنت فون ب. آن را می‌آورد. خواب‌گرد پس از حملِ آن شهادت می‌دهد: دوشس سم خورده است، این‌گونه و آن‌گونه بیمار بوده است. کنت ب. تمام این‌ها را از گزارش‌های پزشکان تأیید می‌کند. از سوی دیگر، خواب‌گرد از آن زمان همان دردهایی را احساس می‌کند که دوشس قرار است احساس کند. داستان در اینجا به پایان می‌رسد. ادامه‌ی آن جای آرزوست. —",
+    "status": "ai_draft",
+    "de_normalized": "S. 310. Tardy de Montravel meldet aus Valence: eineSomnambüle befragt, ob sie über entfernte Kranke Rechenschaftgeben könne, sagt, dass dies durch 8tägige Tragung eines Gla-ses, welches der Kranke eben so lange auf der Herzgrube getra-gen, möglich sein werde. Die Duchesse v. B. schreibt indes-sen an Tardy, um ihn zu consultiren. Er läßt sie ein solchesGlas tragen: der Graf v. B. überbringt es. Die Somnambüle,nachdem sie es getragen, sagt aus: die Duchesse habe Giftbekommen, habe so und so gekränkelt. Alles das bestätigt GrafB. aus den Berichten der Aerzte. Uebrigens fühlt die Somnam-büle seit der Zeit dieselben Schmerzen, welche die Duchesse fühlen soll. Die Geschichte ist hier zu Ende. Die Fortse-tzung wäre zu wünschen. —",
+    "terms_used": [
+      "Somnambüle",
+      "Kranke",
+      "Somnambüle"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00917",
@@ -14215,8 +14360,13 @@
     "work": "FNW3",
     "edition_ref": "S. 313",
     "de": "Extrait des Journaux d'un magnetiseur at-taché à la société des amis réunis à Strasbourg.1786.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گلچینی از روزنامه‌های یک مغناطیس‌گر وابسته به انجمن دوستانِ متحد در استراسبورگ. ۱۷۸۶.",
+    "status": "ai_draft",
+    "de_normalized": "Extrait des Journaux d'un magnetiseur at-taché à la société des amis réunis à Strasbourg.1786.",
+    "terms_used": [
+      "magnetiseur"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00918",
@@ -14224,8 +14374,14 @@
     "work": "FNW3",
     "edition_ref": "S. 313",
     "de": "Zuerst die Geschichte einer an gefährlichen Nervenleiden dar-niederliegenden Frau, die im höchsten Grade des Somnambulis-mus sich selbst verordnete und mit der größten Sicherheit sichaus den verwickeltsten Lagen half. Zweimal schon in völligerAgonie, wurde sie das eine Mal, als man sie schon verschiedenglaubte, nur durch Einwirkung des Magnetismus, besondersdurch Hauchen, in's Leben zurückgerufen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست سرگذشتِ زنی که به بیماری‌های خطرناک عصبی مبتلا بود، زنی که در بالاترین درجه خواب‌گردی خود را درمان کرد و با بیشترین قطعیت خود را از پیچیده‌ترین موقعیت‌ها رهانید. او که دو بار در حالت احتضار کامل قرار گرفته بود، یک بار در آن هنگام که همگان گمان می‌کردند او مرده است، صرفاً از راهِ تأثیرِ مغناطیس، و به‌ویژه از طریقِ دمیدن، به زندگی بازگردانده شد.",
+    "status": "ai_draft",
+    "de_normalized": "Zuerst die Geschichte einer an gefährlichen Nervenleiden dar-niederliegenden Frau, die im höchsten Grade des Somnambulis-mus sich selbst verordnete und mit der größten Sicherheit sichaus den verwickeltsten Lagen half. Zweimal schon in völligerAgonie, wurde sie das eine Mal, als man sie schon verschiedenglaubte, nur durch Einwirkung des Magnetismus, besondersdurch Hauchen, in's Leben zurückgerufen.",
+    "terms_used": [
+      "Somnambulismus",
+      "Magnetismus"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00919",
@@ -14233,8 +14389,14 @@
     "work": "FNW3",
     "edition_ref": "S. 313",
     "de": "S. 45. Ueber ihren Zustand in der Clairvoyance: dansl'état, où je suis, les sens extérieurs étant suspendus, oc-cupée uniquement de moi, de mon bien-être, un sixièmesens, que je sens me mettre en relation avec lanature entière, est dans toute sa force. — Un hommede génie devine la nature, à laquelle il tient plusimmédiatement, que l'homme d'esprit. Moi jela vois, je la sens, et Vous ne me trouverez ja-mais en défaut etc.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۴۵. درباره وضعیتِ او در روشن‌بینی: «در حالتی که من در آن قرار دارم، حواس بیرونی معلق گشته‌اند، و من تنها به خودم و به بهزیستیِ خویش مشغولم، حسی ششم، که حس می‌کنم مرا با تمامِ طبیعت در پیوند می‌نهد، در تمامِ اقتدارِ خویش است. — انسانِ نابغه طبیعت را حدس می‌زند، طبیعتی که او فوری‌تر از انسانِ نکته‌سنج به آن پایبند است. اما من آن را می‌بینم، آن را احساس می‌کنم، و شما هرگز مرا در خطا نخواهید یافت و غیره».",
+    "status": "ai_draft",
+    "de_normalized": "S. 45. Ueber ihren Zustand in der Clairvoyance: dansl'état, où je suis, les sens extérieurs étant suspendus, oc-cupée uniquement de moi, de mon bien-être, un sixièmesens, que je sens me mettre en relation avec lanature entière, est dans toute sa force. — Un hommede génie devine la nature, à laquelle il tient plusimmédiatement, que l'homme d'esprit. Moi jela vois, je la sens, et Vous ne me trouverez ja-mais en défaut etc.",
+    "terms_used": [
+      "Clairvoyance",
+      "Natur"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00920",
@@ -14242,8 +14404,16 @@
     "work": "FNW3",
     "edition_ref": "S. 313",
     "de": "Artig contrastirt in dieser Geschichte die innere Sicherheitdes Kurplans und des Erfolges, wenn die Hellsehende ihn über-nimmt, mit dem Hin- und Herschwanken und der stündlich ver-änderten Kurart der Herren Aerzte; und gerade je mehr herbei-gerufen wurden, desto größer wurde das Schwanken jener unddas Leiden der Patientin durch das stürmische Eingreifen unddie widersprechenden Mittel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در این داستان، اطمینان درونیِ طرح درمان و موفقیت آن —هنگامی که زن روشن‌بین مسئولیت آن را بر عهده می‌گیرد— به شکلی زیبا با نوسان‌های مکرر و روشِ درمانیِ متغیرِ ساعت‌به‌ساعتِ آقایان پزشک تضاد پیدا می‌کند؛ و درست هرچه پزشکانِ بیشتری فرا خوانده می‌شدند، تردیدِ آن آقایان و رنجِ بیمار به واسطه مداخله طوفانی و داروهای متناقض بزرگ‌تر می‌شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Artig contrastirt in dieser Geschichte die innere Sicherheitdes Kurplans und des Erfolges, wenn die Hellsehende ihn über-nimmt, mit dem Hin- und Herschwanken und der stündlich ver-änderten Kurart der Herren Aerzte; und gerade je mehr herbei-gerufen wurden, desto größer wurde das Schwanken jener unddas Leiden der Patientin durch das stürmische Eingreifen unddie widersprechenden Mittel.",
+    "terms_used": [
+      "طرح درمان",
+      "روشن‌بین",
+      "نوسان",
+      "مداخله طوفانی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00921",
@@ -14251,8 +14421,14 @@
     "work": "FNW3",
     "edition_ref": "S. 313",
     "de": "Besonders waren ihre Selbstverordnungen an entscheidendenTagen merkwürdig durch ihre Kühnheit und Kraft. Viermalin wenigen Stunden verordnete sie sich Aderlässe, wodurch sie32 Unzen Blut verlor. Der Arzt, sagte sie, würde sie ohneZweifel haben sterben lassen, weil er sich nicht getraut hätte, dieeinzig helfenden Mittel in dieser Ausdehnung anzuwenden. (S. 91.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌ویژه تجویزهای خودِ او در روزهای سرنوشت‌ساز به واسطه گستاخی و قدرتشان شگفت‌انگیز بودند. او در عرض چند ساعت چهار بار برای خود فصد خون تجویز کرد، و از این طریق ۳۲ اونس خون از دست داد. او می‌گفت پزشک بدون شک می‌گذاشته است او بمیرد، چرا که جرئت نمی‌کرده است تنها داروهای نجات‌بخش را در این گستره به کار بندد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Besonders waren ihre Selbstverordnungen an entscheidendenTagen merkwürdig durch ihre Kühnheit und Kraft. Viermalin wenigen Stunden verordnete sie sich Aderlässe, wodurch sie32 Unzen Blut verlor. Der Arzt, sagte sie, würde sie ohneZweifel haben sterben lassen, weil er sich nicht getraut hätte, dieeinzig helfenden Mittel in dieser Ausdehnung anzuwenden. (S. 91.)",
+    "terms_used": [
+      "فصد خون",
+      "گستره"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00922",
@@ -14260,8 +14436,16 @@
     "work": "FNW3",
     "edition_ref": "S. 313",
     "de": "Zeugnisse von den häufigen Fällen, wo die Somnambülendurch den Magen die andern innern Theile des Leibes zu sehen behaupteten und beschrieben (S. 67). — Ebenso konnte einemTauben der Magnetiseur in der Krise sich auf das Leichtesteverständlich machen. — Die hier behandelte Patientin war über-all Auge (bewußte Perception der Aussenwelt), ebenso wie siesich selbst durchsichtig war: »gleich einem Krystall, « wiesie sagte. (Eigentlich war das Selbstbewußtsein dieser sonst be-wußtlosen Perceptionen des Aeussern, was sie jenes Auge nannte.Nicht ihr Zusammenhang mit der Aussenwelt war gesteigert, son-dern das Bewußtsein desselben).",
-    "fa": "",
-    "status": "pending"
+    "fa": "گواهی‌هایی از موارد مکرری که در آن‌ها خوابگردها ادعا می‌کردند از طریق معده سایر بخش‌های درونی تن را می‌بینند و توصیف می‌کنند (ص. ۶۷). — به همین سان، در بحرانِ [بیماری]، مگنتیزور می‌توانست خود را به ساده‌ترین شکل برای یک فرد ناشنوا قابل‌فهم سازد. — بیمارِ مورد بحث در اینجا سراپا چشم بود (ادراکِ آگاهانه جهان بیرونی)، همان‌طور که او برای خودش نیز شفاف بود: به گفته خودش «همچون یک بلور». (در واقع، خودآگاهیِ این ادراکاتِ علی‌الظاهر ناآگاهانهِ امرِ بیرونی بود که او آن را آن چشم می‌نامید. نه پیوندِ او با جهان بیرونی، بلکه آگاهیِ نسبت به آن تقویت شده بود).",
+    "status": "ai_reviewed",
+    "de_normalized": "Zeugnisse von den häufigen Fällen, wo die Somnambülendurch den Magen die andern innern Teile des Leibes zu sehen behaupteten und beschrieben (S. 67). — Ebenso konnte einemTauben der Magnetiseur in der Krise sich auf das Leichtesteverständlich machen. — Die hier behandelte Patientin war über-all Auge (bewußte Perception der Aussenwelt), ebenso wie siesich selbst durchsichtig war: »gleich einem Krystall, « wiesie sagte. (Eigentlich war das Selbstbewußtsein dieser sonst be-wußtlosen Perceptionen des Aeussern, was sie jenes Auge nannte.Nicht ihr Zusammenhang mit der Aussenwelt war gesteigert, son-dern das Bewußtsein desselben).",
+    "terms_used": [
+      "خوابگردها",
+      "مگنتیزور",
+      "ادراک آگاهانه",
+      "خودآگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00923",
@@ -14269,8 +14453,15 @@
     "work": "FNW3",
     "edition_ref": "S. 314",
     "de": "Eine epileptische und blödsinnige Frau durch eine magnetischeKur, in welcher sie die höchsten Grade des Hellsehens erreichte,völlig geheilt (S. 72). — Besonders bei Nervenleiden wird diemagnetische Behandlung empfohlen: ebenso bei Steinbe-schwerden, wo sie die Auflösung des Steins durch eigene Thä-tigkeit der Natur zur Folge hat. (Kann doch nur in gewissenFällen Statt finden). Auch bei intermittirenden Fie-bern früher oder im Anfange des Frostes, welcher dannwie durch Zauberei verschwinden soll. — L'effet du mag-nétisme est miraculeux dans les fièvres inflammatoi-res (?) — Auch in der Wassersucht, wo besondersmagnetisirtes Wasser zu trinken verordnet wird. Nous avonsplusieurs cures à citer (S. 73). — Il dissipe les tu-meurs, des goîtres naissants, mêmes les ulcèresavec le secours des plaques et bocaux de verre magnetisé(S. 74).",
-    "fa": "",
-    "status": "pending"
+    "fa": "یک زن صرعی و کندذهن از طریق یک درمان مغناطیسی، که در آن به بالاترین درجات روشن‌بینی رسید، به طور کامل درمان شد (ص. ۷۲). — درمان مغناطیسی به‌ویژه در خصوص بیماری‌های عصبی توصیه می‌شود: همین‌طور در مورد عوارض سنگ، که در آن این درمان، انحلال سنگ را به واسطه فعالیتِ خودِ طبیعت در پی دارد. (البته این امر تنها در موارد خاصی می‌تواند رخ دهد). همچنین در تب‌های متناوب زودتر یا در آغازِ لرز، که پس از آن گویا همچون به واسطه جادو ناپدید می‌شود. — اثرِ مگنتیسم در تب‌های التهابی معجزه‌آسا است (?) — همچنین در بیماری استسقاء، که در آن به‌ویژه نوشیدنِ آبِ مغناطیسی‌شده تجویز می‌شود. ما درمان‌های متعددی برای ذکر کردن داریم (ص. ۷۳). — این روش تومورها، گواترهای نوظهور و حتی زخم‌ها را به کمکِ پلاک‌ها و ظروف شیشه‌ایِ مغناطیسی‌شده برطرف می‌کند (ص. ۷۴).",
+    "status": "ai_reviewed",
+    "de_normalized": "Eine epileptische und blödsinnige Frau durch eine magnetischeKur, in welcher sie die höchsten Grade des Hellsehens erreichte,völlig geheilt (S. 72). — Besonders bei Nervenleiden wird diemagnetische Behandlung empfohlen: ebenso bei Steinbe-schwerden, wo sie die Auflösung des Steins durch eigene Thä-tigkeit der Natur zur Folge hat. (Kann doch nur in gewissenFällen Statt finden). Auch bei intermittirenden Fie-bern früher oder im Anfange des Frostes, welcher dannwie durch Zauberei verschwinden soll. — L'effet du mag-nétisme est miraculeux dans les fièvres inflammatoi-res (?) — Auch in der Wassersucht, wo besondersmagnetisirtes Wasser zu trinken verordnet wird. Nous avonsplusieurs cures à citer (S. 73). — Il dissipe les tu-meurs, des goîtres naissants, mêmes les ulcèresavec le secours des plaques et bocaux de verre magnetisé(S. 74).",
+    "terms_used": [
+      "روشن‌بینی",
+      "مگنتیسم",
+      "استسقاء"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00924",
@@ -14278,8 +14469,15 @@
     "work": "FNW3",
     "edition_ref": "S. 314",
     "de": "Ist diese Heilkraft gegründet, so ließe sich dies nur so den-ken, daß der Magnetismus, das organische Leben überhaupt stei-gernd und erhöhend, ihm Kraft giebt, eine Selbstheilungzu Stande zu bringen. Dies wäre freilich die einzig wahre Uni-versalmedicin, diese Selbstheilung anzuregen: darin besteht auchdie eigentliche Absicht der gewöhnlichen Heilkunst. Aber die Si-cherheit und Kraft dieser Anregung, zugleich die jedesmalige In-dividualisirung derselben, für alle Krankheitsfälle scheint imeinfach lebenserregenden Princip des Magnetismus nicht gegeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر این نیروی درمانی بنیادین باشد، این امر تنها بدین سان قابل تصور خواهد بود که مگنتیسم، با تقویت و تعالی‌بخشی به حیاتِ ارگانیک به طور کلی، به آن نیرو می‌دهد تا خوددرمانی را به انجام برساند. این امر قطعاً تنها داروی عمومیِ حقیقی خواهد بود، یعنی برانگیختنِ این خوددرمانی: غایتِ واقعیِ هنرِ پزشکیِ معمول نیز در همین امر نهفته است. اما به نظر می‌رسد که قطعیت و قدرتِ این برانگیختن، و در عین حال فردی‌سازیِ هر باره‌ی آن برای تمامی مواردِ بیماری، در اصلِ ساده‌ی حیات‌بخشِ مگنتیسم داده نشده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ist diese Heilkraft gegründet, so ließe sich dies nur so den-ken, dass der Magnetismus, das organische Leben überhaupt stei-gernd und erhöhend, ihm Kraft giebt, eine Selbstheilungzu Stande zu bringen. Dies wäre freilich die einzig wahre Uni-versalmedicin, diese Selbstheilung anzuregen: darin besteht auchdie eigentliche Absicht der gewöhnlichen Heilkunst. Aber die Si-cherheit und Kraft dieser Anregung, zugleich die jedesmalige In-dividualisirung derselben, für alle Krankheitsfälle scheint imeinfach lebenserregenden Prinzip des Magnetismus nicht gegeben.",
+    "terms_used": [
+      "حیات ارگانیک",
+      "خوددرمانی",
+      "مگنتیسم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00925",
@@ -14287,8 +14485,15 @@
     "work": "FNW3",
     "edition_ref": "S. 314",
     "de": "» Gicht kann er nicht heilen. « Warum nicht, wenn erSchwären heilt? Begreiflicher: » auch bei Vergiftungen muß 315 - Gegengift gereicht werden; « und » le magnetisme est nul dansles maladies vénériennes (S. 75).",
-    "fa": "",
-    "status": "pending"
+    "fa": "«نقرس را نمی‌تواند درمان کند.» چرا نتواند، اگر کورک‌ها را درمان می‌کند؟ قابل‌فهم‌تر اینکه: «در موارد مسمومیت‌ها نیز باید پادزهر تجویز شود؛» و «مگنتیسم در بیماری‌های مقاربتی هیچ‌تأثیری ندارد (ص. ۷۵).",
+    "status": "ai_reviewed",
+    "de_normalized": "» Gicht kann er nicht heilen. « Warum nicht, wenn erSchwären heilt? Begreiflicher: » auch bei Vergiftungen muß 315 - Gegengift gereicht werden; « und » le magnetisme est nul dansles maladies vénériennes (S. 75).",
+    "terms_used": [
+      "نقرس",
+      "مگنتیسم",
+      "بیماری‌های مقاربتی"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی «nul» به «هیچ‌تأثیری ندارد» برای روانی متن فارسی."
   },
   {
     "id": "FNW3-p00926",
@@ -14296,8 +14501,14 @@
     "work": "FNW3",
     "edition_ref": "S. 315",
     "de": "Dieselbe Kranke las mit der Herzgrube, Stirne ꝛc. Sieunterschied Alles in der tiefsten Finsterniß, was in einem ent-fernten Zimmer vorging (S. 99). Spiegel waren ihr unerträg-lich; was auch an andern Somnambülen beobachtet worden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همان زن بیمار با گودیِ سینه، پیشانی و غیره می‌خواند. او در تاریک‌ترین جاها هر آن‌چه را که در اتاقی دوردست رخ می‌داد، تمیز می‌داد (ص. ۹۹). آینه‌ها برای او غیرقابل تحمل بودند؛ امری که در سایر خوابگردها نیز مشاهده شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieselbe Kranke las mit der Herzgrube, Stirne ꝛc. Sieunterschied Alles in der tiefsten Finsterniß, was in einem ent-fernten Zimmer vorging (S. 99). Spiegel waren ihr unerträg-lich; was auch an andern Somnambülen beobachtet worden.",
+    "terms_used": [
+      "گودی سینه",
+      "خوابگردها"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00927",
@@ -14305,8 +14516,14 @@
     "work": "FNW3",
     "edition_ref": "S. 315",
     "de": "An mehr als 30 Schwangern sagte sie das Geschlecht derkünftigen Geburt richtig voraus. — Sie verkündigte bei demAnblick eines an der Lungenschwindsucht leidenden Mädchens so-gleich ihren Tod, mit der Bitte, sie gleich zu entfernen; siemache ihr Fieber. (Merkwürdig).",
-    "fa": "",
-    "status": "pending"
+    "fa": "او در مورد بیش از ۳۰ زن باردار، جنسیتِ فرزندِ آینده را به درستی پیش‌گویی کرد. — او با دیدن دختری که از سل ریوی رنج می‌برد، بلافاصله مرگِ او را اعلام کرد، با این درخواست که او را فوراً دور کنند؛ چرا که او برایش تب ایجاد می‌کند. (شگفت‌انگیز).",
+    "status": "ai_reviewed",
+    "de_normalized": "An mehr als 30 Schwangern sagte sie das Geschlecht derkünftigen Geburt richtig voraus. — Sie verkündigte bei demAnblick eines an der Lungenschwindsucht leidenden Mädchens so-gleich ihren Tod, mit der Bitte, sie gleich zu entfernen; siemache ihr Fieber. (Merkwürdig).",
+    "terms_used": [
+      "سل ریوی",
+      "پیش‌گویی"
+    ],
+    "review_notes": "اصلاح دقیق بندهای فرعی و رابطه علت و معلولی."
   },
   {
     "id": "FNW3-p00928",
@@ -14314,8 +14531,15 @@
     "work": "FNW3",
     "edition_ref": "S. 315",
     "de": "In einer Nacht, wo nach großer Hitze ein gewaltiges Ge-witter sich entlud, was überhaupt auch sonst angreifend auf dieKranke wirkte, erwachte der Magnetiseur in seinem Zimmer,trat an das Fenster, und gedachte plötzlich an die hülflose Lageseiner Patientin, und wie wohlthätig jetzt für sie eine Krise seinwürde, um während dessen die angreifende Gewalt des Gewittersnicht zu empfinden. Nach einer Stunde (um 2 Uhr Nachts) legter sich nieder und entschläft. Des andern Tages sich zu ihr be-gebend hört er folgende Erzählung: Sie sei, als sie gerade derBeängstigung zu unterliegen geglaubt, plötzlich von einem Schau-der befallen worden, und habe sich in der Krise und im höchstenGrade des Hellsehens befunden. Darin habe sie sein Zimmerund ihn selbst gesehen: und so beschreibt sie ihm Wort für Wortdie Gedanken, welche er mit ihr beschäftigt gehegt habe. Da-durch sei sie so gestärkt worden, daß sie in der Krise mit derhöchsten Ruhe das erhabene Schauspiel des Gewitters genießenkonnte. — Endlich habe sie ihn gleichsam aus den Augen ver-loren; sie glaube, es sei ¼ nach 2 Uhr gewesen, wo sich dennauch ihr Hellsehen verloren und ihre Convulsionen allmählich wie-der eingestellt hätten. — Darauf gab sie ihm Mittel an, wieer sie, wenn es nöthig wäre, auch in der Entfernung zur Krisebringen könne (S. 132 — 34).",
-    "fa": "",
-    "status": "pending"
+    "fa": "در شبی که پس از گرمایی شدید، رعدوبرقی سهمگین تخلیه شد - که به‌طور کلی و از جهات دیگر نیز بر بیمار تأثیرِ محرک و فرساینده‌ای داشت - مگنتیزور در اتاق خود بیدار شد، به پنجره رفت و ناگهان به وضعیتِ بی‌دفاعِ بیمارِ خود اندیشید و اینکه بحران چقدر اکنون برای او سودمند خواهد بود تا در خلال آن، نیروی مهاجمِ رعدوبرق را احساس نکند. پس از یک ساعت (ساعت ۲ بامداد) دراز کشید و به خواب رفت. روز دیگر که به نزد او می‌رفت، روایتِ زیر را می‌شنود: او، آنگاه که گمان می‌کرده در حال تسلیم شدن در برابر اضطراب است، ناگهان دچار لرزش شده و خود را در بحران و در بالاترین درجه‌ی روشن‌بینی یافته بوده است. در آنجا، او اتاقِ مگنتیزور و شخصِ او را دیده بود: و بدین‌سان کلمه به کلمه افکاری را که مگنتیزور با آن‌ها مشغول بوده، برایش توصیف می‌کند. از این طریق او چنان تقویت شده بود که می‌توانست در طولِ بحران، با نهایتِ آرامش از نمایشِ باشکوهِ رعدوبرق لذت ببرد. — سرانجام او گویی مگنتیزور را از چشمِ خود گم کرده بود؛ او گمان می‌کند ساعتِ ۲ و ربع بوده که روشن‌بینی‌اش نیز از دست رفته و تشنج‌هایش به‌تدریج دوباره بازگشته بودند. — پس از آن، او ابزاری را به مگنتیزور نشان داد که چگونه می‌تواند او را، در صورتِ نیاز، حتی از راه دور نیز به بحران برساند (ص ۱۳۲ - ۳۴).",
+    "status": "ai_reviewed",
+    "de_normalized": "In einer Nacht, wo nach großer Hitze ein gewaltiges Ge-witter sich entlud, was überhaupt auch sonst angreifend auf dieKranke wirkte, erwachte der Magnetiseur in seinem Zimmer,trat an das Fenster, und gedachte plötzlich an die hülflose Lageseiner Patientin, und wie wohlthätig jetzt für sie eine Krise seinwürde, um während dessen die angreifende Gewalt des Gewittersnicht zu empfinden. Nach einer Stunde (um 2 Uhr Nachts) legter sich nieder und entschläft. Des andern Tages sich zu ihr be-gebend hört er folgende Erzählung: Sie sei, als sie gerade derBeängstigung zu unterliegen geglaubt, plötzlich von einem Schau-der befallen worden, und habe sich in der Krise und im höchstenGrade des Hellsehens befunden. Darin habe sie sein Zimmerund ihn selbst gesehen: und so beschreibt sie ihm Wort für Wortdie Gedanken, welche er mit ihr beschäftigt gehegt habe. Da-durch sei sie so gestärkt worden, dass sie in der Krise mit derhöchsten Ruhe das erhabene Schauspiel des Gewitters genießenkonnte. — Endlich habe sie ihn gleichsam aus den Augen ver-loren; sie glaube, es sei ¼ nach 2 Uhr gewesen, wo sich dennauch ihr Hellsehen verloren und ihre Convulsionen allmählich wie-der eingestellt hätten. — Darauf gab sie ihm Mittel an, wieer sie, wenn es nöthig wäre, auch in der Entfernung zur Krisebringen könne (S. 132 — 34).",
+    "terms_used": [
+      "امر والا",
+      "سوژه",
+      "ابژه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00929",
@@ -14323,8 +14547,13 @@
     "work": "FNW3",
     "edition_ref": "S. 315",
     "de": "Daselbst wird auch das Talent eines Magnetiseur, des Che-valier de B., erwähnt, der Anfangs das Uebel seiner Krankenam eigenen Leibe empfindend, nach und nach durch Uebung und Aufmerksamkeit es dahin gebracht habe, schon durch seine Händeden Sitz des Uebels zu fühlen. — Nachher behauptete er sogar,durch unmittelbaren Instinkt, durch inneres Gesicht (wie ersich ausdrückte), alle Affektionen des Körpers, mit dem er inRapport stehe, sehen zu können. — Hier durch successive Ue-bung, durch Kunst: aber ähnliche Thatsachen erinnere ich michvon einem Manne gelesen zu haben, dem dies von der Naturverliehen war.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در همان جا نیز به استعدادِ مگنتیزوری به نام شوالیه دو ب. اشاره می‌شود که در ابتدا رنجِ بیمارِ خود را بر تنِ خویش احساس می‌کرد، اما به‌تدریج از طریق تمرین و توجه به آنجا رسید که تنها با دستانش، کانونِ رنج را احساس کند. — پس از آن او حتی ادعا کرد که از طریقِ غریزه‌ی بی‌واسطه، از طریقِ نگاهِ درونی (همچنان‌که خود بیان می‌کرد)، قادر است تمامِ عوارضِ بدنی را که با آن‌ها در ارتباط است، ببیند. — در اینجا [این امر] از طریقِ تمرینِ متوالی، از طریقِ هنر حاصل شده است: اما من به خاطر می‌آورم که واقعیاتِ مشابهی را درباره‌ی مردی خوانده‌ام که این امر از سوی طبیعت به او اعطا شده بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Daselbst wird auch das Talent eines Magnetiseur, des Che-valier de B., erwähnt, der Anfangs das Uebel seiner Krankenam eigenen Leibe empfindend, nach und nach durch Uebung und Aufmerksamkeit es dahin gebracht habe, schon durch seine Händeden Sitz des Uebels zu fühlen. — Nachher behauptete er sogar,durch unmittelbaren Instinkt, durch inneres Gesicht (wie ersich ausdrückte), alle Affektionen des Körpers, mit dem er inRapport stehe, sehen zu können. — Hier durch successive Ue-bung, durch Kunst: aber ähnliche Tatsachen erinnere ich michvon einem Manne gelesen zu haben, dem dies von der Naturverliehen war.",
+    "terms_used": [
+      "امر واقع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00930",
@@ -14332,8 +14561,11 @@
     "work": "FNW3",
     "edition_ref": "S. 316",
     "de": "Geschichte der Kur eines im höchsten Grade an der Wasser-sucht leidenden Mannes, der dem Tode so nahe war, daß manihm schon das viaticum gereicht hatte (S. 158), vollführt durchHerrn von Kinsling d'Esser. Die Kur dauerte vom 1. biszum 29. September 1786. Besonders viel magnetisirtes Was-ser wird getrunken und schon durch die zweite Behandlung wer-den günstige Krisen hervorgerufen. Er wird vollkommen herge-stellt. Der Bericht der Kur ist von sechs Augenzeugen, angese-henen Männern der Gegend, unterschrieben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تاریخچه‌ی درمانِ مردی که در بالاترین درجه از بیماری استسقاء رنج می‌برد و چنان به مرگ نزدیک بود که پیش‌تر آیینِ واپسین را به او رسانده بودند (ص ۱۵۸)، که به دستِ آقای فون کینزلینگ دِسر به انجام رسید. این درمان از ۱ تا ۲۹ سپتامبر ۱۷۸۶ به طول انجامید. آبِ مگنتیزه‌شده‌ی بسیار زیادی نوشیده می‌شود و به‌تنهایی از طریقِ دومین درمان، بحران‌های مساعدی برانگیخته می‌شوند. او به‌طور کامل بهبود می‌یابد. گزارشِ این درمان به امضای شش شاهدِ عینی، یعنی مردانِ معتبرِ آن ناحیه رسیده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Geschichte der Kur eines im höchsten Grade an der Wasser-sucht leidenden Mannes, der dem Tode so nahe war, dass manihm schon das viaticum gereicht hatte (S. 158), vollführt durchHerrn von Kinsling d'Esser. Die Kur dauerte vom 1. biszum 29. September 1786. Besonders viel magnetisirtes Was-ser wird getrunken und schon durch die zweite Behandlung wer-den günstige Krisen hervorgerufen. Er wird vollkommen herge-stellt. Der Bericht der Kur ist von sechs Augenzeugen, angese-henen Männern der Gegend, unterschrieben.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00931",
@@ -14341,8 +14573,13 @@
     "work": "FNW3",
     "edition_ref": "S. 316",
     "de": "Daß auch hier die Verstocktheit der Aerzte sich nicht über-zeugen ließ, allerlei Gerüchte verbreitete, um das Faktum zuläugnen, versteht sich. Fünf- bis sechsmal hieß es, der Krankesei todt, sei nicht geheilt, werde sterben u. dgl., bis er endlichin Straßburg sich ein Jahr darauf meldete, um einen Tauf-schein zu seiner Verheirathung zu holen! —",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه در اینجا نیز سخت‌سریِ پزشکان اجازه نداد خود را متقاعد سازند و شایعاتِ گوناگونی برای انکارِ امر واقع پراکندند، امری بدیهی است. پنج تا شش بار شایعه شد که بیمار مرده است، درمان نشده است، خواهد مرد و امثالِ آن، تا اینکه سرانجام او یک سالِ بعد در استراسبورگ خود را معرفی کرد تا گواهیِ تعمید برای ازدواجِ خود بگیرد! —",
+    "status": "ai_reviewed",
+    "de_normalized": "Daß auch hier die Verstocktheit der Aerzte sich nicht über-zeugen ließ, allerlei Gerüchte verbreitete, um das Faktum zuläugnen, versteht sich. Fünf- bis sechsmal hieß es, der Krankesei todt, sei nicht geheilt, werde sterben u. dgl., bis er endlichin Straßburg sich ein Jahr darauf meldete, um einen Tauf-schein zu seiner Verheirathung zu holen! —",
+    "terms_used": [
+      "امر واقع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00932",
@@ -14350,8 +14587,11 @@
     "work": "FNW3",
     "edition_ref": "S. 316",
     "de": "Journal du traitement magnétique de MlleN. par M. T. D. M. Londres 1786. Vol. I. II.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نشریه درمان مغناطیسی دوشیزه N. توسط آقای T. D. M. لندن ۱۷۸۶. جلد ۱. ۲.",
+    "status": "ai_reviewed",
+    "de_normalized": "Journal du traitement magnétique de MlleN. par M. T. D. M. Londres 1786. Vol. I. II.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00933",
@@ -14359,8 +14599,13 @@
     "work": "FNW3",
     "edition_ref": "S. 316",
     "de": "Préface S. 8. Erfahrung von dem vorzüglichen Hervor-treten des einen oder andern Nerven oder Sinnes im Somnam-bulismus, während die andern Sinne normal bleiben, oder ganzunterdrückt sind. Einer, dessen Gesichtssinn sich gesteigert fin-det, sieht den magnetischen Strom als Licht. Ein anderer derbeobachteten Kranken hört mit ungeheurer Intensität z. B. Trom-melschlag, der erst nach einer Viertelstunde den andern zu Ohrenkommt. Der dritte riecht, fühlt in ungeheurer Entfernung mitLähmung der andern Sinnesfunctionen u. dgl.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مقدمه ص ۸. تجربه از برجسته‌شدنِ ممتازِ یکی یا دیگری از اعصاب یا حواس در حالتِ خوابگردی، در حالی که سایرِ حواس طبیعی باقی مانده یا کاملاً سرکوب شده‌اند. کسی که حسِ بینایی‌اش تشدید یافته است، جریانِ مغناطیسی را به شکلِ نور می‌بیند. بیمارِ مشمولِ مشاهده‌ی دیگر، با شدتِ شگرفی مثلاً صدای طبل را می‌شنود که تازه پس از یک ربع ساعت به گوشِ دیگران می‌رسد. سومین نفر در فاصله‌ی شگرفی بو می‌کشد، احساس می‌کند، همراه با فلجِ سایرِ عملکردهای حسی و امثالِ آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "Préface S. 8. Erfahrung von dem vorzüglichen Hervor-treten des einen oder andern Nerven oder Sinnes im Somnam-bulismus, während die andern Sinne normal bleiben, oder ganzunterdrückt sind. Einer, dessen Gesichtssinn sich gesteigert fin-det, sieht den magnetischen Strom als Licht. Ein anderer derbeobachteten Kranken hört mit ungeheurer Intensität z. B. Trom-melschlag, der erst nach einer Viertelstunde den andern zu Ohrenkommt. Der dritte riecht, fühlt in ungeheurer Entfernung mitLähmung der andern Sinnesfunctionen u. dgl.",
+    "terms_used": [
+      "نور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00934",
@@ -14368,8 +14613,14 @@
     "work": "FNW3",
     "edition_ref": "S. 316",
     "de": "Die Geschichte selbst betrifft ein Mädchen, das, nachdemschon 21 Monate die menses ausgeblieben, an Brustweh, Kopf- schmerz, Husten, Abmagerung, und an allen Zeichen der Aus-zehrung litt, und von den Aerzten längst aufgegeben war. —Die gewöhnlichen Erscheinungen des Hellsehens, die genauenVorausverkündigungen der Krisen und des ersten Erscheinens derRegeln für den 15. Mai, nachdem die Kur am 31. März be-gonnen hatte! — (Merkwürdiger Zwischenakt durch Abgehen ei-nes großen Wurmes (g. taenia, sp. solium.), der ihr besondersdurch sein Emporsteigen in den Schlund Beschwerden und Hu-sten hervorgebracht habe. Sie beschreibt ihn deutlich nach seinerLage, wie nach seiner Größe im Innern der Eingeweide, undverordnet sich dagegen mit Erfolg — Hanfsamen und die Schaalevon bittern Orangen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "خودِ این سرگذشت مربوط به دختری است که پس از آنکه ۲۱ ماه عادت ماهانه او قطع شده بود، از دردِ سینه، سردرد، سرفه، لاغری و تمامِ نشانه‌های تحلیل‌رفتن رنج می‌برد و مدت‌ها بود که پزشکان از او قطعِ امید کرده بودند. — پدیدارهای معمولِ روشن‌بینی، پیش‌گویی‌های دقیقِ بحران‌ها و اولین ظهورِ قاعدگی برای ۱۵ مه، پس از آنکه درمان در ۳۱ مارس آغاز شده بود! — (واسطه‌ی شگفت‌انگیز با خروجِ کرمِ بزرگی (نوارکرم) که به‌ویژه از طریقِ صعودِ خود به درونِ گلو، برای او زحمت و سرفه ایجاد کرده بود. او آن را به وضوح هم از نظرِ موقعیت و هم از نظرِ اندازه در درونِ امعاء و احشا توصیف می‌کند و علیهِ آن با موفقیت دارو تجویز می‌کند - تخمِ شاهدانه و پوستِ نارنجِ تلخ).",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Geschichte selbst betrifft ein Mädchen, das, nachdemschon 21 Monate die menses ausgeblieben, an Brustweh, Kopf- schmerz, Husten, Abmagerung, und an allen Zeichen der Aus-zehrung litt, und von den Aerzten längst aufgegeben war. —Die gewöhnlichen Erscheinungen des Hellsehens, die genauenVorausverkündigungen der Krisen und des ersten Erscheinens derRegeln für den 15. Mai, nachdem die Kur am 31. März be-gonnen hatte! — (Merkwürdiger Zwischenakt durch Abgehen ei-nes großen Wurmes (g. taenia, sp. solium.), der ihr besondersdurch sein Emporsteigen in den Schlund Beschwerden und Hu-sten hervorgebracht habe. Sie beschreibt ihn deutlich nach seinerLage, wie nach seiner Größe im Innern der Eingeweide, undverordnet sich dagegen mit Erfolg — Hanfsamen und die Schaalevon bittern Orangen).",
+    "terms_used": [
+      "پدیدار",
+      "ظهور"
+    ],
+    "review_notes": "اصلاح خطاهای نحوی و رفع ترجمه تحت‌اللفظی واینترآکت (Zwischenakt)"
   },
   {
     "id": "FNW3-p00935",
@@ -14377,8 +14628,14 @@
     "work": "FNW3",
     "edition_ref": "S. 317",
     "de": "Diese gewahrte die magnetische Flüssigkeit, wie auch Andere,unter der Gestalt eines hellen, funkensprühenden Strahles, dersich in größter Schnelligkeit gegen die Magnetisirte bewegt.Ein stählerner Ring an der Hand verstärkte seine Intensität.Ebenso — was neu und merkwürdig — wenn man ein, auchzwei Vergrößerungsgläser (loupes) dazwischen applicirte und denStrahl sie passiren ließ. Er verbreitete sich im Glase und drangdann breiter hervor, war bei ungemein vermehrter Schnelligkeitnicht mehr so intensiv leuchtend. (Wäre durch Versuche an sol-chen, denen der magnetische Strahl überhaupt sichtbar wird, nä-her auszumitteln. Bisjetzt konnte jenes vermeintliche Leuchtennur als subjektiver Schein der Magnetisirten gelten. Sollte sichdagegen dieser »Strahl« den Gesetzen optischer Brechbarkeitfügen, so bekämen wir dadurch den Beweis einer gesetzmäßigenObjektivität seines Leuchtens, ein Licht im Lichte u. s. w., washöchst bedeutend).",
-    "fa": "",
-    "status": "pending"
+    "fa": "این زن نیز سیالِ مغناطیسی را، مانند دیگران، در قالبِ پرتوی روشن و جرقه‌افشان مشاهده کرد که با بیشترین سرعت به سمتِ شخصِ مگنتیزه‌شده حرکت می‌کند. حلقه‌ای فولادی بر روی دست، شدتِ آن را تقویت می‌کرد. همچنین — آنچه تازه و شگفت‌انگیز است — هنگامی که یک یا حتی دو عدسیِ بزرگ‌نمایی در میان قرار داده می‌شد و پرتو از آن‌ها عبور داده می‌شد، پرتو در شیشه پخش می‌شد و سپس با گستردگیِ بیشتری بیرون می‌زد، و در عینِ افزایشِ فوق‌العاده‌ی سرعت، دیگر چندان به شدت تابناک نبود. (این امر باید از طریقِ آزمایشات بر روی کسانی که پرتوِ مغناطیسی اساساً برایشان قابلِ رؤیت می‌شود، به دقت بررسی شود. تا به امروز آن تابشِ ادعایی تنها می‌توانست به عنوانِ نمودِ ذهنیِ شخصِ مگنتیزه‌شده قلمداد شود. اما اگر در مقابل، این «پرتو» از قوانینِ شکست‌پذیریِ اپتیکی پیروی کند، از این طریق اثباتی بر عینیتِ قاعده‌مندِ تابشِ آن، نوری در نور و غیره به دست خواهیم آورد که بسیار حائز اهمیت است).",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese gewahrte die magnetische Flüssigkeit, wie auch Andere,unter der Gestalt eines hellen, funkensprühenden Strahles, dersich in größter Schnelligkeit gegen die Magnetisirte bewegt.Ein stählerner Ring an der Hand verstärkte seine Intensität.Ebenso — was neu und merkwürdig — wenn man ein, auchzwei Vergrößerungsgläser (loupes) dazwischen applicirte und denStrahl sie passiren ließ. Er verbreitete sich im Glase und drangdann breiter hervor, war bei ungemein vermehrter Schnelligkeitnicht mehr so intensiv leuchtend. (Wäre durch Versuche an sol-chen, denen der magnetische Strahl überhaupt sichtbar wird, nä-her auszumitteln. Bisjetzt konnte jenes vermeintliche Leuchtennur als subjektiver Schein der Magnetisirten gelten. Sollte sichdagegen dieser »Strahl« den Gesetzen optischer Brechbarkeitfügen, so bekämen wir dadurch den Beweis einer gesetzmäßigenObjektivität seines Leuchtens, ein Licht im Lichte u. s. w., washöchst bedeutend).",
+    "terms_used": [
+      "نمود",
+      "نور"
+    ],
+    "review_notes": "اصلاح واژه Schein به نمود مطابق واژه‌نامه"
   },
   {
     "id": "FNW3-p00936",
@@ -14386,8 +14643,15 @@
     "work": "FNW3",
     "edition_ref": "S. 317",
     "de": "S. 54. Die Magnetisirte, in's Freie geführt, behauptete,deutlich ein Fluidum zu sehen, was von der Sonne ausgehe,und mit großer Geschwindigkeit und hellleuchtend sich über dieErde verbreite. Das Fluidum der Erde erhebe sich langsamer,gleiche einem bläulichen Rauche: über dem Wasser und an feuch-ten Stellen behauptete sie dasselbe weit dichter zu sehen. Dabeikam ihr die Sonne gelber, als im gewöhnlichen Zustande vor.(Hier ist wohl kaum die Deutung auf magnetische Fluida richtig: irrt sie sich nicht in ihrer Wahrnehmung, so mag sie ihr gestei-gertes Sehvermögen die Erhalationen der Erde und das Son-nenlicht deutlicher haben erblicken lassen).",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۵۴. زنِ مگنتیزه‌شده، هنگامی که به فضای باز هدایت شد، ادعا کرد که به وضوح سیالی را می‌بیند که از خورشید ساطع می‌شود و با سرعتِ زیاد و در حالی که به شدت می‌درخشد، در سرتاسر زمین گسترش می‌یابد. او ادعا کرد که سیالِ زمین آهسته‌تر برمی‌خیزد و به دودی مایل به آبی شبیه است: او ادعا کرد که همان [سیال] را بالای آب و در نواحیِ مرطوب بسیار متراکم‌تر می‌بیند. در این هنگام خورشید در نظرِ او زردتر از حالتِ عادی جلوه کرد. (در اینجا تفسیرِ ارجاع به سیالاتِ مغناطیسی احتمالاً درست نیست: اگر او در دریافتِ حس‌ی‌اش دچارِ اشتباه نشده باشد، ممکن است قدرتِ بیناییِ تشدیدیافته‌اش به او اجازه داده باشد که بخارهای زمین و نورِ خورشید را با وضوحِ بیشتری ببیند).",
+    "status": "ai_draft",
+    "de_normalized": "S. 54. Die Magnetisirte, in's Freie geführt, behauptete,deutlich ein Fluidum zu sehen, was von der Sonne ausgehe,und mit großer Geschwindigkeit und hellleuchtend sich über dieErde verbreite. Das Fluidum der Erde erhebe sich langsamer,gleiche einem bläulichen Rauche: über dem Wasser und an feuch-ten Stellen behauptete sie dasselbe weit dichter zu sehen. Dabeikam ihr die Sonne gelber, als im gewöhnlichen Zustande vor.(Hier ist wohl kaum die Deutung auf magnetische Fluida richtig: irrt sie sich nicht in ihrer Wahrnehmung, so mag sie ihr gestei-gertes Sehvermögen die Erhalationen der Erde und das Son-nenlicht deutlicher haben erblicken lassen).",
+    "terms_used": [
+      "Fluidum",
+      "Wahrnehmung",
+      "Sehvermögen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00937",
@@ -14395,8 +14659,15 @@
     "work": "FNW3",
     "edition_ref": "S. 318",
     "de": "Die Bäume waren in eine dichte, bräunliche Atmosphäreeingewickelt, ihre Gipfel leuchteten durch die Blätter, und aufjedem Blatte, das noch aufzusprießen begann, sah sie eine Flüs-sigkeit, die, ohne ein Funken zu sein, doch intensiver leuchtete.Magnetisirt, d. h. in einer gewissen Entfernung von oben herabgestrichen, schienen die Bäume in ihrem Dunste leuchtender zuwerden. — Aus ausgestorbenen Bäumen kam kein Fluidumhervor. — Dann noch Beobachtungen eines Fernsehens u. s. w.,die an sich nicht neu sind, und die nur in diesem Falle die be-sondere Intensität und die größere Breite der Empfänglichkeitihres Gesichtssinnes zeigen. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "درختان در جوّی متراکم و مایل به قهوه‌ای پیچیده شده بودند، سرشاخه‌هایشان از میانِ برگ‌ها می‌درخشید، و بر روی هر برگی که تازه جوانه می‌زد، سیالی را می‌دید که بدونِ اینکه جرقه‌ای باشد، با این حال به شکلی شدیدتر می‌درخشید. درختان، هنگامی که مگنتیزه می‌شدند، یعنی از بالا به پایین در فاصله‌ای معین کشیده می‌شدند، به نظر می‌رسید در دودِ خود درخشان‌تر می‌شوند. — از درختانِ خشکیده هیچ سیالی بیرون نمی‌آمد. — سپس مشاهداتی دیگر از دوربینی و غیره که فی‌نفسه تازه نیستند، و تنها در این مورد شدتِ خاص و گستردگیِ بیشترِ قابلیتِ پذیرشِ حسِ بیناییِ او را نشان می‌دهند. —",
+    "status": "ai_draft",
+    "de_normalized": "Die Bäume waren in eine dichte, bräunliche Atmosphäreeingewickelt, ihre Gipfel leuchteten durch die Blätter, und aufjedem Blatte, das noch aufzusprießen begann, sah sie eine Flüs-sigkeit, die, ohne ein Funken zu sein, doch intensiver leuchtete.Magnetisirt, d. h. in einer gewissen Entfernung von oben herabgestrichen, schienen die Bäume in ihrem Dunste leuchtender zuwerden. — Aus ausgestorbenen Bäumen kam kein Fluidumhervor. — Dann noch Beobachtungen eines Fernsehens u. s. w.,die an sich nicht neu sind, und die nur in diesem Falle die be-sondere Intensität und die größere Breite der Empfänglichkeitihres Gesichtssinnes zeigen. —",
+    "terms_used": [
+      "Fluidum",
+      "Ansichsein",
+      "Gesichtssinn"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00938",
@@ -14404,8 +14675,11 @@
     "work": "FNW3",
     "edition_ref": "S. 318",
     "de": "Vol. II. Sie wird durch ihren Magnetiseur mit den Blat-tern angesteckt. Alle meinen, das Mädchen werde sterben, dasie kaum von der gefährlichsten Krankheit hergestellt sei, undunmöglich Kraft genug haben könne, dies neue Uebel zu über-stehen. Ja einige Gegner des Magnetismus hofften, durchihren Tod die ganze Kur in Vergessenheit bringen zu können,die schon Aufsehen zu machen und dem Magnetismus Ansehenzu verschaffen anfing. Auch hofften sie auf irgend eine Art demMagnetismus die Schuld aufbürden zu können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "جلدِ دوم. او توسطِ مگنتیزورِ خود به آبله مبتلا می‌شود. همه گمان می‌کنند که دختر خواهد مرد، چرا که او به سختی از خطرناک‌ترین بیماری بهبود یافته است و امکان ندارد نیروی کافی برای تاب‌آوردن در برابرِ این مصیبتِ تازه را داشته باشد. آری، برخی از مخالفانِ مغناطیس امیدوار بودند که با مرگِ او بتوانند کلِ درمان را به فراموشی بسپارند، درمانی که تازه داشت سر و صدا به پا می‌کرد و برای مغناطیس اعتبار فراهم می‌آورد. آن‌ها همچنین امیدوار بودند که به انحای مختلف بتوانند گناهِ [این امر] را به گردنِ مغناطیس بیندازند.",
+    "status": "ai_draft",
+    "de_normalized": "Vol. II. Sie wird durch ihren Magnetiseur mit den Blat-tern angesteckt. Alle meinen, das Mädchen werde sterben, dasie kaum von der gefährlichsten Krankheit hergestellt sei, undunmöglich Kraft genug haben könne, dies neue Uebel zu über-stehen. Ja einige Gegner des Magnetismus hofften, durchihren Tod die ganze Kur in Vergessenheit bringen zu können,die schon Aufsehen zu machen und dem Magnetismus Ansehenzu verschaffen anfing. Auch hofften sie auf irgend eine Art demMagnetismus die Schuld aufbürden zu können.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00939",
@@ -14413,8 +14687,11 @@
     "work": "FNW3",
     "edition_ref": "S. 318",
     "de": "Sie wurde nun während des Ausbruchs der Blattern fort-während magnetisirt, und befand sich, frei von allen Fieberbe-wegungen, höchst wohl. Im Gegentheil versicherte sie, wäh-rend sie äusserlich von Blattern bedeckt und entstellt dalag, daßsie noch nicht so ein inneres Wohlsein empfunden habe. Derherbeigerufene Arzt fand nur so viel Fieber, als nöthig sei, umdie Blattern herauszutreiben, und auch sonst ging die Sache denkürzesten und erwünschtesten Weg. Zu bemerken ist, daß sieseit dem 11. Mai ihrer Voraussage nach nicht mehr somnam-bul gewesen war.",
-    "fa": "",
-    "status": "pending"
+    "fa": "او اکنون در جریانِ بروزِ آبله پیوسته مگنتیزه می‌شد و، عاری از هرگونه حرکاتِ تب‌دار، در وضعیتی بسیار نیکو به سر می‌برمی‌داشت. برعکس، او در حالی که از بیرون با آبله پوشیده شده و بدمنظر افتاده بود، اطمینان می‌داد که هنوز هرگز چنین احساسِ بهزیستیِ درونی‌ای نکرده است. پزشکِ احضارشده تنها به همان اندازه تب یافت که برای بیرون‌راندنِ آبله لازم بود، و در سایرِ موارد نیز روندِ امر کوتاه‌ترین و مطلوب‌ترین راه را پیمود. شایانِ ذکر است که او از ۱۱ ماهِ مه، بنا بر پیش‌گوییِ خودش، دیگر somnambul [خوابگرد/خوابگردِ مغناطیسی] نبوده است.",
+    "status": "ai_draft",
+    "de_normalized": "Sie wurde nun während des Ausbruchs der Blattern fort-während magnetisirt, und befand sich, frei von allen Fieberbe-wegungen, höchst wohl. Im Gegentheil versicherte sie, wäh-rend sie äußerlich von Blattern bedeckt und entstellt dalag, dasssie noch nicht so ein inneres Wohlsein empfunden habe. Derherbeigerufene Arzt fand nur so viel Fieber, als nöthig sei, umdie Blattern herauszutreiben, und auch sonst ging die Sache denkürzesten und erwünschtesten Weg. Zu bemerken ist, dass sieseit dem 11. Mai ihrer Voraussage nach nicht mehr somnam-bul gewesen war.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00940",
@@ -14422,8 +14699,13 @@
     "work": "FNW3",
     "edition_ref": "S. 318",
     "de": "Nachher mit einiger Anstrengung zum Somnambulismusgebracht, behauptete sie darin, daß sie nicht mehr so klar sehe,weil sie gesunder geworden sei. — Schon früher, im An- fange Mai, hatte sie in ihren Krisen vorausgesagt, daß sie am10. Juli durch das Besteigen eines Pferdes einen gefährlichenFall thun werde; doch waren ihr die nähern Umstände dieses ansich unwahrscheinlichen Ereignisses noch undeutlich. — Jetzt (am10. Juni) stellte sich ihr die Sache wieder, doch unbestimmtervor, und bei aller Mühe konnte sie sich keine zusammenhangendeVorstellung davon bilden. Nur ein » Sturz vom Pferde « bildetesich ihr unwillkührlich vor; sie mußte, wie sie in ihrer Krisesagte, immer daran denken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "او که بعداً با مقداری تلاش به حالتِ somnambulism [خوابگردی/خوابگردی مغناطیسی] درآمده بود، در آن حالت ادعا کرد که دیگر چندان به وضوح نمی‌بیند، زیرا سالم‌تر شده است. — او پیش‌تر، در آغازِ مه، در بحران‌های خود پیش‌گویی کرده بود که در ۱۰ ژوئن بر اثرِ سوار شدن بر اسب دچارِ سقوطی خطرناک خواهد شد؛ اما جزئیاتِ دقیقِ این رخدادِ فی‌نفسه نامحتمل هنوز برایش مبهم بود. — اکنون (در ۱۰ ژوئن) موضوع بار دیگر بر او آشکار شد، اما به شکلی نامعین‌تر، و با وجودِ تمامِ تلاش‌ها نتوانست تصورِ منسجمی از آن در ذهن بسازد. تنها «سقوط از اسب» بود که ناخودآگاه در ذهنش نقش می‌بست؛ او ناچار بود، چنان‌که در بحرانِ خود می‌گفت، پیوسته به آن بیندیشد.",
+    "status": "ai_draft",
+    "de_normalized": "Nachher mit einiger Anstrengung zum Somnambulismusgebracht, behauptete sie darin, dass sie nicht mehr so klar sehe,weil sie gesunder geworden sei. — Schon früher, im An- fange Mai, hatte sie in ihren Krisen vorausgesagt, dass sie am10. Juli durch das Besteigen eines Pferdes einen gefährlichenFall thun werde; doch waren ihr die nähern Umstände dieses ansich unwahrscheinlichen Ereignisses noch undeutlich. — Jetzt (am10. Juni) stellte sich ihr die Sache wieder, doch unbestimmtervor, und bei aller Mühe konnte sie sich keine zusammenhangendeVorstellung davon bilden. Nur ein » Sturz vom Pferde « bildetesich ihr unwillkührlich vor; sie mußte, wie sie in ihrer Krisesagte, immer daran denken.",
+    "terms_used": [
+      "Ansichsein"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00941",
@@ -14431,8 +14713,11 @@
     "work": "FNW3",
     "edition_ref": "S. 319",
     "de": "An demselben 10. Juni kamen ihre Regeln nicht; zufolgeihrer spätern Aussage, wegen der inzwischen eingetretenen Blat-tern und der schwächenden Lavements, die sie genommen. —Jetzt sagt sie sie auf den 28. Juni halb 11 Uhr Vormittags an.(Das Gewitter trägt bei, nach ihrer Behauptung, somnambulzu machen; so nicht nach Andern).",
-    "fa": "",
-    "status": "pending"
+    "fa": "در همان ۱۰ ژوئن، عادتِ ماهانه‌اش رخ نداد؛ بنا بر اظهاراتِ بعدیِ خودش، به دلیلِ آبله‌ای که در این میان عارض شده بود و تنقیه‌های ضعیف‌کننده‌ای که مصرف کرده بود. — اکنون او زمانِ آن را ۲۸ ژوئن، ساعتِ ۱۰ و نیمِ پیش از ظهر اعلام می‌کند. — (بنا بر ادعایِ او، رعد و برق در خوابگرد [somnambul] کردنِ [فرد] سهم دارد؛ اما به گفته‌ی دیگران چنین نیست).",
+    "status": "ai_draft",
+    "de_normalized": "An demselben 10. Juni kamen ihre Regeln nicht; zufolgeihrer spätern Aussage, wegen der inzwischen eingetretenen Blat-tern und der schwächenden Lavements, die sie genommen. —Jetzt sagt sie sie auf den 28. Juni halb 11 Uhr Vormittags an.(Das Gewitter trägt bei, nach ihrer Behauptung, somnambulzu machen; so nicht nach Andern).",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00942",
@@ -14440,8 +14725,11 @@
     "work": "FNW3",
     "edition_ref": "S. 319",
     "de": "Am 19. Juni mußte der Magnetiseur sie verlassen und eineweitere Reise antreten. Er übertrug ihre Aufsicht drei zuver-lässigen Frauen mit dem besondern Befehle, sie am 10. Julinicht aus den Augen zu lassen, und sie an jedem Ausgehen zuverhindern. Er sagte ihnen jedoch von der Voraussagung derKranken Nichts, so wie auch diese im gewöhnlichen WachenNichts davon wußte, sondern machte bloß die Bemerkung, daßjede Bewegung, besonders Reiten oder Fahren, ihr gefährlichsein werde. — Vom 24. Juni an Schwere des Kopfes, Be-klemmung u. s. w., bis endlich am 28. Juni um 10 Uhr 40Minuten die Regeln erschienen, und die Natur sich herstellte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در ۱۹ ژوئن، مگنتیزور ناچار شد او را ترک کند و به سفری دور و دراز برود. او سرپرستیِ او را به سه زنِ موردِ اعتماد با دستورِ مؤکد سپرد که در روزِ ۱۰ ژوئن او را از چشم برندارند و مانعِ هرگونه بیرون رفتنِ او شوند. با این حال، او هیچ‌چیز از پیش‌گوییِ زنِ بیمار به آن‌ها نگفت، همان‌طور که خودِ او نیز در حالتِ بیداریِ عادی هیچ‌چیز درباره‌ی آن نمی‌دانست، بلکه صرفاً این نکته را مطرح کرد که هرگونه حرکتی، به‌ویژه اسب‌سواری یا کالسکه¬سواری، برای او خطرناک خواهد بود. — از ۲۴ ژوئن به بعد، سنگینیِ سر، تنگیِ نفس و غیره [بروز کرد] تا اینکه سرانجام در ۲۸ ژوئن ساعتِ ۱۰ و ۴۰ دقیقه عادتِ ماهانه ظاهر شد و طبیعتِ او به حالتِ عادی بازگشت.",
+    "status": "ai_draft",
+    "de_normalized": "Am 19. Juni mußte der Magnetiseur sie verlassen und eineweitere Reise antreten. Er übertrug ihre Aufsicht drei zuver-lässigen Frauen mit dem besondern Befehle, sie am 10. Julinicht aus den Augen zu lassen, und sie an jedem Ausgehen zuverhindern. Er sagte ihnen jedoch von der Voraussagung derKranken Nichts, so wie auch diese im gewöhnlichen WachenNichts davon wußte, sondern machte bloß die Bemerkung, dassjede Bewegung, besonders Reiten oder Fahren, ihr gefährlichsein werde. — Vom 24. Juni an Schwere des Kopfes, Be-klemmung u. s. w., bis endlich am 28. Juni um 10 Uhr 40Minuten die Regeln erschienen, und die Natur sich herstellte.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00943",
@@ -14449,8 +14737,13 @@
     "work": "FNW3",
     "edition_ref": "S. 319",
     "de": "Am 9. Juli kam an die ziemlich Genesene die unerwarteteEinladung von einer Verwandten auf's Land zu gehen. DieKranke sagte freudig zu, und die Einladende versprach am an-dern Tage ein Pferd mit einem Bauern zu schicken, um sie zuihr hinaus zu fördern. Dieser erscheint am andern Tage unddie Kranke will gegen den Rath ihrer Mutter von einer unwi-derstehlichen Neigung getrieben wirklich abreisen. Da ließ mansie zu den Damen bringen, denen sie anvertraut war, und dieseschickten das Pferd wieder zurück. Statt dessen traten aber beiihr gewaltige Beängstigungen ein, und weder ihre natürliche Sanftmuth noch die Achtung vor dem Hause, in dem sie sich be-fand, konnten sie zurückhalten. Eine fürchterliche Unruhe trieb sieumher; immer wollte sie heraus, und ihre Wanderung auf'sLand antreten. Gegen Abend legte sich dieser Zustand, undMorgens beim Erwachen befand sie sich sehr wohl, ohne die ge-ringste Neigung, auf das Land zu gehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در ۹ ژوئن، دعوتِ غیرمنتظره‌ای از سوی یکی از خویشاوندان به دستِ زنِ نسبتاً بهبودیافته رسید تا به روستا برود. زنِ بیمار با خوشحالی پذیرفت، و شخصِ دعوت‌کننده قول داد که روزِ بعد اسبی را به همراهِ یک روستایی بفرستد تا او را به سوی خود ببرد. او روزِ بعد ظاهر می‌شود و زنِ بیمار، علی‌رغمِ توصیه‌ی مادرش، که توسطِ کششی تسلیم‌ناپذیر رانده می‌شود، واقعاً می‌خواهد سفر کند. در این هنگام او را نزدِ آن بانوانی بردند که به آن‌ها سپرده شده بود، و آن‌ها اسب را بازگرداندند. اما به جای آن، اضطراب‌های شدیدی در او پدید آمد و نه ملایمتِ طبعِ طبیعی‌اش و نه احترام به خانه‌ای که در آن حضور داشت، نتوانستند مانعِ او شوند. بی‌قراریِ وحشتناکی او را به این‌سو و آن‌سو می‌راند؛ او پیوسته می‌خواست بیرون برود و سفرِ خود به روستا را آغاز کند. نزدیکِ غروب این وضعیت آرام گرفت و صبح هنگامِ بیداری در وضعیتی بسیار نیکو قرار داشت، بدونِ کوچک‌ترین کششی برای رفتن به روستا.",
+    "status": "ai_draft",
+    "de_normalized": "Am 9. Juli kam an die ziemlich Genesene die unerwarteteEinladung von einer Verwandten auf's Land zu gehen. DieKranke sagte freudig zu, und die Einladende versprach am an-dern Tage ein Pferd mit einem Bauern zu schicken, um sie zuihr hinaus zu fördern. Dieser erscheint am andern Tage unddie Kranke will gegen den Rath ihrer Mutter von einer unwi-derstehlichen Neigung getrieben wirklich abreisen. Da ließ mansie zu den Damen bringen, denen sie anvertraut war, und dieseschickten das Pferd wieder zurück. Statt dessen traten aber beiihr gewaltige Beängstigungen ein, und weder ihre natürliche Sanftmuth noch die Achtung vor dem Hause, in dem sie sich be-fand, konnten sie zurückhalten. Eine fürchterliche Unruhe trieb sieumher; immer wollte sie heraus, und ihre Wanderung auf'sLand antreten. Gegen Abend legte sich dieser Zustand, undMorgens beim Erwachen befand sie sich sehr wohl, ohne die ge-ringste Neigung, auf das Land zu gehen.",
+    "terms_used": [
+      "Trieb"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00944",
