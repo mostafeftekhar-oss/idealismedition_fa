@@ -18640,8 +18640,15 @@
     "work": "FNW3",
     "edition_ref": "S. 412",
     "de": "Gerade ein solcher war nun Macchiavelli, und auch hierauslassen sich seine Fehler, so wie seine Tugenden, seine Beschränkt-heit, so wie seine rücksichtslose Offenheit, vollkommen erklären.Gegen das Christenthum, gegen dessen Sucht, die klassischenDenkmäler wo möglich auszurotten, gegen die Ordnung derDinge, die es auf klassischem Boden herbeigeführt, geräth er zu-weilen in wahrhaft erhabenen Eifer. Wem, der seinen Geist inder schönen alten Welt einheimisch gemacht hat, ohne jedoch ein-zusehen, daß diese Zerstörungen derselben alle nur ein nothwendi-ger Uebergang sind zu dem Bessern und Vollkommnern, das ausihnen erfolgen soll, läßt sich das verdenken? Eben so finden sichin seinen Komödien, und in Castruccio's Leben, Züge ächt heid-nischer Ausgelassenheit und genialischer Gottlosigkeit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دقیقاً چنین کسی اکنون ماکیاولی بود، و از همین‌جا نیز می‌توان خطاهای او، هم‌چنان‌که فضیلت‌هایش، محدودیت‌اش، و نیز صراحتِ بی‌پرده‌اش را به تمام و کمال تبیین کرد. او گاه در برابرِ مسیحیت، در برابرِ رغبتِ آن به ریشه‌کن ساختنِ آثارِ کلاسیک تا جایی که ممکن باشد، و در برابرِ نظمِ اموری که این دین در زمینِ کلاسیک پدید آورده بود، به خروشی به راستی والا درمی‌غلتد. چه کسی را که روحِ خود را در جهانِ زیبای باستان بومی ساخته است ــ بدونِ آنکه با وجود این درک کند که این نابودی‌های آن جهان همگی تنها گذاری ضروری است به سوی امرِ بهتر و کامل‌تری که قرار است از آن‌ها حاصل شود ــ می‌توان از این امر سرزنش کرد؟ هم‌چنین در کمدی‌های او و در زندگانیِ کاستروچیو، رگه‌هایی از سرخوشیِ اصیلِ پاگانیستی و بی‌دینیِ ژرف‌بینانه یافت می‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "Gerade ein solcher war nun Macchiavelli, und auch hierauslassen sich seine Fehler, so wie seine Tugenden, seine Beschränkt-heit, so wie seine rücksichtslose Offenheit, vollkommen erklären.Gegen das Christenthum, gegen dessen Sucht, die klassischenDenkmäler wo möglich auszurotten, gegen die Ordnung derDinge, die es auf klassischem Boden herbeigeführt, geräth er zu-weilen in wahrhaft erhabenen Eifer. Wem, der seinen Geist inder schönen alten Welt einheimisch gemacht hat, ohne jedoch ein-zusehen, dass diese Zerstörungen derselben alle nur ein nothwendi-ger Uebergang sind zu dem Bessern und Vollkommnern, das ausihnen erfolgen soll, läßt sich das verdenken? Eben so finden sichin seinen Komödien, und in Castruccio's Leben, Züge ächt heid-nischer Ausgelassenheit und genialischer Gottlosigkeit.",
+    "terms_used": [
+      "Geist",
+      "Uebergang",
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01179",
@@ -18649,8 +18656,13 @@
     "work": "FNW3",
     "edition_ref": "S. 413",
     "de": "Gegen diesen Vorwurf der Feindschaft gegen das Christen-thum, so wie er es kannte, muß man darum Macchiavelli nichtvertheidigen wollen; man muß ihn zugeben, aber man muß ihngerecht würdigen. Bei dem Allen hat er Sorge getragen, mit allenSakramenten der Kirche gehörig versehen, aus dem Leben zuscheiden, welches für seine hinterlassenen Kinder sowohl als Schrif-ten, ohne Zweifel sehr gut war.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در برابرِ این اتهامِ دشمنی با مسیحیت ــ بدان‌گونه که آن را می‌شناخت ــ نباید خواست که از ماکیاولی دفاع کرد؛ باید آن را پذیرفت، امّا باید او را به شایستگی ارج نهاد. با وجودِ همه‌ی این‌ها، او مراقبت کرده بود تا در حالی که به تمامیِ آیین‌های کلیسا به درستی مجهز شده بود، از جهان رخت بربندد، که این امر بی‌گمان هم برای فرزندانِ بازمانده‌اش و هم برای نوشته‌هایش بسیار نیکو بود.",
+    "status": "ai_draft",
+    "de_normalized": "Gegen diesen Vorwurf der Feindschaft gegen das Christen-thum, so wie er es kannte, muß man darum Macchiavelli nichtvertheidigen wollen; man muß ihn zugeben, aber man muß ihngerecht würdigen. Bei dem Allen hat er Sorge getragen, mit allenSakramenten der Kirche gehörig versehen, aus dem Leben zuscheiden, welches für seine hinterlassenen Kinder sowohl als Schrif-ten, ohne Zweifel sehr gut war.",
+    "terms_used": [
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01180",
@@ -18658,8 +18670,14 @@
     "work": "FNW3",
     "edition_ref": "S. 413",
     "de": "Es dürfte auf Veranlassung des vorigen Abschnittes, undindem vielleicht einer oder der andere unserer Leser sich wundert,wie dem Macchiavelli das so eben Gemeldete habe hingehen kön-nen, der Mühe werth sein, zu Anfange des 19ten Jahrhundertsaus den Ländern, die sich der höchsten Denkfreiheit rühmen, ei-nen Blick zu werfen auf die Schreibe- und Preßfreiheit, die zuAnfang des 16ten Jahrhunderts in Italien und in dem päbstli-chen Sitze Rom Statt fand. Ich führe von Tausenden nur zweiBeispiele an. Macchiavelli's florentinische Geschichte ist auf dieAufforderung des Pabstes Clemens VII. geschrieben, und an den-selben überschrieben. In derselben befindet sich gleich im erstenBuche folgende Stelle: » So wie bis auf diese Zeit keine Mel-» dung geschehen ist von Nepoten oder Verwandten irgend eines» Pabstes, so wird von nun an von solchen die Geschichte voll» sein, bis wir sodann auch auf die Söhne kommen werden; und» so ist denn den künftigen Päbsten keine Steigerung mehr übrig,» als daß sie, so wie sie bisher diese ihre Söhne in Fürstenthümer» einzusetzen gesucht haben, denselben auch den päbstlichen Stuhl» erblich hinterlassen. «",
-    "fa": "",
-    "status": "pending"
+    "fa": "به مناسبتِ بندِ پیشین، و در حالی که شاید یکی از خوانندگانِ ما یا برخی دیگر شگفت‌زده شوند که چگونه ماکیاولی توانسته است از عهده‌ی همین امورِ ذکرشده برآید، شاید ارزشِ آن را داشته باشد که در آغازِ سده‌ی نوزدهم، از کشورهایی که به بالاترین آزادیِ اندیشه می‌بالند، نگاهی بیادازیم به آزادیِ قلم و مطبوعات که در آغازِ سده‌ی شانزدهم در ایتالیا و در مقرِ پاپ در رم جریان داشت. من از میانِ هزاران نمونه، تنها دو نمونه را ذکر می‌کنم. تاریخِ فلورانسِ ماکیاولی به تقاضای پاپ کلممنتِ هفتم نوشته شده و به هم او تقدیم گشته است. در همین اثر، بلافاصله در کتابِ نخست، این عبارت آمده است: »همان‌گونه که تا این زمان هیچ گزارشی از نوادگان یا خویشانِ هیچ‌یک از پاپ‌ها داده نشده است، از این پس تاریخ از چنین کسانی سرشار خواهد بود، تا آن‌جا که سرانجام به فرزندان نیز خواهیم رسید؛ و بدین ترتیب، برای پاپ‌های آینده هیچ اعتلا و ارتقای دیگری باقی نمانده است، جز اینکه، همان‌گونه که تاکنون کوشیده‌اند این فرزندانِ خود را در مناصبِ شاهزادگی بگمارند، کرسیِ پاپی را نیز به ارث به آنان واگذارند.«",
+    "status": "ai_draft",
+    "de_normalized": "Es dürfte auf Veranlassung des vorigen Abschnittes, undindem vielleicht einer oder der andere unserer Leser sich wundert,wie dem Macchiavelli das so eben Gemeldete habe hingehen kön-nen, der Mühe werth sein, zu Anfange des 19ten Jahrhundertsaus den Ländern, die sich der höchsten Denkfreiheit rühmen, ei-nen Blick zu werfen auf die Schreibe- und Preßfreiheit, die zuAnfang des 16ten Jahrhunderts in Italien und in dem päbstli-chen Sitze Rom Statt fand. Ich führe von Tausenden nur zweiBeispiele an. Macchiavelli's florentinische Geschichte ist auf dieAufforderung des Pabstes Clemens VII. geschrieben, und an den-selben überschrieben. In derselben befindet sich gleich im erstenBuche folgende Stelle: » So wie bis auf diese Zeit keine Mel-» dung geschehen ist von Nepoten oder Verwandten irgend eines» Pabstes, so wird von nun an von solchen die Geschichte voll» sein, bis wir sodann auch auf die Söhne kommen werden; und» so ist denn den künftigen Päbsten keine Steigerung mehr übrig,» als dass sie, so wie sie bisher diese ihre Söhne in Fürstenthümer» einzusetzen gesucht haben, denselben auch den päbstlichen Stuhl» erblich hinterlassen. «",
+    "terms_used": [
+      "Geist",
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01181",
@@ -18667,8 +18685,13 @@
     "work": "FNW3",
     "edition_ref": "S. 413",
     "de": "Dieser florentinischen Geschichte, nebst dem Buche vomFürsten, und den Diskursen, stellt derselbe Clemens, honestoAntonii (so hieß der Drucker) desiderio annuere volens, einPrivilegium aus, in welchem allen Christen bei Strafe der Excom-munication, den päbstlichen Unterthanen noch überdies bei Con-fiscation der Exemplare und 25 Dukaten Strafe, verboten wird,diese Schriften nachzudrucken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همین کلممنت، همراه با کتابِ شاهزاده و گفتارها، به این تاریخِ فلورانس ــ به خواستِ شرافتمندانه ی آنتونیوس (نامِ چاپار یا همان چاپخانه‌دار چنین بود)، که خواستارِ موافقت با آن بود (honesto Antonii desiderio annuere volens) ــ امتیازنامه‌ای اعطا می‌کند که در آن به تمامیِ مسیحیان با تهدیدِ تکفیر، و به اتباعِ پاپ افزون بر آن با ضبطِ نسخه‌ها و جریمه‌ی ۲۵ دوکاتی، ممنوع می‌گردد که این نوشته‌ها را بازچاپ کنند.",
+    "status": "ai_draft",
+    "de_normalized": "Dieser florentinischen Geschichte, nebst dem Buche vomFürsten, und den Diskursen, stellt derselbe Clemens, honestoAntonii (so hieß der Drucker) desiderio annuere volens, einPrivilegium aus, in welchem allen Christen bei Strafe der Excom-munication, den päbstlichen Unterthanen noch überdies bei Con-fiscation der Exemplare und 25 Dukaten Strafe, verboten wird,diese Schriften nachzudrucken.",
+    "terms_used": [
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01182",
@@ -18676,8 +18699,17 @@
     "work": "FNW3",
     "edition_ref": "S. 414",
     "de": "Derselbe Macchiavelli hat eine Komödie geschrieben, Man-dragola, welche übrigens ein sehr geistreiches Werk ist. Wirschweigen von der Beziehung dieser Komödie auf die öffentlichenSitten, und merken nur Folgendes an, was am Nächsten zumZiele trifft. Eine Hauptrolle hat in diesem Stücke ein Mönchund Beichtiger, der an seiner heiligen Stätte zuerst durch einverstelltes Vertrauen, und, damit man sich seiner versichere, be-redet wird, und sich versteht, bei der Aebtissin zu vermitteln, daßdiese einer Geschwängerten einen Abführungstrank eingebe, Alleszu größerer Ehre Gottes, und um dem Nächsten allerlei Aerger-nisse zu ersparen, der sodann, als es Ernst wird, eine rechtschaf-fene und tugendhafte Frau überredet, und es ihr zur Gewissens-sache macht, indem sie dadurch Mutter einer seligen Seele werde,einem Anderen, denn ihrem Manne, sich Preis zu geben; derzuletzt, in einer zufolge dieser Intrigue Statt findenden Verklei-dung eine lächerliche Rolle übernehmen muß. Dieses Stück wur-de zu Florenz mit ausnehmendem Beifalle aufgeführt, und kaumhatte Pabst Leo davon gehört, so hatte er nichts Angelegneres,als die Aufführung desselben auch zu Rom zu verordnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همین ماکیاولی کمدی‌ای به نامِ «ماندراگولا» نگاشته است که به هر روی اثری بسیار ژرف‌بینانه است. ما از نسبتِ این کمدی با اخلاقیاتِ عمومی سخنی نمی‌گرانیم و تنها نکته‌ی زیر را خاطرنشان می‌سازیم که بیشترین تناسب را با هدفِ مورد نظر دارد. نقشِ اصلی در این نمایش بر عهده‌ی یک راهب و اعتراف‌شنونده است که در جایگاهِ مقدسِ خود، نخست از راهِ اعتمادی ساختگی و برای آنکه فرد از او اطمینان یابد، اغوا می‌شود و تن می‌دهد که نزدِ رئیسِ صومعه میانجی‌گری کند تا او داروی مسهلی به زنی باردار بخوراند، و همه این‌ها برای بزرگداشتِ هرچه بیشترِ خدا و برای دور داشتنِ انواعِ مایهusهای دردسر از همسایه است؛ کسی که سپس، هنگامی که کار جدی می‌شود، زنی درستکار و پرهیزگار را اغوا می‌کند و آن را به مسئله‌ای وجدانی برای وی بدل می‌سازد ــ با این استدلال که وی از این طریق مادرِ جانی متبارک خواهد گشت ــ تا خود را تسلیمِ فردی دیگر غیر از شوهرش کند؛ و کسی که سرانجام، در مبدل‌پوشی‌ای که در پیِ این توطئه روی می‌دهد، ناچار است نقشی خنده‌آور بر عهده بگیرد. این نمایشنامه با استقبالی چشمگیر در فلورانس به روی صحنه رفت، و پاپ لئو به محضِ شنیدنِ خبرِ آن، هیچ کاری را واجب‌تر از آن ندید که اجرای آن را در رم نیز فرمان دهد.",
+    "status": "ai_draft",
+    "de_normalized": "Derselbe Macchiavelli hat eine Komödie geschrieben, Man-dragola, welche übrigens ein sehr geistreiches Werk ist. Wirschweigen von der Beziehung dieser Komödie auf die öffentlichenSitten, und merken nur Folgendes an, was am Nächsten zumZiele trifft. Eine Hauptrolle hat in diesem Stücke ein Mönchund Beichtiger, der an seiner heiligen Stätte zuerst durch einverstelltes Vertrauen, und, damit man sich seiner versichere, be-redet wird, und sich versteht, bei der Aebtissin zu vermitteln, dassdiese einer Geschwängerten einen Abführungstrank eingebe, Alleszu größerer Ehre Gottes, und um dem Nächsten allerlei Aerger-nisse zu ersparen, der sodann, als es Ernst wird, eine rechtschaf-fene und tugendhafte Frau überredet, und es ihr zur Gewissens-sache macht, indem sie dadurch Mutter einer seligen Seele werde,einem Anderen, denn ihrem Manne, sich Preis zu geben; derzuletzt, in einer zufolge dieser Intrigue Statt findenden Verklei-dung eine lächerliche Rolle übernehmen muß. Dieses Stück wur-de zu Florenz mit ausnehmendem Beifalle aufgeführt, und kaumhatte Pabst Leo davon gehört, so hatte er nichts Angelegneres,als die Aufführung desselben auch zu Rom zu verordnen.",
+    "terms_used": [
+      "Vermittlung",
+      "vermitteln",
+      "Gewissen",
+      "Seele",
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01183",
@@ -18685,8 +18717,13 @@
     "work": "FNW3",
     "edition_ref": "S. 414",
     "de": "Zu erklären ist dies allerdings. Die Päbste und die Großender Kirche betrachteten selber ihr ganzes Wesen lediglich als einBlendwerk für den niedrigsten Pöbel, und, wenn es sein könnte,für die Ultramontaner, und sie waren liberal genug, jedem feinenund gebildeten italiänischen Manne zu erlauben, daß er überdiese Dinge eben so dächte, redete und schriebe, wie sie selbstunter sich darüber redeten. Den gebildeten Mann wollten sienicht betrügen, und der Pöbel las nicht. Eben so leicht ist zuerklären, warum späterhin andere Maasregeln nöthig wurden.Die Reformatoren lehrten das deutsche Volk lesen, sie beriefensich auf solche Schriftsteller, die unter den Augen der Päbste ge-schrieben hatten, das Beispiel des Lesens wurde ansteckend fürdie andern Länder, und jetzt wurden die Schriftsteber eine furcht-bare, und eben darum unter strengere Aufsicht zu nehmende Macht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بی‌گمان این امر قابلِ تبیین است. پاپ‌ها و بزرگانِ کلیسا سراسرِ ذاتِ خویش را صرفاً همچون سرابی برای فرودست‌ترین توده مردم، و اگر امکان‌پذیر می‌بود، برای اولترامونتان‌ها می‌دانستند، و به قدرِ کافی آزادمنش بودند که به هر مردِ نکته‌سنج و تحصیل‌کرده‌ی ایتالیایی اجازه دهند درباره‌ی این امور دقیقاً همان‌گونه بیندیشد، سخن بگوید و بنویسد که خودِ آنان در میانِ خویش درباره‌ی آن‌ها سخن می‌گفتند. آنان نمی‌خواستند مردِ تحصیل‌کرده را فریب دهند، و توده مردم نیز کتاب نمی‌خواندند. به همان آسانی می‌توان تبیین کرد که چرا بعدها تدابیرِ دیگری ضرورت یافت. اصلاح‌گران دینی به ملتِ آلمان خواندن آموختند، آنان به نویسندگانی استناد جستند که در برابرِ چشمانِ پاپ‌ها نگاشته بودند، نمونه‌ی کتاب‌خواندن برای دیگر کشورها مسری شد، و اکنون نویسندگان به نیرویی هولناک بدل گشتند و به همین دلیل باید تحتِ نظارتِ شدیدتری قرار می‌گرفتند.",
+    "status": "ai_draft",
+    "de_normalized": "Zu erklären ist dies allerdings. Die Päbste und die Großender Kirche betrachteten selber ihr ganzes Wesen lediglich als einBlendwerk für den niedrigsten Pöbel, und, wenn es sein könnte,für die Ultramontaner, und sie waren liberal genug, jedem feinenund gebildeten italiänischen Manne zu erlauben, dass er überdiese Dinge eben so dächte, redete und schriebe, wie sie selbstunter sich darüber redeten. Den gebildeten Mann wollten sienicht betrügen, und der Pöbel las nicht. Eben so leicht ist zuerklären, warum späterhin andere Maasregeln nöthig wurden.Die Reformatoren lehrten das deutsche Volk lesen, sie beriefensich auf solche Schriftsteller, die unter den Augen der Päbste ge-schrieben hatten, das Beispiel des Lesens wurde ansteckend fürdie andern Länder, und jetzt wurden die Schriftsteber eine furcht-bare, und eben darum unter strengere Aufsicht zu nehmende Macht.",
+    "terms_used": [
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01184",
@@ -18694,8 +18731,13 @@
     "work": "FNW3",
     "edition_ref": "S. 414",
     "de": "Auch diese Zeiten sind vorüber, und es werden dermalen,zumal in protestantischen Staaten, manche Zweige der Schrift-stellerei, z. B. philosophische Aufstellung allgemeiner Grundsätze jeder Art, gewiß nur darum der Censur unterworfen, weil esbedenklich sein dürfte, eine auf den Gegenstand der Schriften sichgründende Ausnahme von der allgemein eingeführten Censur zuverstatten, und schwierig, die Gränzen dieser Ausnahme zu be-stimmen, und über dieselben zu halten. Da nun bei dergleichenGegenständen häufig sich findet, daß denen, welche nichts zu sa-gen wissen, als das was Jedermann auch schon auswendig weiß,in alle Wege erlaubt wird, so viel Papier zu verwenden, als sieirgend wollen; wenn aber einmal wirklich etwas Neues gesagtwerden soll, der Censor, der das nicht sogleich zu fassen vermag,und vermeinend, es könne doch ein nur ihm verborgen bleibendesGift darin liegen, um ganz sicher zu gehen, es lieber unterdrü-cken möchte; so wäre es vielleicht manchem Schriftsteller vomAnfange des 19ten Jahrhunderts in protestantischen Ländern nichtzu verdenken, wenn er sich einen schicklichen und bescheidenenTheil von derjenigen Preßfreiheit wünschte, welche die Päbste zuAnfange des 16ten ohne Bedenken allgemein zugestanden haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این دوران نیز سپری شده است، و امروزه، به‌ویژه در دولت‌های پروتستان، بسیاری از شاخه‌های نویسندگی، همچون طرح‌افکنیِ فلسفیِ اصولِ کلی از هر نوع، یقیناً تنها از آن رو مشمولِ ممیزی می‌شوند که شاید جای تردید باشد که بتوان استثنایی بر اساسِ موضوعِ نوشته‌ها بر ممیزیِ عموماً مستقر قائل شد، و تعیینِ مرزهای این استثنا و پاسداری از آن‌ها دشوار است. از آنجا که در چنین موضوعاتی مکرر دیده می‌شود که به کسانی که چیزی برای گفتن ندارند جز آنچه هر کس دیگری نیز از بر می‌داند، به هر طریق اجازه داده می‌شود هر قدر که می‌خواهند کاغذ مصرف کنند؛ امّا اگر روزی قرار باشد واقعاً سخنی نو گفته شود، ممیزی که توانِ درکِ آنیِ آن را ندارد، و با این گمان که مبادا زهرِ پنهانی از دیدِ او در آن نهفته باشد، ترجیح می‌دهد برای اطمینانِ کامل آن را سرکوب کند؛ از این رو شاید نتوان بر برخی از نویسندگانِ آغازِ سده‌ی نوزدهم در کشورهای پروتستان خرده گرفت اگر خواهانِ بخشِ مناسب و متوادانه‌ای از آن آزادیِ مطبوعاتی می‌بودند که پاپ‌ها در آغازِ سده‌ی شانزدهم بدونِ هیچ‌گونه درنگی به طورِ عمومی اعطا کرده بودند.",
+    "status": "ai_draft",
+    "de_normalized": "Auch diese Zeiten sind vorüber, und es werden dermalen,zumal in protestantischen Staaten, manche Zweige der Schrift-stellerei, z. B. philosophische Aufstellung allgemeiner Grundsätze jeder Art, gewiß nur darum der Censur unterworfen, weil esbedenklich sein dürfte, eine auf den Gegenstand der Schriften sichgründende Ausnahme von der allgemein eingeführten Censur zuverstatten, und schwierig, die Gränzen dieser Ausnahme zu be-stimmen, und über dieselben zu halten. Da nun bei dergleichenGegenständen häufig sich findet, dass denen, welche nichts zu sa-gen wissen, als das was Jedermann auch schon auswendig weiß,in alle Wege erlaubt wird, so viel Papier zu verwenden, als sieirgend wollen; wenn aber einmal wirklich etwas Neues gesagtwerden soll, der Censor, der das nicht sogleich zu fassen vermag,und vermeinend, es könne doch ein nur ihm verborgen bleibendesGift darin liegen, um ganz sicher zu gehen, es lieber unterdrü-cken möchte; so wäre es vielleicht manchem Schriftsteller vomAnfange des 19ten Jahrhunderts in protestantischen Ländern nichtzu verdenken, wenn er sich einen schicklichen und bescheidenenTeil von derjenigen Preßfreiheit wünschte, welche die Päbste zuAnfange des 16ten ohne Bedenken allgemein zugestanden haben.",
+    "terms_used": [
+      "Grund"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p01185",
