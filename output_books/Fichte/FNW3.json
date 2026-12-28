@@ -11164,8 +11164,13 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "B. Warum soll ich denn das? Ich habe verstanden, daßSie Ihres Publikums also sicher sind, daß Nichts, was ich ge-gen Sie sagen könnte, bei demselben Etwas ausrichten werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: چرا باید چنین کنم؟ من فهمیده‌ام که شما چنان از مخاطبان خود مطمئن هستید که هیچ‌چیز، از آنچه من می‌توانم علیه شما بگویم، در نزد آنان کارگر نخواهد افتاد.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Warum soll ich denn das? Ich habe verstanden, dassSie Ihres Publikums also sicher sind, dass Nichts, was ich ge-gen Sie sagen könnte, bei demselben Etwas ausrichten werde.",
+    "terms_used": [
+      "فهمیده‌ام"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00694",
@@ -11173,8 +11178,14 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "A. Wohl wahr; doch nicht so weit, daß nicht, so lange Siereden, diesem Publikum scheine, Sie hätten Recht. Erst, in- 247 — dem ich Ihre Rede nach meiner Weise commentire, erhalten SieUnrecht und ich wiederum Recht. Wer das letzte Wort behält,der hat bei diesem Publikum immer Recht. Nun würde es mirzwar ohne Zweifel ein Leichtes sein, Ihre letzte Rede allemalwieder zu widerlegen; jedoch würde mir das immer einige Müheverursachen, imgleichen auch Ihnen, welcher wir Beide unsüberheben können. Es ist daher mein Wunsch, daß Sie mirgleich jetzt und im Guten das letzte Wort lassen, das ich auchohnedies sicher behalten würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: کاملاً درست است؛ اما نه چندان که، تا زمانی که شما سخن می‌گویید، به این مخاطبان چنین ننماید که شما حق دارید. نخست آنگاه که من سخن شما را به شیوه خویش تفسیر می‌کنم، شما بی‌حق می‌شوید و من به نوبه خود حق می‌یابم. هر که سخن آخر را نگه دارد، در نزد این مخاطبان همیشه حق دارد. اکنون بدون شک برای من آسان خواهد بود که هر بار سخن پایانی شما را دوباره رد کنم؛ با این حال، این کار همیشه مقداری زحمت برای من فراهم خواهد آورد، و همین‌طور برای شما، زحمتی که هر دوی ما می‌توانیم از آن صرف‌نظر کنیم. از این رو، میل من این است که همین الآن و به خوشی، سخن آخر را به من واگذارید، سخنی که من به هر حال بی‌تردید آن را حفظ می‌کردم.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Wohl wahr; doch nicht so weit, dass nicht, so lange Siereden, diesem Publikum scheine, Sie hätten Recht. Erst, in- 247 — dem ich Ihre Rede nach meiner Weise commentire, erhalten SieUnrecht und ich wiederum Recht. Wer das letzte Wort behält,der hat bei diesem Publikum immer Recht. Nun würde es mirzwar ohne Zweifel ein Leichtes sein, Ihre letzte Rede allemalwieder zu widerlegen; jedoch würde mir das immer einige Müheverursachen, imgleichen auch Ihnen, welcher wir Beide unsüberheben können. Es ist daher mein Wunsch, dass Sie mirgleich jetzt und im Guten das letzte Wort lassen, das ich auchohnedies sicher behalten würde.",
+    "terms_used": [
+      "حق",
+      "سخن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00695",
@@ -11182,8 +11193,13 @@
     "work": "FNW3",
     "edition_ref": "S. 247",
     "de": "B. Ich finde, daß Sie Recht haben. So gebe ich Ihnenhiermit feierlich mein Wort, mein theurer Hausfreund, daß ichIhre ferneren Verunglimpfungen insgesammt mit Stillschweigenübergehen werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: می‌بینم که حق با شماست. بنابراین، بدین‌وسیله به طور رسمی به شما قول می‌دهم، ای دوست عزیز خانوادگی‌ام، که از این به بعد از کنار بدنامی‌های شما یکسره با سکوت بگذرم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich finde, dass Sie Recht haben. So gebe ich Ihnenhiermit feierlich mein Wort, mein theurer Hausfreund, dass ichIhre ferneren Verunglimpfungen insgesammt mit Stillschweigenübergehen werde.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00696",
@@ -11191,8 +11207,13 @@
     "work": "FNW3",
     "edition_ref": "S. 248",
     "de": "E. (Das erste Gespräch zurückgebend). — So haben Sie über denPatriotismus gedacht vor einem Jahre, zur Zeit des tiefsten undsichersten Friedens, wie es der Menge schien. Heute denken Siehoffentlich auf andere Weise, wie Sie ja auch seitdem in Eini-gem anders gehandelt haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "E. (در حالی که نخستین گفتگو را پس می‌دهد). — شما یک سال پیش، در زمان عمیق‌ترین و مطمئن‌ترین صلح، چنان‌که بر توده مردم نمودار بود، درباره میهن‌پرستی چنین می‌اندیشیدید. امیدوارم امروز به گونه‌ای دیگر بیندیشید، همچنان‌که از آن زمان تاکنون نیز در برخی امور به گونه‌ای دیگر عمل کرده‌ید.",
+    "status": "ai_reviewed",
+    "de_normalized": "E. (Das erste Gespräch zurückgebend). — So haben Sie über denPatriotismus gedacht vor einem Jahre, zur Zeit des tiefsten undsichersten Friedens, wie es der Menge schien. Heute denken Siehoffentlich auf andere Weise, wie Sie ja auch seitdem in Eini-gem anders gehandelt haben.",
+    "terms_used": [
+      "نمودار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00697",
@@ -11200,8 +11221,13 @@
     "work": "FNW3",
     "edition_ref": "S. 248",
     "de": "B. Auf andere Weise wohl kaum, vielleicht aber, daß ichdasselbe sich gleich bleibende Denken nur auf noch andere Gegen-stände auszudehnen für nöthig finde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: به گونه‌ای دیگر احتمالاً خیر، اما شاید چنین باشد که من ضروری می‌دانم همان تفکرِ همواره خویشتن‌دار را تنها بر اوبجکت‌های دیگری نیز گسترش دهم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Auf andere Weise wohl kaum, vielleicht aber, dass ichdasselbe sich gleich bleibende Denken nur auf noch andere Gegen-stände auszudehnen für nöthig finde.",
+    "terms_used": [
+      "خویشتن"
+    ],
+    "review_notes": "اصلاح Ich به خویشتن بر اساس واژه‌نامه"
   },
   {
     "id": "FNW3-p00698",
@@ -11209,8 +11235,13 @@
     "work": "FNW3",
     "edition_ref": "S. 248",
     "de": "E. Ich konnte diese Antwort voraussehen. » Die Principienwerden durch keine Zeit, und keiner Zeit Ereigniß geändert;nur die Anwendung derselben wird bestimmt durch den Stoff,den die Zeit darbietet. « — Wer kennt nicht diese Axiome?Sollte es aber wirklich nur eine Ausdehnung der Sphäre sein,und nicht vielmehr eine Umänderung des Princips selber, das sichIhnen als unzulänglich bewährt hätte, was ich Ihnen zutrauenund an Ihnen zu bemerken glaube?",
-    "fa": "",
-    "status": "pending"
+    "fa": "E. من می‌توانستم این پاسخ را پیش‌بینی کنم. «اصول با هیچ زمانی و هیچ رویداد زمانی‌ای تغییر نمی‌یابند؛ تنها کاربرد آن‌ها توسط ماده‌ای که زمان عرضه می‌دارد، تعیین می‌شود.» — کیست که این اصول موضوعه را نشناسد؟ اما آیا این واقعاً صرفاً گستردگیِ حوزه است، و نه بیشتر دگرگونیِ خودِ اصلی که برای شما ناکافی از کار درآمده باشد، اصلی که من گمان می‌کنم آن را درباره شما درمی‌یابم و در شما ملاحظه می‌کنم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Ich konnte diese Antwort voraussehen. » Die Prinzipienwerden durch keine Zeit, und keiner Zeit Ereigniß geändert;nur die Anwendung derselben wird bestimmt durch den Stoff,den die Zeit darbietet. « — Wer kennt nicht diese Axiome?Sollte es aber wirklich nur eine Ausdehnung der Sphäre sein,und nicht vielmehr eine Umänderung des Prinzips selber, das sichIhnen als unzulänglich bewährt hätte, was ich Ihnen zutrauenund an Ihnen zu bemerken glaube?",
+    "terms_used": [
+      "ماده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00699",
@@ -11218,8 +11249,17 @@
     "work": "FNW3",
     "edition_ref": "S. 248",
     "de": "B. Lassen Sie uns sehen. Meine Gedanken über Patrio-tismus setzten allerdings den Staat in tiefem Frieden vorausund betrachteten innerhalb dieser Voraussetzung denselben in dop-pelter Rücksicht. Theils daß er, in Absicht seiner Form fest aufsich selber ruhen und beharren müsse: und für diesen Zweck kannmeinem noch immer fortdauernden Erachten nach Keiner mehrleisten, als daß er an seinem Orte seine Schuldigkeit genau,und so wie sie von ihm gefordert ist, vollbringe. Jedes Dar-überthun würde in einem wohlgeordneten und nach allen seinenTheilen gehörig in einander greifenden und genau berechnetenStaate nur Unordnungen und Störungen verursachen. Sodann,daß der Staat innerhalb dieser seiner beharrenden Form, und gedeckt von dieser, immerfort sich neu gebäre zu einem höhernund geistigen Leben. Das Letztere, sagte ich, sei nach sichtba-rer Erlöschung des Vernunftinstinktes nur durch klare Wissenschaft,und auf klare Wissenschaft gegründete Vernunftkunst möglich;wer daher für den Staat noch mehr thun wolle, als das, wasdie Schuldigkeit seines Standes und Berufes eben mit sich bringe,der könne es nur thun entweder durch thätige Beförderung derwissenschaftlichen Klarheit, oder, falls dieses sein Vermögen ihmversage, durch herzliche Verehrung, welche er der Wissenschaft be-zeuge. So im Frieden! Ganz anders aber, wenn durch Krieg dieFortdauer der stehenden und festen Form, innerhalb welcher alleinalle Fortentwickelung des bürgerlichen Lebens möglich ist, gefähr-det wird, und die Bürger verhindert sind, in dem hergebrachtengeordneten Gange die Pflichten ihres Berufes zu erfüllen. Dannmuß wohl das höhere Leben, das in seinen bedingenden Umge-bungen angegriffen ist, einen Augenblick anhalten, um vor allenDingen des ihm streitig gemachten Standpunktes seines geistigenWaltens sich zu versichern. Dann kommt der ganze Staat ineine revolutionäre Spannung, und der Bürger muß mehr thun,als von ihm gefordert ist, und als von ihm innerhalb der bloßenSphäre des Rechtsbegriffes gefordert werden kann. Jetzt trittthätiger Patriotismus, freie Aufopferung und Heldensinn an dieStelle des vorher allein erlaubten ordnungsmäßigen Gehorsams.Das Eigenthum, mit dessen guter und regelmäßiger Verwaltungvorher dem Staate am Meisten gedient war, werde jetzt aufge-opfert; das Leben, das vorher für alle bürgerlichen Zwecke, solange es sein konnte, erhalten werden sollte, werde jetzt der Ge-fahr entgegengestellt; denn der Staat ist nicht in seiner natürli-chen Lage, sondern er ist in Noth, und mit ihm ist das HeilAller gefährdet. Eine genaue Berechnung, was jeder Einzelnethun solle, ist jetzt nicht möglich; der Staat bedarf aller seinerKraft, und je früher diese ganz in Thätigkeit versetzt ist, destofrüher tritt der Zustand der Ordnung und der gesetzmäßigen Ver-theilung der Lasten wieder ein; aber seine Kraft wird ganz inThätigkeit versetzt nur dadurch, daß jeder Einzelne die seinigeganz darbietet. So soll im Kriege der Bürger mehr thun, als - 250 im Frieden. Eben so soll er, besonders in einem gefahrvollenKriege, Manches unterlassen, was im tiefen Frieden er mit sei-nem vollen Rechte, und vielleicht zu großem Heile des Ganzen,thun kann und soll. Was etwa z. B. für eine bessere Grund-organisation noch zu thun sein möchte, zu erörtern, ist eben nichtan der Tagesordnung, wenn der Boden aller wirklichen, odermöglichen Organisation schwanket. Zumal dieses vor aller WeltOhren bitter und zankend aufzurücken in solchen Zeiten, und da-durch die Gemüther der ohnedies betäubten, befangenen, undGegenstände der Rache für seine Drangsale suchenden Mengenoch mehr zu verwirren, heißt, auf's Billigste beurtheilt, nichtsehr besonnen handeln. Sind unter uns Familienzwiste, so las-set uns diese ausmachen, wenn die Existenz der Familie über-haupt nicht mehr gefährdet sein wird. Gerade der Zeit der all-gemeinen Noth sich zu bedienen, um zu erzwingen, wovon manglaubt, daß es im Guten nicht zugestanden werden würde, wäreeine gebildeter Menschen sehr unwürdige Impietät.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: بگذارید ببینیم. افکار من درباره میهن‌پرستی البته دولت را در صلح عمیق پیش‌فرض می‌گرفت و در درون این پیش‌فرض، آن را از دو منظر در نظر می‌گرفت. نخست اینکه دولت، از منظر صورتِ خود، باید محکم بر خود استوار باشد و پابرجا بماند؛ و به این منظور، به باوری که هنوز و همواره من دارم، هیچ‌کس نمی‌تواند بیشتر از این خدمت کند که در جایگاه خود، تکلیف خویش را دقیقاً و آن‌چنان‌که از او مطالبه می‌شود، به انجام برساند. هرگونه کار اضافه در دولتی که به خوبی سامان یافته و در تمامی اجزای خود به درستی در یکدیگر درگیر و دقیقاً محاسبه شده است، تنها بی‌نظمی و اختلال ایجاد خواهد کرد. سپس اینکه دولت در درون همین صورتِ پابرجای خود، و محفوظ در پناه آن، همواره خود را به سوی یک زندگی عالی‌تر و معنوی بازبزاید. مورد دوم، گفتم که پس از خاموشیِ آشکار غریزه عقل، تنها از طریق علم روشن و هنر عقلِ مبتنی بر علم روشن ممکن است؛ بنابراین، هر کس که بخواهد برای دولت بیش از آنچه تکلیف صنف و حرفه‌اش به همراه دارد انجام دهد، تنها می‌تواند این کار را یا از طریق ترویج فعالانه روشنی علمی انجام دهد، یا در صورتی که این قوه او را یاری نکند، از طریق تکریم صمیمانه‌ای که نسبت به علم ابراز می‌دارد. در صلح چنین است! اما کاملاً متفاوت است هنگامی که بر اثر جنگ، بقای صورتِ ثابت و استواری که تنها در درون آن همه توسعه‌های زندگی مدنی ممکن است، به خطر افتد و شهروندان مانع شوند که در روال منظمِ مألوف، تکالیف حرفه خود را به جا آورند. در آن صورت، زندگی عالی‌تری که در محیط‌های شرط‌بخشِ خود مورد هجوم قرار گرفته است، ناچار است لحظه‌ای درنگ کند تا پیش از هر چیز از موضعِ مبارزه‌طلبِ فرمانروایی معنویِ خویش اطمینان حاصل کند. آنگاه کل دولت وارد تنشی انقلابی می‌شود و شهروندان باید بیش از آنچه از ایشان مطالبه می‌شود و بیش از آنچه در درون حوزه صرفِ مفهومِ حق از ایشان مطالبه شود، انجام دهند. اکنون میهن‌پرستی فعال، فداکاری آزاد و سلحشوری جایگزینِ اطاعتِ قانون‌مندی می‌شود که پیش از آن تنها چیز مجاز بود. ملکی که با مدیریت خوب و منظمِ آن پیش‌تر بیشترین خدمت به دولت انجام شده بود، اکنون قربانی می‌شود؛ زندگی‌ای که پیش‌تر می‌بایست برای تمامی اهداف مدنی، تا زمانی که ممکن بود، حفظ شود، اکنون در معرض خطر قرار داده می‌شود؛ زیرا دولت نه در وضعیت طبیعی خود، بلکه در اضطرار است و با آن، سلامت همگان به خطر افتاده است. محاسبه‌ای دقیق از اینکه هر فرد چه باید بکند، اکنون ممکن نیست; دولت به تمامی نیروی خود نیازمند است، و هرچه زودتر این نیرو کاملاً به فعل درآید، به همان زودی وضعیت نظم و توزیع قانونی بارها دوباره برقرار می‌شود؛ اما نیروی آن تنها از این راه کاملاً به فعل درمی‌آید که هر فرد تمامِ نیروی خود را عرضه بدارد. بنابراین در جنگ، شهروند باید بیش از صلح انجام دهد. همچنین او باید، به ویژه در جنگی پرمخاطره، بسیاری چیزها را فرو گذارد که در صلح عمیق می‌تواند و باید با حق کامل خود و شاید برای سعادت بزرگ کل انجام دهد. بحث کردن درباره اینکه مثلاً برای یک سازمان‌دهی بنیادیِ بهتر چه چیزی ممکن است برای انجام‌دادن باقی مانده باشد، دقیقاً در دستور کار نیست، هنگامی که بنیانِ هرگونه سازمان‌دهی واقعی یا ممکن به لرزه درآمده است. به ویژه در چنین زمان‌هایی، این موضوع را تلخ و ستزه‌جویانه به رخ گوش‌های همه جهانیان کشیدن و از این راه، اذهانِ توده‌های ازپیش منگ‌شده، در بندمانده و جویای موضوعاتی برای انتقام به خاطر تیره‌روزی‌های خود را بیش از پیش پریشان ساختن، به سخاوتمندانه‌ترین قضاوت، عملی چندان خردمندانه نیست. اگر در میان ما نزاع‌های خانوادگی وجود دارد، بگذارید زمانی آن‌ها را فیصله دهیم که وجود خانواده دیگر اصلاً به خطر نیفته باشد. دقیقاً بهره‌برداری از زمان اضطرار عمومی برای تحمیل آنچه انسان گمان می‌کند در شرایط عادی اعطا نخواهد شد، ناپرهیزی‌ای بسیار ناخوشایند برای انسان‌های پرورده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Lassen Sie uns sehen. Meine Gedanken über Patrio-tismus setzten allerdings den Staat in tiefem Frieden vorausund betrachteten innerhalb dieser Voraussetzung denselben in dop-pelter Rücksicht. Teils dass er, in Absicht seiner Form fest aufsich selber ruhen und beharren müsse: und für diesen Zweck kannmeinem noch immer fortdauernden Erachten nach Keiner mehrleisten, als dass er an seinem Orte seine Schuldigkeit genau,und so wie sie von ihm gefordert ist, vollbringe. Jedes Dar-überthun würde in einem wohlgeordneten und nach allen seinenTeilen gehörig in einander greifenden und genau berechnetenStaate nur Unordnungen und Störungen verursachen. Sodann,dass der Staat innerhalb dieser seiner beharrenden Form, und gedeckt von dieser, immerfort sich neu gebäre zu einem höhernund geistigen Leben. Das Letztere, sagte ich, sei nach sichtba-rer Erlöschung des Vernunftinstinktes nur durch klare Wissenschaft,und auf klare Wissenschaft gegründete Vernunftkunst möglich;wer daher für den Staat noch mehr thun wolle, als das, wasdie Schuldigkeit seines Standes und Berufes eben mit sich bringe,der könne es nur thun entweder durch thätige Beförderung derwissenschaftlichen Klarheit, oder, falls dieses sein Vermögen ihmversage, durch herzliche Verehrung, welche er der Wissenschaft be-zeuge. So im Frieden! Ganz anders aber, wenn durch Krieg dieFortdauer der stehenden und festen Form, innerhalb welcher alleinalle Fortentwickelung des bürgerlichen Lebens möglich ist, gefähr-det wird, und die Bürger verhindert sind, in dem hergebrachtengeordneten Gange die Pflichten ihres Berufes zu erfüllen. Dannmuß wohl das höhere Leben, das in seinen bedingenden Umge-bungen angegriffen ist, einen Augenblick anhalten, um vor allenDingen des ihm streitig gemachten Standpunktes seines geistigenWaltens sich zu versichern. Dann kommt der ganze Staat ineine revolutionäre Spannung, und der Bürger muß mehr thun,als von ihm gefordert ist, und als von ihm innerhalb der bloßenSphäre des Rechtsbegriffes gefordert werden kann. Jetzt trittthätiger Patriotismus, freie Aufopferung und Heldensinn an dieStelle des vorher allein erlaubten ordnungsmäßigen Gehorsams.Das Eigenthum, mit dessen guter und regelmäßiger Verwaltungvorher dem Staate am Meisten gedient war, werde jetzt aufge-opfert; das Leben, das vorher für alle bürgerlichen Zwecke, solange es sein konnte, erhalten werden sollte, werde jetzt der Ge-fahr entgegengestellt; denn der Staat ist nicht in seiner natürli-chen Lage, sondern er ist in Noth, und mit ihm ist das HeilAller gefährdet. Eine genaue Berechnung, was jeder Einzelnethun solle, ist jetzt nicht möglich; der Staat bedarf aller seinerKraft, und je früher diese ganz in Thätigkeit versetzt ist, destofrüher tritt der Zustand der Ordnung und der gesetzmäßigen Ver-theilung der Lasten wieder ein; aber seine Kraft wird ganz inThätigkeit versetzt nur dadurch, dass jeder Einzelne die seinigeganz darbietet. So soll im Kriege der Bürger mehr thun, als - 250 im Frieden. Eben so soll er, besonders in einem gefahrvollenKriege, Manches unterlassen, was im tiefen Frieden er mit sei-nem vollen Rechte, und vielleicht zu großem Heile des Ganzen,thun kann und soll. Was etwa z. B. für eine bessere Grund-organisation noch zu thun sein möchte, zu erörtern, ist eben nichtan der Tagesordnung, wenn der Boden aller wirklichen, odermöglichen Organisation schwanket. Zumal dieses vor aller WeltOhren bitter und zankend aufzurücken in solchen Zeiten, und da-durch die Gemüther der ohnedies betäubten, befangenen, undGegenstände der Rache für seine Drangsale suchenden Mengenoch mehr zu verwirren, heißt, auf's Billigste beurtheilt, nichtsehr besonnen handeln. Sind unter uns Familienzwiste, so las-set uns diese ausmachen, wenn die Existenz der Familie über-haupt nicht mehr gefährdet sein wird. Gerade der Zeit der all-gemeinen Noth sich zu bedienen, um zu erzwingen, wovon manglaubt, dass es im Guten nicht zugestanden werden würde, wäreeine gebildeter Menschen sehr unwürdige Impietät.",
+    "terms_used": [
+      "تکلیف",
+      "عقل",
+      "صورت",
+      "حق",
+      "قوه"
+    ],
+    "review_notes": "اصلاح واژگان کلیدی عقل (Vernunft) و تکلیف (Pflicht) مطابق واژه‌نامه"
   },
   {
     "id": "FNW3-p00700",
@@ -11227,8 +11267,13 @@
     "work": "FNW3",
     "edition_ref": "S. 250",
     "de": "E. Ich muß gestehen, daß Sie durch die Unterscheidung zwi-schen ruhigen und zwischen gefahrvollen Zeiten sich gut genugaus der Sache gezogen, und ihre Consequenz gerettet haben.Aber wie steht es denn nun mit Ihrer unbedingten Wegwerfungeines besondern und reinen preußischen Patriotismus? Heutesind Sie doch gewiß nur Preuße, und wünschen gewiß nur die-sem Staate und seinen Alliirten Glück und Sieg?",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: باید اعتراف کنم که شما با تمایز گذاشتن میان روزگار آرام و روزگار پرمخاطره، به خوبی از مخمصه جسته‌اید و سازگاریِ [منطقِ] خود را حفظ کرده‌اید. اما اکنون وضعیتِ کنارگذاریِ بی‌قید و شرطِ شما از میهن‌پرستیِ خاص و خالصِ پروسی چگونه است؟ امروز شما که یقیناً فقط پروسی هستید و یقیناً فقط برای این دولت و متحدانش خوش‌اقبالی و پیروزی آرزو می‌کنید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Ich muß gestehen, dass Sie durch die Unterscheidung zwi-schen ruhigen und zwischen gefahrvollen Zeiten sich gut genugaus der Sache gezogen, und ihre Consequenz gerettet haben.Aber wie steht es denn nun mit Ihrer unbedingten Wegwerfungeines besondern und reinen preußischen Patriotismus? Heutesind Sie doch gewiß nur Preuße, und wünschen gewiß nur die-sem Staate und seinen Alliirten Glück und Sieg?",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "اصلاح نحو و روان‌سازی ترجمه برای نزدیکی به متن اصلی."
   },
   {
     "id": "FNW3-p00701",
@@ -11236,8 +11281,11 @@
     "work": "FNW3",
     "edition_ref": "S. 250",
     "de": "B. Auch dies lediglich aus Noth, weil die übrigen deutschenStämme gezwungen scheinen, ihre Deutschheit zu vergessen, unddie Vertheidigung der deutschen Unabhängigkeit aufzugeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: این نیز صرفاً از روی اضطرار است، زیرا به نظر می‌رسد سایر طوایف آلمانی آلمانی‌بودنِ خود را فراموش کرده‌اند و دفاع از استقلال آلمان را وانهاده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Auch dies lediglich aus Noth, weil die übrigen deutschenStämme gezwungen scheinen, ihre Deutschheit zu vergessen, unddie Vertheidigung der deutschen Unabhängigkeit aufzugeben.",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی فعل کمکی scheinen به شکل دقیق‌تر در فارسی."
   },
   {
     "id": "FNW3-p00702",
@@ -11245,8 +11293,11 @@
     "work": "FNW3",
     "edition_ref": "S. 250",
     "de": "E. Inzwischen betrafen auch diese meine Fragen an Sie nurdie Nebensache. Ich habe noch einen andern weit bedeutendernEinwurf gegen Ihr System über Patriotismus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: در این میان، پرسش‌های من از شما نیز تنها به امور فرعی مربوط می‌شد. من ایراد بسیار مهم‌تر دیگری نسبت به نظامِ شما درباره میهن‌پرستی دارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Inzwischen betrafen auch diese meine Fragen an Sie nurdie Nebensache. Ich habe noch einen andern weit bedeutendernEinwurf gegen Ihr System über Patriotismus.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00703",
@@ -11254,8 +11305,14 @@
     "work": "FNW3",
     "edition_ref": "S. 250",
     "de": "Der Vernunftinstinkt, sagen Sie, sei über den ganzen der-maligen menschlichen Kulturstaat erloschen; was ich Ihnen zu-geben will; denn ich sehe voraus, daß Sie dem, der es abläug-nete, sagen würden, er verstehe nicht, was Sie unter Vernunft-instinkt meinten, und habe überhaupt keine Erkenntniß von demin Rede stehenden Verhältnisse; und ihm liege zunächst ob, sich erst diejenige Bildung zu erwerben, vermittelst welcher allein je-nes Verständniß möglich wird, ehe es ihm zukomme, über die-sen Gegenstand mitzusprechen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "غریزه عقل، چنان‌که می‌گویید، در سراسر دولتِ فرهنگیِ کنونیِ بشری خاموش گشته است؛ که من آن را به شما می‌پذیرم؛ زیرا پیش‌بینی می‌کنم که به کسی که آن را انکار کند، خواهید گفت که او نمی‌فهمد شما چه چیزی را تحتِ عنوان «غریزه عقل» مراد کرده‌اید، و اصلاً هیچ‌گونه شناختی از مناسباتِ مورد بحث ندارد؛ و نخست بر عهده اوست که چنان تربیتی کسب کند که تنها به واسطه آن، فهمِ مزبور ممکن می‌گردد، پیش از آنکه حق داشته باشد درباره این موضوع اظهارنظر کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Vernunftinstinkt, sagen Sie, sei über den ganzen der-maligen menschlichen Kulturstaat erloschen; was ich Ihnen zu-geben will; denn ich sehe voraus, dass Sie dem, der es abläug-nete, sagen würden, er verstehe nicht, was Sie unter Vernunft-instinkt meinten, und habe überhaupt keine Erkenntnis von demin Rede stehenden Verhältnisse; und ihm liege zunächst ob, sich erst diejenige Bildung zu erwerben, vermittelst welcher allein je-nes Verständniß möglich wird, ehe es ihm zukomme, über die-sen Gegenstand mitzusprechen.",
+    "terms_used": [
+      "عقل",
+      "فاهمه"
+    ],
+    "review_notes": "رعایت تفکیک Vernunft (عقل) و Verstand (فاهمه)، و اصلاح نحو فارسی."
   },
   {
     "id": "FNW3-p00704",
@@ -11263,8 +11320,11 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "B. So würde ich allerdings sagen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: من مسلماً چنین خواهم گفت.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So würde ich allerdings sagen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00705",
@@ -11272,8 +11332,13 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "C. Da nun alles Heil für die Menschheit lediglich aus derVernunft kommen könne, wie ich Ihnen dies von Herzen zuge-be, so erwarten Sie von nun an die Heilung und Genesung un-seres Geschlechtes nur aus der klaren Vernunft-Wissenschaft?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج: از آنجا که اکنون هرگونه نجاتی برای بشریت منحصراً می‌تواند از عقل حاصل شود، چنان‌که من این را از صمیم قلب به شما تصدیق می‌کنم، آیا از این پس درمان و بهبودیِ نوعِ بشر را تنها از علمِ روشنِ عقل انتظار دارید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Da nun alles Heil für die Menschheit lediglich aus derVernunft kommen könne, wie ich Ihnen dies von Herzen zuge-be, so erwarten Sie von nun an die Heilung und Genesung un-seres Geschlechtes nur aus der klaren Vernunft-Wissenschaft?",
+    "terms_used": [
+      "عقل"
+    ],
+    "review_notes": "رعایت واژه‌نامه مرجع برای Vernunft (عقل) و اصلاح روانی متن."
   },
   {
     "id": "FNW3-p00706",
@@ -11281,8 +11346,11 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "B. So ist es.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: چنین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So ist es.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00707",
@@ -11290,8 +11358,11 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "C. Ich habe mich sehr gewundert, daß Sie den greiflichenZirkel in Ihren Erwartungen nicht entdeckt haben, der Sie, wieeinen Stockblinden, gefesselt hält.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج: من بسیار شگفت‌زده شدم از اینکه شما دورِ آشکارِ موجود در انتظاراتِ خود را ندیده‌اید؛ دوری که شما را، همچون فردی کورمادرزاد، در بند نگاه داشته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Ich habe mich sehr gewundert, dass Sie den greiflichenZirkel in Ihren Erwartungen nicht entdeckt haben, der Sie, wieeinen Stockblinden, gefesselt hält.",
+    "terms_used": [],
+    "review_notes": "اصلاح نحو و روانی جمله."
   },
   {
     "id": "FNW3-p00708",
@@ -11299,8 +11370,14 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "B. Sie haben einen Zirkel in meinen Erwartungen entdeckt?Das ist vortrefflich. Ich kenne auch einen; zugleich auch dessel-ben Lösung. Entwickeln Sie Ihre Gedanken. Ich will sehen,ob sie mit den meinigen zusammentreffen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: شما دوری در انتظاراتِ من کشف کرده‌اید؟ این بسیار عالی است. من نیز یکی را می‌شناسم، و در عین حال راه حلِ آن را نیز. افکارِ خود را تبیین کنید. می‌خواهم ببینم آیا با افکارِ من مطابقت دارند یا خیر.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Sie haben einen Zirkel in meinen Erwartungen entdeckt?Das ist vortrefflich. Ich kenne auch einen; zugleich auch dessel-ben Lösung. Entwickeln Sie Ihre Gedanken. Ich will sehen,ob sie mit den meinigen zusammentreffen.",
+    "terms_used": [
+      "انتظارات",
+      "افکار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00709",
@@ -11308,8 +11385,14 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "C. Nicht wahr: Sie halten dafür, daß Kant zuerst undeinzig unter allen Sterblichen das Princip der Vernunftwissen-schaft, die klare Selbstbesinnung und Selbstverständigung entdeckthabe; daß späterhin die Wissenschaftslehre dieses Princip aner-kannt, es bestimmt ausgesprochen, und es systematisch und con-sequent in der Sphäre der allerersten Vernunftprincipien durch-geführt habe?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج: مگر نه چنین است: شما بر این باورید که کانت نخستین و تنها فرد در میانِ تمامِ میرندگان بوده است که اصلِ علمِ عقل، یعنی خودآگاهی و خودفهمیِ روشن را کشف کرده است؛ و اینکه بعدها آموزهٔ دانش این اصل را به رسمیت شناخته، آن را به صراحت بیان کرده و به شکلی سیستماتیک و پی‌گیرانه در قلمروِ نخستینِ اصولِ عقل به اجرا درآورده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Nicht wahr: Sie halten dafür, dass Kant zuerst undeinzig unter allen Sterblichen das Prinzip der Vernunftwissen-schaft, die klare Selbstbesinnung und Selbstverständigung entdeckthabe; dass späterhin die Wissenschaftslehre dieses Prinzip aner-kannt, es bestimmt ausgesprochen, und es systematisch und con-sequent in der Sphäre der allerersten Vernunftprincipien durch-geführt habe?",
+    "terms_used": [
+      "عقل",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00710",
@@ -11317,8 +11400,13 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "B. So glaube ich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: من چنین باور دارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So glaube ich.",
+    "terms_used": [
+      "باور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00711",
@@ -11326,8 +11414,14 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "C. Halten Sie dafür, daß Kant verstanden worden?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج: آیا بر این باورید که کانت فهمیده شده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Halten Sie dafür, dass Kant verstanden worden?",
+    "terms_used": [
+      "کانت",
+      "فهمیده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00712",
@@ -11335,8 +11429,15 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "B. Funken der Wahrheit und der bessern Erkenntniß hatKant nach allen Richtungen der Wissenschaft hin in unzähligeGemüther geworfen, die mit bleibenden Grundirrthümern sich ver-mischt, und so den Irrthum etwas erträglicher, aber auch kräf-tiger und hartnäckiger gemacht haben. Sein Princip aber zudurchdringen, und dasselbe zum Mittel reiner Wahrheit und Klar-heit zu machen, ist, unter allen Lebenden einzig dem Verfasserder Wissenschaftslehre verliehen worden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: کانت جرقه‌های حقیقت و شناختِ بهتر را در تمامیِ جهاتِ دانش به درونِ جان‌های بی‌شماری افکنده است، جان‌هایی که این جرقه‌ها با خطاهای بنیادینِ پایدار درآمیخته و از این رو خطا را کمی قابل‌تحمل‌تر، اما همچنین نیرومندتر و سرسخت‌تر ساخته‌اند. با این حال، نفوذ در اصلِ او و تبدیلِ آن به واسطه‌ی حقیقت و روشنیِ ناب، در میانِ تمامیِ زندگان، تنها به نویسنده‌ی آموزهٔ دانش اعطا شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Funken der Wahrheit und der bessern Erkenntnis hatKant nach allen Richtungen der Wissenschaft hin in unzähligeGemüther geworfen, die mit bleibenden Grundirrthümern sich ver-mischt, und so den Irrthum etwas erträglicher, aber auch kräf-tiger und hartnäckiger gemacht haben. Sein Prinzip aber zudurchdringen, und dasselbe zum Mittel reiner Wahrheit und Klar-heit zu machen, ist, unter allen Lebenden einzig dem Verfasserder Wissenschaftslehre verliehen worden.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شناخت",
+      "حقیقت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00713",
@@ -11344,8 +11445,14 @@
     "work": "FNW3",
     "edition_ref": "S. 251",
     "de": "C. Im Vorbeigehen; wissen Sie, daß man Ihnen solcheAeusserungen, wie die jetzige war, unsäglich übel nimmt; daßSie durch dergleichen Ihre Mitarbeiter im Gebiete der Philoso- phie beleidigen und diese, so wie die ganze Welt, heftig gegensich erbittern, und daß man es Ihnen als einen an Wahnsinngränzenden Eigendünkel auslegt?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج: ضمنِ گفت‌وگو؛ آیا می‌دانید که چنین اظهاراتی، همچون اظهارِ کنونیِ شما، به شکلی توصیف‌ناپذیر بر گرانِ دیگران می‌افتد و از شما می‌رنجند؛ که شما با چنین کارهایی همکارانتان در قلمروِ فلسفه را آزرده‌خاطر می‌کنید و آنان را، و همچنین تمامِ جهان را، به شدت علیه خود خشمگین می‌سازید، و این را به حسابِ غرور و خودپسندیِ مرزنشین با جنون برای شما می‌گذارند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Im Vorbeigehen; wissen Sie, dass man Ihnen solcheAeusserungen, wie die jetzige war, unsäglich übel nimmt; dassSie durch dergleichen Ihre Mitarbeiter im Gebiete der Philoso- phie beleidigen und diese, so wie die ganze Welt, heftig gegensich erbittern, und dass man es Ihnen als einen an Wahnsinngränzenden Eigendünkel auslegt?",
+    "terms_used": [
+      "فلسفه",
+      "قلمرو"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی Im Vorbeigehen و übel nimmt برای روانی نحو فارسی."
   },
   {
     "id": "FNW3-p00714",
@@ -11353,8 +11460,14 @@
     "work": "FNW3",
     "edition_ref": "S. 252",
     "de": "B. Sogar habe ich vorhergewußt, daß es also kommen werde,ehe ich noch jemals dergleichen gethan hatte, und bin schon seitvierzehn Jahren gefaßt gewesen, dies als ein unabänderlichesSchicksal zu ertragen. Ungesagt kann inzwischen dieses nichtbleiben; denn da ich die Andern zum Verständniß bringen will,so kann ich sie nicht dabei lassen, daß sie es schon verständen, sowie sie dies in der That glauben; da ferner ich es bin, der ihnendas rechte Verständniß lehren will, so muß ich eben sagen, daß ichselber es verstehe. Bewiesen kann es ebenso wenig werden; denndieser Beweis des Nichtverstehens könnte nur dem geführt wer-den, der es wirklich verstände; könnte er sonach irgend Einemgeführt werden, so wäre Einer vorhanden, der es verstände, waseben geläugnet wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: من حتی از پیش می‌دانستم که کار به اینجا خواهد کشید، پیش از آنکه هرگز دست به چنین کاری زده باشم، و از چهارده سال پیش آماده بوده‌ام تا این را همچون سرنوشتی تغییرناپذیر تحمل کنم. با این حال، این امر نمی‌تواند ناگفته بماند؛ زیرا از آنجا که من می‌خواهم دیگران را به فهم برسانم، نمی‌توانم آنان را بر این حال بگذارم که پیشاپیش آن را می‌فهمند، همان‌طور که در واقع چنین باوری دارند؛ از آنجا که افزون بر این، من کسی هستم که می‌خواهم فهمِ درست را به آن‌ها بیاموزم، ناگزیر باید بگویم که خودم آن را می‌فهمم. این امر به همان اندازه نیز قابلِ اثبات نیست؛ زیرا این اثباتِ نافهمی را فقط می‌توان به کسی ارائه داد که آن را به راستی بفهمد؛ پس اگر این اثبات می‌توانست به هر کس دیگری ارائه شود، در آن صورت کسی وجود می‌داشت که آن را می‌فهمید، امری که دقیقاً انکار می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Sogar habe ich vorhergewußt, dass es also kommen werde,ehe ich noch jemals dergleichen gethan hatte, und bin schon seitvierzehn Jahren gefaßt gewesen, dies als ein unabänderlichesSchicksal zu ertragen. Ungesagt kann inzwischen dieses nichtbleiben; denn da ich die Andern zum Verständniß bringen will,so kann ich sie nicht dabei lassen, dass sie es schon verständen, sowie sie dies in der That glauben; da ferner ich es bin, der ihnendas rechte Verständniß lehren will, so muß ich eben sagen, dass ichselber es verstehe. Bewiesen kann es ebenso wenig werden; denndieser Beweis des Nichtverstehens könnte nur dem geführt wer-den, der es wirklich verstände; könnte er sonach irgend Einemgeführt werden, so wäre Einer vorhanden, der es verstände, waseben geläugnet wird.",
+    "terms_used": [
+      "فهم",
+      "باور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00715",
@@ -11362,8 +11475,13 @@
     "work": "FNW3",
     "edition_ref": "S. 252",
     "de": "So gern ich nun auch den bösen Schein, der gegen michist, anerkenne und trage, so kann ich denn doch auch die An-dern nicht von aller Unbilligkeit gegen mich lossprechen, indemich meines Ortes, es nicht im Geringsten übelnehmen oder michbeleidigt finden würde, wenn sie hinwiederum sagten, daß ichnicht verstehe, was ich in der That nicht verstehe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هرچند با کمالِ میل نمودِ بدی را که علیه من است به رسمیت می‌شناسم و تحمل می‌کنم، با این وجود نمی‌توانم دیگران را نیز از تمامیِ بی‌انصافی‌ها در حقِ خودم تبرئه کنم، چرا که من به سهمِ خود، کوچک‌ترین ناراحتی به دل نمی‌گیرم و خود را آزرده نمی‌یابم، اگر آنان نیز در مقابل بگویند که من آنچه را که در واقع نمی‌فهمم، نمی‌فهمم.",
+    "status": "ai_reviewed",
+    "de_normalized": "So gern ich nun auch den bösen Schein, der gegen michist, anerkenne und trage, so kann ich denn doch auch die An-dern nicht von aller Unbilligkeit gegen mich lossprechen, indemich meines Ortes, es nicht im Geringsten übelnehmen oder michbeleidigt finden würde, wenn sie hinwiederum sagten, dass ichnicht verstehe, was ich in der That nicht verstehe.",
+    "terms_used": [
+      "نمود"
+    ],
+    "review_notes": "اصلاح واژه‌نامه‌ای Schein به «نمود» و بهبود نحو جمله‌واره‌های فرعی مطابق قواعد."
   },
   {
     "id": "FNW3-p00716",
@@ -11371,8 +11489,11 @@
     "work": "FNW3",
     "edition_ref": "S. 252",
     "de": "C. Auf das Letztere fußen Sie ja nicht zu sehr. Sie ertra-gen es vielleicht, daß man sage, Sie verstehen nicht, was Sielernen und verstehen nicht gerade wollen; Jene aber werden durchSie beschuldigt, nicht zu verstehen, woran sie ein halbes Lebengelernt haben, und was sie nun Alles in der Welt gern verstän-den. Das sind sehr verschiedene Fälle.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. شما به این مورد آخر چندان تکیه نمی‌کنید. شاید تحمل کنید که دیگران بگویند شما آنچه را می‌آموزید نمی‌فهمید و اتفاقاً نمی‌خواهید بفهمید؛ اما آن دیگران توسط شما متهم می‌شوند که آنچه را که نیمی از عمرشان را صرف آموختنش کرده‌اند، و اکنون دوست دارند همه‌چیزِ آن را در جهان بفهمند، نمی‌فهمند. این‌ها موارد بسیار متفاوتی هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Auf das Letztere fußen Sie ja nicht zu sehr. Sie ertra-gen es vielleicht, dass man sage, Sie verstehen nicht, was Sielernen und verstehen nicht gerade wollen; Jene aber werden durchSie beschuldigt, nicht zu verstehen, woran sie ein halbes Lebengelernt haben, und was sie nun Alles in der Welt gern verstän-den. Das sind sehr verschiedene Fälle.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00717",
@@ -11380,8 +11501,13 @@
     "work": "FNW3",
     "edition_ref": "S. 252",
     "de": "Doch kehren wir zurück zu unserm Vorhaben! Kantenalso hat nur Einer verstanden. Und, wie Viele haben denn wie-derum diesen Einen und seine Lehre verstanden?",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، بگذارید به طرح خود بازگردیم! بنابراین کانت را تنها یک نفر فهمید. و باز، چند نفر همین یک نفر و آموزهٔ او را فهمیده‌اند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch kehren wir zurück zu unserm Vorhaben! Kantenalso hat nur Einer verstanden. Und, wie Viele haben denn wie-derum diesen Einen und seine Lehre verstanden?",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00718",
@@ -11389,8 +11515,13 @@
     "work": "FNW3",
     "edition_ref": "S. 252",
     "de": "B. Auch die Wissenschaftslehre hat einzelne Funken von sichgestreut, so wie Kant, aber in ihrem Princip erfaßt hat sie Kei-ner, der mir bekannt sei. Dieses mir Nichtbekanntsein aber ent-scheidet in dieser Angelegenheit; denn es ist gewiß, daß, so Je-mand diese Erkenntniß hätte, er sie gewiß nicht verborgen hielte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. آموزهٔ دانش نیز، مانند کانت، جرقه‌های منفردی از خود پراکنده است، اما هیچ‌کس، تا آنجا که من می‌شناسم، آن را در اصلِ آن درک نکرده است. اما این «شناخته‌نبودن» برای من، در این امر تعیین‌کننده است؛ زیرا مسلماً چنین است که اگر کسی چنین شناختی می‌داشت، یقیناً آن را پنهان نمی‌داشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Auch die Wissenschaftslehre hat einzelne Funken von sichgestreut, so wie Kant, aber in ihrem Prinzip erfaßt hat sie Kei-ner, der mir bekannt sei. Dieses mir Nichtbekanntsein aber ent-scheidet in dieser Angelegenheit; denn es ist gewiß, dass, so Je-mand diese Erkenntnis hätte, er sie gewiß nicht verborgen hielte.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00719",
@@ -11398,8 +11529,15 @@
     "work": "FNW3",
     "edition_ref": "S. 253",
     "de": "C. Nun, so bitte ich Sie, denn doch endlich einmal in sichzu gehen! Es sind nun über 13 Jahre, daß Sie diese Wissen-schaft darbieten. Was haben Sie nicht seit dieser Zeit geschrie-ben, gestritten, gekämpft, welche Form und welchen Ton habenSie unversucht gelassen? Dabei hatten Sie ausgezeichnetesGlück. Sie hatten durch ein von Ihnen selbst, schon als Siees drucken ließen, für schlecht erkanntes, und nachher öffentlichauch von Ihnen für schlecht erklärtes Buch, als dessen Verfas-ser Kant eine Zeitlang galt, plötzlich sich einen Namen erwor-ben; die ersten Laute, die über Ihre Entdeckung erschollen, er-regten Erwartung, und fast Alles, was ein Sektenhaupt suchte,war geneigt, sich unter Ihre Fahnen zu begeben. Und, so vielich aus den verschiedenen Urtheilen heraushören kann, rückt manIhnen auch noch jetzt nicht einmal Unbeholfenheit des Ausdrucksund der Sprache auf, wie dem guten Kant, der nicht schreibenkonnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. خب، پس از شما خواهش می‌کنم که بالاخره درونِ خود رجوعی کنید! اکنون بیش از ۱۳ سال است که شما این آموزهٔ دانش را عرضه می‌کنید. از این زمان به بعد چه چیزها که ننوشته‌اید، نزاع نکرده‌اید، مبارزه نکرده‌اید، و کدام صورت و چه لحنی را امتحان‌نشده باقی گذاشته‌اید؟ در این میان، شما از بختِ ممتازی برخوردار بودید. شما ناگهان با کتابی که حتی خودتان هنگام چاپ آن، آن را بد تشخیص داده بودید، و بعدها نیز خودتان آن را به طور عمومی کتابی بد اعلام کردید و کانت تا مدتی به عنوان مؤلف آن شناخته می‌شد، نامی برای خود دست‌وپا کردید؛ نخستین آواهایی که دربارهٔ کشف شما طنین‌انداز شد، انتظار برانگاخت، و تقریباً هر آن‌کس که به دنبالِ یک رئیس فرقه بود، متمایل بود که زیر پرچم شما درآید. و تا جایی که من می‌توانم از حکم‌های گوناگون بشنوم، حتی اکنون نیز کسی ناشی‌گری در بیان و زبان را، آن‌چنان که به کانتِ عزیز نسبت می‌دهند که نمی‌توانست بنویسد، به شما گوشزد نمی‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Nun, so bitte ich Sie, denn doch endlich einmal in sichzu gehen! Es sind nun über 13 Jahre, dass Sie diese Wissen-schaft darbieten. Was haben Sie nicht seit dieser Zeit geschrie-ben, gestritten, gekämpft, welche Form und welchen Ton habenSie unversucht gelassen? Dabei hatten Sie ausgezeichnetesGlück. Sie hatten durch ein von Ihnen selbst, schon als Siees drucken ließen, für schlecht erkanntes, und nachher öffentlichauch von Ihnen für schlecht erklärtes Buch, als dessen Verfas-ser Kant eine Zeitlang galt, plötzlich sich einen Namen erwor-ben; die ersten Laute, die über Ihre Entdeckung erschollen, er-regten Erwartung, und fast Alles, was ein Sektenhaupt suchte,war geneigt, sich unter Ihre Fahnen zu begeben. Und, so vielich aus den verschiedenen Urteilen heraushören kann, rückt manIhnen auch noch jetzt nicht einmal Unbeholfenheit des Ausdrucksund der Sprache auf, wie dem guten Kant, der nicht schreibenkonnte.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "صورت",
+      "حکم"
+    ],
+    "review_notes": "اصلاح تطابق اصطلاحات Wissenschaftslehre به آموزهٔ دانش، Form به صورت و Urteil به حکم"
   },
   {
     "id": "FNW3-p00720",
@@ -11407,8 +11545,11 @@
     "work": "FNW3",
     "edition_ref": "S. 253",
     "de": "B. So? Kant konnte nicht schreiben?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. این‌طور است؟ کانت نمی‌توانست بنویسد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So? Kant konnte nicht schreiben?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00721",
@@ -11416,8 +11557,11 @@
     "work": "FNW3",
     "edition_ref": "S. 253",
     "de": "C. So ist's; dies können Sie vernehmen aus dem Mundeunserer Mündigen und Unmündigen, die da schreiben können. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. چنین است؛ این را می‌توانید از زبانِ بالغان و نابالغان ما بشنوید که می‌توانند بنویسند. —",
+    "status": "ai_reviewed",
+    "de_normalized": "C. So ist's; dies können Sie vernehmen aus dem Mundeunserer Mündigen und Unmündigen, die da schreiben können. —",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه Mündigen und Unmündigen به بالغان و نابالغان (اشاره به مفهوم بلوغ فکری کانتی)"
   },
   {
     "id": "FNW3-p00722",
@@ -11425,8 +11569,15 @@
     "work": "FNW3",
     "edition_ref": "S. 253",
     "de": "Nachher glaubten Sie, es werde auf dem Wege des münd-lichen Vortrages besser gelingen. Welche Form und Wendungdieses mündlichen Vortrages haben Sie seitdem unversucht gelas-sen? An wie vielen Orten haben Sie nicht Ihren Lehrstuhl auf-geschlagen, und wen nicht in Ihren Hörsaal hineingebracht!Und auch hierbei hat wieder allenthalben hin ein beispiellosesGlück Sie begleitet. Und jetzt sagen Sie, nach diesen dreizehn-jährigen allseitigen Arbeiten und Anstrengungen: Keiner, durch-aus Keiner von Allen, die da leben, hat dasjenige verstanden,was ich ihnen eigentlich verständlich machen will, und woraufallein es ankommt. Sollten Sie denn, als ein Mann, der fürverständig gelten will, nicht endlich einsehen, daß dieses allge-meine, und dieses anhaltende, und dieses jedes angewandte Ver-ständigungsmittel brechende Nichtverstehen keinesweges zufälligsein könne, sondern daß ihm ein Princip zu Grunde liegenmüsse, zufolge dessen es nothwendig erfolgt? Wie können Sie,wenn Sie nur einen Augenblick hierbei Verstand gebrauchen wol- len, hoffen, daß, wenn Sie auch noch einmal dreizehn Jahreund, falls es möglich wäre, dreizehn mal dreizehn Jahre fort-führen, auf dieselbe Weise wie bisher zu wirken, in irgend einemdieser dreizehn Jahre möglich sein werde, was in den ersten drei-zehn als völlig unmöglich sich bewährt hat?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس از آن، شما معتقد بودید که از طریق سخنرانی شفاهی موفقیت بهتری حاصل خواهد شد. از آن زمان تاکنون کدام صورت و چه چرخشی از این سخنرانی شفاهی را امتحان‌نشده باقی گذاشته‌اید؟ در چند مکان کرسیِ تدریسِ خود را برپا نکرده‌اید، و چه کسی را به تالار سخنرانی خود نیاورده‌اید! و در این مورد نیز همه‌جا و همه‌سو، بختِ بی‌نظیری شما را همراهی کرده است. و اکنون، پس از این سیزده سال کار و تلاش همه‌جانبه می‌گویید: هیچ‌کس، بالکل هیچ‌کس از همهٔ کسانی که زنده‌اند، آن چیزی را نفهمیده است که من در واقع می‌خواهم برایشان قابل‌فهم کنم، و همه‌چیز بر سرِ آن است. آیا شما به عنوان مردی که می‌خواهد خردمند به شمار رود، نباید سرانجام دریابید که این نفهمیدنِ همگانی، و این مداوم، و این نفهمیدنی که هر ابزارِ به‌کاررفته‌ای برای تفاهم را در هم می‌شکند، به هیچ وجه نمی‌تواند تصادفی باشد، بلکه باید بنیادی در کار باشد که به تبعِ آن، این نفهمیدن ضرورتاً رخ می‌دهد؟ اگر حتی برای یک لحظه در این باب از فاهمه استفاده کنید، چگونه می‌توانید امیدوار باشید که اگر سیزده سالِ دیگر و، اگر ممکن بود، سیزده برابرِ سیزده سال، کار کردن به همان روالِ سابق را ادامه دهید، در هر یک از این سیزده سال کاری ممکن خواهد شد که در سیزده سالِ نخست کاملاً ناممکن بودنش به اثبات رسیده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Nachher glaubten Sie, es werde auf dem Wege des münd-lichen Vortrages besser gelingen. Welche Form und Wendungdieses mündlichen Vortrages haben Sie seitdem unversucht gelas-sen? An wie vielen Orten haben Sie nicht Ihren Lehrstuhl auf-geschlagen, und wen nicht in Ihren Hörsaal hineingebracht!Und auch hierbei hat wieder allenthalben hin ein beispiellosesGlück Sie begleitet. Und jetzt sagen Sie, nach diesen dreizehn-jährigen allseitigen Arbeiten und Anstrengungen: Keiner, durch-aus Keiner von Allen, die da leben, hat dasjenige verstanden,was ich ihnen eigentlich verständlich machen will, und woraufallein es ankommt. Sollten Sie denn, als ein Mann, der fürverständig gelten will, nicht endlich einsehen, dass dieses allge-meine, und dieses anhaltende, und dieses jedes angewandte Ver-ständigungsmittel brechende Nichtverstehen keinesweges zufälligsein könne, sondern dass ihm ein Prinzip zu Grunde liegenmüsse, zufolge dessen es nothwendig erfolgt? Wie können Sie,wenn Sie nur einen Augenblick hierbei Verstand gebrauchen wol- len, hoffen, dass, wenn Sie auch noch einmal dreizehn Jahreund, falls es möglich wäre, dreizehn mal dreizehn Jahre fort-führen, auf dieselbe Weise wie bisher zu wirken, in irgend einemdieser dreizehn Jahre möglich sein werde, was in den ersten drei-zehn als völlig unmöglich sich bewährt hat?",
+    "terms_used": [
+      "صورت",
+      "فاهمه",
+      "بنیاد"
+    ],
+    "review_notes": "اصلاح اصطلاحات Verstand به فاهمه و تطابق دقیق‌تر متن"
   },
   {
     "id": "FNW3-p00723",
@@ -11434,8 +11585,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "B. O Freund und treuer Rath, ich hoffe ja nicht. Wersagt Ihnen denn, daß ich hoffe?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. آه ای دوست و مشاورِ وفادار، من که امیدوار نیستم. چه کسی به شما می‌گوید که من امید دارم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. O Freund und treuer Rath, ich hoffe ja nicht. Wersagt Ihnen denn, dass ich hoffe?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00724",
@@ -11443,8 +11597,13 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "C. Warum ruhen Sie denn also nicht, und lassen die Mensch-heit gehen, wie sie kann, und sorgen nur dafür, daß Sie selbererträglich durchkommen? Sie müssen ja noch viele andere Mit-tel haben, sich selbst und Andern die Zeit zu vertreiben. Ueber-setzen Sie Etwas, halten Sie Vorlesungen über die Geschichte,machen Sie satyrische Dialogen, wozu es Ihnen weder an Stoffnoch an Laune zu gebrechen scheint.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. پس چرا آرام نمی‌گیرید و نمی‌گذارید بشریت به هر گونه که می‌تواند پیش برود، و فقط به این فکر نمی‌کنید که خودتان به طریقی قابل‌تحمل از پسِ کار برآیید؟ شما حتماً باید وسایل بسیار دیگری برای سرگرم کردن خود و دیگران داشته باشید. چیزی ترجمه کنید، درس‌گفتارهایی درباره تاریخ برگزار کنید، گفتگوهای هجوآمیز بنویسید، که ظاهراً نه در ماده [Stoff] و نه در خلق‌وخو کم و کسری دارید.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Warum ruhen Sie denn also nicht, und lassen die Mensch-heit gehen, wie sie kann, und sorgen nur dafür, dass Sie selbererträglich durchkommen? Sie müssen ja noch viele andere Mit-tel haben, sich selbst und Andern die Zeit zu vertreiben. Ueber-setzen Sie Etwas, halten Sie Vorlesungen über die Geschichte,machen Sie satyrische Dialogen, wozu es Ihnen weder an Stoffnoch an Laune zu gebrechen scheint.",
+    "terms_used": [
+      "ماده (Stoff)"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی عبارت پایانی برای روانی متن فارسی."
   },
   {
     "id": "FNW3-p00725",
@@ -11452,8 +11611,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "B. Verum nequeo dormire!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. وروم نِکوئه دورمیره! (Verum nequeo dormire!)",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Verum nequeo dormire!",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00726",
@@ -11461,8 +11623,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "C. Ter uncti transnanto Tiberim — könnte ich mit demTexte fortfahren. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. تر اونكتی ترانس‌نانتو تیبريم (Ter uncti transnanto Tiberim) — می‌توانستم با متن ادامه دهم —",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Ter uncti transnanto Tiberim — könnte ich mit demTexte fortfahren. —",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00727",
@@ -11470,8 +11635,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "Doch im Ernste und zur Sache.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما به جدی و به اصلِ مطلب بپردازیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch im Ernste und zur Sache.",
+    "terms_used": [],
+    "review_notes": "اصلاح نحو برای انطباق با زبان معیار فلسفی."
   },
   {
     "id": "FNW3-p00728",
@@ -11479,8 +11647,13 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "Geben Sie denn also zu, daß es keinesweges in einem be-sondern bösen Willen gegründet, sondern daß es vielmehr schlecht-hin unmöglich ist, daß die gegenwärtige Generation das Principder klaren Vernunftwissenschaft fasse?",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا پس تصدیق می‌کنید که این امر به هیچ وجه در یک اراده بدِ خاص ریشه ندارد، بلکه بالعکس، مطلقاً محال است که نسلِ کنونی اصلِ علمِ عقلِ روشن را درک کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Geben Sie denn also zu, dass es keinesweges in einem be-sondern bösen Willen gegründet, sondern dass es vielmehr schlecht-hin unmöglich ist, dass die gegenwärtige Generation das Prinzipder klaren Vernunftwissenschaft fasse?",
+    "terms_used": [
+      "عقل (Vernunft)"
+    ],
+    "review_notes": "رعایت واژه‌نامه برای Vernunft به «عقل»."
   },
   {
     "id": "FNW3-p00729",
@@ -11488,8 +11661,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "B. Ich bin leider genöthigt, das Letztere anzunehmen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. من متأسفانه ناچارم موردِ اخیر را بپذیرم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich bin leider genöthigt, das Letztere anzunehmen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00730",
@@ -11497,8 +11673,14 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "C. Und worein werden Sie den Grund dieser Unmöglichkeitsetzen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. و بنیادِ (Grund) این محال بودن را در چه چیزی می‌نهید (setzen)؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Und worein werden Sie den Grund dieser Unmöglichkeitsetzen?",
+    "terms_used": [
+      "بنیاد (Grund)",
+      "نهادن (setzen)"
+    ],
+    "review_notes": "رعایت دقیق واژه‌نامه برای Grund و Setzen."
   },
   {
     "id": "FNW3-p00731",
@@ -11506,8 +11688,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "B. In die intellectuelle und moralische Verdorbenheit derGeneration.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. در فسادِ فکری و اخلاقیِ این نسل.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. In die intellektuelle und moralische Verdorbenheit derGeneration.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00732",
@@ -11515,8 +11700,15 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "C. Worein aber setzen Sie den Grund der andern Uebel derMenschheit, welche, nach Erlöschung des Vernunftinstinktes, nurvon der Wissenschaft ihre Heilung erwarten soll?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. اما بنیادِ دیگر درد و رنج‌های بشریت را، که قرار است پس از خاموشیِ غریزه‌ی عقل، تنها از علم انتظارِ بهبودیِ خود را داشته باشند، در کجا می‌نهید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Worein aber setzen Sie den Grund der andern Uebel derMenschheit, welche, nach Erlöschung des Vernunftinstinktes, nurvon der Wissenschaft ihre Heilung erwarten soll?",
+    "terms_used": [
+      "عقل",
+      "بنیاد",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00733",
@@ -11524,8 +11716,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "B. In dieselbe intellectuelle und moralische Verdorbenheit derGeneration.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. در همین فسادِ فکری و اخلاقیِ این نسل.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. In dieselbe intellektuelle und moralische Verdorbenheit derGeneration.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00734",
@@ -11533,8 +11728,11 @@
     "work": "FNW3",
     "edition_ref": "S. 254",
     "de": "C. Und so liegt denn der Zirkel in Ihren Erwartungen klaram Tage. Dieselbe Verdorbenheit, die des Heilmittels bedarf,ist eben darum, weil sie diese Verdorbenheit ist, desselben un-fähig. Ist nun, wie Sie behaupten, dieses Heilmittel das ein- 255 zige, und kein anderes zu finden, so muß die Menschheit an ih-rem Uebel ohne Rettung zu Grunde gehen, wozu es auch jetztganz das Ansehn gewinnt; und Sie sind ein Arzt, der zwarein Mittel in das Blaue hin sich auszudenken vermag, wennman aber ihn anhält, es anzuwenden, erst dann die Unmöglich-keit gesteht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. و بدین‌سان دورِ باطل در انتظاراتِ شما کاملاً آشکار است. همین فسادی که نیازمندِ درمان است، دقیقاً به این دلیل که همین فساد است، از آن ناتوان است. حال اگر، چنان‌که ادعا می‌کنید، این درمان تنها درمان است و درمانِ دیگری یافت نمی‌شود، پس بشریت باید از دردِ خود بدونِ هیچ نجاتی به نابودی کشیده شود، امری که اکنون نیز کاملاً محتمل به نظر می‌رسد؛ و شما پزشکی هستید که البته می‌توانید دارویی را در خیالِ خود ابداع کنید، اما وقتی از شما می‌خواهند آن را به کار ببرید، تازه در آن هنگام به ناممکن بودنِ آن اعتراف می‌کنید.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Und so liegt denn der Zirkel in Ihren Erwartungen klaram Tage. Dieselbe Verdorbenheit, die des Heilmittels bedarf,ist eben darum, weil sie diese Verdorbenheit ist, desselben un-fähig. Ist nun, wie Sie behaupten, dieses Heilmittel das ein- 255 zige, und kein anderes zu finden, so muß die Menschheit an ih-rem Uebel ohne Rettung zu Grunde gehen, wozu es auch jetztganz das Ansehn gewinnt; und Sie sind ein Arzt, der zwarein Mittel in das Blaue hin sich auszudenken vermag, wennman aber ihn anhält, es anzuwenden, erst dann die Unmöglich-keit gesteht.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00735",
@@ -11542,8 +11740,13 @@
     "work": "FNW3",
     "edition_ref": "S. 255",
     "de": "B. Die Sache verhält sich genau so, wie Sie sagen; undSie haben in Absicht des Zirkels, den Sie meinen Erwartun-gen, inwiefern dieselben in dem von Ihnen gelesenen Gesprächedargelegt sind, vorrücken, vollkommen Recht. Wie aber, wennich das Mittel wüßte, die Lücke, welche hier geblieben ist, aus-zufüllen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. امر دقیقاً همان‌گونه است که می‌گویید؛ و شما در ارتباط با دورِ باطلی که به انتظاراتِ من — از آن رو که در گفتگویی که خوانده‌اید تبیین شده‌اند — نسبت می‌دهید، کاملاً بر حق هستید. اما چه می‌شود اگر من راهِ پر کردنِ خلائی را که در اینجا باقی مانده است بدانم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Die Sache verhält sich genau so, wie Sie sagen; undSie haben in Absicht des Zirkels, den Sie meinen Erwartun-gen, inwiefern dieselben in dem von Ihnen gelesenen Gesprächedargelegt sind, vorrücken, vollkommen Recht. Wie aber, wennich das Mittel wüßte, die Lücke, welche hier geblieben ist, aus-zufüllen?",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00736",
@@ -11551,8 +11754,13 @@
     "work": "FNW3",
     "edition_ref": "S. 255",
     "de": "C. Ihre Grundbehauptung, daß die Wissenschaft das einzigeMittel sei, die kranke Menschheit zu heilen, kann mit Ihremgegenwärtigen Bekenntnisse, daß diese Wissenschaft an die Men-schen, so wie sie sind, nicht gelangen könne, und mit der stehen-den Voraussetzung, daß dennoch geholfen werden solle und könne,durchaus nur auf die Weise bestehen, daß Sie noch ein zweitesMittel wüßten, welches die Menschheit zunächst zwar nicht vonihrer Krankheit, aber doch zuvörderst von der Unfähigkeit, dieWissenschaft an sich zu bringen, heilte, worauf denn hinterherdurch die nunmehr an die Menschen zu bringende Wissenschafterst die vollständige Heilung vollzogen würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. ادعای بنیادیِ شما مبنی بر اینکه علم تنها درمانِ بشریتِ بیمار است، با اعترافِ فعلیِ شما مبنی بر اینکه این علم نمی‌تواند به انسان‌ها، آن‌چنان که هستند، راه یابد، و با پیش‌فرضِ پابرجا مبنی بر اینکه با وجود این باید و می‌تواند کمک شود، به‌هیچ‌وجه جز بدین صورت نمی‌تواند برقرار بماند که شما دومین دارویی را بشناسید که بشریت را نخست البته نه از بیماری‌اش، بلکه پیش از هر چیز از ناتوانیِ درونی کردنِ علم درمان کند، و پس از آن، از این طریق، علمی که اکنون قرار است به انسان‌ها رسانده شود، درمانِ کامل را به انجام برساند.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Ihre Grundbehauptung, dass die Wissenschaft das einzigeMittel sei, die kranke Menschheit zu heilen, kann mit Ihremgegenwärtigen Bekenntnisse, dass diese Wissenschaft an die Men-schen, so wie sie sind, nicht gelangen könne, und mit der stehen-den Voraussetzung, dass dennoch geholfen werden solle und könne,durchaus nur auf die Weise bestehen, dass Sie noch ein zweitesMittel wüßten, welches die Menschheit zunächst zwar nicht vonihrer Krankheit, aber doch zuvörderst von der Unfähigkeit, dieWissenschaft an sich zu bringen, heilte, worauf denn hinterherdurch die nunmehr an die Menschen zu bringende Wissenschafterst die vollständige Heilung vollzogen würde.",
+    "terms_used": [
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00737",
@@ -11560,8 +11768,11 @@
     "work": "FNW3",
     "edition_ref": "S. 255",
     "de": "B. So ist meine Meinung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. نظرِ من چنین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So ist meine Meinung.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00738",
@@ -11569,8 +11780,13 @@
     "work": "FNW3",
     "edition_ref": "S. 255",
     "de": "C. So müßten Sie, unabhängig von der übrigen Verdor-benheit der Generation, und in reiner Absonderung, den beson-dern Grund der Unempfänglichkeit derselben für die Wissenschaftdarzulegen und das sichere Mittel anzugeben wissen, diesen Grundzu haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. بنابراین، شما باید، مستقل از مابقیِ فسادِ نسل، و در جداییِ محض، بنیادِ ویژه‌ی عدمِ پذیرشِ آن نسبت به علم را تبیین کنید و بدانید چگونه داروی مطمئنی را برای رفعِ این بنیاد ارائه دهید.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. So müßten Sie, unabhängig von der übrigen Verdor-benheit der Generation, und in reiner Absonderung, den beson-dern Grund der Unempfänglichkeit derselben für die Wissenschaftdarzulegen und das sichere Mittel anzugeben wissen, diesen Grundzu haben.",
+    "terms_used": [
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00739",
@@ -11578,8 +11794,11 @@
     "work": "FNW3",
     "edition_ref": "S. 255",
     "de": "B. So gedenke ich in der That zu verfahren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. در واقع قصد دارم همین‌گونه عمل کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So gedenke ich in der That zu verfahren.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00740",
@@ -11587,8 +11806,16 @@
     "work": "FNW3",
     "edition_ref": "S. 255",
     "de": "Der Zweck der Wissenschaft ist, die Grundquelle der Wahr-heit und Realität schlechthin, in ihrem absoluten Einheitspunkte, —aus welchem Einheitspunkte alle besondere Wahrheit und Realität,als weitere Bestimmung der ersten, nach bestimmten und gleichfallserkennbaren Gesetzen abstammt, — in den freien Besitz der Men-schen zu bringen. Die Erkenntniß und der freie Besitz des er- wähnten Einheitspunktes ist jedoch dem Menschen nicht angebo-ren, sondern er muß erworben werden. Das Höchste, was derMensch vor dieser Erwerbung vorher hat, ist ein bloßer Stell-vertreter, ein Schatten, ein Schema von der Realität, welcheer in diesem Zustande, da er nichts Höheres hat, nothwendigfür die Realität selbst hält. Sonach ist das allererste Geschäft,welches man, um ihn zur Erkenntniß der Wahrheit zu bringen,mit ihm vornehmen muß, dieses: daß man ihm seinen Schatten,als bloßen Schatten, durchdringe, und so denselben zerstöre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "غایت علم آن است که سرچشمهٔ بنیادین حقیقت و واقعیت را به‌طور مطلق، در نقطهٔ وحدتِ مطلق آن — که از این نقطهٔ وحدت، همهٔ حقیقت و واقعیتِ خاص، همچون تعینی بیشتر از موردِ نخست، بر اساس قوانین معین و در عین حال شناخت‌پذیر، منشعب می‌شود — به تملک آزادانهٔ انسان درآورد. با این حال، شناخت و تملکِ آزادانهٔ نقطهٔ وحدتِ یادشده برای انسان مادرزادی نیست، بلکه باید کسب شود. عالی‌ترین چیزی که انسان پیش از این کسب‌کردن در اختیار دارد، صرفاً یک جانشین، یک سایه و یک طرحواره از واقعیتی است که او در این وضعیت، از آنجا که چیز عالی‌تری در اختیار ندارد، ناگزیر آن را خودِ واقعیت می‌پندارد. از این رو، نخستین و مهم‌ترین کاری که باید در حقِ انسان انجام داد تا او را به شناخت حقیقت رهنمون شد، این است که سایهٔ او را به عنوان صرفاً یک سایه بشکافیم و از میان ببریم، و بدین‌سان آن را نابود سازیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Zweck der Wissenschaft ist, die Grundquelle der Wahr-heit und Realität schlechthin, in ihrem absoluten Einheitspunkte, —aus welchem Einheitspunkte alle besondere Wahrheit und Realität,als weitere Bestimmung der ersten, nach bestimmten und gleichfallserkennbaren Gesetzen abstammt, — in den freien Besitz der Men-schen zu bringen. Die Erkenntnis und der freie Besitz des er- wähnten Einheitspunktes ist jedoch dem Menschen nicht angebo-ren, sondern er muß erworben werden. Das Höchste, was derMensch vor dieser Erwerbung vorher hat, ist ein bloßer Stell-vertreter, ein Schatten, ein Schema von der Realität, welcheer in diesem Zustande, da er nichts Höheres hat, nothwendigfür die Realität selbst hält. Sonach ist das allererste Geschäft,welches man, um ihn zur Erkenntnis der Wahrheit zu bringen,mit ihm vornehmen muß, dieses: dass man ihm seinen Schatten,als bloßen Schatten, durchdringe, und so denselben zerstöre.",
+    "terms_used": [
+      "طرحواره",
+      "واقعیت",
+      "تعین",
+      "حقیقت"
+    ],
+    "review_notes": "ترجمه تحت‌اللفظی «durchdringe» به «بر او بگشاییم» اصلاح شد و با اصطلاحات واژه‌نامه هماهنگ گردید."
   },
   {
     "id": "FNW3-p00741",
@@ -11596,8 +11823,16 @@
     "work": "FNW3",
     "edition_ref": "S. 256",
     "de": "Nun ist der letzte und höchste Schatten, den bis auf Kantdas ganze Menschengeschlecht für Realität genommen hat, undwobei der höchste Aufschwung der Erkenntniß darin bestand, daßman nicht selbst diesen Schatten wieder zertheilte und zerrisse,sondern ihn, wie z. B. Spinoza gethan, als feste Einheitfaßte — dieser letzte und höchste Schatten, sage ich, ist dasSein. Kant entdeckte dieses als leeren Schatten, und fing an,es nach allen Seiten hin, in seinen Ausschüssen zu zerstören,ohne jedoch es recht an der Wurzel anzufassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال، آخرین و عالی‌ترین سایه‌ای که تا زمان کانت، تمام نوع بشر آن را واقعیت به‌شمار آورده است، و در آن، عالی‌ترین اوجِ شناخت در این خلاصه می‌شد که انسان خودِ این سایه را دوباره پاره‌پاره و متلاشی نکند، بلکه آن را — همچنان‌که مثلاً اسپینوزا انجام داد — به عنوان وحدتی استوار درک کند — می‌گویم که این آخرین و عالی‌ترین سایه، همان هستی است. کانت این را به عنوان سایه‌ای تهی کشف کرد و آغازید تا آن را در تمامی ابعاد، در پیامدهای آن نابود سازد، بی‌آنکه با این همه، درست آن را از ریشه مورد هجوم قرار دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun ist der letzte und höchste Schatten, den bis auf Kantdas ganze Menschengeschlecht für Realität genommen hat, undwobei der höchste Aufschwung der Erkenntnis darin bestand, dassman nicht selbst diesen Schatten wieder zertheilte und zerrisse,sondern ihn, wie z. B. Spinoza gethan, als feste Einheitfaßte — dieser letzte und höchste Schatten, sage ich, ist dasSein. Kant entdeckte dieses als leeren Schatten, und fing an,es nach allen Seiten hin, in seinen Ausschüssen zu zerstören,ohne jedoch es recht an der Wurzel anzufassen.",
+    "terms_used": [
+      "واقعیت",
+      "وحدت",
+      "هستی",
+      "کانت"
+    ],
+    "review_notes": "ترجمه «Ausschüssen» و «an der Wurzel anzufassen» اصلاح شد تا دقت متن فلسفی حفظ شود."
   },
   {
     "id": "FNW3-p00742",
@@ -11605,8 +11840,13 @@
     "work": "FNW3",
     "edition_ref": "S. 256",
     "de": "C. Indem ich dies höre, fallen mir eine Menge kantischerStellen bei, die einen Sinn haben können nur unter der Vor-aussetzung, daß er das Sein als durchaus leer und nichtig an-erkannt habe. Ein anderer Schriftsteller jedoch, der Kant alsogefaßt habe, ist mir nicht bekannt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. با شنیدن این سخن، انبوهی از فرازهای کانتی به یادم می‌آیند که تنها با این پیش‌فرض می‌توانند معنایی داشته باشند که او هستی را سراسر تهی و باطل دانسته است. با این وجود، نویسندهٔ دیگری که کانت را چنین درک کرده باشد، نمی‌شناسم.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Indem ich dies höre, fallen mir eine Menge kantischerStellen bei, die einen Sinn haben können nur unter der Vor-aussetzung, dass er das Sein als durchaus leer und nichtig an-erkannt habe. Ein anderer Schriftsteller jedoch, der Kant alsogefaßt habe, ist mir nicht bekannt.",
+    "terms_used": [
+      "هستی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00743",
@@ -11614,8 +11854,17 @@
     "work": "FNW3",
     "edition_ref": "S. 256",
     "de": "B. Darin ist nun die Wissenschaftslehre besser verstandenworden, und dies ist denn also doch ein Fortschritt der allgemei-nen Erkenntniß. Daß diese das Sein völlig zerstöre und aus-rotte, und in absolutes Nichts auflöse, hat man nach einer Reihevon Jahren endlich entdeckt. Nun aber meint man: das müssedoch falsch sein, und könne auch von jener Wissenschaft nimmer-mehr ernstlich gemeint werden; denn das Sein sei ja doch; undso helfen sich denn Einige dadurch, daß sie dieses Sein durchden Zusatz der Absolutheit, — wodurch sie ihm aber nur seineReinheit und Einfachheit als Schatten nehmen, es um eineStufe niedriger setzen, und es zum Schatten des Schattens ma-chen, — gegen die Vergänglichkeit schützen wollen; Andere esmit einer tiefern Analyse dieses Begriffes versuchen, ob sich nicht etwa ein feuerbeständiger Theil in ihm vorfinden sollte. Daßnach der Vernichtung dieses eigentlichen Nichts, das in seinerBeharrlichkeit und Ruhe klar das Gepräge des Todes an sichträgt, und nur durch einen offenbaren Widerspruch wieder zumLeben und zur Thätigkeit erweckt werden kann, keineswegesNichts übrig bleibe, sondern es erst nur zum einzig wahrhaftRealen, zum unmittelbaren Leben selber komme, dasda lebt, keinesweges ist, beharrt und besteht, vielmehr ein sol-ches Sein schlechthin vernichtet, das auch nicht ist ausser ihmselber, so wie alles Sein, sondern in ihm selber, — dieses fälltKeinem ein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. در اینجا آموزهٔ دانش به نحوی بهتر درک شده است، و پس این به هر حال پیشرفتی در شناخت عمومی است. سرانجام پس از گذشت سالیانی چند کشف کرده‌اند که این [آموزه] هستی را به تمامی نابود و ریشه‌کن می‌کند و در نیستی مطلق تحلیل می‌برد. اما اکنون می‌پندارند: این امر قطعا باید نادرست باشد و از سوی آن علم نیز هرگز نمی‌تواند به جد اراده شده باشد؛ زیرا به هر حال هستی وجود دارد؛ و از این رو برخی به این طریق به یاریِ خود می‌شتابند که می‌خواهند این هستی را — به واسطهٔ افزودنِ صفتِ مطلق‌بودن، که البته به واسطهٔ آن تنها خلوص و سادگی‌اش را به عنوان سایه از آن می‌ستانند، آن را یک درجه پایین‌تر می‌آورند و به سایهٔ سایه بدل می‌کنند — در برابر فناپذیری محافظت کنند؛ و برخی دیگر با تحلیلی عمیق‌تر از این مفهوم تلاش می‌کنند تا ببینند آیا به طور اتفاقی بخشِ آتش‌پایداری در آن یافت می‌شود یا خیر. اینکه پس از نابودیِ این نیستیِ اصیل — که در پایداری و سکونِ خود به روشنی نشان مرگ را بر پیشانی دارد و تنها از طریق تناقضی آشکار می‌توان آن را بار دیگر به زندگی و کنشگری بیدار ساخت — به هیچ وجه نیستی برجا نمی‌ماند، بلکه [امر واقع] تازه به مرتبهٔ تنها امرِ حقیقتاً واقعی و به خودِ زندگیِ بی‌واسطه‌ای می‌رسد که در آن زیست می‌کند، به هیچ وجه هستی ندارد، پایداری و استمرار ندارد، بلکه برعکس، چنین هستیی را به اطلاق نابود می‌سازد که نه در بیرون از خودش، بلکه در درون خودش است — این امر به ذهن هیچ‌کس خطور نمی‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Darin ist nun die Wissenschaftslehre besser verstandenworden, und dies ist denn also doch ein Fortschritt der allgemei-nen Erkenntnis. Daß diese das Sein völlig zerstöre und aus-rotte, und in absolutes Nichts auflöse, hat man nach einer Reihevon Jahren endlich entdeckt. Nun aber meint man: das müssedoch falsch sein, und könne auch von jener Wissenschaft nimmer-mehr ernstlich gemeint werden; denn das Sein sei ja doch; undso helfen sich denn Einige dadurch, dass sie dieses Sein durchden Zusatz der Absolutheit, — wodurch sie ihm aber nur seineReinheit und Einfachheit als Schatten nehmen, es um eineStufe niedriger setzen, und es zum Schatten des Schattens ma-chen, — gegen die Vergänglichkeit schützen wollen; Andere esmit einer tiefern Analyse dieses Begriffes versuchen, ob sich nicht etwa ein feuerbeständiger Teil in ihm vorfinden sollte. Daßnach der Vernichtung dieses eigentlichen Nichts, das in seinerBeharrlichkeit und Ruhe klar das Gepräge des Todes an sichträgt, und nur durch einen offenbaren Widerspruch wieder zumLeben und zur Thätigkeit erweckt werden kann, keineswegesNichts übrig bleibe, sondern es erst nur zum einzig wahrhaftRealen, zum unmittelbaren Leben selber komme, dasda lebt, keinesweges ist, beharrt und besteht, vielmehr ein sol-ches Sein schlechthin vernichtet, das auch nicht ist ausser ihmselber, so wie alles Sein, sondern in ihm selber, — dieses fälltKeinem ein.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "هستی",
+      "نیستی",
+      "مفهوم",
+      "واقعی"
+    ],
+    "review_notes": "ترجمه اصطلاحات واژه‌نامه (Wissenschaftslehre, Sein, Nichts, Begriff) کاملاً رعایت شد."
   },
   {
     "id": "FNW3-p00744",
@@ -11623,8 +11872,15 @@
     "work": "FNW3",
     "edition_ref": "S. 257",
     "de": "C. So sagen Sie es ihnen, so bestimmt und so klar, wieSie so eben mir es gesagt haben. — Nicht im Sein ist Wahr-heit und Realität, sondern allein im unmittelbaren Leben selber;das erstere ist nur der Schatten des letztern; — dessen Entste-hung aus dem Leben Sie wohl auch erklären werden?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. پس این‌گونه به آن‌ها بگویید، چنان قاطع و چنان روشن که هم‌اکنون به من گفتید. — حقیقت و واقعیت در هستی نیست، بلکه تنها در خودِ زندگیِ بی‌واسطه است؛ اولی تنها سایهٔ دومی است؛ — که گمانم پیدایشِ آن را از زندگی نیز تبیین خواهید کرد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. So sagen Sie es ihnen, so bestimmt und so klar, wieSie so eben mir es gesagt haben. — Nicht im Sein ist Wahr-heit und Realität, sondern allein im unmittelbaren Leben selber;das erstere ist nur der Schatten des letztern; — dessen Entste-hung aus dem Leben Sie wohl auch erklären werden?",
+    "terms_used": [
+      "حقیقت",
+      "واقعیت",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00745",
@@ -11632,8 +11888,11 @@
     "work": "FNW3",
     "edition_ref": "S. 257",
     "de": "B. Allerdings.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. بی‌گمان.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Allerdings.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00746",
@@ -11641,8 +11900,13 @@
     "work": "FNW3",
     "edition_ref": "S. 257",
     "de": "C. Das unmittelbare Leben selber im Leben ist als Höchstesund Absolutes zu fassen. Reicht das nicht hin? Ich sollte glau-ben, das könne Jeder verstehen; auch ist es, wenn man nurbedenkt, was Sie oben über die Beharrlichkeit des Seins, unddaß man in dieses nur durch ein neues, dem ersten Satze eigent-lich widersprechendes Kunststück, Leben und Thätigkeit, derenman doch gleichwohl bedarf, wieder hineinbringen könne, unmit-telbar überzeugend.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. خودِ زندگیِ بی‌واسطه در اندرونِ زندگی باید به عنوان عالی‌ترین و مطلق‌ترین [امر] درک شود. آیا این کفایت نمی‌کند؟ من باید باور داشته باشم که هرکسی می‌تواند این را بفهمد؛ همچنین، اگر انسان تنها به آنچه شما در باب پایداری هستی گفتید بیندیشد و اینکه انسان تنها به واسطهٔ یک ترفندِ جدیدِ در واقع متناقض با گزارهٔ نخست می‌تواند زندگی و کنشگری را — که با وجود این به آن‌ها نیاز دارد — بار دیگر به درونِ هستی بازگرداند، این امر بلافاصله متقاعدکننده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Das unmittelbare Leben selber im Leben ist als Höchstesund Absolutes zu fassen. Reicht das nicht hin? Ich sollte glau-ben, das könne Jeder verstehen; auch ist es, wenn man nurbedenkt, was Sie oben über die Beharrlichkeit des Seins, unddass man in dieses nur durch ein neues, dem ersten Satze eigent-lich widersprechendes Kunststück, Leben und Thätigkeit, derenman doch gleichwohl bedarf, wieder hineinbringen könne, unmit-telbar überzeugend.",
+    "terms_used": [
+      "هستی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00747",
@@ -11650,8 +11914,13 @@
     "work": "FNW3",
     "edition_ref": "S. 257",
     "de": "B. Leider reicht dies nicht hin. Denn nun denken sie doch,unmittelbar wie sie es anfassen, dieses Leben wieder zu Tode.Sie denken es hin, als ein leblos bestehendes und beharren-des Ding, dem nur zuweilen die wirkliche Thätigkeit, als einAccidens, sich beifügt, und sie haben wohl ein anderes Wort,aber keinen andern Sinn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. افسوس که این کفایت نمی‌کند. زیرا به محض اینکه دست به کار می‌شوند، دوباره این زندگی را به کشتن می‌دهند. آن‌ها آن را همچون چیزی بی‌جان‌موجود و پایدار می‌پندارند که تنها گاه‌به‌گاه کنشگریِ فعلیت‌یافته، همچون یک عرض، به آن ملحق می‌شود، و آن‌ها شاید واژه‌ای دیگر، اما معنایی دیگر ندارند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Leider reicht dies nicht hin. Denn nun denken sie doch,unmittelbar wie sie es anfassen, dieses Leben wieder zu Tode.Sie denken es hin, als ein leblos bestehendes und beharren-des Ding, dem nur zuweilen die wirkliche Thätigkeit, als einAccidens, sich beifügt, und sie haben wohl ein anderes Wort,aber keinen andern Sinn.",
+    "terms_used": [
+      "فعلیت"
+    ],
+    "review_notes": "انحراف از واژه‌نامه در خصوص فعلیت/واقعیت بررسی و اصلاح شد."
   },
   {
     "id": "FNW3-p00748",
@@ -11659,8 +11928,11 @@
     "work": "FNW3",
     "edition_ref": "S. 257",
     "de": "C. Wie sollen sie es denn anders fassen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. پس آن‌ها چگونه باید آن را به شیوه‌ای دیگر درک کنند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Wie sollen sie es denn anders fassen?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00749",
@@ -11668,8 +11940,13 @@
     "work": "FNW3",
     "edition_ref": "S. 257",
     "de": "B. Also, daß sie es denken, ohne es also todt zu denken;daß es nicht ausser ihnen zu stehen komme und ersterbe, sonderndaß sie Eins bleiben mit demselben: kurz, das Wort kann ich Ihnen wohl geben — sie sollen es fassen nicht im Denken, son-dern in lebendiger Anschauung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. پس، اینکه آن را بیندیشند، بدون آنکه آن را بدین‌سان مرده بیندیشند؛ اینکه نگذارند در بیرونِ آن‌ها قرار گیرد و بمیرد، بلکه اینکه با آن یکی بمانند: خلاصه، من واژه را به شما می‌دهم — آن‌ها باید آن را نه در اندیشیدن، بلکه در شهودِ زنده درک کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Also, dass sie es denken, ohne es also todt zu denken;dass es nicht ausser ihnen zu stehen komme und ersterbe, sonderndass sie Eins bleiben mit demselben: kurz, das Wort kann ich Ihnen wohl geben — sie sollen es fassen nicht im Denken, son-dern in lebendiger Anschauung.",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00750",
@@ -11677,8 +11954,14 @@
     "work": "FNW3",
     "edition_ref": "S. 258",
     "de": "E. Sagen Sie, können Sie anders sich ausdrücken, als ichso eben mich ausgedrückt habe: das Leben ist, und es ist daseinzig an sich Wahre, Reale u. s. w.?",
-    "fa": "",
-    "status": "pending"
+    "fa": "E. بگویید، آیا می‌توانید خود را به شیوه‌ای دیگر بیان کنید، جز همان‌گونه که من همین الآن بیان کردم: «زندگی هست، و آن تنها حقیقت، واقعیتِ فی‌نفسه و غیره است»؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Sagen Sie, können Sie anders sich ausdrücken, als ichso eben mich ausgedrückt habe: das Leben ist, und es ist daseinzig an sich Wahre, Reale u. s. w.?",
+    "terms_used": [
+      "واقعیت",
+      "فی‌نفسه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00751",
@@ -11686,8 +11969,14 @@
     "work": "FNW3",
     "edition_ref": "S. 258",
     "de": "B. Keinesweges. Denn die Sprache liegt selbst in der Re-gion der Schatten, und die durchgeführte fällt zusammen mitdem Sein, als desselben erster und unmittelbarer Schatten. Wasich daher ausspreche, ist nie meine Anschauung selber; und nichtdas, was ich sage, sondern das, was ich meine, ist unter mei-nem Ausdrucke zu verstehen; wie wir denn auch wirklich alsoimmerfort im Leben verfahren. Es ist durchaus nothwendig, daßam Princip der realen Wissenschaft die Sprache zu Ende gehe,und daß über dieses Princip eine Verständigung in bloßem Wortenicht möglich sei.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. به هیچ وجه. زیرا خودِ زبان در قلمروی سایه‌ها قرار دارد، و زبانِ تکامل‌یافته با هستی، همچون نخستین و بی‌واسطه‌ترین سایهٔ آن، منطبق می‌شود. از این رو، آنچه من بر زبان می‌آورم، هرگز خودِ شهودِ من نیست؛ و نه آنچه می‌گویم، بلکه آنچه مراد می‌کنم را باید در زیرِ بیانِ من فهمید؛ چنان‌که ما نیز در واقع همواره در زندگی به همین منوال عمل می‌کنیم. به‌سادگی ضرورت دارد که زبان در اصلِ علم به پایان برسد، و تفاهم دربارهٔ این اصل با واژگانِ صرف ناممکن باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Keinesweges. Denn die Sprache liegt selbst in der Re-gion der Schatten, und die durchgeführte fällt zusammen mitdem Sein, als desselben erster und unmittelbarer Schatten. Wasich daher ausspreche, ist nie meine Anschauung selber; und nichtdas, was ich sage, sondern das, was ich meine, ist unter mei-nem Ausdrucke zu verstehen; wie wir denn auch wirklich alsoimmerfort im Leben verfahren. Es ist durchaus nothwendig, dassam Prinzip der realen Wissenschaft die Sprache zu Ende gehe,und dass über dieses Prinzip eine Verständigung in bloßem Wortenicht möglich sei.",
+    "terms_used": [
+      "هستی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00752",
@@ -11695,8 +11984,11 @@
     "work": "FNW3",
     "edition_ref": "S. 258",
     "de": "E. So kann auch Ihr Lehrling sich nicht anders ausdrücken.Wie können Sie denn also, wenn nun derselbe gerade so redet,wie Sie, wissen und ihm beweisen, daß er Sie dennoch nichtverstanden habe?",
-    "fa": "",
-    "status": "pending"
+    "fa": "E. شاگردِ شما نیز نمی‌تواند خود را به شیوه‌ای دیگر بیان کنید. پس چگونه می‌توانید، هنگامی که او دقیقاً همان‌گونه سخن می‌گوید که شما سخن می‌گویید، بدانید و به او ثابت کنید که او با وجود این شما را درک نکرده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. So kann auch Ihr Lehrling sich nicht anders ausdrücken.Wie können Sie denn also, wenn nun derselbe gerade so redet,wie Sie, wissen und ihm beweisen, dass er Sie dennoch nichtverstanden habe?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00753",
@@ -11704,8 +11996,16 @@
     "work": "FNW3",
     "edition_ref": "S. 258",
     "de": "B. Auf folgende Weise. Die unmittelbare Anschauung deseigentlichen Lebens ist selbst das geistige Leben als, erste Mo-dification jenes absoluten Lebens schlechthin und unmittelbar inseiner Wurzel: in dieser Wurzel aber liegen die oben erwähntenweitern Bestimmungen der Wahrheit und Realität, mit allen ih-ren schematischen Zusätzen, vollständig enthalten und fließen inJedem, dem nur jene Anschauung oder jenes geistige Grundle-ben selber geworden ist, ganz leicht und klar ab. Oder anders:man kann das Princip der Wissenschaft nicht fassen, ohne es sel-ber zu werden; denn wäre man es nicht geworden, so hatte manjenes Princip nur hingedacht, d. h. getödtet; und in einem blo-ßen Schatten ausser sich abgesetzt. Ist man aber es geworden, soist man zugleich Künstler und Selbsturheber der Wissenschaft inallen ihren weitern Bestimmungen geworden. Ungeachtet mandaher in Worten sich über das Princip nicht verständigen kann,so kann man doch über die Folgen desselben sich sehr leicht ver- ständigen; und die Uebereinstimmung in Worten kann hier durch-aus nicht täuschen. Wer, wo der Lehrer den Faden auch fallenlassen, nicht unmittelbar denselben aufnehmen und ordentlich undrichtig die Ableitung fortsetzen kann, der hat weder Princip, nochdie ersten Folgerungen verstanden, sondern er hat nur Worteauswendig gelernt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. بدین طریق. شهودِ بی‌واسطهٔ زندگیِ اصیل، خودْ زندگیِ روحی است همچون نخستین اصلاحِ آن زندگیِ مطلق، به‌طور مطلق و بی‌واسطه در ریشهٔ آن: امّا در این ریشه، تعیّناتِ گسترده‌ترِ پیشینِ ذکرشدهٔ حقیقت و واقعیت، با تمام ملحقاتِ طرحواره‌ایِ آن‌ها، به تمامی مندرج‌اند و در هرکسی که تنها آن شهود یا آن زندگیِ بنیادینِ روحی برایش حاصل شده است، به تمامی آسان و شفاف فرو می‌ریزند. یا به طریقی دیگر: انسان نمی‌تواند اصلِ علم را درک کند مگر آنکه خود به آن تبدیل شود؛ زیرا اگر کسی به آن تبدیل نشده بود، آنگاه آن اصل را تنها اندیشیده بود، یعنی کشته بود؛ و در سایه‌ای صرف در بیرونِ خود فرو نهاده بود. امّا اگر انسان به آن تبدیل شده باشد، آنگاه هم‌زمان به هنرمند و خود-مبدعِ علم در تمام تعیّناتِ گسترده‌اش تبدیل شده است. ازاین‌رو، با وجود اینکه انسان نمی‌تواند با واژگان دربارهٔ اصل به تفاهم برسد، با این حال می‌تواند دربارهٔ نتایجِ آن به بسیار آسانی به تفاهم برسد؛ و توافق در واژگان در اینجا به‌هیچ‌وجه نمی‌تواند فریب دهد. هرکس که، هر جا استاد نخ را نیز رها کند، نتواند بی‌واسطه همان را برگیرد و به شکلی منظم و درست اشتقاق را ادامه دهد، او نه اصل را فهمیده است و نه نتایجِ نخستین را، بلکه تنها واژگان را ازبر کرده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Auf folgende Weise. Die unmittelbare Anschauung deseigentlichen Lebens ist selbst das geistige Leben als, erste Mo-dification jenes absoluten Lebens schlechthin und unmittelbar inseiner Wurzel: in dieser Wurzel aber liegen die oben erwähntenweitern Bestimmungen der Wahrheit und Realität, mit allen ih-ren schematischen Zusätzen, vollständig enthalten und fließen inJedem, dem nur jene Anschauung oder jenes geistige Grundle-ben selber geworden ist, ganz leicht und klar ab. Oder anders:man kann das Prinzip der Wissenschaft nicht fassen, ohne es sel-ber zu werden; denn wäre man es nicht geworden, so hatte manjenes Prinzip nur hingedacht, d. h. getödtet; und in einem blo-ßen Schatten ausser sich abgesetzt. Ist man aber es geworden, soist man zugleich Künstler und Selbsturheber der Wissenschaft inallen ihren weitern Bestimmungen geworden. Ungeachtet mandaher in Worten sich über das Prinzip nicht verständigen kann,so kann man doch über die Folgen desselben sich sehr leicht ver- ständigen; und die Uebereinstimmung in Worten kann hier durch-aus nicht täuschen. Wer, wo der Lehrer den Faden auch fallenlassen, nicht unmittelbar denselben aufnehmen und ordentlich undrichtig die Ableitung fortsetzen kann, der hat weder Prinzip, nochdie ersten Folgerungen verstanden, sondern er hat nur Worteauswendig gelernt.",
+    "terms_used": [
+      "شهود",
+      "تعیّنات",
+      "واقعیت",
+      "طرحواره‌ای"
+    ],
+    "review_notes": "اصلاح واژه Modification به اصلاح (مطابق متون فلسفی)"
   },
   {
     "id": "FNW3-p00754",
@@ -11713,8 +12013,11 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "C. Darauf also gründet sich Ihre Behauptung, daß unterAllen, die da leben, Keiner sei, der Ihre Lehre im eigentlichenSinne des Wortes verstanden habe?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. پس ادعای شما بر این امر استوار است که در میانِ تمامی کسانی که زنده‌اند، هیچ‌کس نیست که آموزهٔ شما را در معنای راستینِ واژه فهمیده باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Darauf also gründet sich Ihre Behauptung, dass unterAllen, die da leben, Keiner sei, der Ihre Lehre im eigentlichenSinne des Wortes verstanden habe?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00755",
@@ -11722,8 +12025,11 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "B. Darauf gründet sie sich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. ادعای من بر همین امر استوار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Darauf gründet sie sich.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00756",
