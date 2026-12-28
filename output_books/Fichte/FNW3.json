@@ -14855,8 +14855,16 @@
     "work": "FNW3",
     "edition_ref": "S. 322",
     "de": "S. 226 will er die Anziehungskraft erklären. Durch eineFlüssigkeit, ein Fluidum!! Wie erklärt sich denn ihre Continui-tät? Er will darum bloß das Starre verbinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۲۶ می‌خواهد نیروی جاذبه را تبیین کند. از طریقِ یک سیال، یک فلوئید!! پس پیوستگیِ آن چگونه تبیین می‌شود؟ از این رو او می‌خواهد صرفاً امرِ صلب را به هم بپیوندد.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 226 will er die Anziehungskraft erklären. Durch eineFlüssigkeit, ein Fluidum!! Wie erklärt sich denn ihre Continui-tät? Er will darum bloß das Starre verbinden.",
+    "terms_used": [
+      "نیروی جاذبه",
+      "سیال",
+      "پیوستگی",
+      "امر صلب"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00953",
@@ -14864,8 +14872,16 @@
     "work": "FNW3",
     "edition_ref": "S. 322",
     "de": "» Die dem Magnet ähnliche Eigenschaft der Polarität! « —Was ist die Axe z. B. des Erdballs? Antwort: die Anziehungs-Linie des Universums. Die Polarität ist etwas Höheres: all-gemeine Anziehung = Einheit der Mannigfaltigkeit; Absolutheitbeider und Unabtrennlichkeit. Aus dem absoluten Sein folgt es;dies ist bedeutend.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«خاصیتِ قطبیت شبیه به آهن‌ربا!» — مثلاً محورِ کرهٔ زمین چیست؟ پاسخ: خطِ جاذبهٔ جهان. قطبیت چیزِ بالاتری است: جاذبهٔ عمومی = وحدتِ کثرت؛ مطلقیتِ هر دو و جدایی‌ناپذیری‌شان. این امر از هستیِ مطلق ناشی می‌شود؛ این معنادار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "» Die dem Magnet ähnliche Eigenschaft der Polarität! « —Was ist die Axe z. B. des Erdballs? Antwort: die Anziehungs-Linie des Universums. Die Polarität ist etwas Höheres: all-gemeine Anziehung = Einheit der Mannigfaltigkeit; Absolutheitbeider und Unabtrennlichkeit. Aus dem absoluten Sein folgt es;dies ist bedeutend.",
+    "terms_used": [
+      "قطبیت",
+      "وحدت",
+      "کثرت",
+      "هستی مطلق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00954",
@@ -14873,8 +14889,15 @@
     "work": "FNW3",
     "edition_ref": "S. 322",
     "de": "S. 295. » Alle Handlungen sind Resultate der Empfindun-gen!!! « ibid. Innerer Sinn, welcher mit dem Ganzen desUniversums in Beziehung ist, und der als eine Ausdehnung des Sehvermögens betrachtet werden könne: » Organe, um Empfin-dungen aufzunehmen!!! «",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۹۵. «همهٔ کنش‌ها برآیندهای احساساتند!!!» همان‌جا. حسِ درونی، که با کلِ جهان در رابطه است، و می‌توان آن را همچون امتدادی از قوهٔ بینایی در نظر گرفت: «اعضایی برای دریافتِ احساسات!!!»",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 295. » Alle Handlungen sind Resultate der Empfindun-gen!!! « ibid. Innerer Sinn, welcher mit dem Ganzen desUniversums in Beziehung ist, und der als eine Ausdehnung des Sehvermögens betrachtet werden könne: » Organe, um Empfin-dungen aufzunehmen!!! «",
+    "terms_used": [
+      "کنش",
+      "احساس",
+      "حس درونی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00955",
@@ -14882,8 +14905,15 @@
     "work": "FNW3",
     "edition_ref": "S. 323",
     "de": "S. 296. » Mittels eines innern Organs vom Wesen affi-cirt werden « u. s. f. » Das Organ, durch welches wir mitdem ganzen Universo in Beziehung sind. « Was kann das Allesheißen? hat er ein Ganzes ohne Theile? — Möglichkeit einer» dunkeln Empfindung des Zukünftigen. « Alles dies ist sehr ver-worren. Aus diesem innern Sinn will er eben den kritischenSchlaf erklären.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۹۶. «به واسطهٔ عضوی درونی تحتِ تأثیرِ ذات قرار گرفتن» و غیره. «عضوی که به واسطهٔ آن با کلِ جهان در رابطه هستیم.» این همه چه می‌تواند معنا داشته باشد؟ آیا او کلِ بدون اجزایی دارد؟ — امکانِ «احساسی تاریک از آینده.» همهٔ این‌ها بسیار آشفته است. او می‌خواهد دقیقاً از همین حسِ درونی، خوابِ انتقادی را تبیین کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 296. » Mittels eines innern Organs vom Wesen affi-cirt werden « u. s. f. » Das Organ, durch welches wir mitdem ganzen Universo in Beziehung sind. « Was kann das Allesheißen? hat er ein Ganzes ohne Teile? — Möglichkeit einer» dunkeln Empfindung des Zukünftigen. « Alles dies ist sehr ver-worren. Aus diesem innern Sinn will er eben den kritischenSchlaf erklären.",
+    "terms_used": [
+      "ذات",
+      "احساس",
+      "حس درونی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00956",
@@ -14891,8 +14921,20 @@
     "work": "FNW3",
     "edition_ref": "S. 323",
     "de": "S. 298. » Wir wachen nur, um zu schlafen!!! « Ueberdie geistige und freie Thätigkeit im Zustande des Schlafes. Esscheint mir da einen Unterschied zu geben, den ich gern rechtfassen möchte. Ich sage, das ist nicht das Ich, sondern die all-gemeine Kraft: dieselbe, die in aller Genialität wirkt: es istkeine eigentliche Freiheit. — Was nenne ich nun Freiheit undBesonnenheit? Ich denke, das Zweckbegriff Habende: wo dar-um Begriff, Maaßstab der Thätigkeit ist. 1) Dies gäbe einunendliches Fortgehen: die Ichheit hat darum auch ihre Gränze:ich weiß nicht, ob ich dies je in's Reine gebracht habe. 2) Dieszur Erläuterung: es kann auch im Zustande des Somnambulis-mus ein Wille erscheinen, und das Verhältniß dieses Willenszur realen Kraft als Grund. — So ist die Sache: es fragtsich, ob es ein unsichtbarer Grund dieser Wirksamkeit ausser demIch sei, d. i. eine reale Kraft, die sich nicht selbst an-schaut? Folgendes darum sind die ganz deutlichen Resultate:die absolute Erscheinung ist Realität, Objektivität, d. i. Grund.(Als absolut Objektives ist der Grund zu setzen; durchausnicht das Begründete. Dieser Grund, schlechthin als solcher,tritt nun entweder in's Bewußtsein; dann nimmt er an dieForm des Ich und der Individualität: oder er tritt nicht alssolcher in's Bewußtsein, sondern nur in seinem Resultate: dannfehlt es an Freiheit). Das Letztere, selbst wenn es in einemWollen und Vollbringen vorgestellt wird, ist Somnambulismus.Der sinnliche Mensch ist nach mir im Somnambu-lismus. Und ich habe nur diesen von dem speciellern zu un-terscheiden. Der Unterschied ist etwa der: der erste erscheint in der objektiven Allgemeingültigkeit als wachend; der andere inderselben Allgemeingültigkeit als schlafend. Das wahre Wa-chen ist das Leben in Gott, das Freisein in ihm, alles Andereist Schlaf und Traum. Die obige Frage möchte dadurch mitgelöst sein. Jetzt dürfte es gut sein, dies näher noch zu erklä-ren. (In welcher schrecklichen Verwirrung Mesmer und Wol-fart sind, ist nun klar!) Ohne Zweifel ist die Kraft der Som-nambulisten ausser der Regel; gleichsam in einer Vorwelt;einer diese Welt schaffenden Welt: — dies dürfte die leichtestenAufschlüsse geben: — eben in der Welt der Gründe und Ge-staltungen. Wie dies möglich sei, ist freilich eine größere Frage.— Der erste Punkt ist übrigens längst im Reinen gewesen, dieIchheit ist bloß formales Princip, durchaus, und niemals qua-litatives.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۹۸. «ما تنها بیدار می‌شویم تا بخوابیم!!!» دربارهٔ فعالیتِ روحی و آزاد در حالتِ خواب. به نظر می‌رسد در آنجا تمایزی وجود دارد که دوست دارم آن را به درستی درک کنم. من می‌گویم، این نه من، بلکه نیروی عمومی است: همان نیرویی که در تمامِ جنم و نبوغ عمل می‌کند: این آزادیِ اصیلی نیست. — حال آزادی و خردورزی را چه می‌نامم؟ گمان می‌کنم آن‌چه مفهومِ غایت را داراست: جایی که مفهوم، معیارِ فعالیت است. ۱) این امر به پیشرویِ نامتناهی منجر می‌شود: از این رو خودبودگی نیز حدِ خود را دارد: نمی‌دانم آیا این را هرگز به سرانجام رسانده‌ام یا نه. ۲) این برای توضیح: اراده‌ای نیز می‌تواند در حالتِ خواب‌گردی پدیدار شود، و نسبتِ این اراده با نیروی واقعی همچون بنیاد. — قضیه چنین است: مسئله این است که آیا بنیادی نامرئی برای این اثربخشی در بیرون از من وجود دارد، یعنی نیرویی واقعی که خود را شهود نمی‌کند؟ بنابراین پیامدهای کاملاً واضح از این قرارند: پدیدارِ مطلق همان واقعیت، ابژگی، یعنی بنیاد است. (به‌عنوانِ ابژهٔ مطلق باید بنیاد را نهاد؛ و به‌هیچ‌وجه امرِ بنیادیافته را. این بنیاد، محضاً به‌مثابهٔ چنین چیزی، اکنون یا به درونِ آگاهی درمی‌آید؛ در این صورت صورتِ من و فردیت را به خود می‌گیرد: یا به‌مثابهٔ چنین چیزی به درونِ آگاهی درنمی‌آید، بلکه تنها در پیامدِ خود ظاهر می‌شود: در این صورت فاقدِ آزادی است). امرِ اخیر، حتی اگر در یک اراده‌ورزی و به‌انجام‌رسانی تصور شود، خواب‌گردی است. انسانِ حسی به اعتقادِ من در خواب‌گردی است. و من تنها باید این یکی را از موردِ خاص‌تر تمایز دهم. تمایز احتمالاً چنین است: اولی در عمومیتِ ابژکتیو همچون بیدار پدیدار می‌شود؛ دیگری در همان عمومیت همچون خفته. بیداریِ واقعی همانا زندگی در خداست، آزاد بودن در او، و هر چیزِ دیگر خواب و رؤیاست. پرسشِ فوق شاید به همین واسطه حل‌شده به شمار آید. اکنون خوب است این را بیشتر توضیح دهیم. (این که مسمر و ولفارت در چه سردرگمیِ هولناکی هستند، اکنون روشن است!) بدون شک نیروی خواب‌گردان خارج از قاعده است؛ به‌نوعی در جهانی پیشین؛ جهانی که این جهان را می‌آفریند: — این امر شاید آسان‌ترین گشایش‌ها را به دست دهد: — دقیقاً در جهانِ بنیادها و صورت‌بندی‌ها. اینکه این امر چگونه ممکن است، البته پرسشی بزرگ‌تر است. — نکتهٔ نخست به هر روی مدت‌هاست که روشن شده، خودبودگی صرفاً اصلی صوری است، تماماً و هرگز کیفی نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 298. » Wir wachen nur, um zu schlafen!!! « Ueberdie geistige und freie Thätigkeit im Zustande des Schlafes. Esscheint mir da einen Unterschied zu geben, den ich gern rechtfassen möchte. Ich sage, das ist nicht das Ich, sondern die all-gemeine Kraft: dieselbe, die in aller Genialität wirkt: es istkeine eigentliche Freiheit. — Was nenne ich nun Freiheit undBesonnenheit? Ich denke, das Zweckbegriff Habende: wo dar-um Begriff, Maßstab der Thätigkeit ist. 1) Dies gäbe einunendliches Fortgehen: die Ichheit hat darum auch ihre Gränze:ich weiß nicht, ob ich dies je in's Reine gebracht habe. 2) Dieszur Erläuterung: es kann auch im Zustande des Somnambulis-mus ein Wille erscheinen, und das Verhältniß dieses Willenszur realen Kraft als Grund. — So ist die Sache: es fragtsich, ob es ein unsichtbarer Grund dieser Wirksamkeit ausser demIch sei, d. i. eine reale Kraft, die sich nicht selbst an-schaut? Folgendes darum sind die ganz deutlichen Resultate:die absolute Erscheinung ist Realität, Objektivität, d. i. Grund.(Als absolut Objektives ist der Grund zu setzen; durchausnicht das Begründete. Dieser Grund, schlechthin als solcher,tritt nun entweder in's Bewußtsein; dann nimmt er an dieForm des Ich und der Individualität: oder er tritt nicht alssolcher in's Bewußtsein, sondern nur in seinem Resultate: dannfehlt es an Freiheit). Das Letztere, selbst wenn es in einemWollen und Vollbringen vorgestellt wird, ist Somnambulismus.Der sinnliche Mensch ist nach mir im Somnambu-lismus. Und ich habe nur diesen von dem speciellern zu un-terscheiden. Der Unterschied ist etwa der: der erste erscheint in der objektiven Allgemeingültigkeit als wachend; der andere inderselben Allgemeingültigkeit als schlafend. Das wahre Wa-chen ist das Leben in Gott, das Freisein in ihm, alles Andereist Schlaf und Traum. Die obige Frage möchte dadurch mitgelöst sein. Jetzt dürfte es gut sein, dies näher noch zu erklä-ren. (In welcher schrecklichen Verwirrung Mesmer und Wol-fart sind, ist nun klar!) Ohne Zweifel ist die Kraft der Som-nambulisten ausser der Regel; gleichsam in einer Vorwelt;einer diese Welt schaffenden Welt: — dies dürfte die leichtestenAufschlüsse geben: — eben in der Welt der Gründe und Ge-staltungen. Wie dies möglich sei, ist freilich eine größere Frage.— Der erste Punkt ist übrigens längst im Reinen gewesen, dieIchheit ist bloß formales Prinzip, durchaus, und niemals qua-litatives.",
+    "terms_used": [
+      "من",
+      "آزادی",
+      "مفهوم",
+      "بنیاد",
+      "پدیدار",
+      "واقعیت",
+      "ابژه",
+      "صورت"
+    ],
+    "review_notes": "اصلاح واژه «ابزاری» به «ابژه» با توجه به متن آلمانی و واژه‌نامه (Abstrakt/Objektiv -> ابژکتیو/ابژگی)."
   },
   {
     "id": "FNW3-p00957",
@@ -14900,8 +14942,16 @@
     "work": "FNW3",
     "edition_ref": "S. 324",
     "de": "Nachholung. Was ist der Magnetismus der Erde? 1)Warum muß durchaus im Flusse ein Gediegenes sein, einAtom? Antwort: den Fluß construiren kann ich nur an einemFesten, dasselbe Bleibenden im Wandel seines Ortes; diesesFeste ist nun selbst ein mannigfaltiges Gediegenes. Daher dieAtome, und dies sind sie; Constructionsmittel der Bewegung,wie sie denn auch als solche genommen werden. 2) Auch inner-halb des Festen und Stehenden muß die Bewegung construirtwerden. Ist unmittelbar klar. Dies Grundanschauung allerBewegung, und ohne diese beiden Bedingungen ist sie gar nicht.3) Nun Ruhe: Anziehung. Das Universum ist voll. Es istEins, und ein Mannigfaltiges zugleich. Die Axe ist, wodurchdie sich bewegende Kugel im Universum in sich selbst ruht. Esmag sein, daß alles Selbstständige seine Bewegung haben muß,die bei dem Körper, welcher Kugel ist, Rotation wird um seineAxe. — Das Universum ist auch eine Kugel. Sie hat einenMittelpunkt. Es ist ohne Zweifel zu construiren als ein Flie-ßendes, d. i. als ein solches, in welchem Bewegung möglichist. Es selbst ist die absolute Ruhe, man möchte sagen Leer-heit. (Ob hier nicht Mißverständnisse liegen. Es wäre ebender zusammenhängende leere Raum; bloß mit der Eigenschaft 325 der Attraction). Hier sind neue Anstöße; dies sollte gut ge-prüft werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تدارک. مغناطیسِ زمین چیست؟ ۱) چرا باید به‌طور قطع در جریان چیزی متراکم وجود داشته باشد، یک اتم؟ پاسخ: جریان را تنها بر روی یک امرِ ثابت می‌توانم ساختار ببخشم، یعنی همان امرِ ماندگار در تغییرِ مکانِ خود؛ این امرِ ثابت اکنون خود کثرتی متراکم است. از این رو اتم‌ها، و این‌ها همانند؛ ابزارهای ساختارِ حرکت، چنان‌که اتفاقاً به همین عنوان نیز گرفته می‌شوند. ۲) همچنین در درونِ امرِ ثابت و ایستا باید حرکت ساختار یابد. بلافاصله روشن است. این شهودِ بنیادیِ هر حرکتی است، و بدون این دو شرط اصلاً وجود ندارد. ۳) اکنون سکون: جاذبه. جهان پر است. آن یکی است، و در عین حال کثرتی است. محور همان چیزی است که به واسطهٔ آن کرهٔ در حالِ حرکت در جهان در خود آرام می‌گیرد. ممکن است هر چیزِ مستقل حرکتِ خود را داشته باشد، که در موردِ جسمی که کره است، به چرخش به دورِ محورِ خود تبدیل می‌شود. — جهان نیز کره‌ای است. نقطه‌مرکزیِ خود را دارد. بدون شک باید به‌مثابهٔ امری در حالِ جریان ساختار یابد، یعنی همچون امری که در آن حرکت ممکن است. خودِ آن سکونِ مطلق است، می‌توان گفت تهی بودن. (آیا در اینجا سوءتفاهم‌هایی وجود ندارد. این دقیقاً همان فضای تهیِ پیوسته خواهد بود؛ صرفاً با خاصیتِ جاذبه). در اینجا انگیزه‌های نوینی وجود دارند؛ این امر باید به خوبی بررسی شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nachholung. Was ist der Magnetismus der Erde? 1)Warum muß durchaus im Flusse ein Gediegenes sein, einAtom? Antwort: den Fluß construiren kann ich nur an einemFesten, dasselbe Bleibenden im Wandel seines Ortes; diesesFeste ist nun selbst ein mannigfaltiges Gediegenes. Daher dieAtome, und dies sind sie; Constructionsmittel der Bewegung,wie sie denn auch als solche genommen werden. 2) Auch inner-halb des Festen und Stehenden muß die Bewegung construirtwerden. Ist unmittelbar klar. Dies Grundanschauung allerBewegung, und ohne diese beiden Bedingungen ist sie gar nicht.3) Nun Ruhe: Anziehung. Das Universum ist voll. Es istEins, und ein Mannigfaltiges zugleich. Die Axe ist, wodurchdie sich bewegende Kugel im Universum in sich selbst ruht. Esmag sein, dass alles Selbstständige seine Bewegung haben muß,die bei dem Körper, welcher Kugel ist, Rotation wird um seineAxe. — Das Universum ist auch eine Kugel. Sie hat einenMittelpunkt. Es ist ohne Zweifel zu construiren als ein Flie-ßendes, d. i. als ein solches, in welchem Bewegung möglichist. Es selbst ist die absolute Ruhe, man möchte sagen Leer-heit. (Ob hier nicht Mißverständnisse liegen. Es wäre ebender zusammenhängende leere Raum; bloß mit der Eigenschaft 325 der Attraction). Hier sind neue Anstöße; dies sollte gut ge-prüft werden.",
+    "terms_used": [
+      "هستی",
+      "سکون",
+      "جاذبه",
+      "حرکت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00958",
@@ -14909,8 +14959,15 @@
     "work": "FNW3",
     "edition_ref": "S. 325",
     "de": "S. 251. »Ohne Sprache zu denken. « Da deuteter etwas sehr Hohes an, die Construction. Sein Eifer aber ge-gen das Substantiiren der Begriffe ist gemein. » Keine Sub-stanz, als eine organisirte Materie zu denken! « Hier ist dasπρῶτον ψεῦδος.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۵۱. «اندیشیدن بدونِ زبان.» در اینجا به چیزی بسیار عالی اشاره می‌کند، یعنی ساختاربخشی. اما تعصبِ او علیه جوهری کردنِ مفاهیم عامیانه است. «هیچ جوهری را همچون ماده‌ای سازمان‌یافته نتوان اندیشید!» در اینجا خطای نخست (πρῶτον ψεῦδος) نهفته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 251. »Ohne Sprache zu denken. « Da deuteter etwas sehr Hohes an, die Construction. Sein Eifer aber ge-gen das Substantiiren der Begriffe ist gemein. » Keine Sub-stanz, als eine organisirte Materie zu denken! « Hier ist dasπρῶτον ψεῦδος.",
+    "terms_used": [
+      "مفهوم",
+      "ماده",
+      "جوهر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00959",
@@ -14918,8 +14975,15 @@
     "work": "FNW3",
     "edition_ref": "S. 325",
     "de": "Seine Lehre sei » das System vom wechselseitigen Einflusseder Wesen oder vom Organismus der Natur. « 1) Das denkenAndere wohl auch. 2) Wie denke ich mir's? Jedes bestimmtAlles (dadurch ist eben nicht viel gewonnen), ich werde ja sehen.Ich will ihm folgen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تعلیمِ او عبارت است از «سیستمِ اثرگذاریِ متقابلِ ذوات یا ارگانیسمِ طبیعت.» ۱) دیگران نیز احتمالاً چنین می‌اندیشند. ۲) من آن را چگونه می‌پندارم؟ هر چیزی همه‌چیز را تعیین می‌کند (به واسطهٔ این امر البته چیزِ زیادی به دست نمی‌آید)، من که خواهم دید. من از او پیروی خواهم کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Seine Lehre sei » das System vom wechselseitigen Einflusseder Wesen oder vom Organismus der Natur. « 1) Das denkenAndere wohl auch. 2) Wie denke ich mir's? Jedes bestimmtAlles (dadurch ist eben nicht viel gewonnen), ich werde ja sehen.Ich will ihm folgen.",
+    "terms_used": [
+      "ذوات",
+      "ارگانیسم",
+      "طبیعت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00960",
@@ -14927,8 +14991,14 @@
     "work": "FNW3",
     "edition_ref": "S. 325",
     "de": "S. 256. » Grundprincipien der Natur sind die Gesetze derBewegung in dem uns noch unbekannten Theile der unsichtbarenWelt, besonders das Triebwerk der Eigenschaften der Körper,als Schwere (!), Elasticität, Cohäsion. « Sehr schief ausgedrückt!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۵۶. «اصول بنیادین طبیعت عبارتند از قوانین حرکت در آن بخش از جهانِ نامرئی که هنوز بر ما ناشناخته است، به‌ویژه دستگاهِ محرکِ ویژگی‌های اجسام، همچون سنگینی (!)، کشسانی، چسبندگی.» بسیار کج‌سلیقه‌وار بیان شده است!",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 256. » Grundprincipien der Natur sind die Gesetze derBewegung in dem uns noch unbekannten Teile der unsichtbarenWelt, besonders das Triebwerk der Eigenschaften der Körper,als Schwere (!), Elasticität, Cohäsion. « Sehr schief ausgedrückt!",
+    "terms_used": [
+      "تکانه",
+      "ویژگی‌ها"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00961",
@@ -14936,8 +15006,15 @@
     "work": "FNW3",
     "edition_ref": "S. 325",
     "de": "(Bei dieser Gelegenheit über die W. - L. selbst: diese endigtsich in ein durchaus Intelligibles, d. i. in ein solches, das ist,nur weil construirt wird: wie ist nun dies doch der Grund desWirklichen, der Anschauung? Antwort: weil eben intelligirtwerden muß. Was ist nun das Letzte? ein Wille Gottes, denkeich, ein rein Geistiges).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(در این مناسبت درباره خودِ اثرِ W. - L.: این [اثر] به چیزی کاملاً معقول ختم می‌شود، یعنی به چیزی که هست، صرفاً از این رو که ساخته می‌شود: حال چگونه با وجود این، این امر بنیادِ واقعیت [Wirklichen] و بنیادِ شهود است؟ پاسخ: دقیقاً از آن رو که باید فهمیده شود. اکنون آخرین چیز چیست؟ اراده‌ای الهی، گمان می‌کنم، امری کاملاً معنوی).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Bei dieser Gelegenheit über die W. - L. selbst: diese endigtsich in ein durchaus Intelligibles, d. i. in ein solches, das ist,nur weil construirt wird: wie ist nun dies doch der Grund desWirklichen, der Anschauung? Antwort: weil eben intelligirtwerden muß. Was ist nun das Letzte? ein Wille Gottes, denkeich, ein rein Geistiges).",
+    "terms_used": [
+      "واقعیت",
+      "شهود",
+      "بنیاد"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی و یکپارچه‌سازی اصطلاحات Wirklichen."
   },
   {
     "id": "FNW3-p00962",
@@ -14945,8 +15022,18 @@
     "work": "FNW3",
     "edition_ref": "S. 325",
     "de": "» Somnambulismus-Entwicklung gewisser Krankheiten durcheinen convulsivischen Traum!! « Greife ich mir da vor. Ernimmt an einen (sechsten) Sinn für das Ganze der Natur.Das Ganze (Allgemeine) sind denn doch nur ihre Gesetze.Diese sind aus dem absoluten Denken, mithin Bestimmung (Fi-xirung) der freien Construction. (Ich nehme freilich an, daßdieses Vermögen der Construction schlechthin bestimmt sei: diesbrauche ich jedoch dem Empiriker nicht aufzubinden). Ich er-kläre den Somnambulismus gerade so, nur auf meine Weise.»Traum; « sehr gut, es ist das Wesen der Träume, daß sieleer sind der Realität, d. i. gemeingültiger Anschauungen: (daseinzige Kriterium? Wie kommt doch z. B. dies Buch, das aus keinem Naturgesetze sich entwickelte, in unsere gemeinsame An-schauung?) Der Traum aber warum trifft er mit der Realitätzusammen, so sehr, daß er ihre Gründe angiebt, und der Frei-heit Regeln, um sie zu berichten? » Alle Nüancen einer Abwe-senheit des Geistes gehören zu dieser Krise des Somnambulis-mus. « 1) Was heißt es? bei mir, Mangel der Freiheit, Hin-gegebenheit an die Gemeinkraft; — so verhält sich auch gewisser-maaßen selbst das Wirken, so wie das sinnliche Wahrnehmen.(Was ist Wahnsinn?) — 2) Ist's wahr? Ich kann es ihmgelten lassen; er hat das Recht, seine Sphäre zu bestimmen.Wie ist nun davon verschieden die Sinnlichkeit überhaupt,(das Wirken und Wahrnehmen) und der Wahnsinn? auch dieBegeisterung? 1) Die Sinnlichkeit überhaupt ist Bestim-mung des Ganzen der Erscheinung; darin ist absolut fixirt dersubjektive Sinn der Ganzheit. 2) Der Wahnsinn ist Verwech-selung des Individuellen mit dem Allgemeinen; habe ich schoneinst erklärt. 3) Dagegen bezieht Begeisterung, vielleicht auchSomnambulismus, wenigstens in seinen höchsten Erscheinungen,sich allerdings auf ein Gesetz des Allgemeinen. Es ist das Ein-treten dieses allgemein Geistigen, als des schlechthin Realen, indie Individualität, ihre subjektive Freiheit suspendirend. —» Wahnsinn, Epilepsie, der größte Theil der convulsivischenKrankheiten sei Ausartung jener (an sich wohlthätigen) Krise desSomnambulismus. « — Hier wird erklärt, was Puysegür dar-über anführt. Den Wahnsinn habe ich anders charakterisirt.Das Gemeinsame aller Zustände ist die Gefangenheit der Frei-heit. Der Wahnsinn besteht nicht darin, daß man Visionen hat,individuelle, sondern daß man sie von der Allgemeingültigkeit,an der man doch Theil hat, nicht unterscheidet. Der Somnam-bulismus setzt so eine nicht. Sodann hat seine Vision allerdingsBeziehung auf das Allgemeingültige und enthält ihr Gesetz. Wieconvulsivische Krankheiten damit zusammenhangen können,darüber muß ich seine Erklärung erwarten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«خواب‌گردی-توسعه برخی بیماری‌ها از طریق یک رؤیای تشنجی!!» من در این جا پیش‌دستی می‌کنم. او قائل به یک حس (ششم) برای کلِ طبیعت است. کلِ [امور] (عمومی) در نهایت همان قوانینِ آن هستند. این قوانین برخاسته از تفکر مطلق‌اند، در نتیجه تعینِ (تثبیتِ) ساخت‌وسازِ آزادند. (البته من فرض می‌کنم که این قوهٔ ساخت‌وساز به شکلی محض تعیین شده باشد: با وجود این، نیازی ندارم که این را به تجربه گر تحمیل کنم). من خواب‌گردی را دقیقاً به همین صورت تبیین می‌کنم، منتها به روشِ خودم. «رؤیا؛» بسیار عالی، ذاتِ رؤیاها این است که از واقعیت تهی‌اند، یعنی از شهودهای دارای اعتبار عام: (تنها معیار؟ مگر این کتاب، که از هیچ قانونِ طبیعتی توسعه نیافته است، چگونه به شهودِ مشترکِ ما راه می‌یابد؟) اما رؤیا چرا با واقعیت چنان تطابق می‌یابد که دلایلِ آن را عرضه می‌کند و به آزادی قواعدی می‌دهد تا آن را روایت کنند؟ «تمام سایه‌روشن‌های غیبتِ روح متعلق به این بحرانِ خواب‌گردی است.» ۱) معنای آن چیست؟ نزدِ من، فقدانِ آزادی، تسلیم‌شدگی به نیروی عمومی؛ — عمل کردن و همچنین ادراک حسی نیز کم‌وبیش چنین وضعی دارند. (دیوانگی چیست؟) — ۲) آیا راست است؟ من می‌توانم آن را از او بپذیرم؛ او این حق را دارد که قلمرو خود را تعیین کند. حالا حسانیت به طور کلی، (عمل کردن و ادراک کردن) و دیوانگی چه فرقی با این دارد؟ شورمندی چطور؟ ۱) حسانیت به طور کلی عبارت است از تعینِ کلِ پدیدار؛ در آن، معنای سوژکتیوِ کلیت به‌طور مطلق تثبیت شده است. ۲) دیوانگی عبارت است از خلطِ امری فردی با امری عام؛ که من قبلاً توضیح داده‌ام. ۳) در مقابل، شورمندی و شاید حتی خواب‌گردی، دست‌کم در عالی‌ترین پدیدارهای آن، البته به قانونِ امرِ عام ارجاع دارد. این امر، ورودِ این امرِ عامِ معنوی، به‌مثابهِ امری مطلقاً واقعی، به درونِ فردیت است که آزادیِ سوژکتیوِ آن را تعلیق می‌کند. — «دیوانگی، صرع، بیشترِ بیماری‌های تشنجی، انحرافی از آن بحرانِ (فی‌نفسه نیک‌سرشتِ) خواب‌گردی است.» — در اینجا آنچه پویسگور درباره‌اش آورده تبیین می‌شود. من دیوانگی را به گونه‌ای دیگر توصیف کرده‌ام. امرِ مشترکِ میان تمامیِ این وضعیت‌ها، اسارتِ آزادی است. دیوانگی در این نیست که انسان رؤیاهایی داشته باشد، رؤیاهایی فردی، بلکه در این است که انسان آن‌ها را از اعتبارِ عامی که انسان به‌هرحال در آن سهم دارد، تمیز نمی‌دهد. پس خواب‌گردی چنین تمیزی را وضع نمی‌کند. به علاوه، رؤیای او البته به امرِ دارای اعتبار عام رابطه دارد و قانونِ خود را در بر دارد. اینکه بیماری‌های تشنجی چگونه می‌توانند با این امر مرتبط باشند، دربارۀ آن باید منتظرِ تبیینِ او بمانم.",
+    "status": "ai_reviewed",
+    "de_normalized": "» Somnambulismus-Entwicklung gewisser Krankheiten durcheinen convulsivischen Traum!! « Greife ich mir da vor. Ernimmt an einen (sechsten) Sinn für das Ganze der Natur.Das Ganze (Allgemeine) sind denn doch nur ihre Gesetze.Diese sind aus dem absoluten Denken, mithin Bestimmung (Fi-xirung) der freien Construction. (Ich nehme freilich an, dassdieses Vermögen der Construction schlechthin bestimmt sei: diesbrauche ich jedoch dem Empiriker nicht aufzubinden). Ich er-kläre den Somnambulismus gerade so, nur auf meine Weise.»Traum; « sehr gut, es ist das Wesen der Träume, dass sieleer sind der Realität, d. i. gemeingültiger Anschauungen: (daseinzige Kriterium? Wie kommt doch z. B. dies Buch, das aus keinem Naturgesetze sich entwickelte, in unsere gemeinsame An-schauung?) Der Traum aber warum trifft er mit der Realitätzusammen, so sehr, dass er ihre Gründe angiebt, und der Frei-heit Regeln, um sie zu berichten? » Alle Nüancen einer Abwe-senheit des Geistes gehören zu dieser Krise des Somnambulis-mus. « 1) Was heißt es? bei mir, Mangel der Freiheit, Hin-gegebenheit an die Gemeinkraft; — so verhält sich auch gewisser-maaßen selbst das Wirken, so wie das sinnliche Wahrnehmen.(Was ist Wahnsinn?) — 2) Ist's wahr? Ich kann es ihmgelten lassen; er hat das Recht, seine Sphäre zu bestimmen.Wie ist nun davon verschieden die Sinnlichkeit überhaupt,(das Wirken und Wahrnehmen) und der Wahnsinn? auch dieBegeisterung? 1) Die Sinnlichkeit überhaupt ist Bestim-mung des Ganzen der Erscheinung; darin ist absolut fixirt dersubjektive Sinn der Ganzheit. 2) Der Wahnsinn ist Verwech-selung des Individuellen mit dem Allgemeinen; habe ich schoneinst erklärt. 3) Dagegen bezieht Begeisterung, vielleicht auchSomnambulismus, wenigstens in seinen höchsten Erscheinungen,sich allerdings auf ein Gesetz des Allgemeinen. Es ist das Ein-treten dieses allgemein Geistigen, als des schlechthin Realen, indie Individualität, ihre subjektive Freiheit suspendirend. —» Wahnsinn, Epilepsie, der größte Teil der convulsivischenKrankheiten sei Ausartung jener (an sich wohlthätigen) Krise desSomnambulismus. « — Hier wird erklärt, was Puysegür dar-über anführt. Den Wahnsinn habe ich anders charakterisirt.Das Gemeinsame aller Zustände ist die Gefangenheit der Frei-heit. Der Wahnsinn besteht nicht darin, dass man Visionen hat,individuelle, sondern dass man sie von der Allgemeingültigkeit,an der man doch Teil hat, nicht unterscheidet. Der Somnam-bulismus setzt so eine nicht. Sodann hat seine Vision allerdingsBeziehung auf das Allgemeingültige und enthält ihr Gesetz. Wieconvulsivische Krankheiten damit zusammenhangen können,darüber muß ich seine Erklärung erwarten.",
+    "terms_used": [
+      "قوه",
+      "واقعیت",
+      "شهود",
+      "پدیدار",
+      "تعین",
+      "فی‌نفسه"
+    ],
+    "review_notes": "اصلاح واژگان کلیدی مانند تعلیق و رفع اشکالات املایی."
   },
   {
     "id": "FNW3-p00963",
@@ -14954,8 +15041,14 @@
     "work": "FNW3",
     "edition_ref": "S. 326",
     "de": "S. 263. » Der Magnetismus ist ein direct auf die Nervenwirkendes Heilmittel. « Es ist der Mühe werth, die Voraus- setzungen hierbei näher zu erklären. — Wie die Axe Nichts ist,denn die Regel der Bewegung in der Ruhe, eine geometrische,bloß denkbare Linie; so ist in einem organischen Leibe ein Mit-telpunkt der Bildung anzunehmen. (Darauf dürfte es ankom-men. Dies dürfte auch die nicht so vornehm zu behandelndeFrage vom Sitze der Seele sein). Es fragt sich nun, ob Punkt(wie ich ja bei der Erde auch möchte) oder Linie, Axe; wie icherst jetzt darauf gekommen bin. Wenn du denkst, daß es sichaus der allgemeinen Bildungskraft bildet, allerdings ein Grund-Punkt der Gestaltung. Dies ist's! —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۶۳. «مغناطیس دارویی است که به‌طور مستقیم بر روی اعصاب اثر می‌گذارد.» ارزش آن را دارد که پیش‌فرض‌های موجود در این زمینه را دقیق‌تر تبیین کنیم. — همان‌طور که محور هیچ است، مگر قاعدۀ حرکت در حالِ سکون، خطی هندسی و صرفاً قابل‌تصور؛ به همین سان در یک تنِ ارگانیک نیز باید نقطۀ مرکزیِ تکوین را فرض کرد. (مسئله احتمالاً به همین جا برمی‌گردد. این همچنین احتمالاً همان پرسشِ درباره جایگاهِ روح خواهد بود که نباید چندان محترمانه با آن برخورد کرد). اکنون پرسش این است که آیا نقطه (چنان‌که من درباره زمین نیز چنین می‌خواهم) یا خط، محور؛ همان‌طور که تازه اکنون به آن رسیده‌ام. اگر می‌اندیشی که این از قوه عمومیِ تکوین شکل می‌گیرد، بی‌شک این نقطۀ اساسیِ شکل‌بخش است. مسئله همین است! —",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 263. » Der Magnetismus ist ein direct auf die Nervenwirkendes Heilmittel. « Es ist der Mühe werth, die Voraus- setzungen hierbei näher zu erklären. — Wie die Axe Nichts ist,denn die Regel der Bewegung in der Ruhe, eine geometrische,bloß denkbare Linie; so ist in einem organischen Leibe ein Mit-telpunkt der Bildung anzunehmen. (Darauf dürfte es ankom-men. Dies dürfte auch die nicht so vornehm zu behandelndeFrage vom Sitze der Seele sein). Es fragt sich nun, ob Punkt(wie ich ja bei der Erde auch möchte) oder Linie, Axe; wie icherst jetzt darauf gekommen bin. Wenn du denkst, dass es sichaus der allgemeinen Bildungskraft bildet, allerdings ein Grund-Punkt der Gestaltung. Dies ist's! —",
+    "terms_used": [
+      "قوه",
+      "روح"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی و ناخوانا در خصوص پرسش درباره جایگاه روح."
   },
   {
     "id": "FNW3-p00964",
@@ -14963,8 +15056,17 @@
     "work": "FNW3",
     "edition_ref": "S. 327",
     "de": "» Als ein Alles belebendes Princip. « So? Weiter Nichts?— Zwar Materie, » jedoch keine wägbare Substanz. « 1) Ma-terie: ist das wahr? Zur Anschaulichkeit der Construction derSichgestaltung, für objektive Anschauung, muß ich allerdingsein Gestaltloses setzen, das da im Raum ist. (Gestaltlos,d. i. alle Theile sind sich gleich). » Nicht wägbar. « — Was istSchwere? dies habe ich ja wohl ehemals erklärt: die empirischeist gehemmter Trieb zur Bewegung. — Ich habe ehemals dieSchwere aus der Continuität ableiten und mit derselben so ziem-lich als Eins setzen wollen. Ich bekomme sodann eine nicht aus-geführte Untersuchung über das Starre und Flüssige. (Ebendarin mag ich geirrt haben). Ich erinnere mich, daß ich derMaterie (grob vielleicht dazu setzend) die Undurchdringlichkeit zu-geschrieben habe. — Halt! Es ergiebt sich da eine merkwürdigeParallele mit dem Willen. Die Kraft, die eines Willens be-darf, hat zum Gegensatze die grobe Materie; die des Willensist ohne Zweifel die feine, aus der im Gegensatze beide, dieprincipliche menschliche, und die principiatliche der Naturmateriegebildet werden. Hier gehen die Lichter auf. Dies künftig wei-ter auseinander zu setzen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«همچون اصلی همه‌چیزبخش.» چنین است؟ چیزِ دیگری نیست؟ — اگرچه ماده، «اما هیچ جوهرِ وزن‌پذیری نیست.» ۱) ماده: آیا این درست است؟ برای شهودپذیر ساختنِ ساختارِ خود-شکل‌پذیری، برای شهودِ ابژکتیو، من البته باید امری بی‌شکل را نهادم [setzen] که در فضا قرار دارد. (بی‌شکل، یعنی همه اجزا با یکدیگر برابرند). «غیرقابل وزن.» — سنگینی چیست؟ این را من احتمالاً در گذشته توضیح داده‌ام: سنگینیِ تجربی عبارت است از سائقِ مهارشده به سوی حرکت. — من در گذشته می‌خواستم سنگینی را از پیوستگی استنتاج کنم و آن را کم‌وبیش به‌مثابهِ یک [واحد] با آن یکی قرار دهم. در نتیجه من پژوهشی اجرا نشده درباره امرِ صلب و مایع به دست می‌آورم. (شاید در همان‌جا به خطا رفته باشم). به یاد دارم که به ماده (شاید همراه با افزودنیِ زمخت) نفوذناپذیری را نسبت داده‌ام. — بایست! در اینجا موازیِ شگفت‌انگیزی با اراده به دست می‌آید. نیرویی که نیازمندِ اراده‌ای است، مادۀ زمخت را در تقابل با خود دارد؛ نیرویِ اراده بدون شک همان نیروی لطیفی است که در تقابل با آن، هر دو، یعنی [نیروی] اصولیِ انسانی و اصولیِ مادۀ طبیعت، شکل می‌گیرند. در اینجا روشنایی‌ها چهره می‌نمایند. این را باید در آینده بیشتر واکاوید.",
+    "status": "ai_reviewed",
+    "de_normalized": "» Als ein Alles belebendes Prinzip. « So? Weiter Nichts?— Zwar Materie, » jedoch keine wägbare Substanz. « 1) Ma-terie: ist das wahr? Zur Anschaulichkeit der Construction derSichgestaltung, für objektive Anschauung, muß ich allerdingsein Gestaltloses setzen, das da im Raum ist. (Gestaltlos,d. i. alle Teile sind sich gleich). » Nicht wägbar. « — Was istSchwere? dies habe ich ja wohl ehemals erklärt: die empirischeist gehemmter Trieb zur Bewegung. — Ich habe ehemals dieSchwere aus der Continuität ableiten und mit derselben so ziem-lich als Eins setzen wollen. Ich bekomme sodann eine nicht aus-geführte Untersuchung über das Starre und Flüssige. (Ebendarin mag ich geirrt haben). Ich erinnere mich, dass ich derMaterie (grob vielleicht dazu setzend) die Undurchdringlichkeit zu-geschrieben habe. — Halt! Es ergiebt sich da eine merkwürdigeParallele mit dem Willen. Die Kraft, die eines Willens be-darf, hat zum Gegensatze die grobe Materie; die des Willensist ohne Zweifel die feine, aus der im Gegensatze beide, dieprincipliche menschliche, und die principiatliche der Naturmateriegebildet werden. Hier gehen die Lichter auf. Dies künftig wei-ter auseinander zu setzen.",
+    "terms_used": [
+      "سائق",
+      "جوهر",
+      "شهود",
+      "ابژه",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح تناسبات نحوی و تطابق با واژه‌نامه (سائق و ابژه)."
   },
   {
     "id": "FNW3-p00965",
@@ -14972,8 +15074,11 @@
     "work": "FNW3",
     "edition_ref": "S. 327",
     "de": "S. 264. Die Einmischung der » Astrologie « — dient dochbloß dazu, um mit der Erde und ihrem System nicht abzuschlie-ßen; um eben in das zwischen den Himmelskörpern liegende undsie verbindende Element hineinzukommen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۶۴. مداخلۀ «طالع‌بینی» — صرفاً به این کار می‌آید که کار با زمین و سیستمِ آن به پایان نرسد؛ تا دقیقاً به درونِ عنصری که میان اجرام آسمانی قرار دارد و آن‌ها را به هم پیوند می‌دهد، راه یابیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 264. Die Einmischung der » Astrologie « — dient dochbloß dazu, um mit der Erde und ihrem System nicht abzuschlie-ßen; um eben in das zwischen den Himmelskörpern liegende undsie verbindende Element hineinzukommen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00966",
@@ -14981,8 +15086,24 @@
     "work": "FNW3",
     "edition_ref": "S. 327",
     "de": "» Die Verbindung kann in nichts Anderem, als in der wech- selseitigen Einströmung eines subtilen Fluidums bestehen. « Diesordentlich geprüft! Zum Halten in der Anziehung ist Ruhehinlänglich, kräftige in der Anziehung. Die Sache ist bedeu-tend. Es scheint, es wird hier in aller Stille ein Dualis-mus vorausgesetzt. Die gediegene Materie soll eben nicht ausjenem allgemeinen Agens bestehen. Dies ist faktisch wahr. ImIntelligiren muß sie aber immer daraus abzuleiten sein. DieserSatz stehe darum fest. Wie Alles Eins, so auch Alles ausEinem. Ein- und Ausströmung wäre darum Bindungund Befreiung; nur im Bilden könnte davon die Rede sein.Ich muß aber da gleich tiefer. Was heißt Bilden und Gestaltenaus der Gestaltlosigkeit heraus? In der Gestaltung liegteine Gränze in dem Ganzen, eine Abgeschiedenheit. Diesmag den ersten Charakter der Festigkeit ausmachen. Die ganzeAufgabe, die ich hier bearbeite, ist eine eigentliche, wahre Dy-namik: Gestalt zu reduciren auf Kraft. Dies eben ist derUnterschied eines idealistischen Natursystems, daß es dynamischsei, d. i. daß die Einheit eigentlich Regel, ideelles Princip sei,was sogleich auf das Denken weist. Jene Gränze müßte abhal-ten das noch Gestaltlose, Flüssige, eine Kraft des Wider-standes haben, wodurch das denn doch Einströmen in der Fort-bildung anders bestimmt werden müßte. (Da ist der wichtigePunkt der materiellen Kraftbewegung: eine der Materie vonEwigkeit eingepflanzte Bewegung wird da eben geläugnet). Halt:dies gleich mitgenommen. Eindringen ist von nun an nichtmehr bloßes Raumerfüllen. In den erfüllten Raum kannsie unmodificirt gar nicht eindringen: um einzudringen, mußsie sich modificiren. Gut; also eigentlich sich absondern von sichselbst, und sich in sich selbst begränzen. Es scheint, ich be-darf dazu der Qualität: (absolut, d. i. ihrem Gesetze nachunconstruirbar, mag diese Qualification immer sein). AberFreiheit, welche in der Naturkraft ist, d. i. Freiheit mit demGesetze schlechthin synthetisirt. (Der Charakter des Dogmatischenoder Idealistischen besteht darin, Alles aus der Synthesisdes Gesetzes und der Freiheit abzuleiten). Nun sollferner » die Aus- und Einströmung sichtbar sein an dem Mag- nete. « Was meint er damit? Ein äusseres, die Welt umflie-ßendes Fluidum, welches der bewegten Magnetnadel jedesmaldie Richtung giebt. Was die gestörte Richtung herstellt, ist dieAttractionskraft des Ganzen. Dies ist Gesetz, kein Fluidum.Innerhalb eines Fluidum mag es sich begeben. Dies ist aberdie Eigenschaft der Magnetnadel, daß sie in die Attraction desganzen Erdballs fällt. Da muß sie erst frei sein von einzelnerAttraction. Eine auf den Tisch gelegte Magnetnadel nimmtnicht an die Richtung. Das Bestreichen ist das Isoliren fürandere Anziehung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«پیوند نمی‌تواند در چیزی جز جریان متقابل یک سیال لطیف باشد.» این به‌دستی بررسی شده است! برای حفظ جاذبه، سکون کفایت می‌کند، سکونی نیرومند در جاذبه. این امر مهم است. به نظر می‌رسد که در اینجا کاملاً بی‌سروصدا یک دوگانه‌انگاری پیش‌فرض گرفته می‌شود. قرار است ماده‌ی اصیل دقیقاً از آن عاملیت عمومی تشکیل نشده باشد. این به لحاظ واقعی درست است. اما در تعقل کردن، همواره باید بتوان آن را از آن مشتق کرد. بنابراین بگذارید این قضیه استوار بماند. همچنان‌که همه چیز یکی است، همه چیز نیز از یکی است. بنابراین، جریان ورودی و خروجی همان پیوند و رهایی خواهد بود؛ تنها در مقام تصویرگری است که می‌توان از این سخن گفت. اما من باید بلافاصله عمیق‌تر به این موضوع بپردازم. تصویرگری و شکل‌دهی از درونِ بی‌شکلی به چه معناست؟ در شکل‌گیری، مرزی در کل، یعنی جداافتادگی‌ای نهفته است. این امر ممکن است نخستین ویژگی استحکام را بسازد. کل مسئله‌ای که من در اینجا روی آن کار می‌کنم، یک پویایی اصیل و واقعی است: فروکاستنِ شکل به نیرو. این دقیقاً همان تفاوتِ یک نظام طبیعی ایده‌آلیستی است که پویاست، یعنی اینکه وحدت، در اساس، قاعده و اصلی ایده‌آل است که بلافاصله به تفکر ارجاع می‌دهد. آن مرز باید مانع از آن شود که آنچه هنوز بی‌شکل و سیال است، نیروی مقاومت داشته باشد؛ نیرویی که به واسطه‌ی آن، جریان یافتن در روند تکوین باید به نحوی دیگر تعیین شود. (در اینجا نقطه مهم حرکت نیروی مادی قرار دارد: حرکتی که از ازل در ماده کاشته شده است، در اینجا دقیقاً انکار می‌شود). صبر کن: این را هم همین الآن در نظر بگیریم. از این به بعد، نفوذ کردن دیگر صرفاً پر کردن فضا نیست. ماده نمی‌تواند بدون تغییر به درون فضای پرشده نفوذ کند: برای نفوذ کردن، باید خود را تغییر دهد. خوب؛ پس در واقع از خودش جدا شود و خود را در خودش محدود کند. به نظر می‌رسد که من برای این کار به کیفیت نیاز دارم: (کیفیت، هرچه که باشد، ماهیتاً یعنی به لحاظ قانونِ خود، غیرقابل‌ساختار). اما آزادی‌ای که در نیروی طبیعی وجود دارد، یعنی آزادی‌ای که مطلقاً با قانون ترکیب [تألیف] شده است. (ویژگی رویکرد جزم‌اندیشانه یا ایده‌آلیستی در این است که همه چیز را از ترکیبِ [تألیفِ] قانون و آزادی مشتق کند). اکنون به‌علاوه قرار است «جریان خروجی و ورودی در آهن‌ربا قابل‌مشاهده باشد.» منظور او از این چیست؟ یک سیالِ بیرونی و احاطه‌کننده‌ی جهان، که هر بار به عقربه‌ی مغناطیسیِ در حال حرکت جهت می‌دهد. آنچه جهتِ مختل‌شده را بازمی‌سازد، نیروی جاذبه‌ی کل است. این قانون است، نه یک سیال. این امر ممکن است درون یک سیال رخ دهد. اما ویژگی عقربه‌ی مغناطیسی این است که در جاذبه‌ی کل کره‌ی زمین می‌افتد. در آنجا نخست باید از جاذبه‌ی تک‌تک آزاد باشد. عقربه‌ی مغناطیسی‌ای که روی میز گذاشته می‌شود، جهت را نمی‌پذیرد. مالش دادن همان جداسازی برای جاذبه‌ی دیگر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "» Die Verbindung kann in nichts Anderem, als in der wech- selseitigen Einströmung eines subtilen Fluidums bestehen. « Diesordentlich geprüft! Zum Halten in der Anziehung ist Ruhehinlänglich, kräftige in der Anziehung. Die Sache ist bedeu-tend. Es scheint, es wird hier in aller Stille ein Dualis-mus vorausgesetzt. Die gediegene Materie soll eben nicht ausjenem allgemeinen Agens bestehen. Dies ist faktisch wahr. ImIntelligiren muß sie aber immer daraus abzuleiten sein. DieserSatz stehe darum fest. Wie Alles Eins, so auch Alles ausEinem. Ein- und Ausströmung wäre darum Bindungund Befreiung; nur im Bilden könnte davon die Rede sein.Ich muß aber da gleich tiefer. Was heißt Bilden und Gestaltenaus der Gestaltlosigkeit heraus? In der Gestaltung liegteine Gränze in dem Ganzen, eine Abgeschiedenheit. Diesmag den ersten Charakter der Festigkeit ausmachen. Die ganzeAufgabe, die ich hier bearbeite, ist eine eigentliche, wahre Dy-namik: Gestalt zu reduciren auf Kraft. Dies eben ist derUnterschied eines idealistischen Natursystems, dass es dynamischsei, d. i. dass die Einheit eigentlich Regel, ideelles Prinzip sei,was sogleich auf das Denken weist. Jene Gränze müßte abhal-ten das noch Gestaltlose, Flüssige, eine Kraft des Wider-standes haben, wodurch das denn doch Einströmen in der Fort-bildung anders bestimmt werden müßte. (Da ist der wichtigePunkt der materiellen Kraftbewegung: eine der Materie vonEwigkeit eingepflanzte Bewegung wird da eben geläugnet). Halt:dies gleich mitgenommen. Eindringen ist von nun an nichtmehr bloßes Raumerfüllen. In den erfüllten Raum kannsie unmodificirt gar nicht eindringen: um einzudringen, mußsie sich modificiren. Gut; also eigentlich sich absondern von sichselbst, und sich in sich selbst begränzen. Es scheint, ich be-darf dazu der Qualität: (absolut, d. i. ihrem Gesetze nachunconstruirbar, mag diese Qualification immer sein). AberFreiheit, welche in der Naturkraft ist, d. i. Freiheit mit demGesetze schlechthin synthetisirt. (Der Charakter des Dogmatischenoder Idealistischen besteht darin, Alles aus der Synthesisdes Gesetzes und der Freiheit abzuleiten). Nun sollferner » die Aus- und Einströmung sichtbar sein an dem Mag- nete. « Was meint er damit? Ein äusseres, die Welt umflie-ßendes Fluidum, welches der bewegten Magnetnadel jedesmaldie Richtung giebt. Was die gestörte Richtung herstellt, ist dieAttractionskraft des Ganzen. Dies ist Gesetz, kein Fluidum.Innerhalb eines Fluidum mag es sich begeben. Dies ist aberdie Eigenschaft der Magnetnadel, dass sie in die Attraction desganzen Erdballs fällt. Da muß sie erst frei sein von einzelnerAttraction. Eine auf den Tisch gelegte Magnetnadel nimmtnicht an die Richtung. Das Bestreichen ist das Isoliren fürandere Anziehung.",
+    "terms_used": [
+      "تألیف",
+      "ترکیب",
+      "آزادی",
+      "من",
+      "وحدت",
+      "محتوا",
+      "صورت",
+      "ایده",
+      "نمود",
+      "هستی",
+      "نیستی",
+      "شدن"
+    ],
+    "review_notes": "اصلاحات واژگانی و نحوی طبق دستورالعمل اعمال شد."
   },
   {
     "id": "FNW3-p00967",
