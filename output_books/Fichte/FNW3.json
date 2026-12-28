@@ -10844,8 +10844,11 @@
     "work": "FNW3",
     "edition_ref": "S. 243",
     "de": "A. Warum nicht?",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: چرا که نه؟",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Warum nicht?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00670",
@@ -10853,8 +10856,13 @@
     "work": "FNW3",
     "edition_ref": "S. 243",
     "de": "B. Ich sehe Ihr System vollkommen durch und glaube, daßSie bei so trefflichen Mitteln unmöglich des Erfolges verfehlenkönnen. Freilich werden, wenn es Euch gelingt, alle Staa-ten, so wie der ganze gegenwärtige Kulturstaat überhaupt,darüber zu Grunde gehen. Uebernimmt nicht der Deutschedurch Wissenschaft die Regierung der Welt, so werden zumBeschlusse von allerhand Plackereien aussereuropäische Natio-nen, die nordamerikanischen Stämme, sie übernehmen, undmit dem dermaligen Wesen ein Ende machen; aber Ihr wer-det bis dahin unter jeder Veränderung in sicherer Ehre und Wohlstand blühen; denn die Thorheit ist allenthalben beliebt, undwenn der Deutsche sie nicht abschüttelt, so schüttelt sicher keineandere europäische Nation sie ab, und Europa wird zu einer ein-zigen continenten Thorheit und Unwissenheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: من سیستم شما را کاملاً درک می‌کنم و باور دارم که با چنین ابزارهای برجسته‌ای محال است در دستیابی به موفقیت ناکام بمانید. البته، اگر موفق شوید، همه دولت‌ها و همچنین کل دولت فرهنگیِ کنونی به طور کلی، نابود خواهند شد. اگر آلمانی از طریق علم، حکومت جهان را بر عهده نگیرد، در نهایت ملت‌های غیراروپایی، یعنی اقوام آمریکای شمالی، آن را به دست خواهند گرفت و به ذات و حقیقت کنونی پایان خواهند داد؛ اما شما تا آن زمان در سایه هر تحولی در عزت و رفاه مطمئنی شکوفا خواهید شد؛ زیرا حماقت همه‌جا محبوب است و اگر آلمانی آن را از خود نبتکاند، قطعاً هیچ ملت اروپایی دیگری آن را نخواهد تکاند و اروپا به یک حماقت و جهالت قاره‌ایِ واحد تبدیل خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich sehe Ihr System vollkommen durch und glaube, dassSie bei so trefflichen Mitteln unmöglich des Erfolges verfehlenkönnen. Freilich werden, wenn es Euch gelingt, alle Staa-ten, so wie der ganze gegenwärtige Kulturstaat überhaupt,darüber zu Grunde gehen. Uebernimmt nicht der Deutschedurch Wissenschaft die Regierung der Welt, so werden zumBeschlusse von allerhand Plackereien aussereuropäische Natio-nen, die nordamerikanischen Stämme, sie übernehmen, undmit dem dermaligen Wesen ein Ende machen; aber Ihr wer-det bis dahin unter jeder Veränderung in sicherer Ehre und Wohlstand blühen; denn die Thorheit ist allenthalben beliebt, undwenn der Deutsche sie nicht abschüttelt, so schüttelt sicher keineandere europäische Nation sie ab, und Europa wird zu einer ein-zigen continenten Thorheit und Unwissenheit.",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "اصلاح واژه کلیدی Wesen به ذات و رعایت دقیق نحو."
   },
   {
     "id": "FNW3-p00671",
@@ -10862,8 +10870,11 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "A. Daß unser Treiben jenen traurigen Erfolg haben werde,glauben wir eben nicht, und Niemand Euersgleichen soll unsdessen überreden; den glücklichen Erfolg aber, den Sie gleichfallsankündigen, begehren wir; und so fahren wir denn eben fort,und behalten durch unsere Unwissenheit zugleich ein unbeflecktesGewissen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: ما به هیچ وجه باور نداریم که تلاش‌های ما چنین پیامد غم‌انگیزی داشته باشد و هیچ‌کس از سنخِ شما قرار نیست ما را به این امر متقاعد کند؛ اما ما خواهان آن موفقیت فرخنده‌ای هستیم که شما نیز نوید می‌دهید؛ و بدین ترتیب به کار خود ادامه می‌دهیم و به واسطه جهالت خود، وجدانی پاک را نیز حفظ می‌کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Daß unser Treiben jenen traurigen Erfolg haben werde,glauben wir eben nicht, und Niemand Euersgleichen soll unsdessen überreden; den glücklichen Erfolg aber, den Sie gleichfallsankündigen, begehren wir; und so fahren wir denn eben fort,und behalten durch unsere Unwissenheit zugleich ein unbeflecktesGewissen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00672",
@@ -10871,8 +10882,11 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "Indessen sind mir bei dieser Unterredung mit Ihnen unver-merkt, und über alles mein Hoffen, die Grundsätze und Regelnunseres Verfahrens klar geworden, und fast hat sich eine vollen-dete Kunst dieses Verfahrens in mir gestaltet. Ich wünschtedieses Vortheils auch die übrigen Jünger unserer Kunst theilhaf-tig zu machen. Würden Sie zu diesem Zweck wohl erlauben,daß ich dieses unser so eben gepflogenes Gespräch durch den Druckpublicirte?",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، در این گفتگو با شما، اصول و قواعد روشِ ما به‌طور ناخودآگاه و فراتر از تمام امیدهایم برایم روشن شده است، و فنِ کاملی از این روش تقریباً در درون من شکل گرفته است. من آرزو دارم سایر مریدانِ فنِ خود را نیز در این مزیت سهیم کنم. آیا برای این منظور اجازه می‌دهید که این گفتگوی میان ما را که همین الان انجام گرفت، به چاپ برسانم و منتشر کنم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Indessen sind mir bei dieser Unterredung mit Ihnen unver-merkt, und über alles mein Hoffen, die Grundsätze und Regelnunseres Verfahrens klar geworden, und fast hat sich eine vollen-dete Kunst dieses Verfahrens in mir gestaltet. Ich wünschtedieses Vortheils auch die übrigen Jünger unserer Kunst theilhaf-tig zu machen. Würden Sie zu diesem Zweck wohl erlauben,dass ich dieses unser so eben gepflogenes Gespräch durch den Druckpublicirte?",
+    "terms_used": [],
+    "review_notes": "روان‌سازی ترجمه تحت‌اللفظی druckpublicirte."
   },
   {
     "id": "FNW3-p00673",
@@ -10880,8 +10894,11 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "B. Es steht unbeschränkt zu Ihren Diensten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: کاملاً در خدمت شماست.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Es steht unbeschränkt zu Ihren Diensten.",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی."
   },
   {
     "id": "FNW3-p00674",
@@ -10889,8 +10906,11 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "A. O vortrefflich! Sie geben mir Muth, noch eine andereBitte an Sie zu wagen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: اوه، عالی است! شما به من جرات می‌دهید که خواهش دیگری را نیز مطرح کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. O vortrefflich! Sie geben mir Muth, noch eine andereBitte an Sie zu wagen.",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی noch eine andere Bitte zu wagen."
   },
   {
     "id": "FNW3-p00675",
@@ -10898,8 +10918,11 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "B. Fordern Sie getrost!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: با خیال راحت بخواهید!",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Fordern Sie getrost!",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی Fordern Sie getrost."
   },
   {
     "id": "FNW3-p00676",
@@ -10907,8 +10930,13 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "A. Im Grunde könnte es scheinen, und ich bin gewiß, daßes so scheinen wird, als ob Sie uns angegriffen, und überhauptgar geringen Respekt für unser ganzes Werk und Wesen gezeigthätten. Ich sehe voraus, daß die Sache so kommen könnte, daßes uns Allen großen Vortheil brächte, Sie über die so eben zwi-schen uns Beiden vorgefallene Unterredung zu verunglimpfen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: در بنیاد، ممکن است به نظر برسد - و من مطمئنم که چنین به نظر خواهد رسید - که انگار شما به ما حمله کرده‌اید و به طور کلی احترام بسیار اندکی برای کل اثر و ذاتِ ما قائل بوده‌اید. من پیش‌بینی می‌کنم که اوضاع ممکن است به گونه‌ای رقم بخورد که این امر برای همه ما سود بزرگی به همراه داشته باشد که درباره گفتگویی که همین حالا میان ما دو نفر رخ داد، با شما مخالفت کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Im Grunde könnte es scheinen, und ich bin gewiß, dasses so scheinen wird, als ob Sie uns angegriffen, und überhauptgar geringen Respekt für unser ganzes Werk und Wesen gezeigthätten. Ich sehe voraus, dass die Sache so kommen könnte, dasses uns Allen großen Vortheil brächte, Sie über die so eben zwi-schen uns Beiden vorgefallene Unterredung zu verunglimpfen.",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "اصلاح خطاهای ترجمه تحت‌اللفظی و تطبیق دقیق با اصطلاحات."
   },
   {
     "id": "FNW3-p00677",
@@ -10916,8 +10944,13 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "B. Ich selber sehe es voraus. Aber wie gedenken Sie daszu machen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: من خودم این را پیش‌بینی می‌کنم. اما شما چطور قصد دارید این کار را انجام دهید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich selber sehe es voraus. Aber wie gedenken Sie daszu machen?",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00678",
@@ -10925,8 +10958,14 @@
     "work": "FNW3",
     "edition_ref": "S. 244",
     "de": "A. Ich werde Sie angreifen theils über dasjenige, was Sieselbst gesagt haben, theils über dasjenige, was ich gesagt habe;welches Letztere, obwohl es die innigste Seele meines Lebens,Thuns und Treibens ist, ich doch gewöhnlich nicht auszusprechenpflege, sondern Sie es mir nur durch Ihre scheinbare Unbefan-genheit abgelockt haben. Sie selber haben zuvörderst die Mög- lichkeit eines concreten und besondern preußischen Patriotismusgeradezu abgeläugnet. Mit diesem Begriffe haben wir bishergeglaubt unsern Hof zu machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: من به شما حمله خواهم کرد، بخشی بر اساس آنچه خودِ شما گفته‌اید، و بخشی بر اساس آنچه من گفته‌اید؛ موردی که در آخر ذکر شد، هرچند روحِ درونیِ زندگیِ من، کنشِ من و فعالیتِ من است، اما من معمولاً عادت ندارم آن را بر زبان بیاورم، بلکه شما آن را صرفاً از طریقِ بی‌محابایی ظاهری‌تان از من بیرون کشیده‌اید. شما خودتان در وهله نخست، امکانِ یک میهن‌پرستیِ ملموس و خاصِ پروسی را به صراحت انکار کرده‌اید. با این مفهوم تا کنون باور داشته‌ایم که به دربارِ خود خدمت می‌کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Ich werde Sie angreifen theils über dasjenige, was Sieselbst gesagt haben, theils über dasjenige, was ich gesagt habe;welches Letztere, obwohl es die innigste Seele meines Lebens,Thuns und Treibens ist, ich doch gewöhnlich nicht auszusprechenpflege, sondern Sie es mir nur durch Ihre scheinbare Unbefan-genheit abgelockt haben. Sie selber haben zuvörderst die Mög- lichkeit eines concreten und besondern preußischen Patriotismusgeradezu abgeläugnet. Mit diesem Begriffe haben wir bishergeglaubt unsern Hof zu machen.",
+    "terms_used": [
+      "من",
+      "مفهوم"
+    ],
+    "review_notes": "اصلاح نحو و روانی ترجمه در بخش پایانی."
   },
   {
     "id": "FNW3-p00679",
@@ -10934,8 +10973,11 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "B. Ist Ihnen das gelungen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: آیا در این کار موفق بوده‌اید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ist Ihnen das gelungen?",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی برای روانی بیشتر."
   },
   {
     "id": "FNW3-p00680",
@@ -10943,8 +10985,13 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "A. Wir wissen es selber nicht recht; aber wir glauben es.Jenen Begriff eines ausschließend preußischen Patriotismus ha-ben Sie zu vernichten gesucht, und das ist das Erste, was Ih-nen, so Gott will, schlecht bekommen soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: ما خودمان به درستی نمی‌دانیم؛ اما به آن باور داریم. شما تلاش کرده‌اید آن مفهوم از یک میهن‌پرستیِ منحصراً پروسی را نابود کنید، و این نخستین چیزی است که، اگر خدا بخواهد، باید برای شما ناگوار تمام شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Wir wissen es selber nicht recht; aber wir glauben es.Jenen Begriff eines ausschließend preußischen Patriotismus ha-ben Sie zu vernichten gesucht, und das ist das Erste, was Ih-nen, so Gott will, schlecht bekommen soll.",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00681",
@@ -10952,8 +10999,14 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "B. Wahr ist's, daß ich die Realität dieses Begriffes geläug-net habe, weil ich durchaus nicht begreife, was er bedeuten möge.Oder sagen Sie doch es mir auf eine verständliche Weise! Siesollen mich höchst gelehrig und höchst willig finden, meinen Irr-thum zurückzunehmen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: راست است که من واقعیتِ این مفهوم را انکار کرده‌اید، چرا که من اصلاً درک نمی‌کنم که آن چه می‌تواند معنا بدهد. یا بیایید آن را به روشی قابل‌فهم به من بگویید! شما مرا بسیار یادگیرنده و بسیار مشتاق خواهید یافت تا خطای خود را پس بگیرم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Wahr ist's, dass ich die Realität dieses Begriffes geläug-net habe, weil ich durchaus nicht begreife, was er bedeuten möge.Oder sagen Sie doch es mir auf eine verständliche Weise! Siesollen mich höchst gelehrig und höchst willig finden, meinen Irr-thum zurückzunehmen.",
+    "terms_used": [
+      "واقعیت",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00682",
@@ -10961,8 +11014,15 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "A. Ja, wer sich mit Ihnen auf das Feld der klaren Begriffebegäbe, wie Sie's nennen! Dahin sollen Sie mich nie bringen.Vielmehr werde ich Sie gerade darüber angreifen, daß Sie Al-les klar begreifen wollen. Ich werde sagen, daß es Ihnen anGefühl, an Sinn, an Takt, durch welche sinnlosen Wörter wiruns in jeder wissenschaftlichen Noth zu helfen pflegen, durchausfehle. Ich werde hierauf ein Gewirre erregen von den liebens-würdigen Empfindungen des gegenseitigen Zutrauens, und dervertrauenden Liebe, die Sie auszutilgen strebten, und von ähn-lichen Redensarten; also, daß Ihnen die Ohren gellen, und alleNarren zu Stadt und Land Sie für ein Ungeheuer und einemoralische Mißgeburt halten sollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: آری، کسی که با شما به میدانِ مفاهیمِ روشن پا بگذارد، همان‌طور که خودتان می‌نامید! شما هرگز مرا به آنجا نخواهید کشاند. بلکه من دقیقاً به خاطرِ همین موضوع به شما حمله خواهم کرد که می‌خواهید همه چیز را به روشنی بفهمید. من خواهم گفت که شما کاملاً از احساس، از حس، از درایت بی‌بهره‌اید؛ واژه‌های بی‌معنایی که ما عادت داریم به کمکِ آن‌ها در هر اضطرابِ علمی به دادِ خود برسیم. من بر این اساس، درهم‌وبرهمی‌ای برخواهم انگیخت از احساساتِ دلپذیرِ اعتمادِ متقابل و عشقِ مبتنی بر اعتماد -چیزهایی که شما می‌کوشیدید آن‌ها را ریشه‌کن کنید- و از عبارت‌پردازی‌های مشابه؛ به گونه‌ای که گوش‌هایتان زنگ بزند و همه نادانان در شهر و روستا شما را هیولا و یک مسخِ اخلاقی بپنداند.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Ja, wer sich mit Ihnen auf das Feld der klaren Begriffebegäbe, wie Sie's nennen! Dahin sollen Sie mich nie bringen.Vielmehr werde ich Sie gerade darüber angreifen, dass Sie Al-les klar begreifen wollen. Ich werde sagen, dass es Ihnen anGefühl, an Sinn, an Takt, durch welche sinnlosen Wörter wiruns in jeder wissenschaftlichen Noth zu helfen pflegen, durchausfehle. Ich werde hierauf ein Gewirre erregen von den liebens-würdigen Empfindungen des gegenseitigen Zutrauens, und dervertrauenden Liebe, die Sie auszutilgen strebten, und von ähn-lichen Redensarten; also, dass Ihnen die Ohren gellen, und alleNarren zu Stadt und Land Sie für ein Ungeheuer und einemoralische Mißgeburt halten sollen.",
+    "terms_used": [
+      "مفهوم",
+      "احساس",
+      "حس"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00683",
@@ -10970,8 +11030,11 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "B. Ich glaube, es wird sich thun lassen!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: من باور دارم که این کار انجام‌شدنی خواهد بود!",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich glaube, es wird sich thun lassen!",
+    "terms_used": [],
+    "review_notes": "اصلاح روانی نحو فارسی."
   },
   {
     "id": "FNW3-p00684",
@@ -10979,8 +11042,11 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "A. Ferner werde ich zeigen, daß Ihre Gesinnungen höchstunpatriotisch sind. Ich werde meinen Beweis dabei aus demPrincip führen, daß ein Patriot loben müsse. Das aber, wasSie mir abgelockt haben, sieht aus wie Tadel, und wie sehrharter Tadel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: افزون بر این، نشان خواهم داد که گرایش‌های شما به شدت ضدِ میهن‌پرستانه است. من در این راستا استدلالِ خود را از این اصل پیش خواهم برد که یک میهن‌پرست باید ستایش کند. اما آن چیزی که شما از من بیرون کشیده‌اید، شبیه به نکوهش است، و شبیه به نکوهشی بسیار سخت.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Ferner werde ich zeigen, dass Ihre Gesinnungen höchstunpatriotisch sind. Ich werde meinen Beweis dabei aus demPrinzip führen, dass ein Patriot loben müsse. Das aber, wasSie mir abgelockt haben, sieht aus wie Tadel, und wie sehrharter Tadel.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00685",
@@ -10988,8 +11054,13 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "B. Höchstens ein Tadel Ihrer und Ihresgleichen; Ihrer Ge-sinnungen, die Sie selber sich nie klar gemacht haben, und Ih-rer Schriftstellerei. Sind denn aber diese das Vaterland?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: بالاتر از آن، نکوهشی است بر شما و هم‌مسلکان‌تان؛ بر گرایش‌های شما که هرگز آن‌ها را برای خودتان روشن نساخته‌اید، و بر نویسندگی‌تان. اما آیا این‌ها همان وطن هستند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Höchstens ein Tadel Ihrer und Ihresgleichen; Ihrer Ge-sinnungen, die Sie selber sich nie klar gemacht haben, und Ih-rer Schriftstellerei. Sind denn aber diese das Vaterland?",
+    "terms_used": [
+      "وطن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00686",
@@ -10997,8 +11068,14 @@
     "work": "FNW3",
     "edition_ref": "S. 245",
     "de": "A. Freilich nicht, aber ich werde es schon so zu setzen wis- - 246 sen, daß die Majestät des Staates angegriffen scheine, wennunsere stümperhaften Werke angegriffen worden sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: البته که نه، اما من آن را چنان وضع خواهم کرد که گویی با حمله به آثار مبتدیانه‌مان، به عظمت دولت نیز حمله شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Freilich nicht, aber ich werde es schon so zu setzen wis- - 246 sen, dass die Majestät des Staates angegriffen scheine, wennunsere stümperhaften Werke angegriffen worden sind.",
+    "terms_used": [
+      "وضع کردن",
+      "دولت"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی و نامفهوم «چنان آن را نهادن خواهم دانست» به معادل روان‌تر «وضع خواهم کرد»."
   },
   {
     "id": "FNW3-p00687",
@@ -11006,8 +11083,13 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "B. Wie, wenn ich die Quelle alles Uebels im Hause, Staateund der Welt hätte aufdecken und durch strengen Tadel eben bes-sern wollen; wäre nicht sodann mein Bestreben höchst patriotisch?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: چه می‌شد اگر من ریشهٔ همهٔ بدی‌ها را در خانه، دولت و جهان آشکار می‌کردم و می‌خواستم به واسطهٔ نکوهشی سخت دقیقاً همان را اصلاح کنم؛ آیا در این صورت کوشش من به غایت میهن‌پرستانه نبود؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Wie, wenn ich die Quelle alles Uebels im Hause, Staateund der Welt hätte aufdecken und durch strengen Tadel eben bes-sern wollen; wäre nicht sodann mein Bestreben höchst patriotisch?",
+    "terms_used": [
+      "دولت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00688",
@@ -11015,8 +11097,13 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "A. Bessern wollen? Die Hand auf's Herz! glauben Sie,daß durch dieses Gespräch irgend Etwas würde gebessert werden?",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: می‌خواستید اصلاح کنید؟ دست بر دل! آیا باور دارید که از طریق این گفتگو چیزی اصلاح خواهد شد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Bessern wollen? Die Hand auf's Herz! glauben Sie,dass durch dieses Gespräch irgend Etwas würde gebessert werden?",
+    "terms_used": [
+      "باور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00689",
@@ -11024,8 +11111,13 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "B. Da Sie mich denn also beschwören, so muß ich freilichbekennen, daß ich Ihresgleichen für völlig unverbesserlich halte;imgleichen, daß ich Ihre Obergewalt über das Lesepublikum fürunbestreitbar anerkenne. Inzwischen, was kann, nach unzähli-gen vergeblichen Versuchen, noch Ein vergeblicher Versuch mehrschaden, dachte ich, und so versuchte ich es in Gottes Namen.Es wäre mir recht, und ich wünschte von Herzen, daß dieserVersuch Etwas bessern könnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: از آنجا که مرا چنین سوگند می‌دهید، پس البته باید اعتراف کنم که هم‌مسلکانِ شما را کاملاً اصلاح‌ناپذیر می‌دانم؛ و هم‌چنین اینکه برتریِ شما بر خوانندگان را به عنوان امری انکارناپذیر به رسمیت می‌شناسم. با این حال، با خودم اندیشیدم که پس از شمارِ بی‌شماری از کوشش‌های بی‌ثمر، یک کوششِ بی‌ثمرِ دیگر چه آسیبی می‌تواند برساند، و بدین سان به نام خدا دست به این کوشش زدم. برای من مایهٔ خرسندی می‌بود و از سرِ دل آرزو می‌کردم که این کوشش می‌توانست چیزی را اصلاح کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Da Sie mich denn also beschwören, so muß ich freilichbekennen, dass ich Ihresgleichen für völlig unverbesserlich halte;imgleichen, dass ich Ihre Obergewalt über das Lesepublikum fürunbestreitbar anerkenne. Inzwischen, was kann, nach unzähli-gen vergeblichen Versuchen, noch Ein vergeblicher Versuch mehrschaden, dachte ich, und so versuchte ich es in Gottes Namen.Es wäre mir recht, und ich wünschte von Herzen, dass dieserVersuch Etwas bessern könnte.",
+    "terms_used": [
+      "خوانندگان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00690",
@@ -11033,8 +11125,14 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "A. Da werde ich Ihnen denn freilich ganz andere Absichtenunterlegen. Ich werde sagen, daß Sie nur Ihrer Galle hättenLuft machen wollen, da bekanntlich die ganze vernünftige Weltüber Sie lache; daß Sie bei Ihrer Empfehlung der Wissenschaftnur sich selber wollten geltend machen; daß Sie selber in Ihrereigenen Person die Wissenschaft zu sein glaubten; daß Ihnenüberhaupt Nichts recht sei, denn Sie selber; ich werde zum zwei-ten Male sagen, daß Sie sich für das Maximum der Intelli-genz hielten: und noch vielerlei dergleichen; und Sie könnenversichert sein, daß alle meine Leser mir dies auf's Wort glau-ben werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: در این صورت من نیز قطعاً مقاصدِ کاملاً متفاوتی را به شما نسبت خواهم داد. خواهم گفت که شما فقط خواسته‌اید خشمِ خود را فرو بنشانید، چرا که به اعترافِ همگان کلِ جهانِ عاقل به شما می‌خندد؛ که شما در توصیهٔ خود به علم، فقط خواسته‌اید خودتان را مطرح سازید؛ که خودتان در شخصِ خودتان گمان می‌کرده‌اید که علم هستید؛ که هیچ‌چیز در جهان به جز خودِ شما برایتان درست نیست؛ برای دومین بار خواهم گفت که شما خود را حداکثرِ عقل می‌پندارید: و بسیاری چیزهای دیگر از همین دست؛ و می‌توانید مطمئن باشید که همهٔ خوانندگانِ من این را به صرفِ کلام از من خواهند پذیرفت.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Da werde ich Ihnen denn freilich ganz andere Absichtenunterlegen. Ich werde sagen, dass Sie nur Ihrer Galle hättenLuft machen wollen, da bekanntlich die ganze vernünftige Weltüber Sie lache; dass Sie bei Ihrer Empfehlung der Wissenschaftnur sich selber wollten geltend machen; dass Sie selber in Ihrereigenen Person die Wissenschaft zu sein glaubten; dass Ihnenüberhaupt Nichts recht sei, denn Sie selber; ich werde zum zwei-ten Male sagen, dass Sie sich für das Maximum der Intelli-genz hielten: und noch vielerlei dergleichen; und Sie könnenversichert sein, dass alle meine Leser mir dies auf's Wort glau-ben werden.",
+    "terms_used": [
+      "عقل",
+      "علم"
+    ],
+    "review_notes": "اصلاح عبارت عامیانه و ناخوانای «زهره‌دریدگیِ خود را خالی کنید» به معادل دقیق‌تر و متناسب با متن فلسفی‌ادبی «خشمِ خود را فرو بنشانید»."
   },
   {
     "id": "FNW3-p00691",
@@ -11042,8 +11140,11 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "B. Ich zweifle nicht daran. Was begehren Sie denn nunzu diesem Zwecke noch von mir?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب: در آن تردیدی ندارم. پس اکنون برای این منظور چه چیزِ دیگری از من مطالبه می‌کنید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich zweifle nicht daran. Was begehren Sie denn nunzu diesem Zwecke noch von mir?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00692",
@@ -11051,8 +11152,11 @@
     "work": "FNW3",
     "edition_ref": "S. 246",
     "de": "A. Sie sollen mir versprechen, daß Sie alle diese und andereVerunglimpfungen, die wir Ihnen von nun an zufügen werden,mit stillschweigender Verachtung übergehen wollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف: شما باید به من وعده دهید که از این به بعد، از کنارِ تمامیِ این بدنامی‌ها و دیگر بدنامی‌هایی که بر شما روا خواهیم داشت، با تحقیرِ خاموش بگذرید.",
+    "status": "ai_reviewed",
+    "de_normalized": "A. Sie sollen mir versprechen, dass Sie alle diese und andereVerunglimpfungen, die wir Ihnen von nun an zufügen werden,mit stillschweigender Verachtung übergehen wollen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00693",
