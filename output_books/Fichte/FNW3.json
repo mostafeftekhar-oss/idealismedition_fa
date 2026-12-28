@@ -12836,8 +12836,15 @@
     "work": "FNW3",
     "edition_ref": "S. 279",
     "de": "Diese periodische Schrift sollte sein, was die folgende Be-nennung ausdrückt: Jahrbücher der Fortschritte der wis-senschaftlichen Kunst auf der Akademie Erlangen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این نوشته‌ی دوره‌ای باید همان چیزی باشد که نامِ پیرو بیان می‌کند: سالنامه‌های پیشرفتِ هنرِ علمی در آکادمی ارلانغن.",
+    "status": "ai_draft",
+    "de_normalized": "Diese periodische Schrift sollte sein, was die folgende Be-nennung ausdrückt: Jahrbücher der Fortschritte der wis-senschaftlichen Kunst auf der Akademie Erlangen.",
+    "terms_used": [
+      "Jahrbücher",
+      "Wissenschaft",
+      "Akademie Erlangen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00812",
@@ -12845,8 +12852,18 @@
     "work": "FNW3",
     "edition_ref": "S. 279",
     "de": "Auf der Akademie, ist gesagt. Was Jemand, der ne-benbei auch Lehrer an dieser Akademie ist, als gelehrter Forscherin Beziehung auf die ganze Republik der Wissenschaften entdecke,oder als gebildeter Schriftsteller für Welt und Nachwelt nieder-legt, gehört nicht hierher. Nur was auf akademische Mitthei-lung sich bezieht, und in diesem Verhältnisse mitgetheilt worden;der eigene periodische Fortschritt des Lehrers in seinem Fache,zu klarerer Einsicht und befriedigenderm Mittheilungsvermögen,werde niedergelegt. Das auf der Akademie Mitgetheilte bedingtden Gehalt, die neue und höhere Klarheit, den Fortschritt,dieser Jahrbücher. Auf der Akademie, ist gesagt; und derenzweiter integrirender Theil ist der Schüler. Die Jahrbüchermüssen daher auch desselben Fortschritte darlegen, an denen zu-gleich der Lehrer den Erfolg seines Lehramtes documentirt.Der Lehrer soll nicht nur sagen, wie er es gemacht, sonderner soll auch vorzeigen, was er gemacht hat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفته شد: در آکادمی. آنچه کسی که ضمناً استادِ این آکادمی نیز هست، به عنوان پژوهشگری دانشمند در رابطه با کلِ جمهوریِ علوم کشف کند، یا به عنوان نویسنده‌ای فرهیخته برای جهان و آیندگان به نگارش درآورد، به اینجا مربوط نمی‌شود. تنها آنچه به ابلاغِ آکادمیک مربوط است و در این نسبت ابلاغ شده است؛ یعنی پیشرفتِ دوره‌ایِ خودِ استاد در رشته‌ی خویش، به سوی بینشی روشن‌تر و تواناییِ ابلاغی رضایت‌بخش‌تر، باید به نگارش درآید. آنچه در آکادمی ابلاغ شده است، محتوا، وضوحِ جدید و برتر، و پیشرفتِ این سالنامه‌ها را مشروط می‌سازد. گفته شد: در آکادمی؛ و دومین جزءِ مُقوّمِ آن، شاگرد است. بنابراین، سالنامه‌ها باید پیشرفتِ همان شاگرد را نیز آشکار سازند که استاد هم‌زمان موفقیتِ مقامِ استادیِ خود را با آن مستند می‌سازد. استاد نباید تنها بگوید چگونه کار را انجام داده است، بلکه باید پیش چشم بگذارد که چه چیزی را انجام داده است.",
+    "status": "ai_draft",
+    "de_normalized": "Auf der Akademie, ist gesagt. Was Jemand, der ne-benbei auch Lehrer an dieser Akademie ist, als gelehrter Forscherin Beziehung auf die ganze Republik der Wissenschaften entdecke,oder als gebildeter Schriftsteller für Welt und Nachwelt nieder-legt, gehört nicht hierher. Nur was auf akademische Mitthei-lung sich bezieht, und in diesem Verhältnisse mitgetheilt worden;der eigene periodische Fortschritt des Lehrers in seinem Fache,zu klarerer Einsicht und befriedigenderm Mittheilungsvermögen,werde niedergelegt. Das auf der Akademie Mitgetheilte bedingtden Gehalt, die neue und höhere Klarheit, den Fortschritt,dieser Jahrbücher. Auf der Akademie, ist gesagt; und derenzweiter integrirender Teil ist der Schüler. Die Jahrbüchermüssen daher auch desselben Fortschritte darlegen, an denen zu-gleich der Lehrer den Erfolg seines Lehramtes documentirt.Der Lehrer soll nicht nur sagen, wie er es gemacht, sonderner soll auch vorzeigen, was er gemacht hat.",
+    "terms_used": [
+      "Akademie",
+      "Wissenschaften",
+      "Mittheilung",
+      "Fortschritt",
+      "Lehrer",
+      "Schüler"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00813",
@@ -12854,8 +12871,16 @@
     "work": "FNW3",
     "edition_ref": "S. 279",
     "de": "Nun ist der Fortschritt des Lehrlings keinesweges daraus zuermessen, daß er wieder sage, was er gelernt hat, welches erja nur auswendig gelernt, oder gar aus dem Hefte oder demBuche abgeschrieben haben kann; sondern dadurch, daß er es,durch den eigenen freien Gebrauch, als sein lebendiges Besitz-thum bewähre. Es wird darum ein Haupterforderniß einesLehrers an einer solchen Akademie werden, daß er die Kunst un-trüglicher Experimente besitze, durch welche es sich verrathenmüsse, wie es mit seinem Lehrlinge in der angegebenen Bezie-hung bewandt sei. Er muß Aufgaben an sein Auditorium stel- len, bei deren Lösung es sich zeige, ob sein Lehrling das Mit-getheilte zu seinem freien Eigenthume bekommen hat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون پیشرفتِ شاگرد به هیچ وجه از این امر سنجیده نمی‌شود که او بار دیگر آنچه را آموخته است بازگو کند، که این را البته می‌تواند صرفاً از بر کرده باشد، یا حتی از روی جزوه یا کتاب رونوشت برداشته باشد؛ بلکه از این طریق سنجیده می‌شود که او آن را از طریقِ به‌کارگیریِ آزادِ خود، به عنوانِ مایملکِ زنده‌ی خویش اثبات کند. از این رو، یکی از الزاماتِ اصلیِ یک استاد در چنین آکادمی‌ای این خواهد بود که هنرِ آزمایش‌های بی‌خطا را دارا باشد، آزمایش‌هایی که از طریقِ آن‌ها باید آشکار شود که وضعیتِ شاگردِ او در نسبتِ ذکرشده چگونه است. او باید مسائلی را در برابرِ مخاطبانِ خود قرار دهد که در هنگامِ حلِ آن‌ها آشکار شود آیا شاگردِ او آنچه را ابلاغ شده است به عنوانِ مایملکِ آزادِ خود به دست آورده است یا خیر.",
+    "status": "ai_draft",
+    "de_normalized": "Nun ist der Fortschritt des Lehrlings keinesweges daraus zuermessen, dass er wieder sage, was er gelernt hat, welches erja nur auswendig gelernt, oder gar aus dem Hefte oder demBuche abgeschrieben haben kann; sondern dadurch, dass er es,durch den eigenen freien Gebrauch, als sein lebendiges Besitz-thum bewähre. Es wird darum ein Haupterforderniß einesLehrers an einer solchen Akademie werden, dass er die Kunst un-trüglicher Experimente besitze, durch welche es sich verrathenmüsse, wie es mit seinem Lehrlinge in der angegebenen Bezie-hung bewandt sei. Er muß Aufgaben an sein Auditorium stel- len, bei deren Lösung es sich zeige, ob sein Lehrling das Mit-getheilte zu seinem freien Eigenthume bekommen hat.",
+    "terms_used": [
+      "Lehrer",
+      "Akademie",
+      "Experimente",
+      "Eigenthum"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00814",
@@ -12863,8 +12888,17 @@
     "work": "FNW3",
     "edition_ref": "S. 280",
     "de": "Dergleichen Aufgaben sind nicht etwa bloß in den specula-tiven Wissenschaften, sondern sie sind auch in den historischenmöglich. Z. B. der Lehrer des römischen Rechtes fingire einenFall, und gebe seinem Auditorium auf, ein Gesetz für denselbenzu geben, das consequent in das Ganze der römischen Gesetzge-bung passe und daraus hervorgehe; oder der der Geschichte fingireein Ereigniß und gebe auf, zu sagen, was in der und der be-stimmten Zeit, in dem und dem bestimmten Lande aus jenemEreigniß am Wahrscheinlichsten erfolgt sein würde: so wird sichohne Zweifel gar klar ergeben, ob seine Zuhörer das römischeRecht, oder die Geschichte wirklich durchdrungen haben. (Ne-benbei wird, aus der Möglichkeit, solche Fragen zu stellen, undihre Auflösungen zu beurtheilen, sich auch ergeben, ob der Leh-rer selbst seine Wissenschaft durchdrungen, oder sie nur auswen-dig gelernt habe; somit, ob er überhaupt zum Lehrer an einerwirklichen Akademie tüchtig sei).",
-    "fa": "",
-    "status": "pending"
+    "fa": "مسائلی از این دست نه‌تنها صرفاً در علومِ اثباتی (نظری)، بلکه در علومِ تاریخی نیز ممکن‌اند. برای مثال، استادِ حقِ رومی موردی را فرض کند، و به مخاطبانِ خود تکلیف کند که قانونی برای آن ارائه دهند که به شیوه‌ای سازگار در کلِ قانون‌گذاریِ روم جای گیرد و از آن سرچشمه گیرد؛ یا استادِ تاریخ رویدادی را فرض کند و تکلیف کند تا بیان شود که در فلان زمانِ معین، در فلان کشورِ معین، چه چیزی با بیشترین احتمال از آن رویداد به وقوع پیوسته است: بدین ترتیب بدونِ تردید به‌وضوح آشکار خواهد شد که آیا شنوندگانِ او حقِ رومی، یا تاریخ را به‌راستی درنوردیده‌اند و درک کرده‌اند. (ضمناً از امکانِ طرحِ چنین پرسش‌هایی و داوری درباره‌ی راه‌حل‌های آن‌ها، این امر نیز آشکار خواهد شد که آیا خودِ استاد علمِ خویش را درنوردیده، یا آن را صرفاً از بر کرده است؛ و در نتیجه، آیا او اساساً برای استادی در یک آکادمیِ واقعی صلاحیت دارد یا خیر).",
+    "status": "ai_draft",
+    "de_normalized": "Dergleichen Aufgaben sind nicht etwa bloß in den specula-tiven Wissenschaften, sondern sie sind auch in den historischenmöglich. Z. B. der Lehrer des römischen Rechtes fingire einenFall, und gebe seinem Auditorium auf, ein Gesetz für denselbenzu geben, das consequent in das Ganze der römischen Gesetzge-bung passe und daraus hervorgehe; oder der der Geschichte fingireein Ereigniß und gebe auf, zu sagen, was in der und der be-stimmten Zeit, in dem und dem bestimmten Lande aus jenemEreigniß am Wahrscheinlichsten erfolgt sein würde: so wird sichohne Zweifel gar klar ergeben, ob seine Zuhörer das römischeRecht, oder die Geschichte wirklich durchdrungen haben. (Ne-benbei wird, aus der Möglichkeit, solche Fragen zu stellen, undihre Auflösungen zu beurtheilen, sich auch ergeben, ob der Leh-rer selbst seine Wissenschaft durchdrungen, oder sie nur auswen-dig gelernt habe; somit, ob er überhaupt zum Lehrer an einerwirklichen Akademie tüchtig sei).",
+    "terms_used": [
+      "speculative Wissenschaften",
+      "Recht",
+      "Gesetz",
+      "Geschichte",
+      "wirklich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00815",
@@ -12872,8 +12906,15 @@
     "work": "FNW3",
     "edition_ref": "S. 280",
     "de": "Solche Aufgaben hätten demnach, zum Behuf der Jahrbü-cher, die Lehrer in jedem Fache, nach vollendetem Kursus, andie Zuhörer zu stellen; und die gelungensten würden, mit Nen-nung ihrer Verfasser, in den Jahrbüchern, als der zweite we-sentliche Bestandtheil derselben, abgedruckt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، اساتید در هر رشته باید چنین مسائلی را به منظورِ سالنامه‌ها، پس از اتمامِ دوره، در برابرِ شنوندگان قرار دهند؛ و موفق‌ترینِ آن‌ها با ذکرِ نامِ مؤلفان‌شان، در سالنامه‌ها به عنوانِ دومین جزءِ اساسیِ آن‌ها، به چاپ می‌رسیدند.",
+    "status": "ai_draft",
+    "de_normalized": "Solche Aufgaben hätten demnach, zum Behuf der Jahrbü-cher, die Lehrer in jedem Fache, nach vollendetem Kursus, andie Zuhörer zu stellen; und die gelungensten würden, mit Nen-nung ihrer Verfasser, in den Jahrbüchern, als der zweite we-sentliche Bestandtheil derselben, abgedruckt.",
+    "terms_used": [
+      "Jahrbücher",
+      "Lehrer",
+      "Bestandtheil"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00816",
@@ -12881,8 +12922,14 @@
     "work": "FNW3",
     "edition_ref": "S. 280",
     "de": "Um bei Erlangen stehen zu bleiben: es ist klar, daß, sowie es, — was aus tiefer unten anzuführenden Gründen sehrbald geschehen wird, — so wie es nur Einigen gelungen seinwird, ihren Aufsatz mit Lob in den Jahrbüchern abgedruckt zusehen, die Uebrigen das dargebotene Gespräch des Lehrers mitDank und Eifer annehmen werden, um auch an diese ausge-zeichneten Mitstudirenden sich anzuschließen, und so die eben be-schriebenen Phänomene allmälich eintreten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای درنگ نکردن و ماندن در ارلانغن: روشن است که، همان‌طور که — امری که به دلایلی که در پایین‌تر ذکر خواهد شد بسیار زود رخ خواهد داد — به محض اینکه تنها عده‌ی معدودی موفق شوند مقاله‌ی خود را همراه با تحسین در سالنامه‌ها به چاپ‌رسیده ببینند، مابقیِ دانشجویان گفتگوی عرضه‌شده‌ی استاد را با سپاسگزاری و اشتیاق خواهند پذیرفت تا آن‌ها نیز به این دانشجویانِ هم‌دوره و برجسته بپیوندند، و بدین ترتیب پدیده‌هایی که هم‌اکنون توصیف شدند به تدریج تحقق یابند.",
+    "status": "ai_draft",
+    "de_normalized": "Um bei Erlangen stehen zu bleiben: es ist klar, dass, sowie es, — was aus tiefer unten anzuführenden Gründen sehrbald geschehen wird, — so wie es nur Einigen gelungen seinwird, ihren Aufsatz mit Lob in den Jahrbüchern abgedruckt zusehen, die Uebrigen das dargebotene Gespräch des Lehrers mitDank und Eifer annehmen werden, um auch an diese ausge-zeichneten Mitstudirenden sich anzuschließen, und so die eben be-schriebenen Phänomene allmälich eintreten.",
+    "terms_used": [
+      "Lehrer",
+      "Phänomene"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00817",
@@ -12890,8 +12937,15 @@
     "work": "FNW3",
     "edition_ref": "S. 280",
     "de": "Es ist klar, daß durch diese Ereignisse alle zusammen ge-nommen, der Lehrer sein Publikum erst kennen lernt; und daßdaraus das fortdauernde Verhältniß seines Vortrages zu seinemAuditorium entsteht, daß jedes Wort, das er sagt, eine Antwortwird auf eine vom letztern geschehene Frage, und wiederum eine neue Frage an das letztere. Dieser Erfolg bringt neuen Erfolg.Jeder Jüngling von einiger Kraft hat eine gute Meinung vonsich selber, und glaubt, daß er nicht zu seinem Nachtheile sichzeigen werde; und zwar will er da sich zeigen, wohin seine ach-tenden Blicke schon gerichtet worden sind. Jedes muthigere Ta-lent wird uns zuströmen; jeder gute Kopf durch unsere Händegehen. Die Ausgezeichnetsten werden wir behalten, und sie wie-der als Mittel neuer Erfolge gebrauchen; über welches Letzteretiefer unten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "روشن است که از طریقِ این رویدادها روی‌هم‌رفته، استاد تازه مخاطبانِ خود را می‌شناسد؛ و از این امر، نسبتِ مداومِ تقریرِ او با مخاطبان‌اش پدید می‌آید، به گونه‌ای که هر کلمه‌ای که او بر زبان می‌آورد پاسخی می‌شود به پرسشی که از سوی مخاطبان طرح شده است، و به نوبه خود پرسشی جدید است از مخاطبان. این موفقیت، موفقیتِ تازه‌ای به بار می‌آورد. هر جوانی که از مقداری توانایی برخوردار باشد، گمانِ نیک به خود دارد، و باور دارد که خود را به زیانِ خویش نخواهد نمایاند; و اتفاقاً می‌خواهد خود را آنجا بنمایاند که دیدگانِ محترم‌شمارنده‌اش از پیش به آن سو دوخته شده است. هر استعدادِ شجاع‌تری به سوی ما خواهد روان شد؛ هر سرِ پرشور از دستانِ ما عبور خواهد کرد. برجسته‌ترین‌ها را نگاه خواهیم داشت، و دوباره آن‌ها را به عنوانِ ابزارِ موفقیت‌های تازه به کار خواهیم گرفت؛ درباره‌ی این موردِ اخیر در پایین‌تر [بحث خواهد شد].",
+    "status": "ai_draft",
+    "de_normalized": "Es ist klar, dass durch diese Ereignisse alle zusammen ge-nommen, der Lehrer sein Publikum erst kennen lernt; und dassdaraus das fortdauernde Verhältniß seines Vortrages zu seinemAuditorium entsteht, dass jedes Wort, das er sagt, eine Antwortwird auf eine vom letztern geschehene Frage, und wiederum eine neue Frage an das letztere. Dieser Erfolg bringt neuen Erfolg.Jeder Jüngling von einiger Kraft hat eine gute Meinung vonsich selber, und glaubt, dass er nicht zu seinem Nachtheile sichzeigen werde; und zwar will er da sich zeigen, wohin seine ach-tenden Blicke schon gerichtet worden sind. Jedes muthigere Ta-lent wird uns zuströmen; jeder gute Kopf durch unsere Händegehen. Die Ausgezeichnetsten werden wir behalten, und sie wie-der als Mittel neuer Erfolge gebrauchen; über welches Letzteretiefer unten.",
+    "terms_used": [
+      "Auditorium",
+      "Vortrag",
+      "Erfolg"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00818",
@@ -12899,8 +12953,16 @@
     "work": "FNW3",
     "edition_ref": "S. 281",
     "de": "Ein solches Jahrbuch ist offenbar die fortgesetzte Rechenschaftder Lehrer über die fortdauernde Verwaltung ihres Amtes; im-mer einhergehend nach den beiden Principien: 1) wie habe ich esgemacht? 2) welches ist der Erfolg gewesen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "چنین سالنامه‌ای به‌وضوح پاسخگوییِ مداومِ اساتید است درباره‌ی مدیریتِ مستمرِ مقامِ خویش؛ که همواره بر اساسِ دو اصل پیش می‌رود: ۱) من چگونه کار را انجام داده‌ام؟ ۲) موفقیت چه بوده است؟",
+    "status": "ai_draft",
+    "de_normalized": "Ein solches Jahrbuch ist offenbar die fortgesetzte Rechenschaftder Lehrer über die fortdauernde Verwaltung ihres Amtes; im-mer einhergehend nach den beiden Prinzipien: 1) wie habe ich esgemacht? 2) welches ist der Erfolg gewesen?",
+    "terms_used": [
+      "Jahrbücher",
+      "Lehrer",
+      "Principien",
+      "Erfolg"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00819",
@@ -12908,8 +12970,13 @@
     "work": "FNW3",
     "edition_ref": "S. 281",
     "de": "Es wäre zu wünschen, und es ist zu erwarten, daß einesolche Rechenschaftsablegung von Erlangen aus, nachdem mandurch das Muster einen Begriff von ihr bekommen und den Er-folg gesehen, auch über die übrigen Universitäten der preußischenMonarchie sich verbreiten wird. Würde sie auch auf diesen durchein periodisches gedrucktes Werk beliebt, so könnten diese Be-richte aller Universitäten zusammengedruckt, und in ein einzigesWerk verschmolzen werden, als Jahrbücher der Fortschritte derwissenschaftlichen Kunst in der preußischen Monarchie. Die Re-daction müßte dann freilich in die Hauptstadt verlegt, und einerbesondern Studien-Commission, die ein Zweig des Generaldi-rectoriums darüber wäre, übertragen werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مایه آرزومندی است و باید انتظار داشت که چنین حساب‌پس‌دهی‌ای از سوی ارلانگن، پس از آنکه به مدد این الگو مفهومی از آن به دست آمد و موفقیتِ آن دیده شد، در سرتاسر دیگر دانشگاه‌های پادشاهی پروس نیز گسترش یابد. اگر این امر در این دانشگاه‌ها نیز به واسطه اثری چاپی و دوره‌ای محبوبیت می‌یافت، این گزارش‌های همگی دانشگاه‌ها می‌توانند در یکدیگر چاپ شوند و در اثری واحد ادغام گردند، همچون سالنامه‌های پیشرفتِ هنر علمی در پادشاهی پروس. در این صورت، ویراستاری بی‌گمان باید به پایتخت منتقل می‌شد و به کمیسیون مطالعاتی ویژه‌ای واگذار می‌گردید که شعبه‌ای از دایرکتوری عمومی درباره آن می‌بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es wäre zu wünschen, und es ist zu erwarten, dass einesolche Rechenschaftsablegung von Erlangen aus, nachdem mandurch das Muster einen Begriff von ihr bekommen und den Er-folg gesehen, auch über die übrigen Universitäten der preußischenMonarchie sich verbreiten wird. Würde sie auch auf diesen durchein periodisches gedrucktes Werk beliebt, so könnten diese Be-richte aller Universitäten zusammengedruckt, und in ein einzigesWerk verschmolzen werden, als Jahrbücher der Fortschritte derwissenschaftlichen Kunst in der preußischen Monarchie. Die Re-daction müßte dann freilich in die Hauptstadt verlegt, und einerbesondern Studien-Commission, die ein Zweig des Generaldi-rectoriums darüber wäre, übertragen werden.",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00820",
@@ -12917,8 +12984,13 @@
     "work": "FNW3",
     "edition_ref": "S. 281",
     "de": "Es würde dadurch 1) ein Wetteifer zwischen den Universi-täten, deren jede es der andern zuvorthun wollte, entstehen, derfür. die Kultur der Wissenschaften in der preußischen Monarchiedie ersprießlichsten Folgen haben würde. 2) Das Ehrgefühl derLehrer sowohl, als der Studirenden, die nicht, wie bisher in ei-nem abgelegenen Winkel unbemerkt und ungeachtet ihr Wesentrieben, sondern vor dem höchsten Regierungs-Collegium, vorder Monarchie und dem deutschen Vaterlande an's Licht treten,müßten, wieder angefeuert werden. 3) Die Regierenden würdentheils im Allgemeinen am lebendigen Beispiele einsehen lernen,daß Jemand ein vielwissender Gelehrter, und auch sonst ein höchst brauchbarer Mann sein könne, ohne entweder jemals zum aka-demischen Lehrer getaugt zu haben, oder ohne, nach entflohenemjugendlichen Feuer, noch ferner dazu zu taugen, und würden dieunendlich mannigfaltigen und offenbar vorliegenden Mittel, aus-gediente Professoren anderweitig zu versorgen, entdecken; theilswürden sie dies in jedem bestimmten Falle ersehen können, undes wichtig genug finden, dem Fehler abzuhelfen. 4) Erhielteeben dadurch die Regierung eine vollständige Uebersicht ihrer aus-gezeichnetsten Jünglinge und der besondern Talente und Geistes-richtungen derselben, um über sie disponiren und jeden an denrechten Platz stellen zu können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این راه ۱) مسابقه‌ای میان دانشگاه‌ها پدید می‌آمد که هر یک از آن‌ها می‌خواست بر دیگری پیشی جوید، امری که برای پروردن علوم در پادشاهی پروس پرثمرترین پی‌آمدها را در پی می‌داشت. ۲) حسِ افتخارِ هم استادان و هم دانشجویان که نه، همچون گذشته، در گوشه‌ای دورافتاده و بدون اینکه دیده شوند و ارج نهه‌مند به کارِ خویش بپردازند، بلکه در پیشگاه عالی‌ترین شورای حکومتی، در پیشگاه پادشاهی و وطنِ آلمانی به روشنیِ روز گام می‌نهند، می‌بایست بار دیگر برانگیخته می‌شد. ۳) حاکمان تا حدی به‌طور کلی از طریق نمونه‌ای زنده فرا می‌گرفتند که چگونه کسی می‌تواند دانشمندی بسیار دانا و در عین حال مردی بسیار کارآمد باشد، بدون اینکه یا هرگز به کارِ استادیِ آکادمیک آمده باشد، یا بدون اینکه پس از سپری شدنِ آتشِ جوانی، همچنان برای آن کارآمد باشد، و وسایلِ بی‌نهایت متنوع و به‌آشکاری موجود برای تأمینِ دیگرگونه‌ی استادانِ بازنشسته را کشف می‌کردند؛ و تا حدی می‌توانستند این امر را در هر مورد مشخصی دریابند و آن را به اندازه کافی مهم بیابند تا خطای رخ‌داده را جبران کنند. ۴) حکومت درست از این راه، چشم‌اندازی کامل از برجسته‌ترین جوانانِ خود و استعدادها و جهت‌گیری‌های روحیِ ویژه آنان به دست می‌آورد تا بتواند درباره ایشان تصمیم بگیرد و هر یک را در جایگاه درستِ خویش قرار دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es würde dadurch 1) ein Wetteifer zwischen den Universi-täten, deren jede es der andern zuvorthun wollte, entstehen, derfür. die Kultur der Wissenschaften in der preußischen Monarchiedie ersprießlichsten Folgen haben würde. 2) Das Ehrgefühl derLehrer sowohl, als der Studirenden, die nicht, wie bisher in ei-nem abgelegenen Winkel unbemerkt und ungeachtet ihr Wesentrieben, sondern vor dem höchsten Regierungs-Collegium, vorder Monarchie und dem deutschen Vaterlande an's Licht treten,müßten, wieder angefeuert werden. 3) Die Regierenden würdentheils im Allgemeinen am lebendigen Beispiele einsehen lernen,dass Jemand ein vielwissender Gelehrter, und auch sonst ein höchst brauchbarer Mann sein könne, ohne entweder jemals zum aka-demischen Lehrer getaugt zu haben, oder ohne, nach entflohenemjugendlichen Feuer, noch ferner dazu zu taugen, und würden dieunendlich mannigfaltigen und offenbar vorliegenden Mittel, aus-gediente Professoren anderweitig zu versorgen, entdecken; theilswürden sie dies in jedem bestimmten Falle ersehen können, undes wichtig genug finden, dem Fehler abzuhelfen. 4) Erhielteeben dadurch die Regierung eine vollständige Uebersicht ihrer aus-gezeichnetsten Jünglinge und der besondern Talente und Geistes-richtungen derselben, um über sie disponiren und jeden an denrechten Platz stellen zu können.",
+    "terms_used": [
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00821",
@@ -12926,8 +12998,11 @@
     "work": "FNW3",
     "edition_ref": "S. 282",
     "de": "Es ist in dem vorherigen Absatze immer vorausgesetzt, daßalle jetzigen oder künftigen Universitäten der preußischen Monarchie,eben auf die gleiche Weise als Universitäten der Monarchie, kei-nesweges aber etwa als Provinzial-Universitäten betrachtet, undauf alle dieselbe Huld des Staates fließen werde, von der jedenur nach aller ihrer Fähigkeit den wucherndsten Gebrauch zu ma-chen hätte. Denn ausserdem ist kein Wetteifer möglich; und diebegünstigte schreibt vorgeblich dem Verdienste ihrer Lehrer zu,was sehr wohl auf die Begünstigung sich gründen kann, so wiedie zurückgesetzte immer der Lage diejenige Schuld geben wird,die eben sowohl auch in der Beschaffenheit ihrer Lehrer liegenkönnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در بند پیشین همواره چنین فرض شده است که تمامی دانشگاه‌های کنونی یا آینده‌ی پادشاهی پروس، درست به همان سان به عنوان دانشگاه‌های پادشاهی در نظر گرفته شوند و به هیچ وجه به عنوان دانشگاه‌های استانی تلقی نگردند، و همه‌ی لطفِ دولت بر تمامی آن‌ها جاری خواهد شد که هر یک باید با تمام توانِ خویش بیشترین و پرثمرترین بهره را از آن ببرد. زیرا در غیر این صورت هیچ مسابقه‌ای ممکن نیست؛ و دانشگاهِ برخوردار از لطف، به دروغ استحقاقِ استادانِ خویش را به آن نسبت می‌دهد، امری که بسیار خوب می‌تواند بر همان برخورداری از لطف استوار باشد، همان‌گونه که دانشگاهِ پس‌رانده‌شده همیشه تقصیر را به گردنِ موقعیتی خواهد انداخت که به همان اندازه می‌تواند در سرشتِ استادانِ آن نیز نهفته باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist in dem vorherigen Absatze immer vorausgesetzt, dassalle jetzigen oder künftigen Universitäten der preußischen Monarchie,eben auf die gleiche Weise als Universitäten der Monarchie, kei-nesweges aber etwa als Provinzial-Universitäten betrachtet, undauf alle dieselbe Huld des Staates fließen werde, von der jedenur nach aller ihrer Fähigkeit den wucherndsten Gebrauch zu ma-chen hätte. Denn ausserdem ist kein Wetteifer möglich; und diebegünstigte schreibt vorgeblich dem Verdienste ihrer Lehrer zu,was sehr wohl auf die Begünstigung sich gründen kann, so wiedie zurückgesetzte immer der Lage diejenige Schuld geben wird,die eben sowohl auch in der Beschaffenheit ihrer Lehrer liegenkönnte.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00822",
@@ -12935,8 +13010,13 @@
     "work": "FNW3",
     "edition_ref": "S. 282",
     "de": "Es ist meines Erachtens überhaupt ein schlechtes Bestreben,die Universität so nahe als möglich bei der Schule, die man be-sucht hat, und bei dem Wohnorte seiner Eltern zu haben, umin dem Umkreise, in welchem man herangewachsen, eben so fort-wachsen zu wollen; und es ist dieses Bestreben auf keine Weise,weder an den Eltern, noch an den jungen Leuten zu begünsti-gen. Falls es aus dem sich selbst überlassenen Jünglinge käme,würde es denselben schon als ein schüchternes und phantasielosesWesen charakterisiren. Der feurigere Geist wird angezogen durchdie Ferne und will auch am Unbekannten sich versuchen, dem ermit Muth entgegengeht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به گمانِ من این در اساس کوششی نادرست است که انسان دانشگاه را تا حد امکان نزدیک به مدرسه‌ای که در آن تحصیل کرده است و نزدیک به محل سکونتِ والدینِ خویش داشته باشد تا بخواهد در همان دایره‌ای که در آن رشد کرده است، به رشد خود ادامه دهد؛ و این کوشش به هیچ وجه، نه در مورد والدین و نه در مورد جوانان، نباید مورد تشویق قرار گیرد. اگر این امر از سوی جوانی سر می‌زد که به حالِ خود رها شده بود، او را از همین‌جا به عنوان موجودی ترسو و فاقد تخیل مشخص می‌ساخت. روحِ شورمندتر به سوی دوری‌ها کشیده می‌شود و می‌خواهد خود را در مواجهه با ناشناخته‌ها نیز بیازماید، ناشناخته‌ای که با دلیری به استقبالِ آن می‌رود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist meines Erachtens überhaupt ein schlechtes Bestreben,die Universität so nahe als möglich bei der Schule, die man be-sucht hat, und bei dem Wohnorte seiner Eltern zu haben, umin dem Umkreise, in welchem man herangewachsen, eben so fort-wachsen zu wollen; und es ist dieses Bestreben auf keine Weise,weder an den Eltern, noch an den jungen Leuten zu begünsti-gen. Falls es aus dem sich selbst überlassenen Jünglinge käme,würde es denselben schon als ein schüchternes und phantasielosesWesen charakterisiren. Der feurigere Geist wird angezogen durchdie Ferne und will auch am Unbekannten sich versuchen, dem ermit Muth entgegengeht.",
+    "terms_used": [
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00823",
@@ -12944,8 +13024,13 @@
     "work": "FNW3",
     "edition_ref": "S. 282",
     "de": "Nicht aber nur unter einander müßten die Universitäten derpreußischen Monarchie wetteifern, sondern, als durch die Monar- chie zu einem literarischen Ganzen vereinigt, müßten sie wiedermit allen andern deutschen Universitäten, und durch diese zugleichmit dem ganzen literarischen Europa den Wettkampf beginnen.Aber damit der Sieg in diesem Kampfe lediglich vom Verdienste,keinesweges aber von bedingenden Umständen abhänge, und die-sen die Schuld anheim gegeben werden könne, muß, so weit diedeutsche Zunge reicht, völlig freie Concurrenz sein. Jede deutscheUniversität muß immerfort auf das ganze, wissenschaftlich zu bil-dende Deutschland wirken können, und sie muß durch nichtsAeusseres verhindert werden, jedes Talent anzuziehen, dasselbezu bilden, und von ihm sich bilden zu lassen, das seine Ver-wandschaft zu ihr in sich fühlt; und jeder deutsche Jüngling mußauf dem gemeinschaftlichen Boden Deutschlands diejenige Kulturaufsuchen können, die er für sich am Angemessensten findet. Auf-serdem wird keine deutsche Akademie und kein aufblühendes deut-sches Talent Alles, was es werden könnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نه تنها در میانِ خود، بلکه دانشگاه‌های پادشاهی پروس باید با یکدیگر مسابقه دهند، بلکه چون به واسطه پادشاهی به کلّیتی ادبی پیوند یافته‌اند، باید بار دیگر با تمامی دیگر دانشگاه‌های آلمانی و از طریقِ آن‌ها همزمان با تمامِ اروپای ادبی وارد رقابت شوند. امّا برای آنکه پیروزی در این نبرد صرفاً به شایستگی وابسته باشد و به هیچ وجه به شرایطِ مشروط‌کننده وابستگی نداشته باشد و تقصیر به گردنِ آن‌ها انداخته نشود، تا آنجا که زبانِ آلمانی می‌رسد، باید رقابتی کاملاً آزاد وجود داشته باشد. هر دانشگاهِ آلمانی باید پیوسته بتواند بر کلّیتِ آلمانِ در حالِ پرورشِ علمی تأثیر بگذارد، و هیچ امرِ بیرونی نباید مانع آن شود که هر استعدادی را که خویشاوندیِ خود را با آن در درونِ خویش احساس می‌کند، جذب کند، بپروراند و بگذارد که از آن پرورش یابد؛ و هر جوانِ آلمانی باید بتواند بر روی خاکِ مشترکِ آلمان آن فرهنگی را بجوید که آن را برای خویش مناسب‌تر می‌یابد. در غیر این صورت، هیچ آکادمیِ آلمانی و هیچ استعدادِ شکوفانِ آلمانی به هر آنچه می‌توانست بشود، بدل نخواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nicht aber nur unter einander müßten die Universitäten derpreußischen Monarchie wetteifern, sondern, als durch die Monar- chie zu einem literarischen Ganzen vereinigt, müßten sie wiedermit allen andern deutschen Universitäten, und durch diese zugleichmit dem ganzen literarischen Europa den Wettkampf beginnen.Aber damit der Sieg in diesem Kampfe lediglich vom Verdienste,keinesweges aber von bedingenden Umständen abhänge, und die-sen die Schuld anheim gegeben werden könne, muß, so weit diedeutsche Zunge reicht, völlig freie Concurrenz sein. Jede deutscheUniversität muß immerfort auf das ganze, wissenschaftlich zu bil-dende Deutschland wirken können, und sie muß durch nichtsAeusseres verhindert werden, jedes Talent anzuziehen, dasselbezu bilden, und von ihm sich bilden zu lassen, das seine Ver-wandschaft zu ihr in sich fühlt; und jeder deutsche Jüngling mußauf dem gemeinschaftlichen Boden Deutschlands diejenige Kulturaufsuchen können, die er für sich am Angemessensten findet. Auf-serdem wird keine deutsche Akademie und kein aufblühendes deut-sches Talent Alles, was es werden könnte.",
+    "terms_used": [
+      "شدن"
+    ],
+    "review_notes": "اصلاح خطای تحت‌اللفظی در ترجمه فعل وجهی پایانی (could become)."
   },
   {
     "id": "FNW3-p00824",
@@ -12953,8 +13038,13 @@
     "work": "FNW3",
     "edition_ref": "S. 283",
     "de": "Ich habe durch das so eben Gesagte ganz und bestimmt aus-gesprochen, welches Hinderniß die in Deutschland eingeführtengegenseitigen Universitätssperren dem Fortgange der Wissenschaf-ten überhaupt in Deutschland entgegensetzen, so wie den entschei-denden Grund, warum diese Sperren abgeschafft werden soll-ten, angegeben; und es ist für den, der das Wesen zu durch-dringen liebt, hierüber Nichts hinzuzuthun.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من به واسطه آنچه هم‌اکنون گفته شد، به‌کامل و مشخص بیان کرده‌ام که مسدودسازی‌های متقابلِ دانشگاهی که در آلمان برقرار شده‌اند، چه مانعی را در برابر پیشرفتِ علوم به‌طور کل در آلمان قرار می‌دهند و نیز دلیلِ قاطعِ اینکه چرا این انسدادها باید برچیده شوند را نشان داده‌ام؛ و برای کسی که دوست دارد ذات را به درک درآورد، هیچ چیز برای افزودن در اینجا وجود ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich habe durch das so eben Gesagte ganz und bestimmt aus-gesprochen, welches Hinderniß die in Deutschland eingeführtengegenseitigen Universitätssperren dem Fortgange der Wissenschaf-ten überhaupt in Deutschland entgegensetzen, so wie den entschei-denden Grund, warum diese Sperren abgeschafft werden soll-ten, angegeben; und es ist für den, der das Wesen zu durch-dringen liebt, hierüber Nichts hinzuzuthun.",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00825",
@@ -12962,8 +13052,13 @@
     "work": "FNW3",
     "edition_ref": "S. 283",
     "de": "Ausserwesentliche, denn doch aber gleichfalls höchst bedeutendeVortheile einer solchen Oeffnung des akademischen Staates inDeutschland lassen sich in Menge anführen. Hier nur so viel:",
-    "fa": "",
-    "status": "pending"
+    "fa": "مزایای غیرذاتی، امّا در عین حال به‌یکسان بسیار برجسته‌ی چنین گشایشی در دولتِ آکادمیک در آلمان را می‌توان به فراوانی برشمرد. در اینجا تنها همین‌قدر:",
+    "status": "ai_reviewed",
+    "de_normalized": "Ausserwesentliche, denn doch aber gleichfalls höchst bedeutendeVortheile einer solchen Oeffnung des akademischen Staates inDeutschland lassen sich in Menge anführen. Hier nur so viel:",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00826",
