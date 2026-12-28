@@ -14751,8 +14751,15 @@
     "work": "FNW3",
     "edition_ref": "S. 320",
     "de": "Auf einem Spaziergange magnetisirt ein Freund des Mag-netiseurs, selbst unkundig des Magnetismus und bloß auf fremdeAnweisung den Ast eines Baumes. Sie gehen weiter und be-gegnen der Somnambüle des Magnetiseurs, welche spazieren geht.Man führt sie absichtlich, ohne Ewas zu sagen, zum Baume.Bei seinem Anblick erschrickt sie, verbirgt den Kopf im Mantel,und sagt: der Baum glänze, er müsse magnetisirt sein. Manläugnet es; sie besteht darauf: endlich wird sie in Somnambu-lismus, und zeigt in diesem Zustande an, daß sie den Baummagnetisirt habe, und zwar nur unvollkommen, denn nur mitdiesem Ast (auf den rechten zeigend) sei es geschehen. (Einemerkwürdige Erklärung, die auch auf viele andere, halberdich-tete Aussagen Somnambuler Licht fallen läßt. Ihre richtigeWahrnehmung, daß der Baum magnetisirt sei, die sie sich dochnicht erklären konnte, sollten nun durch die Lüge unterstützt undden Andern glaublich gemacht werden, daß sie selbst es gethanhabe. Deßhalb kann man bei allen solchen in die Freiheit undin's Selbstbewußtsein hineingreifenden Erscheinungen nicht scharfgenug von einander absondern, was die reine Thatsache, Wahr-nehmung, inneres Ergebniß ist, und was die geistige Reproduktionim Wiedererzählen Willkührliches und Unwahres dazumischt).",
-    "fa": "",
-    "status": "pending"
+    "fa": "در جریان پیاده‌روی، یکی از دوستانِ مگنت‌کننده، که خود با مگنتیسم ناآشناست و صرفاً به دستورِ دیگران عمل می‌کند، شاخه‌ی درختی را مگنت می‌کند. آن‌ها به راهِ خود ادامه می‌دهند و با زنِ خواب‌گردِ (Somnambüle) مگنت‌کننده که در حالِ پیاده‌روی است، روبه‌رو می‌شوند. او را عمداً، بدونِ گفتنِ هیچ چیزی، به سوی درخت می‌برند. به محضِ دیدنِ آن، می‌ترسد، سرِ خود را در شنل پنهان می‌کند و می‌گوید: درخت می‌درخشد، باید مگنت شده باشد. این امر انکار می‌شود؛ او بر آن اصرار می‌ورزد: سرانجام به حالتِ خواب‌گردی می‌افتد، و در این وضعیت نشان می‌دهد که او درخت را مگنت کرده است، و البته تنها به طورِ ناقص، زیرا این کار تنها با همین شاخه (با اشاره به شاخه درست) صورت گرفته است. (یک توضیحِ قابلِ توجه که روشناییِ بسیاری بر گفته‌های دیگرِ نیمه‌افسانه‌ایِ خواب‌گردان می‌افکند. ادراکِ درستِ آن‌ها، مبنی بر اینکه درخت مگنت شده است —که با این حال نمی‌توانست آن را توضیح دهد— اکنون قرار بود با دروغ پشتیبانی شود و به دیگران باورانده شود که او خود این کار را انجام داده است. از این رو، در تمامیِ این پدیدارهایی که به آزادی (Freiheit) و خودآگاهی تجاوز می‌کنند، نمی‌توان به اندازه‌ی کافی دقیق میانِ آنچه امرِ واقعِ (Tatsache) خالص، ادراک، و دستاوردِ درونی است، و آنچه بازتولیدِ ذهنی در بازگویی است که اموری خودسرانه و نادرست را در خود می‌آمیزد، تفکیک قائل شد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf einem Spaziergange magnetisirt ein Freund des Mag-netiseurs, selbst unkundig des Magnetismus und bloß auf fremdeAnweisung den Ast eines Baumes. Sie gehen weiter und be-gegnen der Somnambüle des Magnetiseurs, welche spazieren geht.Man führt sie absichtlich, ohne Ewas zu sagen, zum Baume.Bei seinem Anblick erschrickt sie, verbirgt den Kopf im Mantel,und sagt: der Baum glänze, er müsse magnetisirt sein. Manläugnet es; sie besteht darauf: endlich wird sie in Somnambu-lismus, und zeigt in diesem Zustande an, dass sie den Baummagnetisirt habe, und zwar nur unvollkommen, denn nur mitdiesem Ast (auf den rechten zeigend) sei es geschehen. (Einemerkwürdige Erklärung, die auch auf viele andere, halberdich-tete Aussagen Somnambuler Licht fallen läßt. Ihre richtigeWahrnehmung, dass der Baum magnetisirt sei, die sie sich dochnicht erklären konnte, sollten nun durch die Lüge unterstützt undden Andern glaublich gemacht werden, dass sie selbst es gethanhabe. Deßhalb kann man bei allen solchen in die Freiheit undin's Selbstbewußtsein hineingreifenden Erscheinungen nicht scharfgenug von einander absondern, was die reine Tatsache, Wahr-nehmung, inneres Ergebniß ist, und was die geistige Reproduktionim Wiedererzählen Willkührliches und Unwahres dazumischt).",
+    "terms_used": [
+      "آزادی (Freiheit)",
+      "امر واقع (Tatsache)",
+      "پدیدار (Erscheinung)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00945",
@@ -14760,8 +14767,11 @@
     "work": "FNW3",
     "edition_ref": "S. 320",
     "de": "Sie behandelt ein Kind von 3 Jahren, das, als Folgeder Blattern, Schwäche in den Gliedern und Stupidität mitStummheit zurückbehalten hatte. Sie sagt aus, es habe sicheine Ablagerung von Pockenmaterie im Kopfe gebildet. DurchKataplasmen auf den Kopf und andere Mittel heilte sie dasKind binnen 6 Wochen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "او کودکی ۳ ساله را درمان می‌کند که به عنوانِ پیامدِ آبله، ضعف در اندام‌ها و کودنی همراه با لالی را حفظ کرده بود. او اظهار می‌دارد که ته‌نشینی از ماده‌ی آبله در سر تشکیل شده است. او کودک را ظرفِ ۶ هفته از طریقِ ضمادها بر روی سر و سایرِ ابزارها درمان کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sie behandelt ein Kind von 3 Jahren, das, als Folgeder Blattern, Schwäche in den Gliedern und Stupidität mitStummheit zurückbehalten hatte. Sie sagt aus, es habe sicheine Ablagerung von Pockenmaterie im Kopfe gebildet. DurchKataplasmen auf den Kopf und andere Mittel heilte sie dasKind binnen 6 Wochen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00946",
@@ -14769,8 +14779,11 @@
     "work": "FNW3",
     "edition_ref": "S. 320",
     "de": "In ihren Krisen mit großer Wirkung Andere magnetisirend,stillt sie durch die bloße Kraft ihres Willens die gefährlichsten Convulfionen, die fonft den angeftrengten Bemühungen wachen-der Magnetifeurs nicht hatten weichen wollen (S. 77).",
-    "fa": "",
-    "status": "pending"
+    "fa": "او در بحران‌های خود با تأثیرِ بزرگ دیگران را مگنت می‌کند، و با نیروی محضِ اراده‌ی خود خطرناک‌ترین تشنج‌ها را فرو می‌ننشاند که پیش از آن نخواسته بودند در برابرِ تلاش‌های توان‌فرسای مگنت‌کنندگانِ بیدار سر تعظیم فرود آورند (ص. ۷۷).",
+    "status": "ai_reviewed",
+    "de_normalized": "In ihren Krisen mit großer Wirkung Andere magnetisirend,stillt sie durch die bloße Kraft ihres Willens die gefährlichsten Convulfionen, die fonft den angeftrengten Bemühungen wachen-der Magnetifeurs nicht hatten weichen wollen (S. 77).",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00947",
@@ -14778,8 +14791,11 @@
     "work": "FNW3",
     "edition_ref": "S. 321",
     "de": "Bei einer andern Kranken fällt während ihrer Krife ein Mö-bel mit großem Geräufche zur Erde. Die Kranke beklagt fichdarüber, wie über einen ftarken Schlag auf den Magen, derauch auf das Gehirn zurückgewirkt habe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در موردِ بیمارِ دیگری، در جریانِ بحرانِ او، اثاثیه‌ای با سر و صدای زیاد به زمین می‌افتد. بیمار از آن شکایت می‌کند، همچون ضربه‌ای شدید به معده که بر مغز نیز تأثیرِ متقابل گذاشته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Bei einer andern Kranken fällt während ihrer Krife ein Mö-bel mit großem Geräufche zur Erde. Die Kranke beklagt fichdarüber, wie über einen ftarken Schlag auf den Magen, derauch auf das Gehirn zurückgewirkt habe.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00948",
@@ -14787,8 +14803,13 @@
     "work": "FNW3",
     "edition_ref": "S. 321",
     "de": "Eine Andere, Mlle N., heilt einen Officier, dem beimAufheben einer Laft ein Blutgefäß im Leibe gefprungen ward,innerhalb 6 Wochen durch Magnetismus, eine etwas nahrhafteDiät und ein Laxiermittel, um das geronnene Blut aus demLeibe zu fchaffen. Diefelbe heilt einen Chevalier d'A., demfie als Grund feiner Krankheit, Magenbefchwerden, Magerkeitu. f. w., Leberverhärtungen anzeigt. Sie werden zertheilt durchMagnetismus. — Auf den Kopf ihm fühlend, fagt fie aus,daß er häufig an Kopfweh leide, doch früher noch mehr undftärker. Der Grund fei ein früherer, durch einen Fall entftandeneAblagerung im Kopfe. D'A. verfichert mit dem größten Erftau-nen, daß er vor mehr als 25 Jahren, in feinem 14. Jahre,an einem folchen Fall beinah geftorben wäre. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "بیمارِ دیگری، دوشیزه N.، افسری را که هنگامِ بلند کردنِ باری، یک رگِ خونی در بدنش پاره شده بود، ظرفِ ۶ هفته از طریقِ مگنتیسم، یک رژیمِ غذاییِ نسبتاً مغذی و یک مسهل درمان می‌کند تا خونِ لخته‌شده از بدن خارج شود. همین شخص شوالیه d'A. را درمان می‌کند که او به عنوانِ بنیادِ (Grund) بیماری‌اش، یعنی ناراحتی‌های معده، لاغری و غیره، سفت‌شدگی‌های کبد را نشان می‌دهد. آن‌ها از طریقِ مگنتیسم تکه‌تکه [خرد] می‌شوند. — او در حالی که سرِ او را لمس می‌کند، اظهار می‌دارد که او مکرراً از سردرد رنج می‌برد، اما در گذشته حتی بیشتر و شدیدتر. بنیادِ (Grund) آن، ته‌نشینیِ قبلی در سر است که در اثرِ یک سقوط به وجود آمده است. d'A. با بیشترین شگفتی اطمینان می‌دهد که او بیش از ۲۵ سالِ پیش، در سنِ ۱۴ سالگی، نزدیک بود بر اثرِ چنین سقوطی بمیرد. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Eine Andere, Mlle N., heilt einen Officier, dem beimAufheben einer Laft ein Blutgefäß im Leibe gefprungen ward,innerhalb 6 Wochen durch Magnetismus, eine etwas nahrhafteDiät und ein Laxiermittel, um das geronnene Blut aus demLeibe zu fchaffen. Diefelbe heilt einen Chevalier d'A., demfie als Grund feiner Krankheit, Magenbefchwerden, Magerkeitu. f. w., Leberverhärtungen anzeigt. Sie werden zertheilt durchMagnetismus. — Auf den Kopf ihm fühlend, fagt fie aus,dass er häufig an Kopfweh leide, doch früher noch mehr undftärker. Der Grund fei ein früherer, durch einen Fall entftandeneAblagerung im Kopfe. D'A. verfichert mit dem größten Erftau-nen, dass er vor mehr als 25 Jahren, in feinem 14. Jahre,an einem folchen Fall beinah geftorben wäre. —",
+    "terms_used": [
+      "بنیاد (Grund)"
+    ],
+    "review_notes": "اصلاح ترجمه Officier از دفتر به افسر."
   },
   {
     "id": "FNW3-p00949",
@@ -14796,8 +14817,11 @@
     "work": "FNW3",
     "edition_ref": "S. 321",
     "de": "S. 138. Note zu dem procés verbal, der diefe Krank-heitsgefchichte erzählt: On sera bien plus suspris, quand onsaura, que cette jeune fille, honnête et de bonnes moeurs,mais simple et ignorante, excessivement timide, quandelle est éveillée, parle daus l'état de somnambulisme avecun ton de fermeté et d'assurance, également éloigné del'arrogance, et de bassesse, n'hésitant jamais, et s'expliquanttrès clairement et très laconiquement: quand on saura,que cette fille des choses aussi étonnantes et aussi vraiesa plus de cinquante personnes, qui l'ont consultée commemoi, mais dont le plus grand nombre ont exigé le my-stère. Note du Chev. d'A.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۱۳۸. یادداشت بر صورت‌جلسه‌ای (procés verbal) که این تاریخچه‌ی بیماری را روایت می‌کند: کسانی که بدانند این دخترِ جوان، شریف و نیک‌رفتار، اما ساده و بی‌سواد، و بیش از حد خجالتی هنگامی که بیدار است، در حالتِ خواب‌گردی با لحنی از استواری و اطمینان سخن می‌گوید که به همان اندازه از تکبر و پستی دور است، هرگز تردید نمی‌کند، و بسیار روشن و موجز توضیح می‌دهد؛ کسانی که بدانند این دختر چنین چیزهای شگفت‌انگیز و درستی را به بیش از پنجاه نفر گفته است که مانندِ من با او مشورت کرده‌اند، اما بیشترِ آن‌ها تقاضای رازداری کرده‌اند، بسیار شگفت‌زده خواهند شد. یادداشتِ شوالیه d'A.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 138. Note zu dem procés verbal, der diefe Krank-heitsgefchichte erzählt: On sera bien plus suspris, quand onsaura, que cette jeune fille, honnête et de bonnes moeurs,mais simple et ignorante, excessivement timide, quandelle est éveillée, parle daus l'état de somnambulisme avecun ton de fermeté et d'assurance, également éloigné del'arrogance, et de bassesse, n'hésitant jamais, et s'expliquanttrès clairement et très laconiquement: quand on saura,que cette fille des choses aussi étonnantes et aussi vraiesa plus de cinquante personnes, qui l'ont consultée commemoi, mais dont le plus grand nombre ont exigé le my-stère. Note du Chev. d'A.",
+    "terms_used": [],
+    "review_notes": "اصلاح نحو در بخش توضیحات دختر خواب‌گرد."
   },
   {
     "id": "FNW3-p00950",
@@ -14805,8 +14829,13 @@
     "work": "FNW3",
     "edition_ref": "S. 321",
     "de": "Um fich mit einem entfernten Kranken in Rapport zu fetzen,verlangt fie (wie auch Andere) ein Glas, das derfelbe einige Tageauf dem Magen getragen hat. — Die Somnambüle legt nun - 322 ein solches auf, das eine entfernte Patientin geschickt hatte, ohnesie zu kennen, noch den Grund davon zu wissen. In der Krisesagt sie, daß das Glas in der Zwischenzeit auch von einem An-dern getragen worden sei. Als sie das rechte erhält, fängt sienach einigen Tagen an, die Frau zu sehen: mais encore biendans l'ombre! Endlich empfindet sie die analogen Schmerzender Kranken in sich, dringt so in ihr Inneres, und vermag dieBeschaffenheit und den Grund ihres Uebels anzugeben, — Ver-giftung und ein großer Schreck, der die Kraft des Giftes erstentwickelte. Es bestätigte sich Alles, auch waren die Mittel vonvollkommener Wirksamkeit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای برقرار کردنِ ارتباط (Rapport) با یک بیمارِ دور، او (همانندِ دیگران) جامی را مطالبه می‌کند که شخصِ مزبور چند روزی روی معده خود بسته بوده است. — خواب‌گرد اکنون — ۳۲۲ — جامی از این دست را که بیمارِ دوری فرستاده بود، بدونِ شناختنِ او و بدونِ دانستنِ بنیادِ (Grund) آن بر روی خود می‌گذارد. در حالتِ بحران او می‌گوید که جام در این فاصله توسطِ فردِ دیگری نیز پوشیده شده است. هنگامی که او جامِ درست را دریافت می‌کند، پس از چند روز شروع به دیدنِ آن زن می‌کند: mais encore bien dans l'ombre! سرانجام او دردهای مشابهِ بیمار را در خود احساس می‌کند، بدین ترتیب به درونِ او نفوذ می‌کند و می‌تواند کیفیت و بنیادِ (Grund) بیماری‌اش را مشخص کند — مسمومیت و ترسی بزرگ که نیروی سم را نخست توسعه داد. همه‌چیز تأیید شد، و ابزارها نیز اثربخشیِ کاملی داشتند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Um fich mit einem entfernten Kranken in Rapport zu fetzen,verlangt fie (wie auch Andere) ein Glas, das derfelbe einige Tageauf dem Magen getragen hat. — Die Somnambüle legt nun - 322 ein solches auf, das eine entfernte Patientin geschickt hatte, ohnesie zu kennen, noch den Grund davon zu wissen. In der Krisesagt sie, dass das Glas in der Zwischenzeit auch von einem An-dern getragen worden sei. Als sie das rechte erhält, fängt sienach einigen Tagen an, die Frau zu sehen: mais encore biendans l'ombre! Endlich empfindet sie die analogen Schmerzender Kranken in sich, dringt so in ihr Inneres, und vermag dieBeschaffenheit und den Grund ihres Uebels anzugeben, — Ver-giftung und ein großer Schreck, der die Kraft des Giftes erstentwickelte. Es bestätigte sich Alles, auch waren die Mittel vonvollkommener Wirksamkeit.",
+    "terms_used": [
+      "بنیاد (Grund)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00951",
@@ -14814,8 +14843,11 @@
     "work": "FNW3",
     "edition_ref": "S. 322",
     "de": "Bei Lectüre des Mesmerischen Werkes. — » Die Rich-tung des Magnets. « So richtet sich ja die Erde selbst auf sichruhend. Es scheint eine Ansicht hervorzugehen, die ich realisi-ren muß! Die Richtung der Magnetnadel ist das Bild derAxe. Es scheint, durch das Bestreichen wird die Nadel nur freivon fremder Anziehung und hingegeben ihrer eigenen Tendenz,d. i. der allgemeinen Anziehung. Wende dies an auf die Him-melskörper.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هنگامِ مطالعه‌ی اثرِ مسمر. — »جهت‌گیریِ آهن‌ربا.« بنابراین خودِ زمین نیز بر روی خودِ آرام‌گرفته جهت می‌گیرد. به نظر می‌رسد دیدگاهی پدید می‌آید که من باید آن را محقق سازم (realisiren)! جهتِ سوزنِ آهن‌ربا تصویرِ محور (Axe) است. به نظر می‌رسد از طریقِ مالش، سوزن صرفاً از جاذبه‌ی بیگانه آزاد می‌شود و تسلیمِ تمایلِ خود می‌گردد، یعنی جاذبه‌ی عمومی. این را بر اجرامِ آسمانی اعمال کنید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Bei Lectüre des Mesmerischen Werkes. — » Die Rich-tung des Magnets. « So richtet sich ja die Erde selbst auf sichruhend. Es scheint eine Ansicht hervorzugehen, die ich realisi-ren muß! Die Richtung der Magnetnadel ist das Bild derAxe. Es scheint, durch das Bestreichen wird die Nadel nur freivon fremder Anziehung und hingegeben ihrer eigenen Tendenz,d. i. der allgemeinen Anziehung. Wende dies an auf die Him-melskörper.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00952",
