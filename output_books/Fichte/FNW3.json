@@ -16518,8 +16518,15 @@
     "work": "FNW3",
     "edition_ref": "S. 369",
     "de": "Hier liegt wieder Manches für seinen Unterschied, und esdürfte hier jene nothwendige Duplicität allerdings hervorgehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در اینجا باز هم نکاتی برای تمایز آن وجود دارد، و در اینجا مسلماً همان دوگانگی ضروری باید پدیدار شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hier liegt wieder Manches für seinen Unterschied, und esdürfte hier jene nothwendige Duplicität allerdings hervorgehen.",
+    "terms_used": [
+      "تمایز",
+      "دوگانگی",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01051",
@@ -16527,8 +16534,14 @@
     "work": "FNW3",
     "edition_ref": "S. 369",
     "de": "1) Das Wissen kann allerdings betrachtet werden als eine Artdes Seins. 2) Ich aber sage, alles Sein ist nur in Bezie-hung auf ein Wissen. Er entgegnet mir: Nein, alles Wis-sen ist nur eine Art des Seins.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) دانش مسلماً می‌تواند به عنوان گونه‌ای از هستی در نظر گرفته شود. ۲) اما من می‌گویم، هرگونه هستی تنها در ارتباط با یک دانش است. او در پاسخ به من می‌گوید: نه، هرگونه دانش تنها گونه‌ای از هستی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Das Wissen kann allerdings betrachtet werden als eine Artdes Seins. 2) Ich aber sage, alles Sein ist nur in Bezie-hung auf ein Wissen. Er entgegnet mir: Nein, alles Wis-sen ist nur eine Art des Seins.",
+    "terms_used": [
+      "هستی",
+      "دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01052",
@@ -16536,8 +16549,15 @@
     "work": "FNW3",
     "edition_ref": "S. 369",
     "de": "Habe ich mehr Recht zu sagen, was ich sage, als Er,was er sagt? Können wir uns überhaupt jemals packen? — Hier erscheint auch die Bouterwecksche Klage über Unerwie-senheit in einem günstigern Lichte. — Ich kann sagen: be-sinne dich; er wird antworten: wenn ich auf deinen Stand-punkt mich versetze, so hast du freilich gewonnen. Aber das willich eben nicht, wie kannst du mich denn dazu nöthigen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا من حق بیشتری دارم که آنچه را می‌گویم بگویم، تا او آنچه را می‌گوید؟ آیا اصلاً ما هرگز می‌توانیم یکدیگر را بگیریم؟ ــــ در اینجا شِکوهِ بوتِروِک درباره اثبات‌نشدگی نیز در پرتو مساعدتری پدیدار می‌شود. ــــ من می‌توانم بگویم: به خودت رجوع کن؛ او پاسخ خواهد داد: اگر من خود را به موضع تو منتقل کنم، تو البته برده‌ای. اما من دقیقاً همین را نمی‌خواهم، پس چگونه می‌توانی مرا به این کار وادار کنی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Habe ich mehr Recht zu sagen, was ich sage, als Er,was er sagt? Können wir uns überhaupt jemals packen? — Hier erscheint auch die Bouterwecksche Klage über Unerwie-senheit in einem günstigern Lichte. — Ich kann sagen: be-sinne dich; er wird antworten: wenn ich auf deinen Stand-punkt mich versetze, so hast du freilich gewonnen. Aber das willich eben nicht, wie kannst du mich denn dazu nöthigen?",
+    "terms_used": [
+      "حق",
+      "پدیدار",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01053",
@@ -16545,8 +16565,16 @@
     "work": "FNW3",
     "edition_ref": "S. 370",
     "de": "Kann ich es nicht auf die obige Weise durch die Reflexionder Reflexion, wenn er erwa die einfache Reflexion (dasSelbst) als Modus des Seins erklären sollte? — Offenbar:es entsteht da eine ganz neue, das Sein, die Objektivität garnicht begleitende, aus derselben herausgehobene Reihe; indeßdas Erstere, das Sein, seinen Weg unabhängig von allem Wis-sen fortläuft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا نمی‌توانم به روش بالا، از طریق تأملِ تأمل، این کار را کنم، اگر او احیاناً تأمل ساده (خود) را به عنوان وجهِ هستی تبیین کند؟ ــــ به‌آشکارگی: در آنجا سلسله کاملاً جدیدی پدید می‌آید که هستی و عینیت را به هیچ وجه همراهی نمی‌کند و از درون آن بیرون کشیده شده است؛ در حالی که موردِ نخست، یعنی هستی، راه خود را مستقل از همه دانش‌ها ادامه می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Kann ich es nicht auf die obige Weise durch die Reflexionder Reflexion, wenn er erwa die einfache Reflexion (dasSelbst) als Modus des Seins erklären sollte? — Offenbar:es entsteht da eine ganz neue, das Sein, die Objektivität garnicht begleitende, aus derselben herausgehobene Reihe; indeßdas Erstere, das Sein, seinen Weg unabhängig von allem Wis-sen fortläuft.",
+    "terms_used": [
+      "تأمل",
+      "خود",
+      "هستی",
+      "عینیت"
+    ],
+    "review_notes": "اصلاح واژه مدوس به وجه با توجه به متن فلسفی."
   },
   {
     "id": "FNW3-p01054",
@@ -16554,8 +16582,17 @@
     "work": "FNW3",
     "edition_ref": "S. 370",
     "de": "Es ist damit sehr Schellings Natur-Philosophie zu ver-gleichen. — Er denkt die Natur als Eine Thätigkeit, die durchein andere gehemmt wird, und dadurch, auf den verschiedenenGraden dieser Hemmung, Erscheinungen erzeugt. Die Intelli-genz dagegen ist eine sich selbst, durch sich selbst ergreifendeund hemmende Kraft: dies ist der wahre Gegensatz zur Natur,das in sich absolut Zurückkehrende, das Selbst, die nicht ausdem absolut Entgegengesetzten, objektiv Einfachen durch bloßeSteigerung (Sublimirung) desselben hergeleitet werden kann,sondern die ihr eigener Anfang und Voraussetzung ist, sonachdas Erste, Absolute; Einheit, zugleich als Duplicität: mithineben das, was an sich selbst zugleich Ursache und Wirkung sei-ner selbst ist. Sonst bleiben wir bei jenem Dualismus und derhypothetischen Annahme zweier Kräfte stehen, die wir dann vonRechtswegen wieder aus etwas Anderm erklären müßten, unddieses abermals aus etwas Anderm, wodurch der alte Regreßin's Unendliche, und die reine Willkühr und Principlosigkeit wie-der an die Tagesordnung käme.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فلسفه طبیعت شلینگ را باید بسیار با این مقایسه کرد. ــــ او طبیعت را به عنوان یک کنش می‌اندیشد که توسط کنشی دیگر مهار می‌شود، و از این راه، در درجات مختلف این مهار، پدیدارهایی را تولید می‌کند. در مقابل، هوش نیرویی است که خود را، از طریق خود، فراچنگ می‌آورد و مهار می‌کند: این است تضاد واقعی با طبیعت، آن [چیزی که] به‌طور مطلق به درون خود بازمیکردد، خود، که نمی‌تواند از متعلقِ به‌سختی متضاد و از لحاظ عینی ساده، با صرفِ اعتلا (تصعیدِ) آن مشتق شود، بلکه آغاز و پیش‌فرضِ خودِ خویش است، و در نتیجه نخستین، مطلق؛ وحدت، در عین حال به مثابه دوگانگی: در نتیجه هم‌زمان آن چیزی که فی‌نفسه هم‌زمان علت و معلولِ خویش است. در غیر این صورت، ما در نزد آن دوگانگی و فرض فرضیِ دو نیرو متوقف می‌مانیم که در این صورت باید آن‌ها را به‌حق دوباره از چیزی دیگر تبیین کنیم، و این یکی را بار دیگر از چیزی دیگر، و به این ترتیب رجعت کهنه به بی‌نهایت، و خودسریِ محض و اصول‌ناشناسی دوباره به دستور کار تبدیل می‌شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist damit sehr Schellings Natur-Philosophie zu ver-gleichen. — Er denkt die Natur als Eine Thätigkeit, die durchein andere gehemmt wird, und dadurch, auf den verschiedenenGraden dieser Hemmung, Erscheinungen erzeugt. Die Intelli-genz dagegen ist eine sich selbst, durch sich selbst ergreifendeund hemmende Kraft: dies ist der wahre Gegensatz zur Natur,das in sich absolut Zurückkehrende, das Selbst, die nicht ausdem absolut Entgegengesetzten, objektiv Einfachen durch bloßeSteigerung (Sublimirung) desselben hergeleitet werden kann,sondern die ihr eigener Anfang und Voraussetzung ist, sonachdas Erste, Absolute; Einheit, zugleich als Duplicität: mithineben das, was an sich selbst zugleich Ursache und Wirkung sei-ner selbst ist. Sonst bleiben wir bei jenem Dualismus und derhypothetischen Annahme zweier Kräfte stehen, die wir dann vonRechtswegen wieder aus etwas Anderm erklären müßten, unddieses abermals aus etwas Anderm, wodurch der alte Regreßin's Unendliche, und die reine Willkühr und Prinziplosigkeit wie-der an die Tagesordnung käme.",
+    "terms_used": [
+      "پدیدارهایی",
+      "خود",
+      "وحدت",
+      "دوگانگی",
+      "فی‌نفسه"
+    ],
+    "review_notes": "اصلاح «از روی حق» به «به‌حق» برای دقت در ترجمه Rechtswegen."
   },
   {
     "id": "FNW3-p01055",
@@ -16563,8 +16600,13 @@
     "work": "FNW3",
     "edition_ref": "S. 370",
     "de": "Dies also packt ihn sicher und entscheidend. Dies dürfte eraus der Natur nimmermehr herausbringen; nimmermehr ein IchVergl. das in der Lebensbeschreibung Th. I. S. 416. 17 mitge-theilte philosophische Schreiben..",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، این امر او را به شکلی مطمئن و قاطع فراچنگ می‌آورد. او دیگر هرگز نباید بتواند این را از طبیعت بیرون بکشد؛ هرگز نباید بتواند یک من را... (نک. نوشته فلسفیِ مندرج در زندگینامه، بخش اول، ص ۴۱۶-۴۱۷).",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies also packt ihn sicher und entscheidend. Dies dürfte eraus der Natur nimmermehr herausbringen; nimmermehr ein IchVergl. das in der Lebensbeschreibung Th. I. S. 416. 17 mitge-theilte philosophische Schreiben..",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01056",
@@ -16572,8 +16614,11 @@
     "work": "FNW3",
     "edition_ref": "S. 371",
     "de": "Die Darstellung hebt an mit folgender Erklärung:",
-    "fa": "",
-    "status": "pending"
+    "fa": "توضیح با این تبیین آغاز می‌شود:",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Darstellung hebt an mit folgender Erklärung:",
+    "terms_used": [],
+    "review_notes": "اصلاح «عرضه» به «توضیح» برای خوانایی بهتر در نحو فارسی."
   },
   {
     "id": "FNW3-p01057",
@@ -16581,8 +16626,16 @@
     "work": "FNW3",
     "edition_ref": "S. 371",
     "de": "» Ich nenne Vernunft die absolute Vernunft, oder die Ver-nunft, insofern sie als totale Indifferenz des Subjek-tiven und Objektiven gedacht wird. «",
-    "fa": "",
-    "status": "pending"
+    "fa": "» من عقل را عقل مطلق می‌نامم، یا عقل از آن جهت که به عنوان بی‌تفاوتیِ تامِ سوبژکتیو و ابژکتیو اندیشیده می‌شود. «",
+    "status": "ai_reviewed",
+    "de_normalized": "» Ich nenne Vernunft die absolute Vernunft, oder die Ver-nunft, insofern sie als totale Indifferenz des Subjek-tiven und Objektiven gedacht wird. «",
+    "terms_used": [
+      "عقل",
+      "بی‌تفاوتی",
+      "سوبژکتیو",
+      "ابژکتیو"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01058",
@@ -16590,8 +16643,17 @@
     "work": "FNW3",
     "edition_ref": "S. 371",
     "de": "Durch solche Erklärung oder Realdefinition wird der de-finirte Gegenstand als ein fertiges Objekt hingestellt und abgeschlos-sen: ich sehe daher nicht, wie von hier aus zum nächsten undjedem fernern Gedanken übergegangen werden soll. Mankann da nur wieder anfangen, mit einem neuen Anlauf und et-was Neues, ebenso Abgeschlossenes setzen. Der Anfang kann nurdas Unbestimmteste, Unfertigste sein, weil wir sonst von ihmaus weiter zu gehen und ihn durch Fortdenken schärfer zu be-stimmen gar keine Ursache hätten. So ist das Folgende auchnur so historisch, berichtend von einer vielleicht schon vollzogenenConstruction, aber nicht die sich vollziehende philosophische Con-struction selber.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از طریق چنین تبیین یا تعریف واقعی‌ای، متعلق شناساییِ تعریف‌شده به مثابه ابژه‌ای آماده و تمام‌شده ارائه و بسته می‌شود: از این رو من نمی‌بینم که چگونه از اینجا باید به اندیشه‌ی بعدی و هر اندیشه‌ی دیگری انتقال یافت. در آنجا آدم تنها می‌تواند دوباره آغاز کند، با تلاشی نو و نهادنِ چیزی نو، به همان اندازه بسته. آغاز تنها می‌تواند نامتعین‌ترین و ناتمام‌ترین چیز باشد، زیرا در غیراین‌صورت هیچ دلیلی نداشتیم که از او به سوی جلوتر برویم و او را از طریق تفکر رو به جلو به شیوه‌ای دقیق‌تر تعیین کنیم. بنابراین، آنچه در پی می‌آید نیز تنها تاریخی است و گزارشی از یک ساخت‌وساز که چه‌بسا از پیش به انجام رسیده است، اما خودِ ساخت‌وساز فلسفی در حال انجام نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Durch solche Erklärung oder Realdefinition wird der de-finirte Gegenstand als ein fertiges Objekt hingestellt und abgeschlos-sen: ich sehe daher nicht, wie von hier aus zum nächsten undjedem fernern Gedanken übergegangen werden soll. Mankann da nur wieder anfangen, mit einem neuen Anlauf und et-was Neues, ebenso Abgeschlossenes setzen. Der Anfang kann nurdas Unbestimmteste, Unfertigste sein, weil wir sonst von ihmaus weiter zu gehen und ihn durch Fortdenken schärfer zu be-stimmen gar keine Ursache hätten. So ist das Folgende auchnur so historisch, berichtend von einer vielleicht schon vollzogenenConstruction, aber nicht die sich vollziehende philosophische Con-struction selber.",
+    "terms_used": [
+      "متعلق شناسایی",
+      "ابژه",
+      "نهادن",
+      "نامتعین",
+      "تعیین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01059",
@@ -16599,8 +16661,21 @@
     "work": "FNW3",
     "edition_ref": "S. 371",
     "de": "Noch schlimmer ist aber, nicht zu sehen, daß die Eine undabsolute Vernunft, ausser der Nichts sein soll, nicht die Indif-ferenz des Subjektiven und Objektiven sein kann, ohne zu-gleich und in derselben ungetheilten Wesenheit auch die Diffe-renz der beiden zu sein; daß hier sonach ausser der Einen dif-ferenzirenden Vernunft noch eine zweite differenzirendeim Sinne behalten wird, welche sodann auch wohl in allerStille gute Dienste leisten dürfte, indem diese wirklich das still-schweigende Motiv ist, um aus der leeren und abstrakten Indif-ferenz, mit der Nichts anzufangen, überhaupt nur weiter zukommen. Dieser Fehler ist nun nicht bloß ein kleiner und un-bedeutender Verstoß, sondern von den wichtigsten Folgen, indemdurch diese Verwechslung die ganze Deduction zu Stande kommt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما وخیم‌تر از آن، این است که آدم نبیند که عقلِ واحد و مطلق، که جز آن نیستی نباید باشد، نمی‌تواند بی‌تفاوتیِ سوژه و ابژه باشد بدون اینکه همزمان و در همان گوهرِ تجزیه‌نشده، تمایزِ آن دو نیز باشد؛ که بر این اساس، در اینجا علاوه بر عقلِ تمایزگذارِ واحد، عقلِ تمایزگذارِ دومی نیز در معنا حفظ می‌شود که در این صورت احتمالاً در کمالِ سکوت خدمات شایسته‌ای نیز انجام خواهد داد، چرا که این عقل، به‌واقع همان انگیزه‌ی خاموش است تا از بی‌تفاوتیِ تهی و انتزاعی، که نیستی با آن آغاز می‌شود، اصلاً فراتر رفته شود. این خطا اکنون نه صرفاً یک تخلف کوچک و ناچیز، بلکه از مهم‌ترین پیامدهاست، زیرا از طریق این خلط، کل استنتاج محقق می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Noch schlimmer ist aber, nicht zu sehen, dass die Eine undabsolute Vernunft, ausser der Nichts sein soll, nicht die Indif-ferenz des Subjektiven und Objektiven sein kann, ohne zu-gleich und in derselben ungetheilten Wesenheit auch die Diffe-renz der beiden zu sein; dass hier sonach ausser der Einen dif-ferenzirenden Vernunft noch eine zweite differenzirendeim Sinne behalten wird, welche sodann auch wohl in allerStille gute Dienste leisten dürfte, indem diese wirklich das still-schweigende Motiv ist, um aus der leeren und abstrakten Indif-ferenz, mit der Nichts anzufangen, überhaupt nur weiter zukommen. Dieser Fehler ist nun nicht bloß ein kleiner und un-bedeutender Verstoß, sondern von den wichtigsten Folgen, indemdurch diese Verwechslung die ganze Deduction zu Stande kommt.",
+    "terms_used": [
+      "عقل",
+      "نیستی",
+      "بی‌تفاوتی",
+      "سوژه",
+      "ابژه",
+      "تمایز",
+      "گوهر",
+      "انتزاعی",
+      "استنتاج"
+    ],
+    "review_notes": "اصلاح واژگان سوبژکتیو/ابژکتیو به سوژه/ابژه مطابق واژه‌نامه"
   },
   {
     "id": "FNW3-p01060",
@@ -16608,8 +16683,17 @@
     "work": "FNW3",
     "edition_ref": "S. 371",
     "de": "Endlich ist durch diese Erklärung die Vernunft vollkommenbestimmt und in sich abgeschlossen, d. i. todt; und der Verfasserkann nun seinen Satz zwar nach Belieben wiederholen und um- schreiben, niemals aber auf eine rechtliche und consequente Weiseein Mittel finden, um aus ihm heraus zu seinen fernern Be-stimmungen zu kommen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سرانجام، از طریق این تبیین، عقل کاملاً تعیین‌شده و در خود بسته است، یعنی مرده است؛ و مؤلف اکنون می‌تواند حکم خود را به دلخواه تکرار کند و بازنوشوید، اما هرگز نمی‌تواند به شیوه‌ای مبتنی بر حق و پیگیر راهی بیابد تا از درون آن به سوی تعینات بعدیِ خود خارج شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Endlich ist durch diese Erklärung die Vernunft vollkommenbestimmt und in sich abgeschlossen, d. i. todt; und der Verfasserkann nun seinen Satz zwar nach Belieben wiederholen und um- schreiben, niemals aber auf eine rechtliche und consequente Weiseein Mittel finden, um aus ihm heraus zu seinen fernern Be-stimmungen zu kommen.",
+    "terms_used": [
+      "عقل",
+      "تعیین‌شده",
+      "مؤلف",
+      "حکم",
+      "تعینات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01061",
@@ -16617,8 +16701,20 @@
     "work": "FNW3",
     "edition_ref": "S. 372",
     "de": "Wenn er nun wirklich anfängt, nach seiner Weise den Todtenwieder zu erwecken, und in den folgenden § §. die Prädikate desNichts und der Allheit, der Einheit und Gleichheit mit sich sel-ber an diesen Begriff der Vernunft hält und in sie hineindemon-strirt, muß zunächst gefragt werden, wie er selbst nur zu diesenPrädikaten gelange, indem ja, wenn durch die erste Erklärungdas Wesen der Vernunft wirklich erschöpft wäre, diese Prädikateerst durch eine Analyse jener Erklärung, als im Wesen der Ver-nunft nothwendig begründet, abgeleitet werden müssen. Hierzeigt sich schon das Leben und Regen jener §. 1. im Sinne be-haltenen differenzirenden Vernunft in der Person ihresAutors, welche sogleich im folgenden §. heraustritt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال اگر او واقعاً آغاز می‌کند تا به شیوه خویش مرده را دوباره زنده کند، و در پاراگراف‌های بعدی، محمول‌های نیستی و تمامیت، وحدت و این‌همانیِ با خویش را به این مفهومِ عقل ملحق می‌کند و در آن اثبات می‌کند، نخست باید پرسید که او خود چگونه تنها به این محمول‌ها دست می‌یابد، در حالی که اگر از طریق نخستین تبیین، ذات عقل واقعاً به فرجام می‌رسید، این محمول‌ها نخست باید از طریق تحلیلی بر آن تبیین، به مثابه امری بنیادگرفته به ناچار در ذات عقل، استنتاج می‌شدند. در اینجا هم‌اکنون زندگی و پویاییِ عقلِ تمایزگذارِ مدنظرِ پاراگراف اول در شخصِ مؤلفِ آن نمایان می‌شود که بلافاصله در پاراگراف بعدی بیرون می‌آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn er nun wirklich anfängt, nach seiner Weise den Todtenwieder zu erwecken, und in den folgenden § §. die Prädikate desNichts und der Allheit, der Einheit und Gleichheit mit sich sel-ber an diesen Begriff der Vernunft hält und in sie hineindemon-strirt, muß zunächst gefragt werden, wie er selbst nur zu diesenPrädikaten gelange, indem ja, wenn durch die erste Erklärungdas Wesen der Vernunft wirklich erschöpft wäre, diese Prädikateerst durch eine Analyse jener Erklärung, als im Wesen der Ver-nunft nothwendig begründet, abgeleitet werden müssen. Hierzeigt sich schon das Leben und Regen jener §. 1. im Sinne be-haltenen differenzirenden Vernunft in der Person ihresAutors, welche sogleich im folgenden §. heraustritt.",
+    "terms_used": [
+      "نیستی",
+      "تمامیت",
+      "وحدت",
+      "این‌همانی",
+      "م مفهوم",
+      "عقل",
+      "ذات",
+      "استنتاج"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01062",
@@ -16626,8 +16722,22 @@
     "work": "FNW3",
     "edition_ref": "S. 372",
     "de": "§. 2. »Ausser der Vernunft ist Nichts, und inihr ist Alles.« Dieser Satz folgt unmittelbar aus §. 1. Zuallem möglichen Differenten, — ein solches Differente einmalvorausgesetzt, was nur in Folge faktischer Erfahrung angenommenwerden kann — ist die Vernunft das Indifferente. Aberder nachfolgende, gleichfalls nur formelle und äusserlich bleibendeBeweis verdirbt Alles. — Sie kann sich zu einem ausser ihrExistirenden weder verhalten, wie Subjekt zu Objekt, noch wieObjekt zu Objekt, weil Beides gegen die Voraussetzung des§. 1. sei, die Vernunft als die Indifferenz des Subjektivenund Objektiven zu denken. — a) Wir sehen ein, was aus §. 1.folgt: verhielte sich die absolute Vernunft zu dem ausser ihr An-genommenen wie Subjektives zu Objektivem, so müßte sie schonihr Wesen aufgegeben haben, müßte in die Differenz getretensein. b) Objektives zu Objektivem ist vollends ein Undenkbares.Objektivität existirt und ist zu denken überhaupt nur im Gegen-satze des Subjektiven: Objekt für ein Subjekt und umgekehrt.Vom Objekte eines Objektes aber kann man überhaupt in kei-nem Sinne reden. Was wahrhaft ausser der absoluten Indiffe-renz wäre, steht zu ihr in gar keinem Verhältniß; es wäre ebenein zweites Absolute, ein zweites Universum, das weder be- jaht noch verneint werden könnte. — Man sieht, daß vomVerfasser bei seinem §. schon die weit spätere Erklärung (§. 26.)vorausgesetzt wird: »die absolute Identität sei die abso-lute Totalität, das Universum.« Denn nur darausfolgt rechtmäßiger Weise ein Satz wie der in §. 2. ausgedrückte.— Auf geradem Wege sollte er vielmehr heißen: Was ausserder absoluten Indifferenz ist, — unentschieden, was undob Etwas sei — ist in keinem Sinne für sie vorhan-den, indem sie weder als Subjektives, noch als Ob-jektives sich zu demselben verhalten kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۲. »بیرون از عقل نیستی است، و در درون آن همه‌چیز است.« این حکم مستقیماً از پاراگراف ۱ پیروی می‌کند. در باب هر امرِ متمایزِ ممکنی — با فرض گرفتنِ چنین امر متمایزی که تنها در پیِ تجربه واقعی قابل‌پذیرش است — عقل همان امرِ بی‌تفاوت است. اما برهانِ بعدی که آن هم صرفاً صوری باقی می‌ماند و بیرونی، همه‌چیز را تباه می‌کند. — عقل نه می‌تواند نسبت به چیزی که بیرون از آن وجود دارد همچون سوژه نسبت به ابژه رفتار کند، و نه همچون ابژه نسبت به ابژه، زیرا هر دو با فرضِ پاراگراف ۱ در تضاد است که عقل را به مثابه بی‌تفاوتیِ سوژه و ابژه بیندیشیم. — الف) ما درمی‌یابیم چه چیزی از پاراگراف ۱ نتیجه می‌شود: اگر عقل مطلق نسبت به امر فرض‌شده در بیرون از خود همچون امری سوژه نسبت به امری ابژه رفتار می‌کرد، پس می‌بایست از پیش ذات خود را وانهاده باشد، و می‌بایست وارد تمایز شده باشد. ب) ابژه نسبت به ابژه کاملاً امری نااندیشیدنی است. ابژکتیویته وجود دارد و اصلاً تنها در تقابلِ با سوژه قابل اندیشیدن است: ابژه برای یک سوژه و بالعکس. اما از ابژه‌ی یک ابژه اصلاً در هیچ معنایی می‌توان سخن گفت. آنچه به‌راستی بیرون از بی‌تفاوتیِ مطلق باشد، با آن هیچ‌گونه نسبتی ندارد؛ آن همانا یک مطلقِ دوم، یک تمامیت [Universum] دوم خواهد بود که نه می‌توان آن را اثبات و نه نفی کرد. — آدم می‌بیند که از سوی مؤلف در پاراگرافِ او از پیش، تبیینِ بسیار متأخرتری (§. ۲۶) فرض گرفته می‌شود: »این‌همانیِ مطلق همان تمامیتِ مطلق، یعنی تمامیت است.« زیرا تنها از آن است که حکمی همچون حکم بیان‌شده در پاراگراف ۲ به شیوه‌ای مشروع نتیجه می‌شود. — در راهِ راست، در عوض باید چنین نامیده شود: آنچه بیرون از بی‌تفاوتیِ مطلق است — و نامعلوم است که آیا چیزی هست یا نه — به هیچ وجه برای آن موجود نیست، چرا که نه به مثابه امری سوژه و نه به مثابه امری ابژه نمی‌تواند نسبت به آن رفتار کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 2. »Ausser der Vernunft ist Nichts, und inihr ist Alles.« Dieser Satz folgt unmittelbar aus §. 1. Zuallem möglichen Differenten, — ein solches Differente einmalvorausgesetzt, was nur in Folge faktischer Erfahrung angenommenwerden kann — ist die Vernunft das Indifferente. Aberder nachfolgende, gleichfalls nur formelle und äußerlich bleibendeBeweis verdirbt Alles. — Sie kann sich zu einem ausser ihrExistirenden weder verhalten, wie Subjekt zu Objekt, noch wieObjekt zu Objekt, weil Beides gegen die Voraussetzung des§. 1. sei, die Vernunft als die Indifferenz des Subjektivenund Objektiven zu denken. — a) Wir sehen ein, was aus §. 1.folgt: verhielte sich die absolute Vernunft zu dem ausser ihr An-genommenen wie Subjektives zu Objektivem, so müßte sie schonihr Wesen aufgegeben haben, müßte in die Differenz getretensein. b) Objektives zu Objektivem ist vollends ein Undenkbares.Objektivität existirt und ist zu denken überhaupt nur im Gegen-satze des Subjektiven: Objekt für ein Subjekt und umgekehrt.Vom Objekte eines Objektes aber kann man überhaupt in kei-nem Sinne reden. Was wahrhaft ausser der absoluten Indiffe-renz wäre, steht zu ihr in gar keinem Verhältniß; es wäre ebenein zweites Absolute, ein zweites Universum, das weder be- jaht noch verneint werden könnte. — Man sieht, dass vomVerfasser bei seinem §. schon die weit spätere Erklärung (§. 26.)vorausgesetzt wird: »die absolute Identität sei die abso-lute Totalität, das Universum.« Denn nur darausfolgt rechtmäßiger Weise ein Satz wie der in §. 2. ausgedrückte.— Auf geradem Wege sollte er vielmehr heißen: Was ausserder absoluten Indifferenz ist, — unentschieden, was undob Etwas sei — ist in keinem Sinne für sie vorhan-den, indem sie weder als Subjektives, noch als Ob-jektives sich zu demselben verhalten kann.",
+    "terms_used": [
+      "عقل",
+      "نیستی",
+      "سوژه",
+      "ابژه",
+      "بی‌تفاوتی",
+      "ذات",
+      "تمایز",
+      "ابژکتیویته",
+      "این‌همانی",
+      "تمامیت"
+    ],
+    "review_notes": "اصلاح واژگان سوبژکتیو/ابژکتیو به سوژه/ابژه و تنظیم دقیق تمامیت"
   },
   {
     "id": "FNW3-p01063",
@@ -16635,8 +16745,19 @@
     "work": "FNW3",
     "edition_ref": "S. 373",
     "de": "§. 3. »Die Vernunft ist (a) schlechthin Eine, (b)schlechthin sich selbst gleich. « — a) » Denn wäre nichtjenes, so müßte es vom Sein der Vernunft noch einen andernGrund geben, als sie selbst: denn sie enthält nur den Grund,daß sie selbst ist« u. s. w. — Woher hier plötzlich die Ka-tegorien des Grundes, noch dazu zum Behuf des Beweises der(formellen) Einheit der Vernunft? Grund ist eine weit speciellereKategorie, da eintretend, wo eine qualitative Bestimmtheit er-klärt werden soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§. ۳. »عقل (الف) به مطلقِ وجهِ واحد است، (ب) به مطلقِ وجهِ با خود این‌همان است.« — الف) »زیرا اگر آن امر نبود، پس از هستیِ عقل می‌بایست بنیادِ دیگری غیر از خودِ آن وجود می‌داشت: زیرا عقل تنها حاویِ این بنیاد است که خودش هست« و غیره. — از کجا ناگهان مقولاتِ بنیاد، آن‌هم به قصدِ اثباتِ وحدتِ (صوریِ) عقل ظاهر می‌شوند؟ بنیاد مقوله‌ی بسیار ویژه‌تری است، که آنجا وارد می‌شود که قرار است یک تعینِ کیفی تبیین شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 3. »Die Vernunft ist (a) schlechthin Eine, (b)schlechthin sich selbst gleich. « — a) » Denn wäre nichtjenes, so müßte es vom Sein der Vernunft noch einen andernGrund geben, als sie selbst: denn sie enthält nur den Grund,dass sie selbst ist« u. s. w. — Woher hier plötzlich die Ka-tegorien des Grundes, noch dazu zum Behuf des Beweises der(formellen) Einheit der Vernunft? Grund ist eine weit speciellereKategorie, da eintretend, wo eine qualitative Bestimmtheit er-klärt werden soll.",
+    "terms_used": [
+      "عقل",
+      "این‌همان",
+      "هستی",
+      "بنیاد",
+      "وحدت",
+      "مقولات",
+      "تعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01064",
@@ -16644,8 +16765,19 @@
     "work": "FNW3",
     "edition_ref": "S. 373",
     "de": "Aber auch abgesehen davon, ist diese Beweisführung entwe-der überflüssig, oder sie reicht nicht aus. Soll sie beweisen, daßzu allem faktisch vorhandenen Differenten nur Eine Indifferenzzu setzen sei; so folgt dies unmittelbar schon aus § §. 1 u. 2. —Oder sie soll, ganz abgesehen von allem Faktischen, wie dies vonphilosophischen Rechtswegen zu verlangen ist, zeigen, daß die ab-solute Indifferenz ihrem reinen Begriffe nach nur Eine sei;(weil sie sonst nicht absolut wäre, wie jener Beweis sich ver-nehmen läßt): so kann kein Beweis, und am Wenigsten vorlie-gender, dies leisten. Aus dem bloßen Begriffe des Absoluten,des Aussichselbstseins kann so wenig auf die Einheit oderVielheit desselben als auf die Existenz eines solchen geschlossenwerden. Bloßes Denken eines Begriffes, einer Form der Sub-sumtion kann über das darunter zu Subsumirende bekanntlichnicht entscheiden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما صرف‌نظر از این امر نیز، این استدلال یا اضافه است، یا کافی نیست. اگر قرار است اثبات کند که در برابرِ هر امرِ متمایزِ دارای وجودِ واقعی تنها باید یک بی‌تفاوتی را نهاد؛ پس این امر مستقیماً از پاراگراف‌های ۱ و ۲ نتیجه می‌شود. — یا اینکه قرار است، کاملاً صرف‌نظر از همه‌ی امور واقعی، چنان‌که از حقوقِ مشروعِ فلسفی مطالبه می‌شود، نشان دهد که بی‌تفاوتیِ مطلق بنا بر مفهومِ خالصِ خود تنها یکی است؛ (زیرا در غیراین‌صورت چنان‌که آن برهان وانمود می‌کند مطلق نخواهد بود): در این صورت هیچ برهانی، و بیش از همه برهانِ حاضر، نمی‌تواند چنین کاری را انجام دهد. از مفهومِ محضِ مطلق، از امرِ «در-خود-بودن» همان‌قدر کم می‌توان به وحدت یا کثرتِ آن حکم کرد که به وجودِ چنین امری. تفکرِ محضِ یک مفهوم، از یک صورتِ شمول چنان‌که مشهور است نمی‌تواند در بابِ امرِ مشمولِ آن تصمیم بگیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber auch abgesehen davon, ist diese Beweisführung entwe-der überflüssig, oder sie reicht nicht aus. Soll sie beweisen, dasszu allem faktisch vorhandenen Differenten nur Eine Indifferenzzu setzen sei; so folgt dies unmittelbar schon aus § §. 1 u. 2. —Oder sie soll, ganz abgesehen von allem Faktischen, wie dies vonphilosophischen Rechtswegen zu verlangen ist, zeigen, dass die ab-solute Indifferenz ihrem reinen Begriffe nach nur Eine sei;(weil sie sonst nicht absolut wäre, wie jener Beweis sich ver-nehmen läßt): so kann kein Beweis, und am Wenigsten vorlie-gender, dies leisten. Aus dem bloßen Begriffe des Absoluten,des Aussichselbstseins kann so wenig auf die Einheit oderVielheit desselben als auf die Existenz eines solchen geschlossenwerden. Bloßes Denken eines Begriffes, einer Form der Sub-sumtion kann über das darunter zu Subsumirende bekanntlichnicht entscheiden.",
+    "terms_used": [
+      "بی‌تفاوتی",
+      "نهاد",
+      "مفهوم",
+      "مطلق",
+      "وحدت",
+      "وجود",
+      "صورت"
+    ],
+    "review_notes": "اصلاحات نحوی و تطبیق با واژه‌نامه مرجع"
   },
   {
     "id": "FNW3-p01065",
@@ -16653,8 +16785,18 @@
     "work": "FNW3",
     "edition_ref": "S. 373",
     "de": "§. 4. Die Vernunft ist, nach dem Vorhergehenden, in sicheinfach und sich selbst gleich. Also » das höchste (sollte bei- ßen: »einzige«) Gesetz derselben ist das Gesetz derIdentität, allgemein ausgedrückt A = A.« — Nunwird aber zugleich mit eingefügt: nicht allein für sie das höchsteGesetz, sondern für alles Sein (insofern es in der Ver-nunft begriffen ist), da Nichts ist, ausser der Vernunft. —Jenes Gesetz ist anerkanntermaaßen die einzige unbedingte Wahr-heit für alles im Denken oder Sein Gesetzte (Positive;)ausdrückend die reine Bejahung, welche nicht zugleich dasselbigeverneinen kann, — die Form der Position, und schlechthinnichts mehr. In dieser Fassung scheint es aber nur zu einemdurch das Befaßtsein aller Dinge in der Vernunft vermittel-ten Gesetze für diese Dinge zu werden: es ist nicht schlechthinvon ihnen gültig, sondern nur darum, weil die absolute Ver-nunft sich in ihnen bejaht, wie es späterhin heißt; wodurch dienur formelle Bedeutung jenes Satzes auf eine völlig unbewieseneund unrechtmäßige Weise in den Sinn eines mit sich identischbleibenden Sichselbstsetzens der absoluten Vernunft in den Din-gen umgedeutet wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«§ ۴. عقل، بنا بر مطالب پیشین، در خود ساده و با خود این‌همان است. پس » بالاترین (باید می‌بود: »تنها«) قانونِ آن عبارت است از قانونِ این‌همانی، که به طور کلی به صورتِ A = A بیان می‌شود.« — اما اکنون هم‌زمان این نکته نیز افزوده می‌شود: این قانون نه تنها برای خودِ عقل بالاترین قانون است، بلکه برای همهٔ هستی (تا جایی که در عقل فهمیده می‌شود) نیز چنین است، زیرا هیچ‌چیز جز عقل وجود ندارد. — آن قانون به طور شناخته‌شده تنها حقیقتِ نامشروط برای هر چیزِ نهاده‌شده (مثبت) در تفکر یا هستی است؛ و بیانگرِ تاییدِ محض است، تأییدی که نمی‌تواند هم‌زمان همان را انکار کند، — یعنی صورتِ وضع، و مطلقاً هیچ‌چیز بیشتر. اما در این تقریر، به نظر می‌رسد این قانون صرفاً از طریقِ احاطهٔ همهٔ اشیاء در عقل، به قانونِ این اشیاء تبدیل می‌شود: این قانون مطلقاً از آن‌ها معتبر نیست، بلکه تنها به این دلیل [معتبر است] که عقلِ مطلق، چنان‌که بعدها گفته می‌شود، خود را در آن‌ها تایید می‌کند؛ و از این راه، معنای صرفاً صوریِ آن حکم به شیوه‌ای کاملاً اثبات‌نشده و نامشروع به معنایِ خودستاییِ پایدارِ این‌همان با خودِ عقلِ مطلق در اشیاء بازتعبیر می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 4. Die Vernunft ist, nach dem Vorhergehenden, in sicheinfach und sich selbst gleich. Also » das höchste (sollte bei- ßen: »einzige«) Gesetz derselben ist das Gesetz derIdentität, allgemein ausgedrückt A = A.« — Nunwird aber zugleich mit eingefügt: nicht allein für sie das höchsteGesetz, sondern für alles Sein (insofern es in der Ver-nunft begriffen ist), da Nichts ist, ausser der Vernunft. —Jenes Gesetz ist anerkanntermaaßen die einzige unbedingte Wahr-heit für alles im Denken oder Sein Gesetzte (Positive;)ausdrückend die reine Bejahung, welche nicht zugleich dasselbigeverneinen kann, — die Form der Position, und schlechthinnichts mehr. In dieser Fassung scheint es aber nur zu einemdurch das Befaßtsein aller Dinge in der Vernunft vermittel-ten Gesetze für diese Dinge zu werden: es ist nicht schlechthinvon ihnen gültig, sondern nur darum, weil die absolute Ver-nunft sich in ihnen bejaht, wie es späterhin heißt; wodurch dienur formelle Bedeutung jenes Satzes auf eine völlig unbewieseneund unrechtmäßige Weise in den Sinn eines mit sich identischbleibenden Sichselbstsetzens der absoluten Vernunft in den Din-gen umgedeutet wird.",
+    "terms_used": [
+      "عقل",
+      "این‌همانی",
+      "هستی",
+      "تایید",
+      "صورت",
+      "صوری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01066",
@@ -16662,8 +16804,11 @@
     "work": "FNW3",
     "edition_ref": "S. 374",
     "de": "Zusatz 2 wird zugegeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الحاقیه ۲ پذیرفته می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zusatz 2 wird zugegeben.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01067",
@@ -16671,8 +16816,15 @@
     "work": "FNW3",
     "edition_ref": "S. 374",
     "de": "§. 6 lehrt, daß A = A, allgemein gedacht, gar nicht vondem Sein von A, sondern nur davon rede, daß, falls es sei,es unter das Gesetz der Identität falle, sich selbst schlechthingleich sei: das einzige Sein, was durch jenen Satz gesetzt sei,sei daher (nicht das Sein von A sondern) das Sein der Iden-tität. Soll unter Sein der Identität weiter nichts verstandenwerden, als die unbedingte Gültigkeit dieses Gesetzes; alsowas in Zusatz 2 zu §. 4. eine ewige Wahrheit genanntwird, (ein ideelles Sein = Allgemeingültigkeit, wobeivon der Wirklichkeit nicht die Rede ist;) so ist obiger Satzzuzugeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«§ ۶ می‌آموزد که A = A، به گونه‌ای کلی اندیشیده‌شده، اصلاً از هستیِ A سخن نمی‌گوید، بلکه تنها از این سخن می‌گوید که، اگر [A] باشد، تحتِ قانونِ این‌همانی قرار می‌گیرد و مطلقاً با خود این‌همان است: تنها هستی‌ای که از طریقِ آن حکم نهاده شده است، در نتیجه (نه هستیِ A بلکه) هستیِ این‌همانی است. اگر قرار نباشد از هستیِ این‌همانی چیزی بیشتر از اعتبارِ نامشروطِ این قانون فهمیده شود؛ یعنی آنچه در الحاقیهٔ ۲ به § ۴ حقیقتِ جاودانه نامیده می‌شود، (یک هستیِ ایده‌آل = اعتبار عام، که در آن سخنی از فعلیت نیست؛) در این صورت حکمِ فوق باید پذیرفته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 6 lehrt, dass A = A, allgemein gedacht, gar nicht vondem Sein von A, sondern nur davon rede, dass, falls es sei,es unter das Gesetz der Identität falle, sich selbst schlechthingleich sei: das einzige Sein, was durch jenen Satz gesetzt sei,sei daher (nicht das Sein von A sondern) das Sein der Iden-tität. Soll unter Sein der Identität weiter nichts verstandenwerden, als die unbedingte Gültigkeit dieses Gesetzes; alsowas in Zusatz 2 zu §. 4. eine ewige Wahrheit genanntwird, (ein ideelles Sein = Allgemeingültigkeit, wobeivon der Wirklichkeit nicht die Rede ist;) so ist obiger Satzzuzugeben.",
+    "terms_used": [
+      "هستی",
+      "این‌همانی",
+      "فعلیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01068",
@@ -16680,8 +16832,16 @@
     "work": "FNW3",
     "edition_ref": "S. 374",
     "de": "§. 7. Die einzige unbedingte Erkenntniß ist dieder absoluten Identität.« Daß A = A unbedingteErkenntniß sei, liegt schon im Vorhergehenden, wo jener Satzeine ewige Wahrheit genannt worden. Also: daß er die ein-zige unbedingte Erkenntniß sei: soll hier bewiesen werden dar-aus, weil er allein das Wesen der absoluten Vernunft (Indif- ferenz) ausdrücke. Kann zugegeben werden, trotz der auch hiernur äusserlichen Fassung des Beweises.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«§ ۷. تنها شناختِ نامشروط، شناختِ این‌همانیِ مطلق است.» اینکه A = A شناختی نامشروط است، از پیش در مطالبِ پیشین قرار دارد، جایی که آن حکم حقیقتی جاودانه نامیده شد. پس: اینکه این حکم تنها شناختِ نامشروط است: قرار است در اینجا از این رو اثبات شود که او به تنهایی ذاتِ عقلِ مطلق (بی‌تفاوتی) را بیان می‌کند. می‌تواند پذیرفته شود، علیرغمِ تقریرِ باز هم بیرونیِ برهان در اینجا.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 7. Die einzige unbedingte Erkenntnis ist dieder absoluten Identität.« Daß A = A unbedingteErkenntnis sei, liegt schon im Vorhergehenden, wo jener Satzeine ewige Wahrheit genannt worden. Also: dass er die ein-zige unbedingte Erkenntnis sei: soll hier bewiesen werden dar-aus, weil er allein das Wesen der absoluten Vernunft (Indif- ferenz) ausdrücke. Kann zugegeben werden, trotz der auch hiernur äußerlichen Fassung des Beweises.",
+    "terms_used": [
+      "این‌همانی",
+      "عقل",
+      "ذات",
+      "بی‌تفاوتی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01069",
@@ -16689,8 +16849,14 @@
     "work": "FNW3",
     "edition_ref": "S. 375",
     "de": "§. 8 wäre, wenn das Sein der Identität nichts mehrbedeuten soll, als was bei §. 6. als einzig zulässig bemerkt wor-den, nur Wiederholung des in diesem §. schon Erwiesenen, woschon das absolute Sein der Identität (in diesem Sinne) darge-than war.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§ ۸، اگر قرار نباشد هستیِ این‌همانی معنایی بیشتر از آنچه در § ۶ به عنوانِ تنها معنای مجاز ملاحظه شده داشته باشد، تنها تکرارِ مطالبی است که پیش‌تر در همین پاراگراف اثبات شده بود، جایی که هستیِ مطلقِ این‌همانی (در این معنا) اثبات شده بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 8 wäre, wenn das Sein der Identität nichts mehrbedeuten soll, als was bei §. 6. als einzig zulässig bemerkt wor-den, nur Wiederholung des in diesem §. schon Erwiesenen, woschon das absolute Sein der Identität (in diesem Sinne) darge-than war.",
+    "terms_used": [
+      "هستی",
+      "این‌همانی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01070",
@@ -16698,8 +16864,20 @@
     "work": "FNW3",
     "edition_ref": "S. 375",
     "de": "§. 9. »Die Vernunft ist Eins mit der absolutenIdentität. A = A ist ihr einziges Seinsgesetz; durch die-sen Satz ist aber das Sein der absoluten Identität unmittelbargesetzt; und, da deren Sein mit ihrem Wesen Eins ist « (§. 8.Zus. 1), » so ist die Vernunft sowohl ihrem Sein als Wesennach Eins mit der absoluten Identität; und deßwegen « (Zu-satz) » gehört das Sein eben so zum Wesen der Vernunft,als zu dem der absoluten Identität. « — Der Beweis wieder-um nur formell. Der Nerv desselben beruht darauf, daß die ab-solute Indifferenz nichts Anderes sei, d. h. nicht anders definirtwerden könne, denn als das sich selbst Gleiche; sie ist so-nach unmittelbar Eins mit der absoluten Identität dem Seinund Wesen nach. Zunächst nämlich ist die absolute Identitätdas schlechthin gemeingültige Gesetz für alles Sein; das Seinderselben, wenn dieser Ausdruck überhaupt Sinn haben soll,kann daher nichts Anderes bedeuten, denn die Absolutheit, Unbe-dingtheit, Gemeingültigkeit jenes Gesetzes. Die absolute Ver-nunft sei Eines mit dieser Identität kann abermals nur heißen:sie fällt unter dieses Gesetz, ist darunter zu subsumiren, wie je-des Existirende überhaupt. Daß die Indifferenz nur diesem Ge-setze unterworfen sei, und nur darnach zu bestimmen, durchausaber durch kein anderes (wie etwa das übrige concrete Dasein) —welches ausgedrückt sein soll mit den Worten: » dem Wesen undSein nach Eins mit der absoluten Identität «: — ändert an diesemVerhältnisse durchaus Nichts. Bis jetzt steht daher die Sache also:die absolute Vernunft geht auf in dem Gesetze der absolutenIdentität, ein anderes Gesetz, eine andere Bestimmung paßtschlechthin nicht für sie, weil diese schon in die Differenz fallenwürde. Nur so viel ist klar. Klar aber ist zugleich auch, daß - 376 der Verfasser implicite damit hat erschleichen wollen den Satz:Zum Wesen der absoluten Vernunft gehöre dasSein; der aber weder auf diese Weise erwiesen werden kann;noch kann überhaupt von irgend Etwas ausgesagt werden, daßsein Wesen (Begriff) schon das Sein involvire. (Vgl. SpinozaeEthic. Lb. I. Propos. VII u. XI).",
-    "fa": "",
-    "status": "pending"
+    "fa": "«§ ۹. » عقل با این‌همانیِ مطلق یکی است. A = A تنها قانونِ هستیِ آن است؛ امّا از طریقِ این حکم هستیِ این‌همانی به طور بی‌واسطه نهاده می‌شود؛ و، از آنجا که هستیِ آن با ذاتِ آن یکی است « (§ ۸، الحاقیه ۱)، » پس عقل هم از حیثِ هستی و هم از حیثِ ذات با این‌همانیِ مطلق یکی است؛ و از این رو « (الحاقیه) » هستی همان‌قدر متعلق به ذاتِ عقل است که به ذاتِ این‌همانیِ مطلق. « — برهان بار دیگر صرفاً صوری است. نِرو (رکنِ اصلی) آن بر این پایه استوار است که بی‌تفاوتیِ مطلق چیزِ دیگری نیست، یعنی نمی‌توان آن را به گونه‌ای دیگر تعریف کرد، جز به عنوانِ امرِ با خود این‌همان؛ پس آن به طور بی‌واسطه از حیثِ هستی و ذات با این‌همانیِ مطلق یکی است. نخست یعنی این‌همانیِ مطلق قانونِ به طور مطلق عام‌الاعتبار برای همهٔ هستی است؛ پس هستیِ آن، اگر این عبارت اصلاً قرار است معنایی داشته باشد، نمی‌تواند معنای دیگری داشته باشد جز مطلق‌بودن، نامشروط‌بودن، و عام‌الاعتباربودنِ آن قانون. اینکه عقلِ مطلق با این این‌همانی یکی باشد بار دیگر تنها می‌تواند بدین معنا باشد: او تحتِ این قانون قرار می‌گیرد، باید در زیرِ آن شمول یابد، درست مانندِ هر موجودی به طور کلی. اینکه بی‌تفاوتی تنها تابعِ این قانون باشد، و تنها مطابقِ آن معین شود، و اما از طریقِ هیچ قانونِ دیگری (چنان‌که مثلاً سایرِ هستیِ متعینِ مشخص) — که باید با این کلمات بیان شده باشد: » از حیثِ ذات و هستی یکی با این‌همانیِ مطلق «: — هیچ‌چیز را در این نسبت تغییر نمی‌دهد. پس تا اینجا اوضاع چنین است: عقلِ مطلق در قانونِ این‌همانیِ مطلق به غایت می‌رسد، قانونِ دیگر، تعیّنِ دیگری مطلقاً برای آن مناسب نیست، زیرا این‌ها پیشاپیش در تفاوت می‌افتادند. فقط همین قدر روشن است. امّا هم‌زمان این نیز روشن است که — ۳۷۶ مؤلف بدین وسیله به گونه‌ای ضمنی خواسته است این حکم را به چنگ آورد: هستی متعلق به ذاتِ عقل است؛ اما این حکم نه می‌تواند به این شیوه اثبات شود؛ و نه اصلاً می‌توان در بابِ هیچ چیزی ادعا کرد که ذاتِ آن (مفهوم) از پیش مستلزمِ هستی است. (قس. اخلاق اسپینوزا، کتاب ۱، قضایای ۷ و ۱۱).",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 9. »Die Vernunft ist Eins mit der absolutenIdentität. A = A ist ihr einziges Seinsgesetz; durch die-sen Satz ist aber das Sein der absoluten Identität unmittelbargesetzt; und, da deren Sein mit ihrem Wesen Eins ist « (§. 8.Zus. 1), » so ist die Vernunft sowohl ihrem Sein als Wesennach Eins mit der absoluten Identität; und deßwegen « (Zu-satz) » gehört das Sein eben so zum Wesen der Vernunft,als zu dem der absoluten Identität. « — Der Beweis wieder-um nur formell. Der Nerv desselben beruht darauf, dass die ab-solute Indifferenz nichts Anderes sei, d. h. nicht anders definirtwerden könne, denn als das sich selbst Gleiche; sie ist so-nach unmittelbar Eins mit der absoluten Identität dem Seinund Wesen nach. Zunächst nämlich ist die absolute Identitätdas schlechthin gemeingültige Gesetz für alles Sein; das Seinderselben, wenn dieser Ausdruck überhaupt Sinn haben soll,kann daher nichts Anderes bedeuten, denn die Absolutheit, Unbe-dingtheit, Gemeingültigkeit jenes Gesetzes. Die absolute Ver-nunft sei Eines mit dieser Identität kann abermals nur heißen:sie fällt unter dieses Gesetz, ist darunter zu subsumiren, wie je-des Existirende überhaupt. Daß die Indifferenz nur diesem Ge-setze unterworfen sei, und nur darnach zu bestimmen, durchausaber durch kein anderes (wie etwa das übrige concrete Dasein) —welches ausgedrückt sein soll mit den Worten: » dem Wesen undSein nach Eins mit der absoluten Identität «: — ändert an diesemVerhältnisse durchaus Nichts. Bis jetzt steht daher die Sache also:die absolute Vernunft geht auf in dem Gesetze der absolutenIdentität, ein anderes Gesetz, eine andere Bestimmung paßtschlechthin nicht für sie, weil diese schon in die Differenz fallenwürde. Nur so viel ist klar. Klar aber ist zugleich auch, dass - 376 der Verfasser implicite damit hat erschleichen wollen den Satz:Zum Wesen der absoluten Vernunft gehöre dasSein; der aber weder auf diese Weise erwiesen werden kann;noch kann überhaupt von irgend Etwas ausgesagt werden, dasssein Wesen (Begriff) schon das Sein involvire. (Vgl. SpinozaeEthic. Lb. I. Propos. VII u. XI).",
+    "terms_used": [
+      "عقل",
+      "این‌همانی",
+      "هستی",
+      "ذات",
+      "بی‌تفاوتی",
+      "هستیِ متعین",
+      "تعیّن",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01071",
@@ -16707,8 +16885,18 @@
     "work": "FNW3",
     "edition_ref": "S. 376",
     "de": "§. 10. Die absolute Identität ist schlechthin un-endlich. — Was heißt hier »unendlich«? Ewig? Absolut?Ohne alle Beziehung auf Zeit? Dann ist der Satz zuzugeben,aber bloß ein identischer Begriff, indem dies schon im Gedankender Absolutheit unmittelbar liegt. Heißt unendlich aber po-sitiv unendlich in seinen Affectionen und Bestimmungen, wieSpinoza sagt: aus Gottes Wesen folgt Unendlichesauf unendliche Art, dann genügt der Beweis nicht: » dennwäre sie endlich« (d. h. folgte nur Endliches auf endlicheWeise aus ihrem Wesen), » so läge der Grund ihrer Endlichkeitentweder in ihr selbst, d. h. sie wäre Ursache von einer Bestim-mung in sich, also Bewirkendes und Bewirktes zu-gleich, mithin nicht die absolute Identität. « Viel-mehr muß das Absolute aber allerdings gedacht werden als Be-wirkendes und Bewirktes zugleich: das ist eben der unter-scheidende Charakter der Absolutheit, daß sie selbst Grund ihresSeins, also Bewirkendes und Bewirktes zugleich sei und in ei-nem Schlage: damit ist aber keine Zweiheit, kein Doppelzustandderselben gesetzt, sondern die ganze Unterscheidung ist nurProdukt des den Begriff des Durchsichselbstseins analysiren-den Denkens. Jener Beweis ist daher, weil er wieder nur äus-serlich bleibt, auf ein schlechthin unwahres, dem erörterten Be-griffe geradezu widersprechendes Argument gebaut: die absoluteIdentität ist eben, weil sie absolut ist, Bewirkendes und Be-wirktes zugleich, und dies ist der einzige, ihr adäquate Begriff.Wäre sie » endlich, « so läge freilich der Grund ihrer Endlich-keit in ihr selbst, denn von aussen kann sie nicht begränzt oderauf irgend eine Weise bestimmt werden, so gewiß sie absolut ist.Aber daß die absolute Identität durch sich selbst in ihrer Abso-lutheit oder Unendlichkeit zugleich endlich sei, darin liegt kein Widerspruch: Absolutheit ist eben die reine Selbstbestimmung.Hier liegen überhaupt noch tiefe Unklarheiten vorzüglich in demBegriffe des Folgens von Bestimmungen aus dem Absoluten;dadurch wird schon das Princip des Wandels dem Unwandelba-ren beigesellt, von dem wir in einer scharfen und stätigen De-duction noch Nichts wissen sollten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§ ۱۰. این‌همانیِ مطلق به‌طور مطلق نامتناهی است. — منظور از «نامتناهی» در اینجا چیست؟ جاودانه؟ مطلق؟ بدونِ هیچ‌گونه نسبت با زمان؟ در این صورت این حکم باید پذیرفته شود، امّا صرفاً مفهومی این‌همانی است، چراکه این امر پیشاپیش به‌طور بی‌واسطه در اندیشه‌ی مطلق‌بودن نهفته است. امّا اگر نامتناهی به‌معنای نامتناهیِ ایجابی در اعراض و تعیّناتِ خود باشد، چنان‌که اسپینوزا می‌گوید: از ذاتِ خدا امورِ نامتناهی به‌روشی نامتناهی پیروی می‌کنند، در آن صورت برهان کفایت نمی‌کند: » زیرا اگر آن متناهی بود « (یعنی تنها امور متناهی به‌روشی متناهی از ذاتِ آن پیروی می‌کردند)، » پس بنیادِ متناهی‌بودنِ آن یا در خودِ آن قرار می‌داشت، یعنی آن علتِ یک تعیّن در درونِ خود می‌بود، بنابرین هم‌زمان هم‌کننده‌ی اثر و اثرپذیر می‌بود، و در نتیجه این‌همانیِ مطلق نبود. « بلکه برعکس، امرِ مطلق باید اتفاقاً به‌عنوانِ هم‌کننده‌ی اثر و اثرپذیر در یک زمان اندیشیده شود: این همان ویژگیِ متمایزِ مطلق‌بودن است که آن خودْ بنیادِ هستیِ خویش، یعنی هم‌کننده‌ی اثر و اثرپذیر در یک زمان و در یک ضرب باشد: امّا با این کار دوگانگی‌ای، یا وضعیتِ دوگانه‌ی آن نهاده نمی‌شود، بلکه کلِ تمایز صرفاً محصولِ تفکری است که مفهومِ هستیِ از-طریق-خود-بودن را تحلیل می‌کند. بنابراین، از آنجا که آن برهانِ مذکور صرفاً بیرونی باقی می‌ماند، بر روی استدلالی به‌طور مطلق ناموثق و مستقیماً متناقض با مفهومِ مورد بحث بنا شده است: این‌همانیِ مطلق، دقیقاً به‌این دلیل که مطلق است، هم‌کننده‌ی اثر و اثرپذیر در یک زمان است، و این تنها مفهومِ متناسب با آن است. اگر آن » متناهی « می‌بود، البته بنیادِ متناهی‌بودنِ آن در خودِ آن قرار می‌داشت، زیرا به‌یقینِ مطلق‌بودنِ آن، نمی‌تواند از بیرون محدود شود یا به‌هر نحوِ دیگری تعیین گردد. امّا اینکه این‌همانیِ مطلق از طریقِ خودِ خویش در مطلق‌بودن یا نامتناهی‌بودنِ خود در یک زمان متناهی باشد، در این امر هیچ تناقضی نهفته نیست: مطلق‌بودن همان خودتعیینیِ محض است. در اینجا به‌طور کلی ابهاماتی عمیق، به‌ویژه در مفهومِ پیرویِ تعیّنات از امرِ مطلق وجود دارد؛ از این طریق، اصلِ دگرگونی پیشاپیش با امرِ دگرگونی‌ناپذیر قرین می‌گردد، در حالی که ما در یک استنتاجِ دقیق و پیوسته هنوز نباید چیزی از آن بدانیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 10. Die absolute Identität ist schlechthin un-endlich. — Was heißt hier »unendlich«? Ewig? Absolut?Ohne alle Beziehung auf Zeit? Dann ist der Satz zuzugeben,aber bloß ein identischer Begriff, indem dies schon im Gedankender Absolutheit unmittelbar liegt. Heißt unendlich aber po-sitiv unendlich in seinen Affectionen und Bestimmungen, wieSpinoza sagt: aus Gottes Wesen folgt Unendlichesauf unendliche Art, dann genügt der Beweis nicht: » dennwäre sie endlich« (d. h. folgte nur Endliches auf endlicheWeise aus ihrem Wesen), » so läge der Grund ihrer Endlichkeitentweder in ihr selbst, d. h. sie wäre Ursache von einer Bestim-mung in sich, also Bewirkendes und Bewirktes zu-gleich, mithin nicht die absolute Identität. « Viel-mehr muß das Absolute aber allerdings gedacht werden als Be-wirkendes und Bewirktes zugleich: das ist eben der unter-scheidende Charakter der Absolutheit, dass sie selbst Grund ihresSeins, also Bewirkendes und Bewirktes zugleich sei und in ei-nem Schlage: damit ist aber keine Zweiheit, kein Doppelzustandderselben gesetzt, sondern die ganze Unterscheidung ist nurProdukt des den Begriff des Durchsichselbstseins analysiren-den Denkens. Jener Beweis ist daher, weil er wieder nur äus-serlich bleibt, auf ein schlechthin unwahres, dem erörterten Be-griffe geradezu widersprechendes Argument gebaut: die absoluteIdentität ist eben, weil sie absolut ist, Bewirkendes und Be-wirktes zugleich, und dies ist der einzige, ihr adäquate Begriff.Wäre sie » endlich, « so läge freilich der Grund ihrer Endlich-keit in ihr selbst, denn von aussen kann sie nicht begränzt oderauf irgend eine Weise bestimmt werden, so gewiß sie absolut ist.Aber dass die absolute Identität durch sich selbst in ihrer Abso-lutheit oder Unendlichkeit zugleich endlich sei, darin liegt kein Widerspruch: Absolutheit ist eben die reine Selbstbestimmung.Hier liegen überhaupt noch tiefe Unklarheiten vorzüglich in demBegriffe des Folgens von Bestimmungen aus dem Absoluten;dadurch wird schon das Prinzip des Wandels dem Unwandelba-ren beigesellt, von dem wir in einer scharfen und stätigen De-duction noch Nichts wissen sollten.",
+    "terms_used": [
+      "این‌همانی",
+      "نامتناهی",
+      "تعیّنات",
+      "بنیاد",
+      "هستی",
+      "خودتعیینی"
+    ],
+    "review_notes": "اصلاح خطاهای واژگانی و ساختاری طبق واژه‌نامه."
   },
   {
     "id": "FNW3-p01072",
@@ -16716,8 +16904,11 @@
     "work": "FNW3",
     "edition_ref": "S. 377",
     "de": "In mehr zusammenfassender Kürze weiter. §. 11. ist alsdurch das Vorhergehende erledigt zu betrachten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به اختصاری فشرده‌تر ادامه می‌دهیم. § ۱۱ باید به‌عنوانِ فیصله‌یافته از طریقِ مطالبِ پیشین در نظر گرفته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "In mehr zusammenfassender Kürze weiter. §. 11. ist alsdurch das Vorhergehende erledigt zu betrachten.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01073",
@@ -16725,8 +16916,15 @@
     "work": "FNW3",
     "edition_ref": "S. 377",
     "de": "§. 12. »Alles, was ist, ist die absolute Identitätund sonach Eins, « (Zus. 1) »und diese ist« (Zus. 2) »da-her das Einzige, was an sich oder schlechthin ist. «Dies geben wir, wenn wir uns überhaupt auf diesen Stand-punkt stellen, unbedingt zu, der Satz wäre aber eigentlich schonin §. 2. enthalten. Wir sind also mit Hülfe aller bisherigenSätze durchaus nicht weiter gekommen, als daß wir den neuenAusdruck: absolute Identität gewonnen haben, und A = Aauf die absolute Vernunft angewendet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "§ ۱۲. » هر آنچه هست، این‌همانیِ مطلق است و بنابرین یکی، « (الحاقیه ۱) » و این « (الحاقیه ۲) » بنابرین تنها چیزی است که فی‌نفسه یا به‌طور مطلق هست. « ما این را، اگر اصلاً در این موضع قرار گیریم، بی‌قید و شرط می‌پذیریم، امّا این حکم در واقع پیشاپیش در § ۲ مندرج بود. بنابراین ما با مددِ تمامی احکامِ تاکنونی اصلاً به جایی نرسیده‌ایم جز اینکه عبارتِ جدیدِ این‌همانیِ مطلق را به دست آورده‌ایم، و A = A را بر عقلِ مطلق اعمال کرده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 12. »Alles, was ist, ist die absolute Identitätund sonach Eins, « (Zus. 1) »und diese ist« (Zus. 2) »da-her das Einzige, was an sich oder schlechthin ist. «Dies geben wir, wenn wir uns überhaupt auf diesen Stand-punkt stellen, unbedingt zu, der Satz wäre aber eigentlich schonin §. 2. enthalten. Wir sind also mit Hülfe aller bisherigenSätze durchaus nicht weiter gekommen, als dass wir den neuenAusdruck: absolute Identität gewonnen haben, und A = Aauf die absolute Vernunft angewendet.",
+    "terms_used": [
+      "این‌همانی",
+      "فی‌نفسه",
+      "عقل"
+    ],
+    "review_notes": "اصلاح اصطلاحات و انطباق با واژه‌نامه."
   },
   {
     "id": "FNW3-p01074",
@@ -16734,8 +16932,19 @@
     "work": "FNW3",
     "edition_ref": "S. 377",
     "de": "§. 13 u. 14 folgen schlechthin aus dem Vorhergehenden:»Nichts ist dem Sein an sich nach entstanden, « und:»Nichts ist an sich betrachtet endlich. « Hier jedes Ent-stehen und Verfahren in Wahrheit geläugnet; es verändertund verwandelt sich schlechthin Nichts, weil Nichts ist, denndie absolute Identität, die reine, unwandelbare, uran-fängliche Existenz. So gerade auch Spinoza. — Nun dieFrage, wie damit ein Werden, eine Veränderung, überhauptein Mannigfaltiges ausser einander auszugleichen sei: kurz,die Dinge, wie wir sie in Zeit (dem Schema der Veränderung)und dem Raume (dem Schema der Mannigfaltigkeit) vorstellen.Schelling steht hier auf dem Standpunkte der ächten Speku-lation; was in Zeit und Raum erscheint, ist in der That nicht; jene Formen sind durchaus nichtig und müssen von der wahrenRealität abgezogen werden; behauptet er mit jeder spekulativenPhilosophie. Doch wie er jene Formen auf eine gründliche Weisein jenem Unwandelbaren, Einem, begreiflich machen, d. h.überhaupt eine Endlichkeit aus dem Ewigen herleiten will,darauf ist Acht zu geben; denn diese Herleitung ist eben die Auf-gabe der Philosophie. — Der Zusatz und die Erläuterung zu§. 14. drückt jenen Standpunkt genau aus. Er sagt: » DieDinge als endlich betrachten, heiße, sie nicht betrachten wiesie an sich sind; ebenso sie als mannigfaltig betrachten. « For-mell betrachtet, widerspräche sich der letztere Zusatz: wenn wiran den Dingen ihre Mannigfaltigkeit aufheben, so sindsie selbst dadurch aufgehoben; überhaupt kann aber noch gar nichtvon Dingen die Rede sein; wir kennen gegenwärtig noch Nichts,denn nur das Sein der Einen absoluten Identität.(In der »Erläuterung, « eben als solcher, ist dem Schrift-steller eine freiere, andeutende Sprache erlaubt, sonach habenwir die unbewiesenen Aeusserungen derselben nicht zu rügen. —» Unter allen bisherigen Philosophen habe nur Spinoza dieseWahrheit erkannt, obgleich er den Beweis nicht so vollstän-dig geführt und so deutlich ausgesprochen habe « ꝛc. War-um nicht vollständig geführt und deutlich ausgesprochen? Wahr-lich vollständiger und deutlicher als Schelling selbst. Wo giebtes einen schärfern Ausdruck dafür als den bei Spinoza: Gottsei die inwohnende, nicht aber die vorübergehende Ur-sache der Dinge?",
-    "fa": "",
-    "status": "pending"
+    "fa": "§ ۱۳ و ۱۴ به‌طور مطلق از مطالبِ پیشین پیروی می‌کنند: » هیچ‌چیز از حیثِ هستی فی‌نفسه پدید نیآمده است، « و: » هیچ‌چیز فی‌نفسه در نظر گرفته‌شده متناهی نیست. « در اینجا هرگونه پیدایش و روندی در حقیقت انکار می‌شود؛ مطلقاً هیچ‌چیز تغییر و تحول نمی‌یابد، زیرا هیچ‌چیز نیست، جز این‌همانیِ مطلق، این هستیِ محض، دگرگونی‌ناپذیر و از-ازل‌برخاسته. اسپینوزا نیز دقیقاً همین‌طور. — اکنون پرسش این است که چگونه باید با این امر، شدن، تغییری، و به‌طور کلی اموری کثیر در کنارِ یکدیگر را سازگار ساخت: خلاصه اینکه، چیزها را همان‌طور که در زمان (طرحواره‌ی تغییر) و فضا (طرحواره‌ی کثرت) بازنمود می‌کنیم. شلینگ در اینجا در موضعِ اندیشه‌ی محضِ اصیل ایستاده است؛ آنچه در زمان و فضا پدیدار می‌شود، در واقع نیست؛ آن صور به‌هیچ‌وجه باطلند و باید از واقعیتِ حقیقی کسر گردند؛ او با هر فلسفه‌ی نظری-دیالکتیکی‌ای ادعا می‌کند. امّا اینکه او چگونه می‌خواهد آن صور را به‌شیوه‌ای ریشه‌ای در آن امرِ دگرگونی‌ناپذیرِ واحد قابلِ فهم سازد، یعنی به‌طور کلی یک متناهی را از امرِ جاودانه استنتاج کند، به این امر باید توجه کرد؛ زیرا این استنتاج دقیقاً وظیفه‌ی فلسفه است. — الحاقیه و شرحِ ذیلِ § ۱۴ آن موضع را به‌دقت بیان می‌کند. او می‌گوید: » نگاه کردن به چیزها به‌عنوانِ متناهی، یعنی نگاه نکردن به آن‌ها همچنان که فی‌نفسه هستند؛ و همچنین نگاه کردن به آن‌ها به‌عنوانِ اموری کثیر. « اگر از حیث صوری در نظر گرفته شود، الحاقیه‌ی اخیر با خودش تناقض می‌داشت: اگر ما کثرتِ چیزها را در آن‌ها رفع کنیم، خودِ آن‌ها از این طریق رفع شده‌اند؛ اصلاً هنوز نمی‌توان از چیزها سخن گفت؛ ما در حالِ حاضر هنوز چیزی را نمی‌شناسیم، جز صرفاً هستیِ یک این‌همانیِ مطلق. (در «شرح»، دقیقاً به‌عنوانِ خودِ آن، زبانی آزادتر و اشاره‌گر به نویسنده اجازه داده شده است، بنابرین ما نباید اظهاراتِ اثبات‌نشده‌ی آن را مورد نکوهش قرار دهیم. — » در میانِ تمامی فیلسوفانِ تاکنونی تنها اسپینوزا این حقیقت را شناخته است، هرچند که برهان را چندان کامل اجرا نکرده و چندان آشکار بیان نکرده است « و غیره. چرا کامل اجرا نکرده و آشکار بیان نکرده است؟ به‌راستی کامل‌تر و آشکارتر از خودِ شلینگ. کجاست بیانِ برنده‌تری برای این امر نسبت به سخنِ اسپینوزا که خدا علتِ درونیِ چیزهاست و نه علتِ گذرا؟)",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 13 u. 14 folgen schlechthin aus dem Vorhergehenden:»Nichts ist dem Sein an sich nach entstanden, « und:»Nichts ist an sich betrachtet endlich. « Hier jedes Ent-stehen und Verfahren in Wahrheit geläugnet; es verändertund verwandelt sich schlechthin Nichts, weil Nichts ist, denndie absolute Identität, die reine, unwandelbare, uran-fängliche Existenz. So gerade auch Spinoza. — Nun dieFrage, wie damit ein Werden, eine Veränderung, überhauptein Mannigfaltiges ausser einander auszugleichen sei: kurz,die Dinge, wie wir sie in Zeit (dem Schema der Veränderung)und dem Raume (dem Schema der Mannigfaltigkeit) vorstellen.Schelling steht hier auf dem Standpunkte der ächten Speku-lation; was in Zeit und Raum erscheint, ist in der That nicht; jene Formen sind durchaus nichtig und müssen von der wahrenRealität abgezogen werden; behauptet er mit jeder spekulativenPhilosophie. Doch wie er jene Formen auf eine gründliche Weisein jenem Unwandelbaren, Einem, begreiflich machen, d. h.überhaupt eine Endlichkeit aus dem Ewigen herleiten will,darauf ist Acht zu geben; denn diese Herleitung ist eben die Auf-gabe der Philosophie. — Der Zusatz und die Erläuterung zu§. 14. drückt jenen Standpunkt genau aus. Er sagt: » DieDinge als endlich betrachten, heiße, sie nicht betrachten wiesie an sich sind; ebenso sie als mannigfaltig betrachten. « For-mell betrachtet, widerspräche sich der letztere Zusatz: wenn wiran den Dingen ihre Mannigfaltigkeit aufheben, so sindsie selbst dadurch aufgehoben; überhaupt kann aber noch gar nichtvon Dingen die Rede sein; wir kennen gegenwärtig noch Nichts,denn nur das Sein der Einen absoluten Identität.(In der »Erläuterung, « eben als solcher, ist dem Schrift-steller eine freiere, andeutende Sprache erlaubt, sonach habenwir die unbewiesenen Aeusserungen derselben nicht zu rügen. —» Unter allen bisherigen Philosophen habe nur Spinoza dieseWahrheit erkannt, obgleich er den Beweis nicht so vollstän-dig geführt und so deutlich ausgesprochen habe « ꝛc. War-um nicht vollständig geführt und deutlich ausgesprochen? Wahr-lich vollständiger und deutlicher als Schelling selbst. Wo giebtes einen schärfern Ausdruck dafür als den bei Spinoza: Gottsei die inwohnende, nicht aber die vorübergehende Ur-sache der Dinge?",
+    "terms_used": [
+      "هستی",
+      "فی‌نفسه",
+      "شدن",
+      "طرحواره",
+      "اندیشه‌ی محض",
+      "صور",
+      "رفع"
+    ],
+    "review_notes": "تنظیم دقیق واژه‌های نظری-دیالکتیکی، طرحواره، و رفع."
   },
   {
     "id": "FNW3-p01075",
