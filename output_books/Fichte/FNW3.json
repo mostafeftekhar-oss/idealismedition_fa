@@ -12730,8 +12730,15 @@
     "work": "FNW3",
     "edition_ref": "S. 277",
     "de": "Die gewöhnliche Praxis auf allen Akademien macht die Aka-demien völlig überflüssig und vernichtet ihr Wesen. Der Lehrerredet eben seine Rede fort, ohne mit dem Lehrlinge in Verbin-dung zu treten, wie er diese Rede eben so vor leeren Wändenauch hätte halten können; und der Lehrling, falls er ja kommt,hört hin, wie es ihm eben wird, und läßt sich gefallen, wasvon dem Vortrag ihm bleibt. — Warum blieb der junge Mannnicht in seiner Eltern Hause, und ließ sich die Hefte oder dasBuch kommen, in welchem in alle Wege auch wohl stehen wird,was sein Lehrer sagt; wo er sie gemächlicher lesen konnte, unddas, wobei er zerstreut war, oder was er nicht verstanden, undwas um deßwillen der Lehrer ihm nicht noch einmal sagt, sichwiederholen und vollständig aneignen mochte mit Ersparniß vonZeit, Geld und Verwilderung? So kommt er in einen Zustanddes träumenden Hingebens hinein, in welchem er aus sich wer-den läßt, was eben gerathen will, so wie eine Pflanze, die manin eine gewisse Atmosphäre brächte, damit sie in derselben wachse,wie sie kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "رویه معمول در تمامی آکادمی‌ها، آکادمی‌ها را کاملاً بی‌استفاده می‌سازد و ذاتِ آن‌ها را نابود می‌کند. استاد همین‌طور سخنرانیِ خود را ادامه می‌دهد، بی آنکه با شاگرد ارتباط برقرار کند، چنان‌که می‌توانست این سخنرانی را در برابر دیوارهای خالی نیز ایراد کند؛ و شاگرد، اگر اصلاً بیاید، گوش فرا می‌دهد، آن‌چنان که دست می‌دهد، و تن می‌دهد به آنچه از آن سخنرانی برایش باقی می‌ماند. — چرا آن مرد جوان در خانه والدین خویش نماند، و جزوات یا کتابی را برایش نیاوردند که در هر صورت احتمالاً هر آنچه را استادش می‌گوید نیز در بر دارد؛ جایی که می‌توانست آن‌ها را با آرامش بیشتری بخواند، و آنچه را که مایه حواس‌پرتی‌اش بود، یا آنچه را که نفهمیده بود، و آنچه را که استاد به همین دلیل بار دیگر به او نمی‌گوید، با صرفه‌جویی در وقت، پول و دور ماندن از تباهی، بازخوانی کند و کاملاً از آنِ خود سازد؟ بدین‌سان او وارد حالتی از تسلیمِ رؤیاگونه می‌شود که در آن می‌گذارد از درونش هر آنچه اتفاقاً می‌خواهد سر برآورد، درست مانند گیاهی که آن را به جوّ زمین خاصی بیاورند تا در آن، چنان که می‌تواند، رشد کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die gewöhnliche Praxis auf allen Akademien macht die Aka-demien völlig überflüssig und vernichtet ihr Wesen. Der Lehrerredet eben seine Rede fort, ohne mit dem Lehrlinge in Verbin-dung zu treten, wie er diese Rede eben so vor leeren Wändenauch hätte halten können; und der Lehrling, falls er ja kommt,hört hin, wie es ihm eben wird, und läßt sich gefallen, wasvon dem Vortrag ihm bleibt. — Warum blieb der junge Mannnicht in seiner Eltern Hause, und ließ sich die Hefte oder dasBuch kommen, in welchem in alle Wege auch wohl stehen wird,was sein Lehrer sagt; wo er sie gemächlicher lesen konnte, unddas, wobei er zerstreut war, oder was er nicht verstanden, undwas um deßwillen der Lehrer ihm nicht noch einmal sagt, sichwiederholen und vollständig aneignen mochte mit Ersparniß vonZeit, Geld und Verwilderung? So kommt er in einen Zustanddes träumenden Hingebens hinein, in welchem er aus sich wer-den läßt, was eben gerathen will, so wie eine Pflanze, die manin eine gewisse Atmosphäre brächte, damit sie in derselben wachse,wie sie kann.",
+    "terms_used": [
+      "ذات",
+      "فاهمه",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00804",
@@ -12739,8 +12746,11 @@
     "work": "FNW3",
     "edition_ref": "S. 277",
     "de": "Man beziehe sich hierbei nicht auf die, auf Universitätendenn doch auch eingeführten praktischen Uebungen; denn diese sind größtentheils etwas für sich Bestehendes, und sind weit da-von entfernt, das eigentlich Theoretische im Großen und Ganzenund allseitig praktisch zu machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در اینجا نباید به تمرین‌های عملی‌ای استناد کرد که به‌هرحال در دانشگاه‌ها نیز مرسوم گشته‌اند؛ زیرا این تمرین‌ها اکثراً چیزی مستقل‌اند و بسیار دورند از اینکه آنچه را اساساً نظری است، در کلیت آن و از هر جهت عملی سازند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Man beziehe sich hierbei nicht auf die, auf Universitätendenn doch auch eingeführten praktischen Uebungen; denn diese sind größtentheils etwas für sich Bestehendes, und sind weit da-von entfernt, das eigentlich Theoretische im Großen und Ganzenund allseitig praktisch zu machen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00805",
@@ -12748,8 +12758,11 @@
     "work": "FNW3",
     "edition_ref": "S. 278",
     "de": "Auf diese Weise wiederholt die Akademie nur, und zwarauf eine sehr wunderliche und unvollkommene Weise, das Buch-wesen; und wird dadurch völlig überflüssig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین ترتیب، آکادمی تنها کتاب‌سالاری را تکرار می‌کند، آن هم به شیوه‌ای بسیار شگفت‌انگیز و ناقص؛ و از این طریق کاملاً بی‌استفاده می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf diese Weise wiederholt die Akademie nur, und zwarauf eine sehr wunderliche und unvollkommene Weise, das Buch-wesen; und wird dadurch völlig überflüssig.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00806",
@@ -12757,8 +12770,11 @@
     "work": "FNW3",
     "edition_ref": "S. 278",
     "de": "Soll daher die Akademie wirklich existiren, so muß sie Et-was leisten, das durchaus weder ein Buch, noch irgend etwasAnderes in der Welt ausser ihr zu leisten vermag.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، اگر آکادمی قرار است واقعاً وجود داشته باشد، باید چیزی را به انجام برساند که مطلقاً نه هیچ کتابی و نه هیچ چیز دیگری در جهان بیرون از آن قادر به انجامش نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Soll daher die Akademie wirklich existiren, so muß sie Et-was leisten, das durchaus weder ein Buch, noch irgend etwasAnderes in der Welt ausser ihr zu leisten vermag.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00807",
@@ -12766,8 +12782,13 @@
     "work": "FNW3",
     "edition_ref": "S. 278",
     "de": "Sie muß sein eine Schule der Kunst des wissenschaft-lichen Verstandesgebrauches: sie muß schlechthin Alles,was im Buche, theoretisch und todt, auch stehen kann, praktischund zu einem lebendigen Besitzthume des Schülers machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "او باید مدرسه‌ای برای هنرِ به‌کارگیریِ فاهمه علمی باشد: او باید مطلقاً هر آنچه را که می‌تواند در کتاب نیز وجود داشته باشد، به شکلی نظری و مرده، به امری عملی و دارایی زنده برای شاگرد تبدیل کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sie muß sein eine Schule der Kunst des wissenschaft-lichen Verstandesgebrauches: sie muß schlechthin Alles,was im Buche, theoretisch und todt, auch stehen kann, praktischund zu einem lebendigen Besitzthume des Schülers machen.",
+    "terms_used": [
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00808",
@@ -12775,8 +12796,13 @@
     "work": "FNW3",
     "edition_ref": "S. 278",
     "de": "Der gesammte Vortrag der Akademie muß, aus fortflie-ßender Rede, deren Form er im Buche hat, sich in wech-selseitige Unterredung verwandeln. Auch der Schülermuß sich äussern, damit der Lehrer gerade Ihn kenne, und ge-rade an seine Rede die eigene anzuknüpfen vermöge. Eben somüssen die Schüler selbst sich gegen einander äussern über wis-senschaftliche Gegenstände, damit die Ansicht und der Gewinnjedes Einzelnen Gewinn des Ganzen werde, und so nicht ver-einzelte und in sich verschlossene Lehrlinge, sondern ein ganzes,dem Lehrer wohl bekanntes, und von ihm im Ganzen zu fassen-des, lernendes Publikum dastehe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کلِ سخنرانیِ آکادمی باید از گفتارِ پیوسته، که صورتِ آن را در کتاب دارد، به گفتگوی متقابل تبدیل شود. شاگرد نیز باید اظهار نظر کند تا استاد شخصاً او را بشناسد و بتواند سخنرانیِ خود را مستقیماً به سخنِ او پیوند بزند. به همین سان خودِ شاگردان نیز باید درباره موضوعات علمی در برابر یکدیگر اظهار نظر کنند تا دیدگاه و دستاوردِ هر فرد منفرد به دستاوردِ کل تبدیل شود، و بدین‌گونه نه شاگردانی مجزا و درخودفروبسته، بلکه مخاطبی یادگیرنده‌ی کامل، که برای استاد کاملاً شناخته‌شده است و او می‌تواند کلِ آن را درک کند، حضور یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der gesammte Vortrag der Akademie muß, aus fortflie-ßender Rede, deren Form er im Buche hat, sich in wech-selseitige Unterredung verwandeln. Auch der Schülermuß sich äussern, damit der Lehrer gerade Ihn kenne, und ge-rade an seine Rede die eigene anzuknüpfen vermöge. Eben somüssen die Schüler selbst sich gegen einander äussern über wis-senschaftliche Gegenstände, damit die Ansicht und der Gewinnjedes Einzelnen Gewinn des Ganzen werde, und so nicht ver-einzelte und in sich verschlossene Lehrlinge, sondern ein ganzes,dem Lehrer wohl bekanntes, und von ihm im Ganzen zu fassen-des, lernendes Publikum dastehe.",
+    "terms_used": [
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00809",
@@ -12784,8 +12810,11 @@
     "work": "FNW3",
     "edition_ref": "S. 278",
     "de": "Dem Verfasser für seine Person ist es ehemals in Jena,zwar nicht in Beziehung auf das Ganze der Wissenschaft, wozutheils der Mangel an äusserm Gelten, theils sein eigener inne-rer Mangel an klarer universeller Bildung, zu der es gewöhnlichnur im reifern männlichen Alter kommt, ihn unfähig machte, —wenigstens jedoch in Beziehung auf Philosophie gelungen, einBild eines solchen Zustandes hervorzubringen. In Erlangenhat er in der kurzen Zeit seines Aufenthaltes es nicht erreicht,daß die Zuhörer ihm Rede gestanden hätten, sondern er hat sichdamit begnügen müssen, daß sie nur etwas ordentlicher und et-was aufmerksamer zuhören lernten, als es bis dahin ihre Sittegewesen sein mochte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای شخصِ نویسنده زمانی در ینا، البته نه در رابطه با کلیت علم — که تا حدی کمبودِ اعتبارِ بیرونی و تا حدی کمبودِ درونیِ خودِ او در زمینه آموزشِ همه‌جانبه‌ی واضح، که آدم معمولاً تنها در سنین بلوغِ مردانه به آن می‌رسد، او را نسبت به آن ناتوان می‌ساخت — اما دست‌کم در رابطه با فلسفه میسر شده بود تصویری از چنین وضعیتی پدید آورد. او در ارلانغن در مدتِ کوتاه اقامتِ خود به این دست نیافت که شنوندگان به او پاسخ دهند، بلکه ناچار شد به این قانع باشد که آن‌ها یاد گرفتند کمی منظم‌تر و کمی هوشیارتر از آنچه تا آن زمان عادتشان بود، گوش فرا دهند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dem Verfasser für seine Person ist es ehemals in Jena,zwar nicht in Beziehung auf das Ganze der Wissenschaft, wozutheils der Mangel an äusserm Gelten, theils sein eigener inne-rer Mangel an klarer universeller Bildung, zu der es gewöhnlichnur im reifern männlichen Alter kommt, ihn unfähig machte, —wenigstens jedoch in Beziehung auf Philosophie gelungen, einBild eines solchen Zustandes hervorzubringen. In Erlangenhat er in der kurzen Zeit seines Aufenthaltes es nicht erreicht,dass die Zuhörer ihm Rede gestanden hätten, sondern er hat sichdamit begnügen müssen, dass sie nur etwas ordentlicher und et-was aufmerksamer zuhören lernten, als es bis dahin ihre Sittegewesen sein mochte.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00810",
@@ -12793,8 +12822,13 @@
     "work": "FNW3",
     "edition_ref": "S. 279",
     "de": "Was ich mit dieser Verwandlung der fortgehenden Rede inUnterredung meine, und wie ich glaube, daß dies zunächst hervor-gebracht werden könne, wird deutlicher erhellen aus meinem Ent-wurfe zu einer fortlaufenden Schrift der Akademie Erlangen;welcher Entwurf nur im Geiste des genannten Endzweckes zufassen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه من از این تبدیلِ گفتارِ پیوسته به گفتگو اراده می‌کنم، و اینکه چگونه باور دارم این امر در گام نخست می‌تواند پدیدار گردد، از طرحِ من برای نوشته‌ای پیوسته از آکادمی ارلانغن به‌وضوح آشکار خواهد شد؛ طرحی که تنها در روحِ غایتِ پایانیِ مذکور قابل درک است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was ich mit dieser Verwandlung der fortgehenden Rede inUnterredung meine, und wie ich glaube, dass dies zunächst hervor-gebracht werden könne, wird deutlicher erhellen aus meinem Ent-wurfe zu einer fortlaufenden Schrift der Akademie Erlangen;welcher Entwurf nur im Geiste des genannten Endzweckes zufassen ist.",
+    "terms_used": [
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00811",
