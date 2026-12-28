@@ -12373,8 +12373,13 @@
     "work": "FNW3",
     "edition_ref": "S. 266",
     "de": "C. Sie meinen doch nicht die Theorie Pestalozzi's, derdie Kinder unverstandene Worte und Reden auswendig lernen läßt,und der überhaupt, so sagt man von ihm, einen unerträglichenMechanismus einzuführen sucht, und welchen gerade in Ihrenfrühern Worten, daß man dem kaum lallenden Kinde ein Wortanstatt der Sache gebe, ich für getadelt hielt; diesen Mann, derseine totale Unwissenheit und Unbeholfenheit in allen Dingen,seinen trübseligen Egoismus und seine absolute Unfähigkeit zualler Philosophie selber gesteht, und der bei diesem Bekenntnisse,dessen buchstäbliche Wahrheit in seinen Schriften am Tage liegt,nicht etwa nur bescheiden ist; der der Philosophie überhauptnicht sehr hold zu sein, sondern unter diejenigen zu gehörenscheint, welche dieselbe für die Kunst halten, den Nebel zur höch-sten Feinheit zu sublimiren, — diesen Mann empfiehlt ein Phi- losoph, der Urheber der Wissenschaftslehre ist, als den letztenRetter und Heiland der Menschheit!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. شما که منظورتان نظریه پستالوتسی نیست که اجازه می‌دهد بچه‌ها کلمات و سخنان نفهمیده را از بر کنند و اصطلاحاً گفته می‌شود که او می‌کوشد مکانیسمی غیرقابل‌تحمل را وارد کند، و دقیقاً همان چیزی را که شما در سخنان پیشین خود - مبنی بر اینکه به کودکِ تازه به لکنت‌افتاده کلمه‌ای به‌جای شیء داده می‌شود - سزاوار سرزنش می‌دانستید، این مردی را که جهل مطلق و درماندگی‌اش را در همه چیز، خودخواهی غم‌انگیز و ناتوانی مطلق‌اش را در هرگونه فلسفه‌ورزی خودش اعتراف می‌کند، و در این اعتراف که حقیقت تحت‌اللفظی‌اش در نوشته‌هایش آشکار است، صرفاً متواضع هم نیست؛ مردی که ظاهراً دل‌خوشی چندانی از فلسفه ندارد، بلکه به کسانی تعلق دارد که آن را فنِ پالایش مه آلودترین چیزها تا بالاترین حد لطافت می‌دانند، — این مرد را فیلسوفی که مؤلفِ آموزهٔ دانش است، به عنوان آخرین منجی و رهانندهٔ بشریت توصیه می‌کند!",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Sie meinen doch nicht die Theorie Pestalozzi's, derdie Kinder unverstandene Worte und Reden auswendig lernen läßt,und der überhaupt, so sagt man von ihm, einen unerträglichenMechanismus einzuführen sucht, und welchen gerade in Ihrenfrühern Worten, dass man dem kaum lallenden Kinde ein Wortanstatt der Sache gebe, ich für getadelt hielt; diesen Mann, derseine totale Unwissenheit und Unbeholfenheit in allen Dingen,seinen trübseligen Egoismus und seine absolute Unfähigkeit zualler Philosophie selber gesteht, und der bei diesem Bekenntnisse,dessen buchstäbliche Wahrheit in seinen Schriften am Tage liegt,nicht etwa nur bescheiden ist; der der Philosophie überhauptnicht sehr hold zu sein, sondern unter diejenigen zu gehörenscheint, welche dieselbe für die Kunst halten, den Nebel zur höch-sten Feinheit zu sublimiren, — diesen Mann empfiehlt ein Phi- losoph, der Urheber der Wissenschaftslehre ist, als den letztenRetter und Heiland der Menschheit!",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00779",
@@ -12382,8 +12387,14 @@
     "work": "FNW3",
     "edition_ref": "S. 267",
     "de": "B. Auch Pestalozzi muß man aus ihm selbst, keineswegesaus den Relationen seiner Recensenten kennen lernen. JenesAuswendiglehren unverstandener Worte, das nicht zu empfehlenist, und zum Wesen der Methode durchaus nicht gehört, viel-mehr dem Geiste und Ausgangspunkte derselben widerspricht,das übrigens in diesem Zusammenhange durchaus den Nachtheilnicht hat, den es in jedem andern bei sich führt, bringt ihmdie Noth auf, wie Sie dieses Bekenntniß bei ihm selbst lesenkönnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. پستالوتسی را نیز باید از طریق خودِ او شناخت، به‌هیچ‌وجه از طریق گزارش‌های منتقدانش. آن ازبرکردنِ کلماتِ نفهمیده‌شده که قابل توصیه نیست و به ذات روش به‌هیچ‌وجه تعلق ندارد، بلکه با روح و نقطهٔ آغازین آن در تضاد است، و به هر روی در این سیاق اصلاً آن زیانی را به همراه ندارد که در هر سیاق دیگری با خود دارد، او را دچار تنگنایی می‌کند که می‌توانید این اعتراف را نزد خودِ او بخوانید.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Auch Pestalozzi muß man aus ihm selbst, keineswegesaus den Relationen seiner Recensenten kennen lernen. JenesAuswendiglehren unverstandener Worte, das nicht zu empfehlenist, und zum Wesen der Methode durchaus nicht gehört, viel-mehr dem Geiste und Ausgangspunkte derselben widerspricht,das übrigens in diesem Zusammenhange durchaus den Nachtheilnicht hat, den es in jedem andern bei sich führt, bringt ihmdie Noth auf, wie Sie dieses Bekenntniß bei ihm selbst lesenkönnen.",
+    "terms_used": [
+      "ذات",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00780",
@@ -12391,8 +12402,16 @@
     "work": "FNW3",
     "edition_ref": "S. 267",
     "de": "Pestalozzi's Gedanke ist unendlich mehr und unendlich grö-ßer, denn Pestalozzi selbst; wie denn jedes wahrhaft genialischenGedankens Verhältniß zu seinem scheinbaren Urheber dasselbe ist.Nicht Er hat diesen Gedanken gedacht, oder gemacht, sondern inihm hat die ewige Vernunft ihn gedacht, und der Gedanke hatgemacht und wird fortmachen den Mann. An der Geschichte derEnthüllung dieses Gedankens, wie sie mit einer für sich selbstzeugenden Wahrheit, und mit einer kindlich reinen Unbefangen-heit in Pestalozzi's Schriften vorliegt, konnte man, was wiroben sagten, daß eine Wahrheit, die den Menschen einmal er-griffen, ohne Wissen, oder eigenes Zuthun des Menschen, sichin ihm fortgestalte, und trotz der allermächtigsten Hindernissedennoch zuletzt durchbreche zu Licht und Klarheit, in sinnlicherDeutlichkeit darlegen. Die Seele des Pestalozzischen Lebens warLiebe zu dem armen verwahrlosten Volke: seine Liebe wurde ihmso gesegnet, daß er mehr fand, als er suchte, das einzige Heil-mittel für die gesammte Menschheit. Daß er zugleich das ein-zige Mittel gefunden habe, eine Generation zu bilden, die fähigsei, die Vernunftwissenschaft zu verstehen, wird ihm selber, wenner erfährt, daß dies von mir gesagt worden, sogar wunderlichvorkommen; wenn nicht etwa gerade von da aus ihm ein Lichtaufgeht über den eigentlichen Zweck der Wissenschaftslehre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اندیشهٔ پستالوتسی بی‌نهایت بیشتر و بی‌نهایت بزرگ‌تر از خودِ پستالوتسی است؛ چنان‌که نسبتِ هر اندیشهٔ به‌راستی نابغه‌وار با مؤلفِ ظاهری‌اش همین‌گونه است. نه او این اندیشه را اندیشیده یا ساخته است، بلکه عقلِ جاودان در او آن را اندیشیده است، و آن اندیشه آن مرد را ساخته است و خواهد ساخت. در تاریخِ پرده‌برداری از این اندیشه — چنان‌که با حقیقتی گواهِ خویش و با بی‌ریاییِ پاکِ کودکانه در نوشته‌های پستالوتسی موجود است — می‌توان آنچه را بالا گفتیم با وضوح حسی تبیین کرد: اینکه حقیقتی که انسان را یک‌بار درنوردیده است، بدون دانش یا کنشِ خودِ انسان، در درونِ او به رشد و تکامل خود ادامه می‌دهد، و با وجود قدرتمندترین موانع، سرانجام راه خود را به سوی نور و روشنی می‌گشاید. روحِ زندگیِ پستالوتسیایی عشق به مردمِ فقیر و محروم بود: عشقِ او چنان متبرک شد که بیش از آنچه می‌جست یافت، یعنی تنها درمانِ کلِ بشریت. اینکه او هم‌زمان تنها ابزارِ ساختن نسلی را یافته است که تواناییِ درک علمِ عقل را داشته باشد، حتی برای خودِ او نیز — هنگامی که بفهمد این سخن از سوی من گفته شده — عجیب خواهد نمود؛ مگر اینکه دقیقاً از همین جا روشنایی و نوری دربارهٔ غایتِ اصلیِ آموزهٔ دانش بر او بتابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Pestalozzi's Gedanke ist unendlich mehr und unendlich grö-ßer, denn Pestalozzi selbst; wie denn jedes wahrhaft genialischenGedankens Verhältniß zu seinem scheinbaren Urheber dasselbe ist.Nicht Er hat diesen Gedanken gedacht, oder gemacht, sondern inihm hat die ewige Vernunft ihn gedacht, und der Gedanke hatgemacht und wird fortmachen den Mann. An der Geschichte derEnthüllung dieses Gedankens, wie sie mit einer für sich selbstzeugenden Wahrheit, und mit einer kindlich reinen Unbefangen-heit in Pestalozzi's Schriften vorliegt, konnte man, was wiroben sagten, dass eine Wahrheit, die den Menschen einmal er-griffen, ohne Wissen, oder eigenes Zuthun des Menschen, sichin ihm fortgestalte, und trotz der allermächtigsten Hindernissedennoch zuletzt durchbreche zu Licht und Klarheit, in sinnlicherDeutlichkeit darlegen. Die Seele des Pestalozzischen Lebens warLiebe zu dem armen verwahrlosten Volke: seine Liebe wurde ihmso gesegnet, dass er mehr fand, als er suchte, das einzige Heil-mittel für die gesammte Menschheit. Daß er zugleich das ein-zige Mittel gefunden habe, eine Generation zu bilden, die fähigsei, die Vernunftwissenschaft zu verstehen, wird ihm selber, wenner erfährt, dass dies von mir gesagt worden, sogar wunderlichvorkommen; wenn nicht etwa gerade von da aus ihm ein Lichtaufgeht über den eigentlichen Zweck der Wissenschaftslehre.",
+    "terms_used": [
+      "عقل",
+      "روح",
+      "نور",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00781",
@@ -12400,8 +12419,13 @@
     "work": "FNW3",
     "edition_ref": "S. 267",
     "de": "In dieser Bedeutung nun, nicht als intellectuelle Erziehungnur des armen gedrückten Volkes, sondern als die absolut uner- - 268 läßliche Elementar-Erziehung der ganzen künftigen Generation undaller Generationen von nun an, muß man zuvörderst den Pesta-lozzischen Gedanken fassen, um ihn richtig zu verstehen und ganzzu würdigen. Dem Urheber selbst, ungeachtet die letzte höhereAnsicht ihm gar nicht fremd ist, und er sie oft auch ausspricht,kommt in der Beschreibung der Ausführung dennoch immer wie-der die erste beschränkte Ansicht, als die wesentliche in den Weg,theils, weil er selber nur von dieser ausgegangen ist, und anihr seine Praxis sich organisirt hat, theils weil er stillschweigendvorauszusetzen scheint, daß diese Bedrückung und Armseligkeit dergrößern Menge immer bleiben werde, und nicht wagt, einzuse-hen, daß, wo irgend seine Erziehung zur Nationalerziehung ge-diehe, jene Bedrückung gar bald und nothwendig wegfallenwürde; endlich, weil er bei aller seiner Abneigung gegen dasBuchstabenwesen dennoch in dieses Wesen, eben als Waffe gegendie Bedrückung für das große Volk einen viel zu hohen Werthlegt. Lediglich aus dieser vorherrschenden Rücksicht auf die aus-schließenden Bedürfnisse des großen Volkes sind alle diese Neben-züge entstanden, die zu dem Grundgedanken so wenig gehören,daß sie ihm vielmehr widersprechen; welche indeß den meistenAnstoß erregt, und die laufende Pädagogik sogar in den Standgesetzt haben, vornehm zu thun gegen die neuere.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون در این معنا، نه صرفاً به عنوان تربیتِ فکریِ مردمِ فقیرِ تحت‌فشار، بلکه به عنوان تربیتِ بنیادیِ مطلقاً ناگزیرِ کلِ نسلِ آینده و همهٔ نسل‌های از این پس به بعد، باید در وهلهٔ نخست اندیشهٔ پستالوتسی را دریافت تا آن را به درستی فهمید و کاملاً ارج نهاد. با وجود اینکه چشم‌اندازِ عالیِ پایانی به‌هیچ‌وجه برای خودِ مؤلف بیگانه نیست و او اغلب آن را بیان می‌کند، اما در توصیفِ اجرا، باز هم همان چشم‌اندازِ محدودِ نخستین به عنوانِ چشم‌اندازِ جوهری بر سر راه او سبز می‌شود؛ تا حدی به این دلیل که او خودش تنها از این چشم‌انداز آغاز کرده و عمل‌ورزیِ خود را بر اساس آن سازمان داده است، و تا حدی به این دلیل که او به سکوت چنین پیش‌فرض می‌گیرد که این فشار و تیره‌روزیِ اکثریتِ انبوه همیشه باقی خواهد ماند، و یارای آن را ندارد که ببیند هرجا آموزشِ او به آموزشِ ملی تعالی یابد، آن فشار خیلی زود و به ناچار از میان خواهد رفت؛ و سرانجام به این دلیل که او با وجود تمام بیزاری‌اش از کتاب‌محوری، باز هم ارزشِ بسیار زیادی برای همین روحیه، دقیقاً به عنوان سلاحی در برابرِ فشار علیه مردمِ عامه قائل است. صرفاً از همین ملاحظهٔ مسلط بر نیازهای انحصاریِ مردمِ عامه است که تمام این حاشیه‌روی‌ها پدید آمده‌اند که آن‌قدر با اندیشهٔ بنیادی بیگانه‌اند که حتی با آن در تضادند؛ با این حال، همین حاشیه‌روی‌ها بیشترین اعتراضات را برانگگیخته‌اند و حتی آموزش‌وپرورشِ جاری را قادر ساخته‌اند تا در برابر آموزشِ نوین خودنمایی کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "In dieser Bedeutung nun, nicht als intellektuelle Erziehungnur des armen gedrückten Volkes, sondern als die absolut uner- - 268 läßliche Elementar-Erziehung der ganzen künftigen Generation undaller Generationen von nun an, muß man zuvörderst den Pesta-lozzischen Gedanken fassen, um ihn richtig zu verstehen und ganzzu würdigen. Dem Urheber selbst, ungeachtet die letzte höhereAnsicht ihm gar nicht fremd ist, und er sie oft auch ausspricht,kommt in der Beschreibung der Ausführung dennoch immer wie-der die erste beschränkte Ansicht, als die wesentliche in den Weg,theils, weil er selber nur von dieser ausgegangen ist, und anihr seine Praxis sich organisirt hat, theils weil er stillschweigendvorauszusetzen scheint, dass diese Bedrückung und Armseligkeit dergrößern Menge immer bleiben werde, und nicht wagt, einzuse-hen, dass, wo irgend seine Erziehung zur Nationalerziehung ge-diehe, jene Bedrückung gar bald und nothwendig wegfallenwürde; endlich, weil er bei aller seiner Abneigung gegen dasBuchstabenwesen dennoch in dieses Wesen, eben als Waffe gegendie Bedrückung für das große Volk einen viel zu hohen Werthlegt. Lediglich aus dieser vorherrschenden Rücksicht auf die aus-schließenden Bedürfnisse des großen Volkes sind alle diese Neben-züge entstanden, die zu dem Grundgedanken so wenig gehören,dass sie ihm vielmehr widersprechen; welche indeß den meistenAnstoß erregt, und die laufende Pädagogik sogar in den Standgesetzt haben, vornehm zu thun gegen die neuere.",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00782",
@@ -12409,8 +12433,11 @@
     "work": "FNW3",
     "edition_ref": "S. 268",
     "de": "Zweitens ist es nöthig, daß man den Grundgedanken selberbis in seine Wurzel verfolge, und so der Praxis das Fundamentgebe, dessen sie gegenwärtig noch ermangelt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دوم آنکه، لازم است انسان اندیشهٔ بنیادی را تا خودِ ریشهٔ آن دنبال کند و بدین‌سان، بنیانی را به عمل‌ورزی ببخشد که در حال حاضر هنوز از آن بی‌بهره است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zweitens ist es nöthig, dass man den Grundgedanken selberbis in seine Wurzel verfolge, und so der Praxis das Fundamentgebe, dessen sie gegenwärtig noch ermangelt.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00783",
@@ -12418,8 +12445,11 @@
     "work": "FNW3",
     "edition_ref": "S. 268",
     "de": "C. Die Praxis, deren Princip Sie empfehlen, ermangelt desFundamentes?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. عمل‌ورزی‌ای که شما اصلِ آن را توصیه می‌کنید، فاقدِ بنیان است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Die Praxis, deren Prinzip Sie empfehlen, ermangelt desFundamentes?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00784",
@@ -12427,8 +12457,11 @@
     "work": "FNW3",
     "edition_ref": "S. 268",
     "de": "B. Es leistet auch so gufe Dienste, und die gütige Naturhilft nach, wie sie dies ja sogar noch Geringerem thut. Sollaber das System erscheinen in seinem ganzen Werthe, und er-scheinen als das, was es ist, als Elementarbildung des ganzenMenschengeschlechtes; so muß ihm dieses Fundament seiner Pra-xis gegeben werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. آن هم خدماتِ مفیدی ارائه می‌دهد و طبیعتِ مهربان یاری می‌رساند، همان‌طور که این کار را در حقِ امور بسیار کوچک‌تر نیز انجام می‌دهد. اما اگر قرار است سیستم در تمامِ ارزشِ خود ظاهر شود، و به عنوانِ آنچه هست ظاهر گردد، یعنی به عنوانِ تربیتِ بنیادیِ کلِ نوعِ بشر؛ در این صورت باید این بنیانِ عمل‌ورزیِ آن به آن اعطا شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Es leistet auch so gufe Dienste, und die gütige Naturhilft nach, wie sie dies ja sogar noch Geringerem thut. Sollaber das System erscheinen in seinem ganzen Werthe, und er-scheinen als das, was es ist, als Elementarbildung des ganzenMenschengeschlechtes; so muß ihm dieses Fundament seiner Pra-xis gegeben werden.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00785",
@@ -12436,8 +12469,11 @@
     "work": "FNW3",
     "edition_ref": "S. 268",
     "de": "C. Machen Sie Ihre Meinung deutlich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. منظور خود را به روشنی بیان کنید.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Machen Sie Ihre Meinung deutlich.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00786",
@@ -12445,8 +12481,16 @@
     "work": "FNW3",
     "edition_ref": "S. 269",
     "de": "B. Natürlich wissen Pestalozzi und seine Anhänger und Mit-arbeiter es auch nicht anders, als daß das Sein das Letzte undAbsolute und die Wahrheit sei, und daß es über das Sein nichthinaus gehe; sie heben daher die Entwickelung der Anschauungan den objektiven, im Raume verbreiteten Dingen. Sie solltenwissen, daß alle Besinnung und alle Bildung zur Freiheit derAnschauung vom Subjekte ausgeht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. بالطبع، پستالوتسی و پیروان و همکارانش نیز به گونه‌ای دیگر نمی‌دانند، جز اینکه هستی، امر واپسین، مطلق و حقیقت است و اینکه از هستی فراتر نمی‌رود؛ از این رو، آنان پرورشِ شهود را معطوف به چیزهای عینیِ گسترده در فضا برجسته می‌کنند. آنان باید بدانند که تمام تأمل و تمام آموزش برای آزادیِ شهود، از سوژه آغاز می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Natürlich wissen Pestalozzi und seine Anhänger und Mit-arbeiter es auch nicht anders, als dass das Sein das Letzte undAbsolute und die Wahrheit sei, und dass es über das Sein nichthinaus gehe; sie heben daher die Entwickelung der Anschauungan den objektiven, im Raume verbreiteten Dingen. Sie solltenwissen, dass alle Besinnung und alle Bildung zur Freiheit derAnschauung vom Subjekte ausgeht.",
+    "terms_used": [
+      "هستی (Sein)",
+      "شهود (Anschauung)",
+      "سوژه (Subjekt)",
+      "آزادی (Freiheit)"
+    ],
+    "review_notes": "اصلاح ترجمه توسعه (Entwickelung) به پرورش و اصلاح نحو جمله دوم برای دقت بیشتر."
   },
   {
     "id": "FNW3-p00787",
@@ -12454,8 +12498,13 @@
     "work": "FNW3",
     "edition_ref": "S. 269",
     "de": "C. Pestalozzi sagt dasselbe, was Sie so eben sagen, sehr ent-schieden, und schärft es nachdrücklich ein; und gerade in dieserRücksicht beschäftigt sein erstes Elementarmittel der Entwicklung,das Buch für Mütter, sich mit dem Kinde selber, und giebtihm die Kenntniß seines Körpers.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. پستالوتسی دقیقاً همان چیزی را که شما همین الآن می‌گویید، بسیار قاطعانه بیان می‌کند و با تأکید فراوان آن را می‌آموزد؛ و دقیقاً به همین اعتبار، نخستین ابزارِ ابتداییِ پرورش او، یعنی کتاب مادران، با خودِ کودک مشغول است و شناخت بدن او را به او اعطا می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Pestalozzi sagt dasselbe, was Sie so eben sagen, sehr ent-schieden, und schärft es nachdrücklich ein; und gerade in dieserRücksicht beschäftigt sein erstes Elementarmittel der Entwicklung,das Buch für Mütter, sich mit dem Kinde selber, und giebtihm die Kenntniß seines Körpers.",
+    "terms_used": [
+      "پرورش (Entwicklung)"
+    ],
+    "review_notes": "تأیید شد. تغییرات جزئی برای روانی متن انجام شد."
   },
   {
     "id": "FNW3-p00788",
@@ -12463,8 +12512,16 @@
     "work": "FNW3",
     "edition_ref": "S. 269",
     "de": "B. Er sagt es, und sieht ganz gewiß durch sein Wahrheits-gefühl ein, daß es so sein muß; aber er versteht nicht, was ereinsieht, und, wie er sich darüber erklärt, und es zur Praxiskommt, sagt und thut er das Gegentheil. Ist denn derKörper des Kindes das Kind selbst? Sicher glaubt das Pesta-lozzi nicht. Hierdurch wird das Kind sich objektivirt, und zwarviel zu früh sich objektivirt, indem es dem regelmäßigen Gangeder Entwicklung nach, auf den Pestalozzi anderwärts mit gan-zem Rechte so ernstlich hält, seinen Körper erst muß brauchenlernen, ehe es ihn objektive von sich absondern und ihn kennenlernen soll. Hätte Pestalozzi irgend eine andere Anwendung sei-ner an sich richtigen Voraussetzung, daß die Bildung vom Sub-jekte ausgehen müsse, finden können, so würde er gewiß entdeckthaben, daß dieser Anfang mit der Kenntniß des Körpers seinemeigenen Grundprincipe widerspreche.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. او این را می‌گوید و مسلماً از طریق احساسِ حقیقتِ خود درمی‌یابد که باید چنین باشد؛ اما آنچه را که درمی‌یابد نمی‌فهمد و همان‌طور که درباره‌اش توضیح می‌دهد و به عمل درمی‌آید، عکس آن را می‌گوید و انجام می‌دهد. آیا مگر بدن کودک خودِ کودک است؟ مسلماً پستالوتسی چنین باوری ندارد. از این طریق، کودک عینیت می‌یابد و اتفاقاً بسیار زود عینیت می‌یابد، چرا که طبق سیر منظم پرورش، که پستالوتسی در جاهای دیگر به حق بر آن پافشاری جدی دارد، کودک باید ابتدا استفاده از بدن خود را بیاموزد، پیش از آنکه بتواند آن را به طور عینی از خود جدا کند و آن را بشناسد. اگر پستالوتسی می‌توانست کاربرد دیگری برای این پیش‌فرضِ فی‌نفسه درستِ خود بیابد که پرورش باید از سوژه آغاز شود، مسلماً کشف می‌کرد که این آغاز با شناخت بدن، با اصلِ بنیادینِ خودش در تناقض است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Er sagt es, und sieht ganz gewiß durch sein Wahrheits-gefühl ein, dass es so sein muß; aber er versteht nicht, was ereinsieht, und, wie er sich darüber erklärt, und es zur Praxiskommt, sagt und thut er das Gegentheil. Ist denn derKörper des Kindes das Kind selbst? Sicher glaubt das Pesta-lozzi nicht. Hierdurch wird das Kind sich objektivirt, und zwarviel zu früh sich objektivirt, indem es dem regelmäßigen Gangeder Entwicklung nach, auf den Pestalozzi anderwärts mit gan-zem Rechte so ernstlich hält, seinen Körper erst muß brauchenlernen, ehe es ihn objektive von sich absondern und ihn kennenlernen soll. Hätte Pestalozzi irgend eine andere Anwendung sei-ner an sich richtigen Voraussetzung, dass die Bildung vom Sub-jekte ausgehen müsse, finden können, so würde er gewiß entdeckthaben, dass dieser Anfang mit der Kenntniß des Körpers seinemeigenen Grundprincipe widerspreche.",
+    "terms_used": [
+      "احساس (Gefühl)",
+      "فی‌نفسه (an sich)",
+      "سوژه (Subjekt)",
+      "اصلِ بنیادین (Grundsatz)"
+    ],
+    "review_notes": "اصلاح 'شیءوارگی' به 'عینیت می‌یابد' (objectivirungs) متناسب با جفت سوژه و ابژه، و یکسان‌سازی ترجمه Entwicklung به پرورش."
   },
   {
     "id": "FNW3-p00789",
@@ -12472,8 +12529,16 @@
     "work": "FNW3",
     "edition_ref": "S. 269",
     "de": "Es ist noch ein zweiter an sich eben so richtiger, von demUrheber selbst aber eben so unrichtig verstandener und angewen-deter Grundsatz in der Pestalozzischen Theorie, dessen besseresVerständniß ihn zugleich über den oben gerügten Punkt in'sReine gebracht haben würde. Nach Pestalozzi gehört unter diedrei Mittel, dem Menschen von dunkeln Begriffen zu klaren zuverhelfen (wir mögen ihm seine Sprache lassen, wir unseresOrtes würden statt dessen sagen, ihm zu freier und besonnener Anschauung zu verhelfen), und steht unter diesen Mitteln sogaroben an der Schall, als Medium der Wörter und der Sprache,welche letztere er eigentlich meint.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هنوز اصلِ بنیادینِ دیگری در نظریه پستالوتسی وجود دارد که آن نیز فی‌نفسه به همان اندازه درست است، اما توسط خودِ پدیدآورنده به همان اندازه نادرست فهمیده و به کار گرفته شده است، که درک بهتر آن، او را هم‌زمان در مورد نکته‌ای که در بالا به آن ایراد گرفته شد، به سرانجام می‌رساند. به عقیده پستالوتسی، صدا — به عنوان رسانهِ کلمات و زبان که منظور اصلی او نیز همین زبان است — جزو سه ابزاری است که به انسان کمک می‌کند تا از مفاهیم تیره به مفاهیم روشن دست یابد (اجازه دهید زبان او را برایش حفظ کنیم، ما خود به جای آن خواهیم گفت: کمک کردن به او برای دستیابی به شهودِ آزاد و متأملانه)، و حتی در میان این ابزارها در بالاترین جایگاه قرار دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist noch ein zweiter an sich eben so richtiger, von demUrheber selbst aber eben so unrichtig verstandener und angewen-deter Grundsatz in der Pestalozzischen Theorie, dessen besseresVerständniß ihn zugleich über den oben gerügten Punkt in'sReine gebracht haben würde. Nach Pestalozzi gehört unter diedrei Mittel, dem Menschen von dunkeln Begriffen zu klaren zuverhelfen (wir mögen ihm seine Sprache lassen, wir unseresOrtes würden statt dessen sagen, ihm zu freier und besonnener Anschauung zu verhelfen), und steht unter diesen Mitteln sogaroben an der Schall, als Medium der Wörter und der Sprache,welche letztere er eigentlich meint.",
+    "terms_used": [
+      "اصلِ بنیادین (Grundsatz)",
+      "فی‌نفسه (an sich)",
+      "مفهوم (Begriff)",
+      "شهود (Anschauung)"
+    ],
+    "review_notes": "تأیید شد. تطابق دقیق با واژه‌نامه فعال رعایت گردید."
   },
   {
     "id": "FNW3-p00790",
@@ -12481,8 +12546,19 @@
     "work": "FNW3",
     "edition_ref": "S. 270",
     "de": "Näher angesehen ist dies in der Region, in welcher die Pe-stalozzische Entwickelung beruht, schlechthin nicht wahr. Die Fi-gur eines Gegenstandes im Raume ist klar geworden, d. h. sieist in die besonnene Freiheit der Anschauung gekommen; dadurch,daß man sie in allen ihren Theilen ganz genau nachconstruiren,und so nach Belieben sie erneuern kann; und damit ist denn dieKlarheit ganz umd vollständig, und es läßt sich ihr kein mögli-ches Ingrediens zusetzen. Dadurch, daß man Name und Wortfür sie erhält, bekommt man bloß das Vermögen, sich mit An-dern., darüber zu verständigen, wodurch, als in eine ganz andereRegion uns verweisend, die Anschauung selber keinen Zuwachserhält. So verhält es sich mit der Sprache überhaupt in Be-ziehung auf die ganze objektive Welt, von der Gestalt der ein-fachsten Linie, bis zu der allerzusammengesetztesten Operation derVernunft; sie ist nur das Mittel der Verständigung mit Andern,und das Element der Einmüthigkeit einer aus mancherlei Indi-viduen bestehenden Geisterwelt; das Mittel der Selbstverständi-gung aber ist in dieser objektiven Welt nur die freie Constructionin der Anschauung. Dagegen ist ein solcher Gebrauch der Spra-che, wie Pestalozzi ihn empfiehlt, als eines schon vorhandenenFachwerks um Anschauungen zu ordnen, recht eigentlich das Mit-tel zu dem Ueberspringen der Anschauung und zur frühern Maul-braucherei, denen die Pestalozzische Theorie, wo sie consequenteinhergeht, mit vollem Rechte so sehr Feind ist; und es wirddieser Gebrauch der Sprache, zuwider der Theorie, ihrem Urheberaufgedrungen durch die schon oben erwähnte provisorische Sorg-falt für's Volk. Und doch ist der Pestalozzische Satz wahr, undes liegt in ihm eine unendlich tiefe Wahrheit, nur ist er es ineiner andern Region. Nicht zwar die Sprache, aber das Spre-chen selber, d. h. daß gesprochen und der Mensch ausgesprochenwerden solle, ist das allererste Mittel zur Entwicklung der Selbst-besinnung. Das Kind liegt da in einem dumpfen Chaos allerGefühle, die unaufhörlich in einander verschwimmen. Wie hebt es jemals aus dieser Fluth irgend Etwas einzeln und abgeson-dert heraus, und taucht in diesem Herausheben selber empor ausder Fluth, und gebiert sich zur Ichheit? Was giebt ihm dasBedürfniß dieses Heraushebens und den Anstoß dazu, so wiezu diesem sich selbst Erzeugen? Offenbar, bei seiner absolutenHülfslosigkeit, die Nothwendigkeit, das Dringendste, das seineErhaltung am Unmittelbarsten Fordernde oder Bedrohende aus-zusprechen gegen die zu seiner Hülfe bereitstehende Menschheit,die eben durch kein anderes Medium mit ihm zusammenhängt,ausser durch das der Sprache. In allen höhern Regionen ist dieSprache nur Princip der weitern Bildung des ganzen Geschlech-tes vom begünstigtern Individuum aus; hier allein ist sie dasabsolute schöpferische Princip einer Geisterwelt überhaupt. Auchbei dieser Klarmachung des Gefühls wird, ganz wie bei derAnschauung, etwa eines Objekts im Raume, das Einzelne desGefühls abgesondert aus der ganzen übrigen Unendlichkeit dessel-ben, und mit Freiheit durchdrungen und nachconstruirt. DieBesonnenheit demnach und das Ich ist in seinem ganzen We-sen dabei vorhanden. Der Unterschied von der eigentlichen An-schauung ist nur der, daß diese Nachconstruction des Gefühls andie Gleichzeitigkeit mit dem wirklichen Gefühle gebunden ist, da-gegen die Nachconstruction der eigentlichen Anschauung ungebun-den waltet durch alle Zeit; und daß wir darum nicht also nachWillkühr den Geschmack z. B. des Zuckers in uns herstellen kön-nen, als wir jeder Figur Anschauung in jedem Augenblicke unswiederholen können. Aus diesem Grunde auch ist es allein dasGefühl, was da wahrhaftig an Realität, oder besser, an Wahr-heit und Gesetz bindet; dagegen die, von Pestalozzi als das Al-lererste kultivirte, Anschauung der Raumbeschränkung nur einzweiter Schatten, ein Schatten des Schattens ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر دقیق‌تر نگاه کنیم، این امر در حوزه‌ای که توسعه‌ی پستالوتسی بر آن استوار است، مطلقاً درست نیست. شکل یک شیء در فضا روشن شده است، یعنی به آزادیِ متأملانه‌ی شهود درآمده است؛ از این طریق که می‌توان آن را در تمامی اجزای‌اش به‌دقتِ تمام بازسازی کرد و به همین سان به دلخواه از نو پدید آورد؛ و با این کار، وضوح کاملاً کامل می‌شود و هیچ مؤلفه‌ی ممکنی را نمی‌توان به آن افزود. از طریقِ به دست آوردنِ نام و واژه برای آن، انسان صرفاً قوه‌ای را به دست می‌آورد تا با دیگران درباره‌ی آن به تفاهم برسد؛ امری که — از آنجا که ما را به حوزه‌ای کاملاً متفاوت ارجاع می‌دهد — هیچ‌گونه افزایشی برای خودِ شهود به همراه ندارد. وضعیتِ زبان به‌طور کلی نیز در رابطه با تمام جهانِ عینی، از شکلِ ساده‌ترین خط تا بغرنج‌ترین عملِ عقل، چنین است: زبان صرفاً ابزارِ تفاهم با دیگران و عنصرِ یگانگیِ جهانی از ارواح است که از چندین فرد تشکیل شده است؛ اما ابزارِ خودفهمی در این جهانِ عینی، صرفاً ساختاردهیِ آزاد در شهود است. در مقابل، چنین استفاده‌ای از زبان، چنان‌که پستالوتسی آن را توصیه می‌کند، یعنی به عنوانِ چارچوبی ازپیش‌موجود برای نظم‌بخشیدن به شهودها، به معنای واقعیِ کلمه ابزاری است برای جهیدن از روی شهود و برای هرزه‌دهانیِ زودهنگام؛ مواردی که نظریه‌ی پستالوتسی — هر جا که پیگیرانه پیش می‌رود — با حقِ تمام، تا این حد دشمنِ آن‌هاست؛ و این استفاده از زبان، بر خلافِ نظریه، به واسطه‌ی همان دغدغه‌ی موقتیِ پیش‌گفته برای توده[ی مردم] به پدیدآورنده‌اش تحمیل می‌شود. و با این حال، گزاره‌ی پستالوتسی درست است و حقیقتی بی‌نهایت عمیق در آن نهفته است، فقط در حوزه‌ای دیگر است. نه خودِ زبان، بلکه خودِ سخن‌گفتن، یعنی این که باید سخن گفته شود و انسان بیان گردد، نخستین و مهم‌ترین ابزار برای توسعه‌ی خودآگاهی است. کودک در آنجا در میانِ آشوبی مبهم از تمامی احساسات خوابیده است که به‌طور ناگسستنی در یکدیگر محو می‌شوند. چگونه او هرگز چیزی را به طور فردی و مجزا از این سیلاب بیرون می‌کشد، و در همین بیرون‌کشیدن از درونِ سیلاب سر برمی‌آورد و خود را به سوی «من» بودن می‌زاید؟ چه چیزی نیاز به این بیرون‌کشیدن و تکانه‌ی به آن را، و نیز نیاز به این خود-آفرینی را به او می‌بخشد؟ آشکارا، در برابرِ درماندگیِ مطلقِ او، ضرورتِ به زبان‌آوردنِ مبرم‌ترین چیزها — یعنی آن چیزی که حفظِ بقای او را به گونه‌ای کاملاً بی‌واسطه مطالبه می‌کند یا تهدید می‌نماید — در برابرِ بشریتی که آماده‌ی یاری‌رسانی به اوست و از هیچ واسطه‌ی دیگری به جز واسطه‌ی زبان با او پیوند ندارد. در تمامی حوزه‌های والاتر، زبان صرفاً اصلِ تکوینِ بیشترِ کلِ نوعِ بشر از سوی فردِ بهره‌مند است؛ تنها در اینجا [= در این حوزه] است که زبان، اصلِ مطلقِ آفریننده‌ی جهانی از ارواح به طور کلی است. در این روشن‌ساختنِ احساس نیز، درست مانند شهودِ مثلاً یک شیء در فضا، امرِ فردیِ احساس از تمامیِ بی‌نهایتِ باقی‌مانده‌ی آن جدا می‌شود و با آزادی درون‌نفوذ و بازسازی می‌گردد. بنابراین، تأمل و من با تمامِ ذاتِ خود در این روند حضور دارند. تمایزِ [این روند] از شهودِ اصیل صرفاً در این است که این بازسازیِ احساس به هم‌زمانی با احساسِ واقعی پیوند خورده است، در حالی که بازسازیِ شهودِ اصیل در سراسرِ زمان به شکلی رها و بی‌قید فرمانروایی می‌کند؛ و از این روست که ما نمی‌توانیم طعمِ مثلاً شکر را هر زمان که دلمان خواست در درونِ خود تولید کنیم، آن‌گونه که می‌توانیم شهودِ هر شکلی را در هر لحظه‌ای برای خود تکرار کنیم. به همین دلیل نیز، تنها احساس است که به‌واقع به واقعیت، یا بهتر بگوییم، به حقیقت و قانون پیوند می‌خورد؛ در حالی که شهودِ محدودیتِ فضایی — که توسط پستالوتسی به عنوان نخستین و مهم‌ترین امر پرورش یافته است — صرفاً سایه‌ای دوم، یعنی سایه‌ی یک سایه است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Näher angesehen ist dies in der Region, in welcher die Pe-stalozzische Entwickelung beruht, schlechthin nicht wahr. Die Fi-gur eines Gegenstandes im Raume ist klar geworden, d. h. sieist in die besonnene Freiheit der Anschauung gekommen; dadurch,dass man sie in allen ihren Teilen ganz genau nachconstruiren,und so nach Belieben sie erneuern kann; und damit ist denn dieKlarheit ganz umd vollständig, und es läßt sich ihr kein mögli-ches Ingrediens zusetzen. Dadurch, dass man Name und Wortfür sie erhält, bekommt man bloß das Vermögen, sich mit An-dern., darüber zu verständigen, wodurch, als in eine ganz andereRegion uns verweisend, die Anschauung selber keinen Zuwachserhält. So verhält es sich mit der Sprache überhaupt in Be-ziehung auf die ganze objektive Welt, von der Gestalt der ein-fachsten Linie, bis zu der allerzusammengesetztesten Operation derVernunft; sie ist nur das Mittel der Verständigung mit Andern,und das Element der Einmüthigkeit einer aus mancherlei Indi-viduen bestehenden Geisterwelt; das Mittel der Selbstverständi-gung aber ist in dieser objektiven Welt nur die freie Constructionin der Anschauung. Dagegen ist ein solcher Gebrauch der Spra-che, wie Pestalozzi ihn empfiehlt, als eines schon vorhandenenFachwerks um Anschauungen zu ordnen, recht eigentlich das Mit-tel zu dem Ueberspringen der Anschauung und zur frühern Maul-braucherei, denen die Pestalozzische Theorie, wo sie consequenteinhergeht, mit vollem Rechte so sehr Feind ist; und es wirddieser Gebrauch der Sprache, zuwider der Theorie, ihrem Urheberaufgedrungen durch die schon oben erwähnte provisorische Sorg-falt für's Volk. Und doch ist der Pestalozzische Satz wahr, undes liegt in ihm eine unendlich tiefe Wahrheit, nur ist er es ineiner andern Region. Nicht zwar die Sprache, aber das Spre-chen selber, d. h. dass gesprochen und der Mensch ausgesprochenwerden solle, ist das allererste Mittel zur Entwicklung der Selbst-besinnung. Das Kind liegt da in einem dumpfen Chaos allerGefühle, die unaufhörlich in einander verschwimmen. Wie hebt es jemals aus dieser Fluth irgend Etwas einzeln und abgeson-dert heraus, und taucht in diesem Herausheben selber empor ausder Fluth, und gebiert sich zur Ichheit? Was giebt ihm dasBedürfniß dieses Heraushebens und den Anstoß dazu, so wiezu diesem sich selbst Erzeugen? Offenbar, bei seiner absolutenHülfslosigkeit, die Nothwendigkeit, das Dringendste, das seineErhaltung am Unmittelbarsten Fordernde oder Bedrohende aus-zusprechen gegen die zu seiner Hülfe bereitstehende Menschheit,die eben durch kein anderes Medium mit ihm zusammenhängt,ausser durch das der Sprache. In allen höhern Regionen ist dieSprache nur Prinzip der weitern Bildung des ganzen Geschlech-tes vom begünstigtern Individuum aus; hier allein ist sie dasabsolute schöpferische Prinzip einer Geisterwelt überhaupt. Auchbei dieser Klarmachung des Gefühls wird, ganz wie bei derAnschauung, etwa eines Objekts im Raume, das Einzelne desGefühls abgesondert aus der ganzen übrigen Unendlichkeit dessel-ben, und mit Freiheit durchdrungen und nachconstruirt. DieBesonnenheit demnach und das Ich ist in seinem ganzen We-sen dabei vorhanden. Der Unterschied von der eigentlichen An-schauung ist nur der, dass diese Nachconstruction des Gefühls andie Gleichzeitigkeit mit dem wirklichen Gefühle gebunden ist, da-gegen die Nachconstruction der eigentlichen Anschauung ungebun-den waltet durch alle Zeit; und dass wir darum nicht also nachWillkühr den Geschmack z. B. des Zuckers in uns herstellen kön-nen, als wir jeder Figur Anschauung in jedem Augenblicke unswiederholen können. Aus diesem Grunde auch ist es allein dasGefühl, was da wahrhaftig an Realität, oder besser, an Wahr-heit und Gesetz bindet; dagegen die, von Pestalozzi als das Al-lererste kultivirte, Anschauung der Raumbeschränkung nur einzweiter Schatten, ein Schatten des Schattens ist.",
+    "terms_used": [
+      "مؤلفه",
+      "قوه",
+      "عقل",
+      "من",
+      "تکانه",
+      "تأمل",
+      "واقعیت"
+    ],
+    "review_notes": "اصلاح واژه‌های ضربه به تکانه و خودآگاهی به خودآگاهی/من بر اساس واژه‌نامه."
   },
   {
     "id": "FNW3-p00791",
@@ -12490,8 +12566,16 @@
     "work": "FNW3",
     "edition_ref": "S. 271",
     "de": "Die Leitung der Besonnenheit auf diese Gefühle, nach ei-ner festen Regel, und in einem, Besonnenheit entwickelndenStufengange, wäre somit das allererste Geschäft der Erziehung;und dieses wäre das der Pestalozzischen Theorie ermangelnde Fun-dament. Dem ABC der Anschauung, die immer frei ist, müßte ein ABC der Besinnung auf die Nichtfreiheit, deren Entsinnungsomit der absolute Anfang aller Freiheit ist, vorausgehen; wel-ches ABC das eigentliche Buch der Mütter ausmachen würde.Das Kind müßte zu allererst fähig gemacht werden, bestimmtanzugeben, ob es hungere oder vielmehr schläfrig sei, ob esschmecke oder rieche u. s. w., ob es Rosen oder Nelken rieche,Violinen- oder Flötenton höre u. s. w., indem gerade diese Merk-male das eigentliche und letzte Objektive und Reale an der er-sten Erscheinungswelt sind, dagegen der Raum und zumal dieSchemen noch höherer Abstraktion, lediglich schematische Formensind jener Objektivität. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "هدایتِ تأمل به سوی این احساسات، بر اساسِ قاعده‌ای استوار، و در فرآیندی مرحله‌ای که تأمل را توسعه می‌دهد، بدین‌سان نخستین و مهم‌ترین وظیفه‌ی تربیت خواهد بود؛ و این همان بنیادی خواهد بود که در نظریه‌ی پستالوتسی کم است. بر «الفبای شهود» — که همواره آزاد است — باید «الفبای خودآگاهی نسبت به عدمِ آزادی» تقدم یابد؛ عدمِ آزادی‌ای که زدودنِ آن آغازِ مطلقِ هرگونه آزادی است؛ و همین الفباست که کتابِ واقعیِ مادران را تشکیل خواهد داد. کودک باید پیش از هر چیزی توانا شود تا به طور مشخص بیان کند که آیا گرسنه است یا بیشتر خواب‌آلوده، آیا مزه‌ای را حس می‌کند یا بویی را استشمام می‌کند و غیره، آیا بوی رزها یا میخک‌ها را حس می‌کند، یا صدای ویولن یا فلوت را می‌شنود و غیره؛ زیرا دقیقاً همین مشخصه‌ها، امرِ عینی و واقعیِ اصیل و نهایی در نخستین جهانِ پدیداری هستند، در حالی که فضا و به ویژه طرحواره‌های انتزاعیِ حتی والاتر، صرفاً اشکالِ طرحواره‌ایِ آن عینیت‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Leitung der Besonnenheit auf diese Gefühle, nach ei-ner festen Regel, und in einem, Besonnenheit entwickelndenStufengange, wäre somit das allererste Geschäft der Erziehung;und dieses wäre das der Pestalozzischen Theorie ermangelnde Fun-dament. Dem ABC der Anschauung, die immer frei ist, müßte ein ABC der Besinnung auf die Nichtfreiheit, deren Entsinnungsomit der absolute Anfang aller Freiheit ist, vorausgehen; wel-ches ABC das eigentliche Buch der Mütter ausmachen würde.Das Kind müßte zu allererst fähig gemacht werden, bestimmtanzugeben, ob es hungere oder vielmehr schläfrig sei, ob esschmecke oder rieche u. s. w., ob es Rosen oder Nelken rieche,Violinen- oder Flötenton höre u. s. w., indem gerade diese Merk-male das eigentliche und letzte Objektive und Reale an der er-sten Erscheinungswelt sind, dagegen der Raum und zumal dieSchemen noch höherer Abstraktion, lediglich schematische Formensind jener Objektivität. —",
+    "terms_used": [
+      "تأمل",
+      "آزادی",
+      "پدیداری",
+      "طرحواره"
+    ],
+    "review_notes": "تأیید شد. اصلاح ترجمه تحت‌اللفظی بویی را می‌شنود به بویی را استشمام می‌کند."
   },
   {
     "id": "FNW3-p00792",
@@ -12499,8 +12583,13 @@
     "work": "FNW3",
     "edition_ref": "S. 272",
     "de": "C. Sie geben also doch gegen den kategorischen AusspruchIhres frühern Dialogen zu, daß, auch seit Kant, denn diesenwerden Sie wohl stillschweigend ausgenommen, und von ihmaus erst datirt haben, Jemand, durch den Vernunftinstinkt ge-trieben, etwas wahrhaftig Neues, und vorher noch niemals alsoDagewesenes erfunden habe?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پ پس شما علی‌رغمِ رایِ قاطعِ گفتگوی پیشین‌تان، اعتراف می‌کنید که — حتی پس از کانت، زیرا حتماً او را مستثنی کرده‌اید و تاریخِ این امر را از او به بعد دانسته‌اید — کسی به واسطه‌ی غریزه‌ی عقل رانده شده و چیزی را ابداع کرده است که حقیقتاً تازه است و پیش از آن هرگز به این شکل وجود نداشته است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Sie geben also doch gegen den kategorischen AusspruchIhres frühern Dialogen zu, dass, auch seit Kant, denn diesenwerden Sie wohl stillschweigend ausgenommen, und von ihmaus erst datirt haben, Jemand, durch den Vernunftinstinkt ge-trieben, etwas wahrhaftig Neues, und vorher noch niemals alsoDagewesenes erfunden habe?",
+    "terms_used": [
+      "عقل"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00793",
@@ -12508,8 +12597,13 @@
     "work": "FNW3",
     "edition_ref": "S. 272",
     "de": "B. Es könnte Rechthaberei scheinen, wenn ich darauf be-stände, daß Pestalozzi, als gleichzeitig mit Kant, keineswegesals auf irgend eine Weise sein Nachfolger, oder durch ihn mitgebildet, betrachtet werden müßte, indem Pestalozzi von seinemGeiste gewiß schon längst ergriffen und fortgerissen war, ehe derKantische Geist in einiger Klarheit sich offenbarte; ingleichen,daß nach allem Vorliegenden Kant auf Pestalozzi's Entwicklungdurchaus keinen Einfluß gehabt hat. Ich will nicht als rechtha-berisch erscheinen; halten Sie also für zugestanden Alles, wasSie verlangen können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب این ممکن است حق‌به‌جانبی به نظر برسد اگر اصرار ورزم که پستالوتسی، به عنوان هم‌عصرِ کانت، به هیچ وجه نباید به عنوانِ جانشینی برای او، یا کسی که به طریقی توسطِ او پرورش یافته است، در نظر گرفته شود؛ زیرا پستالوتسی مسلماً مدت‌ها پیش از آنکه روحِ کانتی در سطحی از وضوح آشکار شود، توسطِ روحِ خودش تسخیر شده و با خود برده شده بود؛ و به همین ترتیب، بر اساسِ تمامیِ شواهدِ موجود، کانت مطلقاً هیچ تأثیری بر تکوینِ پستالوتسی نداشته است. من نمی‌خواهم حق‌به‌جانب به نظر برسم؛ بنابراین هر آنچه را که می‌توانید مطالبه کنید، پذیرفته‌شده بدانید.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Es könnte Rechthaberei scheinen, wenn ich darauf be-stände, dass Pestalozzi, als gleichzeitig mit Kant, keineswegesals auf irgend eine Weise sein Nachfolger, oder durch ihn mitgebildet, betrachtet werden müßte, indem Pestalozzi von seinemGeiste gewiß schon längst ergriffen und fortgerissen war, ehe derKantische Geist in einiger Klarheit sich offenbarte; ingleichen,dass nach allem Vorliegenden Kant auf Pestalozzi's Entwicklungdurchaus keinen Einfluß gehabt hat. Ich will nicht als rechtha-berisch erscheinen; halten Sie also für zugestanden Alles, wasSie verlangen können.",
+    "terms_used": [
+      "روح"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00794",
@@ -12517,8 +12611,11 @@
     "work": "FNW3",
     "edition_ref": "S. 272",
     "de": "C. Ihre Meinung daher ist, wenn schlechthin alle in einemStaatsvereine stehenden Individuen diese Elementarbildung, wieSie die von Pestalozzi in Anregung gebrachte fassen, erhielten,d. h. wenn diese Erziehung Nationalerziehung würde; — mei-nen Sie also?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پ بنابراین نظرِ شما این است که اگر مطلقاً تمامیِ افرادِ عضوِ یک جامعه‌ی دولتی، این تربیتِ بنیادی را — چنان‌که شما آن را به مثابه‌ی تربیتِ مطرح‌شده توسط پستالوتسی درک می‌کنید — دریافت کنند، یعنی اگر این تربیت به «تربیت ملی» بدل شود؛ — آیا منظورتان این است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Ihre Meinung daher ist, wenn schlechthin alle in einemStaatsvereine stehenden Individuen diese Elementarbildung, wieSie die von Pestalozzi in Anregung gebrachte fassen, erhielten,d. h. wenn diese Erziehung Nationalerziehung würde; — mei-nen Sie also?",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FNW3-p00795",
