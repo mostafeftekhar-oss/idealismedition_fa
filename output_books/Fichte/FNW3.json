@@ -12037,8 +12037,15 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "C. Und ganz gegen die Weise anderer Lehrer, sind Sie sorg-fältiger bedacht, zu zeigen, daß man Sie nicht verstehe, als daßman Sie verstehe; werden auch nicht unwillig darüber, daß manSie nicht verstanden, fürchten nicht, daß auf Ihre Fähigkeitder Darstellung, oder auf Ihre Lehre selber dadurch ein Vor-wurf fallen werde, und daß man sage: wie kann dasjenige tau-gen, was kein Mensch versteht?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. و کاملاً بر خلاف شیوهٔ دیگر آموزگاران، شما بسیار بیشتر مراقب هستید تا نشان دهید که آدمی شما را نمی‌فهمد تا اینکه بفهمد؛ و از اینکه آدمی شما را نفهمیده است نیز ناخشنود نمی‌شوید، و نمی‌ترسید از اینکه بدین‌وسیله بر توانایی ارائه‌تان یا بر خودِ آموزه‌تان سرزنشی وارد آید و گفته شود: آنچه هیچ‌کس آن را نمی‌فهمد، چگونه می‌تواند به کار آید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Und ganz gegen die Weise anderer Lehrer, sind Sie sorg-fältiger bedacht, zu zeigen, dass man Sie nicht verstehe, als dassman Sie verstehe; werden auch nicht unwillig darüber, dass manSie nicht verstanden, fürchten nicht, dass auf Ihre Fähigkeitder Darstellung, oder auf Ihre Lehre selber dadurch ein Vor-wurf fallen werde, und dass man sage: wie kann dasjenige tau-gen, was kein Mensch versteht?",
+    "terms_used": [
+      "آموزگاران",
+      "آموزه",
+      "فهمیدن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00757",
@@ -12046,8 +12053,13 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "B. So ist es; auch fürchte ich nicht im Mindesten diese Ur-theile.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. همین‌طور است؛ و من نیز به هیچ وجه از این داوری‌ها نمی‌ترسم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So ist es; auch fürchte ich nicht im Mindesten diese Ur-theile.",
+    "terms_used": [
+      "داوری‌ها"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00758",
@@ -12055,8 +12067,13 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "C. Und das Resultat von diesem Allen, wenn Sie schon biszum Resultate sind, ist? —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. و نتیجهٔ این همه، اگر از هم‌اکنون به نتیجه رسیده باشید، چیست؟ —",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Und das Resultat von diesem Allen, wenn Sie schon biszum Resultate sind, ist? —",
+    "terms_used": [
+      "نتیجه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00759",
@@ -12064,8 +12081,18 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "B. Daß der Grund, warum es dieser Generation unmöglichist, zur Wissenschaft zu gelangen, darin liegt, daß sie der An-schauung des unmittelbaren Lebens weder theilhaftig noch em-pfänglich ist. Die höchste Geistes-Operation, zu der sie sich,wo sie noch am Vortrefflichsten ist, empor zu schwingen vermag,ist das Denken, d. h. das aus sich Herauswerfen eines Schat-tens ihres inwendigen Lebens, welchen Schatten sie nun an-schaut, und mit ihm, statt der Sache selber, sich begnügt. Ge-wöhnlich kommt es nicht einmal zu diesem Denken, sondern esbleibt gar nur bei dem Phantasiren, d. h. bei dem willkührlichenErschaffen von Schatten aus dem Elemente der gegebenen Schat-tenwelt überhaupt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. اینکه بنیادِ این امر که برای این نسل ناممکن است به علم دست یابد، در این نهفته است که این نسل نه بهره‌ای از شهود زندگیِ بی‌واسطه دارد و نه پذیرای آن است. بالاترین عملِ روح که این نسل، حتی در درخشان‌ترین حالتِ خود، یارای آن است که به سوی آن بال بگشاید، همانا تفکر است، یعنی بیرون‌افکندنِ سایه‌ای از زندگی درونیِ خود از درونِ خویش، که این سایه را اکنون شهود می‌کند و به جای خودِ امرِ واقع، به آن قناعت می‌ورزد. معمولاً کار حتی به این تفکر نیز نمی‌آید، بلکه تنها به خیال‌پردازی، یعنی آفرینشِ خودسرانهٔ سایه‌ها از عنصرِ جهانِ سایه‌وارِ داده‌شده به طور کلی، بسنده می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Daß der Grund, warum es dieser Generation unmöglichist, zur Wissenschaft zu gelangen, darin liegt, dass sie der An-schauung des unmittelbaren Lebens weder theilhaftig noch em-pfänglich ist. Die höchste Geistes-Operation, zu der sie sich,wo sie noch am Vortrefflichsten ist, empor zu schwingen vermag,ist das Denken, d. h. das aus sich Herauswerfen eines Schat-tens ihres inwendigen Lebens, welchen Schatten sie nun an-schaut, und mit ihm, statt der Sache selber, sich begnügt. Ge-wöhnlich kommt es nicht einmal zu diesem Denken, sondern esbleibt gar nur bei dem Phantasiren, d. h. bei dem willkührlichenErschaffen von Schatten aus dem Elemente der gegebenen Schat-tenwelt überhaupt.",
+    "terms_used": [
+      "بنیاد",
+      "علم",
+      "شهود",
+      "روح",
+      "تفکر",
+      "شهود می‌کند"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00760",
@@ -12073,8 +12100,16 @@
     "work": "FNW3",
     "edition_ref": "S. 259",
     "de": "C. Diese Anschauung des unmittelbaren Lebens fehlte aber, nach Ihnen, auch der gesammten Vorwelt, so lange, bis sieendlich in Kant zur Wirklichkeit und Klarheit gedieh. Und sosehe ich nicht, wie Sie aus diesem Mangel gerade unserer Ge-neration einen Vorwurf machen wollen; noch insbesondere, wieSie diesen Mangel mit dem Erlöschen des Vernunftinstinktes,welchen Sie der Vorwelt lassen, und mit unserer ganzen intel-lectuellen und moralischen Versunkenheit, welche also tief in kei-ner vorhergehenden Zeit gewesen sei, in einen nähern Zusammen-hang bringen wollen. Dies müssen Sie aber gleichwohl thun,wenn man in Ihrer Ansicht der Zeit nicht Lücken finden undGründlichkeit und Bündigkeit an ihr nicht vermissen soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. اما به گفتهٔ شما، این شهودِ زندگیِ بی‌واسطه، کلِ جهانِ پیشین را نیز گم بوده است، تا زمانی که سرانجام در کانت به فعلیت و وضوح راه یافت. و از این رو نمی‌فهمم که چگونه می‌خواهید از این کاستی، دقیقاً نسِلِ ما را سرزنش کنید؛ و به‌ویژه چگونه می‌خواهید این کاستی را با خاموشیِ غریزهٔ عقل، که آن را برای جهانِ پیشین باقی می‌گذارید، و با تمامِ سقوطِ فکری و اخلاقیِ ما — که گویی در هیچ‌یک از زمان‌های پیشین چنین ژرف نبوده است — در پیوندی نزدیک قرار دهید. اما با این حال، اگر نخواهیم در دیدگاهِ شما نسبت به زمان شکافی بیابیم و بنیادین بودن و انسجامِ آن را فاقد بدانیم، باید چنین کنید.",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Diese Anschauung des unmittelbaren Lebens fehlte aber, nach Ihnen, auch der gesammten Vorwelt, so lange, bis sieendlich in Kant zur Wirklichkeit und Klarheit gedieh. Und sosehe ich nicht, wie Sie aus diesem Mangel gerade unserer Ge-neration einen Vorwurf machen wollen; noch insbesondere, wieSie diesen Mangel mit dem Erlöschen des Vernunftinstinktes,welchen Sie der Vorwelt lassen, und mit unserer ganzen intel-lectuellen und moralischen Versunkenheit, welche also tief in kei-ner vorhergehenden Zeit gewesen sei, in einen nähern Zusammen-hang bringen wollen. Dies müssen Sie aber gleichwohl thun,wenn man in Ihrer Ansicht der Zeit nicht Lücken finden undGründlichkeit und Bündigkeit an ihr nicht vermissen soll.",
+    "terms_used": [
+      "شهود",
+      "فعلیت",
+      "عقل",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00761",
@@ -12082,8 +12117,14 @@
     "work": "FNW3",
     "edition_ref": "S. 260",
     "de": "B. Das denke ich auch zu thun. Lassen Sie sich nicht ent-gehen, daß ich unserer Generation nicht bloß die Theilhaftigkeit,worin sie mit der ganzen Vorwelt das gleiche Geschick hat, son-dern auch die unmittelbare Empfänglichkeit für die Anschauungdes Lebens absprach. Die letztere würde ich der Vorwelt garnicht so unbedingt absprechen, indem ich vielmehr dafür halte,daß Kant und die Wissenschaftslehre von dem Volke der Grie-chen, vielleicht auch von den Römern, daß sie im Mittelalter injedem Lande, wo nur die religiöse Superstition nicht gar zudrückend gewesen wäre, ja daß sie noch zu Leibnitzens Zeiten,und ehe Locke, die Encyclopädisten und unsere Eklektiker undPopular-Philosophen das Zeitalter in die Schule genommen hat-ten, würden gefaßt worden sein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. من نیز چنین می‌اندیشم که این کار را انجام دهم. از نظرتان دور مدارید که من نه تنها بهره‌مندی را — که نسلِ ما در آن با کلِ جهانِ پیشین سرنوشتی مشترک دارد — بلکه همچنین پذیرندگیِ بی‌واسطه برای شهودِ زندگی را از نسلِ ما سلب کردم. من هرگز پذیرندگیِ اخیر را به طور مطلق از جهانِ پیشین سلب نمی‌کنم، زیرا بر این باورم که کانت و آموزهٔ دانش از سوی قومِ یونان، و شاید حتی رومیان، و اینکه در قرون وسطی در هر سرزمینی که خرافاتِ دینی چندان سرکوبگر نبوده است، آری، حتی در زمانِ لایبنز، و پیش از آنکه لاک، دایرةالمعارف‌نویسان و مکتبیان و عامه‌پسندفلسفه‌پردازانِ ما عصرِ حاضر را تحتِ آموزشِ خود درآورده باشند، دریافته می‌شدند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Das denke ich auch zu thun. Lassen Sie sich nicht ent-gehen, dass ich unserer Generation nicht bloß die Teilhaftigkeit,worin sie mit der ganzen Vorwelt das gleiche Geschick hat, son-dern auch die unmittelbare Empfänglichkeit für die Anschauungdes Lebens absprach. Die letztere würde ich der Vorwelt garnicht so unbedingt absprechen, indem ich vielmehr dafür halte,dass Kant und die Wissenschaftslehre von dem Volke der Grie-chen, vielleicht auch von den Römern, dass sie im Mittelalter injedem Lande, wo nur die religiöse Superstition nicht gar zudrückend gewesen wäre, ja dass sie noch zu Leibnitzens Zeiten,und ehe Locke, die Encyclopädisten und unsere Eklektiker undPopular-Philosophen das Zeitalter in die Schule genommen hat-ten, würden gefaßt worden sein.",
+    "terms_used": [
+      "شهود",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00762",
@@ -12091,8 +12132,17 @@
     "work": "FNW3",
     "edition_ref": "S. 260",
     "de": "Unsere Generation aber ist der Anschauung des Lebens un-mittelbar nicht empfänglich deßwegen, weil von dem Augenblickihrer ersten Entwicklung an ihr überhaupt alle Anschauung ent-rückt, und sie mit bedachter Kunst von derselben hinweg inSchatten und Nebel getrieben wird, in welcher Fertigkeit ebenunsere Erziehung besteht. Kaum entwickelt sich des Kindes Or-gan zu dem ersten Lallen, und bietet so unserer schon harrendenKunst eine Blöße, so erhält es Worte statt der Dinge, undRedensarten statt der Empfindungen. Bald werden ihm die lau-ten Worte, ein der Anschauung noch immer zu nahe liegendesSchema, in todte Buchstaben verwandelt, bis durch Geläufigkeit auch diese ihre festen Formen verlieren, und die Kinder in einemMeere von ungeformtem Buchstabenelement, als ihrer eigentli-chen Welt, schwimmen, und so die Erziehung schon einen ihrerersten Zwecke erreicht hat. Die höchste Kunst dieser Erziehungist die, ja auf keinem Schatten niederer Potenz den Zögling einenAugenblick verweilen zu lassen, denn das ist Zeitverlust für denZweck der Erziehung, und Faulheit und Stumpfsinn am Zög-linge; sondern ihn schnell zum Schatten des Schattens und zumSchatten wiederum des letztern, und so immer weiter fortzutrei-ben, in welche Fertigkeit zu eilen eben das Genie des Zöglingsbesteht. Auf diese Weise ist denn der Generation nur noch eineNebel- und Schattenwelt, ohne irgend einen sie tragenden Kernvon Anschauung, Wahrheit und Realität übrig geblieben. Diehöheren wissenschaftlichen Bestrebungen derselben aber bestehendarin, die also zu Stande gebrachten Schatten höchster Potenzwiederum zu raffiniren, zu sublimiren und dadurch immer höherzu potenziren, und sodann diese Educte unter einander zu be-gatten, daß eine wo möglich von aller Wahrheit und Realitätganz reine Nebelwelt aus ihnen erzeugt werde; welches Geschäftfreilich in's Unendliche fortgesetzt werden kann, dennoch aber nie-mals der beabsichtigte Zweck, eine von Wahrheit ganz reine Ne-belwelt zu erhalten, ganz erreicht werden wird. Es giebt wackere,obwohl schlechtberichtete Männer in Deutschland, welche die Wis-senschaftslehre für eine hohe Meisterin halten in dieser, den Nebelzu sublimiren, und die ihr darum, aus einem dunkeln Gefühle,es müsse nicht so sein, von Herzen abgeneigt sind. Ich ehreund liebe die Quelle dieser Abneigung!",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما نسلِ ما از آن رو مستقیماً پذیرای شهودِ زندگی نیست که از لحظهٔ نخستینِ پرورش‌اش، اساساً هرگونه شهودی از آن ربوده می‌شود و با هنری آگاهانه، از آن به سوی سایه‌ها و مه رانده می‌شود؛ مهارتی که آموزشِ ما دقیقاً در آن خلاصه می‌شود. کودک به محض اینکه اندامِ خویش را برای نخستین واژه‌پردازی‌ها می‌پروراند و بدین‌سان ناحیه‌ای آسیب‌پذیر را در برابرِ هنرِ ازپیش‌کمین‌کردهٔ ما عرضه می‌دارد، به جای اشیاء کلمات را و به جای احساسات سخنان را دریافت می‌کند. دیری نمی‌پجامد که واژه‌های بلند، یعنی طرح‌واره‌ای که هنوز بیش از حد به شهود نزدیک است، به حروفِ مرده تبدیل می‌شوند، تا آنکه از راهِ تداول و روانی، این حروف نیز شکل‌های ثابتِ خود را از دست می‌دهند و کودکان در دریایی از عنصرِ حروفِ بی‌شکل به عنوانِ جهانِ اصیلِ خود شناور می‌شوند، و بدین‌سان آموزش پیش از این به یکی از نخستین مقصودهای خود دست یافته است. بالاترین هنرِ این آموزش آن است که هرگز زائر را حتی برای لحظه‌ای بر هیچ سایه‌ای از مرتبهٔ پایین‌تر متوقف نسازد، زیرا این کار تلف کردنِ وقت برای هدفِ آموزش و مایهٔ تنبلی و کودنی در زائر است؛ بلکه او را با شتاب به سوی سایهٔ سایه و بار دیگر به سوی سایهٔ سایهٔ مؤخر، و بدین‌سان به طور مداوم به جلو براند، مهارتی که شتاب در آن دقیقاً عینِ نبوغِ زائر است. بدین‌ترتیب، برای نسلِ حاضر جز جهانی مه‌آلود و سایه‌وار، بدونِ هیچ‌گونه هستهٔ حامی از شهود، حقیقت و واقعیت، چیز دیگری باقی نمانده است. با این حال، کوشش‌های عالیِ علمیِ این نسل در آن است که سایه‌های حاصل از بالاترین مرتبه را بار دیگر تصفیه و پالایش کنند و از این طریق آن‌ها را پیوسته به مرتبه‌ای بالاتر ارتقا دهند، و سپس این فرآورده‌ها را با یکدیگر جفت‌وجور سازند تا تا حد امکان جهانی مه‌آلود و کاملاً عاری از هرگونه حقیقت و واقعیت از آن‌ها تولید شود؛ کاری که البته می‌توان آن را تا بی‌نهایت ادامه داد، اما با این وجود، هرگز به هدفِ مقصود، یعنی دستیابی به جهانی مه‌آلود که کاملاً از حقیقت پاک شده باشد، به طور کامل دست نخواهد یافت. مردمی دلیر، هرچند بدگزارش‌شده، در آلمان وجود دارند که آموزهٔ دانش را استادِ بلندی در این کارِ پالایشِ مه می‌دانند و از همین رو، بر پایهٔ احساسی تاریک مبنی بر اینکه نباید چنین باشد، از صمیمِ قلب از آن بیزارند. من منشأ این بیزاری را ارج می‌نهم و دوست دارم!",
+    "status": "ai_reviewed",
+    "de_normalized": "Unsere Generation aber ist der Anschauung des Lebens un-mittelbar nicht empfänglich deßwegen, weil von dem Augenblickihrer ersten Entwicklung an ihr überhaupt alle Anschauung ent-rückt, und sie mit bedachter Kunst von derselben hinweg inSchatten und Nebel getrieben wird, in welcher Fertigkeit ebenunsere Erziehung besteht. Kaum entwickelt sich des Kindes Or-gan zu dem ersten Lallen, und bietet so unserer schon harrendenKunst eine Blöße, so erhält es Worte statt der Dinge, undRedensarten statt der Empfindungen. Bald werden ihm die lau-ten Worte, ein der Anschauung noch immer zu nahe liegendesSchema, in todte Buchstaben verwandelt, bis durch Geläufigkeit auch diese ihre festen Formen verlieren, und die Kinder in einemMeere von ungeformtem Buchstabenelement, als ihrer eigentli-chen Welt, schwimmen, und so die Erziehung schon einen ihrerersten Zwecke erreicht hat. Die höchste Kunst dieser Erziehungist die, ja auf keinem Schatten niederer Potenz den Zögling einenAugenblick verweilen zu lassen, denn das ist Zeitverlust für denZweck der Erziehung, und Faulheit und Stumpfsinn am Zög-linge; sondern ihn schnell zum Schatten des Schattens und zumSchatten wiederum des letztern, und so immer weiter fortzutrei-ben, in welche Fertigkeit zu eilen eben das Genie des Zöglingsbesteht. Auf diese Weise ist denn der Generation nur noch eineNebel- und Schattenwelt, ohne irgend einen sie tragenden Kernvon Anschauung, Wahrheit und Realität übrig geblieben. Diehöheren wissenschaftlichen Bestrebungen derselben aber bestehendarin, die also zu Stande gebrachten Schatten höchster Potenzwiederum zu raffiniren, zu sublimiren und dadurch immer höherzu potenziren, und sodann diese Educte unter einander zu be-gatten, dass eine wo möglich von aller Wahrheit und Realitätganz reine Nebelwelt aus ihnen erzeugt werde; welches Geschäftfreilich in's Unendliche fortgesetzt werden kann, dennoch aber nie-mals der beabsichtigte Zweck, eine von Wahrheit ganz reine Ne-belwelt zu erhalten, ganz erreicht werden wird. Es giebt wackere,obwohl schlechtberichtete Männer in Deutschland, welche die Wis-senschaftslehre für eine hohe Meisterin halten in dieser, den Nebelzu sublimiren, und die ihr darum, aus einem dunkeln Gefühle,es müsse nicht so sein, von Herzen abgeneigt sind. Ich ehreund liebe die Quelle dieser Abneigung!",
+    "terms_used": [
+      "شهود",
+      "احساسات",
+      "مرتبه",
+      "واقعیت",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00763",
@@ -12100,8 +12150,15 @@
     "work": "FNW3",
     "edition_ref": "S. 261",
     "de": "Ist es nun ein Wunder, oder kann es anders erfolgen,als daß diejenigen, welche niemals, seitdem sie zum Be-wußtsein gekommen, in irgend einer Region des Wissenssich im Zustande der Anschauung befunden haben, in dieallerhöchste Anschauung, und in den Quellpunkt aller übri-gen, nicht hineinkommen können, sondern in dem, worinsie aufgewachsen sind, und worin sie gelebt haben, im Schattenund Nebel verharren? Wie vermöchten Solche die höchst feinen und tief versteckten Operationen des geistigen Lebens, durch welchez. B. das Sein überhaupt zu Stande kommt, und deren Ein-sicht zur Vernichtung des Seins schlechthin erfordert wird, zubemerken und richtig aufzufassen, welche vielleicht ihr ganzes Le-ben hindurch nicht ein Stuhlbein richtig, und so wie es wahr-haftig da ist, aufgefaßt haben? Sie wissen durchaus gar Nichtsund man hat sie nirgends bis zum Wissen haften lassen, sondernimmer sie fortgetrieben zu einem andern provisorisch in's Gedächt-niß Fassen; wie sollten sie je von dem Wissen selber wissen kön-nen? Eine solche Generation und die Wissenschaft leben in völ-lig entgegengesetzten Elementen; die letztere muthet der ersternnicht etwa Entwickelung, Fortbildung oder dergleichen an, sie mu-thet ihr an, von Neuem geboren zu werden, und dies ist einereine Unmöglichkeit. Gebt ihr dagegen Menschen, die nur ir-gend Etwas recht und genau wissen, weil sie es in lebendigerAnschauung gefaßt und es zu ihrem freien Besitzthum gemachthaben, so befindet sie sich mit diesem schon in dem gemeinsamenElemente; sie haben ein Vermögen, das sie schon wirklich be-sitzen, und welches immer dasselbe bleibt, nur zu erhöhen undbis zu der letzten Stufe, die es erreichen kann, zu steigern; unddiese Steigerung des schon vorhandenen Grundvermögens ist so-gar nicht einmal sehr schwer.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال، آیا جای شگفتی است، یا مگر می‌تواند جور دیگری رخ دهد، که کسانی که هرگز، از هنگامی که به خودآگاهی رسیده‌اند، در هیچ قلمرویی از دانش در وضعیتِ شهود قرار نداشته‌اند، نتوانند به بلندترین شهود و به چشمه‌سارِ همهٔ شهودهای دیگر راه یابند، بلکه در آنچه در آن بالیده‌اند و در آن زیسته‌اند، یعنی در سایه و مه، درنگ کنند؟ چگونه چنین کسانی می‌توانند عملیاتِ بسیار ظریف و عمیقاً پنهانِ زندگیِ روحی را که به واسطهٔ آن‌ها مثلاً هستیِ به‌طور کلی تحقق می‌یابد و بینش به آن‌ها برای انهدامِ محضِ هستی ضرورت دارد، ملاحظه کنند و به‌درستی دریابند؛ کسانی که شاید تمامِ عمرِ خود پایهٔ صندلی‌ای را به‌درستی و چنان‌که به‌راستی وجود دارد، دریافت نکرده‌اند؟ آن‌ها به‌هیچ‌وجه هیچ چیزی نمی‌دانند و کسی آن‌ها را در هیچ‌جا به دانش پایبند نساخته است، بلکه همواره آن‌ها را به سوی امری دیگر به قصدِ حافظه‌سپاریِ موقت رانده است؛ چگونه آن‌ها می‌توانند هرگز از خودِ دانش دانش داشته باشند؟ چنین نسلی و دانش در عناصرِ کاملاً متضادی زندگی می‌کنند؛ دومی از اولی نه توسعه، بالندگی یا امثالِ آن، بلکه از نو زاده شدن را مطالبه می‌کند، و این امری کاملاً محال است. در مقابل، اگر انسان‌هایی را به آن بدهید که تنها هر چیزی را به‌درستی و دقت می‌دانند، زیرا آن را در شهودِ زنده دریافت کرده و به تملکِ آزادِ خود درآورده‌اند، پس دانش با این افراد از همان ابتدا در عنصرِ مشترکی قرار دارد؛ آن‌ها قوه‌ای دارند که هم‌اکنون واقعاً دارا هستند و همواره همان‌می‌ماند، و تنها باید آن را ارتقا داد و تا آخرین مرحله‌ای که می‌تواند به آن برسد، تشدید کرد؛ و این تشدیدِ قوهٔ بنیادیِ موجود حتی چندان هم دشوار نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ist es nun ein Wunder, oder kann es anders erfolgen,als dass diejenigen, welche niemals, seitdem sie zum Be-wußtsein gekommen, in irgend einer Region des Wissenssich im Zustande der Anschauung befunden haben, in dieallerhöchste Anschauung, und in den Quellpunkt aller übri-gen, nicht hineinkommen können, sondern in dem, worinsie aufgewachsen sind, und worin sie gelebt haben, im Schattenund Nebel verharren? Wie vermöchten Solche die höchst feinen und tief versteckten Operationen des geistigen Lebens, durch welchez. B. das Sein überhaupt zu Stande kommt, und deren Ein-sicht zur Vernichtung des Seins schlechthin erfordert wird, zubemerken und richtig aufzufassen, welche vielleicht ihr ganzes Le-ben hindurch nicht ein Stuhlbein richtig, und so wie es wahr-haftig da ist, aufgefaßt haben? Sie wissen durchaus gar Nichtsund man hat sie nirgends bis zum Wissen haften lassen, sondernimmer sie fortgetrieben zu einem andern provisorisch in's Gedächt-niß Fassen; wie sollten sie je von dem Wissen selber wissen kön-nen? Eine solche Generation und die Wissenschaft leben in völ-lig entgegengesetzten Elementen; die letztere muthet der ersternnicht etwa Entwickelung, Fortbildung oder dergleichen an, sie mu-thet ihr an, von Neuem geboren zu werden, und dies ist einereine Unmöglichkeit. Gebt ihr dagegen Menschen, die nur ir-gend Etwas recht und genau wissen, weil sie es in lebendigerAnschauung gefaßt und es zu ihrem freien Besitzthum gemachthaben, so befindet sie sich mit diesem schon in dem gemeinsamenElemente; sie haben ein Vermögen, das sie schon wirklich be-sitzen, und welches immer dasselbe bleibt, nur zu erhöhen undbis zu der letzten Stufe, die es erreichen kann, zu steigern; unddiese Steigerung des schon vorhandenen Grundvermögens ist so-gar nicht einmal sehr schwer.",
+    "terms_used": [
+      "شهود",
+      "هستی",
+      "قوه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00764",
@@ -12109,8 +12166,15 @@
     "work": "FNW3",
     "edition_ref": "S. 262",
     "de": "E. In der Erziehung unserer Generation sonach, zufolge wel-cher sie mit bedachter Kunst von der Wahrheit und Unmittelbar-keit der Anschauung zum bloßen stellvertretenden Schatten hin,und in dieser Schattenwelt immer weiter vorwärts getriebenwird, finden Sie den Grund ihrer Unempfänglichkeit für dieLehre der Wahrheit, für die Wissenschaft!",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، در آموزشِ نسلِ ماست که — بر اساسِ آن، این نسل با هنری آگاهانه از حقیقت و بی‌واسطگیِ شهود به سوی سایهٔ صرفاً نماینده رانده می‌شود و در این جهانِ سایه‌وار پیوسته به پیش رانده می‌شود — شما بنیادِ نابیناییِ آن را در برابرِ آموزهٔ حقیقت، یعنی در برابرِ دانش، می‌یابید!",
+    "status": "ai_reviewed",
+    "de_normalized": "E. In der Erziehung unserer Generation sonach, zufolge wel-cher sie mit bedachter Kunst von der Wahrheit und Unmittelbar-keit der Anschauung zum bloßen stellvertretenden Schatten hin,und in dieser Schattenwelt immer weiter vorwärts getriebenwird, finden Sie den Grund ihrer Unempfänglichkeit für dieLehre der Wahrheit, für die Wissenschaft!",
+    "terms_used": [
+      "شهود",
+      "بنیاد",
+      "حقیقت"
+    ],
+    "review_notes": "اصلاح خطاهای ترجمه و تطابق با واژه‌نامه"
   },
   {
     "id": "FNW3-p00765",
@@ -12118,8 +12182,15 @@
     "work": "FNW3",
     "edition_ref": "S. 262",
     "de": "Ich will Sie nicht bemühen mit der Herleitung der übrigenVersunkenheit der Generation aus diesem Umstande. Denn dadie Eine und ewige Wahrheit das Einzige ist, was die Men-schen zu Einigkeit der Gesinnung verbindet, und dieselben alsEinheit in ihren ewigen Urquell einsenkt; so ist unmittelbar klar,daß, wie die Wahrheit ausgetilgt ist aus dem Geschlechte, undjeder Einzelne nur in seiner selbstgeschaffenen Nebelwelt lebt, nothwendig reine Selbstsucht die einzige Triebfeder des menschli-chen Lebens werden, Bürgersinn aber, Moralität und Religionnothwendig verschwinden müsse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من نمی‌خواهم شما را با استنتاجِ سایرِ ابعادِ غرقه بودنِ این نسل از این امر به زحمت بیندازم. زیرا از آنجا که حقیقتِ واحد و ازلی تنها چیزی است که انسان‌ها را به یگانگیِ گرایش پیوند می‌دهد و آن‌ها را به عنوانِ وحدت در سرچشمهٔ ازلیِ خویش فرومی‌برد، بلافاصله روشن است که چون حقیقت از میانِ این نسل ریشه‌کن شده است و هر فردِ واحد صرفاً در جهانِ مهینِ خودساختهٔ خویش زندگی می‌کند، خودخواهیِ محض ناگزیر به تنها سائقِ زندگیِ انسانی تبدیل می‌شود، اما حسِ شهروندی، اخلاق فردی و دین ناگزیر باید ناپدید گردند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich will Sie nicht bemühen mit der Herleitung der übrigenVersunkenheit der Generation aus diesem Umstande. Denn dadie Eine und ewige Wahrheit das Einzige ist, was die Men-schen zu Einigkeit der Gesinnung verbindet, und dieselben alsEinheit in ihren ewigen Urquell einsenkt; so ist unmittelbar klar,dass, wie die Wahrheit ausgetilgt ist aus dem Geschlechte, undjeder Einzelne nur in seiner selbstgeschaffenen Nebelwelt lebt, nothwendig reine Selbstsucht die einzige Triebfeder des menschli-chen Lebens werden, Bürgersinn aber, Moralität und Religionnothwendig verschwinden müsse.",
+    "terms_used": [
+      "سائق",
+      "وحدت",
+      "اخلاق فردی"
+    ],
+    "review_notes": "اصلاح واژه «نحوةً» و استفاده از «سائق» مطابق واژه‌نامه"
   },
   {
     "id": "FNW3-p00766",
@@ -12127,8 +12198,14 @@
     "work": "FNW3",
     "edition_ref": "S. 263",
     "de": "Wohl aber möchte ich von Ihnen hören, wie aus derselbenUrsache die Erlöschung des Vernunftinstinktes erfolgen möge?",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما دوست دارم از شما بشنوم که خاموشیِ سائقِ عقل چگونه ممکن است از همان علت ناشی شود؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Wohl aber möchte ich von Ihnen hören, wie aus derselbenUrsache die Erlöschung des Vernunftinstinktes erfolgen möge?",
+    "terms_used": [
+      "سائق",
+      "عقل"
+    ],
+    "review_notes": "اصلاح «غريزة عقل» به «سائق عقل» مطابق واژه‌نامه برای Vernunftinstinkt"
   },
   {
     "id": "FNW3-p00767",
@@ -12136,8 +12213,16 @@
     "work": "FNW3",
     "edition_ref": "S. 263",
     "de": "B. Auf folgende Weise. So wie das Wesen der Wissenschaftdarin besteht, daß sie die in unmittelbarer Anschauung gegebeneWahrheit, innerhalb des klaren Bewußtseins, mit besonnenerKunst, nach einer Regel weiter entwickelt und mannigfaltigergestaltet; so besteht das Getriebensein durch den Vernunftinstinktdarin, daß gleichfalls eine in unmittelbarer Anschauung gegebeneWahrheit sich selbst, ohne sichtbares Zuthun des Individuumsund innerhalb des dunkeln Bewußtseins entwickle und fortgestalte,und, da nur im Leben die Realität ruht, so das Leben des In-dividuums ergreife, und in ihm lebe ihr eigenes Leben. Nunist es klar, daß, wo durchaus keine Anschauung, und eben dar-um auch keine Wahrheit ist, keine sich entwickeln könne, eben sowenig innerhalb des dunkeln Bewußtseins, im Wege des Ver-nunftinstinktes, als innerhalb des klaren Bewußtseins, im Wegeder Wissenschaft; daß daher eine Generation ohne Anschauung,so wie sie durchaus ohne Vernunft da ist und lebet, auch ohneden Instinkt der Vernunft leben müsse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. بدین طریق. همچنان که ذاتِ دانش در این امر خلاصه می‌شود که دانش، حقیقتِ داده‌شده در شهودِ بی‌واسطه را، در درونِ خودآگاهیِ روشن، با هنری خردمندانه، بر طبقِ قاعده‌ای بیشتر توسعه می‌دهد و متنوع‌تر می‌سازد؛ رانده‌شدن به واسطهٔ سائقِ عقل نیز در این امر خلاصه می‌شود که به‌نحو مشابهی، حقیقتی داده‌شده در شهودِ بی‌واسطه، بدونِ مداخلهٔ آشکارِ فرد و در درونِ خودآگاهیِ تاریک، خود را توسعه و بالندگی دهد، و از آنجا که واقعیت تنها در زندگی آرمیده است، زندگیِ فرد را دربرگیرد و زندگیِ خودِ خویش را در او زندگی کند. اکنون روشن است که در جایی که اصلاً هیچ شهودی وجود ندارد و دقیقاً به همین دلیل هیچ حقیقتی هم وجود ندارد، هیچ‌چیز نمی‌تواند توسعه یابد؛ نه در درونِ خودآگاهیِ تاریک، از راهِ سائقِ عقل، و نه در درونِ خودآگاهیِ روشن، از راهِ دانش؛ و از این رو، نسلی که بدونِ شهود است، همان‌گونه که کاملاً بدونِ عقل حضور دارد و زندگی می‌کند، ناگزیر باید بدونِ سائقِ عقل نیز زندگی کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Auf folgende Weise. So wie das Wesen der Wissenschaftdarin besteht, dass sie die in unmittelbarer Anschauung gegebeneWahrheit, innerhalb des klaren Bewußtseins, mit besonnenerKunst, nach einer Regel weiter entwickelt und mannigfaltigergestaltet; so besteht das Getriebensein durch den Vernunftinstinktdarin, dass gleichfalls eine in unmittelbarer Anschauung gegebeneWahrheit sich selbst, ohne sichtbares Zuthun des Individuumsund innerhalb des dunkeln Bewußtseins entwickle und fortgestalte,und, da nur im Leben die Realität ruht, so das Leben des In-dividuums ergreife, und in ihm lebe ihr eigenes Leben. Nunist es klar, dass, wo durchaus keine Anschauung, und eben dar-um auch keine Wahrheit ist, keine sich entwickeln könne, eben sowenig innerhalb des dunkeln Bewußtseins, im Wege des Ver-nunftinstinktes, als innerhalb des klaren Bewußtseins, im Wegeder Wissenschaft; dass daher eine Generation ohne Anschauung,so wie sie durchaus ohne Vernunft da ist und lebet, auch ohneden Instinkt der Vernunft leben müsse.",
+    "terms_used": [
+      "ذات",
+      "شهود",
+      "واقعیت",
+      "سائق"
+    ],
+    "review_notes": "اصلاح Vernunftinstinkt به سائقِ عقل"
   },
   {
     "id": "FNW3-p00768",
@@ -12145,8 +12230,16 @@
     "work": "FNW3",
     "edition_ref": "S. 263",
     "de": "Zwar tragen sogar die Schatten und Nebel darin das Zei-chen ihrer Abkunft aus dem Leben, und ihrer Verwandtschaftmit der Realität, daß auch sie durch sich selber, zuweilen mitvieler Agilität und in sehr buntem Gewimmel, sich regen, sichbewegen und sich gestalten; zwar immer innerhalb des dunkelnBewußtseins, und die besonnene Kunst nothwendig ausschließend,indem die Schatten überhaupt nur in der Dunkelheit sich halten,die eintretende Klarheit aber sie zerstören und an ihre Stelle dasWesen setzen würde. In dieser Regsamkeit der Schatten bestehtdas bekannte Phantasiren, auf welches nothwendig die Selbst-denkerei und alle ideale Schöpfung einer solchen Generation be-schränkt bleiben wird. Und so ist denn in der, als Selbstent-wicklung eines Unbekannten im dunkeln Bewußtsein, das schwär- mende Phantasiren dem Antriebe des Vernunftinstinktes ganzgleich; im Wesen aber sind beide gar sehr verschieden: theilsdarin, daß dem letztern Wahrheit, dem erstern Traum und Schat-ten zu Grunde liegt, theils deßhalb, weil das letzte das wirk-liche Leben ergreift und nach sich gestaltet, während das erstenur Theorien gebiert, mit welchem im Leben Ernst zu machen,und dasselbe daran zu setzen, Keiner sich getraut.",
-    "fa": "",
-    "status": "pending"
+    "fa": "البته حتی سایه‌ها و مه نیز از این طریق نشانِ تبارِ خویش از زندگی و خویشاوندی‌شان با واقعیت را بر پیشانی دارند که آن‌ها نیز به واسطهٔ خودشان، گاه با چالاکیِ فراوان و در انبوهی بسیار رنگارنگ، به جنبش درمی‌آیند، حرکت می‌کنند و خود را شکل می‌بخشند؛ البته این امر همواره در درونِ خودآگاهیِ تاریک رخ می‌دهد و هنری خردمندانه را ضرورتاً طرد می‌کند، زیرا سایه‌ها اساساً تنها در تاریکی دوام می‌آورند، اما روشنیِ دررون‌آینده آن‌ها را نابود می‌سازد و به جای آن‌ها ذات را می‌نهد. در این جنبش‌پذیریِ سایه‌هاست که خیال‌پردازیِ مشهور جای دارد، خیالی که خوداندیشی و همهٔ آفرینشِ ایده‌آلِ چنین نسلی ناگزیر به آن محدود خواهد ماند. و بدین‌سان، خیال‌پردازیِ توهم‌آمیز به عنوانِ خودتوسعه‌یابیِ امری ناشناخته در خودآگاهیِ تاریک، کاملاً با سائقِ عقل برابر است؛ اما در ذات، هر دو بسیار با یکدیگر متفاوتند: تا حدی از این رو که بنیادِ دومی حقیقت و بنیادِ اولی رؤیا و سایه است، و تا حدی به این دلیل که دومی زندگیِ واقعی را دربرمی‌گیرد و آن را مطابق با خود شکل می‌دهد، در حالی که اولی تنها نظریاتی می‌آفریند که هیچ‌کس جرئت نمی‌کند در زندگی آن‌ها را جدی بگیرد و زندگیِ خود را بر سرِ آن‌ها بگذارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zwar tragen sogar die Schatten und Nebel darin das Zei-chen ihrer Abkunft aus dem Leben, und ihrer Verwandtschaftmit der Realität, dass auch sie durch sich selber, zuweilen mitvieler Agilität und in sehr buntem Gewimmel, sich regen, sichbewegen und sich gestalten; zwar immer innerhalb des dunkelnBewußtseins, und die besonnene Kunst nothwendig ausschließend,indem die Schatten überhaupt nur in der Dunkelheit sich halten,die eintretende Klarheit aber sie zerstören und an ihre Stelle dasWesen setzen würde. In dieser Regsamkeit der Schatten bestehtdas bekannte Phantasiren, auf welches nothwendig die Selbst-denkerei und alle ideale Schöpfung einer solchen Generation be-schränkt bleiben wird. Und so ist denn in der, als Selbstent-wicklung eines Unbekannten im dunkeln Bewußtsein, das schwär- mende Phantasiren dem Antriebe des Vernunftinstinktes ganzgleich; im Wesen aber sind beide gar sehr verschieden: theilsdarin, dass dem letztern Wahrheit, dem erstern Traum und Schat-ten zu Grunde liegt, theils deßhalb, weil das letzte das wirk-liche Leben ergreift und nach sich gestaltet, während das erstenur Theorien gebiert, mit welchem im Leben Ernst zu machen,und dasselbe daran zu setzen, Keiner sich getraut.",
+    "terms_used": [
+      "واقعیت",
+      "ذات",
+      "سائق",
+      "بنیاد"
+    ],
+    "review_notes": "اصلاح واژگان کلیدی طبق واژه‌نامه"
   },
   {
     "id": "FNW3-p00769",
@@ -12154,8 +12247,13 @@
     "work": "FNW3",
     "edition_ref": "S. 264",
     "de": "E. Ich hätte hierbei freilich noch eine Frage auf dem Herzen.Jedoch es kommt vielleicht eine noch schicklichere Gelegenheit, die-selbe anzubringen. Jetzt lassen Sie uns nun erst alles Gesagteauf Einheit zurückführen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. در این میان من البته پرسشِ دیگری بر دل دارم. با این حال، شاید فرصتِ مناسب‌تری برای طرحِ آن پیش آید. اکنون بگذارید پیش از هر چیز همهٔ مطالبِ گفته‌شده را به وحدت بازگردانیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Ich hätte hierbei freilich noch eine Frage auf dem Herzen.Jedoch es kommt vielleicht eine noch schicklichere Gelegenheit, die-selbe anzubringen. Jetzt lassen Sie uns nun erst alles Gesagteauf Einheit zurückführen.",
+    "terms_used": [
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00770",
@@ -12163,8 +12261,16 @@
     "work": "FNW3",
     "edition_ref": "S. 264",
     "de": "In der Erziehung der Generation läge somit nach Ihnender Grund aller ihrer Uebel überhaupt, so wie insbesondere derihrer Unempfänglichkeit für klare Vernunftwissenschaft; und zwarin derjenigen Beschaffenheit der Erziehung, daß sie den Zöglingdurchaus nicht in der Anschauung haften und einwurzeln läßt,sondern denselben von ihr hinweg zu Schatten der Worte und zuimmer abgezogenern und von der Realität entfernteren Schattenabstrakter Begriffe treibt. Das Heilmittel würde sonach darinbestehen, daß diese Art der intellectuellen Erziehung ganz undgar abgeschafft würde; ja vielleicht meinen Sie es auch so, daß,wenn einmal intellectuelle Erziehung sein, und diese Etwas be-deuten will, dieselbe gerade den entgegengesetzten Weg einschla-gen, und ihren Zögling zur Anschauung führen, und ihn in der-selben recht befestigen und einwurzeln lassen solle. Auf dieseWeise werde an das Geschlecht wiederum Wahrheit gelangen füreine mögliche instinktartige Entwicklung; so wie Fertigkeit, mitdem Organe für Wahrheit, mit der Anschauung, frei zu waltenfür wissenschaftliche Entwicklung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، به زعم شما، بنیاد تمامی بدی‌های این نسل به‌طور کل، و به‌ویژه عدم استعداد آن برای شناخت روشن عقلانی، در پرورش این نسل نهفته است؛ و این امر دقیقاً در همان ویژگی پرورش قرار دارد که به هیچ وجه نمی‌گذارد آموزنده در شهود درآویزد و ریشه دواند، بلکه او را از شهود دور کرده و به سوی سایه‌های واژگان و سایه‌های انتزاعی مفهوم‌هایی که روزبه‌روز انتزاعی‌تر و از واقعیت دورترند، می‌راند. پس درمان در این خواهد بود که این نوع پرورش عقلانی کاملاً و تماماً برچیده شود؛ حتی شاید منظور شما نیز چنین باشد که اگر قرار است پرورش عقلانی وجود داشته باشد و این امر معنایی داشته باشد، این پرورش باید دقیقاً راه مخالف را در پیش گیرد، و آموزندهٔ خود را به سوی شهود رهنمون شود و او را درست در درون آن مستحکم سازد و بگذارد که ریشه دواند. از این طریق، حقیقت بار دیگر برای یک توسعهٔ غریزه‌مانندِ ممکن، به نوع بشر خواهد رسید؛ همچنان که مهارت آزادانه عمل کردن با اندام حقیقت، یعنی با شهود، برای توسعهٔ علمی نیز حاصل خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "In der Erziehung der Generation läge somit nach Ihnender Grund aller ihrer Uebel überhaupt, so wie insbesondere derihrer Unempfänglichkeit für klare Vernunftwissenschaft; und zwarin derjenigen Beschaffenheit der Erziehung, dass sie den Zöglingdurchaus nicht in der Anschauung haften und einwurzeln läßt,sondern denselben von ihr hinweg zu Schatten der Worte und zuimmer abgezogenern und von der Realität entfernteren Schattenabstrakter Begriffe treibt. Das Heilmittel würde sonach darinbestehen, dass diese Art der intellektuellen Erziehung ganz undgar abgeschafft würde; ja vielleicht meinen Sie es auch so, dass,wenn einmal intellektuelle Erziehung sein, und diese Etwas be-deuten will, dieselbe gerade den entgegengesetzten Weg einschla-gen, und ihren Zögling zur Anschauung führen, und ihn in der-selben recht befestigen und einwurzeln lassen solle. Auf dieseWeise werde an das Geschlecht wiederum Wahrheit gelangen füreine mögliche instinktartige Entwicklung; so wie Fertigkeit, mitdem Organe für Wahrheit, mit der Anschauung, frei zu waltenfür wissenschaftliche Entwicklung.",
+    "terms_used": [
+      "شهود",
+      "واقعیت",
+      "عقل",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00771",
@@ -12172,8 +12278,11 @@
     "work": "FNW3",
     "edition_ref": "S. 264",
     "de": "B. So meine ich es.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. من منظورم همین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. So meine ich es.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00772",
@@ -12181,8 +12290,13 @@
     "work": "FNW3",
     "edition_ref": "S. 264",
     "de": "E. Ich fürchte, Sie sind in einen neuen Zirkel gerathen.Wenn die ganze jetzt lebende Generation sammt und sonders fürlebendige Anschauung verdorben ist, wie wollen Sie denn in die-ser Generation Lehrer finden, welche das beginnende Geschlechtin dieser Kunst der Anschauung zu unterrichten vermöchten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. من می‌ترسم که شما در چرخهٔ تازه‌ای افتاده باشید. اگر سراسر نسل کنونی، همگی با هم، برای شهود زنده تباه شده‌اند، پس چگونه می‌خواهید در این نسل آموزگارانی بیابید که توانایی داشته باشند نسل نوخاسته را در این هنر شهود آموزش دهند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Ich fürchte, Sie sind in einen neuen Zirkel gerathen.Wenn die ganze jetzt lebende Generation sammt und sonders fürlebendige Anschauung verdorben ist, wie wollen Sie denn in die-ser Generation Lehrer finden, welche das beginnende Geschlechtin dieser Kunst der Anschauung zu unterrichten vermöchten?",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00773",
@@ -12190,8 +12304,16 @@
     "work": "FNW3",
     "edition_ref": "S. 265",
     "de": "B. Das ist eben das unendliche Hohe, Große und Siegreichedieses Gedankens, daß diese Kunst nicht gelehrt zu werden be-darf, wie sie denn auch nicht gelehrt werden könnte, sonderndaß nur Leitung nöthig ist, und daß diese Leitung geben, unddie Regeln derselben gar leicht begreifen kann Jedweder, dem esfür die eigene Person an jener Kunst ganz fehlen mag. Die Na-tur des Menschengeschlechtes ist noch nicht versiegt, noch in derWurzel ausgetilgt. Zum Glück werden unsere Kinder noch im-mer so geboren, wie vom Beginn an alle Kinder der Menschengeboren wurden, mit Fähigkeit und Trieb zur Anschauung. Sieselbst begehren die Schattenwelt nicht; nur unsere unselige Kunstist es, die mit ihrem Widerstreben sie in dieselbe treibt. DieseKunst soll wegfallen, und es soll dagegen eine andere eintreten,sie in der Anschauung selber zweckmäßig zu leiten, so daß ihrHaften an der Realität befestigt, und ihre Freiheit, die An-schauung zweckmäßig zu handhaben, entwickelt werde. Es be-darf somit gar keines andern Dinges, als zuvörderst nur derUeberzeugung, daß es sich so verhalte, wie eben auseinander ge-setzt worden; sodann, daß man die Regeln der Kunst, die An-schauung richtig und der natürlichen Ordnung gemäß zu leiten,erlerne; — und diese Regeln zu erlernen ist nicht schwer.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. این دقیقاً همان ویژگی بی‌نهایت والا، بزرگ و پیروزمند این اندیشه است که این هنر نیازی به آموخته شدن ندارد، چنان‌که اصلاً هم نمی‌تواند آموخته شود، بلکه تنها هدایت ضرورت دارد، و هر آن‌کس که شخصاً ممکن است کاملاً فاقد آن هنر باشد، می‌تواند این هدایت را اعطا کند و قواعد آن را به آسانی تمام درک نماید. طبیعت نوع بشر هنوز خشکیده نشده و هنوز در ریشه ریشه‌کن نگشته است. خوشبختانه کودکان ما همچنان همواره چنان متولد می‌شوند که از همان ابتدا همهٔ کودکان انسان متولد شده‌اند: با توانایی و سائق به سوی شهود. خود آن‌ها خواهان دنیای سایه‌ها نیستند؛ تنها هنر شوم ماست که با مقاومت خود آن‌ها را به درون آن می‌راند. این هنر باید کنار گذاشته شود، و در عوض هنر دیگری باید جایگزین شود تا آن‌ها را به گونه‌ای هدفمند در خود شهود هدایت کند، به طوری که درآویختن آن‌ها به واقعیت مستحکم گردد، و آزادی آن‌ها برای به‌کارگیری هدفمند شهود توسعه یابد. بنابراین، به هیچ چیز دیگری نیاز نیست، جز نخست تنها این باور که اوضاع همان‌گونه است که اکنون تبیین شد؛ و سپس این که آدم قواعد هنر هدایت درست شهود و مطابق با نظم طبیعی را فرا گیرد؛ — و فراگرفتن این قواعد دشوار نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Das ist eben das unendliche Hohe, Große und Siegreichedieses Gedankens, dass diese Kunst nicht gelehrt zu werden be-darf, wie sie denn auch nicht gelehrt werden könnte, sonderndass nur Leitung nöthig ist, und dass diese Leitung geben, unddie Regeln derselben gar leicht begreifen kann Jedweder, dem esfür die eigene Person an jener Kunst ganz fehlen mag. Die Na-tur des Menschengeschlechtes ist noch nicht versiegt, noch in derWurzel ausgetilgt. Zum Glück werden unsere Kinder noch im-mer so geboren, wie vom Beginn an alle Kinder der Menschengeboren wurden, mit Fähigkeit und Trieb zur Anschauung. Sieselbst begehren die Schattenwelt nicht; nur unsere unselige Kunstist es, die mit ihrem Widerstreben sie in dieselbe treibt. DieseKunst soll wegfallen, und es soll dagegen eine andere eintreten,sie in der Anschauung selber zweckmäßig zu leiten, so dass ihrHaften an der Realität befestigt, und ihre Freiheit, die An-schauung zweckmäßig zu handhaben, entwickelt werde. Es be-darf somit gar keines andern Dinges, als zuvörderst nur derUeberzeugung, dass es sich so verhalte, wie eben auseinander ge-setzt worden; sodann, dass man die Regeln der Kunst, die An-schauung richtig und der natürlichen Ordnung gemäß zu leiten,erlerne; — und diese Regeln zu erlernen ist nicht schwer.",
+    "terms_used": [
+      "سائق",
+      "شهود",
+      "واقعیت",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00774",
@@ -12199,8 +12321,13 @@
     "work": "FNW3",
     "edition_ref": "S. 265",
     "de": "C. Hoffen Sie die Generation auch nur des Erstern zu über-führen, daß es also sei? Hoffen Sie dieselbe von der unbeding-ten Werthschätzung dessen, worin allein sie geistiges Talent undWissenschaft setzt, jener Fertigkeit nämlich, zu abgezogenern Schat-ten von den einfachern herauf zu steigen, jemals zurückzubringen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. آیا امید دارید که دست‌کم نسل نخست را متقاعد کنید که اوضاع چنین است؟ آیا امید دارید که این نسل را هرگز از ارزیابی بی‌قیدوشرط آنچه استعدادی ذهنی و علم را منحصراً در آن می‌نهد — یعنی همان مهارت صعود کردن به سوی سایه‌های انتزاعی از طریق سایه‌های ساده‌تر — بازگردانید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Hoffen Sie die Generation auch nur des Erstern zu über-führen, dass es also sei? Hoffen Sie dieselbe von der unbeding-ten Werthschätzung dessen, worin allein sie geistiges Talent undWissenschaft setzt, jener Fertigkeit nämlich, zu abgezogenern Schat-ten von den einfachern herauf zu steigen, jemals zurückzubringen?",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00775",
@@ -12208,8 +12335,11 @@
     "work": "FNW3",
     "edition_ref": "S. 265",
     "de": "B. Ob zu hoffen war, oder nicht zu hoffen, darüber lassenSie uns ruhig den Erfolg abwarten. Gesagt, und durch Sa-gen versucht, muß es doch einmal werden; denn dieses ist dasletzte Mittel, den gegenwärtigen Kulturstand vom Untergange zuretten; und zum Glück sage dieses Letztere wenigstens ich nichtallein, und nicht zuerst, sondern es ist schon gesagt, und ihnenlaut in die Ohren gerufen worden. Auch hier ist es wiederumdie deutsche Nation, welcher der erste Urheber des Vorschlagsangehört, welcher zuerst der Vortrag gemacht worden, welcher noch unter allen übrigen europäischen Nationen die nöthige Selbst-besinnung und Selbstverläugnung, so wie andern Theils die er-forderliche Gelehrigkeit am Ersten sich zutrauen läßt. Und soheißt es hier abermals: rettet nicht der Deutsche den Kulturstandder Menschheit, so wird kaum eine andere europäische Nationihn retten. Wird er aber nicht gerettet, und durch dieses ihmeinzig übrige Zwischenmittel zum höhern und absoluten Heilmit-tel, der Wissenschaft, herauf gerettet, so versinkt der zweitemenschliche Kulturstand eben so in Trümmer, wie der erste inTrümmer versank, und es ist die Frage, ob nach Jahrtausendenneue Kultur entstehen, und ob auch diese wiederum zu Grundegehen, oder würdiger sich behaupten werde, als ihre beiden be-kannten Vorgängerinnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. چه جای امیدواری باشد یا نباشد، بگذارید آرام بنشینیم و منتظر نتیجه بمانیم. با این حال، باید سخن گفت و از طریق سخن گفتن آزمود؛ زیرا این آخرین راه نجات وضعیت کنونی فرهنگ از نابودی است؛ و خوشبختانه دست‌کم من این آخرین را نه به‌تنهایی و نه نخستین بار می‌گویم، بلکه این سخن پیش‌تر گفته شده و با صدای بلند به گوش‌هایشان فریاد کشیده شده است. در اینجا نیز باز این ملت آلمان است که نخستین بنیان‌گذار این پیشنهاد به آن تعلق دارد، پیشنهادی که نخست به آن عرضه شده و پیش از همهٔ دیگر ملت‌های اروپایی، خود را سزاوار خودآگاهی و خودانکاری لازم و از سوی دیگر نیازمند آمادگی لازم برای یادگیری می‌داند. و در اینجا باز گفته می‌شود: اگر آلمان وضعیت فرهنگ بشریت را نجات ندهد، هیچ ملت اروپایی دیگری به دشواری قادر خواهد بود آن را نجات دهد. امّا اگر این وضعیت نجات نیابد، و از طریق این تنها وسیلهٔ واسطه‌ای باقیمانده به سوی درمان عالی‌تر و مطلق یعنی علم بالا کشیده نشود، دومین وضعیت فرهنگ انسانی نیز همچون اولی در آوارها فرو خواهد پاشید، و این پرسش مطرح است که آیا پس از هزاره‌ها فرهنگ تازه‌ای پدید خواهد آمد، و آیا این فرهنگ نیز بار دیگر نابود خواهد شد، یا خود را شایسته‌تر از دو پیشینی شناخته‌شده‌اش حفظ خواهد کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ob zu hoffen war, oder nicht zu hoffen, darüber lassenSie uns ruhig den Erfolg abwarten. Gesagt, und durch Sa-gen versucht, muß es doch einmal werden; denn dieses ist dasletzte Mittel, den gegenwärtigen Kulturstand vom Untergange zuretten; und zum Glück sage dieses Letztere wenigstens ich nichtallein, und nicht zuerst, sondern es ist schon gesagt, und ihnenlaut in die Ohren gerufen worden. Auch hier ist es wiederumdie deutsche Nation, welcher der erste Urheber des Vorschlagsangehört, welcher zuerst der Vortrag gemacht worden, welcher noch unter allen übrigen europäischen Nationen die nöthige Selbst-besinnung und Selbstverläugnung, so wie andern Teils die er-forderliche Gelehrigkeit am Ersten sich zutrauen läßt. Und soheißt es hier abermals: rettet nicht der Deutsche den Kulturstandder Menschheit, so wird kaum eine andere europäische Nationihn retten. Wird er aber nicht gerettet, und durch dieses ihmeinzig übrige Zwischenmittel zum höhern und absoluten Heilmit-tel, der Wissenschaft, herauf gerettet, so versinkt der zweitemenschliche Kulturstand eben so in Trümmer, wie der erste inTrümmer versank, und es ist die Frage, ob nach Jahrtausendenneue Kultur entstehen, und ob auch diese wiederum zu Grundegehen, oder würdiger sich behaupten werde, als ihre beiden be-kannten Vorgängerinnen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00776",
@@ -12217,8 +12347,11 @@
     "work": "FNW3",
     "edition_ref": "S. 266",
     "de": "C. Genug der Einschärfungen! Bleiben wir beim Vorlie-genden: — Sie seien nicht der Einzige und auch nicht der Erste,der dies sage? Wie habe ich das zu verstehen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. تأکیدها بس است! به همین مورد پیش‌رو بپردازیم: — این که شما نه تنها فرد منحصرید و نه نخستین کسی که این را می‌گوید؟ این را چگونه باید بفهمم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "C. Genug der Einschärfungen! Bleiben wir beim Vorlie-genden: — Sie seien nicht der Einzige und auch nicht der Erste,der dies sage? Wie habe ich das zu verstehen?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00777",
@@ -12226,8 +12359,13 @@
     "work": "FNW3",
     "edition_ref": "S. 266",
     "de": "B. Ich sage noch mehr; ich sage, daß diese Kunst, die An-schauung der Zöglinge zu leiten, schon in ihrem Grundrisse ziem-lich vollständig dem Publikum vorgelegt worden, und irgendwofleißig getrieben werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. من حتی بیشتر می‌گویم؛ من می‌گویم که این هنر هدایت شهود آموزندگان، از پیش در طرح کلی‌اش به شکلی نسبتاً کامل به عموم عرضه شده و در جایی با کوشایی پیگیری می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Ich sage noch mehr; ich sage, dass diese Kunst, die An-schauung der Zöglinge zu leiten, schon in ihrem Grundrisse ziem-lich vollständig dem Publikum vorgelegt worden, und irgendwofleißig getrieben werde.",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00778",
