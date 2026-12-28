@@ -12623,8 +12623,13 @@
     "work": "FNW3",
     "edition_ref": "S. 272",
     "de": "B. Allerdings. Man hat gar viel von Nationalerziehung ge-sprochen, ehe es eine Erziehungskunst gab. Diese haben wirnun; gebt sie den Bürgern, und Ihr werdet zugleich eine Na- tion erhalten, und diese Erziehung wird im höchsten Sinne desWortes als Nationalerziehung sich bewährt haben. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. بی‌شک. پیش از آنکه هنرِ تربیتی وجود داشته باشد، بسیار از «تربیت ملی» سخن گفته شده است. ما اکنون این هنر را داریم؛ آن را به شهروندان ارانی[ورانید]، و در همان حال یک ملت به دست خواهید آورد، و این تربیت در بالاترین معنای کلمه به عنوانِ تربیت ملی به اثبات خواهد رسید. —",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Allerdings. Man hat gar viel von Nationalerziehung ge-sprochen, ehe es eine Erziehungskunst gab. Diese haben wirnun; gebt sie den Bürgern, und Ihr werdet zugleich eine Na- tion erhalten, und diese Erziehung wird im höchsten Sinne desWortes als Nationalerziehung sich bewährt haben. —",
+    "terms_used": [
+      "تربیت ملی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00796",
@@ -12632,8 +12637,14 @@
     "work": "FNW3",
     "edition_ref": "S. 273",
     "de": "E. Wenn also dies geschähe, würden die Menschen zunächstvon ihrem Schwindel, und von allen daraus hervorgehenden La-stern geheilt werden, und überdies Einzelne unter ihnen fähigwerden, die Vernunftwissenschaft und die Vernunftkunst, als diesichern Unterpfänder des regelmäßigen und ununterbrochenen Fort-ganges der Menschheit zu ihrer Bestimmung, sich zum Eigen-thume zu machen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. پس اگر چنین شود، انسان‌ها نخست از سرگیجه‌ی خویش و از تمامی رذائل ناشی از آن شفا خواهند یافت، و علاوه بر این، تک‌تکِ افراد در میان آن‌ها قادر خواهند گشت تا علمِ عقل و هنرِ عقل را، به مثابه‌ی ضمانت‌های مطمئنِ پیشرفتِ منظم و بی‌وقفه‌ی نوع بشر به سوی رسالتِ خویش، از آنِ خود سازند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Wenn also dies geschähe, würden die Menschen zunächstvon ihrem Schwindel, und von allen daraus hervorgehenden La-stern geheilt werden, und überdies Einzelne unter ihnen fähigwerden, die Vernunftwissenschaft und die Vernunftkunst, als diesichern Unterpfänder des regelmäßigen und ununterbrochenen Fort-ganges der Menschheit zu ihrer Bestimmung, sich zum Eigen-thume zu machen?",
+    "terms_used": [
+      "عقل",
+      "رسالت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00797",
@@ -12641,8 +12652,11 @@
     "work": "FNW3",
     "edition_ref": "S. 273",
     "de": "B. Also meine ich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. منظورم همین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Also meine ich.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00798",
@@ -12650,8 +12664,11 @@
     "work": "FNW3",
     "edition_ref": "S. 273",
     "de": "E. Und Sie hoffen, diejenigen, welche an der Spitze derNationen stehen, zu überreden, daß sie auch nur den Gedankeneiner Erziehung ihrer Nation, oder daß sie gar den Entschluß,wirklich das Nöthige für eine solche Erziehung aufzuwenden,fassen sollten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. و شما امیدوارید کسانی را که در رأسِ ملت‌ها قرار دارند، متقاعد سازید که حتی صرفِ اندیشه‌ی تربیتی برای ملتِ خود، یا حتی تصمیم به اینکه واقعاً ملزوماتِ چنین تربیتی را هزینه کنند، اتخاذ نمایند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "E. Und Sie hoffen, diejenigen, welche an der Spitze derNationen stehen, zu überreden, dass sie auch nur den Gedankeneiner Erziehung ihrer Nation, oder dass sie gar den Entschluß,wirklich das Nöthige für eine solche Erziehung aufzuwenden,fassen sollten?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00799",
@@ -12659,8 +12676,11 @@
     "work": "FNW3",
     "edition_ref": "S. 273",
     "de": "B. Wie ich schon oben mich erklärte, über das zu Hoffendeund nicht zu Hoffende mag ich nicht einmal mit mir selber in'sReine kommen; und es ist, unter allen den dunkeln Stellen,die in meinem Wissen noch sonst sein mögen, diese wenigstensdie einzige, die ich mit gutem Bedacht dulde, und in welche ichKlarheit nicht gebracht wissen will.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. چنان‌که پیش‌تر نیز در بالا توضیح دادم، درباره‌ی آنچه امیدبخش است یا امیدبخش نیست، حتی با خودم نیز نمی‌توانم به توافق برسم؛ و در میان تمامی نقاطِ تاریکی که ممکن است در دانشِ من وجود داشته باشد، این دست‌کم تنها نقطه‌ای است که با تدبیرِ نیک آن را تحمل می‌کنم و نمی‌خواهم روشنیِ آن را محقق سازم.",
+    "status": "ai_reviewed",
+    "de_normalized": "B. Wie ich schon oben mich erklärte, über das zu Hoffendeund nicht zu Hoffende mag ich nicht einmal mit mir selber in'sReine kommen; und es ist, unter allen den dunkeln Stellen,die in meinem Wissen noch sonst sein mögen, diese wenigstensdie einzige, die ich mit gutem Bedacht dulde, und in welche ichKlarheit nicht gebracht wissen will.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00800",
@@ -12668,8 +12688,13 @@
     "work": "FNW3",
     "edition_ref": "S. 273",
     "de": "Folgendes aber weiß ich, und kann es bis zur Evidenz ei-nes gewöhnlichen Rechenexempels erheben. Setzen Sie, daß einStaat, der funfzehn Jahre Frieden gehabt hat, und in diesemFrieden Alles, was er diese Jahre über aus seinem Lande nurirgend ziehen, und von andern unentbehrlichen Ausgaben er-sparen konnte, auf die Erhaltung seines Heeres gewendet, wel-ches Heer er, wie sich's treffen kann, nach ausgebrochenem Kriegein der ersten Schlacht total verliert; statt dessen die Hälfte sei-nes Heeres abgedankt, und was die Erhaltung dieser Hälftegekostet haben würde, auf eine Nationalerziehung, wie Pesta-lozzi und ich sie denken, gewendet hätte; so will ich darthun,daß dieser Staat beim Ausbruche des Krieges auch die andereHälfte seines Heeres hätte abdanken können, und daß er da-gegen eine Nation unter die Waffen zu stellen gehabt hätte, welche schlechthin von keiner menschlichen Macht hätte geschlagenwerden können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این را می‌دانم و می‌توانم آن را تا حدِ بدیهیتِ یک مسئله‌ی ساده‌ی حسابگری بالا ببرم: فرض کنید دولتی که پانزده سال صلح داشته است و در طولِ این صلح تمامِ آنچه را که می‌توانست در این سال‌ها از سرزمینِ خود بیرون بکشد و از سایر مخارجِ ضروری پس‌انداز کند، صرفِ حفظِ ارتشِ خود کرده است، ارتشی که ممکن است به گونه‌ای اتفاقی پس از وقوعِ جنگ، در نخستین نبرد به کلی از دست بدهد؛ حال فرض کنید به جای این کار، نیمی از ارتشِ خود را مرخص کرده بود و آنچه را که حفظِ این نیمه هزینه دربرداشته بود، صرفِ تربیتِ ملی می‌کرد، آن‌گونه که پستالوتسی و من می‌اندیشیم؛ در این صورت من اثبات خواهم کرد که این دولت به هنگامِ وقوعِ جنگ می‌توانست نیمه‌ی دیگرِ ارتشِ خود را نیز مرخص کند و در عوض ملتی را زیرِ اسلحه داشته باشد که مطلقاً توسط هیچ قدرتِ بشری‌ای قابلِ شکست دادن نبود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Folgendes aber weiß ich, und kann es bis zur Evidenz ei-nes gewöhnlichen Rechenexempels erheben. Setzen Sie, dass einStaat, der funfzehn Jahre Frieden gehabt hat, und in diesemFrieden Alles, was er diese Jahre über aus seinem Lande nurirgend ziehen, und von andern unentbehrlichen Ausgaben er-sparen konnte, auf die Erhaltung seines Heeres gewendet, wel-ches Heer er, wie sich's treffen kann, nach ausgebrochenem Kriegein der ersten Schlacht total verliert; statt dessen die Hälfte sei-nes Heeres abgedankt, und was die Erhaltung dieser Hälftegekostet haben würde, auf eine Nationalerziehung, wie Pesta-lozzi und ich sie denken, gewendet hätte; so will ich darthun,dass dieser Staat beim Ausbruche des Krieges auch die andereHälfte seines Heeres hätte abdanken können, und dass er da-gegen eine Nation unter die Waffen zu stellen gehabt hätte, welche schlechthin von keiner menschlichen Macht hätte geschlagenwerden können.",
+    "terms_used": [
+      "فرض کنید (Setzen)"
+    ],
+    "review_notes": "اصلاح جزئی تطابق واژگانی با واژه‌نامه برای Setzen"
   },
   {
     "id": "FNW3-p00801",
@@ -12677,8 +12702,13 @@
     "work": "FNW3",
     "edition_ref": "S. 274",
     "de": "E. In der Sache können Sie Recht haben; und da Sie sokeck entschlossen sind, eben zu hoffen, so will ich Sie auch inIhren süßen weltbürgerlichen Träumen nicht weiter stören.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. در اصلِ مطلب حق با شماست؛ و از آنجا که شما این‌قدر گستاخانه و مصمم هستید که امیدوار بمانید، من نیز بیش از این مزاحمِ رؤیاهای شیرینِ جهان‌وطنانه‌ی شما نخواهم شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "E. In der Sache können Sie Recht haben; und da Sie sokeck entschlossen sind, eben zu hoffen, so will ich Sie auch inIhren süßen weltbürgerlichen Träumen nicht weiter stören.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد (Recht به درستی حق ترجمه شده است)"
   },
   {
     "id": "FNW3-p00802",
@@ -12686,8 +12716,13 @@
     "work": "FNW3",
     "edition_ref": "S. 277",
     "de": "Der Hauptzweck aller unten folgenden Vorschläge ist kein ge-ringerer, als der, eine Akademie, die wahrhaft Akademie sei,überhaupt irgendwo erst zu erschaffen. Nur in dem Begriffedieses Zweckes werden die einzelnen Vorschläge verständlich undein organisches Ganze, und nur als ein organisches Ganze kön-nen sie gefaßt und ausgeführt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "غایتِ اصلیِ تمامی پیشنهادهای ذیل، چیزی کمتر از این نیست که آکادمی‌ای را که به معنای واقعی کلمه آکادمی باشد، اصلاً در جایی برای نخستین بار خلق کنیم. تنها در مفهومِ این غایت است که پیشنهادهای منفرد قابلِ فهم و تبدیل به یک کلِ ارگانیک می‌شوند، و تنها به مثابه‌ی یک کلِ ارگانیک است که می‌توان آن‌ها را درک کرد و به اجرا درآورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Hauptzweck aller unten folgenden Vorschläge ist kein ge-ringerer, als der, eine Akademie, die wahrhaft Akademie sei,überhaupt irgendwo erst zu erschaffen. Nur in dem Begriffedieses Zweckes werden die einzelnen Vorschläge verständlich undein organisches Ganze, und nur als ein organisches Ganze kön-nen sie gefaßt und ausgeführt werden.",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00803",
