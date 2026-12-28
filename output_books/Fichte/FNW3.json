@@ -13219,8 +13219,13 @@
     "work": "FNW3",
     "edition_ref": "S. 289",
     "de": "3) Damit hätten wir denn das erste Heft. Wenn ich nunnur allein auf mich und meine Wirksamkeit zu rechnen hätte:so würde dennoch die Fortsetzung nicht lange ausbleiben. Dennich hätte, ausser über die Wissenschaftslehre, über die meine der-malige Schrift sich verbreiten wird, auch noch über meine Ein-leitung in die gesammte Philosophie, die ich für alle Studirendenschon im vorigen Sommerhalbjahr gelesen habe, gar Mancherleizu sagen, das ich mir jetzt vorbehalte: auch wird es über meineangekündigten Uebungen im Bücherlesen, Schreiben, auch münd-lichen Vorträgen Allerlei zu sagen geben. Sodann kann ich,nach den mancherlei Anträgen, die schon bei meinem vorjährigenAufenthalte von benachbarten Professoren, Doctoren u. dgl. anmich geschahen, voraussehen, daß sich sehr bald ein kleines, ausdergleichen Personen bestehendes, Publikum zu Uebungen in derPhilosophie um mich sammeln werde. Diese sollen Aufgabenlösen, und, falls es, wie zu erwarten, lesbar ausfällt, durchden Abdruck derselben in unsern Jahrbüchern bezahlen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) با این حساب، ما دفترچهٔ نخست را خواهیم داشت. اگر من اکنون می‌خواستم تنها روی خودم و اثربخشی‌ام حساب کنم، با این حال ادامهٔ کار چندان به درازا نمی‌کشید. زیرا من، علاوه بر آموزهٔ دانش که نوشتهٔ فعلی من به آن خواهد پرداخت، حرف‌های گوناگونِ دیگری نیز دربارهٔ مقدمه‌ام بر کلِ فلسفه خواهم داشت — که آن را برای همهٔ دانشجویان در همان نیمسالِ تابستانیِ پیشین تدریس کرده‌ام — مطالبی که اکنون آن‌ها را برای خودم محفوظ می‌دارم؛ همچنین دربارهٔ تمرین‌های اعلام‌شده‌ام در زمینهٔ کتاب‌خوانی، نوشتن، و نیز سخنرانی‌های شفاهی، سخنان گوناگونی برای گفتن وجود خواهد داشت. سپس، با توجه به درخواست‌های گوناگونی که هم‌اکنون در جریان اقامتِ سالِ گذشته‌ام از سوی استادانِ همجوار، دکترها و مانندِ آن‌ها به من ارائه شد، می‌توانم پیش‌بینی کنم که بسیار زود مخاطبانِ کوچکی متشکل از چنین اشخاصی برای تمرین‌های فلسفه به گردِ من جمع خواهند شد. این افراد باید مسائل را حل کنند و، در صورتی که کار — چنان‌که انتظار می‌رود — قابلِ خواندن از آب درآید، به واسطهٔ چاپِ آن‌ها در سالنامه‌های ما، هزینه‌اش را بپردازند.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Damit hätten wir denn das erste Heft. Wenn ich nunnur allein auf mich und meine Wirksamkeit zu rechnen hätte:so würde dennoch die Fortsetzung nicht lange ausbleiben. Dennich hätte, ausser über die Wissenschaftslehre, über die meine der-malige Schrift sich verbreiten wird, auch noch über meine Ein-leitung in die gesammte Philosophie, die ich für alle Studirendenschon im vorigen Sommerhalbjahr gelesen habe, gar Mancherleizu sagen, das ich mir jetzt vorbehalte: auch wird es über meineangekündigten Uebungen im Bücherlesen, Schreiben, auch münd-lichen Vorträgen Allerlei zu sagen geben. Sodann kann ich,nach den mancherlei Anträgen, die schon bei meinem vorjährigenAufenthalte von benachbarten Professoren, Doctoren u. dgl. anmich geschahen, voraussehen, dass sich sehr bald ein kleines, ausdergleichen Personen bestehendes, Publikum zu Uebungen in derPhilosophie um mich sammeln werde. Diese sollen Aufgabenlösen, und, falls es, wie zu erwarten, lesbar ausfällt, durchden Abdruck derselben in unsern Jahrbüchern bezahlen.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00837",
@@ -13228,8 +13233,14 @@
     "work": "FNW3",
     "edition_ref": "S. 289",
     "de": "4) Unentbehrlich jedoch ist mir hierbei als Gehülfe der HerrProfessor Mehmel. Dieser besitzt theils diejenige Thätigkeit,Pünktlichkeit und das sorgsame Auge für das Detail, die mirdurchaus abgehen; theils habe ich durch halbjähriges Zusammen-leben mit ihm die feste Ueberzeugung, daß er als eng verbunde-ner, jeder höhern Idee empfänglicher Freund da eingreifen werde,wo ich die Ausführung anderm Geiste überlassen muß. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) با وجود این، در اینجا آقای پروفسور مِهمِل به عنوان دستیار برای من امری است ناگزیر. او از یک سو از آن تحرک، وقت‌شناسی و نگاهِ دقیقی برای جزئیات برخوردار است که من کاملاً از آن‌ها بی‌بهره‌ام؛ از سوی دیگر، به واسطهٔ نیمسال‌ها زندگیِ مشترک با او، این باورِ راسخ را دارم که او به عنوان دوستی پیوندخورده و پذیرایِ هر ایدهٔ عالی‌تری، در آنجا دخالت خواهد کرد که من ناچارم اجرایِ کار را به روحِ دیگری واگذار کنم. —",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Unentbehrlich jedoch ist mir hierbei als Gehülfe der HerrProfessor Mehmel. Dieser besitzt theils diejenige Thätigkeit,Pünktlichkeit und das sorgsame Auge für das Detail, die mirdurchaus abgehen; theils habe ich durch halbjähriges Zusammen-leben mit ihm die feste Ueberzeugung, dass er als eng verbunde-ner, jeder höhern Idee empfänglicher Freund da eingreifen werde,wo ich die Ausführung anderm Geiste überlassen muß. —",
+    "terms_used": [
+      "ایده",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00838",
@@ -13237,8 +13248,13 @@
     "work": "FNW3",
     "edition_ref": "S. 289",
     "de": "Durch dieses Alles hätten wir nun den Anschein, und fallsmeine Bemühungen mir nicht ganz mißlingen, den Anfang einerAkademie; aber wir wären noch so sehr weit davon entfernt,eine akademische Universität zu sein. Darüber haben wirnun vor der Hand uns nicht sehr zu grämen: denn wo wäredenn auch anderwärts eine solche akademische Universität? Un-geachtet des sich allenthalben zeigenden Bestrebens, doch ja alleFächer der Wissenschaft zu besetzen, und durch den Lectionskata-log Vollständigkeit zu documentiren, wird doch allenthalben nurdasjenige Fach, in welchem von ungefähr ein Lehrer ist, der me- thodischen Geist hat, mit Enthusiasmus und Geist, dagegen alleübrigen nur so getrieben, wie ich im Eingange das gewöhnliche aka-demische Studium beschrieben. So wurde in Jena unter Rein-hold und mir nur Philosophie mit Eifer getrieben; ausserdem nochnebenbei Heilkunde unter Hufeland; was sie sonst noch hörten,hörten sie bloß, weil sie mußten. In Halle geht es, soviel mirvon voriger Zeit bewußt ist, nur im philologischen SeminariumWolf's, und sonst nirgends, lebendig zu. In Erlangen war biszu meiner Ankunft bloß die Physik bei Hildebrandt gutwilliggehört worden; alles Uebrige hatten die leidigen testimonia undexamina erzwungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به واسطهٔ همهٔ این‌ها، اکنون ما ظاهرِ یک آکادمی را خواهیم داشت و، در صورتی که تلاش‌هایم کاملاً به شکست نینجامد، آغازِ یک آکادمی را؛ اما ما هنوز بسیار دور از آن خواهیم بود که یک دانشگاهِ آکادمیک باشیم. از این رو، فعلاً نباید چندان غصه بخوریم؛ زیرا در کجایِ دیگر چنین دانشگاهِ آکادمیکی یافت می‌شد؟ علیرغم تلاشی که در همه‌جا نمایان است تا مبادا همهٔ حوزه‌های دانش اشغال نشوند، و تا به واسطهٔ کاتالوگِ دروس کامل بودنِ آن مستند گردد، در همه‌جا تنها همان حوزه‌ای که به طور تصادفی آموزگاری دارایِ روحِ روش‌مند در آن حضور دارد، با اشتیاق و روح دنبال می‌شود، در حالی که همهٔ حوزه‌های دیگر صرفاً همان‌گونه اداره می‌شوند که من در مقدمه، مطالعهٔ آکادمیکِ معمولی را توصیف کردم. بر همین اساس، در ینا زیرِ نظرِ راینهولد و من، تنها فلسفه با اشتیاق دنبال می‌شد؛ علاوه بر آن، در کنارِ آن علمِ طب زیرِ نظرِ هوفلند؛ هر آنچه را که آن‌ها غیر از این می‌شنیدند، صرفاً به این دلیل می‌شنیدند که ناچار بودند. در هاله، تا آنجا که از زمانِ گذشته در خاطرم هست، کار تنها در سمینارِ فیلولوژیِ ولف، و نه هیچ‌جایِ دیگر، به شکلی زنده جریان دارد. در ارلانگن، تا زمانِ ورودِ من، صرفاً فیزیک در نزدِ هیلدبرانت از روی میل شنیده شده بود؛ هر چیزِ دیگری را گواهی‌ها و امتحان‌های ملالت‌بار تحمیل کرده بودند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Durch dieses Alles hätten wir nun den Anschein, und fallsmeine Bemühungen mir nicht ganz mißlingen, den Anfang einerAkademie; aber wir wären noch so sehr weit davon entfernt,eine akademische Universität zu sein. Darüber haben wirnun vor der Hand uns nicht sehr zu grämen: denn wo wäredenn auch anderwärts eine solche akademische Universität? Un-geachtet des sich allenthalben zeigenden Bestrebens, doch ja alleFächer der Wissenschaft zu besetzen, und durch den Lectionskata-log Vollständigkeit zu documentiren, wird doch allenthalben nurdasjenige Fach, in welchem von ungefähr ein Lehrer ist, der me- thodischen Geist hat, mit Enthusiasmus und Geist, dagegen alleübrigen nur so getrieben, wie ich im Eingange das gewöhnliche aka-demische Studium beschrieben. So wurde in Jena unter Rein-hold und mir nur Philosophie mit Eifer getrieben; ausserdem nochnebenbei Heilkunde unter Hufeland; was sie sonst noch hörten,hörten sie bloß, weil sie mußten. In Halle geht es, soviel mirvon voriger Zeit bewußt ist, nur im philologischen SeminariumWolf's, und sonst nirgends, lebendig zu. In Erlangen war biszu meiner Ankunft bloß die Physik bei Hildebrandt gutwilliggehört worden; alles Uebrige hatten die leidigen testimonia undexamina erzwungen.",
+    "terms_used": [
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00839",
@@ -13246,8 +13262,11 @@
     "work": "FNW3",
     "edition_ref": "S. 290",
     "de": "Wir aber werden, wie ich glaube, in kurzer Zeit und ohneviele Mühe auch eine akademische Universität werden, wenn wires nur recht machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما ما، چنان‌که باور دارم، در زمانی کوتاه و بدون زحمتِ فراوان، حتی به یک دانشگاهِ آکادمیک بدل خواهیم شد، به شرط آنکه کار را درست انجام دهیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir aber werden, wie ich glaube, in kurzer Zeit und ohneviele Mühe auch eine akademische Universität werden, wenn wires nur recht machen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00840",
@@ -13255,8 +13274,13 @@
     "work": "FNW3",
     "edition_ref": "S. 290",
     "de": "Ganz unrecht wird es, meines Erachtens, gemacht, wennman, auf jene Vollständigkeit der Fächer ausgehend, nach den —etwa in Meusels gelehrtem Deutschland durch die Menge derSchriften, und durch lobende Recensionen derselben in der allge-meinen Literatur-Zeitung, oder welches Blatt nun eben unsereAuctorität ist, — berühmtesten Namen forscht, und den Mannmit diesem Namen um jeden Preis kauft. Wie es mit dieserMethode uns bisher gelungen, würde, wenn die Jahrbücher inGang kämen, sich gar bald klar ergeben; und in dieser Hoffnungüberhebe ich mich des unangenehmen Geschäftes, hierüber Etwaszu sagen. Nur die allgemeine Bemerkung sei mir erlaubt, daßjedem Zeitgenossen, der nicht einseitig einer besondern Parteifolgt, die übrigen sogar ihrer Existenz nach ignorirend, sondernder einen Blick auf das ganze literarische Deutschland zu werfenvermag, — daß, sage ich, jedem Solchen bekannt ist, daß un-sere Parteisucht und die Gleichgültigkeit des Publikums es ausserwenigen Berühmten, wie die Schlegel, Tiek, Schelling, nichteinmal zu einer ordentlichen Verrufenheit, geschweige denn Be-rühmtheit, hat kommen lassen; und daß alle die vorgeblich be-rühmten Männer, die wir gerufen haben, oder noch rufen könn-ten, für den größten Theil des deutschen Vaterlandes sehr ob-scure Männer sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به گمانِ من، کار کاملاً به خطا می‌رود اگر انسان، با تکیه بر آن کمالِ حوزه‌ها، به دنبالِ نام‌های نامدار بگردد — نام‌هایی که شاید به واسطهٔ انبوهِ نوشته‌ها در «آلمانِ دانشورانهٔ» موزل، و از طریقِ نقدِ تحسین‌آمیزِ آن‌ها در «روزنامهٔ عمومیِ ادبیات»، یا هر برگه‌ای که هم‌اکنون مرجعِ ماست، شناخته شده‌اند — و آن مرد را به هر قیمتی خریداری کند. این که این روش تاکنون چه دستاوردی برای ما داشته است، اگر سالنامه‌ها آغاز به کار می‌کردند، بسیار زود به روشنی هویدا می‌شد؛ و در سایهٔ همین امید است که از کارِ ناخوشایندِ سخن گفتن دربارهٔ این موضوع تن می‌زنم. اجازه دهید تنها این ملاحظهٔ عمومی را مطرح کنم که بر هر هم‌عصری که به شکلی یک‌جانبه پیروِ حزبِ خاصی نیست — که حتی وجودِ حوزه‌های دیگر را نادیده انگارد — بلکه قادر است نگاهی به کلِ آلمانِ ادبی بیندازد، — می‌گویم، بر هر کس چنین چیزی آشکار است که حزبی‌گریِ ما و بی‌تفاوتیِ مخاطبان، کار را به جایی رسانده که جز برای معدود نام‌های نامدار مانندِ اشلگل، تیک، شلینگ، کار حتی به یک بدنامیِ درست‌وحسابی نرسیده، چه رسد به نامداری؛ و اینکه تمامِ آن مردهایِ به اصطلاح نامداری که ما فرا خوانده‌ایم، یا هنوز می‌توانیم فرا بخوانیم، برای بیشترین بخشِ وطنِ آلمانی، مردانی بسیار گمنام هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ganz unrecht wird es, meines Erachtens, gemacht, wennman, auf jene Vollständigkeit der Fächer ausgehend, nach den —etwa in Meusels gelehrtem Deutschland durch die Menge derSchriften, und durch lobende Recensionen derselben in der allge-meinen Literatur-Zeitung, oder welches Blatt nun eben unsereAuctorität ist, — berühmtesten Namen forscht, und den Mannmit diesem Namen um jeden Preis kauft. Wie es mit dieserMethode uns bisher gelungen, würde, wenn die Jahrbücher inGang kämen, sich gar bald klar ergeben; und in dieser Hoffnungüberhebe ich mich des unangenehmen Geschäftes, hierüber Etwaszu sagen. Nur die allgemeine Bemerkung sei mir erlaubt, dassjedem Zeitgenossen, der nicht einseitig einer besondern Parteifolgt, die übrigen sogar ihrer Existenz nach ignorirend, sondernder einen Blick auf das ganze literarische Deutschland zu werfenvermag, — dass, sage ich, jedem Solchen bekannt ist, dass un-sere Parteisucht und die Gleichgültigkeit des Publikums es ausserwenigen Berühmten, wie die Schlegel, Tiek, Schelling, nichteinmal zu einer ordentlichen Verrufenheit, geschweige denn Be-rühmtheit, hat kommen lassen; und dass alle die vorgeblich be-rühmten Männer, die wir gerufen haben, oder noch rufen könn-ten, für den größten Teil des deutschen Vaterlandes sehr ob-scure Männer sind.",
+    "terms_used": [
+      "وجود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00841",
@@ -13264,8 +13288,11 @@
     "work": "FNW3",
     "edition_ref": "S. 291",
     "de": "Um an einem Beispiele meine Gedanken, wie wir nach undnach zur Universität werden können, und was ich für rechte Be-setzung halte, darzulegen, falle ich aus der strengen Gedankenfolge.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای آنکه به واسطهٔ یک نمونه، اندیشه‌هایم را دربارهٔ اینکه چگونه می‌توانیم به تدریج به دانشگاه بدل شویم، و اینکه چه چیزی را انتصابِ درست می‌دانم، تشریح کنم، از سلسله‌مراتبِ دقیقِ اندیشه‌ها بیرون می‌افتم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Um an einem Beispiele meine Gedanken, wie wir nach undnach zur Universität werden können, und was ich für rechte Be-setzung halte, darzulegen, falle ich aus der strengen Gedankenfolge.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00842",
@@ -13273,8 +13300,13 @@
     "work": "FNW3",
     "edition_ref": "S. 291",
     "de": "Ich kenne einen jungen, durchaus nur mir und einigen sei-ner Jugendfreunde bekannten Mann, auf den ich eine ansehn-liche Wette setzen wollte, daß, wenn Se. Excellenz ihm die Er-laubniß und Gelegenheit dazu verschaffen wollten, er vom künf-tigen Semester an uns einen tüchtigen juristischen Lehrer im obenbezeichneten Sinne liefern würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من مردِ جوانی را می‌شناسم که کاملاً و صرفاً برای خودم و برخی از دوستانِ جوانش شناخته‌شده است، و حاضرم روی او شرطِ سنگینی ببندم که اگر اعلی‌حضرت به او اجازه و فرصتِ آن را فراهم سازند، او از نیمسالِ آینده به بعد، آموزگاری توانا در حوزهٔ حق در معنای یادشده به ما عرضه خواهد کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich kenne einen jungen, durchaus nur mir und einigen sei-ner Jugendfreunde bekannten Mann, auf den ich eine ansehn-liche Wette setzen wollte, dass, wenn Se. Excellenz ihm die Er-laubniß und Gelegenheit dazu verschaffen wollten, er vom künf-tigen Semester an uns einen tüchtigen juristischen Lehrer im obenbezeichneten Sinne liefern würde.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "اصلاح واژه juristischen Lehrer به آموزگاری در حوزهٔ حق (مطابق واژه‌نامه برای Recht)."
   },
   {
     "id": "FNW3-p00843",
@@ -13282,8 +13314,16 @@
     "work": "FNW3",
     "edition_ref": "S. 291",
     "de": "Zuerst — um daran zu zeigen, wie ich es zur Bildung vonProfessoren in Erlangen fernerhin zu halten gedenke, — die Ge-schichte seiner Bildung. Er studirte noch nicht 20 Jahr alt inJena die Rechtsgelehrsamkeit und besuchte auch meine Collegia,unbeachtet von mir und meinen übrigen Zuhörern. Ich stellte,zu Ende des Cursus, die Aufgabe an meine Zuhörer, genau undstreng die Gränze zwischen Recht und Moral anzugeben, in Ab-handlungen mit versiegelten Zetteln, worin die Namen der Ver-fasser. Ich erhielt an 15 Abhandlungen, worunter eine, die ineiner präcisen, bestimmten und lebendigen Sprache, den Gegen-stand tief und originell, ohne irgend eine sklavische Anhänglich-keit an meinen Vortrag desselben, erfaßte, und ohne Verhältnißüber die übrigen Abhandlungen, worunter nicht schlechte waren,hervorragte. Ich zergliederte diese Abhandlung vor einem Audi-torium von mehreren hundert Studirenden, eröffnete den ver-siegelten Zettel, nannte den Namen Dresler, und wie einelektrischer Schlag ging es durch die ganze Versammlung: Werist dieser, wo ist er? und die Herzen aller Guten waren ihmaufgethan, und hingen von diesem Augenblicke an unabtrennlichan dem seinigen. — Inzwischen war dies der Beschluß meinesLehramtes in Jena; denn während der folgenden Ferien wurdeich, im Verfolge der über meinen Atheismus verhängten Unter-suchung genöthigt, meine Dimission zu geben. Ich mußte auchDresler sich selbst überlassen, und konnte nicht einmal, wieich als Preis versprochen hatte, seine Abhandlung in meinem phi-losophischen Journale abdrucken lassen. Inzwischen war er sichselbst aufgegangen; es war ihm Vertrauen auf sich selber und die Werthachtung und der Umgang aller Ausgezeichneten um ihnher zu Theil geworden; und so hat er selbst, ohne alle weitereNachhülfe von meiner Seite, sich zu demjenigen gemacht, denich heute vor Sr. Excellenz mit Vertrauen nennen darf.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست — برای اینکه از این طریق نشان دهم که در ادامه قصد دارم چگونه به تربیت استادان در ارلانگن بپردازم — سرگذشتِ پرورشِ اوست. او در حالی که هنوز بیست سال نداشت، در ینا علمِ حقوق را فرا می‌گرفت و در درس‌های من نیز شرکت می‌کرد، بی‌آنکه توجهِ من و دیگر شنوندگانم را به خود جلب کند. من در پایانِ دوره، تکلیفی به شنوندگانم واگذار کردم تا دقیق و موشکافانه مرز میانِ حق و اخلاق را در مقالاتی با برگه‌های مهر و موم‌شده که نامِ نویسندگان در آن‌ها بود، مشخص کنند. من نزدیک به ۱۵ مقاله دریافت کردم که در میان آن‌ها مقاله‌ای بود که با زبانی دقیق، معین و زنده، موضوع را عمیقاً و به شیوه‌ای اصیل، بدونِ هیچ‌گونه وابستگیِ برده‌وار به تقریرِ من از آن، درک کرده بود و بدونِ مقایسه با سایرِ مقالات که چندان هم بد نبودند، برجستگی داشت. من این مقاله را در برابرِ تالاری از چندین صد دانشجو واشکافی کردم، برگه‌ی مهر و موم‌شده را گشودم، نامِ درسلر را بر زبان رراندم، و همچون جرقه‌ای الکتریکی از میانِ سراسرِ این اجتماع گذشت: او کیست، کجاست؟ و دلِ همه نیکان به روی او گشوده شد، و از این لحظه به بعد جدایی‌ناپذیر به او دل بستند. — در این میان، این پایانِ کارِ استادیِ من در ینا بود؛ زیرا در جریانِ تعطیلاتِ پس از آن، در پیِ بازجوییِ اقامه‌شده پیرامونِ بی‌خداییِ من، ناچار شدم استعفای خود را تقدیم کنم. من همچنین ناچار شدم درسلر را به حالِ خود رها کنم و حتی نتوانستم، چنان‌که به عنوانِ جایزه وعده داده بودم، مقاله‌ی او را در نشریه‌ی فلسفیِ خود به چاپ برسانم. در این میان، او بر خود آشکار گشته بود؛ اعتماد به نفس و همچنین ارج‌گذاری و معاشرت با همه‌ی برجستگانِ پیرامونِ خود نصیبش شده بود؛ و بدین‌سان او خود، بدونِ هیچ‌گونه مددِ دیگری از سوی من، خویشتن را به همان کسی بدل ساخت که من امروز با اطمینان می‌توانم در برابرِ حضورِ عالی‌جناب نام ببرم.",
+    "status": "ai_draft",
+    "de_normalized": "Zuerst — um daran zu zeigen, wie ich es zur Bildung vonProfessoren in Erlangen fernerhin zu halten gedenke, — die Ge-schichte seiner Bildung. Er studirte noch nicht 20 Jahr alt inJena die Rechtsgelehrsamkeit und besuchte auch meine Collegia,unbeachtet von mir und meinen übrigen Zuhörern. Ich stellte,zu Ende des Cursus, die Aufgabe an meine Zuhörer, genau undstreng die Gränze zwischen Recht und Moral anzugeben, in Ab-handlungen mit versiegelten Zetteln, worin die Namen der Ver-fasser. Ich erhielt an 15 Abhandlungen, worunter eine, die ineiner präcisen, bestimmten und lebendigen Sprache, den Gegen-stand tief und originell, ohne irgend eine sklavische Anhänglich-keit an meinen Vortrag desselben, erfaßte, und ohne Verhältnißüber die übrigen Abhandlungen, worunter nicht schlechte waren,hervorragte. Ich zergliederte diese Abhandlung vor einem Audi-torium von mehreren hundert Studirenden, eröffnete den ver-siegelten Zettel, nannte den Namen Dresler, und wie einelektrischer Schlag ging es durch die ganze Versammlung: Werist dieser, wo ist er? und die Herzen aller Guten waren ihmaufgethan, und hingen von diesem Augenblicke an unabtrennlichan dem seinigen. — Inzwischen war dies der Beschluß meinesLehramtes in Jena; denn während der folgenden Ferien wurdeich, im Verfolge der über meinen Atheismus verhängten Unter-suchung genöthigt, meine Dimission zu geben. Ich mußte auchDresler sich selbst überlassen, und konnte nicht einmal, wieich als Preis versprochen hatte, seine Abhandlung in meinem phi-losophischen Journale abdrucken lassen. Inzwischen war er sichselbst aufgegangen; es war ihm Vertrauen auf sich selber und die Werthachtung und der Umgang aller Ausgezeichneten um ihnher zu Teil geworden; und so hat er selbst, ohne alle weitereNachhülfe von meiner Seite, sich zu demjenigen gemacht, denich heute vor Sr. Excellenz mit Vertrauen nennen darf.",
+    "terms_used": [
+      "Recht",
+      "Moral",
+      "Geist",
+      "Ich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00844",
@@ -13291,8 +13331,15 @@
     "work": "FNW3",
     "edition_ref": "S. 292",
     "de": "Würde wohl Dresler ohne diesen Vorgang sich so ent-wickelt haben, wie er es hat? Dies sei die erste Bemerkunghiebei. Und die zweite: Dresler war Jurist und ist es geblie-ben. Er hat bloß seine Wissenschaft mit philosophischem Geistedurchdrungen und erfaßt; wie denn meine öffentliche Wirksam-keit niemals darauf ausgegangen ist, noch je darauf ausgehenwird, nur mich und mein System zu wiederholen, sondern Je-dem nur zur Ansicht desjenigen Faches, das ihn eben anzieht,im Geiste jenes Systems zu verhelfen. — Das wird denn hof-fentlich auch in Erlangen also fortgehen; und so werden sichunmittelbar bei uns von selber geistvolle Bearbeiter aller wissen-schaftlichen Fächer bilden, welche festzuhalten sehr rathsam seinwird. Seit dieser Zeit hat dieser Dresler eine Organono-mie der gesammten Rechtslehre geschrieben, die voll Geist ist;auch eine sehr tief greifende Prüfung des KleinschrodschenEntwurfes zu einem Criminal-Gesetzbuche füe Bayern. Ichwüßte durchaus keinen der sogenannten philosophisch-juristischenSchriftsteller, der mit ihm zu vergleichen wäre. Ich besitze dieseBücher, habe sie aber nicht hier, ausserdem hätte ich sie Sr.Excellenz beigelegt. Bemerkt hat dieselben freilich, ausser mirund einigen Jugendfreunden des Verfassers Niemand; denn siesind ein wenig tief und lassen sich nicht weglesen, wie ein Ro-man. Der Mann ist daher durchaus nicht berühmt, aber ichhoffe, er soll es bei uns werden. Ich meines Ortes habe diesesJuwel mir immer in der Stille aufgehoben, falls ich etwa ein-mal einen Wirkungskreis finden sollte, und nenne es jetzt zu al-lererst vor Sr. Excellenz, herzlich froh, daß es unentdeckt geblie-ben ist. Sodann — von der Weise, wie ich wünsche, daß die-ser Dresler und nach seinem Beispiele hinführo alle jungenMänner in Erlangen angestellt werden. Wir laden ihn ein für'sErste auf ein Jahr, bei uns encyklopädische Vorlesungen überdie Rechtsgelehrsamkeit zu halten. Zu Ende des ersten Semesters giebt er seinem Auditorium Aufgaben, deren schriftliche Lösungenin der Mitte des zweiten bei ihm eingegeben werden; deren besteer, nebst seiner eigenen Rechenschaft über seine Methode undLehre, in den Jahrbüchern abdrucken läßt. Gelingt dies, wie ichhoffe, daß es bei Dresler gelingen werde, so ist er von nunan bei uns bestallter Professor.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا درسلر بدونِ این واقعه می‌توانست چنان که هست بالنده شود؟ این نخستین نکته در این زمینه باشد. و نکته‌ی دوم: درسلر حقوق‌دان بوده و حقوق‌دان باقی مانده است. او صرفاً علمِ خود را با روحِ فلسفی درآمیخته و درک کرده است؛ کما اینکه فعالیتِ عمومیِ من هرگز بر این قرار نگرفته و نخواهد گرفت که تنها خودم و سیستمِ خودم را تکرار کنم، بلکه [هدف این بوده که] به هر کس یاری رسانیم تا آن رشته‌ای را که دقیقاً مجذوبش ساخته، در پرتوِ روحِ آن سیستم به نظاره بنشیند. — امیدواریم این روند در ارلانگن نیز به همین منوال استمرار یابد؛ و بدین ترتیب بلافاصله در نزدِ ما پردازشگرانی صاحبِ روح از تمامیِ رشته‌های علمی به خودیِ خود پرورش خواهند یافت که پایبندی به آن‌ها بسیار توصیه خواهد شد. از آن زمان تاکنون، این درسلر «ارگانون‌شناسیِ» کلِ دانشِ حقوق را نگاشته است که سرشار از روح است؛ و همچنین بررسیِ بسیار عمیقی بر روی پیش‌نویسِ کلین‌شروات برای یک قانونِ جزاییِ بایرن. من اصلاً هیچ‌یک از نویسندگانِ به اصطلاح فلسفی-حقوقی را نمی‌شناسم که قابلِ مقایسه با او باشد. من این کتاب‌ها را در اختیار دارم، اما اینجا نیستند؛ وگرنه آن‌ها را تقدیمِ عالی‌جناب کرده بودم. البته به جز من و برخی از دوستانِ جوانِ نویسنده، هیچ‌کس به آن‌ها توجه نکرده است؛ زیرا آن‌ها اندکی عمیق‌اند و نمی‌توان همچون یک رمان آن‌ها را به سرعت خواند. ازاین‌رو این مرد اصلاً مشهور نیست، اما امیدوارم نزدِ ما چنین شود. منِ به سهمِ خود، همواره این گوهر را در سکوت برای خود حفظ کرده‌ام، مبادا که روزی حوزه‌ی فعالیتی بیابم، و اکنون نخستین بار آن را در حضورِ عالی‌جناب نام می‌برم، و بسیار شادم که دست‌نخورده باقی مانده است. سپس — [سخن] از شیوه‌ای که آرزو دارم این درسلر و به پیروی از او از این پس تمامیِ مردانِ جوان در ارلانگن به کار گماشته شوند. ما او را نخست برای یک سال دعوت می‌کنیم تا درس‌های دایرةالمعارفی درباره‌ی علمِ حقوق در نزدِ ما ارائه دهد. در پایانِ نخستین نیمسال، او تکالیفی به دانشجویانِ خود می‌دهد که پاسخ‌های کتبیِ آن‌ها در اواسطِ نیمسالِ دوم به او تحویل داده می‌شود؛ و بهترینِ آن‌ها را به همراهِ توجیهِ خودش پیرامونِ روش و آموزش‌اش، در سالنامه‌ها به چاپ می‌رساند. اگر این امر چنان‌که امیدوارم در موردِ درسلر با موفقیت همراه باشد، از آن پس او در نزدِ ما استادِ رسمی خواهد بود.",
+    "status": "ai_draft",
+    "de_normalized": "Würde wohl Dresler ohne diesen Vorgang sich so ent-wickelt haben, wie er es hat? Dies sei die erste Bemerkunghiebei. Und die zweite: Dresler war Jurist und ist es geblie-ben. Er hat bloß seine Wissenschaft mit philosophischem Geistedurchdrungen und erfaßt; wie denn meine öffentliche Wirksam-keit niemals darauf ausgegangen ist, noch je darauf ausgehenwird, nur mich und mein System zu wiederholen, sondern Je-dem nur zur Ansicht desjenigen Faches, das ihn eben anzieht,im Geiste jenes Systems zu verhelfen. — Das wird denn hof-fentlich auch in Erlangen also fortgehen; und so werden sichunmittelbar bei uns von selber geistvolle Bearbeiter aller wissen-schaftlichen Fächer bilden, welche festzuhalten sehr rathsam seinwird. Seit dieser Zeit hat dieser Dresler eine Organono-mie der gesammten Rechtslehre geschrieben, die voll Geist ist;auch eine sehr tief greifende Prüfung des KleinschrodschenEntwurfes zu einem Criminal-Gesetzbuche füe Bayern. Ichwüßte durchaus keinen der sogenannten philosophisch-juristischenSchriftsteller, der mit ihm zu vergleichen wäre. Ich besitze dieseBücher, habe sie aber nicht hier, ausserdem hätte ich sie Sr.Excellenz beigelegt. Bemerkt hat dieselben freilich, ausser mirund einigen Jugendfreunden des Verfassers Niemand; denn siesind ein wenig tief und lassen sich nicht weglesen, wie ein Ro-man. Der Mann ist daher durchaus nicht berühmt, aber ichhoffe, er soll es bei uns werden. Ich meines Ortes habe diesesJuwel mir immer in der Stille aufgehoben, falls ich etwa ein-mal einen Wirkungskreis finden sollte, und nenne es jetzt zu al-lererst vor Sr. Excellenz, herzlich froh, dass es unentdeckt geblie-ben ist. Sodann — von der Weise, wie ich wünsche, dass die-ser Dresler und nach seinem Beispiele hinführo alle jungenMänner in Erlangen angestellt werden. Wir laden ihn ein für'sErste auf ein Jahr, bei uns encyklopädische Vorlesungen überdie Rechtsgelehrsamkeit zu halten. Zu Ende des ersten Semesters giebt er seinem Auditorium Aufgaben, deren schriftliche Lösungenin der Mitte des zweiten bei ihm eingegeben werden; deren besteer, nebst seiner eigenen Rechenschaft über seine Methode undLehre, in den Jahrbüchern abdrucken läßt. Gelingt dies, wie ichhoffe, dass es bei Dresler gelingen werde, so ist er von nunan bei uns bestallter Professor.",
+    "terms_used": [
+      "Recht",
+      "Geist",
+      "System"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00845",
@@ -13300,8 +13347,13 @@
     "work": "FNW3",
     "edition_ref": "S. 293",
     "de": "So sollte es nun, meines Erachtens, mit allen in das aka-demische Lehramt erst Eintretenden, bei uns oder Andern Gezo-genen ohne Ausnahme gehalten werden. Jeder liest ein Jahrzur Probe; und ohne eigene Rechenschaft und gelungene Probenseiner Schüler zu den Jahrbüchern geliefert zu haben, wird Keinerpermanenter Professor.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به نظرِ من، اکنون باید با تمامِ کسانی که برای نخستین بار به مقامِ استادیِ آکادمیک وارد می‌شوند، چه در نزدِ ما و چه آنان که از جاهای دیگر آورده شده‌اند، بدونِ هیچ استثنایی همین‌گونه رفتار شود. هر کس یک سال به عنوانِ آزمایشی تدریس می‌کند؛ و بدونِ اینکه توجیهی از سوی خود و نمونه‌های موفقیت‌آمیزِ شاگردانش را به سالنامه‌ها ارائه داده باشد، هیچ‌کس به عنوانِ استادِ دائمی پذیرفته نمی‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "So sollte es nun, meines Erachtens, mit allen in das aka-demische Lehramt erst Eintretenden, bei uns oder Andern Gezo-genen ohne Ausnahme gehalten werden. Jeder liest ein Jahrzur Probe; und ohne eigene Rechenschaft und gelungene Probenseiner Schüler zu den Jahrbüchern geliefert zu haben, wird Keinerpermanenter Professor.",
+    "terms_used": [
+      "Professor"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00846",
@@ -13309,8 +13361,11 @@
     "work": "FNW3",
     "edition_ref": "S. 293",
     "de": "Eben so, falls wir ja noch fortfahren sollten, schon ander-wärts angestellte Professoren zu rufen, muß Keiner sein Amtantreten dürfen, ohne eine solche Rechenschaft, wie ich durchmeine Schrift eine geben werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین، در صورتی که قرار باشد همچنان به فراخواندنِ استادانی که از پیش در جاهای دیگر منصوب شده‌اند ادامه دهیم، هیچ‌کس نباید اجازه یابد منصبِ خود را آغاز کند، مگر آنکه چنین توجیهی را، همانندِ آنچه من به واسطه‌ی نوشته‌ی خود ارائه خواهم داد، عرضه کرده باشد.",
+    "status": "ai_draft",
+    "de_normalized": "Eben so, falls wir ja noch fortfahren sollten, schon ander-wärts angestellte Professoren zu rufen, muß Keiner sein Amtantreten dürfen, ohne eine solche Rechenschaft, wie ich durchmeine Schrift eine geben werde.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00847",
@@ -13318,8 +13373,11 @@
     "work": "FNW3",
     "edition_ref": "S. 293",
     "de": "Noch schlage ich auf dieselbe Bedingung der jährigen Probemit Gratification einen andern jungen Mann vor, der mich mitseinen geistreichern Ansichten der Staatswirthschaft, als gewöhn-lich von diesem Fache genommen werden, bekannt gemacht hat,und der staatswirthschaftliche Collegia bei uns lesen könnte. Ichkenne ihn als einen geistreichen Kopf, ungeachtet ich freilich nichtso unbedingt auf ihn hoffe, als auf Dresler. Es muß jedochnicht Alles gelingen; und es könnte gar nicht schaden, wenngleich Anfangs nach vollendetem Probejahr einer zurückgeschicktwürde, damit man sähe, es sei mit dieser Einrichtung unserganzer Ernst, und wir hielten eben Wort.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین با همان شرطِ آزمایشِ یک‌ساله همراه با پاداش، مردِ جوانِ دیگری را پیشنهاد می‌کنم که مرا با دیدگاه‌های خردمندانه‌ترِ خود نسبت به اقتصادِ سیاسی، بیش از آنچه معمولاً از این رشته انتظار می‌رود، آشنا ساخته است، و او می‌تواند درس‌های اقتصادِ سیاسی را در نزدِ ما ارائه دهد. من او را به عنوانِ سری پرشور و خردمند می‌شناسم، هرچند که البته به اندازه‌ی درسلر کورکورانه به او امید نبستهام. با این حال، قرار نیست همeth پیروز شوند؛ و اصلاً آسیبی نمی‌رساند اگر حتی در ابتدا، پس از اتمامِ سالِ آزمایشی، کسی پس فرستده شود تا دیده شود که ما در این نهاد کاملاً جدی هستیم و به قولِ خود پایبندیم.",
+    "status": "ai_draft",
+    "de_normalized": "Noch schlage ich auf dieselbe Bedingung der jährigen Probemit Gratification einen andern jungen Mann vor, der mich mitseinen geistreichern Ansichten der Staatswirthschaft, als gewöhn-lich von diesem Fache genommen werden, bekannt gemacht hat,und der staatswirthschaftliche Collegia bei uns lesen könnte. Ichkenne ihn als einen geistreichen Kopf, ungeachtet ich freilich nichtso unbedingt auf ihn hoffe, als auf Dresler. Es muß jedochnicht Alles gelingen; und es könnte gar nicht schaden, wenngleich Anfangs nach vollendetem Probejahr einer zurückgeschicktwürde, damit man sähe, es sei mit dieser Einrichtung unserganzer Ernst, und wir hielten eben Wort.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00848",
@@ -13327,8 +13385,11 @@
     "work": "FNW3",
     "edition_ref": "S. 293",
     "de": "Noch sind in Erlangen ein Paar junge Philologen — —.Ich habe von Beiden eine gute Meinung; ohne sie jedoch ganzgenau zu kennen. Vielleicht könnte es mit diesen bis zu meinerAnkunft in Erlangen warten. Sie könnten vielleicht zugleichneben einander lesen, und ämulirend sehen, wer dem Andern denRang abliefe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین در ارلانگن چند تن فیلسوفِ جوان حضور دارند — —. من درباره‌ی هر دو نظرِ خوبی دارم، بی‌آنکه با این وجود کاملاً دقیق آن‌ها را بشناسم. شاید این امر بتواند تا زمانِ ورودِ من به ارلانگن متوقف بماند. آن‌ها شاید بتوانند هم‌زمان و در کنارِ یکدیگر تدریس کنند، و به شیوه‌ای رقابتی ببینند که کدام‌یک می‌تواند گوی سبقت را از دیگری برباید.",
+    "status": "ai_draft",
+    "de_normalized": "Noch sind in Erlangen ein Paar junge Philologen — —.Ich habe von Beiden eine gute Meinung; ohne sie jedoch ganzgenau zu kennen. Vielleicht könnte es mit diesen bis zu meinerAnkunft in Erlangen warten. Sie könnten vielleicht zugleichneben einander lesen, und ämulirend sehen, wer dem Andern denRang abliefe.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FNW3-p00849",
@@ -13336,8 +13397,15 @@
     "work": "FNW3",
     "edition_ref": "S. 293",
     "de": "Noch gehört zu dieser Bildung akademischer Docenten inErlangen, daß ich diejenigen, welche Philosophie bei mir stu-diren werden, vorzüglich, aber auch Andere, — werde münd- liche Lehrvorträge vor mir und den andern Studtrenden haltenlassen, dieselbe kritisiren, zeigen, wo gefehlt worden, und sieüberhaupt zur nicht unbedeutenden Kunst des Vortrages anfüh-ren, also, daß ich mein Uebungsinstitut auch wohl ein Professor-seminarium nennen könnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همچنین از لوازم این پرورشِ استادان آکادمیک در ارلانگن این است که من کسانی را که قرار است فلسفه را نزد من بیاموزند، به‌ویژه و نیز دیگران را، — وادارم تا سخنرانی‌های آموزشیِ شفاهی در برابر من و دیگر دانشجویان ایراد کنند، همان‌ها را نقد کنم، نشان دهم کجا خطا رفته است، و به‌طورکلی آن‌ها را به هنرِ نه چندان ناچیزِ سخنرانی رهنمون شوم، به‌گونه‌ای که من حتی بتوانم مؤسسه تمرینی خود را به‌خوبی یک «سمنارِ استادی» بنامم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Noch gehört zu dieser Bildung akademischer Docenten inErlangen, dass ich diejenigen, welche Philosophie bei mir stu-diren werden, vorzüglich, aber auch Andere, — werde münd- liche Lehrvorträge vor mir und den andern Studtrenden haltenlassen, dieselbe kritisiren, zeigen, wo gefehlt worden, und sieüberhaupt zur nicht unbedeutenden Kunst des Vortrages anfüh-ren, also, dass ich mein Uebungsinstitut auch wohl ein Professor-seminarium nennen könnte.",
+    "terms_used": [
+      "فلسفه",
+      "دانشجویان",
+      "سخنرانی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00850",
@@ -13345,8 +13413,14 @@
     "work": "FNW3",
     "edition_ref": "S. 294",
     "de": "Es ist wunderlich, daß, da man homiletische Institute hat,um die Kunst des populären Vortrages zu üben, es Keinem ein-fällt, auch die des gelehrten Vortrages zu bilden, als ob daseben von selbst käme und bei Jedem, der nur die, oben wiederherzuerzählenden Sachen wüßte, schon ohne Weiteres vorausge-setzt werden könnte; wodurch eben bewiesen wird, daß ihnen garnicht einfällt, die Akademie sei etwas Anderes, denn das todteBücherwesen; und wie sonach bei demselben unsere Rede wieder-um zurückläuft in den Punkt, von welchem sie gleich Anfangsausgegangen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "شگفت‌آور است که از آنجا که مؤسساتی همیلتیک [خطابه‌ای] برای تمرین هنرِ سخنرانیِ عامه‌پسند وجود دارد، به هیچ‌کس خطور نمی‌کند که هنرِ سخنرانیِ عالمانه را نیز پرورش دهد، گویی این امر خودبه‌خود حاصل می‌شود و در مورد هرکسی که صرفاً اموری را بداند که قرار است در بالا دوباره بازگو شوند، از همان ابتدا بدون هیچ حرف اضافه‌ای فرض می‌شود؛ و دقیقاً از این طریق ثابت می‌شود که اصلاً به ذهنشان خطور نمی‌کند که آکادمی چیزی دیگر است غیر از کتاب‌بازیِ مرده؛ و به این ترتیب گفتار ما نیز در همان نقطه بازمی‌گردد که از همان آغاز از آنجا روانه شده بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist wunderlich, dass, da man homiletische Institute hat,um die Kunst des populären Vortrages zu üben, es Keinem ein-fällt, auch die des gelehrten Vortrages zu bilden, als ob daseben von selbst käme und bei Jedem, der nur die, oben wiederherzuerzählenden Sachen wüßte, schon ohne Weiteres vorausge-setzt werden könnte; wodurch eben bewiesen wird, dass ihnen garnicht einfällt, die Akademie sei etwas Anderes, denn das todteBücherwesen; und wie sonach bei demselben unsere Rede wieder-um zurückläuft in den Punkt, von welchem sie gleich Anfangsausgegangen ist.",
+    "terms_used": [
+      "آکادمی",
+      "گفتار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00851",
@@ -13354,8 +13428,13 @@
     "work": "FNW3",
     "edition_ref": "S. 297",
     "de": "Den 14. September gegen 5 Uhr verfügte ich mich nach derfranzösischen Straße № 36. Gespräch über den Lebens-Magne-tismus mit Prof. Wolfart in seiner Krankenstube. Um dasdort errichtete Baquet, — einen viereckigen Kasten, nach dessenBestandtheilen ich mich noch nicht erkundigt, aus welchem herauseiserne Stäbe gehen, wie Handhaben gearbeitet, welche die Kran-ken anrühren — befanden sich versammelt: 1) ein Inspector,dessen Nervensystem durch eine gewaltsame Hirnerschütterung (vomWagen geworfen durch Franzosen) gelitten. Ich sah ihn in leich-ten Zuckungen, es dröhnte ihm, seiner Aussage nach, währendder Behandlung durch die Nerven des Rückgrades, der Arme,der Beine. Er ging mit Schwierigkeit und taumelte. EinigeSchläfrigkeit, kein eigentlicher Schlaf. — 2) Ein hiesiger Schul-lehrer. Er habe, hat man mir gesagt, Nervenzufälle. 3) MlleF. aus Br.; mir schon ehemals bekannt, und in der Kur beobach-tet. Sie ist krank von Kindheit auf. Sie war ehemals sprach-los. Die Sprache ist vollkommen hergestellt. Sie setzte sichnach der Vorbereitung am Baquet, zum Schlafen auf den So-pha, schlief auch, nach einigen Strichen in der Entfernung undBesprengungen, bald ein. Sie ist in einem höchst unvollkomme-nen Schlafe, hört Jeden mit ihr reden. Doch antwortete siemir nicht, mit dem Erklären an den Magnetiseur, sie könnees nicht. Ihr ist Erleichterung des Antwortens Berührung derHerzgrube. Bei № 4 Berührung des Kopfes, also verschieden.Von der Unterredung mit № 4 bekam sie Beängstigungen, durchdie Vorstellung von der Krankheit des Bruders; sie wurde durch Streichen besänftigt, nicht ohne Mühe. Wie № 4 gegen sieauf den Sopha gerichtet war, wurde sie, von der Hand aus,besonders deren Fingern, gegen dieselbe angezogen; der Leibfolgte nachrückend und hinfallend. In diesem Zustande schien siesehr fest zu schlafen und schnarchte. Da der Magnetiseur abwe-send war, ich aber selbst nicht Handreichung zu thun wagte, somußte die Sache sich selbst überlassen bleiben. Sie berührte miteiner Art Hinneigung die Kranke, und streichelte ihr den Unter-leib. — Erwachen, wie angekündigt. Nach der Krise ein sehrgutes Befinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در ۱۴ سپتامبر حدود ساعت ۵ به خیابان فرانسوی شماره ۳۶ رفتم. گفتگو درباره‌ی مگنتیسمِ حیاتی با پروفسور ولفارت در اتاق بیمار او. پیرامون باکتِ ساخته‌شده در آنجا، — جعبه‌ای چهارگوش که هنوز درباره اجزای سازنده‌اش تحقیق نکرده‌ام و از آن میله‌های آهنی بیرون آمده و چون دستگیره‌هایی ساخته شده‌اند که بیماران آن‌ها را لمس می‌کنند — افراد زیر گرد آمده بودند: ۱) بازرسی که سیستم عصبی‌اش بر اثر ضربه شدید مغزی (پرتاب شدن از درشکه توسط فرانسویان) آسیب دیده بود. او را در حال انقباضات خفیفی دیدم، بنا به گفته خودش، هنگام درمان از طریق اعصاب ستون فقرات، دست‌ها و پاها به سرش طنین می‌انداخت. او با دشواری راه می‌رفت و تعادل نداشت. کمی خواب‌آلودگی، نه خواب واقعی. — ۲) معلم مدرسه‌ای در همین‌جا. به من گفته‌اند که او حملات عصبی دارد. ۳) دوشیزه اف. اهل بروکسل؛ از پیش برای من شناخته‌شده و در جریان درمان زیر نظر گرفته شده بود. او از کودکی بیمار است. او زمانی لال بود. تکلم‌اش به‌کمال بازآمده است. او پس از آماده‌سازی در کنار باکت، برای خوابیدن روی صندلی راحتی نشست، و پس از چند کشش در فاصله و پاشیدن آب، زود به خواب رفت. او در خوابی بسیار ناقص است، صدای هرکسی را که با او سخن می‌گوید می‌شنود. با این حال به من پاسخ ندید، و به مگنتیزور توضیح داد که نمی‌تواند. برای او لمس کردنِ حفره قلب باعث تسهیل پاسخگویی است. در مورد شماره ۴ لمس سر، بنابراین متفاوت است. از گفتگو با شماره ۴ او دچار اضطراب شد، از طریق بازنمود بیماری برادرش؛ او با نوازش آرام شد، البته نه بدون زحمت. هنگامی که شماره ۴ رو به سوی او روی صندلی راحتی قرار گرفت، او از سوی دست، به‌ویژه انگشتان آن، به سمت آن جذب شد؛ تنِ او به دنبال آن کشیده شد و به زمین افتاد. در این وضعیت او بسیار عمیق به نظر می‌رسید که می‌خوابد و خروپف می‌کرد. از آنجا که مگنتیزور غایب بود، اما من خود جرئت نمی‌کردم دست به کار شوم، ناچار کار به حال خود واگذار شد. او با نوعی میل و رغبت بیمار را لمس کرد و زیرشکم او را نوازش داد. — بیداری، چنان‌که اعلام شده بود. پس از بحران، حال عمومی بسیار خوبی داشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Den 14. September gegen 5 Uhr verfügte ich mich nach derfranzösischen Straße № 36. Gespräch über den Lebens-Magne-tismus mit Prof. Wolfart in seiner Krankenstube. Um dasdort errichtete Baquet, — einen viereckigen Kasten, nach dessenBestandtheilen ich mich noch nicht erkundigt, aus welchem herauseiserne Stäbe gehen, wie Handhaben gearbeitet, welche die Kran-ken anrühren — befanden sich versammelt: 1) ein Inspector,dessen Nervensystem durch eine gewaltsame Hirnerschütterung (vomWagen geworfen durch Franzosen) gelitten. Ich sah ihn in leich-ten Zuckungen, es dröhnte ihm, seiner Aussage nach, währendder Behandlung durch die Nerven des Rückgrades, der Arme,der Beine. Er ging mit Schwierigkeit und taumelte. EinigeSchläfrigkeit, kein eigentlicher Schlaf. — 2) Ein hiesiger Schul-lehrer. Er habe, hat man mir gesagt, Nervenzufälle. 3) MlleF. aus Br.; mir schon ehemals bekannt, und in der Kur beobach-tet. Sie ist krank von Kindheit auf. Sie war ehemals sprach-los. Die Sprache ist vollkommen hergestellt. Sie setzte sichnach der Vorbereitung am Baquet, zum Schlafen auf den So-pha, schlief auch, nach einigen Strichen in der Entfernung undBesprengungen, bald ein. Sie ist in einem höchst unvollkomme-nen Schlafe, hört Jeden mit ihr reden. Doch antwortete siemir nicht, mit dem Erklären an den Magnetiseur, sie könnees nicht. Ihr ist Erleichterung des Antwortens Berührung derHerzgrube. Bei № 4 Berührung des Kopfes, also verschieden.Von der Unterredung mit № 4 bekam sie Beängstigungen, durchdie Vorstellung von der Krankheit des Bruders; sie wurde durch Streichen besänftigt, nicht ohne Mühe. Wie № 4 gegen sieauf den Sopha gerichtet war, wurde sie, von der Hand aus,besonders deren Fingern, gegen dieselbe angezogen; der Leibfolgte nachrückend und hinfallend. In diesem Zustande schien siesehr fest zu schlafen und schnarchte. Da der Magnetiseur abwe-send war, ich aber selbst nicht Handreichung zu thun wagte, somußte die Sache sich selbst überlassen bleiben. Sie berührte miteiner Art Hinneigung die Kranke, und streichelte ihr den Unter-leib. — Erwachen, wie angekündigt. Nach der Krise ein sehrgutes Befinden.",
+    "terms_used": [
+      "بازنمود"
+    ],
+    "review_notes": "معادل بازنمود حفظ شد."
   },
   {
     "id": "FNW3-p00852",
@@ -13363,8 +13442,15 @@
     "work": "FNW3",
     "edition_ref": "S. 298",
     "de": "4) Madame Br. Sie hat im Unterleibe sehr gelitten: einBrustgeschwür ist ihr aufgegangen, dessen Rest sie morgen, Don-nerstags zwischen 4 — 5 von sich zu geben, heute ankündigte.Der Arzt erklärte sie im Zustande der vollkommenen claivoyance.Sie ist träge, zu antworten, bedarf auch oft große Zeit, umdie Antwort zu demeliren. Sie erklärt sich über den Proceß fol-gendermaaßen, Sie sehe ihr Inneres, ihr Geschwür, ihr Ge-hirn. Das letztere bewege sich wellenmäßig, wenn der Magne-tiseur ihr die Hand auf den Kopf lege. Sie höre eigentlich we-der die Worte des Magnetiseurs, noch ihre eigenen. Ihre Ant-wort » komme ihr ganz «: (es ist ihr fast so, als antworte siegar nicht, sondern es antworte in ihr eine andere Kraft. Wennsich dies recht in Klarheit bringen ließe! Es wäre zu untersu-chen, ob sie eigentlich wollen kann; Freiheit hat; sie selbst ei-nen Zweck sich setzen und ihn verfolgen könne?) Sie sieht denin Rußland kranken Bruder, hat ihm mir unbekannte Mittelverschrieben, empfiehlt einen Arzt: sagt, daß sein Zustand meistKummer sei, und daß er vom Geist aus am Besten werde cu-rirt werden können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) مادام بر. او در ناحیه زیرشکم بسیار رنج کشیده است: غده‌ای در سینه‌اش سر باز کرده که امروز اعلام کرد بقایای آن را فردا، پنج‌شنبه میان ساعت ۴ تا ۵ بیرون خواهد داد. پزشک او را در وضعیتِ بصیرتِ کامل (clairvoyance) اعلام کرد. او در پاسخ دادن کند است، و اغلب به زمان زیادی نیاز دارد تا پاسخ را از دل آن بیرون بکشد. او درباره این روند چنین توضیح می‌دهد که درون خود، غده‌اش و مغزش را می‌بیند. دومی به شکل موجی حرکت می‌کند، هنگامی که مگنتیزور دستش را بر روی سر او می‌گذارد. او در واقع نه کلمات مگنتیزور را می‌شنود و نه کلمات خودش را. پاسخ او «کاملاً از راه می‌رسد» (برای او تقریباً چنین است که انگار اصلاً او پاسخ نمی‌دهد، بلکه نیروی دیگری در درون او پاسخ می‌دهد. اگر این امر را بتوان درست به روشنی کشف کرد! باید بررسی شود که آیا او در واقع می‌توانست اراده کند؛ آزادی دارد؛ خودش می‌تواند غایتی را نهاد و آن را دنبال کند؟) او برادر بیمارش در روسیه را می‌بیند، داروهای ناشناسی برای او تجویز کرده، پزشکی را توصیه می‌کند: می‌گوید که وضعیت او غالباً اندوه است و اینکه او از سوی روح به‌بهترین نحو درمان خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Madame Br. Sie hat im Unterleibe sehr gelitten: einBrustgeschwür ist ihr aufgegangen, dessen Rest sie morgen, Don-nerstags zwischen 4 — 5 von sich zu geben, heute ankündigte.Der Arzt erklärte sie im Zustande der vollkommenen claivoyance.Sie ist träge, zu antworten, bedarf auch oft große Zeit, umdie Antwort zu demeliren. Sie erklärt sich über den Prozess fol-gendermaaßen, Sie sehe ihr Inneres, ihr Geschwür, ihr Ge-hirn. Das letztere bewege sich wellenmäßig, wenn der Magne-tiseur ihr die Hand auf den Kopf lege. Sie höre eigentlich we-der die Worte des Magnetiseurs, noch ihre eigenen. Ihre Ant-wort » komme ihr ganz «: (es ist ihr fast so, als antworte siegar nicht, sondern es antworte in ihr eine andere Kraft. Wennsich dies recht in Klarheit bringen ließe! Es wäre zu untersu-chen, ob sie eigentlich wollen kann; Freiheit hat; sie selbst ei-nen Zweck sich setzen und ihn verfolgen könne?) Sie sieht denin Rußland kranken Bruder, hat ihm mir unbekannte Mittelverschrieben, empfiehlt einen Arzt: sagt, dass sein Zustand meistKummer sei, und dass er vom Geist aus am Besten werde cu-rirt werden können.",
+    "terms_used": [
+      "آزادی",
+      "نهاد",
+      "روح"
+    ],
+    "review_notes": "اصطلاحات کلیدی «آزادی»، «نهاد» و «روح» طبق واژه‌نامه فعال همگام‌سازی و اصلاح شدند."
   },
   {
     "id": "FNW3-p00853",
@@ -13372,8 +13458,13 @@
     "work": "FNW3",
     "edition_ref": "S. 298",
     "de": "Die Berührung der Mlle F. und die meinige that ihr schonfrüher nicht gut; sie erklärte, sie werde nicht fremde Berührungertragen, wenn die Personen mit ihr nicht in Rapport gesetztseien. (Doch waren sowohl Mlle F. als ich mit ihr in Rapportgesetzt). Die oben erwähnte Berührung der Mlle F. that ihr soviel Schaden, weil, wie sie sagte, sie schon im Aufwachen be-griffen gewesen sei. Sie konnte lange nicht antworten. Der Magnetiseur mußte sie wieder, ihrer Forderung gemäß, einschlä-fern, und sie schlief noch eine geraume Zeit; 10 Minuten, sagtesie, es wurden aber über 10 daraus. Ueberhaupt habe ich dieGenauigkeit in der Zeit, die gerühmte, bei den hiesigen Erschei-nungen nicht gefunden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "لمس کردنِ دوشیزه اف. و لمس من از پیش به حال او خوب نبود؛ او توضیح داد که لمسِ غریبه را تحمل نخواهد کرد، اگر افراد با او در ارتباط (Rapport) قرار نگرفته باشند. (با این حال هم دوشیزه اف. و هم من با او در ارتباط بوده‌ایم). لمسِ یادشده‌ی دوشیزه اف. از آن رو به او آسیب زیادی رساند که، به گفته خودش، او از پیش در آستانه بیدار شدن بوده است. او تا مدت‌ها نتوانست پاسخ دهد. مگنتیزور مجبور شد بنا به تقاضای او دوباره او را به خواب عمیق فروبرد، و او زمان قابل توجهی دیگر خوابید؛ ۱۰ دقیقه، چنان‌که گفت، اما بیش از ۱۰ دقیقه شد. به‌طورکلی من دقت در زمان را، آن هم از نوع ستایش‌شده‌اش، در پدیده‌های این‌جا نیافتم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Berührung der Mlle F. und die meinige that ihr schonfrüher nicht gut; sie erklärte, sie werde nicht fremde Berührungertragen, wenn die Personen mit ihr nicht in Rapport gesetztseien. (Doch waren sowohl Mlle F. als ich mit ihr in Rapportgesetzt). Die oben erwähnte Berührung der Mlle F. that ihr soviel Schaden, weil, wie sie sagte, sie schon im Aufwachen be-griffen gewesen sei. Sie konnte lange nicht antworten. Der Magnetiseur mußte sie wieder, ihrer Forderung gemäß, einschlä-fern, und sie schlief noch eine geraume Zeit; 10 Minuten, sagtesie, es wurden aber über 10 daraus. Ueberhaupt habe ich dieGenauigkeit in der Zeit, die gerühmte, bei den hiesigen Erschei-nungen nicht gefunden.",
+    "terms_used": [
+      "ارتباط"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00854",
@@ -13381,8 +13472,13 @@
     "work": "FNW3",
     "edition_ref": "S. 299",
     "de": "Fragen. 1) Die oben erwähnte über den Grad der Frei-heit der Madame Br. 2) ob Mlle F. ein Bedürfniß eigenerGesundheit habe, Mdme Br. zu berühren? Ob sie etwas Wohl-thätiges in der Berührung empfinde?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پرسش‌ها. ۱) پرسش یادشده درباره میزانِ آزادیِ مادام بر. ۲) آیا دوشیزه اف. نیازی به سلامتِ خود برای لمس کردن مادام بر. دارد؟ آیا او چیزی سودمند در این لمس حس می‌کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Fragen. 1) Die oben erwähnte über den Grad der Frei-heit der Madame Br. 2) ob Mlle F. ein Bedürfniß eigenerGesundheit habe, Mdme Br. zu berühren? Ob sie etwas Wohl-thätiges in der Berührung empfinde?",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "اصطلاح آزادی رعایت شد."
   },
   {
     "id": "FNW3-p00855",
@@ -13390,8 +13486,14 @@
     "work": "FNW3",
     "edition_ref": "S. 299",
     "de": "Das Gespräch mit Wolfart geht darauf hinaus; das Mag-netisiren gebe Belebung, und dadurch Heilung, auch ohne Som-nambulismus. Dieser letztere sei nur Eine der Krisen. Indemich die Sache zugebe, möchte ich doch erinnern, daß die clair-voyance, Darstellung des vollkommenen Bewußtseins in einemfremden Zustande, die vollkommenste, tief erschütterndste Krisesei. Freilich ist es eben darum auch gänzliche Vernichtung derSelbstheit. Wolfart meint, es möge zu sehr angreifen, manmüsse nicht darauf ausgehen, es der Natur überlassen, auchhierin ihre angemessenste Krise sich zu wählen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتگو با ولفارت به اینجا می‌انجامد که: مگنتیزه کردن حیات‌بخشی، و از این طریق درمان، حتی بدون خواب‌گردی (Somnambulismus) را به همراه دارد. این دومی صرفاً یکی از بحران‌هاست. در حالی که من این امر را می‌پذیرم، اما می‌خواهم یادآور شوم که clairvoyance، یعنی تجلی خودآگاهیِ کامل در وضعیتی بیگانه، کامل‌ترین و عمیق‌ترین بحرانِ تکان‌دهنده است. البته به همین دلیل نیز نابودی کاملِ خودیت (Selbstheit) است. ولفارت بر این باور است که این امر ممکن است بسیار آسیب‌رسان باشد، نباید به دنبال آن بود، بلکه باید آن را به طبیعت واگذارد تا در اینجا نیز مناسب‌ترین بحرانِ خود را برگزیند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Gespräch mit Wolfart geht darauf hinaus; das Mag-netisiren gebe Belebung, und dadurch Heilung, auch ohne Som-nambulismus. Dieser letztere sei nur Eine der Krisen. Indemich die Sache zugebe, möchte ich doch erinnern, dass die clair-voyance, Darstellung des vollkommenen Bewußtseins in einemfremden Zustande, die vollkommenste, tief erschütterndste Krisesei. Freilich ist es eben darum auch gänzliche Vernichtung derSelbstheit. Wolfart meint, es möge zu sehr angreifen, manmüsse nicht darauf ausgehen, es der Natur überlassen, auchhierin ihre angemessenste Krise sich zu wählen.",
+    "terms_used": [
+      "خودآگاهی",
+      "طبیعت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00856",
@@ -13399,8 +13501,13 @@
     "work": "FNW3",
     "edition_ref": "S. 299",
     "de": "Das Verhältniß ist aber immer, fremdes Princip, Anre-gung durch fremde Lebenskraft; diese setzt Vernichtung der eige-nen. Diese letztere kann nun partiell sein oder total. Das Letz-tere ist sie im Somnambulismus. Es wäre nun allerdings klar,daß die Natur Vernichtung der Selbstheit zugestehen wird, nurinwiefern sie krank ist; anbieten darum müßte man ihr immerdie totale. Wie nun weiß man, ob der Nichterfolg auf die Na-tur (d. i. die partielle Gesundheit) des Patienten, oder ob sieauf die Unthätigkeit des Einflusses sich gründet? Darüber kannwohl nur die vollkommene Heilung entscheiden. Wer ohne Som-nambulismus gesund wird, der bedurfte ihn nicht; daß er abergesund ist, beweist seine Unempfänglichkeit selbst gegen die bis-herige Einwirkung. Phänomene oder niedere Grade derselbenmuß es also doch geben. Wer ihn bedarf, der wird ohne ihnnicht gesund.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما نسبت همواره چنین است: اصلِ بیگانه، تحریک از طریق نیروی حیاتِ بیگانه؛ این امر مستلزم انهدامِ نیروی خودی است. این موردِ اخیر اکنون می‌تواند جزئی باشد یا کلی. موردِ کلی در خواب‌گردی رخ می‌دهد. اکنون البته روشن خواهد بود که طبیعت تنها تا آنجا تن به انهدام خودیت می‌دهد که بیمار است؛ بنابراین، همواره باید نوعِ کلیِ آن را به طبیعت عرضه کرد. اکنون از کجا می‌توان دانست که عدمِ موفقیت بر طبیعتِ (یعنی سلامتِ جزئیِ) بیمار استوار است، یا بر عدمِ فعالیتِ اثرگذاری متکی است؟ در این باره احتمالاً تنها درمانِ کامل می‌تواند تصمیم بگیرد. کسی که بدون خواب‌گردی سالم می‌شود، به آن نیازی نداشته است؛ اما اینکه او سالم است، مصونیتِ خودِ او را حتی در برابر اثرگذاریِ قبلی ثابت می‌کند. بنابراین، پدیده‌ها یا درجاتِ پایین‌تری از آن با وجود این باید وجود داشته باشند. کسی که به آن نیاز دارد، بدون آن سالم نخواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Verhältniß ist aber immer, fremdes Prinzip, Anre-gung durch fremde Lebenskraft; diese setzt Vernichtung der eige-nen. Diese letztere kann nun partiell sein oder total. Das Letz-tere ist sie im Somnambulismus. Es wäre nun allerdings klar,dass die Natur Vernichtung der Selbstheit zugestehen wird, nurinwiefern sie krank ist; anbieten darum müßte man ihr immerdie totale. Wie nun weiß man, ob der Nichterfolg auf die Na-tur (d. i. die partielle Gesundheit) des Patienten, oder ob sieauf die Unthätigkeit des Einflusses sich gründet? Darüber kannwohl nur die vollkommene Heilung entscheiden. Wer ohne Som-nambulismus gesund wird, der bedurfte ihn nicht; dass er abergesund ist, beweist seine Unempfänglichkeit selbst gegen die bis-herige Einwirkung. Phänomene oder niedere Grade derselbenmuß es also doch geben. Wer ihn bedarf, der wird ohne ihnnicht gesund.",
+    "terms_used": [
+      "Selbstheit"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00857",
@@ -13408,8 +13515,13 @@
     "work": "FNW3",
     "edition_ref": "S. 300",
     "de": "»Memoiren des Grafen Gomer über die Heilungeines Epileptischen«Wir haben von den zahlreichen Excerpten aus den Werken über denMagnetismus nur diejenigen aufgenommen, welche aus seltnerenSchriften entlehnt sind, oder durch merkwürdige Beobachtungen oderdaran geknüpfte Reflexionen sich auszeichnen..",
-    "fa": "",
-    "status": "pending"
+    "fa": "«خاطرات کنت گومر درباره درمان یک بیمار صرعی» ما از میان گزیده‌های متعدد از آثار مربوط به مغناطیس‌گرایی، تنها آن دسته از مواردی را درج کرده‌ایم که از نوشته‌های کمیاب‌تر وام گرفته شده‌اند، یا به واسطه مشاهداتِ شگفت‌انگیز یا تأملاتِ پیوندخورده با آن‌ها متمایز هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "»Memoiren des Grafen Gomer über die Heilungeines Epileptischen«Wir haben von den zahlreichen Excerpten aus den Werken über denMagnetismus nur diejenigen aufgenommen, welche aus seltnerenSchriften entlehnt sind, oder durch merkwürdige Beobachtungen oderdaran geknüpfte Reflexionen sich auszeichnen..",
+    "terms_used": [
+      "Reflexionen"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00858",
@@ -13417,8 +13529,13 @@
     "work": "FNW3",
     "edition_ref": "S. 300",
     "de": "Durch den Baron von Reich wird Mlle Lefêvre, die imWachen den größten Abscheu, — im Zustande des Somnambu-lismus die größte Hoffnung auf den Magnetismus hat, von ei-ner schweren Brüstkrankheit geheilt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به واسطه بارون فون رایش، مادمازل لِفِور، که در حالتِ بیداری بزرگ‌ترین نفرت و در حالتِ خواب‌گردی بزرگ‌ترین امید را به مغناطیس‌گرایی دارد، از یک بیماریِ وخیمِ سینه درمان می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Durch den Baron von Reich wird Mlle Lefêvre, die imWachen den größten Abscheu, — im Zustande des Somnambu-lismus die größte Hoffnung auf den Magnetismus hat, von ei-ner schweren Brüstkrankheit geheilt.",
+    "terms_used": [
+      "Somnambulismus"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00859",
@@ -13426,8 +13543,13 @@
     "work": "FNW3",
     "edition_ref": "S. 300",
     "de": "Correspondenz der Mdme de B. in Paris 1807 höchst wich-tig: enthaltend einen sehr faßlichen Unterricht. Mdme de B.,die das Mittel nicht will. Wie sie allmälig zum Sprechenkommt; erst durch's Schreiben hindurchgehend, und nur, wennsie allein mit Mdme N. ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مکاتباتِ مادام دِ ب. در پاریس (1807) بسیار حائز اهمیت است: حاوی تعلیمی بسیار قابل‌فهم. مادام دِ ب. که این واسطه را نمی‌خواهد. چگونه او به تدریج به سخن گفتن می‌آید؛ نخست از طریق نوشتن عبور می‌کند، و تنها زمانی که او به تنهایی با مادام ن. است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Correspondenz der Mdme de B. in Paris 1807 höchst wich-tig: enthaltend einen sehr faßlichen Unterricht. Mdme de B.,die das Mittel nicht will. Wie sie allmälig zum Sprechenkommt; erst durch's Schreiben hindurchgehend, und nur, wennsie allein mit Mdme N. ist.",
+    "terms_used": [
+      "Mittel"
+    ],
+    "review_notes": "ترجمه «Das Mittel» از «وسوسه» به «واسطه» اصلاح شد تا با سیاق متن پزشکی و مگنتیسم همخوانی یابد."
   },
   {
     "id": "FNW3-p00860",
@@ -13435,8 +13557,13 @@
     "work": "FNW3",
     "edition_ref": "S. 300",
     "de": "Frage: ob im magnetischen Zustande man sich nicht irrenkönne, indem der gewöhnliche Zustand und das in ihm Gehörtedazwischen komme, wie denn hier die B. aussagt, was ihr Arztschon gesagt hatte, und so das Wasser von Pomeranzenblüthe sichverschreibt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پرسش: آیا در وضعیتِ مغناطیسی انسان نمی‌تواند دچار اشتباه شود، چرا که حالتِ معمولی و آنچه در آن شنیده شده در میان می‌آید، چنان‌که در اینجا ب. اظهار می‌دارد آنچه را که پزشکِ او از پیش گفته بود، و بدین سان آبِ شکوفه بهارنارنج را تجویز می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Frage: ob im magnetischen Zustande man sich nicht irrenkönne, indem der gewöhnliche Zustand und das in ihm Gehörtedazwischen komme, wie denn hier die B. aussagt, was ihr Arztschon gesagt hatte, und so das Wasser von Pomeranzenblüthe sichverschreibt.",
+    "terms_used": [
+      "Zustand"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00861",
@@ -13444,8 +13571,13 @@
     "work": "FNW3",
     "edition_ref": "S. 300",
     "de": "Antwort: nein; sie könne sich nicht trügen. Der Arzt könneja auch einmal Recht haben. Also die ganz positive Versiche-rung, daß eine Somnambüle wenigstens über ihre Gesundheitsich nicht irren könne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پاسخ: نه؛ او نمی‌تواند خود را بفریبد. بالاخره پزشک هم ممکن است یک بار حق داشته باشد. بنابراین این اطمینانِ کاملاً مثبت که یک خواب‌گرد حداقل درباره وضعیتِ سلامتیِ خود نمی‌تواند دچار اشتباه شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Antwort: nein; sie könne sich nicht trügen. Der Arzt könneja auch einmal Recht haben. Also die ganz positive Versiche-rung, dass eine Somnambüle wenigstens über ihre Gesundheitsich nicht irren könne.",
+    "terms_used": [
+      "Recht"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p00862",
@@ -13453,8 +13585,13 @@
     "work": "FNW3",
     "edition_ref": "S. 300",
     "de": "Halt! » Elle sait, qu'en six ou sept mois elle fera unefausse-couche. « Ich glaube, dies ist durch den Erfolg wider-legt worden: cela arrivera, comme elle le dit, si Vous n'ymettez ordre. Dies also giebt er zu.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ایست! «او می‌داند که در عرض شش یا هفت ماه سقط جنین خواهد کرد.» من یقین بی‌واسطه دارم که این امر با موفقیت رد شده است: این اتفاق همان‌طور که او می‌گوید رخ خواهد داد، اگر شما چاره‌ای نمی‌اندیشید. بنابراین او این را تصدیق می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Halt! » Elle sait, qu'en six ou sept mois elle fera unefausse-couche. « Ich glaube, dies ist durch den Erfolg wider-legt worden: cela arrivera, comme elle le dit, si Vous n'ymettez ordre. Dies also giebt er zu.",
+    "terms_used": [
+      "Glaube"
+    ],
+    "review_notes": "مطابق واژه‌نامه فعال، کلمه Glaube به «یقین بی‌واسطه» اصلاح شد."
   },
   {
     "id": "FNW3-p00863",
