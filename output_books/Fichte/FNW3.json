@@ -18361,8 +18361,14 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "»Das Bild ist nicht, was in ihm gebildet wird. «Bedarf einer nähern Untersuchung. Es bezieht sich auf den obi-gen Satz: das Was bleibt unbestimmt; denn es wird bloß aus-gesagt, es solle bei dem einfachen Setzen sein Bewenden haben,was wir in dem Sinne zugeben, daß das ist nicht aus der Be-schaffenheit mitfolge; — und so wäre für's Erste der Satz soauszudrücken: es ist nicht zufolge seines So-Gebildetseins. —Halt! Es folgt nicht aus seiner Beschaffenheit in einem dazwi-schen liegenden Denken, sondern die Synthesis ist schlechthin.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«تصویر آن چیزی نیست که در آن تصویر می‌شود.» نیازمند بررسی دقیق‌تری است. این به گزاره‌ی پیشین ارجاع دارد: «چه» نامتعین باقی می‌ماند؛ زیرا صرفاً چنین اظهار می‌شود که کار باید به نهادنِ ساده ختم شود، امری که ما بدین معنا تصدیق می‌کنیم که آن [=چه] از کیفیت تبعیت نمی‌کند؛ ـ و بدین ترتیب برای نخستین‌بار گزاره را باید چنین بیان کرد: این [=چیز] به واسطه یِ چنین‌ـ تصویرـ شدگی‌اش نیست. ـ ایست! این امر از کیفیت آن در تفکری میانجی‌مند تبعیت نمی‌كند، بلکه تألیف مطلقاً امری است پیشین/بنیادین.",
+    "status": "ai_reviewed",
+    "de_normalized": "»Das Bild ist nicht, was in ihm gebildet wird. «Bedarf einer nähern Untersuchung. Es bezieht sich auf den obi-gen Satz: das Was bleibt unbestimmt; denn es wird bloß aus-gesagt, es solle bei dem einfachen Setzen sein Bewenden haben,was wir in dem Sinne zugeben, dass das ist nicht aus der Be-schaffenheit mitfolge; — und so wäre für's Erste der Satz soauszudrücken: es ist nicht zufolge seines So-Gebildetseins. —Halt! Es folgt nicht aus seiner Beschaffenheit in einem dazwi-schen liegenden Denken, sondern die Synthesis ist schlechthin.",
+    "terms_used": [
+      "نهادن",
+      "تألیف"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01159",
@@ -18370,8 +18376,14 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "Doch ersehe ich aus dem Zusammenhange den Sinn: » Solltees sein als Bild, so bedürfte es dazu eines neuen Seins, — ei-nes bildenden, einer Intelligenz. « Also das Bild ist nicht durchdas Sein, darum, weil es durch ein anderes Princip ist. Also— das Sein ist durch sich; dies setzt er in der Stille voraus;consequent ist es durch die Einheit des Denkens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، من از سیاق متن معنا را درمی‌یابم: «اگر قرار بود به مثابه تصویر باشد، به همین منظور به هستی تازه‌ای نیازمند بود، ـ هستیی تصویرگر، یعنی یک هوش.» بنابراین، تصویر از طریق هستی نیست، به این دلیل که به واسطه یک اصل دیگر است. بنابراین ـ هستی به واسطه خودِ خویش است؛ او این را در سکوت پیش‌فرض می‌گیرد؛ در نتیجه، آن به واسطه وحدتِ تفکر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch ersehe ich aus dem Zusammenhange den Sinn: » Solltees sein als Bild, so bedürfte es dazu eines neuen Seins, — ei-nes bildenden, einer Intelligenz. « Also das Bild ist nicht durchdas Sein, darum, weil es durch ein anderes Prinzip ist. Also— das Sein ist durch sich; dies setzt er in der Stille voraus;consequent ist es durch die Einheit des Denkens.",
+    "terms_used": [
+      "هستی",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01160",
@@ -18379,8 +18391,11 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "Kurz, dieser Satz, ausser der wohl bemerkten Erschleichung,bleibt zweideutig. — —",
-    "fa": "",
-    "status": "pending"
+    "fa": "کوتاه سخن، این گزاره، به استثنای انتحالِ به‌خوبی ملاحظه‌شده، دوپهلو باقی می‌ماند. ـ ـ",
+    "status": "ai_reviewed",
+    "de_normalized": "Kurz, dieser Satz, ausser der wohl bemerkten Erschleichung,bleibt zweideutig. — —",
+    "terms_used": [],
+    "review_notes": "اصلاح ترجمه Ehrschleichung به انتحال/وام‌گیری پنهان"
   },
   {
     "id": "FNW3-p01161",
@@ -18388,8 +18403,11 @@
     "work": "FNW3",
     "edition_ref": "S. 403",
     "de": "» Wenn man dem würdigsten Staatsbürger gewöhnlich nureinmal zu Grabe läutet — spricht Göthe an dem Denkmale, daser Winkelmannen errichtet — so finden sich dagegen gewissePersonen, die durch Stiftungen sich dergestalt empfehlen, daßihnen Jahresfeste gefeiert werden, an denen der immerwährendeGenuß ihrer Milde gepriesen wird. «",
-    "fa": "",
-    "status": "pending"
+    "fa": "«اگر برای باارزش‌ترین شهروند معمولاً تنها یک‌بار ناقوسِ گور به صدا درمی‌آید ـ چنان‌که گوته در یادبودی که برای وینکلمان برپا داشته است، بیان می‌کند ـ در عوض اشخاص خاصی یافت می‌شوند که به واسطه بنیادگذاری‌ها چنان خود را توصیه می‌کنند که جشن‌های سالانه‌ای برایشان برپا می‌شود، و در جریان آن، بهره‌مندیِ جاودانه از بخشندگی‌شان ستوده می‌شود.»",
+    "status": "ai_reviewed",
+    "de_normalized": "» Wenn man dem würdigsten Staatsbürger gewöhnlich nureinmal zu Grabe läutet — spricht Göthe an dem Denkmale, daser Winkelmannen errichtet — so finden sich dagegen gewissePersonen, die durch Stiftungen sich dergestalt empfehlen, dassihnen Jahresfeste gefeiert werden, an denen der immerwährendeGenuß ihrer Milde gepriesen wird. «",
+    "terms_used": [],
+    "review_notes": "اصلاح واژه باوی‌ترین به باارزش‌ترین"
   },
   {
     "id": "FNW3-p01162",
@@ -18397,8 +18415,13 @@
     "work": "FNW3",
     "edition_ref": "S. 403",
     "de": "Indem auch wir das Andenken eines solchen milden Geberserneuern wollen, sind wir genöthigt, auf weit bescheidnere Wün-sche und Erwartungen uns zu beschränken. Denn, um von al-lem Anderen zu schweigen, hat es unter diesem Anderen auch mitunserem Helden ein anderes Bewenden, als mit dem schon frü-her durch Lessing in vollkommene Ehre und Würde wieder einge-setzten Winkelmann. Es giebt nämlich nicht bloß dankbare Em-pfänger, sondern auch, besonders in gewissen Regionen und inBeziehung auf gewisse Gegenstände, sehr undankbare Stipendia-ten, welche, theils um ihre häusliche Armuth zu verbergen, unddie Welt zu überreden, daß sie aus eigenen Mitteln ihren Auf-wand bestreiten, theils, um zu verhindern, daß nicht auch Andereden Weg zu derselben Unterstützung finden, und es ihnen nun inAllem gleich thun, das Haus, wo ihnen Almosen ausgezahltwerden, aufs Möglichste verschreien, und es in den allerschlimm-sten Leumund zu bringen suchen. Auf diese Weise finden wirdenn auch den edlen Florentiner zuvörderst durchaus mißverstan- den, und gemessen an einem Maasstabe, den er ausdrücklich ver-bittet, sodann gelästert, geschändet, seinen Namen gebraucht alsSchimpf, endlich denselben durch ungeschickte und ungebetene Ver-theidiger noch ärger gemißhandelt, als durch die bösartigsten An-kläger. Wir kamen eben vorbei, und gewannen die Erscheinunglieb. Der Schatten blickte uns rührend an, gleichsam sagend:",
-    "fa": "",
-    "status": "pending"
+    "fa": "در حالی که ما نیز می‌خواهیم یاد و خاطره‌ی چنین بخشنده‌ی ملایمی را تازه کنیم، ناچاریم خود را به آرزوها و انتظارات بسیار متواضعانه‌تری محدود سازیم. زیرا، از همه چیزِ دیگر که بگذریم، در این میان نیز مسئله‌ی قهرمانِ ما سرنوشتِ دیگری دارد تا آنِ وینکلمان که پیش‌تر توسط لسینگ به افتخار و شأن کامل بازگردانده شده بود. به این معنا که نه تنها دریافت‌کنندگان سپاس‌گزاری وجود ندارند، بلکه، به‌ویژه در برخی مناطق و در ارتباط با برخی موضوعات، بورسیه‌بگیران بسیار ناسپاسی وجود دارند که، تا حدی برای پنهان کردنِ فقر خانگی‌شان و متقاعد کردن جهان مبنی بر اینکه مخارج خود را از منابع خود تأمین می‌کنند، و تا حدی برای جلوگیری از اینکه دیگران نیز راهِ همان حمایت را پیدا نکرده و در همه چیز کار را بر آن‌ها یکسان نکنند، خانه‌ای را که در آن به آن‌ها صدقه پرداخت می‌شود، تا حد امکان بدنام می‌کنند و می‌کوشند آن را به بدترین بدنامی دچار سازند. بدین ترتیب است که ما نیز نخست، شهروندِ نجیبِ فلورانسی را کاملاً سوءتفاهم‌شده می‌یابیم، و سنجیده‌شده با معیاری که او صراحتاً التماس می‌کند که به کار نب برند، سپس نکوهش‌شده، هتاکی‌شده، نامش به عنوان فحش به کار رفته، و سرانجام همان نام توسط مدافعانِ دست‌وپاچلفتی و ناخواسته، حتی بدتر از دادستان‌های بدسرشت‌تر مورد بدرفتاری قرار می‌گیرد. ما همین حالا گذر کردیم، و پدیدار را دوست داشتیم. سایه با تأثر به ما نگریست، گویی می‌گفت:",
+    "status": "ai_reviewed",
+    "de_normalized": "Indem auch wir das Andenken eines solchen milden Geberserneuern wollen, sind wir genöthigt, auf weit bescheidnere Wün-sche und Erwartungen uns zu beschränken. Denn, um von al-lem Anderen zu schweigen, hat es unter diesem Anderen auch mitunserem Helden ein anderes Bewenden, als mit dem schon frü-her durch Lessing in vollkommene Ehre und Würde wieder einge-setzten Winkelmann. Es giebt nämlich nicht bloß dankbare Em-pfänger, sondern auch, besonders in gewissen Regionen und inBeziehung auf gewisse Gegenstände, sehr undankbare Stipendia-ten, welche, theils um ihre häusliche Armuth zu verbergen, unddie Welt zu überreden, dass sie aus eigenen Mitteln ihren Auf-wand bestreiten, theils, um zu verhindern, dass nicht auch Andereden Weg zu derselben Unterstützung finden, und es ihnen nun inAllem gleich thun, das Haus, wo ihnen Almosen ausgezahltwerden, aufs Möglichste verschreien, und es in den allerschlimm-sten Leumund zu bringen suchen. Auf diese Weise finden wirdenn auch den edlen Florentiner zuvörderst durchaus mißverstan- den, und gemessen an einem Maasstabe, den er ausdrücklich ver-bittet, sodann gelästert, geschändet, seinen Namen gebraucht alsSchimpf, endlich denselben durch ungeschickte und ungebetene Ver-theidiger noch ärger gemißhandelt, als durch die bösartigsten An-kläger. Wir kamen eben vorbei, und gewannen die Erscheinunglieb. Der Schatten blickte uns rührend an, gleichsam sagend:",
+    "terms_used": [
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01163",
@@ -18406,8 +18429,11 @@
     "work": "FNW3",
     "edition_ref": "S. 404",
     "de": "At tu, nauta, vagae ne parce malignus arenaeOssibus et capiti inhumatoParticulam dare. —Quamquam festinas, non est mora longa, licebitIniecto ter pulvere curras.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«اما تو، ای دریانورد، دریغ مکن که با کینه‌توزی ذره‌ای از شنِ سرگردان را به استخوان‌ها و سرِ بی‌گورِ من ببخشی. ـ هرچند عجله داری، توقف طولانی نیست، پس از افکندنِ خاک، مجاز خواهی بود که بتازی.»",
+    "status": "ai_reviewed",
+    "de_normalized": "At tu, nauta, vagae ne parce malignus arenaeOssibus et capiti inhumatoParticulam dare. —Quamquam festinas, non est mora longa, licebitIniecto ter pulvere curras.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01164",
@@ -18415,8 +18441,13 @@
     "work": "FNW3",
     "edition_ref": "S. 404",
     "de": "Diese Bitte wollen wir dem hehren Schatten erfüllen. Ei-nen Beitrag wollen wir liefern zu einer ehrlichen Bestattungeines ehrlichen, verständigen und verdienten Mannes. Dies undNichts mehr ist der Zweck der folgenden Blätter.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما می‌خواهیم این خواهش را برای سایه‌ی باشکوه برآورده سازیم. ما می‌خواهیم سهمی ادا کنیم در راهِ به خاک‌سپاریِ صادقانه‌ی مردی صادق، فهمیده و شایسته. این و هیچ چیز بیشتر، هدفِ برگه‌های زیرین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Bitte wollen wir dem hehren Schatten erfüllen. Ei-nen Beitrag wollen wir liefern zu einer ehrlichen Bestattungeines ehrlichen, verständigen und verdienten Mannes. Dies undNichts mehr ist der Zweck der folgenden Blätter.",
+    "terms_used": [
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01165",
@@ -18424,8 +18455,15 @@
     "work": "FNW3",
     "edition_ref": "S. 404",
     "de": "Macchiavelli ruht ganz auf dem wirklichen Leben, und demBilde desselben, der Geschichte, und Alles, was der feinste, um-fassendste Verstand, und praktische Lebens- und Regierungsweis-heit in die Geschichte hinein zu legen, und eben darum wiederaus ihr heraus zu entwickeln vermag, leistet er mustermäßig,und, wie wir zu glauben geneigt sind, vorzüglich vor den ande-ren neueren Schriftstellern seiner Art. Ganz aber ausserhalb sei-nes Gesichtskreises liegen die höheren Ansichten des menschlichenLebens und des Staats, aus dem Standpunkte der Vernunft;und dem, was er sich als Ideal denkt, ist er so abgeneigt, daßer (Kap. 15. des Fürsten) sagt: » Obwohl schon so Viele vor ihm» über das Betragen, welches ein Fürst gegen seine Unterthanen» und Freunde annehmen solle, Regeln gegeben, so wage er es» dennoch auch nach ihnen über diesen Gegenstand zu schreiben,» indem er hierin ganz anderen Grundsätzen folge, denn jene. Es» scheine ihm nämlich zuträglicher, sich an die wirkliche Beschaf- » fenheit der Dinge zu halten, als an die eingebildete. Man» habe so viele Republiken und Fürstenthümer sich ausgedacht, die» man doch niemals in der Wirklichkeit gesehen, und das: Wie» man lebe, liege so weit entfernt von dem: Wie man leben» Solle, daß, so Jemand für das was geschehen solle, liegen lasse» das was geschehe, er seinen Lehrling vielmehr lehren würde sich» zu Grunde zu richten, als sich zu erhalten; indem ein Mann,» der in allen Umständen gut sein wollte, unter der Menge derer,» die nicht gut sind, nothwendig zu Grunde gehen müßte. «",
-    "fa": "",
-    "status": "pending"
+    "fa": "ماکیاولی کاملاً بر زندگیِ بالفعل و تصویر آن، یعنی تاریخ، استوار است، و هر آنچه را که مجهزترین، همه‌جانبه‌ترین فاهمه و حکمتِ عملیِ زندگی و حکومت‌داری تواناییِ آن را دارد که در تاریخ جای دهد، و دقیقاً به همین دلیل دوباره از درون آن بیرون بکشد، به شیوه‌ای نمونه‌وار و، چنان‌که گرایش داریم باور کنیم، برتر از دیگر نویسندگان جدیدِ هم‌طرازِ خود به انجام می‌رساند. اما چشم‌اندازهای عالیِ زندگیِ انسانی و دولت، از منظرِ عقل، کاملاً در خارج از افق دیدِ او قرار دارد؛ و او با آنچه به مثابه ایده‌آل می‌اندیشد چنان بیگانه‌ است که (فصل ۱۵ شهریار) می‌گوید: «با وجود اینکه پیش از او افراد بسیار زیادی درباره‌ی رفتاری که یک شهریار در برابر اتباع و دوستان خویش باید اتخاذ کند، قواعدی داده‌اند، با این حال او نیز جرئت می‌کند که پس از آن‌ها درباره‌ی این موضوع بنویسد، چرا که در اینجا از اصول کاملاً متفاوتی نسبت به آنینی پیروی می‌کند. به این معنا که به نظر او مصلحت‌اندیشانه‌تر است که به کیفیتِ بالفعلِ چیزها پایبند بماند تا به کیفیتِ خیالی. انسان‌ها جمهوری‌ها و شاهزاده‌نشین‌های زیادی را در خیال خود ساخته‌اند که هرگز در فعلیت دیده نشده‌اند، و اینکه شیوه‌ی زیستن تا چه اندازه از شیوه‌ی زیستنی که باید باشد فاصله دارد، به‌طوری‌که اگر کسی آنچه را که باید رخ دهد به خاطر آنچه رخ می‌دهد رها کند، او در واقع به شاگرد خویش می‌آموزد که به جای حفظِ خود، خویشتن را به نابودی بکشاند؛ زیرا مردی که بخواهد در همه‌ی شرایط نیک باشد، در میان انبوه کسانی که نیک نیستند، ناگزیر به نابودی خواهد کشید.»",
+    "status": "ai_reviewed",
+    "de_normalized": "Macchiavelli ruht ganz auf dem wirklichen Leben, und demBilde desselben, der Geschichte, und Alles, was der feinste, um-fassendste Verstand, und praktische Lebens- und Regierungsweis-heit in die Geschichte hinein zu legen, und eben darum wiederaus ihr heraus zu entwickeln vermag, leistet er mustermäßig,und, wie wir zu glauben geneigt sind, vorzüglich vor den ande-ren neueren Schriftstellern seiner Art. Ganz aber ausserhalb sei-nes Gesichtskreises liegen die höheren Ansichten des menschlichenLebens und des Staats, aus dem Standpunkte der Vernunft;und dem, was er sich als Ideal denkt, ist er so abgeneigt, dasser (Kap. 15. des Fürsten) sagt: » Obwohl schon so Viele vor ihm» über das Betragen, welches ein Fürst gegen seine Unterthanen» und Freunde annehmen solle, Regeln gegeben, so wage er es» dennoch auch nach ihnen über diesen Gegenstand zu schreiben,» indem er hierin ganz anderen Grundsätzen folge, denn jene. Es» scheine ihm nämlich zuträglicher, sich an die wirkliche Beschaf- » fenheit der Dinge zu halten, als an die eingebildete. Man» habe so viele Republiken und Fürstenthümer sich ausgedacht, die» man doch niemals in der Wirklichkeit gesehen, und das: Wie» man lebe, liege so weit entfernt von dem: Wie man leben» Solle, dass, so Jemand für das was geschehen solle, liegen lasse» das was geschehe, er seinen Lehrling vielmehr lehren würde sich» zu Grunde zu richten, als sich zu erhalten; indem ein Mann,» der in allen Umständen gut sein wollte, unter der Menge derer,» die nicht gut sind, nothwendig zu Grunde gehen müßte. «",
+    "terms_used": [
+      "فاهمه",
+      "عقل",
+      "فعلیت"
+    ],
+    "review_notes": "اصلاحات مطابق واژه‌نامه (فاهمه، عقل، فعلیت)"
   },
   {
     "id": "FNW3-p01166",
@@ -18433,8 +18471,13 @@
     "work": "FNW3",
     "edition_ref": "S. 405",
     "de": "Sehr freundlich löset sich hinterher einige Verworrenheit,die in dieser Stelle ist, und es verschwindet die Anstößigkeit be-sonders der Aeußerung, mit welcher die Stelle schließt, wennman sieht, daß Macchiavelli's Moral nicht etwa eine einzige, insich selber geschlossene und zusammenstimmende Tugendhaftigkeit,sondern daß sie einzelne Tugenden zu Dutzenden habe, von denener freilich mit Recht klagt, daß sie weder unter einander, nochmit der Bestimmung eines Regenten zusammenstimmen wollten.Sind die eingebildeten Musterstaaten, die er tadelt, Verschmel-zungen solcher Disparaten, so ist sein Tadel sehr gerecht. Erzeigt hinterher von mehreren dieser seiner Tugenden, z. B. vonder unbegränzten und unbesonnenen Freigebigkeit, von der Cle-menz, oder bestimmter, von der weichen Empfindelei, die sichnicht entschließen kann, an dem Verbrecher die verwirkte Strafezu vollziehen, daß dieselben mit einem tüchtigen Fürsten nicht zu-sammenstimmen, und zwar sehr richtig, auch nach unserer Mei-nung, indem es ja vielmehr Laster sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بسیار دوستانه، پس از آن، پاره‌ای از پریشانی‌ها که در این بند وجود دارد حل می‌شود و ناخوشایندیِ به‌ویژه آن اظهاری که بند با آن پایان می‌پذیرد ناپدید می‌گردد، هنگامی که انسان می‌بیند که اخلاقِ ماکیاولی نه به‌مثابه یک فضیلت‌مندیِ واحد، در خود بسته و هماهنگ با خود، بلکه به این معناست که او فضایلِ فردی را به صورت دسته‌ای دارد، که البته به حق از آن‌ها گله می‌کند که نه با یکدیگر و نه با تعیّنِ یک حاکم نمی‌خواهند هماهنگ شوند. اگر نمونه‌دولت‌های خیالی‌ای که او مورد سرزنش قرار می‌دهد، آمیزه‌هایی از چنین امور ناهمخوانی باشند، آنگاه سرزنش او بسیار به جاست. او در ادامه از چندین مورد از این فضایلِ خویش، مثلاً از بخشندگیِ بی‌حد و حصر و بی‌محابا، از رحمت، یا به تعبیری دقیق‌تر، از احساساتی‌گریِ نرم‌خویی که نمی‌تواند تصمیم بگیرد مجازاتِ مستحق‌گشته را درباره‌ی مجرم به اجرا درآورد، نشان می‌دهد که آن‌ها با یک شهریار کارآمد هماهنگ نیستند، و اتفاقاً بسیار به حق، حتی به باور ما، چرا که آن‌ها در واقع بیشتر رذیله‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sehr freundlich löset sich hinterher einige Verworrenheit,die in dieser Stelle ist, und es verschwindet die Anstößigkeit be-sonders der Aeußerung, mit welcher die Stelle schließt, wennman sieht, dass Macchiavelli's Moral nicht etwa eine einzige, insich selber geschlossene und zusammenstimmende Tugendhaftigkeit,sondern dass sie einzelne Tugenden zu Dutzenden habe, von denener freilich mit Recht klagt, dass sie weder unter einander, nochmit der Bestimmung eines Regenten zusammenstimmen wollten.Sind die eingebildeten Musterstaaten, die er tadelt, Verschmel-zungen solcher Disparaten, so ist sein Tadel sehr gerecht. Erzeigt hinterher von mehreren dieser seiner Tugenden, z. B. vonder unbegränzten und unbesonnenen Freigebigkeit, von der Cle-menz, oder bestimmter, von der weichen Empfindelei, die sichnicht entschließen kann, an dem Verbrecher die verwirkte Strafezu vollziehen, dass dieselben mit einem tüchtigen Fürsten nicht zu-sammenstimmen, und zwar sehr richtig, auch nach unserer Mei-nung, indem es ja vielmehr Laster sind.",
+    "terms_used": [
+      "تعیّن"
+    ],
+    "review_notes": "اصلاح واژه رسالت به تعیّن بر اساس واژه‌نامه برای Bestimmung."
   },
   {
     "id": "FNW3-p01167",
@@ -18442,8 +18485,14 @@
     "work": "FNW3",
     "edition_ref": "S. 405",
     "de": "So benennt er wiederum das was wirkliche Tugenden sind,eine weise Sparsamkeit, eine Strenge, die unerbittlich über dieAusübung des Gesetzes hält u. s. w., nach der Volkssprache,mit den Namen von Lastern, denen der Kargheit, der Grausam-keit u. s. w. Diese Beschränktheit der Einsichten des Mannesin die Moral, und die daher entstehende Beschränktheit seinerSprache, worin er übrigens nur die Schuld seines Zeitalterstheilte, keinesweges aber selbst sie verwirkt hatte, muß man vorallen Dingen begriffen haben, um den Mann zu verstehen, umihm Gerechtigkeit wiederfahren lassen zu können: keinesweges aber 406 - muß man ihn richten nach Begriffen, die er nicht hat, und nacheiner Sprache, die er nicht redet. Das Allerverkehrteste aber ist,wenn man ihn beurtheilt, als ob er ein transscendentales Staats-recht hätte schreiben wollen, und ihn, Jahrhunderte nach seinemTode, in eine Schule zwingt, in welche zu gehen er gleichwohlim Leben keine Gelegenheit hatte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابر این او بار دیگر آنچه را که فضایلِ بالفعل هستند، یعنی صرفه‌جوییِ خردمندانه، سخت‌گیری‌ای که به طور تسلیم‌ناپذیری اجرای قانون را پاس می‌دارد و غیره، به زبان عامیانه، با نام‌های رذیله‌ها، یعنی خسست، سنگدلی و غیره نام‌گذاری می‌کند. این محدودیتِ بینش‌های آن مرد نسبت به اخلاق، و محدودیتی که از آن در زبانِ او پدید می‌آید، و او به واسطه‌ی آن در ضمن تنها در گناهِ عصرِ خویش شریک بود، اما به هیچ وجه خودش مرتکبِ آن نشده بود، باید بیش از هر چیزی درک شده باشد تا بتوان مرد را فهمید، تا بتوان به او عدالت را بازگرداند: اما به هیچ وجه نباید او را بر اساس مفاهیمی داوری کرد که او دارا نیست، و بر اساس زبانی که او به آن سخن نمی‌گوید. اما تباه‌ترین کار آن است که انسان او را چنان مورد قضاوت قرار دهد که گویی می‌خواسته است یک حقوق اساسی استعلایی بنویسد، و او را، سده‌ها پس از مرگش، به درون مدرسه‌ای مجبور کند که رفتن به آن را در زمان زندگی‌اش به هیچ وجه فرصتی نداشته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "So benennt er wiederum das was wirkliche Tugenden sind,eine weise Sparsamkeit, eine Strenge, die unerbittlich über dieAusübung des Gesetzes hält u. s. w., nach der Volkssprache,mit den Namen von Lastern, denen der Kargheit, der Grausam-keit u. s. w. Diese Beschränktheit der Einsichten des Mannesin die Moral, und die daher entstehende Beschränktheit seinerSprache, worin er übrigens nur die Schuld seines Zeitalterstheilte, keinesweges aber selbst sie verwirkt hatte, muß man vorallen Dingen begriffen haben, um den Mann zu verstehen, umihm Gerechtigkeit wiederfahren lassen zu können: keinesweges aber 406 - muß man ihn richten nach Begriffen, die er nicht hat, und nacheiner Sprache, die er nicht redet. Das Allerverkehrteste aber ist,wenn man ihn beurtheilt, als ob er ein transzendentales Staats-recht hätte schreiben wollen, und ihn, Jahrhunderte nach seinemTode, in eine Schule zwingt, in welche zu gehen er gleichwohlim Leben keine Gelegenheit hatte.",
+    "terms_used": [
+      "استعلایی",
+      "مفاهیم"
+    ],
+    "review_notes": "تأیید شد. انطباق دقیق با واژه‌نامه برای transscendental."
   },
   {
     "id": "FNW3-p01168",
@@ -18451,8 +18500,14 @@
     "work": "FNW3",
     "edition_ref": "S. 406",
     "de": "Sein Buch vom Fürsten insbesondere sollte ein Noth- undHülfsbuch sein für jeden Fürsten in jeder Lage, in der sich einerbefinden könnte, und er legt, besonders von der Beschaffenheitseines Vaterlandes und seines Zeitalters geleitet, den Plan um-fassend genug an. Die eigene Herzensangelegenheit, welche beider Abfassung desselben ihn leitete, war der Wunsch, einige Fe-stigkeit und Dauer in das in unaufhörlichem Schwanken sich be-findende Staatenverhältniß von Italien zu bringen. Als die erstePflicht des Fürsten steht demnach da die Selbsterhaltung; als diehöchste und einzige Tugend desselben, die Consequenz. Er sagtnicht: sei ein Usurpator, oder, bemächtige dich durch Bubenstückedes Regiments; vielmehr empfiehlt er in Absicht des Ersteren, daßman vorher wohl bedenke, ob man es auch werde durchführenkönnen, und von dem Letzten spricht er nie empfehlend. Wohlaber sagt er: bist du denn nun einmal ein Usurpator, oder bistdu nun einmal durch Bubenstücke zum Regiment gekommen, soist es doch immer besser, daß wir dich, den wir nun einmal ha-ben, behalten, als daß ein neuer über dich kommender Usurpatoroder Bube, neue Unruhen oder Bubenstücke anrichte; man mußdaher wünschen, daß du dich behauptest, aber du kannst dich nurauf die und die Weise behaupten. Es wird auch in Beziehungauf diese Berathungen Jeder ihm die Gerechtigkeit wiederfahrenlassen müssen, daß er immer noch die sanftesten Mittel, und die-jenigen, bei denen das gemeine Wesen noch am Besten bestehenkann, in Vorschlag bringt. In diesem Zusammenhange wirdman hoffentlich weniger zurückschrecken, wenn man hört, daßMacchiavelli z. B. den Cesar Borgia als Muster aufstellt. We-gen seiner Grausamkeit hatte er ihn schon aus der Reihe derVortrefflichsten ausgestrichen; worin er ihn aber als Muster em-pfiehlt, daß er in einer völlig verwilderten Provinz in kurzer Zeit Ruhe, Ordnung und öffentliche Sicherheit eingeführt, daß er sichder Unterthanen angenommen u. s. w., das ist in der That lo-benswürdig, um so mehr, da es höchst selten war in jenem Zeit-alter.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کتابِ او در بابِ شهریار به‌ویژه باید کتابِ چاره و یاری برای هر شهریاری در هر وضعیتی می‌بود که هرکس ممکن است در آن قرار گیرد، و او طرح آن را، به‌ویژه با هدایتِ کیفیتِ وطنِ خویش و عصرِ خویش، به اندازه‌ی کافی همه‌جانبه درمی‌افکند. دغدغه‌ی قلبیِ ویژه‌ای که به هنگام نگارشِ آن، او را هدایت می‌کرد، این آرزو بود که مقداری استحکام و دوام به مناسباتِ دولتیِ ایتالیا که در نوسانی بی‌پایان قرار داشت، بیاورد. به عنوان نخستین وظیفه‌ی شهریار در نتیجه خودحفاظتی در آنجا قرار می‌گیرد؛ و به عنوان بالاترین و تنهاترین فضیلتِ او، پیوستگی. او نمی‌گوید: یک غاصب باش، یا، با کارهای رذیلانه فرمانروایی را تصاحب کن؛ بلکه او در خصوص موردِ نخست توصیه می‌کند که انسان از پیش به خوبی بیندیشد که آیا اصلاً می‌تواند آن را به سرانجام برساند یا نه، و از موردِ دوم هرگز به گونه‌ی توصیه‌آمیز سخن نمی‌گوید. اما به نیکویی می‌گوید: اگر به هر حال تو اکنون یک غاصب هستی، یا اگر به هر حال از راهِ کارهای رذیلانه به فرمانروایی رسیده‌ای، با این حال همواره بهتر است که ما تو را، که به هر حال تو را داریم، نگه داریم تا اینکه یک غاصب یا رذلِ تازه‌ای که بر سرِ تو می‌آید، آشوب‌ها یا کارهای رذلانه‌ی تازه‌ای به پا کند؛ از این رو باید آرزو کرد که تو خود را حفظ کنی، اما تو تنها از این و آن راه می‌توانی خود را حفظ کنی. همچنین در رابطه با این مشورت‌ها هرکسی ناچار خواهد بود به او حق بدهد که او همواره ملایم‌ترین ابزارها، و آن دسته از ابزارهایی را که جامعه هنوز می‌تواند به بهترین نحو به واسطه‌ی آن‌ها دوام بیاورد، پیشنهاد می‌کند. در این پیوند، امیدواریم انسان کمتر دچار هراس شود هنگامی که می‌شنود که ماکیاولی مثلاً سزار بورجا را به مثابه نمونه مطرح می‌کند. به خاطرِ سنگدلی‌اش او را از پیش از جرگه‌ی سرآمدترین‌ها خط زده بود؛ اما آنچه او او را به مثابه نمونه توصیه می‌کند این است که او در یک استان کاملاً وحشی‌شده در مدتی کوتاه آرامش، نظم و امنیتِ عمومی را مستقر ساخت، که او به امورِ اتباع رسیدگی کرد و غیره، این در واقع ستایش‌برانگیز است، به‌ویژه از آن رو که در آن عصر بسیار نادر بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sein Buch vom Fürsten insbesondere sollte ein Noth- undHülfsbuch sein für jeden Fürsten in jeder Lage, in der sich einerbefinden könnte, und er legt, besonders von der Beschaffenheitseines Vaterlandes und seines Zeitalters geleitet, den Plan um-fassend genug an. Die eigene Herzensangelegenheit, welche beider Abfassung desselben ihn leitete, war der Wunsch, einige Fe-stigkeit und Dauer in das in unaufhörlichem Schwanken sich be-findende Staatenverhältniß von Italien zu bringen. Als die erstePflicht des Fürsten steht demnach da die Selbsterhaltung; als diehöchste und einzige Tugend desselben, die Consequenz. Er sagtnicht: sei ein Usurpator, oder, bemächtige dich durch Bubenstückedes Regiments; vielmehr empfiehlt er in Absicht des Ersteren, dassman vorher wohl bedenke, ob man es auch werde durchführenkönnen, und von dem Letzten spricht er nie empfehlend. Wohlaber sagt er: bist du denn nun einmal ein Usurpator, oder bistdu nun einmal durch Bubenstücke zum Regiment gekommen, soist es doch immer besser, dass wir dich, den wir nun einmal ha-ben, behalten, als dass ein neuer über dich kommender Usurpatoroder Bube, neue Unruhen oder Bubenstücke anrichte; man mußdaher wünschen, dass du dich behauptest, aber du kannst dich nurauf die und die Weise behaupten. Es wird auch in Beziehungauf diese Berathungen Jeder ihm die Gerechtigkeit wiederfahrenlassen müssen, dass er immer noch die sanftesten Mittel, und die-jenigen, bei denen das gemeine Wesen noch am Besten bestehenkann, in Vorschlag bringt. In diesem Zusammenhange wirdman hoffentlich weniger zurückschrecken, wenn man hört, dassMacchiavelli z. B. den Cesar Borgia als Muster aufstellt. We-gen seiner Grausamkeit hatte er ihn schon aus der Reihe derVortrefflichsten ausgestrichen; worin er ihn aber als Muster em-pfiehlt, dass er in einer völlig verwilderten Provinz in kurzer Zeit Ruhe, Ordnung und öffentliche Sicherheit eingeführt, dass er sichder Unterthanen angenommen u. s. w., das ist in der That lo-benswürdig, um so mehr, da es höchst selten war in jenem Zeit-alter.",
+    "terms_used": [
+      "حق",
+      "جامعه"
+    ],
+    "review_notes": "اصلاح ترجمه حقوق (Gerechtigkeit wiederfahren lassen) به حق دادن."
   },
   {
     "id": "FNW3-p01169",
@@ -18460,8 +18515,13 @@
     "work": "FNW3",
     "edition_ref": "S. 407",
     "de": "Besonders dieses, das Zeitalter unsers Schriftstellers, lasseman bei der Beurtheilung desselben nie aus den Augen. Er er-zählt z. B., nicht gerade mit besonderem Ausdrucke der Mißbilli-gung, wie Cesar Borgia mehrere mächtige Baronen, unter ihnenOliverotto, Tyrannen von Fermo, in die Falle gelockt, und sietreulos ermordet habe. Dieses Oliverotto Geschichte, wie erdurch verrätherische Ermordung seines Onkels, der den früh Ver-waisten väterlich bei sich aufgenommen und erzogen hatte, undaller der ersten Bürger von Fermo, sich der Oberherrschaft be-mächtigt, kann man bei Macchiavelli selbst nachlesen; die übrigenvon Borgia Verrathenen waren nicht besser; und überhaupt be-ruhte die Fortbewegung der damaligen Geschichte Italiens darauf,daß irgend ein neuer Bösewicht kam, der alten gereiften Böse-wichtern den Lohn gab, bis auch er reif wurde, und bei einemanderen ihm gleichen Bösewichte auch seine Strafe fand. DieWeise aber, wie sie vom Cesar sich berücken lassen, faßt Macchia-velli in folgende merkwürdige Worte: » Er überredete sie, daß er» wolle, daß ihnen gehören solle, was er erworben habe, und» daß er mit dem bloßen Titel des Fürsten sich begnügen, das» Fürstenthum selbst aber an sie abtreten wolle. « Ist es einWunder, wenn Macchiavelli, nach welchem wohl die Dummheitauch ein Laster sein mochte, und der ohne Zweifel glaubte, wennman ein großer Bösewicht sei, so müsse man wenigstens nichtnoch dazu ein großer Dummkopf sein, nicht sehr geneigt war,die Berückten zu beklagen, oder auf ihren Unterdrücker zu zürnen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌ویژه این مورد، یعنی عصرِ نویسنده‌ی ما را، انسان نباید هرگز در هنگام داوری درباره‌ی او از نظر دور بدارد. او مثلاً، نه به راستی با بیانِ ویژه‌ای از ناخشنودی، روایت می‌کند که چگونه سزار بورجا چندین بارونِ قدرتمند، در میان آن‌ها اولیوِروتو، حاکمِ فرمو، را به دام اندخته و به خیانت به قتل رسانده است. تاریخچه‌ی همین اولیوِروتو را، که چگونه از طریقِ قتلِ خیانت‌آمیزِ عموی خویش که او را که زود یتیم شده بود به گونه‌ی پدری در کنارِ خود پذیرفته و پرورانده بود، و [قتلِ] همه‌ی شهروندانِ درجه‌اولِ فرمو، سروریِ کل را تصاحب کرده است، می‌توان در خودِ ماکیاولی مطالعه کرد; سایر کسانی که توسط بورجا فریب داده شده بودند بهتر از او نبودند؛ و اصلاً پیشبردِ تاریخِ آن روزگارِ ایتالیا بر این امر استوار بود که یک جنایتکارِ تازه می‌آمد که پاداشِ جنایتکارانِ قدیمیِ پخته‌شده را بدهد، تا اینکه او نیز پخته شد و در نزدِ جنایتکارِ دیگری همانندِ خود، مجازاتِ خویش را نیز یافت. اما شیوه‌ای را که آن‌ها اجازه می‌دهند توسط سزار فریب بخورند، ماکیاولی در این واژگانِ شگفت‌انگیز در بر می‌گیرد: «او آن‌ها را متقاعد ساخت که می‌خواهد آنچه را که خود به دست آورده است به آن‌ها تعلق داشته باشد، و او به عنوانِ صرفِ عنوانِ شهریار بسنده کند، اما خودِ شاهزاده‌نشین را به آن‌ها واگذار نماید.» آیا این جای شگفتی است اگر ماکیاولی، که به نزدِ او احمق‌بودن نیز چه بسا یک رذیله بود، و که بدون شک باور داشت اگر انسان یک جنایتکارِ بزرگ باشد، دست‌کم نباید در کنارِ آن یک آدمِ احمقِ بزرگ نیز باشد، خیلی تمایل نداشت که فریب‌خوردگان را به سوگ بنشیند، یا بر سرِ سرکوبگرِ آن‌ها خشمگین شود؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Besonders dieses, das Zeitalter unsers Schriftstellers, lasseman bei der Beurtheilung desselben nie aus den Augen. Er er-zählt z. B., nicht gerade mit besonderem Ausdrucke der Mißbilli-gung, wie Cesar Borgia mehrere mächtige Baronen, unter ihnenOliverotto, Tyrannen von Fermo, in die Falle gelockt, und sietreulos ermordet habe. Dieses Oliverotto Geschichte, wie erdurch verrätherische Ermordung seines Onkels, der den früh Ver-waisten väterlich bei sich aufgenommen und erzogen hatte, undaller der ersten Bürger von Fermo, sich der Oberherrschaft be-mächtigt, kann man bei Macchiavelli selbst nachlesen; die übrigenvon Borgia Verrathenen waren nicht besser; und überhaupt be-ruhte die Fortbewegung der damaligen Geschichte Italiens darauf,dass irgend ein neuer Bösewicht kam, der alten gereiften Böse-wichtern den Lohn gab, bis auch er reif wurde, und bei einemanderen ihm gleichen Bösewichte auch seine Strafe fand. DieWeise aber, wie sie vom Cesar sich berücken lassen, faßt Macchia-velli in folgende merkwürdige Worte: » Er überredete sie, dass er» wolle, dass ihnen gehören solle, was er erworben habe, und» dass er mit dem bloßen Titel des Fürsten sich begnügen, das» Fürstenthum selbst aber an sie abtreten wolle. « Ist es einWunder, wenn Macchiavelli, nach welchem wohl die Dummheitauch ein Laster sein mochte, und der ohne Zweifel glaubte, wennman ein großer Bösewicht sei, so müsse man wenigstens nichtnoch dazu ein großer Dummkopf sein, nicht sehr geneigt war,die Berückten zu beklagen, oder auf ihren Unterdrücker zu zürnen?",
+    "terms_used": [
+      "مفاهیم"
+    ],
+    "review_notes": "تأیید شد. متن از نظر نحوی روان و دقیق است."
   },
   {
     "id": "FNW3-p01170",
