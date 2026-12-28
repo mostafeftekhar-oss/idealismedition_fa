@@ -17723,8 +17723,13 @@
     "work": "FNW3",
     "edition_ref": "S. 392",
     "de": "Dieser Sinn ist nun wirklich so alt, als die Welt; ist aberdarum doch nur ein unheiliger und ungöttlicher Sinn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این معنا اکنون در واقع به قدمت جهان است؛ اما با این همه صرفاً معنایی نامقدس و نامتعالی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieser Sinn ist nun wirklich so alt, als die Welt; ist aberdarum doch nur ein unheiliger und ungöttlicher Sinn.",
+    "terms_used": [
+      "معنا"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01119",
@@ -17732,8 +17737,17 @@
     "work": "FNW3",
     "edition_ref": "S. 392",
     "de": "Moralische Weltordnung — oder wenn man sich andas Wort, als ordo ordinans, absolute, eoque ipso creans,nicht gewöhnen kann, — moralisches Princip, moralisch schaffendeMacht: — allerdings ist (existirt) Gott an sich selbst nur alssolche, und es ist uns durchaus kein anderes Mittel gegeben, ihnim Begriffe, so daß dieser nicht leer sei, zu erfassen oder wirk-lich in ihm, mit ihm vereinigt, zu leben, ausser in diesem Ele-mente. Darum ein Ordnendes, und ein zu Ordnendes, Sphä-en dieser Ordnung bis herab auf die Sinnenwelt. Allein in 393 jener ist er aber zu erfassen. Er existirt nicht als Natur, oderals ein System von Ichen; denn diese insgesammt existiren nichteigentlich, nicht in jener Ordnung und zufolge derselben, son-dern nur in der Erscheinung derselben und zufolge ihrer ewi-gen Erscheinbarkeit. Dabei wird es nun bleiben, was auch Jene,die ihre sich angelogene selbstständige Existenz Ehrenhalber auchmit Gott theilen und ihn damit beschenken wollen, für Gesichterdazu machen!",
-    "fa": "",
-    "status": "pending"
+    "fa": "نظم اخلاقی جهان — یا اگر کسی نمی‌تواند به آن واژه، به مثابهٔ ordo ordinans، مطلق و از این رو به خودی خود خلقت‌آفرین، عادت کند — اصل اخلاقی، نیروی آفرینندهٔ اخلاقی: — قطعاً خداوند فی‌نفسه فقط به عنوان چنین امری هستی دارد (existirt)، و مطلقاً هیچ وسیلهٔ دیگری به ما داده نشده است تا او را در مفهوم، به گونه‌ای که این مفهوم تهی نباشد، درک کنیم یا به راستی در او، همراه با او، متحد شویم، مگر در همین عنصر. از این رو، امری نظم‌دهنده و امری که باید نظم داده شود، حوزه‌های این نظم تا به فرودین‌ترین سطحِ جهانِ حسی. اما در آنجا است که باید او را درک کرد. او به عنوان طبیعت، یا به عنوان نظامی از «من»ها هستی ندارد؛ زیرا این‌ها همگی در حقیقت هستی ندارند، نه در آن نظم و به تبعِ آن، بلکه تنها در پدیدارِ آن و به تبعِ قابلیتِ ازلیِ پدیدار شدنِ آن. در این خصوص هم‌چنان چنین خواهد ماند، هر قیافه‌ای که آن کسان به خود بگیرند — کسانی که می‌خواهند هستیِ استقلال‌یافتهٔ خویش را که به خود نسبت داده‌اند، به پاسِ حرمت، با خدا نیز قسمت کنند و او را بدین‌گونه هدیه باران نمایند!",
+    "status": "ai_reviewed",
+    "de_normalized": "Moralische Weltordnung — oder wenn man sich andas Wort, als ordo ordinans, absolute, eoque ipso creans,nicht gewöhnen kann, — moralisches Prinzip, moralisch schaffendeMacht: — allerdings ist (existirt) Gott an sich selbst nur alssolche, und es ist uns durchaus kein anderes Mittel gegeben, ihnim Begriffe, so dass dieser nicht leer sei, zu erfassen oder wirk-lich in ihm, mit ihm vereinigt, zu leben, ausser in diesem Ele-mente. Darum ein Ordnendes, und ein zu Ordnendes, Sphä-en dieser Ordnung bis herab auf die Sinnenwelt. Allein in 393 jener ist er aber zu erfassen. Er existirt nicht als Natur, oderals ein System von Ichen; denn diese insgesammt existiren nichteigentlich, nicht in jener Ordnung und zufolge derselben, son-dern nur in der Erscheinung derselben und zufolge ihrer ewi-gen Erscheinbarkeit. Dabei wird es nun bleiben, was auch Jene,die ihre sich angelogene selbstständige Existenz Ehrenhalber auchmit Gott theilen und ihn damit beschenken wollen, für Gesichterdazu machen!",
+    "terms_used": [
+      "فی‌نفسه",
+      "مفهوم",
+      "من",
+      "پدیدار",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01120",
@@ -17741,8 +17755,14 @@
     "work": "FNW3",
     "edition_ref": "S. 393",
     "de": "3) Unwürdige Demuth und Kriechen. — Was sind doch in jenenStreitigkeiten und Verhandlungen für Dinge gesagt worden; wiehat Jeder, der nur eine Feder schneiden konnte, und seinenKatechismus auswendig wußte, geglaubt, hierüber könne er auchmitsprechen, Nichts sei ja leichter! Welcher Unverstand! —Jene Demuth, Falschheit gegen sich selbst. Es ist dies gar keineGesinnung eines kräftigen Menschen. Keiner kann auch jemalsüberzeugt sein, daß es im Ernste helfen wird, sondern er hofftes immer nur in's Leere hin, und speist sich mit dieser leerenHoffnung ab. Er hat sich also selbst weggeworfen und aufgege-ben. — Endlich noch das Postulat: daß Alle eben solche Tröpfesein sollen, wie sie.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) تواضعِ ناپایمردانه و خواری. — در آن مناقشات و مذاکرات چه سخنانی که گفته شد؛ چگونه هرکس که تنها می‌توانست قلمی بتراشد و کتکیش‌اش را از بر داشت، پنداشت که در این باب او نیز می‌تواند سخن بگوید، که هیچ چیز آسان‌تر از این نیست! چه بی‌فاهمگی‌ای! — آن تواضع، دروغ‌پردازی در برابرِ خویش. این اصلاً هیچ‌گونه منشِ انسانیِ نیرومندی نیست. هیچ‌کس نیز هرگز نمی‌تواند متقاعد شود که این امر به طور جدی یاری خواهد رساند، بلکه او همواره صرفاً به سوی خلأ امید می‌بندد و خود را با این امیدِ تهی سیر می‌کند. بنابراین او خود را به دور اندخته و وانهاده است. — سرانجام نیز این اصلِ موضوعه: که همه باید درست همانندِ خودِ آن‌ها آدمکانی بی‌ارزش باشند.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Unwürdige Demuth und Kriechen. — Was sind doch in jenenStreitigkeiten und Verhandlungen für Dinge gesagt worden; wiehat Jeder, der nur eine Feder schneiden konnte, und seinenKatechismus auswendig wußte, geglaubt, hierüber könne er auchmitsprechen, Nichts sei ja leichter! Welcher Unverstand! —Jene Demuth, Falschheit gegen sich selbst. Es ist dies gar keineGesinnung eines kräftigen Menschen. Keiner kann auch jemalsüberzeugt sein, dass es im Ernste helfen wird, sondern er hofftes immer nur in's Leere hin, und speist sich mit dieser leerenHoffnung ab. Er hat sich also selbst weggeworfen und aufgege-ben. — Endlich noch das Postulat: dass Alle eben solche Tröpfesein sollen, wie sie.",
+    "terms_used": [
+      "فاهمه",
+      "اصل موضوعه"
+    ],
+    "review_notes": "اصلاح واژه «بی‌فاهمگی» برای Unverstand مطابقت داده شد."
   },
   {
     "id": "FNW3-p01121",
@@ -17750,8 +17770,16 @@
     "work": "FNW3",
     "edition_ref": "S. 393",
     "de": "4) Durch Hochmuth selig werden, Er durch De-muth. — Ich hoffe, wir werden es Beide werden ohne Einsvon Beiden. Wie sollte überhaupt denn der Mensch vernünfti-ger Weise zu Einem von Beiden kommen? — Sich zum Ge-genstande seines Nachdenkens macht, wohl gar dem Andern ge-genüber sich bespiegelnd, — was an sich schon Zeichen von Kränk-lichkeit und Schwäche ist, — wie ich denke, der ernsthafte Mannnie, als wenn er sich als Werkzeug ansieht für ein gewisses Un-ternehmen, Wagstück. Verrechnet er sich, indem er seine Kräfteüberschätzt, so ist dies noch etwas Schlimmeres als Hochmuth; esist Vermessenheit. Schlägt er sie nicht genug an, und unterläßt,zu dessen Ausführung er berufen, so ist das gar nicht lobens-würdige Demuth, sondern sehr tadelnswürdige Feigheit und Faul-heit; denn der Mensch soll schlechthin, was er kann. Freilichwird in solchen Selbstprüfungen das vergangene Leben, und wiewir uns darin haben kennen lernen, eine Hauptprämisse sein; - 394 und da wir eben zu Allem uns tüchtig zu machen streben sollen,falls wir uns nicht so finden, so wird daraus die Anstrengungentstehen, uns selbst besser dafür durchzubilden, aber nicht damitnun ein müssig lobpreisendes Selbstbehagen, oder, wenn es nichtgelingt, eine jämmerliche Zerknirschung über unsere Sündhaftig-keit unser künftiges Leben verzehre, sondern damit wir immerkühner zum vorliegenden Werke schreiten, oder, wenn uns dasGroße versagt ist, im Kleinen treu erfunden werden, immer aberunsere Individualität in der Sache verlieren. So, sage ich, beimHandeln. An eine unablässige Selbstprüfung unseres Wesensin's Allgemeine hinein, und an Vorbereitungen zu einer Gene-ralbeichte zu gehen, müssiger Weise, als ob die Welt nicht vollwäre anderer Aufgaben und Thaten, ist sehr unweise. Lasseman seine schwache Seite nur durch das Leben kräftig berühren undaufdecken: in den verborgenen Winkeln desselben aber, die etwadoch nicht berührt werden, mit seinen Gedanken herumwühlen,ist theils selbst Sünde, weil es Müssiggang ist; theils trägtman dann aus übergroßer Demuth allerlei Unreinigkeiten, dieman allerdings in sich finden mag, wenn man sie sucht, mitausdrücklichem Bewußtsein in sich hinein, und besudelt sich sowirklich durch dies sich schlechter machende Andichten. Lasset unsselig sein in der einfachen Treue gegen das Göttliche in uns,demselben folgen, wie es uns zieht, und weder durch eigeneWerkheiligkeit, noch durch Selbstzerknirschung uns Allerlei an-künsteln, das nicht aus ihm ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) از راهِ غرور رستگار شدن، او از راهِ تواضع. — من امیدوارم هر دوی ما بدونِ هیچ‌یک از هر دو، چنین شویم. اصلاً انسان به چه طریقِ عاقلانه‌ای باید به یکی از آن دو برسد؟ — [کسی که] خود را موضوعِ اندیشه‌ورزیِ خویش می‌سازد، و چه‌بسا در تقابل با دیگری به خود آینه‌داری می‌کند — که فی‌نفسه نشانهٔ بیماری و ضعف است — به گمانِ من، مردِ جدی هرگز چنین نمی‌کند، مگر آنکه خود را به مثابهٔ ابزاری برای یک پروژه یا ریسکِ معینی بنگرد. اگر او در محاسبهٔ خود دچار اشتباه شود و نیروهایش را بیش از حد برآورد کند، این چیزی حتی بدتر از غرور است؛ این خبطِ جسورانه است. اگر او به قدرِ کفایت روی آن‌ها حساب نکند، و از انجامِ کاری که به اجرای آن فراخوانده شده سر باز زند، این تواضعی به‌هیچ‌وجه ستودنی نیست، بلکه بزدلی و تنبلی‌ای بسیار سزاوارِ سرزنش است؛ زیرا انسان مطلقاً باید آنچه را که می‌تواند، انجام دهد. البته در چنین خودآزمایی‌هایی، زندگیِ گذشته و اینکه چگونه خود را در آن شناخته‌ایم، مقدمه‌ای اصلی خواهد بود؛ — و از آنجا که ما باید بکوشیم تا خود را برای هر کاری مستعد سازیم، مبادا که خود را چنین نیابیم، از این رو این کوشش پدید خواهد آمد تا خود را برای آن بهتر بپروریم، اما نه برای اینکه اکنون یک خودپسندیِ بی‌عمل و ستایشگر، یا اگر این امر میسر نشود، یک پشیمانیِ اسف‌بار نسبت به گناه‌کار بودنمان، زندگیِ آیندهٔ ما را ببلعد، بلکه برای اینکه ما با دلیریِ فزاینده‌ای به سوی اثرِ موجود قدم برداریم، یا، اگر امرِ بزرگ از ما دریغ شده، در اموری کوچک صادق یافت شویم، اما همواره فردیتِ خود را در آن امر از دست بدهیم. من این را در هنگامِ عمل می‌گویم. پرداختن به خودآزماییِ بی‌وقفهٔ ذاتِ خویش به شکلی کلی، و رفتن به سوی مقدماتِ یک اعتراف‌گناهِ عمومی، به شیوهٔ بیکارگان، چنان‌که گویی جهان از وظایف و افعالِ دیگر آکنده نیست، بسیار ناخردمندانه است. بگذارید انسان اجازه دهد تنها سویهٔ ضعیفِ او از طریقِ زندگی به شکلی نیرومند لمس و آشکار شود: اما کاویدن با افکارِ خویش در گوشه‌های پنهانِ آن که مع‌الوصف لمس نمی‌شوند، تا حدی خودْ گناه است، زیرا تنبلی است؛ و تا حدی از روی تواضعِ مفرط، آدم انواع و اقسامِ ناپاکی‌ها را که البته اگر انسان آن‌ها را بجوید در خود می‌یابد، با آگاهیِ صریح در درونِ خود جای می‌دهد و بدین‌سان واقعاً خود را با این خود-زشت‌پنداریِ رو به انحطاط می‌آلاید. بگذارید در وفاداریِ ساده به امرِ الهی در درونِ خود رستگار شویم، از آن پیروی کنیم، همان‌گونه که ما را می‌کشد، و نه با عمل‌گراییِ خودْساخته و نه با خودپشیمانی، هیچ‌گونه امورِ ساختگی را که از او نیستند، به خود نبندیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Durch Hochmuth selig werden, Er durch De-muth. — Ich hoffe, wir werden es Beide werden ohne Einsvon Beiden. Wie sollte überhaupt denn der Mensch vernünfti-ger Weise zu Einem von Beiden kommen? — Sich zum Ge-genstande seines Nachdenkens macht, wohl gar dem Andern ge-genüber sich bespiegelnd, — was an sich schon Zeichen von Kränk-lichkeit und Schwäche ist, — wie ich denke, der ernsthafte Mannnie, als wenn er sich als Werkzeug ansieht für ein gewisses Un-ternehmen, Wagstück. Verrechnet er sich, indem er seine Kräfteüberschätzt, so ist dies noch etwas Schlimmeres als Hochmuth; esist Vermessenheit. Schlägt er sie nicht genug an, und unterläßt,zu dessen Ausführung er berufen, so ist das gar nicht lobens-würdige Demuth, sondern sehr tadelnswürdige Feigheit und Faul-heit; denn der Mensch soll schlechthin, was er kann. Freilichwird in solchen Selbstprüfungen das vergangene Leben, und wiewir uns darin haben kennen lernen, eine Hauptprämisse sein; - 394 und da wir eben zu Allem uns tüchtig zu machen streben sollen,falls wir uns nicht so finden, so wird daraus die Anstrengungentstehen, uns selbst besser dafür durchzubilden, aber nicht damitnun ein müssig lobpreisendes Selbstbehagen, oder, wenn es nichtgelingt, eine jämmerliche Zerknirschung über unsere Sündhaftig-keit unser künftiges Leben verzehre, sondern damit wir immerkühner zum vorliegenden Werke schreiten, oder, wenn uns dasGroße versagt ist, im Kleinen treu erfunden werden, immer aberunsere Individualität in der Sache verlieren. So, sage ich, beimHandeln. An eine unablässige Selbstprüfung unseres Wesensin's Allgemeine hinein, und an Vorbereitungen zu einer Gene-ralbeichte zu gehen, müssiger Weise, als ob die Welt nicht vollwäre anderer Aufgaben und Thaten, ist sehr unweise. Lasseman seine schwache Seite nur durch das Leben kräftig berühren undaufdecken: in den verborgenen Winkeln desselben aber, die etwadoch nicht berührt werden, mit seinen Gedanken herumwühlen,ist theils selbst Sünde, weil es Müssiggang ist; theils trägtman dann aus übergroßer Demuth allerlei Unreinigkeiten, dieman allerdings in sich finden mag, wenn man sie sucht, mitausdrücklichem Bewußtsein in sich hinein, und besudelt sich sowirklich durch dies sich schlechter machende Andichten. Lasset unsselig sein in der einfachen Treue gegen das Göttliche in uns,demselben folgen, wie es uns zieht, und weder durch eigeneWerkheiligkeit, noch durch Selbstzerknirschung uns Allerlei an-künsteln, das nicht aus ihm ist.",
+    "terms_used": [
+      "فی‌نفسه",
+      "ذات",
+      "کوشش",
+      "فردیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01122",
@@ -17759,8 +17787,14 @@
     "work": "FNW3",
     "edition_ref": "S. 395",
     "de": "Vorfragen: »Wie können Gründe und Folgen zu-sammenhängen?« — Eine sehr bedeutende Frage, der dieUrdisjunction im Verstande vorausgehen muß, und die dahernur die Wissenschaftslehre lösen möchte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پرسش‌های مقدماتی: «بنیادها و پیامدها چگونه می‌توانند با یکدیگر پیوند یابند؟» — پرسشی بسیار باارزش، که فاصله‌گذاریِ بنیادین (Urdisjunction) در فاهمه باید بر آن مقدم باشد، و از این رو تنها «آموزهٔ دانش» می‌خواهد آن را حل کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Vorfragen: »Wie können Gründe und Folgen zu-sammenhängen?« — Eine sehr bedeutende Frage, der dieUrdisjunction im Verstande vorausgehen muß, und die dahernur die Wissenschaftslehre lösen möchte.",
+    "terms_used": [
+      "فاهمه",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01123",
@@ -17768,8 +17802,14 @@
     "work": "FNW3",
     "edition_ref": "S. 395",
     "de": "»Was vom Grunde abgezogen wird, wie kann esein neuer Gedanke sein?« Wunderbar, aber richtig ge-fragt. Die Lösung liegt im Denken, in seinem Verhältniß zumAnschauen; von absoluter Fakticität und Intelligiren, in derschematischen Natur des ganzen Wissens. Ob es Herbartalso faßt, oder wie anders, wird sich zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«آنچه از بنیاد کسر می‌شود، چگونه می‌تواند اندیشه‌ای نو باشد؟» شگفت‌انگیز، اما به درستی پرسیده شده است. راه‌حل در اندیشیدن نهفته است، در نسبتِ آن با شهود؛ از قطعیتِ مطلق و امرِ تعقل‌شده، در ماهیتِ شماتیکِ تمامِ معرفت. پس اینکه هلبرت چگونه آن را درک می‌کند، یا به نحوی دیگر، آشکار خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "»Was vom Grunde abgezogen wird, wie kann esein neuer Gedanke sein?« Wunderbar, aber richtig ge-fragt. Die Lösung liegt im Denken, in seinem Verhältniß zumAnschauen; von absoluter Fakticität und Intelligiren, in derschematischen Natur des ganzen Wissens. Ob es Herbartalso faßt, oder wie anders, wird sich zeigen.",
+    "terms_used": [
+      "بنیاد",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01124",
@@ -17777,8 +17817,16 @@
     "work": "FNW3",
     "edition_ref": "S. 395",
     "de": "S. 16. »Das Ich ist die ärgste aller Einbildun-gen, ein Objekt, das sich auf's Subjekt, ein Sub-jekt, das sich auf's Objekt beruft, — keines, dasauf die Frage: Wer? nicht vestummte; vorgeblicherZusammenhang ohne alles Zusammenhängende.« —Sehr richtig: wenn das Ich nichts mehr ist, denn seine Form,so ist es Nichts, sogar ein »Widerspruch« (S. 72).",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۱۶. «من بدترینِ همهٔ توهمات است، ابژه‌ای که به سوژه استناد می‌کند، سوژه‌ای که به ابژه استناد می‌کند — هیچ‌کدام، که به پرسشِ: چه کسی؟ پاسخِ خاموش نگویند؛ پیوندی ادعایی بدونِ هیچ‌گونه امرِ پیوندیافته‌ای.» — بسیار درست: اگر «من» چیزی بیش از صورتِ خویش نباشد، پس هیچ است، حتی «تناقض» (ص. ۷۲).",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 16. »Das Ich ist die ärgste aller Einbildun-gen, ein Objekt, das sich auf's Subjekt, ein Sub-jekt, das sich auf's Objekt beruft, — keines, dasauf die Frage: Wer? nicht vestummte; vorgeblicherZusammenhang ohne alles Zusammenhängende.« —Sehr richtig: wenn das Ich nichts mehr ist, denn seine Form,so ist es Nichts, sogar ein »Widerspruch« (S. 72).",
+    "terms_used": [
+      "من",
+      "ابژه",
+      "سوژه",
+      "صورت"
+    ],
+    "review_notes": "اصلاح واژه «ابزه» به «ابژه» منطبق با واژه‌نامه."
   },
   {
     "id": "FNW3-p01125",
@@ -17786,8 +17834,15 @@
     "work": "FNW3",
     "edition_ref": "S. 395",
     "de": "Uebrigens ist die ganze Spekulation schon durch die Voraus-setzungen aus der W. - L., durch die unbewiesen aufgenommeneUnterscheidung von Materie und Form; der Gegebenheitu. s. w. verschieft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، کلِ تکوینِ نظری (اسپکولاسیون) پیشاپیش از طریقِ پیش‌فرض‌های برخاسته از آموزهٔ دانش (W. - L.)، از طریقِ تمایزِ پذیرفته‌شده و اثبات‌نشدهٔ میانِ ماده و صورت، داده‌ها و غیره منحرف شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Uebrigens ist die ganze Spekulation schon durch die Voraus-setzungen aus der W. - L., durch die unbewiesen aufgenommeneUnterscheidung von Materie und Form; der Gegebenheitu. s. w. verschieft.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "ماده",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01126",
@@ -17795,8 +17850,18 @@
     "work": "FNW3",
     "edition_ref": "S. 395",
     "de": "S. 17. 18. » Es komme darauf an, sich zu besinnen,daß man alle jene Formen (in denen Widersprüche liegen) vor- - 396 finde, daß man in der Auffassung derselben gebunden sei:man könne sie nicht willkührlich wechseln lassen an der Mate-rie. So könne Gold nicht als Quecksilber, das Runde nichtals viereckig aufgefaßt werden. « Hier mischt sich Manches durch-einander; was heißt denn in den angeführten Beispielen Formund was Materie? In der Anschauung; eben als fertigerVorstellung, ist die Identität beider gesetzt; aufgehoben wirddieselbe (die Identität) nur durch das Denken. Wodurch sichzeigt, daß man, besonders wenn man unter die Vorfragen stellt:Was ist gegeben? — jene ganze Unterscheidung von Materieund Form nicht so gutwillig aufnehmen darf, wie etwas Ge-gebenes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۱۷. ۱۸. «امرِ دایر بر این است که انسان به خود آگاهی یابد که تمامیِ آن صورت‌ها (که تناقضات در آن‌ها نهفته است) را پیشِ خود می‌یابد، که انسان در دریافتِ همان‌ها مقید است: انسان نمی‌تواند آن‌ها را به دلخواه در رابطه با ماده تغییر دهد. چنان‌که طلا نمی‌تواند به عنوان جیوه، و شکلِ گرد به عنوان مربعی دریافت شود.» در اینجا چیزهای بسیار زیادی با یکدیگر مخلوط می‌شوند؛ پس در مثال‌های ذکرشده، صورت چیست و ماده چیست؟ در شهود؛ دقیقاً به عنوان یک بازنمودِ آماده، این‌همانیِ هر دو نهاده شده است؛ این‌همانی تنها از طریق تفکر است که رفع می‌شود. به واسطهٔ این امر نشان داده می‌شود که انسان، به‌ویژه هنگامی که این پرسشِ مقدماتی را مطرح می‌کند که: چه چیزی داده شده است؟ — نباید آن تمایزِ کلیِ میانِ ماده و صورت را به همان خوبی و با خوش‌باوریِ تمام، همچون چیزی داده‌شده بپذیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 17. 18. » Es komme darauf an, sich zu besinnen,dass man alle jene Formen (in denen Widersprüche liegen) vor- - 396 finde, dass man in der Auffassung derselben gebunden sei:man könne sie nicht willkührlich wechseln lassen an der Mate-rie. So könne Gold nicht als Quecksilber, das Runde nichtals viereckig aufgefaßt werden. « Hier mischt sich Manches durch-einander; was heißt denn in den angeführten Beispielen Formund was Materie? In der Anschauung; eben als fertigerVorstellung, ist die Identität beider gesetzt; aufgehoben wirddieselbe (die Identität) nur durch das Denken. Wodurch sichzeigt, dass man, besonders wenn man unter die Vorfragen stellt:Was ist gegeben? — jene ganze Unterscheidung von Materieund Form nicht so gutwillig aufnehmen darf, wie etwas Ge-gebenes.",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "شهود",
+      "بازنمود",
+      "این‌همانی",
+      "نهاده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01127",
@@ -17804,8 +17869,11 @@
     "work": "FNW3",
     "edition_ref": "S. 396",
     "de": "Kurz — der ganze Abschnitt: » Vorfragen « ist sehr seicht.Die Berufung auf Psychologie (am Ende des Abschnittes) mußich an seinen Ort stellen. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "کوتاه سخن — کلِ این بخش: «پرسش‌های مقدماتی» بسیار سطحی است. ارجاع به روان‌شناسی (در پایانِ بخش) را باید در جایگاهِ خودش قرار دهم. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Kurz — der ganze Abschnitt: » Vorfragen « ist sehr seicht.Die Berufung auf Psychologie (am Ende des Abschnittes) mußich an seinen Ort stellen. —",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01128",
@@ -17813,8 +17881,17 @@
     "work": "FNW3",
     "edition_ref": "S. 396",
     "de": "S. 20. »Wie viel Schein, so viel Hindeutungauf's Sein. « — Mir zu kurz abgesprochen. Es kann nurbedeuten: Hindeutung auf Sein, als den Grund des Scheins,als das im Schein Erscheinende. — Wie kann er aber dar-über Etwas sagen, ohne Untersuchung der Kategorien des Grun-des und dieses ganzen Begriffsverhältnisses?",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۰. «هر اندازه نمود، همان اندازه اشاره به هستی.» — برای من بسیار شتاب‌زده و کوتاه بیان شده است. این تنها می‌تواند به این معنا باشد: اشاره به هستی، به عنوانِ بنیادِ نمود، به عنوانِ آنچه در نمود پدیدار می‌شود. — اما او چگونه می‌تواند بدونِ بررسیِ مقولاتِ بنیاد و این کلِ نسبتِ مفهومی، دربارهٔ آن چیزی بگوید؟",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 20. »Wie viel Schein, so viel Hindeutungauf's Sein. « — Mir zu kurz abgesprochen. Es kann nurbedeuten: Hindeutung auf Sein, als den Grund des Scheins,als das im Schein Erscheinende. — Wie kann er aber dar-über Etwas sagen, ohne Untersuchung der Kategorien des Grun-des und dieses ganzen Begriffsverhältnisses?",
+    "terms_used": [
+      "نمود",
+      "هستی",
+      "بنیاد",
+      "مقولات",
+      "مفهومی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01129",
@@ -17822,8 +17899,13 @@
     "work": "FNW3",
     "edition_ref": "S. 396",
     "de": "§. 1. (S. 22) geht freilich sein eigenthümliches Wesen an,und es ist ihm darauf Acht zu geben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بندِ ۱. (ص. ۲۲) البته به ذاتِ خاصِ خود می‌پردازد، و باید به آن توجه شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "§. 1. (S. 22) geht freilich sein eigenthümliches Wesen an,und es ist ihm darauf Acht zu geben.",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01130",
@@ -17831,8 +17913,13 @@
     "work": "FNW3",
     "edition_ref": "S. 396",
     "de": "1) »Der Denker geht nicht aus dem Umkreis sei-nes Denkens heraus. « Zugegeben. 2) »Der Gedanke:es ist vielleicht nicht so, würde den Gedankenkreismit sich selbst in Widerspruch setzen. « — Was heißthier Ist? Hier offenbar: Einheit und Uebereinstimmmung desDenkens mit sich selbst; durchaus nichts Anderes, weil derWiderspruch das Nöthigende sein soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) «متفکر از حریمِ تفکرِ خود بیرون نمی‌رود.» پذیرفته است. ۲) «این اندیشه که: شاید چنین نباشد، دایرهٔ اندیشه را با خودش در تناقض قرار خواهد داد.» — منظور از هست چیست؟ در اینجا آشکارا: وحدت و توافقِ تفکر با خودش؛ مطلقاً هیچ‌چیزِ دیگری، زیرا تناقض باید همان امرِ الزام‌آور باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) »Der Denker geht nicht aus dem Umkreis sei-nes Denkens heraus. « Zugegeben. 2) »Der Gedanke:es ist vielleicht nicht so, würde den Gedankenkreismit sich selbst in Widerspruch setzen. « — Was heißthier Ist? Hier offenbar: Einheit und Uebereinstimmmung desDenkens mit sich selbst; durchaus nichts Anderes, weil derWiderspruch das Nöthigende sein soll.",
+    "terms_used": [
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01131",
@@ -17840,8 +17927,16 @@
     "work": "FNW3",
     "edition_ref": "S. 396",
     "de": "— Was sage ich dazu? Ich zeige das Sein an der Ver-nichtung des gesammten Schema, der höher treibenden Bild-natur des Wissens. Zu dieser ist der Grundsatz des Widerspruchs(das Grundsätzliche, daß das Schema Nichts sei, das erst faktischangewendet wird) nur das Mittel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "— من در پاسخ چه می‌گویم؟ من هستی را در نابودیِ کلِ طرحواره، در طبیعتِ تصویرسازِ پیش برندهٔ دانش نشان می‌دهم. اصلِ بنیادینِ تناقض (این امرِ بنیادین که طرحواره نیستی است که تازه به شیوه‌ای واقعی به کار گرفته می‌شود) تنها وسیله‌ای است برای رسیدن به این امر.",
+    "status": "ai_reviewed",
+    "de_normalized": "— Was sage ich dazu? Ich zeige das Sein an der Ver-nichtung des gesammten Schema, der höher treibenden Bild-natur des Wissens. Zu dieser ist der Grundsatz des Widerspruchs(das Grundsätzliche, dass das Schema Nichts sei, das erst faktischangewendet wird) nur das Mittel.",
+    "terms_used": [
+      "هستی",
+      "طرحواره",
+      "اصلِ بنیادین",
+      "نیستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01132",
@@ -17849,8 +17944,14 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "»Sein, ein Begriff, den man an diesen oder je-nen (problematisch gedachten) Gedanken unvermeidlichwerde knüpfen müssen. « — Nicht übel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«هستی، مفهومی که انسان ناچار خواهد بود آن را به این یا آن اندیشه (که به گونه‌ای مسئله‌ساز اندیشیده شده) پیوند بزند.» — بد نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "»Sein, ein Begriff, den man an diesen oder je-nen (problematisch gedachten) Gedanken unvermeidlichwerde knüpfen müssen. « — Nicht übel.",
+    "terms_used": [
+      "هستی",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01133",
@@ -17858,8 +17959,14 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "Also — welcher Begriff ist der des Seins; welcher Aktdes Denkens ist es, wenn irgend ein Sein ausgesprochen wird?",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین — کدام مفهوم، مفهومِ هستی است؛ و هنگامی که هرگونه هستی‌ای به زبان رانده می‌شود، کدام عملِ تفکر است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Also — welcher Begriff ist der des Seins; welcher Aktdes Denkens ist es, wenn irgend ein Sein ausgesprochen wird?",
+    "terms_used": [
+      "مفهوم",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01134",
@@ -17867,8 +17974,16 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "Antwort (S. 22): »Erklären, daß A sei, heißt er-klären, daß es bei dem einfachen Setzen des A seinBewenden haben soll. « — Es ist hier Vielerlei zu mer-ken: a) » Sein Bewenden haben, « schreibt dem übrigen Denkeneine Regel vor. b) Man kann überhaupt sagen, es sei Gesetzder Einheit des Denkens überhaupt, ausgesprochen an diesemGedanken des A.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پاسخ (ص. ۲۲): «توضیح اینکه A هست، یعنی تبیین کردن اینکه کار باید به همان نهادنِ ساده‌ی A ختم شود.» — در اینجا نکات متعددی قابل توجه است: الف) «ختم شدن کار»، قاعده‌ای برای مابقی تفکر تجویز می‌کند. ب) به‌طور کلی می‌توان گفت این، قانون وحدت تفکر به‌طور عام است که در این اندیشه‌ی A بیان شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Antwort (S. 22): »Erklären, dass A sei, heißt er-klären, dass es bei dem einfachen Setzen des A seinBewenden haben soll. « — Es ist hier Vielerlei zu mer-ken: a) » Sein Bewenden haben, « schreibt dem übrigen Denkeneine Regel vor. b) Man kann überhaupt sagen, es sei Gesetzder Einheit des Denkens überhaupt, ausgesprochen an diesemGedanken des A.",
+    "terms_used": [
+      "نهادن",
+      "هستی",
+      "وحدت",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01135",
@@ -17876,8 +17991,13 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "(In der Folge zeigt er: es solle kein bedingtes, gefol-gertes und dergleichen Sein sein; also eben Sein schlechtweg,ohne jeden weitern Zusatz; Esse, wie ich mich ausdrücken würde).",
-    "fa": "",
-    "status": "pending"
+    "fa": "((او در ادامه نشان می‌دهد: این نباید هستی‌ای مشروط، استنتاج‌شده و امثال آن باشد؛ بنابراین دقیقاً خودِ هستی است به‌طور مطلق، بدون هیچ‌گونه افزوده‌ی بیشتر؛ یعنی Esse، چنان‌که من خود بیان می‌کنم).)",
+    "status": "ai_reviewed",
+    "de_normalized": "(In der Folge zeigt er: es solle kein bedingtes, gefol-gertes und dergleichen Sein sein; also eben Sein schlechtweg,ohne jeden weitern Zusatz; Esse, wie ich mich ausdrücken würde).",
+    "terms_used": [
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01136",
@@ -17885,8 +18005,16 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "Das bestimmteste Resultat steht unten. Das Sein bleibtGesetz des Denkens und seiner Einheit und Ueber-einstimmung. Der Idealismus ist ganz da: — kannauch, da Herbart in facto steht, nicht widerlegt werden. Ermüßte ganz inconsequent dem doch eingesehenen Denken Wahr-haftigkeit (in seinem Anspruche auf objektives Sein) zuschreibenwollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مشخص‌ترین نتیجه در پایین آمده است. هستی، قانونِ تفکر و وحدت و تطابق آن باقی می‌ماند. ایده‌آلیسم کاملاً حاضر است؛ — از آنجا که هربارت در مقام واقعیت (in facto) ایستاده است، نمی‌تواند ابطال شود. او می‌بایست کاملاً به‌طور نامنتج (ناهمساز)، به تفکری که با این وجود درک شده است، حقیقت‌مندی (در ادعایش نسبت به هستیِ عینی) را نسبت بخواهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das bestimmteste Resultat steht unten. Das Sein bleibtGesetz des Denkens und seiner Einheit und Ueber-einstimmung. Der Idealismus ist ganz da: — kannauch, da Herbart in facto steht, nicht widerlegt werden. Ermüßte ganz inconsequent dem doch eingesehenen Denken Wahr-haftigkeit (in seinem Anspruche auf objektives Sein) zuschreibenwollen.",
+    "terms_used": [
+      "هستی",
+      "تفکر",
+      "وحدت",
+      "عینی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01137",
@@ -17894,8 +18022,14 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "Sehr gut im Folgenden: — »so kann man ihn« (denBegriff des Seins) »das Zeichen der Null in der Meta-physik nennen. « S. 29 unten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در ادامه بسیار خوب است: — «بنابراین می‌توان آن را» (مفهوم هستی را) «علامتِ صفر در متافیزیک نامید.» ص. ۲۹، پایین.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sehr gut im Folgenden: — »so kann man ihn« (denBegriff des Seins) »das Zeichen der Null in der Meta-physik nennen. « S. 29 unten.",
+    "terms_used": [
+      "مفهوم",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01138",
@@ -17903,8 +18037,16 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "S. 25 scheint eine nicht unscharfsinnige Bemerkung zu kom-men, die untersucht werden muß. — 1) Was da ist, ist (indiesem seinem Sein) durchaus ohne Zusammenhang mit irgendeinem Andern gesetzt. 2) Der Begriff aber stehe in nothwen-diger Beziehung mit irgend einem Was. (Dies liegt unmittel-bar im Ganzen, indem er als Regel der Einheit, um den Wi-derspruch zu vermeiden, aufgeführt worden). Er aber sagt etwasganz Anderes:",
-    "fa": "",
-    "status": "pending"
+    "fa": "در ص. ۲۵ به نظر می‌رسد نکته‌ای نه چندان کم‌دقت مطرح می‌شود که باید بررسی گردد. — ۱) آنچه آنجا هست، (در این هستیِ خود) تماماً بدون ارتباط با هر امر دیگری نهاده شده است. ۲) اما مفهوم در رابطه‌ای ضروری با هرگونه «چه»ای (Was) قرار دارد. (این امر مستقیماً در کل جای دارد، چرا که به عنوان قاعده‌ی وحدت، جهت پرهیز از تناقض، اقامه شده است). اما او امر کاملاً متفاوتی را می‌گوید:",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 25 scheint eine nicht unscharfsinnige Bemerkung zu kom-men, die untersucht werden muß. — 1) Was da ist, ist (indiesem seinem Sein) durchaus ohne Zusammenhang mit irgendeinem Andern gesetzt. 2) Der Begriff aber stehe in nothwen-diger Beziehung mit irgend einem Was. (Dies liegt unmittel-bar im Ganzen, indem er als Regel der Einheit, um den Wi-derspruch zu vermeiden, aufgeführt worden). Er aber sagt etwasganz Anderes:",
+    "terms_used": [
+      "هستی",
+      "نهاده",
+      "مفهوم",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01139",
@@ -17912,8 +18054,11 @@
     "work": "FNW3",
     "edition_ref": "S. 397",
     "de": "Es scheidet sich Folgendes: 1) ob man einen gewissen Satzaussprechen dürfe? — 2) Wie daraus, daß man ihn nichtaussprechen dürfe, eine Beziehung folge und welche?",
-    "fa": "",
-    "status": "pending"
+    "fa": "امور زیر از یکدیگر تفکیک می‌شوند: ۱) آیا می‌توان گزاره‌ای معین را به زبان راند؟ — ۲) چگونه از این امر که نباید آن را به زبان راند، رابطه‌ای نتیجه می‌شود و آن رابطه کدام است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Es scheidet sich Folgendes: 1) ob man einen gewissen Satzaussprechen dürfe? — 2) Wie daraus, dass man ihn nichtaussprechen dürfe, eine Beziehung folge und welche?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01140",
@@ -17921,8 +18066,14 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "Ad 1. »Das Sein ist. Aber dieser Satz sündigt widersich selbst. In dem Ist liegt Sein als Prädikat, welches derSatz selbst verbietet. « Das wüßt' ich nicht. Das Prädikat drückthier nicht eine (qualitative) Eigenschaft aus, sondern wieder-derholt nur tautologisch und insofern überflüssig den Begriff desSeins. Der Satz ist kein widersprechender, sondern ein leerer:mithin auch nicht überzugehen zu dem entgegengesetzten: (» danun der Satz sich aufhebt (?), so folgt: das Sein istnicht«).",
-    "fa": "",
-    "status": "pending"
+    "fa": "در باب ۱. «هستی هست. اما این گزاره به خودی خود مرتکب خطا (گناه) می‌شود. در «هست»، هستی به عنوان محمول جای دارد، چیزی که خودِ گزاره آن را منع می‌کند.» این را دیگر نمی‌دانستم. محمول در اینجا یک ویژگی (کیفی) را بیان نمی‌کند، بلکه بار دیگر به شکلی تکرارالمثل (توتولوژیک) و از این رو زائد، مفهومِ هستی را تکرار می‌کند. گزاره متناقض نیست، بلکه تهی است: به تبع آن، نباید به سوی [گزاره‌ی] متقابل عبور کرد: («از آنجا که اکنون گزاره خود را رفع می‌کند (؟)، پس چنین نتیجه می‌شود: هستی نیست»).",
+    "status": "ai_reviewed",
+    "de_normalized": "Ad 1. »Das Sein ist. Aber dieser Satz sündigt widersich selbst. In dem Ist liegt Sein als Prädikat, welches derSatz selbst verbietet. « Das wüßt' ich nicht. Das Prädikat drückthier nicht eine (qualitative) Eigenschaft aus, sondern wieder-derholt nur tautologisch und insofern überflüssig den Begriff desSeins. Der Satz ist kein widersprechender, sondern ein leerer:mithin auch nicht überzugehen zu dem entgegengesetzten: (» danun der Satz sich aufhebt (?), so folgt: das Sein istnicht«).",
+    "terms_used": [
+      "هستی",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01141",
@@ -17930,8 +18081,16 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "a) Was halte ich davon? In meinem Sinne: das Schemaund seine Vernichtung in sich selbst durch den Verstand ist; soläßt sich der Satz aussprechen. — b) Er meint es anders, —und so ist freilich das Sein Nichts, noch weniger das Absolute.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف) نظر من در این باره چیست؟ به معنای من: طرحواره و انهدام آن در درون خودش توسط فاهمه وجود دارد؛ بنابراین می‌توان گزاره را به زبان راند. — ب) او معنای دیگری دارد، — و بدین ترتیب البته که هستی، نیستی است، و حتی از آن کمتر، امر مطلق.",
+    "status": "ai_reviewed",
+    "de_normalized": "a) Was halte ich davon? In meinem Sinne: das Schemaund seine Vernichtung in sich selbst durch den Verstand ist; soläßt sich der Satz aussprechen. — b) Er meint es anders, —und so ist freilich das Sein Nichts, noch weniger das Absolute.",
+    "terms_used": [
+      "طرحواره",
+      "فاهمه",
+      "هستی",
+      "نیستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01142",
@@ -17939,8 +18098,14 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "Das Sein selbst ist nicht, ist nicht das Seiende; in die-sem Sinne freilich kann ihm der Satz zugegeben werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "خودِ هستی نیست، امرِ هستنده نیست؛ البته در این معنا می‌توان گزاره را به او روا دانست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Sein selbst ist nicht, ist nicht das Seiende; in die-sem Sinne freilich kann ihm der Satz zugegeben werden.",
+    "terms_used": [
+      "هستی",
+      "امرِ هستنده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01143",
@@ -17948,8 +18113,16 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "Ad 2. Die Meinung ist: es gebühre dem Sein ein Was,das da sei. — Scheint richtig zu sein. Was sagt meine Lehrevom Absoluten dazu? — Sie sagt: es ist bestimmt, nur da-durch, daß es ist. Freilich setze ich ein inneres Was in derStille voraus, wiewohl es keinesweges durch den Ausspruch:daß es sei, ist. Es liegt vielmehr in der Vernichtung desSchema; und diese Unabhängigkeit, die positive Absolutheitist freilich in ihm das Was, das unsichtbare.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بند ۲. رأی و نظر این است: سزاوار است که برای هستی، «چه»ای باشد که در آنجا هست. — به نظر درست می‌رسد. آموزه‌ی من درباره‌ی امر مطلق چه می‌گوید؟ — می‌گوید: آن متعین است، تنها از این راه که هست. البته من «چه»ای درونی را در سکوت پیش‌فرض می‌گیرم، هرچند که آن به هیچ وجه از طریق این سخن که: «آن هست»، نیست. بلکه در انهدام طرحواره جای دارد؛ و این استقلال، یعنی مطلقیتِ ایجابی، البته در آن همان «چه» است، همان [چهِ] نادیدنی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ad 2. Die Meinung ist: es gebühre dem Sein ein Was,das da sei. — Scheint richtig zu sein. Was sagt meine Lehrevom Absoluten dazu? — Sie sagt: es ist bestimmt, nur da-durch, dass es ist. Freilich setze ich ein inneres Was in derStille voraus, wiewohl es keinesweges durch den Ausspruch:dass es sei, ist. Es liegt vielmehr in der Vernichtung desSchema; und diese Unabhängigkeit, die positive Absolutheitist freilich in ihm das Was, das unsichtbare.",
+    "terms_used": [
+      "متعین",
+      "پیش‌فرض می‌گیرم",
+      "طرحواره",
+      "مطلقیتِ ایجابی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01144",
@@ -17957,8 +18130,15 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "Obwohl ich dies Alles ihm nun zugeben kann, so ist dochwohl vorzusehen, was er mit »Beziehung« will? Gut: Ge-gensatz und Einheit. Diese ist im Begriffe, und gerade ist es,was der Idealismus will.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگرچه من اکنون می‌توانم همه‌ی این‌ها را به او واگذار کنم، اما باز باید پیش‌بینی کرد که او با «نسبت» چه می‌خواهد؟ خوب: تقابل‌نهادن و وحدت. این در مفهوم است، و دقیقاً همان چیزی است که ایده‌آلیسم می‌خواهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Obwohl ich dies Alles ihm nun zugeben kann, so ist dochwohl vorzusehen, was er mit »Beziehung« will? Gut: Ge-gensatz und Einheit. Diese ist im Begriffe, und gerade ist es,was der Idealismus will.",
+    "terms_used": [
+      "تقابل‌نهادن",
+      "وحدت",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01145",
@@ -17966,8 +18146,13 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "S. 25. Nun geht aber, wie es scheint, ein anderes Wir-ren an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۵. اما اکنون، چنان‌که به نظر می‌رسد، آشفتگی دیگری آغاز می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 25. Nun geht aber, wie es scheint, ein anderes Wir-ren an.",
+    "terms_used": [
+      "آشفتگی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01146",
@@ -17975,8 +18160,22 @@
     "work": "FNW3",
     "edition_ref": "S. 398",
     "de": "»Dieses Was bleibt unbestimmt, weil der Be-griff des Seins bloß ausdrückt: es werde bei demeinfachen Setzen dieses Was sein Bewenden ha-ben, « d. i. die Beschaffenheit und Qualität dieses Was ist nichtetwa der Grund, daß auf dasselbe das Sein übergetragen wird.Diese ist in der That ganz unbekannt. — In der That bezeich-net das Absolute, formell betrachtet und mit Abstraktion von seinem nur im wirklichen Erleben zu erfahrenden Gehalte — le-diglich die leere Stelle der Selbstvernichtung des Schema an sei-nem absoluten Sein; wozu mittelbar, durch die Bestimmungdes Schema, diese tritt, daß es sich in uns schematisirt habe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«این «چه» نامتعین می‌ماند، زیرا مفهومِ هستی صرفاً بیان می‌کند: کار با نهادنِ ساده‌ی این «چه» به پایان خواهد رسید،» یعنی کیفیت و چگونگی این «چه» به گونه‌ای نیست که بنیاد انتقال هستی بر آن باشد. این در واقع کاملاً ناشناخته است. — در واقع، امر مطلق، به لحاظ صوری و با انتزاع از محتوای آن که تنها در تجربه‌ی فعلی قابل درک است — صرفاً نشان‌دهنده‌ی جایگاه خالیِ خود-انهدام‌گریِ طرحواره در هستیِ مطلقِ آن است؛ امری که به واسطه‌ی تعین‌بخشیِ طرحواره، به‌طور غیرمستقیم به این امر می‌انجامد که آن [= طرحواره] خود را در ما طرحواره‌سازی کرده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "»Dieses Was bleibt unbestimmt, weil der Be-griff des Seins bloß ausdrückt: es werde bei demeinfachen Setzen dieses Was sein Bewenden ha-ben, « d. i. die Beschaffenheit und Qualität dieses Was ist nichtetwa der Grund, dass auf dasselbe das Sein übergetragen wird.Diese ist in der That ganz unbekannt. — In der That bezeich-net das Absolute, formell betrachtet und mit Abstraktion von seinem nur im wirklichen Erleben zu erfahrenden Gehalte — le-diglich die leere Stelle der Selbstvernichtung des Schema an sei-nem absoluten Sein; wozu mittelbar, durch die Bestimmungdes Schema, diese tritt, dass es sich in uns schematisirt habe.",
+    "terms_used": [
+      "نامتعین",
+      "مفهوم",
+      "هستی",
+      "نهادن",
+      "بنیاد",
+      "محتوای",
+      "انتزاع",
+      "طرحواره",
+      "تعین‌بخشی",
+      "طرحواره‌سازی"
+    ],
+    "review_notes": "اصلاح واژه‌های انتزاعی و فنی بر اساس واژه‌نامه"
   },
   {
     "id": "FNW3-p01147",
@@ -17984,8 +18183,18 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "»Es bleibt also auch völlig unbenommene Viel-heit des Seienden anzunehmen.« Nach mir nicht, in-dem nur die absolute Vernichtung des Schema in seiner eigenenabsoluten Einheit (wodurch daher auch alles andere scheinbareSein mit vernichtet ist) die Einheit des Seins, des Absoluten,setzt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«بنابراین، فرضِ کثرتِ مطلقاً سلب‌نشده‌ی امرِ هستنده نیز کاملاً مجاز می‌ماند.» به نظر من نه، از آنجا که تنها انهدام مطلقِ طرحواره در وحدت مطلقِ خودش (که از طریق آن حتی تمام هستیِ نمودینِ دیگر نیز منهدم شده است) وحدتِ هستی، یعنی امر مطلق را می‌نهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "»Es bleibt also auch völlig unbenommene Viel-heit des Seienden anzunehmen.« Nach mir nicht, in-dem nur die absolute Vernichtung des Schema in seiner eigenenabsoluten Einheit (wodurch daher auch alles andere scheinbareSein mit vernichtet ist) die Einheit des Seins, des Absoluten,setzt.",
+    "terms_used": [
+      "امرِ هستنده",
+      "طرحواره",
+      "وحدت",
+      "نمودین",
+      "هستی",
+      "می‌نهد"
+    ],
+    "review_notes": "اصلاح Schein به نمودین"
   },
   {
     "id": "FNW3-p01148",
@@ -17993,8 +18202,13 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "Ob er nun etwa solche Vielheit des Seins im Ernst werdebehaupten wollen, muß die Zukunft lehren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه آیا او اکنون به‌جِد بخواهد چنین کثرتی از هستی را ادعا کند یا نه، آینده باید آشکار کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ob er nun etwa solche Vielheit des Seins im Ernst werdebehaupten wollen, muß die Zukunft lehren.",
+    "terms_used": [
+      "هستی"
+    ],
+    "review_notes": "اصلاح lehren به آشکار کردن در سیاق متن"
   },
   {
     "id": "FNW3-p01149",
@@ -18002,8 +18216,14 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "Darf er es nach seinen Principien? Ja. 1) Da das Seinbloß zur Vermeidung des Widerspruchs übergetragen werdenmuß, so könnte der Widerspruch vielleicht nur durch eine Viel-heit des Seins (wenn es etwa in der Wahrheit sich so ver-hielte) aufgehoben werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا او به حسب اصول خود اجازه دارد؟ بله. ۱) از آنجا که هستی صرفاً برای پرهیز از تناقض باید منتقل شود، تناقض شاید تنها از طریق کثرتی از هستی (اگر در حقیقت امر چنین می‌بود) می‌توانست رفع شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Darf er es nach seinen Prinzipien? Ja. 1) Da das Seinbloß zur Vermeidung des Widerspruchs übergetragen werdenmuß, so könnte der Widerspruch vielleicht nur durch eine Viel-heit des Seins (wenn es etwa in der Wahrheit sich so ver-hielte) aufgehoben werden.",
+    "terms_used": [
+      "هستی",
+      "تناقض"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01150",
@@ -18011,8 +18231,14 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "2) Wie steht es denn nun demzufolge mit seinen Principien?Das Denken stimmt mit irgend einer occulten Qualität, aufeine ihm selbst unzugängliche Weise, überein. Dies läßt sich nurin facto wahrnehmen, für den Empiriker, wie für denPhilosophen. Es ist ein Dogmatismus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) پس بر این اساس، وضعیت اصولِ بنیادینِ او چگونه است؟ تفکر، به شیوه‌ای که برای خودِ آن دسترسی‌ناپذیر است، با کیفیتی پنهان انطباق می‌یابد. این امر را، هم برای تجربه‌گر و هم برای فیلسوف، تنها می‌توان در مقامِ واقعیتِ محض (in facto) ادراک کرد. این یک دگماتیسم است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Wie steht es denn nun demzufolge mit seinen Prinzipien?Das Denken stimmt mit irgend einer occulten Qualität, aufeine ihm selbst unzugängliche Weise, überein. Dies läßt sich nurin facto wahrnehmen, für den Empiriker, wie für denPhilosophen. Es ist ein Dogmatismus.",
+    "terms_used": [
+      "اصولِ بنیادین",
+      "تفکر"
+    ],
+    "review_notes": "اصلاح نحو و روانی عبارت نامقابل‌دستیابی به دسترسی‌ناپذیر."
   },
   {
     "id": "FNW3-p01151",
@@ -18020,8 +18246,13 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "Es würde gut sein, den entdeckten Hauptwiderstreit in denPrincipien tiefer zu erforschen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "خوب خواهد بود که تضادِ اصلیِ کشف‌شده در اصولِ بنیادین را عمیق‌تر واکاوی کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es würde gut sein, den entdeckten Hauptwiderstreit in denPrinzipien tiefer zu erforschen.",
+    "terms_used": [
+      "اصولِ بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01152",
@@ -18029,8 +18260,15 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "1) Er geht (§. 1.) davon aus, daß aus dem Denken nichtherausgegangen werden könne. Dies ist faktisch wahr, nicht in-telligibel, indem im durchgeführten Selbstverständnisse das Den-ken sich vernichtet, d. h. über sich hinausweist als Schema desSeins.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) او از این فرض آغاز می‌کند (§. 1.) که نمی‌توان از تفکر خارج شد. این امر به لحاظِ فاکتیک صادق است، اما معقول نیست؛ چرا که تفکر در خودآگاهیِ به انجام‌رسیده، خود را نابود می‌کند، یعنی به مثابهِ طرحوارهٔ هستی به فراتر از خود اشاره می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Er geht (§. 1.) davon aus, dass aus dem Denken nichtherausgegangen werden könne. Dies ist faktisch wahr, nicht in-telligibel, indem im durchgeführten Selbstverständnisse das Den-ken sich vernichtet, d. h. über sich hinausweist als Schema desSeins.",
+    "terms_used": [
+      "طرحواره",
+      "هستی",
+      "تفکر"
+    ],
+    "review_notes": "حذف واژه اضافی داخل پرانتز و رعایت واژه‌نامه طرحواره."
   },
   {
     "id": "FNW3-p01153",
@@ -18038,8 +18276,17 @@
     "work": "FNW3",
     "edition_ref": "S. 399",
     "de": "2) Kann nach ihm (zufolge der Anwendung des Grundsatzesdes Widerspruchs) das Sein etwas Anderes sein, als Produktder Einheit des Denkens, und so überhaupt seines Seins?Nach mir ist das Sein zufolge des Denkens selbst, welches sichan ihm vernichtet, etwas Anderes. (Ich denke nicht, sondernin meinem Denken denkt ein Anderes).",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) آیا بنا بر نظرِ او (به تبعِ اِعمالِ اصلِ بنیادینِ تناقض)، هستی می‌تواند چیزی دیگر باشد، جز محصولِ وحدتِ تفکر و در نتیجه به طور کلی محصولِ هستیِ خودِ آن؟ به نزدِ من، هستی به تبعِ خودِ تفکر که در آن به خود نابود می‌شود، چیزی دیگر است. (من نمی‌اندیشم، بلکه در تفکرِ من، دیگری می‌اندیشد).",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Kann nach ihm (zufolge der Anwendung des Grundsatzesdes Widerspruchs) das Sein etwas Anderes sein, als Produktder Einheit des Denkens, und so überhaupt seines Seins?Nach mir ist das Sein zufolge des Denkens selbst, welches sichan ihm vernichtet, etwas Anderes. (Ich denke nicht, sondernin meinem Denken denkt ein Anderes).",
+    "terms_used": [
+      "اصلِ بنیادین",
+      "هستی",
+      "محصول",
+      "وحدت",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01154",
@@ -18047,8 +18294,14 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "NB. Er hat da ein Merkzeichen, das mir oben fehlte.Wie kann das Absolute, sagte nicht, nicht aufgehoben werden,ungeachtet davon abstrahirt werden kann? — Antwort: Mankann es auch nicht denken, aber es denkend, muß man es alsseiend denken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نکته. او در آنجا نشانی دارد که در بالا فاقدِ آن بودم. چگونه می‌توان امرِ مطلق را — چنان‌که گفته شد یا نگفتند — رفع نکرد، با وجود آنکه می‌توان از آن انتزاع کرد؟ — پاسخ: انسان نمی‌تواند آن را بی‌اندیشد، اما به هنگامی که آن را می‌اندیشد، باید آن را به مثابهِ امری هستنده بیندیشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "NB. Er hat da ein Merkzeichen, das mir oben fehlte.Wie kann das Absolute, sagte nicht, nicht aufgehoben werden,ungeachtet davon abstrahirt werden kann? — Antwort: Mankann es auch nicht denken, aber es denkend, muß man es alsseiend denken.",
+    "terms_used": [
+      "امرِ مطلق",
+      "رفع"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی بخش مربوط به نگفت، نگفت."
   },
   {
     "id": "FNW3-p01155",
@@ -18056,8 +18309,14 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "S. 26. §. 2. »Begriff des Wesens. «",
-    "fa": "",
-    "status": "pending"
+    "fa": "ص. ۲۶. §. ۲. «مفهومِ ذات.»",
+    "status": "ai_reviewed",
+    "de_normalized": "S. 26. §. 2. »Begriff des Wesens. «",
+    "terms_used": [
+      "مفهوم",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FNW3-p01156",
@@ -18065,8 +18324,18 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "Vergesse ich nicht den Begriff von Sein: es solle bei demeinfachen Setzen des A bleiben; dieses niemals im Denken zu-rückgenommen werden. — Es ist dies durchaus ein anderer Be-griff von Sein, denn der meinige: — wahr ist es, aber nurzweites Merkmal. So habe ich ihm zu sagen. — Er muß,laut Obigem, das gerade Gegentheil behaupten, daß das Den-ken in seiner Einheit nämlich, Princip desselben sei, wasfaktisch auch wahr ist. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "مفهومِ هستی را فراموش نکنم: باید بر نهادنِ سادهٔ الف (A) باقی بماند؛ این امر هرگز نباید در تفکر پس گرفته شود. — این به تمام و کمال مفهومی دیگر از هستی است، متفاوت با مفهومِ من: — این درست است، اما تنها دومین ویژگی است. من این را باید به او بگویم. — او، طبقِ آنچه در بالا آمد، باید دقیقاً عکسِ آن را ادعا کند، یعنی اینکه تفکر در وحدتِ خود، اصلِ بنیادینِ همان چیزی است که به لحاظِ فاکتیک نیز صادق است. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Vergesse ich nicht den Begriff von Sein: es solle bei demeinfachen Setzen des A bleiben; dieses niemals im Denken zu-rückgenommen werden. — Es ist dies durchaus ein anderer Be-griff von Sein, denn der meinige: — wahr ist es, aber nurzweites Merkmal. So habe ich ihm zu sagen. — Er muß,laut Obigem, das gerade Gegentheil behaupten, dass das Den-ken in seiner Einheit nämlich, Prinzip desselben sei, wasfaktisch auch wahr ist. —",
+    "terms_used": [
+      "هستی",
+      "نهادن",
+      "تفکر",
+      "مفهوم",
+      "وحدت",
+      "اصلِ بنیادین"
+    ],
+    "review_notes": "اصلاح املایی متقاوت به متفاوت و انطباق با واژه‌نامه نهادن."
   },
   {
     "id": "FNW3-p01157",
@@ -18074,8 +18343,17 @@
     "work": "FNW3",
     "edition_ref": "S. 400",
     "de": "Was als seiend gedacht wird, heißt insofern ein Wesen.Losgerissen vom Sein (problematisch gelassen, ob dieser Begriffauf dasselbe bezogen werden könne oder nicht) soll es die Benen-nung Bild erhalten (eben die Anschauung, das Schema), Gut.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه به مثابهِ هستنده اندیشیده می‌شود، از این رو ذات نامیده می‌شود. این مفهوم اگر از هستی جدا شود (و مسئله‌بردار باقی بماند که آیا این مفهوم را می‌توان به آن ارجاع داد یا خیر) باید نامِ تصویر را به خود بگیرد (دقیقاً همان شهود، همان طرحواره). بسیار خوب.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was als seiend gedacht wird, heißt insofern ein Wesen.Losgerissen vom Sein (problematisch gelassen, ob dieser Begriffauf dasselbe bezogen werden könne oder nicht) soll es die Benen-nung Bild erhalten (eben die Anschauung, das Schema), Gut.",
+    "terms_used": [
+      "هستی",
+      "ذات",
+      "مفهوم",
+      "شهود",
+      "طرحواره"
+    ],
+    "review_notes": "اصلاح نحو و روانی عبارت مسئله‌بردار و تطابق با واژه‌نامه."
   },
   {
     "id": "FNW3-p01158",
