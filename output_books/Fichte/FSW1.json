@@ -8786,8 +8786,16 @@
     "work": "FSW1",
     "edition_ref": "S. 164",
     "de": "Die aufgezeigte unabhängige Thätigkeit geht aus vomSetzen; aber das Nicht-Setzen ist es, worauf es ei-gentlich ankommt: wir können demnach dieselbe inso- fern ein Entäussern nennen. Es wird ein bestimmtesQuantum der absoluten Totalität von der als vermin-dert gesetzten Thätigkeit ausgeschlossen; als nicht inderselben, sondern als ausser ihr befindlich betrachtet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فعالیتِ مستقلِ نشان داده شده از نهادن آغاز می‌شود؛ اما عدمِ‌نهادن است که امرِ اصلی در آن است: از این رو ما به نوبهٔ خود می‌توانیم آن را نوعی واگذاردن بنامیم. مقدارِ معینی از تمامیتِ مطلق از فعالیتِ نهاده‌شده به عنوانِ کاسته‌شده مستثنی می‌شود؛ و به عنوانِ امری در آن دانسته نمی‌شود، بلکه به عنوانِ امری واقع در بیرونِ آن در نظر گرفته می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die aufgezeigte unabhängige Thätigkeit geht aus vomSetzen; aber das Nicht-Setzen ist es, worauf es ei-gentlich ankommt: wir können demnach dieselbe inso- fern ein Entäussern nennen. Es wird ein bestimmtesQuantum der absoluten Totalität von der als vermin-dert gesetzten Thätigkeit ausgeschlossen; als nicht inderselben, sondern als ausser ihr befindlich betrachtet.",
+    "terms_used": [
+      "نهادن",
+      "نامن",
+      "تمامیت",
+      "واگذاردن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00528",
@@ -8795,8 +8803,16 @@
     "work": "FSW1",
     "edition_ref": "S. 165",
     "de": "Man lasse den charakteristischen Unterschied diesesEntäusserns von dem soeben aufgestellten Uebertragennicht unbemerkt. Bei dem letzteren wird allerdingsauch etwas aus dem Ich aufgehoben, aber davon wirdabstrahirt, und eigentlich bloss darauf reflectirt, dassdasselbe in das entgegengesetzte gesetzt wird. — Hierhingegen wird bloss ausgeschlossen. Ob das ausgeschlos-sene in etwas anderes gesetzt werde, und welches diesandere seyn möge, das gehört wenigstens hieher nicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نباید اجازه داد که تمایزِ مشخصِ این واگذاردن از انتقالِ به‌تازگی مطرح‌شده ناگفته یا نادیده بماند. در موردِ دوم البته چیزی نیز از من رفع می‌شود، اما از آن انتزاع می‌شود، و در واقع صرفاً به این امر تأمل می‌شود که همان چیز در [امورِ] تقابل‌نهاده‌شده نهاده می‌شود. — اما در اینجا صرفاً استثناء صورت می‌گیرد. اینکه آیا امرِ مستثنی‌شده در چیزِ دیگری نهاده می‌شود، و این چیزِ دیگر ممکن است چه چیزی باشد، دست‌کم به اینجا تعلق ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Man lasse den charakteristischen Unterschied diesesEntäusserns von dem soeben aufgestellten Uebertragennicht unbemerkt. Bei dem letzteren wird allerdingsauch etwas aus dem Ich aufgehoben, aber davon wirdabstrahirt, und eigentlich bloss darauf reflectirt, dassdasselbe in das entgegengesetzte gesetzt wird. — Hierhingegen wird bloss ausgeschlossen. Ob das ausgeschlos-sene in etwas anderes gesetzt werde, und welches diesandere seyn möge, das gehört wenigstens hieher nicht.",
+    "terms_used": [
+      "من",
+      "تأمل",
+      "تقابل‌نهاده‌شده",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00529",
@@ -8804,8 +8820,17 @@
     "work": "FSW1",
     "edition_ref": "S. 165",
     "de": "Der aufgezeigten Thätigkeit des Entäusserns muss einLeiden entgegengesetzt seyn; und so ist es allerdings,nemlich ein Theil der absoluten Totalität wird entäus-sert; wird gesetzt, als nicht gesetzt. Die Thätigkeit hatein Object; ein Theil der Totalität ist dieses Object.Welchem Substrate der Realität diese Verminderungder Thätigkeit, oder dieses Leiden zukomme, ob demIch, oder dem Nicht-Ich, davon ist hier nicht die Frage;und es liegt viel daran, dass man nichts weiter folgere,als das, was aus dem aufgestellten Satze zu folgernist, und die Form des Wechsels in seiner ganzen Rein-heit auffasse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به فعالیتِ واگذاردنِ نشان‌داده‌شده باید انفعالی تقابل‌نهاده شود؛ و البته چنین نیز است، یعنی بخشی از تمامیتِ مطلق واگذارده می‌شود؛ و به عنوانِ «نهاده‌نشده» نهاده می‌شود. فعالیت شیئی دارد؛ بخشی از تمامیت این شیء است. اینکه این کاهشِ فعالیت، یا این انفعال به کدام بسترِ واقعیت تعلق دارد، آیا به من یا به نامن، پرسشِ این‌جا نیست؛ و بسیار اهمیت دارد که هیچ چیزِ دیگری فراتر از آنچه از گزارهٔ مطرح‌شده قابلِ استنتاج است استنتاج نشود، و صورتِ تعیینِ متقابل در تمامِ خلوصِ آن درک شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der aufgezeigten Thätigkeit des Entäusserns muss einLeiden entgegengesetzt seyn; und so ist es allerdings,nemlich ein Teil der absoluten Totalität wird entäus-sert; wird gesetzt, als nicht gesetzt. Die Thätigkeit hatein Object; ein Teil der Totalität ist dieses Object.Welchem Substrate der Realität diese Verminderungder Thätigkeit, oder dieses Leiden zukomme, ob demIch, oder dem Nicht-Ich, davon ist hier nicht die Frage;und es liegt viel daran, dass man nichts weiter folgere,als das, was aus dem aufgestellten Satze zu folgernist, und die Form des Wechsels in seiner ganzen Rein-heit auffasse.",
+    "terms_used": [
+      "تمامیت",
+      "من",
+      "نامن",
+      "واقعیت",
+      "تعیینِ متقابل"
+    ],
+    "review_notes": "اصلاح ترجمه Wechsel به تعیینِ متقابل مطابق واژه‌نامه"
   },
   {
     "id": "FSW1-p00530",
@@ -8813,8 +8838,15 @@
     "work": "FSW1",
     "edition_ref": "S. 165",
     "de": "(Jedes Ding ist, was es ist; es hat diejenigen Reali-täten, welche gesetzt sind, so wie dasselbe gesetzt ist:A = A (§. 1.). Es ist irgend etwas ein Accidens dessel-ben, heisst zuvörderst: dieses Etwas ist durch dasSetzen desselben nicht gesetzt; es gehört nicht zu demWesen desselben, und ist von seinem Urbegriffe aus-zuschliessen. Diese Bestimmung des Accidens ist es,die wir jetzt erklärt haben. In einem gewissen Sinnewird aber hinwiederum das Accidens dem Dinge zuge-schrieben und in dasselbe gesetzt. Was es damit füreine Bewandtniss habe, werden wir zu seiner Zeit gleich-falls sehen.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(هر چیزی همان است که هست؛ آن دارای واقعیت‌هایی است که نهاده شده‌اند، همان‌گونه که خودِ آن نهاده شده است: الف = الف (§. ۱.). اینکه چیزی عرضِ آن است، نخست بدین معناست: این چیز به واسطهٔ نهادنِ خودِ آن نهاده نشده است؛ این چیز به ذاتِ آن تعلق ندارد، و باید از مفهومِ اصیلِ آن مستثنی شود. این تعیّنِ عرض است که ما اکنون آن را تبیین کرده‌ایم. با وجود این، در معنایی خاص، عرض بار دیگر به چیز نسبت داده می‌شود و در آن نهاده می‌شود. اینکه ماجرا از چه قرار است، به وقتِ خود آن را نیز خواهیم دید.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Jedes Ding ist, was es ist; es hat diejenigen Reali-täten, welche gesetzt sind, so wie dasselbe gesetzt ist:A = A (§. 1.). Es ist irgend etwas ein Accidens dessel-ben, heisst zuvörderst: dieses Etwas ist durch dasSetzen desselben nicht gesetzt; es gehört nicht zu demWesen desselben, und ist von seinem Urbegriffe aus-zuschliessen. Diese Bestimmung des Accidens ist es,die wir jetzt erklärt haben. In einem gewissen Sinnewird aber hinwiederum das Accidens dem Dinge zuge-schrieben und in dasselbe gesetzt. Was es damit füreine Bewandtniss habe, werden wir zu seiner Zeit gleich-falls sehen.)",
+    "terms_used": [
+      "واقعیت",
+      "نهادن",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00531",
@@ -8822,8 +8854,13 @@
     "work": "FSW1",
     "edition_ref": "S. 166",
     "de": "Beides, der Wechsel und die von ihm unabhängige Thä-tigkeit, sollen sich selbst gegenseitig bestimmen. Gerade, wiebisher, haben wir zuvörderst zu untersuchen, wie dieser Satzim allgemeinen heissen möge: und dann ihn auf die besonderenunter ihm enthaltenen Fälle anzuwenden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هر دو، یعنی تعیینِ متقابل و فعالیتِ مستقل از آن، باید یکدیگر را متقابلاً تعیین کنند. دقیقاً مانندِ پیش، ما نخست باید بررسی کنیم که این گزاره به طورِ عام چگونه ممکن است باشد: و سپس آن را در مواردِ خاصِ مندرج در زیرِ آن به کار بندیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Beides, der Wechsel und die von ihm unabhängige Thä-tigkeit, sollen sich selbst gegenseitig bestimmen. Gerade, wiebisher, haben wir zuvörderst zu untersuchen, wie dieser Satzim allgemeinen heissen möge: und dann ihn auf die besonderenunter ihm enthaltenen Fälle anzuwenden.",
+    "terms_used": [
+      "تعیینِ متقابل"
+    ],
+    "review_notes": "اصلاح «به متقابل تعیین کنند» به «مقابلاً تعیین کنند» و Wechsel به تعیینِ متقابل"
   },
   {
     "id": "FSW1-p00532",
@@ -8831,8 +8868,17 @@
     "work": "FSW1",
     "edition_ref": "S. 166",
     "de": "1) In der unabhängigen Thätigkeit sowohl, als im Wechsel,haben wir wieder zweierlei unterschieden; wir haben un-terschieden die Form des Wechsels von seiner Materie;und nach Maassgabe dieser Unterscheidung eine unabhän-gige Thätigkeit, welche die erstere bestimmt, von einer an-deren, welche in der Reflexion durch die zweite bestimmtwird. Man kann demnach den zu erörternden Satz nichtgeradezu so wie er aufgestellt ist, der Untersuchung unter-werfen; denn wenn wir jetzt vom Wechsel reden, ist eszweideutig, ob wir auf die Form desselben oder auf seineMaterie Rücksicht nehmen: so auch bei der unabhängigenThätigkeit. Demnach muss zuvörderst in beiden beidesvereinigt werden: das aber kann nicht anders geschehen,als durch die Synthesis der Wechselbestimmung. Mithinmüssen in dem aufgestellten Satze wieder folgende dreienthalten seyn:",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) هم در فعالیتِ مستقل و هم در تعیینِ متقابل، ما بار دیگر دو چیز را تمایز داده‌ایم: ما صورتِ تعیینِ متقابل را از مادهٔ آن تمایز داده‌ایم؛ و بر حسبِ این تمایز، فعالیتی مستقل را که اولی را تعیین می‌کند، از فعالیتی دیگر که در تأمل به واسطهٔ دومی تعیین می‌شود، تمایز داده‌ایم. بر همین اساس نمی‌توان گزارهٔ موردِ بحث را مستقیماً همان‌گونه که طرح شده است، زیرِ بررسی قرار داد؛ زیرا وقتی اکنون از تعیینِ متقابل سخن می‌گوییم، این امر مبهم است که آیا ما صورتِ آن را مدِ نظر قرار می‌دهیم یا مادهٔ آن را: و در موردِ فعالیتِ مستقل نیز چنین است. بر این اساس نخست باید در هر دو، هر دو با یکدیگر متحد شوند: اما این کار جز از طریقِ تألیفِ تعیینِ متقابل نمی‌تواند صورت گیرد. از این رو در گزارهٔ مطرح‌شده باید بار دیگر سه امرِ زیر گنجانده شده باشند:",
+    "status": "ai_reviewed",
+    "de_normalized": "1) In der unabhängigen Thätigkeit sowohl, als im Wechsel,haben wir wieder zweierlei unterschieden; wir haben un-terschieden die Form des Wechsels von seiner Materie;und nach Maassgabe dieser Unterscheidung eine unabhän-gige Thätigkeit, welche die erstere bestimmt, von einer an-deren, welche in der Reflexion durch die zweite bestimmtwird. Man kann demnach den zu erörternden Satz nichtgeradezu so wie er aufgestellt ist, der Untersuchung unter-werfen; denn wenn wir jetzt vom Wechsel reden, ist eszweideutig, ob wir auf die Form desselben oder auf seineMaterie Rücksicht nehmen: so auch bei der unabhängigenThätigkeit. Demnach muss zuvörderst in beiden beidesvereinigt werden: das aber kann nicht anders geschehen,als durch die Synthesis der Wechselbestimmung. Mithinmüssen in dem aufgestellten Satze wieder folgende dreienthalten seyn:",
+    "terms_used": [
+      "تعیینِ متقابل",
+      "صورت",
+      "ماده",
+      "تأمل",
+      "تألیف"
+    ],
+    "review_notes": "اصلاح دادوستد به تعیینِ متقابل"
   },
   {
     "id": "FSW1-p00533",
@@ -8840,8 +8886,16 @@
     "work": "FSW1",
     "edition_ref": "S. 166",
     "de": "a. Die von der Form des Wechsels unabhängige Thätigkeitbestimmt die von der Materie unabhängige, und umge-kehrt, d. i. beide bestimmen sich gegenseitig, und sind syn-thetisch vereinigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. فعالیتی که از صورتِ تعیینِ متقابل مستقل است، فعالیتِ مستقل از ماده را تعیین می‌کند، و بالعکس، یعنی هر دو یکدیگر را متقابلاً تعیین می‌کنند، و به صورتِ ترکیبی متحد شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "a. Die von der Form des Wechsels unabhängige Thätigkeitbestimmt die von der Materie unabhängige, und umge-kehrt, d. i. beide bestimmen sich gegenseitig, und sind syn-thetisch vereinigt.",
+    "terms_used": [
+      "صورت",
+      "تعیینِ متقابل",
+      "ماده",
+      "ترکیبی"
+    ],
+    "review_notes": "اصلاح دادوستد به تعیینِ متقابل و بهبود نحو"
   },
   {
     "id": "FSW1-p00534",
@@ -8849,8 +8903,16 @@
     "work": "FSW1",
     "edition_ref": "S. 166",
     "de": "b. Die Form des Wechsels bestimmt die Materie desselben,und umgekehrt, d. i. beide bestimmen sich gegenseitig,und sind synthetisch vereinigt. Und nun erst lässt sichder Satz verstehen, und erörtern:",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. صورتِ تعیینِ متقابل مادهٔ آن را تعیین می‌کند، و بالعکس، یعنی هر دو یکدیگر را متقابلاً تعیین می‌کنند، و به صورتِ ترکیبی متحد شده‌اند. و تازه اکنون می‌توان گزاره را فهمید و موردِ بحث قرار داد:",
+    "status": "ai_reviewed",
+    "de_normalized": "b. Die Form des Wechsels bestimmt die Materie desselben,und umgekehrt, d. i. beide bestimmen sich gegenseitig,und sind synthetisch vereinigt. Und nun erst lässt sichder Satz verstehen, und erörtern:",
+    "terms_used": [
+      "صورت",
+      "تعیینِ متقابل",
+      "ماده",
+      "ترکیبی"
+    ],
+    "review_notes": "اصلاح دادوستد به تعیینِ متقابل و بهبود نحو"
   },
   {
     "id": "FSW1-p00535",
