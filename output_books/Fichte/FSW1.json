@@ -9661,8 +9661,17 @@
     "work": "FSW1",
     "edition_ref": "S. 182",
     "de": "b. wenn A bloss als das Gegentheil von B gesetzt ist, undgar keines anderen Prädicates fähig ist, und B bloss alsdas Gegentheil von A, und gar keines anderen Prädicatesfähig (auch nicht des Prädicates eines Dinges, welches dienoch nicht zu strenger Abstraction gewöhnte Einbildungs-kraft einzumischen stets bereit ist), mithin A nicht andersals real zu setzen ist, als dass B nicht — und B nicht 130 [136] der gesammten Wissenschaftslehre. 183 anders, als dass A nicht gesetzt werde: so besteht ja of-fenbar ihr gemeinschaftliches Wesen darin, dass jedesdurch das Nicht-Setzen des anderen gesetzt werde, alsoim Entgegenseyn; und — wenn von einer thätigen Intelli-genz, welche setzt, abstrahirt, und bloss auf die Wechsel-glieder reflectirt wird — darin, dass sie sich gegenseitigaufheben. Ihr wesentliches Entgegenseyn, und ihr gegen-seitiges Aufheben sind demnach insofern identisch, inwie-fern jedes Glied bloss durch das Nicht-Setzen des ande-ren, und schlechthin nicht anders gesetzt wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. اگر الف صرفاً به‌مثابهٔ ضدِ ب نهاده شود، و اصلاً قابلیتِ هیچ محمولِ دیگری را نداشته باشد، و ب صرفاً به‌مثابهٔ ضدِ الف نهاده شود، و اصلاً قابلیتِ هیچ محمولِ دیگری را نداشته باشد (و حتی قابلیتِ محمولِ شیئی را نداشته باشد که قوهٔ تخیلِ هنوز عادت‌نکرده به استنتاجِ دقیق، پیوسته آمادهٔ درآمیختنِ آن است)، در نتیجه، الف را نمی‌توان به‌گونه‌ای واقعی نهاد مگر بدین‌سان که ب نه — و ب را نمی‌توان ۱۳۰ [۱۳۶] آموزهٔ دانش ۱۸۳ به‌گونه‌ای دیگر نهاد، مگر بدین‌سان که الف نهاده نشود: پس آشکارا ذاتِ مشترکِ آن‌ها در این امر خلاصه می‌شود که هر یک از آن‌ها به واسطهٔ نه‌نهادنِ دیگری نهاده می‌شود، یعنی در تقابل‌نهادن؛ و — اگر از یک هوشِ فعال که می‌نهد، انتزاع شود، و صرفاً بر ارکانِ تبادل تأمل گردد — در این امر خلاصه می‌شود که آن‌ها یکدیگر را متقابلاً رفع می‌کنند. بنابراین، تقابل‌نهادنِ اساسیِ آن‌ها، و رفعِ متقابلِ آن‌ها تا آنجایی این‌همانی است که هر رکن صرفاً به واسطهٔ نه‌نهادنِ دیگری، و قطعاً به هیچ‌وجهی دیگر نهاده می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "b. wenn A bloss als das Gegentheil von B gesetzt ist, undgar keines anderen Prädicates fähig ist, und B bloss alsdas Gegentheil von A, und gar keines anderen Prädicatesfähig (auch nicht des Prädicates eines Dinges, welches dienoch nicht zu strenger Abstraction gewöhnte Einbildungs-kraft einzumischen stets bereit ist), mithin A nicht andersals real zu setzen ist, als dass B nicht — und B nicht 130 [136] der gesammten Wissenschaftslehre. 183 anders, als dass A nicht gesetzt werde: so besteht ja of-fenbar ihr gemeinschaftliches Wesen darin, dass jedesdurch das Nicht-Setzen des anderen gesetzt werde, alsoim Entgegenseyn; und — wenn von einer thätigen Intelli-genz, welche setzt, abstrahirt, und bloss auf die Wechsel-glieder reflectirt wird — darin, dass sie sich gegenseitigaufheben. Ihr wesentliches Entgegenseyn, und ihr gegen-seitiges Aufheben sind demnach insofern identisch, inwie-fern jedes Glied bloss durch das Nicht-Setzen des ande-ren, und schlechthin nicht anders gesetzt wird.",
+    "terms_used": [
+      "نهادن",
+      "آموزهٔ دانش",
+      "تقابل‌نهادن",
+      "رفع",
+      "این‌همانی"
+    ],
+    "review_notes": "اصلاح واژه‌های تقابل به تقابل‌نهادن و تطبیق دقیق‌تر با واژه‌نامه."
   },
   {
     "id": "FSW1-p00579",
@@ -9670,8 +9679,17 @@
     "work": "FSW1",
     "edition_ref": "S. 183",
     "de": "Dies ist nun, laut des obigen, der Fall mit dem Ich undNicht-Ich. Das Ich (hier als absolut thätig betrachtet)kann auf das Nicht-Ich bloss dadurch Realität übertragen,als es dieselbe in sich nicht setzt; und umgekehrt in sichnur dadurch Realität übertragen, dass es dieselbe in dasNicht-Ich nicht setzt. (Dass der letztere Punct der obenaufgestellten absoluten Realität des Ich nicht widerspreche,wird sich bei einer näheren Bestimmung desselben erge-ben; und ist zum Theil auch schon hier klar: es ist voneiner übertragenen, und von gar keiner absoluten Realitätdie Rede.) Das Wesen derselben, insofern sie wechselnsollen, besteht demnach lediglich darin, dass sie entgegen-gesetzt sind, und einander gegenseitig aufheben. Demnach:",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این، بنا بر آنچه گذشت، همان وضعیتی است که دربارهٔ من و نامن وجود دارد. من (که اینجا به‌مثابهٔ مطلقاً فعال در نظر گرفته می‌شود) تنها از این طریق می‌تواند واقعیت را به نامن منتقل کند که همان را در خود ننهد؛ و برعکس، در خود تنها از این طریق واقعیت را منتقل کند که همان را در نامن ننهد. (اینکه نکتهٔ اخیر با واقعیتِ مطلقِ من که در بالا مطرح شد تناقض ندارد، در خلالِ تعینی دقیق‌تر از آن آشکار خواهد شد؛ و تا حدی همین‌جا نیز روشن است: سخن از یک واقعیتِ انتقال‌یافته است و اصلاً سخن از هیچ واقعیتِ مطلقی نیست). بنابراین، ذاتِ آن‌ها، تا آنجا که قرار است تبادل کنند، صرفاً در این امر خلاصه می‌شود که آن‌ها تقابل‌نهاده شده‌اند، و یکدیگر را متقابلاً رفع می‌کنند. بر همین اساس:",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies ist nun, laut des obigen, der Fall mit dem Ich undNicht-Ich. Das Ich (hier als absolut thätig betrachtet)kann auf das Nicht-Ich bloss dadurch Realität übertragen,als es dieselbe in sich nicht setzt; und umgekehrt in sichnur dadurch Realität übertragen, dass es dieselbe in dasNicht-Ich nicht setzt. (Dass der letztere Punct der obenaufgestellten absoluten Realität des Ich nicht widerspreche,wird sich bei einer näheren Bestimmung desselben erge-ben; und ist zum Teil auch schon hier klar: es ist voneiner übertragenen, und von gar keiner absoluten Realitätdie Rede.) Das Wesen derselben, insofern sie wechselnsollen, besteht demnach lediglich darin, dass sie entgegen-gesetzt sind, und einander gegenseitig aufheben. Demnach:",
+    "terms_used": [
+      "من",
+      "نامن",
+      "واقعیت",
+      "تعین",
+      "رفع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00580",
@@ -9679,8 +9697,17 @@
     "work": "FSW1",
     "edition_ref": "S. 183",
     "de": "Die Mittelbarkeit des Setzens (wie sich inskünftige zei-gen wird, das Gesetz des Bewusstseyns: kein Subject,kein Object, kein Object, kein Subject), und sie allein, be-gründet das wesentliche Entgegenseyn des Ich und desNicht-Ich, und dadurch alle Realität des Nicht-Ich sowohl,als des Ich — inwiefern die letztere eine bloss als gesetztgesetzte, ideale seyn soll; denn die absolute bleibt dabeiunverloren; sie ist im Setzenden. Sie soll, so weit wir inunserer Synthesis vorgerückt sind, nicht wiederum durchdasjenige, was durch sie begründet wird, begründet wer-den; noch kann sie es nach dem gesetzlichen Verfahrenmit dem Satze des Grundes. In den aufgestellten Stückendemnach, in der Realität des Nicht-Ich, und der idealendes Ich, liegt der Grund jener Mittelbarkeit nicht. Er 184 Grundlage [138] 132 müsste also im absoluten Ich liegen; und diese Mittelbar-keit müsste selbst absolut, d. i. durch und in sich selbstbegründet seyn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "واسطه‌مندیِ نهادن (همان‌گونه که در آینده نشان داده خواهد شد، قانونِ آگاهی: هیچ فاعل، هیچ متعلق؛ هیچ متعلق، هیچ فاعل)، و صرفاً همین واسطه‌مندی، تقابل‌نهادنِ اساسیِ من و نامن را بنیاد می‌نهد، و از این طریق، تمامِ واقعیتِ نامن و همچنین من را — تا آنجا که دومی باید به‌مثابهٔ واقعیتی صرفاً به‌مثابهٔ‌نهاده‌نهاده‌شده، یعنی به‌مثابهٔ آرمانی باشد؛ زیرا واقعیتِ مطلق در این میان دست‌نخورده باقی می‌ماند؛ آن در نهنده است. تا آنجا که ما در تألیفِ خود پیش رفتهه‌ایم، آن نباید بار دیگر به واسطهٔ آنچه به وسیلهٔ آن بنیاد نهاده می‌شود، بنیاد نهاده شود؛ و همچنین نمی‌تواند طبقِ رویهٔ قانونی با اصلِ بنیاد چنین کند. بنابراین، در مواردِ مطرح‌شده، یعنی در واقعیتِ نامن و واقعیتِ آرمانیِ من، بنیادِ آن واسطه‌مندی قرار ندارد. پس بنیادِ آن ۱۸۴ پایه [۱۳۸] ۱۳۲ می‌بایست در منِ مطلق قرار داشته باشد؛ و این واسطه‌مندی خود می‌بایست مطلق باشد، یعنی به واسطهٔ و در خودِ خویش بنیاد نهاده شده باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Mittelbarkeit des Setzens (wie sich inskünftige zei-gen wird, das Gesetz des Bewusstseins: kein Subject,kein Object, kein Object, kein Subject), und sie allein, be-gründet das wesentliche Entgegenseyn des Ich und desNicht-Ich, und dadurch alle Realität des Nicht-Ich sowohl,als des Ich — inwiefern die letztere eine bloss als gesetztgesetzte, ideale seyn soll; denn die absolute bleibt dabeiunverloren; sie ist im Setzenden. Sie soll, so weit wir inunserer Synthesis vorgerückt sind, nicht wiederum durchdasjenige, was durch sie begründet wird, begründet wer-den; noch kann sie es nach dem gesetzlichen Verfahrenmit dem Satze des Grundes. In den aufgestellten Stückendemnach, in der Realität des Nicht-Ich, und der idealendes Ich, liegt der Grund jener Mittelbarkeit nicht. Er 184 Grundlage [138] 132 müsste also im absoluten Ich liegen; und diese Mittelbar-keit müsste selbst absolut, d. i. durch und in sich selbstbegründet seyn.",
+    "terms_used": [
+      "آگاهی",
+      "نهادن",
+      "تقابل‌نهادن",
+      "واقعیت",
+      "تألیف"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00581",
@@ -9688,8 +9715,17 @@
     "work": "FSW1",
     "edition_ref": "S. 184",
     "de": "Diese, hier ganz richtige, Folgerungsart führt auf einenneuen, noch abstracteren Idealism, als der vorige es war.In dem vorigen wurde eine an sich gesetzte Thätigkeitaufgehoben durch die Natur und das Wesen des Ich. Sie,die an sich gar wohl mögliche Thätigkeit, wurde schlecht-hin und ohne allen weiteren Grund aufgehoben; und da-durch wurde ein Object, und ein Subject, u. s. f. möglich.In jenem Idealismus entwickelten sich die Vorstellungen,als solche, auf eine uns gänzlich unbekannte und unzu-gängliche Art aus dem Ich; etwa wie in einer consequen-ten, d. i. in einer bloss idealistischen prästabilirten Har-monie.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این شیوهٔ استنتاج، که اینجا کاملاً درست است، به ایده‌آلیسمِ جدیدِ تازه‌تری راه می‌برد که حتی از ایده‌آلیسمِ قبلی انتزاعی‌تر است. در ایده‌آلیسمِ پیشین، کنشی که فی‌نفسه نهاده شده بود، به واسطهٔ طبیعت و ذاتِ من رفع می‌شد. آن کنش، که فی‌نفسه کاملاً ممکن بود، قطعاً و بدونِ هیچ بنیادِ دیگری رفع می‌شد؛ و از این طریق، یک متعلق، و یک فاعل، و غیره ممکن می‌شد. در آن ایده‌آلیسم، بازنمودها، به‌مثابهٔ بازنمود، به شیوه‌ای کاملاً ناشناخته و غیرقابل‌دسترس برای ما از من توسعه می‌یافتند؛ تقریباً همانندِ یک هماهنگیِ پیش‌پدیدآمدهٔ پی‌گیر، یعنی صرفاً ایده‌آلیستی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese, hier ganz richtige, Folgerungsart führt auf einenneuen, noch abstracteren Idealism, als der vorige es war.In dem vorigen wurde eine an sich gesetzte Thätigkeitaufgehoben durch die Natur und das Wesen des Ich. Sie,die an sich gar wohl mögliche Thätigkeit, wurde schlecht-hin und ohne allen weiteren Grund aufgehoben; und da-durch wurde ein Object, und ein Subject, u. s. f. möglich.In jenem Idealismus entwickelten sich die Vorstellungen,als solche, auf eine uns gänzlich unbekannte und unzu-gängliche Art aus dem Ich; etwa wie in einer consequen-ten, d. i. in einer bloss idealistischen prästabilirten Har-monie.",
+    "terms_used": [
+      "فی‌نفسه",
+      "نهادن",
+      "رفع",
+      "بازنمود",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00582",
@@ -9697,8 +9733,17 @@
     "work": "FSW1",
     "edition_ref": "S. 184",
     "de": "In dem gegenwärtigen Idealismus hat die Thätigkeit über-haupt ihr Gesetz unmittelbar in sich selbst: sie ist einemittelbare, und schlechthin keine andere, absolut darum,weil sie es ist. Es wird demnach gar keine Thätigkeitim Ich aufgehoben; die mittelbare ist vorhanden, und eineunmittelbare soll es überhaupt nicht geben. Aus der Mit-telbarkeit dieser Thätigkeit aber lässt sich alles übrige —Realität des Nicht-Ich, und insofern Negation des Ich, Ne-gation des Nicht-Ich, und insofern Realität des Ich voll-kommen erklären. Hier entwickeln sich die Vorstellungenaus dem Ich nach einem bestimmten und erkennbaren Ge-setze seiner Natur. Für sie lässt sich ein Grund anfüh-ren, nur nicht für das Gesetz.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در ایده‌آلیسمِ کنونی، کنش به‌طورکلی قانونِ خود را بی‌واسطه در درونِ خود دارد: آن کنشی واسطه‌مند است، و قطعاً هیچ کنشِ دیگری نیست، و مطلقاً از آن رو که هست، چنین است. بنابراین، اصلاً هیچ کنشی در من رفع نمی‌شود؛ کنشِ واسطه‌مند موجود است، و اصلاً نباید هیچ کنشِ بی‌واسطه‌ای وجود داشته باشد. اما از واسطه‌مندیِ این کنش می‌توان هر چیزِ دیگری را — واقعیتِ نامن، و از این منظر سلبِ من، و سلبِ نامن و از این منظر واقعیتِ من را به‌طور کامل تبیین کرد. در اینجا بازنمودها از من بر اساسِ قانونی معین و قابل‌شناخت از طبیعتِ آن توسعه می‌یابند. برای آن‌ها می‌توان بنیادی ذکر کرد، اما صرفاً برای خودِ قانون نمی‌توان بنیادی آورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "In dem gegenwärtigen Idealismus hat die Thätigkeit über-haupt ihr Gesetz unmittelbar in sich selbst: sie ist einemittelbare, und schlechthin keine andere, absolut darum,weil sie es ist. Es wird demnach gar keine Thätigkeitim Ich aufgehoben; die mittelbare ist vorhanden, und eineunmittelbare soll es überhaupt nicht geben. Aus der Mit-telbarkeit dieser Thätigkeit aber lässt sich alles übrige —Realität des Nicht-Ich, und insofern Negation des Ich, Ne-gation des Nicht-Ich, und insofern Realität des Ich voll-kommen erklären. Hier entwickeln sich die Vorstellungenaus dem Ich nach einem bestimmten und erkennbaren Ge-setze seiner Natur. Für sie lässt sich ein Grund anfüh-ren, nur nicht für das Gesetz.",
+    "terms_used": [
+      "رفع",
+      "واقعیت",
+      "نامن",
+      "سلب",
+      "بازنمود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00583",
@@ -9706,8 +9751,14 @@
     "work": "FSW1",
     "edition_ref": "S. 184",
     "de": "Dieser letztere Idealismus hebt nothwendig den ersterenauf, weil er das, was jenem unerklärlich war, wirklichaus einem höheren Grunde erklärt. Der erstere Idealis-mus lässt sich sogar idealistisch widerlegen. Der Grund-satz eines solchen Systems würde heissen: Das Ich istendlich, schlechthin weil es endlich ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این ایده‌آلیسمِ اخیر به‌ناچار ایده‌آلیسمِ پیشین را رفع می‌کند، زیرا آنچه را که برای آن یکی نامفهوم بود، واقعاً از بنیادی بالاتر تبیین می‌کند. ایده‌آلیسمِ پیشین حتی به شیوه‌ای ایده‌آلیستی قابل‌ابطال است. اصلِ موضوعِ چنین نظامی چنین خواهد بود: من متناهی است، صرفاً به این دلیل که متناهی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieser letztere Idealismus hebt nothwendig den ersterenauf, weil er das, was jenem unerklärlich war, wirklichaus einem höheren Grunde erklärt. Der erstere Idealis-mus lässt sich sogar idealistisch widerlegen. Der Grund-satz eines solchen Systems würde heissen: Das Ich istendlich, schlechthin weil es endlich ist.",
+    "terms_used": [
+      "رفع",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00584",
@@ -9715,8 +9766,14 @@
     "work": "FSW1",
     "edition_ref": "S. 184",
     "de": "Ob nun gleich ein solcher Idealismus höher hinauf steigt,so steigt er doch nicht so hoch, als man steigen soll; biszum schlechthin Gesetzten und Unbedingten. Zwar soll 133 [139] der gesammten Wissenschaftslehre. 185 eine Endlichkeit schlechthin gesetzt seyn; aber alles End-liche ist, vermöge seines Begriffes, begrenzt durch seinEntgegengesetztes: und absolute Endlichkeit ist ein sichselbst widersprechender Begriff.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون اگرچه چنین ایده‌آلیسمی بالاتر می‌رود، اما چندان بالا نمی‌رود که انسان باید بالا برود؛ یعنی تا مرتبهٔ مطلقاً‌نهاده‌شده و نامشروط. درست است که تناهی باید صرفاً به‌مثابهٔ امری نهاده‌شده باشد؛ اما هر امرِ متناهی، به اقتضای مفهومِ خود، به واسطهٔ متضادِ خود محدود می‌شود؛ و تناهیِ مطلق مفهومی خودمتناقض است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ob nun gleich ein solcher Idealismus höher hinauf steigt,so steigt er doch nicht so hoch, als man steigen soll; biszum schlechthin Gesetzten und Unbedingten. Zwar soll 133 [139] der gesammten Wissenschaftslehre. 185 eine Endlichkeit schlechthin gesetzt seyn; aber alles End-liche ist, vermöge seines Begriffes, begrenzt durch seinEntgegengesetztes: und absolute Endlichkeit ist ein sichselbst widersprechender Begriff.",
+    "terms_used": [
+      "نهادن",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00585",
@@ -9724,8 +9781,16 @@
     "work": "FSW1",
     "edition_ref": "S. 185",
     "de": "Ich nenne zum Unterschiede jenen ersten Idealismus,der etwas an sich gesetztes aufhebt, den qualitativen; denletzteren, der sich ursprünglich eine beschränkte Quanti-tät setzt, den quantitativen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من، به پاسِ تمایز، آن ایده‌آلیسمِ نخستین را که چیزی فی‌نفسه نهاده‌شده را رفع می‌کند، «کیفی» می‌نامم؛ و ایده‌آلیسمِ اخیر را که اصالتاً برای خود کمیتی محدود می‌نهد، «کمی» می‌نامم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich nenne zum Unterschiede jenen ersten Idealismus,der etwas an sich gesetztes aufhebt, den qualitativen; denletzteren, der sich ursprünglich eine beschränkte Quanti-tät setzt, den quantitativen.",
+    "terms_used": [
+      "تمایز",
+      "فی‌نفسه",
+      "نهادن",
+      "رفع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00586",
