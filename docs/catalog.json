@@ -21,8 +21,16 @@
       "author": "Fichte",
       "work": "FNW3",
       "total": 1243,
-      "translated": 1189,
+      "translated": 1243,
       "path": "./books/Fichte/FNW3.json"
+    },
+    {
+      "id": "Fichte/FSW1.json",
+      "author": "Fichte",
+      "work": "FSW1",
+      "total": 1457,
+      "translated": 122,
+      "path": "./books/Fichte/FSW1.json"
     },
     {
       "id": "Hegel/GW01.json",
