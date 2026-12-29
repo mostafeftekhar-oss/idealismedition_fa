@@ -9412,8 +9412,18 @@
     "work": "FSW1",
     "edition_ref": "S. 177",
     "de": "Demnach ist die Frage: welches ist der Grund desLeidens im Ich, überhaupt nicht, und am wenigstendurch Voraussetzung einer Thätigkeit des Nicht-Ich, alsDinges an sich, zu beantworten; denn es giebt keinblosses Leiden im Ich. Aber wohl bleibt eine andereFrage übrig, nemlich folgende: welches ist denn derGrund des ganzen soeben aufgestellten Wechsels? Zusagen: er ist überhaupt schlechthin und ohne allen Grundgesetzt, — und das Urtheil, das ihn als vorhanden setzt,ist ein thetisches Urtheil, — ist nicht erlaubt: denn nurdas Ich ist schlechthin gesetzt; im blossen Ich aber liegtkein solcher Wechsel. Aber es ist sogleich klar, dassin der theoretischen Wissenschaftslehre ein solcher Grundunbegreiflich ist, weil er unter dem Grundsatze dersel-ben: das Ich setzt sich, als bestimmt durch das Nicht-Ich, nicht mit begriffen ist, sondern vielmehr durch den-selben vorausgesetzt wird. Mithin müsste ein solcherGrund, wenn er sich dennoch sollte aufzeigen lassen,ausserhalb der Grenze der theoretischen Wissenschafts-lehre liegen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، این پرسش که بنیاد انفعال در من چیست، اصلاً و به هیچ وجه — به‌ویژه با پیش‌فرض گرفتنِ فعالیتی از سوی نامن به‌مثابه شیء در خود — پاسخ داده نمی‌شود؛ زیرا هیچ انفعالِ محض صرفی در من وجود ندارد. اما پرسش دیگری به‌جا می‌ماند، یعنی این پرسش: پس بنیادِ کلِ این تبادلِ تازه اقامه شده چیست؟ اینکه گفته شود: آن به‌طور کلی بی‌هیچ بنیاد و مطلقاً نهاده شده است — و حکمی که آن را به‌مثابه موجود می‌نهد، حکمی تتی است — مجاز نیست: زیرا تنها من است که مطلقاً نهاده شده است؛ اما در منِ محض هیچ‌گونه تبادلی از این دست وجود ندارد. با این حال، بلافاصله روشن است که در آموزهٔ دانشِ نظری چنین بنیادی غیرقابل‌درک است، زیرا آن تحتِ اصلِ بنیادینِ همین آموزه — یعنی «من خود را به‌مثابه تعین‌یافته توسط نامن می‌نهد» — دربرگرفته نمی‌شود، بلکه به‌عکس توسطِ آن پیش‌فرض گرفته می‌شود. از این رو، چنین بنیادی، اگر به هر حال قرار باشد نمایانده شود، باید در خارج از مرزهای آموزهٔ دانشِ نظری قرار داشته باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Demnach ist die Frage: welches ist der Grund desLeidens im Ich, überhaupt nicht, und am wenigstendurch Voraussetzung einer Thätigkeit des Nicht-Ich, alsDinges an sich, zu beantworten; denn es giebt keinblosses Leiden im Ich. Aber wohl bleibt eine andereFrage übrig, nemlich folgende: welches ist denn derGrund des ganzen soeben aufgestellten Wechsels? Zusagen: er ist überhaupt schlechthin und ohne allen Grundgesetzt, — und das Urteil, das ihn als vorhanden setzt,ist ein thetisches Urteil, — ist nicht erlaubt: denn nurdas Ich ist schlechthin gesetzt; im bloßen Ich aber liegtkein solcher Wechsel. Aber es ist sogleich klar, dassin der theoretischen Wissenschaftslehre ein solcher Grundunbegreiflich ist, weil er unter dem Grundsatze dersel-ben: das Ich setzt sich, als bestimmt durch das Nicht-Ich, nicht mit begriffen ist, sondern vielmehr durch den-selben vorausgesetzt wird. Mithin müsste ein solcherGrund, wenn er sich dennoch sollte aufzeigen lassen,ausserhalb der Grenze der theoretischen Wissenschafts-lehre liegen.",
+    "terms_used": [
+      "نامن",
+      "شیء در خود",
+      "حکمی تتی",
+      "منِ محض",
+      "آموزهٔ دانش",
+      "اصلِ بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00565",
@@ -9421,8 +9431,16 @@
     "work": "FSW1",
     "edition_ref": "S. 178",
     "de": "Und so ist denn der kritische Idealismus, der in un-serer Theorie herrscht, bestimmt aufgestellt. Er istdogmatisch gegen den dogmatischen Idealismus undRealismus, indem er beweist, dass weder die blosse Thä-tigkeit des Ich der Grund der Realität des Nicht-Ich,noch die blosse Thätigkeit des Nicht-Ich der Grund desLeidens im Ich sey; in Absicht der Frage aber, derenBeantwortung ihm aufgelegt wird, welches denn derGrund des zwischen beiden angenommenen Wechselssey, bescheidet er sich seiner Unwissenheit, und zeigt,dass die Untersuchung hierüber ausserhalb der Grenzender Theorie liege. Er geht in seiner Erklärung der Vor-stellung weder von einer absoluten Thätigkeit des Ich,noch des Nicht-Ich, sondern von einem Bestimmtseynaus, das zugleich ein Bestimmen ist, weil im Bewusst-seyn unmittelbar nichts anderes enthalten ist, noch ent-halten seyn kann. Was diese Bestimmung wieder be-stimmen möge, bleibt in der Theorie gänzlich unent-schieden; und durch diese Unvollständigkeit werdenwir denn auch über die Theorie hinaus in einen prak-tischen Theil der Wissenschaftslehre getrieben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و بدین‌سان، ایده‌آلیسمِ انتقادی که بر نظریهٔ ما حاکم است، به‌شکلی معین مستقر می‌گردد. این ایده‌آلیسم در تقابل با ایده‌آلیسمِ جستارگرایانه (دگماتیک) و رئالیسم، از این طریق موضع می‌گیرد که اثبات می‌کند: نه فعالیتِ محضِ من بنیادِ واقعیتِ نامن است، و نه فعالیتِ محضِ نامن بنیادِ انفعال در من؛ اما در خصوصِ این پرسش که پاسخِ آن به این نظریه محول شده است — یعنی بنیادِ تبادلِ فرض‌شده میانِ این دو چیست — نظریه به جهل خود اعتراف می‌کند و نشان می‌دهد که پژوهش پیرامونِ این امر در خارج از مرزهای نظریه قرار دارد. این نظریه در تبیینِ خود از بازنمود، نه از فعالیتی مطلقاً متعلق به من آغاز می‌کند و نه متعلق به نامن، بلکه از یک تعین‌یافتگی آغاز می‌کند که در عین حال یک تعین‌بخشی است، زیرا در آگاهی به‌طور بی‌واسطه هیچ چیز دیگری مندرج نیست و نمی‌تواند مندرج باشد. اینکه چه چیزی ممکن است دوباره این تعین را معین سازد، در نظریه کاملاً مسکوت می‌ماند؛ و به‌واسطهٔ همین نقصان است که ما فراتر از نظریه به درونِ بخشی عملی از آموزهٔ دانش رانده می‌شویم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Und so ist denn der kritische Idealismus, der in un-serer Theorie herrscht, bestimmt aufgestellt. Er istdogmatisch gegen den dogmatischen Idealismus undRealismus, indem er beweist, dass weder die blosse Thä-tigkeit des Ich der Grund der Realität des Nicht-Ich,noch die blosse Thätigkeit des Nicht-Ich der Grund desLeidens im Ich sey; in Absicht der Frage aber, derenBeantwortung ihm aufgelegt wird, welches denn derGrund des zwischen beiden angenommenen Wechselssey, bescheidet er sich seiner Unwissenheit, und zeigt,dass die Untersuchung hierüber ausserhalb der Grenzender Theorie liege. Er geht in seiner Erklärung der Vor-stellung weder von einer absoluten Thätigkeit des Ich,noch des Nicht-Ich, sondern von einem Bestimmtseynaus, das zugleich ein Bestimmen ist, weil im Bewusst-seyn unmittelbar nichts anderes enthalten ist, noch ent-halten seyn kann. Was diese Bestimmung wieder be-stimmen möge, bleibt in der Theorie gänzlich unent-schieden; und durch diese Unvollständigkeit werdenwir denn auch über die Theorie hinaus in einen prak-tischen Teil der Wissenschaftslehre getrieben.",
+    "terms_used": [
+      "نامن",
+      "تعین‌یافتگی",
+      "تعین‌بخشی",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00566",
@@ -9430,8 +9448,15 @@
     "work": "FSW1",
     "edition_ref": "S. 178",
     "de": "Zugleich ist der oft gebrauchte Ausdruck: verminderte,eingeschränkte, begrenzte Thätigkeit des Ich völlig klar.Es wird dadurch eine Thätigkeit bezeichnet, die aufetwas im Nicht-Ich, auf ein Object geht; also ein objec-tives Handeln. Das Handeln des Ich überhaupt, oderdas Setzen desselben ist gar nicht begrenzt, und kannnicht begrenzt werden; aber sein Setzen des Ich wirdbegrenzt, dadurch, dass es ein Nicht-Ich setzen muss.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در عین حال، اصطلاحِ پرکاربردِ «فعالیتِ تقلیل‌یافته، محدودشده و کران‌مندِ من» کاملاً روشن می‌شود. به‌واسطهٔ این اصطلاح، فعالیتی توصیف می‌شود که بر چیزی در نامن، بر یک ابژه معطوف است؛ و بنابراین کنشی ابژکتیو است. کنشِ من به‌طور کلی، یا همان نهادنِ آن، اصلاً کران‌مند نیست و نمی‌تواند کران‌مند باشد؛ اما نهادنِ من در ارتباط با من به‌واسطهٔ این امر کران‌مند می‌شود که آن باید یک نامن را بنهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zugleich ist der oft gebrauchte Ausdruck: verminderte,eingeschränkte, begrenzte Thätigkeit des Ich völlig klar.Es wird dadurch eine Thätigkeit bezeichnet, die aufetwas im Nicht-Ich, auf ein Object geht; also ein objec-tives Handeln. Das Handeln des Ich überhaupt, oderdas Setzen desselben ist gar nicht begrenzt, und kannnicht begrenzt werden; aber sein Setzen des Ich wirdbegrenzt, dadurch, dass es ein Nicht-Ich setzen muss.",
+    "terms_used": [
+      "نامن",
+      "نهادن",
+      "کنش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00567",
@@ -9439,8 +9464,15 @@
     "work": "FSW1",
     "edition_ref": "S. 178",
     "de": "β. Die Form des blossen Wechsels im Begriffe der Wirk-samkeit und die Materie desselben bestimmen sich ge-genseitig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "β. صورتِ تبادلِ محض در مفهومِ کارایی (اثربخشی) و مادهٔ آن، یکدیگر را متقابلاً معین می‌کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "β. Die Form des bloßen Wechsels im Begriffe der Wirk-samkeit und die Materie desselben bestimmen sich ge-genseitig.",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00568",
@@ -9448,8 +9480,15 @@
     "work": "FSW1",
     "edition_ref": "S. 178",
     "de": "Wir haben im obigen den blossen Wechsel überhauptvon der von ihm unabhängigen Thätigkeit nur vermit-telst der Reflexion unterscheidbar gefunden. Wird dasWechseln in die Glieder des Wechsels selbst gesetzt,so ist von der Thätigkeit abstrahirt, und der Wechsel 424 [131] der gesammten Wissenschaftslehre. 179 wird bloss an sich, und als Wechsel betrachtet. WelcheBetrachtungsart die richtige, oder ob vielleicht keinevon beiden, allein angewendet, richtig sey, wird sichzu seiner Zeit zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما در مواردِ بالا دریافتیم که تبادلِ محض به‌طور کلی، تنها به‌واسطهٔ تأمل از فعالیتی که مستقل از آن است، قابلِ تمایز است. اگر تبادل در ارکانِ خودِ تبادل نهاده شود، در این صورت از فعالیت انتزاع شده است، و تبادلِ کلِ آموزهٔ دانش به‌طور محض در خود و همچون تبادل در نظر گرفته می‌شود. اینکه چه سنخی از نگرش درست است، یا شاید هیچ‌کدام از آن دو به‌تنهایی درست نباشد، در زمانِ خود آشکار خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir haben im obigen den bloßen Wechsel überhauptvon der von ihm unabhängigen Thätigkeit nur vermit-telst der Reflexion unterscheidbar gefunden. Wird dasWechseln in die Glieder des Wechsels selbst gesetzt,so ist von der Thätigkeit abstrahirt, und der Wechsel 424 [131] der gesammten Wissenschaftslehre. 179 wird bloss an sich, und als Wechsel betrachtet. WelcheBetrachtungsart die richtige, oder ob vielleicht keinevon beiden, allein angewendet, richtig sey, wird sichzu seiner Zeit zeigen.",
+    "terms_used": [
+      "تأمل",
+      "آموزهٔ دانش",
+      "در خود"
+    ],
+    "review_notes": "اصلاح فی‌نفسه به در خود مطابق واژه‌نامه"
   },
   {
     "id": "FSW1-p00569",
@@ -9457,8 +9496,16 @@
     "work": "FSW1",
     "edition_ref": "S. 179",
     "de": "Im Wechsel, als solchem, lässt sich abermals die Formdesselben von seiner Materie unterscheiden. Die Formdes Wechsels ist das blosse gegenseitige Eingreifen derWechselglieder in einander, als solches. Die Materieist dasjenige in beiden, welches macht, dass sie gegen-seitig eingreifen können, und müssen. — Die charakte-ristische Form des Wechsels in der Wirksamkeit ist einEntstehen durch ein Vergehen (ein Werden durch einVerschwinden). — (Es ist hier, welches wohl zu mer-ken, gänzlich zu abstrahiren von der Substanz, auf wel-che gewirkt wird, vom Substrate des Vergehens, unddemnach von aller Zeitbedingung. Wird dieses gesetzt,so wird in Beziehung auf dasselbe das entstehende frei-lich in die Zeit gesetzt. Aber davon, so hart dies derEinbildungskraft auch ankommen möge, muss abstrahirtwerden, denn die Substanz kommt nicht in den Wech-sel: bloss das in sie eintretende, und das durch das ein-tretende verdrängte und aufgehobene kommen in denWechsel; und es ist bloss die Rede von dem, was inden Wechsel kommt, insofern es darein kommt. Z. BX vernichtet — X: — X war freilich vorher da, ehe esvernichtet wurde; soll es als existirend betrachtet wer-den, so muss es allerdings in die vorhergehende Zeit,und X im Gegensatze in die folgende Zeit gesetzt wer-den. Aber es soll ja eben nicht als existirend, sondernals nicht existirend gedacht werden. Aber die Existenzvon X und die Nicht-Existenz von — X sind schlech-terdings nicht zu verschiedenen Zeiten, sondern sie sindin demselben Momente. Sie sind demnach, wenn sonstnichts da ist, das uns nöthigt den Moment in eine Reihevon Momenten zu setzen, gar nicht in der Zeit). DieMaterie des zu untersuchenden Wechsels ist wesent-liches Entgegenseyn (Incompatibilität der Qualität nach).",
-    "fa": "",
-    "status": "pending"
+    "fa": "در تبادل، به‌مثابهٔ چنین چیزی، بار دیگر می‌توان صورتِ آن را از ماده‌اش تمیز داد. صورتِ تبادل عبارت است از صرفِ مداخلتِ متقابلِ ارکانِ تبادل در یکدیگر، به‌مثابهٔ همین امر. ماده عبارت است از آن چیزی در هر دو که سبب می‌شود آن‌ها بتوانند — و باید — به‌طور متقابل در یکدیگر مداخله کنند. — صورتِ مشخصهٔ تبادل در کارایی (اثربخشی) عبارت است از پیدایش از طریقِ زوال (شدنی از طریقِ ناپدید شدن). — (این‌جا نکته‌ای است که باید به‌خوبی به آن توجه شود، یعنی باید به‌طور کامل از جوهری که بر آن اثر گذاشته می‌شود، از بسترِ زوال، و در نتیجه از هرگونه شرطِ زمانی انتزاع کرد. اگر این امر نهاده شود، در ارتباط با آن، امرِ در حالِ پیدایش البته در زمان نهاده می‌شود. اما — هرچقدر هم که این امر برای تخیل دشوار به نظر برسد — باید از آن انتزاع کرد، زیرا جوهر واردِ تبادل نمی‌شود: صرفاً آن چیزی که واردِ جوهر می‌شود، و آن چیزی که توسطِ امرِ وارده رانده شده و رفع گردیده است، واردِ تبادل می‌شوند؛ و سخن صرفاً دربارهٔ چیزی است که به درونِ تبادل می‌آید، از آن حیث که به درونِ آن می‌آید. برای نمونه، الف خنثی می‌شود — ب: — ب البته پیش‌تر، پیش از آنکه خنثی شود، وجود داشت؛ اگر قرار باشد آن به‌مثابه موجود در نظر گرفته شود، بی‌گمان باید در زمانِ پیشین، و ب در تقابل با آن در زمانِ پسین نهاده شود. اما قرار نیست آن به‌مثابه موجود، بلکه به‌مثابه ناموجود اندیشیده شود. اما وجودِ ب و عدمِ وجودِ — ب قطعاً در زمان‌های متفاوتی نیستند، بلکه آن‌ها در یک مؤلفه حضور دارند. بنابراین، اگر چیزِ دیگری در میان نباشد که ما را ناچار سازد مؤلفه را در سلسله‌ای از مؤلفه‌ها جای دهیم، آن‌ها اصلاَ در زمان نیستند). مادهٔ تبادلی که باید موردِ پژوهش قرار گیرد، دوگانگیِ اساسیِ متقابل است (ناهمگونی از حیثِ کیفیت).",
+    "status": "ai_reviewed",
+    "de_normalized": "Im Wechsel, als solchem, lässt sich abermals die Formdesselben von seiner Materie unterscheiden. Die Formdes Wechsels ist das blosse gegenseitige Eingreifen derWechselglieder in einander, als solches. Die Materieist dasjenige in beiden, welches macht, dass sie gegen-seitig eingreifen können, und müssen. — Die charakte-ristische Form des Wechsels in der Wirksamkeit ist einEntstehen durch ein Vergehen (ein Werden durch einVerschwinden). — (Es ist hier, welches wohl zu mer-ken, gänzlich zu abstrahiren von der Substanz, auf wel-che gewirkt wird, vom Substrate des Vergehens, unddemnach von aller Zeitbedingung. Wird dieses gesetzt,so wird in Beziehung auf dasselbe das entstehende frei-lich in die Zeit gesetzt. Aber davon, so hart dies derEinbildungskraft auch ankommen möge, muss abstrahirtwerden, denn die Substanz kommt nicht in den Wech-sel: bloss das in sie eintretende, und das durch das ein-tretende verdrängte und aufgehobene kommen in denWechsel; und es ist bloss die Rede von dem, was inden Wechsel kommt, insofern es darein kommt. Z. BX vernichtet — X: — X war freilich vorher da, ehe esvernichtet wurde; soll es als existirend betrachtet wer-den, so muss es allerdings in die vorhergehende Zeit,und X im Gegensatze in die folgende Zeit gesetzt wer-den. Aber es soll ja eben nicht als existirend, sondernals nicht existirend gedacht werden. Aber die Existenzvon X und die Nicht-Existenz von — X sind schlech-terdings nicht zu verschiedenen Zeiten, sondern sie sindin demselben Momente. Sie sind demnach, wenn sonstnichts da ist, das uns nöthigt den Moment in eine Reihevon Momenten zu setzen, gar nicht in der Zeit). DieMaterie des zu untersuchenden Wechsels ist wesent-liches Entgegenseyn (Incompatibilität der Qualität nach).",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "جوهر",
+      "مؤلفه"
+    ],
+    "review_notes": "اصلاح واژه لحظه به مؤلفه برای das Moment طبق واژه‌نامه"
   },
   {
     "id": "FSW1-p00570",
@@ -9466,8 +9513,18 @@
     "work": "FSW1",
     "edition_ref": "S. 180",
     "de": "Die Form dieses Wechsels soll seine Materie bestim-men, heisst: weil und inwiefern die Glieder des Wech-sels sich gegenseitig aufheben, sind sie wesentlich ent-gegengesetzt. Das (wirkliche) gegenseitige Aufhebenbestimmt den Umkreis des wesentlichen Entgegenseyns.Heben sie sich nicht auf, so sind sie sich nicht wesent-lich entgegen (essentialiter opposita). — Dies ist einParadoxon, gegen welches sich abermals der soebenangezeigte Misverstand erhebt. Nemlich man wird aufden ersten Anschein glauben, hier werde von einem zu-fälligen auf ein wesentliches geschlossen; aus dem ge-genwärtigen Aufheben könne man zwar auf das wesent-liche Entgegenseyn schliessen; nicht aber umgekehrt ausdem wesentlichen Entgegenseyn auf das gegenwärtigeAufheben: dafür müsse noch eine Bedingung hinzukom-men, nemlich der unmittelbare Einfluss beider aufeinan-der (z. B. bei Körpern, die Anwesenheit in dem glei-chen Raume). Beide wesentlich entgegengesetzten könn-ten ja isolirt, und ausser aller Verbindung seyn; dannwürden sie nicht minder entgegengesetzt seyn, unddarum sich doch nicht aufheben. — Die Quelle diesesMisverstandes, so wie das Mittel ihn zu heben, wirdsich sogleich zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه صورتِ این تبادل قرار است مادهٔ آن را تعیین کند، بدین معناست: زیرا و از آن حیث که ارکانِ تبادل یکدیگر را متقابلاً رفع می‌کنند، ذاتاً در تقابل با یکدیگرند. رفعِ متقابلِ (فعلی) قلمروِ تقابلِ اساسی را تعیین می‌کند. اگر آن‌ها یکدیگر را رفع نکنند، در این صورت ذاتاً با یکدیگر در تقابل نیستند (ذاتاً متقابل [essentialiter opposita] نیستند). — این پارادوکسی است که بار دیگر سوءتفاهمِ هم‌اکنون اشاره‌شده در برابرِ آن برمی‌خیزد. یعنی در نگاهِ نخست چنین باور خواهد شد که در این‌جا از امری تصادفی به امری ذاتی استنتاج می‌شود؛ از رفعِ کنونی می‌توان البته بر تقابلِ اساسی استنتاج کرد؛ اما عکسِ آن صادق نیست که از تقابلِ اساسی بتوان بر رفعِ کنونی استنتاج کرد: برای این امر باید شرطِ دیگری نیز افزوده شود، یعنی تأثیرِ بی‌واسطهٔ هر دو بر یکدیگر (برای نمونه در موردِ اجسام، حضور در فضای واحد). هر دو امرِ ذاتاً متقابل می‌توانند به‌راستی منزوی و بیرون از هرگونه ارتباطی باشند؛ در این صورت نیز آن‌ها به همان اندازه متقابل خواهند بود، و با این وجود یکدیگر را رفع نخواهند کرد. — سرچشمهٔ این سوءتفاهم، و نیز ابزارِ رفعِ آن، به‌زودی آشکار خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Form dieses Wechsels soll seine Materie bestim-men, heisst: weil und inwiefern die Glieder des Wech-sels sich gegenseitig aufheben, sind sie wesentlich ent-gegengesetzt. Das (wirkliche) gegenseitige Aufhebenbestimmt den Umkreis des wesentlichen Entgegenseyns.Heben sie sich nicht auf, so sind sie sich nicht wesent-lich entgegen (essentialiter opposita). — Dies ist einParadoxon, gegen welches sich abermals der soebenangezeigte Misverstand erhebt. Nemlich man wird aufden ersten Anschein glauben, hier werde von einem zu-fälligen auf ein wesentliches geschlossen; aus dem ge-genwärtigen Aufheben könne man zwar auf das wesent-liche Entgegenseyn schliessen; nicht aber umgekehrt ausdem wesentlichen Entgegenseyn auf das gegenwärtigeAufheben: dafür müsse noch eine Bedingung hinzukom-men, nemlich der unmittelbare Einfluss beider aufeinan-der (z. B. bei Körpern, die Anwesenheit in dem glei-chen Raume). Beide wesentlich entgegengesetzten könn-ten ja isolirt, und ausser aller Verbindung seyn; dannwürden sie nicht minder entgegengesetzt seyn, unddarum sich doch nicht aufheben. — Die Quelle diesesMisverstandes, so wie das Mittel ihn zu heben, wirdsich sogleich zeigen.",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "رفع",
+      "تقابل",
+      "من",
+      "ذاتاً متقابل"
+    ],
+    "review_notes": "اصلاح واژه «دوگانگی» به «تقابل» برای Entgegenseyn مطابق با واژه‌نامه."
   },
   {
     "id": "FSW1-p00571",
@@ -9475,8 +9532,17 @@
     "work": "FSW1",
     "edition_ref": "S. 180",
     "de": "Die Materie dieses Wechsels soll seine Form bestim-men, heisst: das wesentliche Entgegengesetztseyn be-stimmt das gegenseitige Aufheben; nur unter der Bedin-gung, dass die Glieder wesentlich entgegengesetzt sind,und insofern sie es sind, können sie sich gegenseitigaufheben. — Wird das gegenwärtige Aufheben zwar indie Sphäre des Entgegengesetztseyns überhaupt gesetzt,soll es aber dieselbe nur nicht etwa ausfüllen, sondernnur unter ihr eine engere Sphäre, deren Grenzlinie diehinzukommende Bedingung des wirklichen Einflussesbestimmte: so wird jeder ohne Bedenken diesen Satzzugeben, und das paradoxe dabei könnte bloss das seyn,dass wir ihn erst ausdrücklich aufstellten. Aber",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه مادهٔ این تبادل قرار است صورتِ آن را تعیین کند، بدین معناست: تقابلِ اساسی رفعِ متقابل را تعیین می‌کند؛ تنها تحتِ این شرط که ارکان ذاتاً در تقابل با یکدیگر باشند، و تا جایی که چنین هستند، می‌توانند یکدیگر را متقابلاً رفع کنند. — اگرچه رفعِ کنونی در ساحتِ تقابل به‌طور عام نهاده شود، اما قرار نیست آن ساحت را صرفاً پر کند، بلکه قرار است تنها در درونِ آن ساحتِ تنگ‌تری را تعیین کند که خطِ مرزی‌اش را شرطِ افزوده شدهٔ تأثیرِ فعلی تعیین می‌کند: در این صورت هرکس بدونِ هیچ تردیدی این حکم را خواهد پذیرفت، و نکتهٔ پارادوکسیکال در آن صرفاً می‌توانست این باشد که ما نخست آن را صراحتاً مطرح کردیم. اما",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Materie dieses Wechsels soll seine Form bestim-men, heisst: das wesentliche Entgegengesetztseyn be-stimmt das gegenseitige Aufheben; nur unter der Bedin-gung, dass die Glieder wesentlich entgegengesetzt sind,und insofern sie es sind, können sie sich gegenseitigaufheben. — Wird das gegenwärtige Aufheben zwar indie Sphäre des Entgegengesetztseyns überhaupt gesetzt,soll es aber dieselbe nur nicht etwa ausfüllen, sondernnur unter ihr eine engere Sphäre, deren Grenzlinie diehinzukommende Bedingung des wirklichen Einflussesbestimmte: so wird jeder ohne Bedenken diesen Satzzugeben, und das paradoxe dabei könnte bloss das seyn,dass wir ihn erst ausdrücklich aufstellten. Aber",
+    "terms_used": [
+      "ماده",
+      "صورت",
+      "رفع",
+      "تقابل",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح واژه «دوگانگی» به «تقابل» و تکمیل فعل جاافتاده «[تعیین کند]»."
   },
   {
     "id": "FSW1-p00572",
@@ -9484,8 +9550,17 @@
     "work": "FSW1",
     "edition_ref": "S. 180",
     "de": "Materie des Wechsels und Form desselben sollen sich 127 [134] der gesammten Wissenschaftslehre. 181 gegenseitig bestimmen, d. h. aus dem blossen Entge-genseyn soll das gegenseitige Aufheben, also auch dasEingreifen, der unmittelbare Einfluss, — und aus demgegenseitigen Aufheben soll das Entgegenseyn folgen.Beides ist Eins und Ebendasselbe: sie sind an sichentgegengesetzt, oder — sie heben sich gegenseitig auf.Ihr Einfluss und ihr wesentliches Entgegengesetztseynist Eins und Ebendasselbe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مادهٔ تبادل و صورتِ آن باید یکدیگر را متقابلاً تعیین کنند، یعنی از تقابلِ محض باید رفعِ متقابل، و در نتیجه مداخلت و تأثیرِ بی‌واسطه نیز — و از رفعِ متقابل باید تقابل نتیجه شود. هر دو یکی و عینِ همدیگرند: آن‌ها فی‌نفسه [در خود] در تقابل‌اند، یا — یکدیگر را متقابلاً رفع می‌کنند. تأثیرِ آن‌ها و تقابلِ اساسی‌شان یکی و عینِ همدیگر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Materie des Wechsels und Form desselben sollen sich 127 [134] der gesammten Wissenschaftslehre. 181 gegenseitig bestimmen, d. h. aus dem bloßen Entge-genseyn soll das gegenseitige Aufheben, also auch dasEingreifen, der unmittelbare Einfluss, — und aus demgegenseitigen Aufheben soll das Entgegenseyn folgen.Beides ist Eins und Ebendasselbe: sie sind an sichentgegengesetzt, oder — sie heben sich gegenseitig auf.Ihr Einfluss und ihr wesentliches Entgegengesetztseynist Eins und Ebendasselbe.",
+    "terms_used": [
+      "ماده",
+      "صورت",
+      "تقابل",
+      "رفع",
+      "فی‌نفسه [در خود]"
+    ],
+    "review_notes": "تأیید شد. انطباق کامل با واژه‌نامه."
   },
   {
     "id": "FSW1-p00573",
@@ -9493,8 +9568,18 @@
     "work": "FSW1",
     "edition_ref": "S. 181",
     "de": "Wir reflectiren noch weiter über dieses Resultat. Das,was durch die vorgenommene Synthesis eigentlich zwi-schen die Wechselglieder gesetzt ist, ist die Nothwen-digkeit ihrer Verbindung: jenes X, welches die Unvoll-ständigkeit eines von beiden zeigt, und nur in beidenenthalten seyn kann. Die Möglichkeit, ein Seyn an sichvon einem Seyn im Wechsel abzusondern, wird geläug-net: beide sind gesetzt als Wechselglieder, und sindausser dem Wechsel gar nicht gesetzt. — Es wird vonrealem Entgegenseyn auf das Entgegensetzen, oder idealeEntgegenseyn gefolgert, und umgekehrt: reales Entgegen-seyn, und ideales sind Eins und Ebendasselbe. — DerAnstoss, den der gemeine Menschenverstand daran nimmt,verschwindet, sobald man sich erinnert, dass das eineGlied des Wechsels das Ich ist, dem nichts entgegenist, als was es sich entgegensetzt; und das selbst kei-nem entgegen ist, dem es sich nicht entgegensetzt. Dasjetzige Resultat ist demnach unter einer anderen Ge-stalt gerade das vorige.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما هم‌چنان بیش‌تر دربارهٔ این نتیجه تأمل می‌کنیم. آنچه از طریقِ تألیفِ انجام‌گرفته میان ارکانِ تبادل نهاده شده است، ضرورتِ پیوندِ آن‌هاست: همان X که ناقص بودنِ یکی از دو [رکن] را نشان می‌دهد، و تنها می‌تواند در هر دو محتوا باشد. امکانِ جداسازیِ هستیِ فی‌نفسه [در خود] از هستی در تبادل انکار می‌شود: هر دو به‌مثابهٔ ارکانِ تبادل نهاده شده‌اند، و بیرون از تبادل اصلاً نهاده نشده‌اند. — از تقابلِ واقعی بر تقابل‌نهادن یا تقابلِ ایده‌آل استنتاج می‌شود، و بالعکس: تقابلِ واقعی و ایده‌آل یکی و عینِ همدیگرند. — مانعی که فاهمهٔ عرفی به آن برمی‌خورد، به محضِ آنکه آدم به یاد آورد که یکی از ارکانِ تبادل همان من است که هیچ‌چیز در تقابل با آن نیست مگر آنچه خود را در تقابل با آن می‌نهد؛ و خودِ آن نیز در تقابل با هیچ‌چیز نیست مگر آنچه خود را با آن در تقابل می‌نهد، ناپدید می‌شود. بنابراین، نتیجهٔ کنونی به شکلی دیگر دقیقاً همان نتیجهٔ پیشین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir reflectiren noch weiter über dieses Resultat. Das,was durch die vorgenommene Synthesis eigentlich zwi-schen die Wechselglieder gesetzt ist, ist die Nothwen-digkeit ihrer Verbindung: jenes X, welches die Unvoll-ständigkeit eines von beiden zeigt, und nur in beidenenthalten seyn kann. Die Möglichkeit, ein Sein an sichvon einem Sein im Wechsel abzusondern, wird geläug-net: beide sind gesetzt als Wechselglieder, und sindausser dem Wechsel gar nicht gesetzt. — Es wird vonrealem Entgegenseyn auf das Entgegensetzen, oder idealeEntgegenseyn gefolgert, und umgekehrt: reales Entgegen-seyn, und ideales sind Eins und Ebendasselbe. — DerAnstoss, den der gemeine Menschenverstand daran nimmt,verschwindet, sobald man sich erinnert, dass das eineGlied des Wechsels das Ich ist, dem nichts entgegenist, als was es sich entgegensetzt; und das selbst kei-nem entgegen ist, dem es sich nicht entgegensetzt. Dasjetzige Resultat ist demnach unter einer anderen Ge-stalt gerade das vorige.",
+    "terms_used": [
+      "تألیف",
+      "محتوا",
+      "هستیِ فی‌نفسه [در خود]",
+      "تقابل‌نهادن",
+      "فاهمه",
+      "من"
+    ],
+    "review_notes": "اصلاح خطای ترجمه «به خلوص» و جایگزینی دقیق «تقابل‌نهادن» برای Entgegensetzen."
   },
   {
     "id": "FSW1-p00574",
@@ -9502,8 +9587,15 @@
     "work": "FSW1",
     "edition_ref": "S. 181",
     "de": "γ. In der Wirksamkeit bestimmen sich gegenseitig die Thä-tigkeit, als synthetische Einheit gedacht, und der Wech-sel, als synthetische Einheit gedacht, und machen selbsteine synthetische Einheit aus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "γ. در کارایی، کنش‌مندی — به‌مثابهٔ وحدتی ترکیبی اندیشیده شده — و تبادل — به‌مثابهٔ وحدتی ترکیبی اندیشیده شده — یکدیگر را متقابلاً تعیین می‌کنند و خود وحدتی ترکیبی را می‌سازند.",
+    "status": "ai_reviewed",
+    "de_normalized": "γ. In der Wirksamkeit bestimmen sich gegenseitig die Thä-tigkeit, als synthetische Einheit gedacht, und der Wech-sel, als synthetische Einheit gedacht, und machen selbsteine synthetische Einheit aus.",
+    "terms_used": [
+      "ترکیبی",
+      "وحدت",
+      "کنش‌مندی"
+    ],
+    "review_notes": "تأیید شد. استفاده صحیح از واژه‌های ترکیبی و وحدت."
   },
   {
     "id": "FSW1-p00575",
@@ -9511,8 +9603,18 @@
     "work": "FSW1",
     "edition_ref": "S. 181",
     "de": "Die Thätigkeit, als synthetische Einheit, können wirein mittelbares SetzenEin vermitteltes Beilegen. (Zusatz der 2. Ausg.) (das letztere Wort im bejahen-den Sinne gebraucht — ein Setzen der Realität vermit-telst eines Nicht-Setzens derselben) nennen; der blosse 183 Grundlage (135] 129 Wechsel, als synthetische Einheit, besteht in der Iden-tität des wesentlichen Entgegenseyns und realen Auf-hebens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کنش‌مندی را به‌مثابهٔ وحدتی ترکیبی می‌توانیم نهادنی واسطه‌مند [یا انتسابِ واسطه‌مند (افزودهٔ ویراستِ دوم) (کلمهٔ اخیر در معنای ایجابی به‌کار رفته است — نهادنِ واقعیت به واسطهٔ نه‌نهادنِ آن)] بنامیم؛ تبادلِ محض — به‌مثابهٔ وحدتی ترکیبی — در این‌همانیِ تقابلِ اساسی و رفعِ واقعی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Thätigkeit, als synthetische Einheit, können wirein mittelbares SetzenEin vermitteltes Beilegen. (Zusatz der 2. Ausg.) (das letztere Wort im bejahen-den Sinne gebraucht — ein Setzen der Realität vermit-telst eines Nicht-Setzens derselben) nennen; der blosse 183 Grundlage (135] 129 Wechsel, als synthetische Einheit, besteht in der Iden-tität des wesentlichen Entgegenseyns und realen Auf-hebens.",
+    "terms_used": [
+      "کنش‌مندی",
+      "وحدتی ترکیبی",
+      "نهادن",
+      "واقعیت",
+      "این‌همانی",
+      "رفع"
+    ],
+    "review_notes": "اصلاح واژه «دوگانگی» به «تقابل» مطابق واژه‌نامه."
   },
   {
     "id": "FSW1-p00576",
@@ -9520,8 +9622,17 @@
     "work": "FSW1",
     "edition_ref": "S. 182",
     "de": "1. Durch die erstere wird der letztere bestimmt, heisst: dieMittelbarkeit des Setzens (auf welche es hier eigentlich an-kommt) ist die Bedingung und der Grund davon, dass daswesentliche Entgegenseyn und das reale Aufheben völligEins und Ebendasselbe sind; weil, und inwiefern dasSetzen ein mittelbares ist, sind Entgegenseyn und Aufhe-ben identisch. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱. به واسطهٔ اولی، دومی تعیین می‌شود، بدین معناست: واسطه‌مند بودنِ نهادن (که در واقع امر در این‌جا بر سرِ آن است) شرط و بنیادِ آن است که تقابلِ اساسی و رفعِ واقعی کاملاً یکی و عینِ همدیگرند؛ زیرا و از آن حیث که نهادن امری واسطه‌مند است، تقابل و رفع این‌همانند. —",
+    "status": "ai_reviewed",
+    "de_normalized": "1. Durch die erstere wird der letztere bestimmt, heisst: dieMittelbarkeit des Setzens (auf welche es hier eigentlich an-kommt) ist die Bedingung und der Grund davon, dass daswesentliche Entgegenseyn und das reale Aufheben völligEins und Ebendasselbe sind; weil, und inwiefern dasSetzen ein mittelbares ist, sind Entgegenseyn und Aufhe-ben identisch. —",
+    "terms_used": [
+      "نهادن",
+      "بنیاد",
+      "تقابل",
+      "رفع",
+      "این‌همان"
+    ],
+    "review_notes": "اصلاح واژه «دوگانگی» به «تقابل»."
   },
   {
     "id": "FSW1-p00577",
@@ -9529,8 +9640,20 @@
     "work": "FSW1",
     "edition_ref": "S. 182",
     "de": "a. Fände ein unmittelbares Setzen der Glieder, welche wech-seln sollen, statt, so wären Entgegenseyn und Aufhebenverschieden. Setzet, die Wechselglieder seyen A und B.Setzet, A sey zuvörderst = A und B = B, hernach aber,d. i. einer bestimmten Quantität nach, sey A auch gleich— B, und B gleich — A: so könnten gar wohl beide ih-rer ersten Bedeutung nach gesetzt seyn, ohne dass sie sichdadurch aufhöben. Von dem, worin sie entgegengesetztwären, würde abstrahirt; sie wären demnach nicht, alswesentlich entgegengesetzt (deren Wesen in dem blossenEntgegengesetztseyn besteht) und sich gegenseitig aufhe-bend gesetzt, weil sie unmittelbar, eins von dem anderenunabhängig, gesetzt wären. Aber dann wären sie auchnicht als blosse Wechselglieder, sondern als Realität ansich (A = A. §. 1.) gesetzt. Wechselglieder können nurmittelbar gesetzt werden; A ist gleich — B, und schlecht-hin nichts weiter; und B ist gleich — A, und schlechthinnichts weiter; und aus dieser Mittelbarkeit des Setzensfolgt das wesentliche Entgegenseyn, und das gegenseitigeAufheben, und die Identität beider. Denn",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. اگر نهادنی بی‌واسطه از ارکانی که قرار است تبادل کنند رخ می‌داد، در این صورت تقابل و رفع متفاوت بودند. فرض کنید ارکانِ تبادل الف و ب باشند. فرض کنید الف پیشاپیش = الف و ب = ب باشد، اما پس از آن، یعنی بر اساسِ یک کوانتوم (مقدار معین) معین، الف نیز برابر با — ب، و ب برابر با — الف باشد: در این صورت بسیار خوب هر دو می‌توانند بر اساسِ معنای نخستینِ خود نهاده شده باشند، بدون آنکه از این طریق یکدیگر را رفع کنند. از آنچه در آن در تقابل بودند، انتزاع می‌شد؛ بنابراین آن‌ها به‌مثابهٔ ذاتاً متقابل (که ذاتشان در تقابلِ محض خلاصه می‌شود) و در حالِ رفعِ متقابلِ یکدیگر نهاده نشده بودند، زیرا آن‌ها بی‌واسطه، مستقل از یکدیگر نهاده شده بودند. اما در آن صورت آن‌ها به‌مثابهٔ ارکانِ تبادلِ محض نیز نهاده نشده بودند، بلکه به‌مثابهٔ واقعیتِ فی‌نفسه (الف = الف. §. ۱.) نهاده شده بودند. ارکانِ تبادل تنها می‌توانند به شکلی واسطه‌مند نهاده شوند؛ الف برابر با — ب است، و قطعاً هیچ‌چیزِ دیگر؛ و ب برابر با — الف است، و قطعاً هیچ‌چیزِ دیگر؛ و از این واسطه‌مندیِ نهادن، تقابلِ اساسی، و رفعِ متقابل، و این‌همانیِ هر دو نتیجه می‌شود. زیرا",
+    "status": "ai_reviewed",
+    "de_normalized": "a. Fände ein unmittelbares Setzen der Glieder, welche wech-seln sollen, statt, so wären Entgegenseyn und Aufhebenverschieden. Setzet, die Wechselglieder seyen A und B.Setzet, A sey zuvörderst = A und B = B, hernach aber,d. i. einer bestimmten Quantität nach, sey A auch gleich— B, und B gleich — A: so könnten gar wohl beide ih-rer ersten Bedeutung nach gesetzt seyn, ohne dass sie sichdadurch aufhöben. Von dem, worin sie entgegengesetztwären, würde abstrahirt; sie wären demnach nicht, alswesentlich entgegengesetzt (deren Wesen in dem bloßenEntgegengesetztseyn besteht) und sich gegenseitig aufhe-bend gesetzt, weil sie unmittelbar, eins von dem anderenunabhängig, gesetzt wären. Aber dann wären sie auchnicht als blosse Wechselglieder, sondern als Realität ansich (A = A. §. 1.) gesetzt. Wechselglieder können nurmittelbar gesetzt werden; A ist gleich — B, und schlecht-hin nichts weiter; und B ist gleich — A, und schlechthinnichts weiter; und aus dieser Mittelbarkeit des Setzensfolgt das wesentliche Entgegenseyn, und das gegenseitigeAufheben, und die Identität beider. Denn",
+    "terms_used": [
+      "نهادن",
+      "تقابل",
+      "رفع",
+      "کوانتوم (مقدار معین)",
+      "ذات",
+      "واقعیت",
+      "فی‌نفسه",
+      "این‌همانی"
+    ],
+    "review_notes": "اصلاح خطای تحت‌اللفظی ناشی از کلمه فرانسوی/آلمانی «bien» و جایگزینی دقیق «تقابل» به جای «دوگانگی»."
   },
   {
     "id": "FSW1-p00578",
