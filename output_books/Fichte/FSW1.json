@@ -9798,8 +9798,18 @@
     "work": "FSW1",
     "edition_ref": "S. 185",
     "de": "2. Dadurch, dass das Wesen der Wechselglieder in dem blos-sen Entgegenseyn besteht, wird die Mittelbarkeit des Setzensbestimmt; nur unter Bedingung des ersteren ist sie möglich.Wenn das Wesen der Wechselglieder noch in etwas an-derem besteht, als im blossen Entgegenseyn, so ist sogleichklar, dass durch das Nicht-Setzen des einen seinem gan-zen Wesen nach noch gar nicht das andere seinem gan-zen Wesen nach gesetzt sey; und umgekehrt. Besteht ihrWesen aber in nichts anderem, so können sie, wenn siegesetzt werden sollen, nur mittelbar gesetzt werden; wieaus dem soeben gesagten erhellet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲. از آن‌جا که ذاتِ ارکانِ متقابل در صرفِ تقابل‌نهادن خلاصه می‌شود، میانجی‌گریِ نهادن معین می‌گردد؛ این میانجی‌گری تنها به شرطِ امرِ نخست ممکن است. اگر ذاتِ ارکانِ متقابل در چیزی دیگر غیر از صرفِ تقابل‌نهادن نیز موجود باشد، بلافاصله روشن خواهد شد که از طریقِ نا-نهادنِ یکی به تمامِ ذاتِ آن، هنوز به‌هیچ‌وجه دیگری به تمامِ ذاتِ خود نهاده نشده است؛ و بالعکس. اما اگر ذاتِ آن‌ها در چیزِ دیگری خلاصه نشود، در این صورت، اگر قرار باشد نهاده شوند، تنها می‌توانند به‌طور میانجی‌مند نهاده شوند؛ چنان‌که از مباحثِ همین‌اکنون گفته‌شده آشکار می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2. Dadurch, dass das Wesen der Wechselglieder in dem blos-sen Entgegenseyn besteht, wird die Mittelbarkeit des Setzensbestimmt; nur unter Bedingung des ersteren ist sie möglich.Wenn das Wesen der Wechselglieder noch in etwas an-derem besteht, als im bloßen Entgegenseyn, so ist sogleichklar, dass durch das Nicht-Setzen des einen seinem gan-zen Wesen nach noch gar nicht das andere seinem gan-zen Wesen nach gesetzt sey; und umgekehrt. Besteht ihrWesen aber in nichts anderem, so können sie, wenn siegesetzt werden sollen, nur mittelbar gesetzt werden; wieaus dem soeben gesagten erhellet.",
+    "terms_used": [
+      "ذات",
+      "ارکان متقابل",
+      "تقابل‌نهادن",
+      "میانجی‌گری",
+      "نهادن",
+      "نا-نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00587",
@@ -9807,8 +9817,17 @@
     "work": "FSW1",
     "edition_ref": "S. 185",
     "de": "Hier aber wird das wesentliche Entgegenseyn, das Ent-gegenseyn an sich, als Grund der Mittelbarkeit des Setzensaufgestellt. Das erstere ist schlechthin, und lässt sich nichtweiter erklären; die letztere ist durch die erstere begründet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما در این‌جا، تقابلِ ذاتی، یعنی تقابلِ فی‌نفسه، به عنوانِ بنیادِ میانجی‌گریِ نهادن برپا می‌شود. امرِ نخست بالذات است و بیشتر از آن قابلِ تبیین نیست؛ امرِ پسین از طریقِ امرِ نخست بنیاد گذاشته شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hier aber wird das wesentliche Entgegenseyn, das Ent-gegenseyn an sich, als Grund der Mittelbarkeit des Setzensaufgestellt. Das erstere ist schlechthin, und lässt sich nichtweiter erklären; die letztere ist durch die erstere begründet.",
+    "terms_used": [
+      "تقابلِ ذاتی",
+      "فی‌نفسه",
+      "بنیاد",
+      "میانجی‌گری",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00588",
@@ -9816,8 +9835,22 @@
     "work": "FSW1",
     "edition_ref": "S. 185",
     "de": "So wie die erstere Folgerungsart einen quantitativen Idea-lismus, so stellt diese einen quantitativen Realismus auf,der wohl zu unterscheiden ist von dem oben aufgestelltenqualitativen Realismus. In ihm geschieht durch ein unab-hängig vom Ich in sich selbst Realität habendes Nicht-Ichein Eindruck auf das Ich, wodurch die Thätigkeit dessel-ben zum Theil zurückgedrängt wird; der bloss quantitativeRealist bescheidet hierüber sich seiner Unwissenheit, underkennt an, dass das Setzen der Realität in das Nicht-Ichfür das Ich erst nach dem Gesetze des Grundes geschehe;aber er behauptet das reale Vorhandenseyn einer Einschrän-kung des Ich, ohne alles eigne Zuthun des Ich selbst; we-der durch absolute Thätigkeit, wie der qualitative Idealist,noch nach einem in seiner Natur liegenden Gesetze, wie 186 Grundlage [141] 134 der quantitative Idealist behauptet. Der qualitative Realistbehauptet die vom Ich unabhängige Realität eines bestim-menden; der quantitative, die vom Ich unabhängige Realitäteiner blossen Bestimmung. Es ist eine Bestimmung im Ichda, deren Grund nicht in das Ich zu setzen ist; das istihm Factum: über den Grund derselben an sich ist ihm dieUntersuchung abgeschnitten, d. i. die Bestimmung ist fürihn schlechthin und ohne allen Grund da. Er muss aller-dings nach dem in ihm selbst liegenden Gesetze des Grun-des dieselbe auf etwas im Nicht-Ich, als Real-Grund, be-ziehen; aber er weiss, dass dieses Gesetz bloss in ihmliegt, und wird dadurch nicht getäuscht. — Es fällt sogleichjedem in die Augen, dass dieser Realismus kein andererist, als der oben unter dem Namen des kritischen aufge-stellte Idealismus, wie denn auch Kant keinen anderen auf-gestellt hat, als diesen, noch auf der Stufe der Reflexion,auf welche er sich gestellt hatte, einen anderen aufstellenkonnte, noch wollteKant erweist die Idealität der Objecte aus der vorausgesetztenIdealität der Zeit und des Raumes: wir werden umgekehrt die Idea-lität der Zeit und des Raumes aus der erwiesenen Idealität der Objecteerweisen. Er bedarf idealer Objecte, um Zeit und Raum zu füllen; wir be-dürfen der Zeit und des Raumes, um die idealen Objecte stellen zu können.Daher geht unser Idealismus, der aber gar kein dogmatischer, sondern einkritischer ist, um einige Schritte weiter, als der seinige.Es ist hier weder der Ort zu zeigen, was sich übrigens handgreiflichzeigen lässt, dass Kant sehr wohl auch das wusste, was er nicht sagte;noch der, die Gründe anzugeben, warum er nicht alles sagen konnte nochwollte, was er wusste. Die hier aufgestellten und aufzustellenden Principienliegen offenbar den seinigen zum Grunde, wie jeder sich überzeugen kann,der sich mit dem Geiste seiner Philosophie (die doch wohl Geist habendürfte) vertraut machen will. Dass er in seinen Kritiken die Wissenschaftnicht, sondern nur die Propädeutik derselben aufstellen wolle, hat er einigeMal gesagt; und es ist schwer zu begreifen, warum seine Nachbeter nurdieses ihm nicht haben glauben wollen. (Anm. der 1. Ausg.).",
-    "fa": "",
-    "status": "pending"
+    "fa": "همان‌گونه که نوعِ نخستِ استنتاج، یک ایده‌آلیسمِ کمی را برپا می‌دارد، این نوع نیز یک رئالیسمِ کمی برپا می‌دارد که باید آن را به دقت از رئالیسمِ کیفیِ برپاشده در بالا متمایز کرد. در آن، از طریقِ یک نامن که مستقل از من، در درونِ خود دارای واقعیت است، تأثیری بر من رخ می‌دهد که به واسطهٔ آن فعالیتِ من تا حدی به عقب رانده می‌شود؛ رئالیستِ صرفاً کمی در این باب به بی‌خبریِ خویش قانع است و تصدیق می‌کند که نهادنِ واقعیت در نامن برای من، تازه پس از قانونِ بنیاد رخ می‌دهد؛ اما او از وجودِ واقعیِ محدودیتی برای من، بدونِ هیچ‌گونه دخالتِ خودِ من، دفاع می‌کند؛ نه از طریقِ فعالیتِ مطلق، چنان‌که ایده‌آلیسمِ کیفی ادعا می‌کند، و نه بر طبقِ قانونی که در ذاتِ آن قرار دارد، چنان‌که ایده‌آلیسمِ کمی ادعا می‌کند. رئالیستِ کیفی، واقعیتِ یک امرِ تعیین‌کننده را که مستقل از من است ادعا می‌کند؛ و رئالیستِ کمی، واقعیتِ صرفاً یک تعین را که مستقل از من است، ادعا می‌کند. تعینی در من وجود دارد که بنیادِ آن نباید در من نهاده شود؛ این برای او یک واقعیت (Factum) است: دربارهٔ بنیادِ فی‌نفسهٔ آن، تحقیق بر او بسته شده است، یعنی آن تعین بالذات و بدونِ هیچ بنیادی برای او حاضر است. او البته باید بر طبقِ قانونِ بنیاد که در خودِ او قرار دارد، آن را به چیزی در نامن، به عنوانِ بنیادِ واقعی، ارجاع دهد؛ اما می‌داند که این قانون صرفاً در خودش قرار دارد و از این طریق فریب نمی‌خورد. — بلافاصله بر چشمِ هر کسی آشکار می‌شود که این رئالیسم هیچ‌چیزی جز همان ایده‌آلیسمِ برپاشده در بالا تحتِ عنوانِ ایده‌آلیسمِ انتقادی نیست، همان‌گونه که کانت نیز هیچ ایده‌آلیسمِ دیگری جز این یکی را برپا نکرده است، و نه در سطحِ تأملی که خود را در آن قرار داده بود، توانست ایده‌آلیسمِ دیگری برپا کند و نه خواست.\nکانت ایده‌آلیتِ ابژه‌ها را از ایده‌آلیتِ پیش‌فرض‌گرفته‌شدهٔ زمان و مکان اثبات می‌کند: ما بالعکس ایده‌آلیتِ زمان و مکان را از ایده‌آلیتِ اثبات‌شدهٔ ابژه‌ها اثبات خواهیم کرد. او به ابژه‌های آرمانی نیازمند است تا زمان و مکان را پر کنند؛ ما به زمان و مکان نیازمندیم تا بتوانیم ابژه‌های آرمانی را نهیم.\nاز این رو، ایده‌آلیسمِ ما ـ که به هیچ وجه دگماتیستی نیست، بلکه انتقادی است ـ چند گامی فراتر از ایده‌آلیتِ او می‌رود.\nدر این‌جا نه جای آن است که نشان دهیم ـ امری که با این وجود به شکلی ملموس قابلِ نشان‌دادن است ـ که کانت بسیار خوب آن چیزی را نیز می‌دانست که نمی‌گفت؛ و نه جای آن است که دلایلی را ذکر کنیم که چرا او نتوانست یا نخواست همهٔ آنچه را که می‌دانست بگوید. اصولی که در این‌جا برپا شده‌اند و باید برپا شوند، آشکارا در بنیادِ اصولِ او قرار دارند، همان‌گونه که هر کس می‌خواهد با روحِ فلسفهٔ او (که مسلماً باید دارای روح باشد) آشنا شود، می‌تواند خود را متقاعد کند. او چندین بار گفته است که در نقدهای خود نمی‌خواهد دانش را، بلکه تنها مقدماتِ (Propädeutik) آن را برپا سازد؛ و درک کردنِ این امر دشوار است که چرا پیروانش نخواستند این سخن را از او باور کنند. (یادداشتِ چاپِ اول).",
+    "status": "ai_reviewed",
+    "de_normalized": "So wie die erstere Folgerungsart einen quantitativen Idea-lismus, so stellt diese einen quantitativen Realismus auf,der wohl zu unterscheiden ist von dem oben aufgestelltenqualitativen Realismus. In ihm geschieht durch ein unab-hängig vom Ich in sich selbst Realität habendes Nicht-Ichein Eindruck auf das Ich, wodurch die Thätigkeit dessel-ben zum Teil zurückgedrängt wird; der bloss quantitativeRealist bescheidet hierüber sich seiner Unwissenheit, underkennt an, dass das Setzen der Realität in das Nicht-Ichfür das Ich erst nach dem Gesetze des Grundes geschehe;aber er behauptet das reale Vorhandenseyn einer Einschrän-kung des Ich, ohne alles eigne Zuthun des Ich selbst; we-der durch absolute Thätigkeit, wie der qualitative Idealist,noch nach einem in seiner Natur liegenden Gesetze, wie 186 Grundlage [141] 134 der quantitative Idealist behauptet. Der qualitative Realistbehauptet die vom Ich unabhängige Realität eines bestim-menden; der quantitative, die vom Ich unabhängige Realitäteiner bloßen Bestimmung. Es ist eine Bestimmung im Ichda, deren Grund nicht in das Ich zu setzen ist; das istihm Factum: über den Grund derselben an sich ist ihm dieUntersuchung abgeschnitten, d. i. die Bestimmung ist fürihn schlechthin und ohne allen Grund da. Er muss aller-dings nach dem in ihm selbst liegenden Gesetze des Grun-des dieselbe auf etwas im Nicht-Ich, als Real-Grund, be-ziehen; aber er weiss, dass dieses Gesetz bloss in ihmliegt, und wird dadurch nicht getäuscht. — Es fällt sogleichjedem in die Augen, dass dieser Realismus kein andererist, als der oben unter dem Namen des kritischen aufge-stellte Idealismus, wie denn auch Kant keinen anderen auf-gestellt hat, als diesen, noch auf der Stufe der Reflexion,auf welche er sich gestellt hatte, einen anderen aufstellenkonnte, noch wollteKant erweist die Idealität der Objecte aus der vorausgesetztenIdealität der Zeit und des Raumes: wir werden umgekehrt die Idea-lität der Zeit und des Raumes aus der erwiesenen Idealität der Objecteerweisen. Er bedarf idealer Objecte, um Zeit und Raum zu füllen; wir be-dürfen der Zeit und des Raumes, um die idealen Objecte stellen zu können.Daher geht unser Idealismus, der aber gar kein dogmatischer, sondern einkritischer ist, um einige Schritte weiter, als der seinige.Es ist hier weder der Ort zu zeigen, was sich übrigens handgreiflichzeigen lässt, dass Kant sehr wohl auch das wusste, was er nicht sagte;noch der, die Gründe anzugeben, warum er nicht alles sagen konnte nochwollte, was er wusste. Die hier aufgestellten und aufzustellenden Prinzipienliegen offenbar den seinigen zum Grunde, wie jeder sich überzeugen kann,der sich mit dem Geiste seiner Philosophie (die doch wohl Geist habendürfte) vertraut machen will. Dass er in seinen Kritiken die Wissenschaftnicht, sondern nur die Propädeutik derselben aufstellen wolle, hat er einigeMal gesagt; und es ist schwer zu begreifen, warum seine Nachbeter nurdieses ihm nicht haben glauben wollen. (Anm. der 1. Ausg.).",
+    "terms_used": [
+      "من",
+      "نامن",
+      "واقعیت",
+      "نهادن",
+      "فعالیت",
+      "بنیاد",
+      "تعین",
+      "تأمل",
+      "روح",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "اصلاح واژه «تفناهی» به «متناهی‌بودن» در پاراگراف بعدی و دقت در تطبیق واژه‌نامه نامن و من."
   },
   {
     "id": "FSW1-p00589",
@@ -9825,8 +9858,22 @@
     "work": "FSW1",
     "edition_ref": "S. 186",
     "de": "Von dem soeben beschriebenen quantitativen Idealismusist der jetzt aufgestellte Realismus dadurch unterschieden,dass zwar beide eine Endlichkeit des Ich annehmen; aber 136 [442] der gesammten Wissenschaftslehre. 187 der erstere eine schlechthin gesetzte, der letztere eine zu-fällige, die sich aber auch nicht weiter erklären lässt. Derquantitative Realismus hebt den quantitativenqualitativen. (Anm. der 2. Ausg.), als unge-gründet und überflüssig, auf, dadurch, dass er ohne ihn,freilich mit dem gleichen Fehler, vollkommen erklärt, wasdurch ihn erklärt werden sollte: das Vorhandenseyn einesObjects im Bewusstseyn. Mit dem gleichen Fehler, sageich: nemlich er kann schlechterdings nicht erklären, wieeine reale Bestimmung eine ideale, wie eine an sich vor-handene Bestimmung eine Bestimmung für das setzende Ichwerden möge. — Es ist jetzt freilich gezeigt, wie durchdas wesentliche Entgegengesetztseyn die Mittelbarkeit desSetzens bestimmt und begründet werde; aber wodurch wirddenn das Setzen überhaupt begründet? Wenn gesetzt wer-den soll, so kann freilich nur mittelbar gesetzt werden;aber das Setzen an sich ist doch eine absolute Handlungdes in dieser Function schlechthin unbestimmten und un-bestimmbaren Ich. Mithin wird dieses System durch dieschon oft angedeutete Unmöglichkeit des Ueberganges vombegrenzten zum unbegrenzten gedrückt. Der (eben ge-schilderte)Marginalzusatz des Verf. Idealismus hat mit dieser Schwierigkeit nichtzu kämpfen, denn er hebt den Uebergang überhaupt auf;dagegen aber wird er durch einen offenbaren Widerspruch,dass er nemlich schlechthin ein endliches setzt, vernichtet.— Es ist zu erwarten, dass unsere Untersuchung geradeden Gang nehmen werde, wie oben; und dass durch syn-thetische Vereinigung beider Synthesen sich ein kritischerquantitativer Idealism als Mittelweg zwischen beiden Erklä-rungsarten zeigen werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "رئالیسمِ هم‌اکنون توصیف‌شده از ایده‌آلیسمِ توصیف‌شدهٔ پیشین از این طریق متمایز می‌شود که هرچند هر دو متناهی‌بودنِ من را فرض می‌گیرند؛ اما اولی متناهی‌بودنی بالذات نهاده‌شده را فرض می‌گیرد، و دومی متناهی‌بودنی تصادفی را، که البته آن نیز بیشتر قابلِ تبیین نیست. رئالیسمِ کمی، ایده‌آلیسمِ کمی-کیفی را به عنوانِ بی‌بنیاد و زائد، از طریقِ این رفع می‌کند که بدونِ آن، و البته با همان خطا، به‌طور کامل آنچه را تبیین می‌کند که باید از طریقِ آن تبیین می‌شد: یعنی وجودِ یک ابژه در آگاهی. با همان خطا، می‌گویم: یعنی او مطلقاً نمی‌تواند تبیین کند که چگونه یک تعینِ واقعی می‌تواند به یک تعینِ آرمانی تبدیل شود، چگونه یک تعینِ موجودِ فی‌نفسه می‌تواند به تعینی برای منِ نهادن‌گر مبدل گردد. — اکنون البته نشان داده شده است که چگونه از طریقِ تقابلِ ذاتی، میانجی‌گریِ نهادن معین و بنیاد گذاشته می‌شود؛ اما نهادن اصالتاً به واسطهٔ چه چیزی بنیاد گذاشته می‌شود؟ اگر قرار باشد نهاده شود، البته تنها می‌تواند میانجی‌مندانه نهاده شود؛ اما نهادن فی‌نفسه کنشی است مطلق از سویِ منی که در این کارکرد بالذات نامتعین و نامتعین‌شدنی است. از این رو، این سیستم توسطِ ناممکنِ عبور از محدود به نامحدود، که مکرراً به آن اشاره شد، تحتِ فشار قرار می‌گیرد. حاشیه‌نویسیِ (مؤلف) ایده‌آلیسم [که تازه توصیف شد] با این دشواری دست‌وپنجه نرم نمی‌کند، زیرا او عبور را به‌کل رفع می‌کند؛ اما در مقابل، او توسطِ تناقضی آشکار نابود می‌شود، یعنی اینکه او مطلقاً امری متناهی را می‌نهد. — انتظار می‌رود که بررسیِ ما دقیقاً همان مسیری را طی کند که در بالا رفت؛ و از طریقِ اتحادِ تألیفیِ هر دو ترکیب، یک ایده‌آلیسمِ کمیِ انتقادی به عنوانِ راهِ میانه میانِ هر دو نوعِ تبیین آشکار گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Von dem soeben beschriebenen quantitativen Idealismusist der jetzt aufgestellte Realismus dadurch unterschieden,dass zwar beide eine Endlichkeit des Ich annehmen; aber 136 [442] der gesammten Wissenschaftslehre. 187 der erstere eine schlechthin gesetzte, der letztere eine zu-fällige, die sich aber auch nicht weiter erklären lässt. Derquantitative Realismus hebt den quantitativenqualitativen. (Anm. der 2. Ausg.), als unge-gründet und überflüssig, auf, dadurch, dass er ohne ihn,freilich mit dem gleichen Fehler, vollkommen erklärt, wasdurch ihn erklärt werden sollte: das Vorhandenseyn einesObjects im Bewusstsein. Mit dem gleichen Fehler, sageich: nemlich er kann schlechterdings nicht erklären, wieeine reale Bestimmung eine ideale, wie eine an sich vor-handene Bestimmung eine Bestimmung für das setzende Ichwerden möge. — Es ist jetzt freilich gezeigt, wie durchdas wesentliche Entgegengesetztseyn die Mittelbarkeit desSetzens bestimmt und begründet werde; aber wodurch wirddenn das Setzen überhaupt begründet? Wenn gesetzt wer-den soll, so kann freilich nur mittelbar gesetzt werden;aber das Setzen an sich ist doch eine absolute Handlungdes in dieser Function schlechthin unbestimmten und un-bestimmbaren Ich. Mithin wird dieses System durch dieschon oft angedeutete Unmöglichkeit des Ueberganges vombegrenzten zum unbegrenzten gedrückt. Der (eben ge-schilderte)Marginalzusatz des Verf. Idealismus hat mit dieser Schwierigkeit nichtzu kämpfen, denn er hebt den Uebergang überhaupt auf;dagegen aber wird er durch einen offenbaren Widerspruch,dass er nemlich schlechthin ein endliches setzt, vernichtet.— Es ist zu erwarten, dass unsere Untersuchung geradeden Gang nehmen werde, wie oben; und dass durch syn-thetische Vereinigung beider Synthesen sich ein kritischerquantitativer Idealism als Mittelweg zwischen beiden Erklä-rungsarten zeigen werde.",
+    "terms_used": [
+      "من",
+      "متناهی‌بودن",
+      "رئالیسم",
+      "ایده‌آلیسم",
+      "رفع",
+      "آگاهی",
+      "تعین",
+      "فی‌نفسه",
+      "نهادن",
+      "ترکیب"
+    ],
+    "review_notes": "اصلاح خطای ترجمه «تفناهی» به «متناهی‌بودن» و هماهنگ‌سازی Synthesen با «ترکیب/تألیف» طبق واژه‌نامه."
   },
   {
     "id": "FSW1-p00590",
