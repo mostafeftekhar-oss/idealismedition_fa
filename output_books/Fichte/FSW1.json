@@ -9881,8 +9881,20 @@
     "work": "FSW1",
     "edition_ref": "S. 187",
     "de": "3. Die Mittelbarkeit des Setzens und das wesentliche Entge-genseyn bestimmen sich gegenseitig; beide füllen Eine undebendieselbe Sphäre aus und sind Eins. Es ist sogleichklar, wie dies gedacht werden müsse, um als möglich ge- 188 Grundlage [143] 137 dacht werden zu können; nemlich Seyn und Gesetztseyn,ideales und reales Verhältniss, Entgegensetzen und Entge-gengesetztseyn müssen Eins und Ebendasselbe seyn. Fernerist sogleich klar, unter welcher Bedingung dies möglich ist:nemlich wenn das im Verhältniss gesetzte und das setzendeEins und Ebendasselbe, d. i. wenn das im Verhältniss ge-setzte das Ich ist. — Das Ich soll mit irgend einem X, dasinsofern nothwendig ein Nicht-Ich seyn muss, in dem Ver-hältnisse stehen, dass es nur durch das Nicht-Gesetztseyndes anderen gesetzt seyn soll, und umgekehrt. Nun stehtdas Ich, so gewiss es ein Ich ist, nur insofern in einem ge-wissen Verhältniss, als es sich setzt, als stehend in diesemVerhältnisse. Also ist, vom Ich gebraucht, völlig gleich, obman sagt: es wird in dieses Verhältniss gesetzt, oder: essetzt sich in dieses Verhältniss. Es kann nur insofern dar-ein versetzt werden (realiter), als es sich darein setzt(idealiter): und es kann sich nur insofern darein setzen,als es darein versetzt wird; weil durch das blosse, schlecht-hin gesetzte Ich ein solches Verhältniss nicht gesetzt ist,sondern es demselben vielmehr widerspricht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳. میانجی‌مندبودنِ نهادن و تقابلِ ذاتی یکدیگر را معین می‌کنند؛ هر دو یک و همان سپهر را پر می‌کنند و یکی هستند. بلافاصله روشن است که این امر چگونه باید اندیشیده شود تا بتواند به عنوان امری ممکن اندیشیده شود؛ یعنی هستی و نهاده‌بودن، نسبتِ آرمانی و واقعی، تقابل‌نهادن و متقابل‌بودن باید یک و همان چیز باشند. افزون بر این، بلافاصله روشن است که این امر تحت چه شرایطی ممکن است: یعنی اگر آن‌چه در نسبت نهاده شده و آن‌چه می‌نهد یک و همان چیز باشند، یعنی اگر آن‌چه در نسبت نهاده شده من باشد. — من باید با هر Xِ دلخواهی که از این رو ضرورتاً باید یک نامن باشد، در چنان نسبتی قرار داشته باشد که فقط از طریقِ عدم‌نهاده‌بودنِ آنِ دیگر باید نهاده شده باشد، و بالعکس. حال من، به همان اندازه که یک من است، تنها از این رو در نسبتی معین قرار دارد که خود را می‌نهد به عنوانِ قراردارنده در این نسبت. بنابراین، از دیدگاهِ من، کاملاً یکسان است که گفته شود: او در این نسبت نهاده می‌شود، یا: او خود را در این نسبت می‌نهد. او تنها از آن رو می‌تواند در آن جای داده شود (واقعی) که خود را در آن می‌نهد (آرمانی): و تنها از آن رو می‌تواند خود را در آن بِنهد که در آن جای داده می‌شود؛ زیرا از طریقِ منِ محضِ مطلقاً نهاده‌شده، چنین نسبتی نهاده نشده است، بلکه با آن کاملاً در تضاد است.",
+    "status": "ai_reviewed",
+    "de_normalized": "3. Die Mittelbarkeit des Setzens und das wesentliche Entge-genseyn bestimmen sich gegenseitig; beide füllen Eine undebendieselbe Sphäre aus und sind Eins. Es ist sogleichklar, wie dies gedacht werden müsse, um als möglich ge- 188 Grundlage [143] 137 dacht werden zu können; nemlich Sein und Gesetztseyn,ideales und reales Verhältniss, Entgegensetzen und Entge-gengesetztseyn müssen Eins und Ebendasselbe seyn. Fernerist sogleich klar, unter welcher Bedingung dies möglich ist:nemlich wenn das im Verhältniss gesetzte und das setzendeEins und Ebendasselbe, d. i. wenn das im Verhältniss ge-setzte das Ich ist. — Das Ich soll mit irgend einem X, dasinsofern nothwendig ein Nicht-Ich seyn muss, in dem Ver-hältnisse stehen, dass es nur durch das Nicht-Gesetztseyndes anderen gesetzt seyn soll, und umgekehrt. Nun stehtdas Ich, so gewiss es ein Ich ist, nur insofern in einem ge-wissen Verhältniss, als es sich setzt, als stehend in diesemVerhältnisse. Also ist, vom Ich gebraucht, völlig gleich, obman sagt: es wird in dieses Verhältniss gesetzt, oder: essetzt sich in dieses Verhältniss. Es kann nur insofern dar-ein versetzt werden (realiter), als es sich darein setzt(idealiter): und es kann sich nur insofern darein setzen,als es darein versetzt wird; weil durch das blosse, schlecht-hin gesetzte Ich ein solches Verhältniss nicht gesetzt ist,sondern es demselben vielmehr widerspricht.",
+    "terms_used": [
+      "نهادن",
+      "تقابل‌نهادن",
+      "نامن",
+      "من",
+      "هستی",
+      "نهاده‌بودن",
+      "واقعی",
+      "آرمانی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00591",
@@ -9890,8 +9902,18 @@
     "work": "FSW1",
     "edition_ref": "S. 188",
     "de": "Wir entwickeln noch deutlicher den wichtigen Inhalt un-serer Synthesis. — Es ist — immer unter Voraussetzungdes zu Anfange unseres §. aufgestellten Hauptsatzes desgesammten theoretischen Verfahrens, aus welchem Haupt-satze wir alles bisherige entwickelt haben; aber auchunter keiner anderen Voraussetzung — es ist, sageich, Gesetz für das Ich, Ich sowohl als Nicht-Ich nur mit-telbar zu setzen: d. i. das Ich bloss durch Nichtsetzen desNicht-Ich, und das Nicht-Ich bloss durch Nichtsetzen desIch. (Das Ich ist in jedem Falle, mithin schlechthin, dassetzende, wovon aber in unserer gegenwärtigen Untersu-chung abstrahirt wird; das gesetzte ist es nur unter derBedingung, dass das Nicht-Ich gesetzt werde, als nicht ge-setzt; dass es negirt werde.) — In gemeinerer Spracheausgedrückt: das Ich, so wie es hier betrachtet wird, istbloss das Gegentheil des Nicht-Ich und nichts weiter; unddas Nicht-Ich bloss das Gegentheil des Ich und nichts wei- 438 [145] der gesammten Wissenschaftslehre. 189 ter. Kein Du, kein Ich; kein Ich, kein Du. Wir wollenum der Deutlichkeit willen schon von jetzt an, in dieserRücksicht, aber auch in keiner anderen, das Nicht-Ich Ob-ject, das Ich Subject nennen; ob wir gleich das passendedieser Benennungen hier noch nicht zeigen können. Dasvon diesem Wechsel unabhängige Nicht-Ich soll nicht Ob-ject, und das von ihm unabhängige Ich nicht Subject ge-nannt werden. — Also Subject ist das, was nicht Objectist, und weiter hat es bis jetzt gar kein Prädicat; und Ob-ject ist das, was nicht Subject ist, und weiter hat es bisjetzt auch kein Prädicat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما محتوای مهمِ تألیفِ خود را با وضوحِ بیشتری توسعه می‌دهیم. — این امر — همواره با فرضِ اصلِ موضوعه‌ی کلِ روشِ نظری که در آغازِ بندِ ما طرح شده است، و از همان اصلِ موضوعه تمامِ آنچه تاکنون گذشته را توسعه داده‌ایم؛ اما نیز تحتِ هیچ فرضِ دیگری — این امر، می‌گویم، قانونی است برای من، تا هم من و هم نامن را تنها به گونه‌ای میانجی‌مندانه بِنهد: یعنی من صرفاً از طریقِ عدم‌نهادنِ نامن، و نامن صرفاً از طریقِ عدم‌نهادنِ من. (من در هر صورت، و از این رو مطلقاً، نهاننده‌ی [آن] است، که البته در بررسیِ کنونیِ ما از آن انتزاع می‌شود؛ آنچه نهاده شده است تنها تحتِ این شرط است که نامن نهاده شود، به عنوانِ نهاده‌نشده؛ که آن نفی شود.) — به زبانِ عامیانه‌تر بیان شود: من، چنان‌که در اینجا در نظر گرفته می‌شود، صرفاً ضدِ نامن است و هیچ بیشتر؛ و نامن صرفاً ضدِ من است و هیچ بیشتر. نه تو، نه من؛ نه من، نه تو. ما به خاطرِ وضوح، از هم‌اکنون به بعد، در این لحاظ، اما در هیچ لحاظِ دیگری، نامن را «ابژه» و من را «سُبژه» می‌نامیم؛ گرچه در اینجا هنوز نمی‌توانیم مناسب‌بودنِ این نام‌گذاری‌ها را نشان دهیم. نامنی که از این دادوستد مستقل است نباید ابژه نامیده شود، و منِ مستقل از آن نباید سُبژه نامیده شود. — بنابراین سُبژه آن چیزی است که ابژه نیست، و بیش از این تا کنون هیچ محمولی ندارد؛ و ابژه آن چیزی است که سُبژه نیست، و بیش از این تا کنون آن نیز هیچ محمولی ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir entwickeln noch deutlicher den wichtigen Inhalt un-serer Synthesis. — Es ist — immer unter Voraussetzungdes zu Anfange unseres §. aufgestellten Hauptsatzes desgesammten theoretischen Verfahrens, aus welchem Haupt-satze wir alles bisherige entwickelt haben; aber auchunter keiner anderen Voraussetzung — es ist, sageich, Gesetz für das Ich, Ich sowohl als Nicht-Ich nur mit-telbar zu setzen: d. i. das Ich bloss durch Nichtsetzen desNicht-Ich, und das Nicht-Ich bloss durch Nichtsetzen desIch. (Das Ich ist in jedem Falle, mithin schlechthin, dassetzende, wovon aber in unserer gegenwärtigen Untersu-chung abstrahirt wird; das gesetzte ist es nur unter derBedingung, dass das Nicht-Ich gesetzt werde, als nicht ge-setzt; dass es negirt werde.) — In gemeinerer Spracheausgedrückt: das Ich, so wie es hier betrachtet wird, istbloss das Gegentheil des Nicht-Ich und nichts weiter; unddas Nicht-Ich bloss das Gegentheil des Ich und nichts wei- 438 [145] der gesammten Wissenschaftslehre. 189 ter. Kein Du, kein Ich; kein Ich, kein Du. Wir wollenum der Deutlichkeit willen schon von jetzt an, in dieserRücksicht, aber auch in keiner anderen, das Nicht-Ich Ob-ject, das Ich Subject nennen; ob wir gleich das passendedieser Benennungen hier noch nicht zeigen können. Dasvon diesem Wechsel unabhängige Nicht-Ich soll nicht Ob-ject, und das von ihm unabhängige Ich nicht Subject ge-nannt werden. — Also Subject ist das, was nicht Objectist, und weiter hat es bis jetzt gar kein Prädicat; und Ob-ject ist das, was nicht Subject ist, und weiter hat es bisjetzt auch kein Prädicat.",
+    "terms_used": [
+      "تألیف",
+      "نامن",
+      "من",
+      "آموختهٔ دانش",
+      "ابژه",
+      "سبژه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00592",
@@ -9899,8 +9921,21 @@
     "work": "FSW1",
     "edition_ref": "S. 189",
     "de": "Legt man dieses Gesetz, ohne weiter nach einem Grundezu fragen, der Erklärung der Vorstellung zum Grunde, sobedarf man zuvörderst keiner Einwirkung des Nicht-Ich,die der qualitative Realist annimmt, um das im Ich vorhan-dene Leiden zu begründen; — dann bedarf man selbst die-ses Leidens (Affection, Bestimmung) nicht, das der quanti-tative Realist annimmt, zum Behuf seiner Erklärung. —Nehmet an, das Ich müsse überhaupt setzen, kraft seinesWesens; ein Satz, den wir in der folgenden Hauptsynthesiserweisen werden. Nun kann es nur setzen entweder dasSubject oder das Object, und beide nur mittelbar. Es solldas Object setzen; — dann hebt es nothwendig das Subjectauf, und es entsteht in ihm ein Leiden, es bezieht diesesLeiden nothwendig auf einen Real-Grund im Nicht-Ich, undso entsteht die Vorstellung von einer vom Ich unabhängi-gen Realität des Nicht-Ich. — Oder es setzt das Subject,so hebt es nothwendig das gesetzte Object auf, und esentsteht abermals ein Leiden, welches aber auf eine Thä-tigkeit des Subjects bezogen wird, und die Vorstellung voneiner vom Nicht-Ich unabhängigen Realität des Ich erzeugt;(die Vorstellung von einer Freiheit des Ich, welche in un-serer sgegenwärtigen Folgerungsart allerdings eine blossvorgestellte Freiheit ist.) — So ist, von dem Mittelgliedeaus, wie es kraft der Gesetze der Synthesis allerdings ge-schehen soll, das (ideale) Leiden des Ich und die (ideale) 190 Grundlage [146] 140 unabhängige Thätigkeit des Ich sowohl, als des Nicht-Ich,vollkommen erklärt und begründet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر این قانون، بدون پرسشِ بیشتر از بنیادی، به عنوانِ مبنای تبیینِ بازنمود قرار داده شود، در این صورت پیش از هر چیز نیازی به هیچ تأثیری از سویِ نامن نیست — که رئالیستِ کیفی فرض می‌کند تا رنجِ موجود در من را بنیاد گذارد؛ — آنگاه حتی نیازی به این رنج (تأثر، تعین) نیست که رئالیستِ کمی فرض می‌کند تا به منظورِ تبیینِ خود از آن بهره گیرد. — فرض کنید من ناگزیر است به نیروی ذاتِ خود مطلقاً بِنهد؛ اصلی که ما آن را در تألیفِ اصلیِ بعدی اثبات خواهیم کرد. اکنون من تنها می‌تواند یا سُبژه را بِنهد یا ابژه را، و هر دو را تنها به گونه‌ای میانجی‌مندانه. او باید ابژه را بِنهد؛ — آنگاه سُبژه را ضرورتاً رفع می‌کند، و در او رنجی پدید می‌آید، او ضرورتاً این رنج را به بنیادی واقعی در نامن ارجاع می‌دهد، و از این راه بازنمودی از واقعیتی در نامن که مستقل از من است پدید می‌آید. — یا اینکه سُبژه را می‌نهد، پس در این صورت ابژه‌ی نهاده‌شده را ضرورتاً رفع می‌کند، و بار دیگر رنجی پدید می‌آید، که با این همه به کنشی از سویِ سُبژه ارجاع داده می‌شود، و بازنمودی از واقعیتی در من که مستقل از نامن است را تولید می‌کند؛ (بازنمودی از آزادیِ من، که در شیوه‌ی استنتاجِ کنونیِ ما البته آزادیِ صرفاً بازنمودشده‌ای است.) — بدین سان، از نقطه نظرِ عنصرِ واسط، چنان‌که به نیروی قوانینِ تألیف البته باید رخ دهد، رنجِ (آرمانیِ) من و کنشِ (آرمانیِ) مستقلِ من و همچنین نامن، به‌طور کامل تبیین و بنیاد گذاشته می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Legt man dieses Gesetz, ohne weiter nach einem Grundezu fragen, der Erklärung der Vorstellung zum Grunde, sobedarf man zuvörderst keiner Einwirkung des Nicht-Ich,die der qualitative Realist annimmt, um das im Ich vorhan-dene Leiden zu begründen; — dann bedarf man selbst die-ses Leidens (Affection, Bestimmung) nicht, das der quanti-tative Realist annimmt, zum Behuf seiner Erklärung. —Nehmet an, das Ich müsse überhaupt setzen, kraft seinesWesens; ein Satz, den wir in der folgenden Hauptsynthesiserweisen werden. Nun kann es nur setzen entweder dasSubject oder das Object, und beide nur mittelbar. Es solldas Object setzen; — dann hebt es nothwendig das Subjectauf, und es entsteht in ihm ein Leiden, es bezieht diesesLeiden nothwendig auf einen Real-Grund im Nicht-Ich, undso entsteht die Vorstellung von einer vom Ich unabhängi-gen Realität des Nicht-Ich. — Oder es setzt das Subject,so hebt es nothwendig das gesetzte Object auf, und esentsteht abermals ein Leiden, welches aber auf eine Thä-tigkeit des Subjects bezogen wird, und die Vorstellung voneiner vom Nicht-Ich unabhängigen Realität des Ich erzeugt;(die Vorstellung von einer Freiheit des Ich, welche in un-serer sgegenwärtigen Folgerungsart allerdings eine blossvorgestellte Freiheit ist.) — So ist, von dem Mittelgliedeaus, wie es kraft der Gesetze der Synthesis allerdings ge-schehen soll, das (ideale) Leiden des Ich und die (ideale) 190 Grundlage [146] 140 unabhängige Thätigkeit des Ich sowohl, als des Nicht-Ich,vollkommen erklärt und begründet.",
+    "terms_used": [
+      "بازنمود",
+      "تأثر",
+      "تعین",
+      "ذات",
+      "تألیف",
+      "سبژه",
+      "ابژه",
+      "واقعیت",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00593",
@@ -9908,8 +9943,20 @@
     "work": "FSW1",
     "edition_ref": "S. 190",
     "de": "Da aber das aufgestellte Gesetz offenbar eine Bestimmung(der Thätigkeit des Ich, als solcher) ist, so muss es einenGrund haben, und die Wissenschaftslehre hat den Grunddesselben aufzuzeigen. Nun lässt sich, wenn man nichtdurch eine neue Synthesis ein Mittelglied einschiebt, wie mandoch soll, der Grund nur in den diese Bestimmung zunächstbegrenzenden Momenten, dem Setzen des Ich oder seinemLeiden, suchen. Das erstere nimmt als Bestimmungsgrundan der quantitative Idealist, welcher jenes Gesetz zum Ge-setze des Setzens überhaupt macht; das zweite der quan-titative Realist, der es aus dem Leiden des Ich ableitet.Nach dem ersten ist jenes Gesetz ein subjectives und idea-les, das seinen Grund bloss im Ich hat; nach dem zweitenein objectives und reales, das seinen Grund nicht im Ichhat. — Wo es ihn haben möge, oder ob es überhaupt einenhabe, darüber ist die Untersuchung abgeschnitten. Freilichmuss die als unerklärlich aufgestellte Affection des Ich aufeine sie bewirkende Realität im Nicht-Ich bezogen werden;aber das geschieht bloss zur Folge von einem erklärbaren,und eben durch die Affection erklärten Gesetze im Ich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما از آنجا که قانونِ طرح‌شده آشکارا تعینی (از کنشِ من، به عنوانِ من) است، پس باید بنیادی داشته باشد، و آموزهٔ دانش باید بنیادِ آن را نشان دهد. اکنون، اگر انسان با درج کردنِ یک عنصرِ واسط از طریقِ یک تألیفِ تازه — چنان‌که با این همه باید کرد — پیش نرود، بنیاد را تنها می‌توان در مؤلفه‌هایی که این تعین را در گامِ نخست محدود می‌کنند، یعنی در نهادنِ من یا رنجِ آن، جستجو کرد. ایده‌آلیسمِ کمی موردِ نخست را به عنوانِ بنیادِ تعین فرض می‌کند، چرا که آن قانون را به قانونِ نهادنِ علی‌الاطلاق تبدیل می‌کند؛ و رئالیستِ کمی موردِ دوم را [فرض می‌کند]، که آن را از رنجِ من استنتاج می‌کند. بنا بر موردِ نخست، آن قانون سُبژه‌محور و آرمانی است، که بنیادِ آن صرفاً در من است؛ بنا بر موردِ دوم، [قانونی] ابژه‌محور و واقعی است، که بنیادِ آن در من نیست. — اینکه بنیادِ آن کجا ممکن است باشد، یا اصالتاً بنیادی داشته باشد یا نه، بررسیِ این امر متوقف است. البته تأثرِ من که به عنوانِ امری تبیین‌ناپذیر مطرح شده است باید به واقعیتی در نامن ارجاع داده شود که آن را پدید می‌آورد؛ اما این کار صرفاً در پی‌آمدِ قانونی قابلِ تبیین در من، و دقیقاً تبیین‌شده به واسطهٔ تأثر، رخ می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Da aber das aufgestellte Gesetz offenbar eine Bestimmung(der Thätigkeit des Ich, als solcher) ist, so muss es einenGrund haben, und die Wissenschaftslehre hat den Grunddesselben aufzuzeigen. Nun lässt sich, wenn man nichtdurch eine neue Synthesis ein Mittelglied einschiebt, wie mandoch soll, der Grund nur in den diese Bestimmung zunächstbegrenzenden Momenten, dem Setzen des Ich oder seinemLeiden, suchen. Das erstere nimmt als Bestimmungsgrundan der quantitative Idealist, welcher jenes Gesetz zum Ge-setze des Setzens überhaupt macht; das zweite der quan-titative Realist, der es aus dem Leiden des Ich ableitet.Nach dem ersten ist jenes Gesetz ein subjectives und idea-les, das seinen Grund bloss im Ich hat; nach dem zweitenein objectives und reales, das seinen Grund nicht im Ichhat. — Wo es ihn haben möge, oder ob es überhaupt einenhabe, darüber ist die Untersuchung abgeschnitten. Freilichmuss die als unerklärlich aufgestellte Affection des Ich aufeine sie bewirkende Realität im Nicht-Ich bezogen werden;aber das geschieht bloss zur Folge von einem erklärbaren,und eben durch die Affection erklärten Gesetze im Ich.",
+    "terms_used": [
+      "تعین",
+      "آموزهٔ دانش",
+      "تألیف",
+      "مؤلفه‌ها",
+      "نهادن",
+      "تأثر",
+      "واقعیت",
+      "نامن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00594",
