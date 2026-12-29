@@ -9269,8 +9269,18 @@
     "work": "FSW1",
     "edition_ref": "S. 174",
     "de": "Dieses nun bloss idealiter gesetzte im Nicht-Ich sollrealiter der Grund eines Leidens im Ich, der Ideal-Grund soll ein Real-Grund werden; und das will dergemeine Menschensinn sich nicht aufdringen lassen.Statt dessen in der zweiten Ausgabe: „und das kann der dogmatischeHang im Menschen nicht fassen.“ —Wir können ihn in eine grosse Verlegenheit setzen, wennwir das Nicht-Ich, in der Bedeutung, in der er es will,Real-Grund seyn, es auf das Ich ohne alles Zuthun des-selben einwirken, es etwa einen Stoff, der ja erst er-schaffen seyn müsste, geben lassen; und nun fragen, wiedenn der Real-Grund ein Ideal-Grund werden solle? —was er doch werden muss, wenn je ein Leiden im Ichgesetzt werden und durch die Vorstellung zum Bewusst-seyn gelangen soll — eine Frage, deren Beantwortunggerade, wie die obige, das unmittelbare Zusammentreffendes Ich und Nicht-Ich voraussetzt, und auf welche er,und alle seine Verfechter uns nie eine gründliche Ant- wort geben werden. — Beide Fragen sind durch unsereSynthesis beantwortet; und sie sind nur durch eine Syn-thesis, — d. i. die eine ist nur durch die andere undumgekehrt — zu beantworten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این امر که اکنون در نامن صرفاً به‌طور ایدئال نهاده شده است، باید به‌طور واقعی بنیادِ انفعالی در من باشد، بنیادِ ایدئال باید به یک بنیادِ واقعی بدل شود؛ و حسِّ مشترکِ بشری حاضر نیست تن به پذیرشِ تحمیلیِ این امر دهد. به‌جای آن در ویراستِ دوم: «و گرایشِ دگماتیک در انسان نمی‌تواند این را دریابد.» — ما می‌توانیم او را در تنگنایی بس بزرگ قرار دهیم، اگر بگذاریم نامن، بدان معنا که او می‌خواهد، بنیادِ واقعی باشد، بدونِ هیچ‌گونه مداخلهٔ خودِ من بر آن اثر بگذارد، و مثلاً ماده‌ای را به دست دهد که خود تازه می‌بایست آفریده شده باشد؛ و آنگاه بپرسیم: پس چگونه بنیادِ واقعی باید به یک بنیادِ ایدئال بدل شود؟ — چیزی که به هر حال باید بدان بدل شود، اگر قرار باشد زمانی انفعالی در من نهاده شود و از طریقِ بازنمود به آگاهی دست یابد — پرسشی که پاسخ‌دادن به آن، درست مانند پرسشِ بالا، مستلزمِ تلاقیِ بی‌واسطهٔ من و نامن است، و او و همهٔ مدافعانش هرگز پاسخی بنیادین به ما نخواهند داد. — به هر دو پرسش از طریقِ تألیفِ ما پاسخ داده شده است؛ و آنها فقط از طریقِ یک تألیف، — یعنی یکی فقط از طریقِ دیگری و برعکس — پاسخ‌پذیرند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses nun bloss idealiter gesetzte im Nicht-Ich sollrealiter der Grund eines Leidens im Ich, der Ideal-Grund soll ein Real-Grund werden; und das will dergemeine Menschensinn sich nicht aufdringen lassen.Statt dessen in der zweiten Ausgabe: „und das kann der dogmatischeHang im Menschen nicht fassen.“ —Wir können ihn in eine grosse Verlegenheit setzen, wennwir das Nicht-Ich, in der Bedeutung, in der er es will,Real-Grund seyn, es auf das Ich ohne alles Zuthun des-selben einwirken, es etwa einen Stoff, der ja erst er-schaffen seyn müsste, geben lassen; und nun fragen, wiedenn der Real-Grund ein Ideal-Grund werden solle? —was er doch werden muss, wenn je ein Leiden im Ichgesetzt werden und durch die Vorstellung zum Bewusst-seyn gelangen soll — eine Frage, deren Beantwortunggerade, wie die obige, das unmittelbare Zusammentreffendes Ich und Nicht-Ich voraussetzt, und auf welche er,und alle seine Verfechter uns nie eine gründliche Ant- wort geben werden. — Beide Fragen sind durch unsereSynthesis beantwortet; und sie sind nur durch eine Syn-thesis, — d. i. die eine ist nur durch die andere undumgekehrt — zu beantworten.",
+    "terms_used": [
+      "تألیف",
+      "ماده",
+      "بازنمود",
+      "نامن",
+      "من",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00557",
@@ -9278,8 +9288,15 @@
     "work": "FSW1",
     "edition_ref": "S. 175",
     "de": "Demnach ist der tiefere Sinn der obigen Synthesisfolgender: Ideal- und Real-Grund sind im Begriffe derWirksamkeit (mithin überall, denn nur im Begriffe derWirksamkeit kommt ein Real-Grund vor) Eins und Eben-dasselbe. Dieser Satz, der den kritischen Idealismusbegründet, und durch ihn Idealismus und Realismus ver-einigt, will den Menschen nicht eingehen; und dass erihnen nicht eingehen will, liegt am Mangel der Ab-straction.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، معنای عمیق‌ترِ تألیفِ بالا چنین است: بنیادِ ایدئال و بنیادِ واقعی در مفهومِ اثرگذاری (و در نتیجه همه‌جا، زیرا بنیادِ واقعی فقط در مفهومِ اثرگذاری رخ می‌نماید) یکی و عیناً همانند. این گزاره، که ایدئالیسمِ انتقادی را بنیان می‌نهد، و از طریقِ آن ایدئالیسم و رئالیسم را متحد می‌سازد، به فهمِ انسان‌ها درنمی‌آید؛ و این‌که به فهمِ آنان درنمی‌آید، ناشی از فقدانِ انتزاع است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Demnach ist der tiefere Sinn der obigen Synthesisfolgender: Ideal- und Real-Grund sind im Begriffe derWirksamkeit (mithin überall, denn nur im Begriffe derWirksamkeit kommt ein Real-Grund vor) Eins und Eben-dasselbe. Dieser Satz, der den kritischen Idealismusbegründet, und durch ihn Idealismus und Realismus ver-einigt, will den Menschen nicht eingehen; und dass erihnen nicht eingehen will, liegt am Mangel der Ab-straction.",
+    "terms_used": [
+      "تألیف",
+      "مفهوم",
+      "واقعیت"
+    ],
+    "review_notes": "اصلاح تعبیر عامیانه «به مذاق انسان‌ها خوش نمی‌آید» به معادل دقیق معرفتی «به فهم انسان‌ها درنمی‌آید» برای «will den Menschen nicht eingehen»."
   },
   {
     "id": "FSW1-p00558",
@@ -9287,8 +9304,19 @@
     "work": "FSW1",
     "edition_ref": "S. 175",
     "de": "Nemlich, wenn verschiedene Dinge ausser uns durchden Begriff der Wirksamkeit auf einander bezogen wer-den, wird — inwiefern auch das mit Recht oder Un-recht, wird sich zu seiner Zeit zeigen — zwischen demReal-Grunde ihrer Beziehbarkeit, und dem Ideal-Grundederselben unterschieden. Es soll etwas von unserer Vor-stellung unabhängiges in den Dingen an sich seyn, ver-mittelst dessen sie ohne unser Zuthun in einander ein-greifen; dass wir sie aber auf einander beziehen, davonsoll der Grund in uns liegen, etwa in unserer Empfin-dung. So setzen wir denn auch unser Ich ausser uns,als ein ohne unser Zuthun, und wer weiss wie, existi-rendes Ding; und nun soll ohne alles unser Zuthun ir-gend ein anderes Ding darauf wirken; so wie etwa derMagnet auf ein Stück Eisen.Weniger für meine Zuhörer, als für andere — gelehrte, und — phi-losophische Leser, denen diese Schrift etwa in die Hände fallen sollte, seyfolgende Anmerkung. — Die meisten Menschen würden leichter dahin zubringen seyn, sich für ein Stück Lava im Monde, als für ein Ich zu halten.Daher haben sie Kant nicht verstanden, und seinen Geist nicht geahndet; da-her werden sie auch diese Darstellung, obgleich die Bedingung alles Philoso-phirens ihr an die Spitze gestellt ist, nicht verstehen. Wer hierüber nochnicht einig mit sich selbst ist, der versteht keine gründliche Philosophie, under bedarf keine. Die Natur, deren Maschine er ist, wird ihn schon ohne alle",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌بیانِ دیگر، هنگامی که چیزهای مختلف در بیرون از ما از طریقِ مفهومِ اثرگذاری به یکدیگر نسبت داده می‌شوند، — اینکه این امر تا چه حد با حق یا به ناحق صورت می‌گیرد، در وقتِ خود نشان داده خواهد شد — میانِ بنیادِ واقعیِ نسبت‌پذیریِ آنها و بنیادِ ایدئالِ آن تمایز نهاده می‌شود. باید چیزی مستقل از بازنمودِ ما در چیزهای فی‌نفسه وجود داشته باشد، که به واسطهٔ آن بدونِ مداخلهٔ ما در یکدیگر درآویزند؛ اما اینکه ما آنها را به یکدیگر نسبت می‌دهیم، بنیادِ آن باید در درونِ ما باشد، فی‌المثل در احساسِ ما. بدین‌سان، ما منِ خود را نیز در بیرون از خویشتن می‌نهیم، به‌مثابه چیزی که بدونِ مداخلهٔ ما، و خدا می‌داند چگونه، موجود است؛ و اکنون قرار است بدونِ هیچ‌گونه مداخلهٔ ما شیء دیگری بر آن اثر بگذارد؛ درست مانند اثرگذاریِ آهنربا بر تکه‌ای آهن. یادداشتِ زیر کمتر برای شنوندگانِ من، و بیشتر برای دیگر خوانندگانِ — دانشمند و — فیلسوفی است که این نوشته احیاناً به دستشان می‌افتد. — بیشترِ انسان‌ها را آسان‌تر می‌توان به این باور رساند که خود را تکه‌ای گدازه در ماه بدانند، تا اینکه خود را یک «من» بشمارند. از همین رو، کانت را نفهمیده‌اند، و روحِ او را درنیافته‌اند؛ از همین رو، این تقریر را نیز نخواهند فهمید، هرچند شرطِ بنیادینِ هرگونه فلسفیدن در سرلوحهٔ آن قرار داده شده است. کسی که در این باره هنوز با خود به توافق و یگانگی نرسیده است، هیچ فلسفهٔ بنیادینی را نمی‌فهمد، و به هیچ فلسفه‌ای نیز نیازمند نیست. طبیعتی که او ماشینِ آن است، خود او را بدونِ هیچ",
+    "status": "ai_reviewed",
+    "de_normalized": "Nemlich, wenn verschiedene Dinge ausser uns durchden Begriff der Wirksamkeit auf einander bezogen wer-den, wird — inwiefern auch das mit Recht oder Un-recht, wird sich zu seiner Zeit zeigen — zwischen demReal-Grunde ihrer Beziehbarkeit, und dem Ideal-Grundederselben unterschieden. Es soll etwas von unserer Vor-stellung unabhängiges in den Dingen an sich seyn, ver-mittelst dessen sie ohne unser Zuthun in einander ein-greifen; dass wir sie aber auf einander beziehen, davonsoll der Grund in uns liegen, etwa in unserer Empfin-dung. So setzen wir denn auch unser Ich ausser uns,als ein ohne unser Zuthun, und wer weiss wie, existi-rendes Ding; und nun soll ohne alles unser Zuthun ir-gend ein anderes Ding darauf wirken; so wie etwa derMagnet auf ein Stück Eisen.Weniger für meine Zuhörer, als für andere — gelehrte, und — phi-losophische Leser, denen diese Schrift etwa in die Hände fallen sollte, seyfolgende Anmerkung. — Die meisten Menschen würden leichter dahin zubringen seyn, sich für ein Stück Lava im Monde, als für ein Ich zu halten.Daher haben sie Kant nicht verstanden, und seinen Geist nicht geahndet; da-her werden sie auch diese Darstellung, obgleich die Bedingung alles Philoso-phirens ihr an die Spitze gestellt ist, nicht verstehen. Wer hierüber nochnicht einig mit sich selbst ist, der versteht keine gründliche Philosophie, under bedarf keine. Die Natur, deren Maschine er ist, wird ihn schon ohne alle",
+    "terms_used": [
+      "مفهوم",
+      "حق",
+      "بازنمود",
+      "من",
+      "روح",
+      "تمایز",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00559",
@@ -9296,8 +9324,17 @@
     "work": "FSW1",
     "edition_ref": "S. 176",
     "de": "Aber das Ich ist nichts ausser dem Ich, sondern esist selbst das Ich. Besteht nun das Wesen des Ich blossund lediglich darin, dass es sich selbst setzt, so ist fürdasselbe sich setzen und seyn Eins und Ebendasselbe.In ihm ist Real-Grund und Ideal-Grund Eins. — Umge-kehrt, sich nicht setzen und nicht seyn ist für das Ichabermals Eins; der Real-Grund und der Ideal-Grundder Negation sind auch Eins. Wird dies theilweise aus-gedrückt, so sind die Sätze: das Ich setzt irgend etwasnicht in sich, und: das Ich ist irgend etwas nicht, aber-mals Eins und Ebendasselbe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما من چیزی در بیرون از من نیست، بلکه خود، من است. حال اگر ذاتِ من صرفاً و منحصراً در این باشد که خود را می‌نهد، پس برای آن، خود را نهادن و هستی داشتن یکی و عیناً همان است. در آن، بنیادِ واقعی و بنیادِ ایدئال یکی هستند. — برعکس، خود را ننهادن و هستی نداشتن نیز برای من باز هم یکی است؛ بنیادِ واقعی و بنیادِ ایدئالِ سلب نیز یکی هستند. اگر این امر به‌صورتِ جزئی بیان شود، این گزاره‌ها که: من چیزی را در خود نمی‌نهد، و: من چیزی نیست، باز هم یکی و عیناً همانند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber das Ich ist nichts ausser dem Ich, sondern esist selbst das Ich. Besteht nun das Wesen des Ich blossund lediglich darin, dass es sich selbst setzt, so ist fürdasselbe sich setzen und seyn Eins und Ebendasselbe.In ihm ist Real-Grund und Ideal-Grund Eins. — Umge-kehrt, sich nicht setzen und nicht seyn ist für das Ichabermals Eins; der Real-Grund und der Ideal-Grundder Negation sind auch Eins. Wird dies theilweise aus-gedrückt, so sind die Sätze: das Ich setzt irgend etwasnicht in sich, und: das Ich ist irgend etwas nicht, aber-mals Eins und Ebendasselbe.",
+    "terms_used": [
+      "من",
+      "ذات",
+      "نهادن",
+      "هستی",
+      "سلب"
+    ],
+    "review_notes": "اصلاح دقیق‌ترِ «من چیزی نیست» به جای «من فلان چیز نیست» در تقابل با بند پیشین."
   },
   {
     "id": "FSW1-p00560",
@@ -9305,8 +9342,15 @@
     "work": "FSW1",
     "edition_ref": "S. 176",
     "de": "Etwas ist im Ich nicht gesetzt (realiter) heisst dem-nach offenbar: das Ich setzt es nicht in sich (idealiter),und umgekehrt: das Ich setzt etwas nicht in sich, heisst:es ist im Ich nicht gesetzt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، اینکه چیزی در من نهاده نشده است (به‌طور واقعی)، آشکارا بدین معناست: من آن را در خود نمی‌نهد (به‌طور ایدئال)، و برعکس: اینکه من چیزی را در خود نمی‌نهد، بدین معناست: آن در من نهاده نشده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Etwas ist im Ich nicht gesetzt (realiter) heisst dem-nach offenbar: das Ich setzt es nicht in sich (idealiter),und umgekehrt: das Ich setzt etwas nicht in sich, heisst:es ist im Ich nicht gesetzt.",
+    "terms_used": [
+      "من",
+      "نهادن",
+      "واقعیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00561",
@@ -9314,8 +9358,16 @@
     "work": "FSW1",
     "edition_ref": "S. 176",
     "de": "Das Nicht-Ich soll auf das Ich wirken, es soll etwasin demselben aufheben, heisst offenbar: es soll ein Setzenin demselben aufheben; es soll machen, dass das Ichetwas nicht in sich setzt. Wenn das, worauf gewirktwird, nur wirklich ein Ich seyn soll, so ist keine andereWirkung darauf möglich, als die zu einem Nicht-Setzenin sich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه نامن باید بر من اثر بگذارد، و باید چیزی را در آن رفع کند، آشکارا بدین معناست: باید نهادنی را در آن رفع کند؛ باید کاری کند که من چیزی را در خود ننهد. اگر آنچه بر آن اثر گذاشته می‌شود فقط واقعاً یک من باشد، هیچ اثر دیگری جز اثری که به یک نانهادن در خود بینجامد، بر آن ممکن نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Nicht-Ich soll auf das Ich wirken, es soll etwasin demselben aufheben, heisst offenbar: es soll ein Setzenin demselben aufheben; es soll machen, dass das Ichetwas nicht in sich setzt. Wenn das, worauf gewirktwird, nur wirklich ein Ich seyn soll, so ist keine andereWirkung darauf möglich, als die zu einem Nicht-Setzenin sich.",
+    "terms_used": [
+      "نامن",
+      "من",
+      "رفع",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00562",
@@ -9323,8 +9375,16 @@
     "work": "FSW1",
     "edition_ref": "S. 176",
     "de": "Umgekehrt, es soll für das Ich ein Nicht-Ich seyn,kann nichts anderes heissen, als das Ich soll Realität indas Nicht-Ich setzen; denn für das Ich giebt es keineandere Realität, und kann es keine andere geben, alseine durch dasselbe gesetzte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برعکس، اینکه برای من باید یک نامن وجود داشته باشد، نمی‌تواند معنایی جز این داشته باشد که من باید واقعیت را در نامن بنهد؛ زیرا برای من هیچ واقعیتِ دیگری وجود ندارد، و نمی‌تواند وجود داشته باشد، مگر واقعیتی که توسطِ خودِ آن نهاده شده باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Umgekehrt, es soll für das Ich ein Nicht-Ich seyn,kann nichts anderes heissen, als das Ich soll Realität indas Nicht-Ich setzen; denn für das Ich giebt es keineandere Realität, und kann es keine andere geben, alseine durch dasselbe gesetzte.",
+    "terms_used": [
+      "من",
+      "نامن",
+      "واقعیت",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00563",
@@ -9332,8 +9392,19 @@
     "work": "FSW1",
     "edition_ref": "S. 176",
     "de": "Thätigkeit des Ich, und Nicht-Ich sind Eins und Eben-dasselbe, heisst: das Ich kann nur dadurch etwas in sein Zuthun in allen Geschäften leiten, die er auszuführen hat. Zum Philo-sophiren gehört Selbstständigkeit: und diese kann man sich nur selbst ge-ben. — Wir sollen nicht ohne Auge sehen wollen; aber sollen auch nichtbehaupten, dass das Auge sehe. (Anm. zur 1ten Ausg.)Es ist bei der ersten Erscheinung dieser Note im Umkreise des Verfas-sers mannigfaltig über sie gespottet worden, von Einzelnen, die sich durchsie getroffen fühlten. Ich wollte sie gegenwärtig vertilgen; aber ich erinneremich, dass sie leider noch immer gilt. (Anm. zur 2ten Ausg.) sich nicht setzen, dass es dasselbe in das Nicht-Ichsetzt; und nur dadurch etwas in sich setzen, dass esdasselbe in das Nicht-Ich nicht setzt. Aber überhauptsetzen muss das Ich, so gewiss es ein Ich ist; nur nichteben in sich setzen. — Leiden des Ich, und Leiden desNicht-Ich sind auch Eins und Ebendasselbe. Das Ichsetzt etwas in sich nicht, heisst: dasselbe wird in dasNicht-Ich gesetzt. Thätigkeit und Leiden des Ich sindEins und Ebendasselbe. Denn insofern es etwas insich nicht setzt, setzt es ebendasselbe in das Nicht-Ich: —Thätigkeit und Leiden des Nicht-Ich sind Eins und Eben-dasselbe. Insofern das Nicht-Ich auf das Ich wirken,etwas in demselben aufheben soll, wird durch das Ichdas gleiche in dasselbe gesetzt. Und so ist denn dievöllige synthetische Vereinigung klärlich dargethan. Kei-nes unter allen den genannten Momenten ist der Grunddes anderen; sondern sie sind alle Eins und Ebendasselbe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه فعالیتِ من و نامن یکی و عیناً همانند، بدین معناست: من فقط از این طریق می‌تواند چیزی را در [دخالتی از سوی وی، او را در همهٔ اموری که باید به انجام رساند، هدایت خواهد کرد. برای فلسفیدن، استقلال لازم است: و این استقلال را فقط خودِ شخص می‌تواند به خویشتن اعطا کند. — ما نباید بخواهیم بدونِ چشم ببینیم؛ اما نباید ادعا هم بکنیم که چشم می‌بیند. (یادداشت بر ویراستِ اول) در نخستین پدیدارشدنِ این یادداشت در حوزهٔ اطرافیانِ نویسنده، از سوی اشخاصی که خود را مخاطب و آماجِ آن احساس می‌کردند، استهزای گوناگونی درباره‌اش صورت گرفت. می‌خواستم اکنون آن را حذف کنم؛ اما به یاد می‌آورم که متأسفانه هنوز هم صادق است. (یادداشت بر ویراستِ دوم)] خود ننهد که همان را در نامن بنهد؛ و فقط از این طریق می‌تواند چیزی را در خود بنهد که همان را در نامن ننهد. اما به‌طور کلی، من باید بنهد، به همان قطعیتی که یک من است؛ منتها نه الزاماً در خود. — انفعالِ من و انفعالِ نامن نیز یکی و عیناً همانند. اینکه من چیزی را در خود نمی‌نهد، بدین معناست: همان چیز در نامن نهاده می‌شود. فعالیت و انفعالِ من یکی و عیناً همانند. زیرا از آن حیث که چیزی را در خود نمی‌نهد، عیناً همان را در نامن می‌نهد: — فعالیت و انفعالِ نامن یکی و عیناً همانند. از آن حیث که نامن باید بر من اثر بگذارد و چیزی را در آن رفع کند، همان چیز توسطِ من در نامن نهاده می‌شود. و بدین‌ترتیب یگانگیِ تمام‌عیارِ تألیفی به‌روشنی مبرهن می‌گردد. هیچ‌یک از میانِ تمامِ مؤلفه‌های نام‌برده بنیادِ دیگری نیست؛ بلکه همهٔ آنها یکی و عیناً همانند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Thätigkeit des Ich, und Nicht-Ich sind Eins und Eben-dasselbe, heisst: das Ich kann nur dadurch etwas in sein Zuthun in allen Geschäften leiten, die er auszuführen hat. Zum Philo-sophiren gehört Selbstständigkeit: und diese kann man sich nur selbst ge-ben. — Wir sollen nicht ohne Auge sehen wollen; aber sollen auch nichtbehaupten, dass das Auge sehe. (Anm. zur 1ten Ausg.)Es ist bei der ersten Erscheinung dieser Note im Umkreise des Verfas-sers mannigfaltig über sie gespottet worden, von Einzelnen, die sich durchsie getroffen fühlten. Ich wollte sie gegenwärtig vertilgen; aber ich erinneremich, dass sie leider noch immer gilt. (Anm. zur 2ten Ausg.) sich nicht setzen, dass es dasselbe in das Nicht-Ichsetzt; und nur dadurch etwas in sich setzen, dass esdasselbe in das Nicht-Ich nicht setzt. Aber überhauptsetzen muss das Ich, so gewiss es ein Ich ist; nur nichteben in sich setzen. — Leiden des Ich, und Leiden desNicht-Ich sind auch Eins und Ebendasselbe. Das Ichsetzt etwas in sich nicht, heisst: dasselbe wird in dasNicht-Ich gesetzt. Thätigkeit und Leiden des Ich sindEins und Ebendasselbe. Denn insofern es etwas insich nicht setzt, setzt es ebendasselbe in das Nicht-Ich: —Thätigkeit und Leiden des Nicht-Ich sind Eins und Eben-dasselbe. Insofern das Nicht-Ich auf das Ich wirken,etwas in demselben aufheben soll, wird durch das Ichdas gleiche in dasselbe gesetzt. Und so ist denn dievöllige synthetische Vereinigung klärlich dargethan. Kei-nes unter allen den genannten Momenten ist der Grunddes anderen; sondern sie sind alle Eins und Ebendasselbe.",
+    "terms_used": [
+      "مؤلفه",
+      "تألیف",
+      "رفع",
+      "نهادن",
+      "من",
+      "نامن",
+      "پدیدار"
+    ],
+    "review_notes": "تنظیم نحوی متن درهم‌تنیده ناشی از ادغام پانویس چاپی در متن اصلی، و حفظ اصطلاح «مؤلفه» برای Moment و «رفع» برای aufheben."
   },
   {
     "id": "FSW1-p00564",
