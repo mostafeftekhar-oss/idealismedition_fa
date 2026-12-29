@@ -8920,8 +8920,15 @@
     "work": "FSW1",
     "edition_ref": "S. 166",
     "de": "c. Der Wechsel (als synthetische Einheit) bestimmt die un-abhängige Thätigkeit (als synthetische Einheit), und umge-kehrt, d. i. beide bestimmen sich gegenseitig und sindselbst synthetisch vereinigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. دادوستد (به‌عنوان وحدت ترکیبی)، فعالیتِ مستقل (به‌عنوان وحدت ترکیبی) را تعیین می‌کند، و بالعکس، یعنی هر دو یکدیگر را متقابلاً تعیین می‌کنند و خود به شکلی ترکیبی متحد شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "c. Der Wechsel (als synthetische Einheit) bestimmt die un-abhängige Thätigkeit (als synthetische Einheit), und umge-kehrt, d. i. beide bestimmen sich gegenseitig und sindselbst synthetisch vereinigt.",
+    "terms_used": [
+      "وحدت ترکیبی",
+      "فعالیت",
+      "تعیین می‌کند"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00536",
@@ -8929,8 +8936,18 @@
     "work": "FSW1",
     "edition_ref": "S. 166",
     "de": "α. Diejenige Thätigkeit, welche die Form des Wechsels,oder den Wechsel als solchen bestimmen, von ihm aber 107 (114] : der gesammten Wissenschaftslehre. 167 schlechthin unabhängig seyn soll, ist ein Uebergehen voneinem im Wechsel begriffenen Gliede zum anderen, alsUebergehen (nicht etwa als Handlung überhaupt), die-jenige, welche die Materie desselben bestimmt, ist einesolche, welche dasjenige in die Glieder setzt, was mög-lich macht, dass von einem zu dem anderen übergegan-gen werden kann. — Die letztere Thätigkeit giebt dasoben gesuchte X, das in beiden Wechselgliedern ent-halten ist, und nur in beiden enthalten seyn kann, nichtaber in einem einzigen; das es unmöglich macht mitdem Setzen des einen Gliedes (der Realität oder derNegation) sich zu begnügen, sondern uns nöthigt, zu-gleich das andere zu setzen, weil es die Unvollständig-keit des einen ohne das andere zeigt; — dasjenige, anwelchem die Einheit des Bewusstseyns fortläuft undfortlaufen muss, wenn in ihm kein hiatus entstehensoll; gleichsam den Leiter desselben. Die erstere Thä-tigkeit ist das Bewusstseyn selbst, insofern es über dieWechselglieder an diesem X fortläuft — Eins ist, ob esgleich seine Objecte, diese Glieder, wechselt, und sienothwendig wechseln muss, wenn es Eins seyn soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "α. آن فعالیتی که قرار است صورتِ دادوستد، یا دادوستد را به مثابهٔ امری حیث‌الذات، تعیین کند، اما از آن — به سان آموزهٔ دانشِ تام — مطلقاً مستقل باشد، عبور از یک رکنِ درونِ دادوستد به رکنی دیگر است، به مثابهٔ عبور (و نه به‌هیچ‌وجه به مثابهٔ کنشی به‌طور کلی)؛ و آن فعالیتی که مادهٔ آن را تعیین می‌کند، فعالیتی است که آنچه را که امکان‌پذیر می‌سازد تا بتوان از یکی به دیگری عبور کرد، در ارکان می‌نهد. — فعالیتِ مؤخر همان Xِ جست‌وجوشده در بالا را به‌دست می‌دهد که در هر دو رکنِ دادوستد درج شده است، و فقط می‌تواند در هر دو درج شده باشد، نه به‌هیچ‌وجه در یک رکنِ واحد؛ همان [Xی] که ناممکن می‌سازد تا انسان به نهادنِ یک رکن (واقعیت یا سلب) قانع باشد، بلکه ما را ناگزیر می‌سازد که هم‌زمان رکنِ دیگر را نیز بنهیم، زیرا نقصِ یکی را بدونِ دیگری نشان می‌دهد؛ — همان [مؤلفه‌ای] که وحدتِ آگاهی در امتدادِ آن جریان دارد و باید جریان داشته باشد، اگر قرار نیست در آن هیچ انقطاکی رخ دهد؛ به زبان تمثیل، هدایت‌گرِ آن. فعالیتِ مقدم همان آگاهیِ بنفسه است، از آن‌رو که در امتدادِ این X از روی ارکانِ دادوستد می‌گذرد — واحد است، هرچند ابژه‌های خود، یعنی همین ارکان را تغییر می‌دهد، و اگر قرار باشد واحد بماند، ناچار باید آن‌ها را تغییر دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "α. Diejenige Thätigkeit, welche die Form des Wechsels,oder den Wechsel als solchen bestimmen, von ihm aber 107 (114] : der gesammten Wissenschaftslehre. 167 schlechthin unabhängig seyn soll, ist ein Uebergehen voneinem im Wechsel begriffenen Gliede zum anderen, alsUebergehen (nicht etwa als Handlung überhaupt), die-jenige, welche die Materie desselben bestimmt, ist einesolche, welche dasjenige in die Glieder setzt, was mög-lich macht, dass von einem zu dem anderen übergegan-gen werden kann. — Die letztere Thätigkeit giebt dasoben gesuchte X, das in beiden Wechselgliedern ent-halten ist, und nur in beiden enthalten seyn kann, nichtaber in einem einzigen; das es unmöglich macht mitdem Setzen des einen Gliedes (der Realität oder derNegation) sich zu begnügen, sondern uns nöthigt, zu-gleich das andere zu setzen, weil es die Unvollständig-keit des einen ohne das andere zeigt; — dasjenige, anwelchem die Einheit des Bewusstseins fortläuft undfortlaufen muss, wenn in ihm kein hiatus entstehensoll; gleichsam den Leiter desselben. Die erstere Thä-tigkeit ist das Bewusstsein selbst, insofern es über dieWechselglieder an diesem X fortläuft — Eins ist, ob esgleich seine Objecte, diese Glieder, wechselt, und sienothwendig wechseln muss, wenn es Eins seyn soll.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "صورت",
+      "ماده",
+      "نهادن",
+      "واقعیت",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00537",
@@ -8938,8 +8955,16 @@
     "work": "FSW1",
     "edition_ref": "S. 167",
     "de": "Das erstere bestimmt das letztere, würde heissen: dasUebergehen selbst begründet dasjenige, woran es übergeht;durch das blosse Uebergehen wird das Uebergehen mög-lich. Das letztere bestimmt das erstere, würde heissen:das, woran übergegangen wird, begründet das Uebergehenals Handlung; dadurch, dass jenes gesetzt wird, wird unmit-telbar das Uebergehen selbst gesetzt. Beides bestimmt sichgegenseitig, heisst demnach: durch das blosse Ueber-gehen wird dasjenige in die Wechselglieder gesetzt, ver-mittelst dessen übergegangen werden kann; und dadurch,dass sie als Wechselglieder gesetzt werden, wird unmit-telbar zwischen ihnen gewechselt. Das Uebergehen wirdmöglich, dadurch, dass es geschieht; und es ist nur in-sofern möglich, als es wirklich geschieht. Es ist durchsich selbst begründet; es geschieht schlechthin, weiles geschieht, und ist eine absolute Handlung, ohne al- 168 Grundlage [416] 109 len Bestimmungsgrund und ohne alle Bedingung ausserihr selbst. — Der Grund liegt im Bewusstseyn selbst,und nicht ausser demselben, dass es von einem Gliedezum anderen übergeht. Das Bewusstseyn, schlechthindarum, weil es Bewusstseyn ist, muss übergehen; undes würde in ihm ein hiatus entstehen, wenn es nichtüberginge, schlechthin darum, weil es dann kein Be-wusstseyn wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه مقدم، مؤخر را تعیین کند، چنین معنایی خواهد داشت: خودِ عبور، چیزی را که عبور بر آن صورت می‌گیرد بنیاد می‌نهد؛ از طریقِ صرفِ عبور، عبور ممکن می‌گردد. اینکه مؤخر، مقدم را تعیین کند، چنین معنایی خواهد داشت: آن چیزی که عبور بر آن واقع می‌شود، عبور را به مثابهٔ کنش بنیاد می‌نهد؛ از طریقِ آنکه آن [رکنِ دوم] نهاده می‌شود، بلافاصله خودِ عبور نهاده می‌شود. پس اینکه هر دو یکدیگر را متقابلاً تعیین می‌کنند، بدین معناست: از طریقِ صرفِ عبور، چیزی در ارکانِ دادوستد نهاده می‌شود که به‌واسطهٔ آن می‌توان عبور کرد؛ و از طریقِ آنکه آن‌ها به مثابهٔ ارکانِ دادوستد نهاده می‌شوند، بلافاصله میانِ آن‌ها دادوستد صورت می‌گیرد. عبور از طریقِ آنکه رخ می‌دهد، ممکن می‌گردد؛ و فقط تا آنجا ممکن است که واقعاً رخ می‌دهد. او به واسطهٔ خودش بنیاد نهاده شده است؛ مطلقاً از آن رو رخ می‌دهد که رخ می‌دهد، و کنشی است مطلق، بدونِ هیچ بنیادِ تعیین‌بخشی و بدونِ هیچ شرطی در بیرون از خودش. — بنیادِ اینکه [آگاهی] از رکنی به رکنِ دیگر می‌گذرد، در خودِ آگاهی قرار دارد و نه در بیرون از آن. آگاهی، دقیقاً به این دلیل که آگاهی است، باید بگذرد؛ و اگر نمی‌گذشت، انقطاکی در آن پدید می‌آمد، دقیقاً به این دلیل که در آن صورت دیگر آگاهی نبود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das erstere bestimmt das letztere, würde heissen: dasUebergehen selbst begründet dasjenige, woran es übergeht;durch das blosse Uebergehen wird das Uebergehen mög-lich. Das letztere bestimmt das erstere, würde heissen:das, woran übergegangen wird, begründet das Uebergehenals Handlung; dadurch, dass jenes gesetzt wird, wird unmit-telbar das Uebergehen selbst gesetzt. Beides bestimmt sichgegenseitig, heisst demnach: durch das blosse Ueber-gehen wird dasjenige in die Wechselglieder gesetzt, ver-mittelst dessen übergegangen werden kann; und dadurch,dass sie als Wechselglieder gesetzt werden, wird unmit-telbar zwischen ihnen gewechselt. Das Uebergehen wirdmöglich, dadurch, dass es geschieht; und es ist nur in-sofern möglich, als es wirklich geschieht. Es ist durchsich selbst begründet; es geschieht schlechthin, weiles geschieht, und ist eine absolute Handlung, ohne al- 168 Grundlage [416] 109 len Bestimmungsgrund und ohne alle Bedingung ausserihr selbst. — Der Grund liegt im Bewusstsein selbst,und nicht ausser demselben, dass es von einem Gliedezum anderen übergeht. Das Bewusstsein, schlechthindarum, weil es Bewusstsein ist, muss übergehen; undes würde in ihm ein hiatus entstehen, wenn es nichtüberginge, schlechthin darum, weil es dann kein Be-wusstseyn wäre.",
+    "terms_used": [
+      "بنیاد",
+      "نهادن",
+      "کنش مطلق",
+      "آگاهی"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی «استعلایی» به «مطلق» برای absolute Handlung جهت تطابق با متن فلسفی فیشته."
   },
   {
     "id": "FSW1-p00538",
@@ -8947,8 +8972,14 @@
     "work": "FSW1",
     "edition_ref": "S. 168",
     "de": "β. Die Form des Wechsels und die Materie desselben sol-len sich gegenseitig bestimmen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "β. صورتِ دادوستد و مادهٔ آن باید یکدیگر را متقابلاً تعیین کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "β. Die Form des Wechsels und die Materie desselben sol-len sich gegenseitig bestimmen.",
+    "terms_used": [
+      "صورت",
+      "ماده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00539",
@@ -8956,8 +8987,15 @@
     "work": "FSW1",
     "edition_ref": "S. 168",
     "de": "Der Wechsel wird, wie vor kurzem erinnert worden,von der durch ihn vorausgesetzten Thätigkeit dadurchunterschieden, dass man von dieser Thätigkeit (z. B. dereiner beobachtenden Intelligenz, welche in ihrem Ver-stande die Wechselglieder, als zu verwechselnde, setzt)abstrahirt. Man denkt sich die Wechselglieder als wech-selnd durch sich selbst; man trägt auf die Dinge über,was vielleicht bloss in uns selbst liegt. Inwiefern dieseAbstraction gültig sey oder nicht, wird sich zu seinerZeit zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دادوستد، چنان‌که اندکی پیش یادآوری شد، از فعالیتی که به واسطهٔ آن پیش‌فرض شده است، بدین طریق تمایز می‌یابد که از این فعالیت (مثلاً از فعالیتِ یک خردِ ناظر که در فاهمهٔ خود ارکانِ دادوستد را به مثابهٔ اموری قابلِ دادوستد می‌نهد) انتزاع می‌شود. انسان ارکانِ دادوستد را به مثابهٔ اموری تصور می‌کند که از طریقِ خودشان در دادوستدند؛ انسان چیزی را به اشیاء نسبت می‌دهد که چه‌بسا صرفاً در خودِ ما قرار دارد. اینکه این انتزاع تا چه حد معتبر است یا نه، به وقتِ خود آشکار خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Wechsel wird, wie vor kurzem erinnert worden,von der durch ihn vorausgesetzten Thätigkeit dadurchunterschieden, dass man von dieser Thätigkeit (z. B. dereiner beobachtenden Intelligenz, welche in ihrem Ver-stande die Wechselglieder, als zu verwechselnde, setzt)abstrahirt. Man denkt sich die Wechselglieder als wech-selnd durch sich selbst; man trägt auf die Dinge über,was vielleicht bloss in uns selbst liegt. Inwiefern dieseAbstraction gültig sey oder nicht, wird sich zu seinerZeit zeigen.",
+    "terms_used": [
+      "فاهمه",
+      "نهادن",
+      "انتزاع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00540",
@@ -8965,8 +9003,16 @@
     "work": "FSW1",
     "edition_ref": "S. 168",
     "de": "In dieser Hinsicht wechseln die Glieder selbst. Dasgegenseitige Eingreifen beider in einander ist die Form;die Thätigkeit und das Leiden, das unmittelbar in die-sem Eingreifen und Eingreifen-lassen in beiden vorkommt,ist die Materie des Wechsels. Wir wollen sie, um derKürze willen, das gegenseitige Verhältniss der Wechsel-glieder nennen. Jenes Eingreifen soll das Verhältnissder Glieder bestimmen, d. i. unmittelbar, und durch dasblosse Eingreifen, durch das Eingreifen als solches, ohnealle weitere Bestimmung, soll das Verhältniss bestimmtwerden, und umgekehrt: das Verhältniss der Wechsel-glieder soll ihr Eingreifen bestimmen, d. i. durch ihrblosses Verhältniss ohne alle weitere Bestimmung ist ge-setzt, dass sie in einander eingreifen. Durch ihr blos-ses Verhältniss, hier als bestimmend vor dem Wechselgedacht, ist schon ihr Eingreifen gesetzt (es ist nichtetwa ein Accidens in ihnen, ohne welches sie auch be- 110 [417] der gesammten Wissenschaftslehre. 169 stehen könnten): und durch ihr Eingreifen, hier als be-stimmend vor dem Verhältnisse gedacht, ist zugleich ihrVerhältniss gesetzt. Ihr Eingreifen und ihr Verhältnissist Eins und Ebendasselbe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این منظر، خودِ ارکان دادوستد می‌کنند. مداخلهٔ متقابلِ هر دو در یکدیگر صورت است؛ فعالیت و انفعالی که بلافاصله در این مداخله و مداخله‌پذیری در هر دو رخ می‌دهد، مادهٔ دادوستد است. ما می‌خواهیم به خاطرِ ایجاز، آن را نسبتِ متقابلِ ارکانِ دادوستد بنامیم. قرار است آن مداخله، نسبتِ ارکان را تعیین کند، یعنی بلافاصله، و از طریقِ صرفِ مداخله، از طریقِ مداخله به مثابهٔ امری حیث‌الذات، بدونِ هیچ تعیینِ بیشتر، باید نسبت تعیین شود، و بالعکس: نسبتِ ارکانِ دادوستد باید مداخلهٔ آن‌ها را تعیین کند، یعنی از طریقِ صرفِ نسبتِ آن‌ها بدونِ هیچ تعیینِ بیشتری نهاده شده است که آن‌ها در یکدیگر مداخله می‌کنند. از طریقِ صرفِ نسبتِ آن‌ها، که در اینجا پیش از دادوستد به عنوان امری تعیین‌کننده اندیشیده شده است، مداخلهٔ آن‌ها از پیش نهاده شده است (و این‌گونه نیست که عرضی در آن‌ها باشد که بدونِ آن نیز بتوانند برقرار بمانند): و از طریقِ مداخلهٔ آن‌ها، که در اینجا به عنوانِ امری تعیین‌کننده پیش از نسبت اندیشیده شده است، هم‌زمان نسبتِ آن‌ها نهاده شده است. مداخلهٔ آن‌ها و نسبتِ آن‌ها یکی و عینِ همان است.",
+    "status": "ai_reviewed",
+    "de_normalized": "In dieser Hinsicht wechseln die Glieder selbst. Dasgegenseitige Eingreifen beider in einander ist die Form;die Thätigkeit und das Leiden, das unmittelbar in die-sem Eingreifen und Eingreifen-lassen in beiden vorkommt,ist die Materie des Wechsels. Wir wollen sie, um derKürze willen, das gegenseitige Verhältniss der Wechsel-glieder nennen. Jenes Eingreifen soll das Verhältnissder Glieder bestimmen, d. i. unmittelbar, und durch dasblosse Eingreifen, durch das Eingreifen als solches, ohnealle weitere Bestimmung, soll das Verhältniss bestimmtwerden, und umgekehrt: das Verhältniss der Wechsel-glieder soll ihr Eingreifen bestimmen, d. i. durch ihrblosses Verhältniss ohne alle weitere Bestimmung ist ge-setzt, dass sie in einander eingreifen. Durch ihr blos-ses Verhältniss, hier als bestimmend vor dem Wechselgedacht, ist schon ihr Eingreifen gesetzt (es ist nichtetwa ein Accidens in ihnen, ohne welches sie auch be- 110 [417] der gesammten Wissenschaftslehre. 169 stehen könnten): und durch ihr Eingreifen, hier als be-stimmend vor dem Verhältnisse gedacht, ist zugleich ihrVerhältniss gesetzt. Ihr Eingreifen und ihr Verhältnissist Eins und Ebendasselbe.",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "تعیین",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00541",
@@ -8974,8 +9020,14 @@
     "work": "FSW1",
     "edition_ref": "S. 169",
     "de": "1. Sie verhalten sich so zu einander, dass sie wech-seln; und ausser diesem haben sie überhaupt gar keingegenseitiges Verhältniss. Sind sie nicht gesetzt als wech-selnd, so sind sie überhaupt nicht gesetzt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱. آن‌ها چنان با یکدیگر نسبت دارند که دادوستد می‌کنند؛ و بیرون از این، اصلاً هیچ نسبتِ متقابلی ندارند. اگر آن‌ها به مثابهٔ امورِ در حالِ دادوستد نهاده نشوند، اصلاً نهاده نشده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "1. Sie verhalten sich so zu einander, dass sie wech-seln; und ausser diesem haben sie überhaupt gar keingegenseitiges Verhältniss. Sind sie nicht gesetzt als wech-selnd, so sind sie überhaupt nicht gesetzt.",
+    "terms_used": [
+      "نسبت",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00542",
@@ -8983,8 +9035,16 @@
     "work": "FSW1",
     "edition_ref": "S. 169",
     "de": "2. Dadurch, dass zwischen ihnen der blossen Formnach ein Wechsel, überhaupt ein Wechsel gesetzt ist,ist zugleich die Materie dieses Wechsels, d. i. seine Art,die Quantität des durch ihn gesetzten Thuns und Lei-dens u. s. f., ohne alles weitere Zuthun vollständig be-stimmt. — Sie wechseln nothwendig und sie wechselnnur auf Eine mögliche, schlechthin dadurch, dass siewechseln, bestimmte Art. — Sind sie gesetzt, so ist einbestimmter Wechsel gesetzt; und ist ein bestimmterWechsel gesetzt, so sind sie gesetzt. Sie und ein be-stimmter Wechsel sind Eins und Ebendasselbe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲. به واسطهٔ اینکه میانِ آن‌ها به حسبِ صرفِ صورت، دادوستدی، و اصلاً دادوستدی نهاده شده است، هم‌زمان مادهٔ این دادوستد، یعنی نوعِ آن، کوانتوم (مقدارِ معین)ِ عمل و انفعالِ نهاده‌شده به واسطهٔ آن و غیره، بدونِ هیچ کارِ دیگری کاملاً تعیین می‌شود. — آن‌ها به ناچار دادوستد می‌کنند و تنها به یک نحوهٔ ممکن، که مطلقاً به واسطهٔ دادوستدکردنشان تعیین شده است، دادوستد می‌کنند. — اگر آن‌ها نهاده شوند، دادوستدی معین نهاده شده است؛ و اگر دادوستدی معین نهاده شود، آن‌ها نهاده شده‌اند. آن‌ها و یک دادوستدِ معین، یکی و عینِ همان‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "2. Dadurch, dass zwischen ihnen der bloßen Formnach ein Wechsel, überhaupt ein Wechsel gesetzt ist,ist zugleich die Materie dieses Wechsels, d. i. seine Art,die Quantität des durch ihn gesetzten Thuns und Lei-dens u. s. f., ohne alles weitere Zuthun vollständig be-stimmt. — Sie wechseln nothwendig und sie wechselnnur auf Eine mögliche, schlechthin dadurch, dass siewechseln, bestimmte Art. — Sind sie gesetzt, so ist einbestimmter Wechsel gesetzt; und ist ein bestimmterWechsel gesetzt, so sind sie gesetzt. Sie und ein be-stimmter Wechsel sind Eins und Ebendasselbe.",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "کوانتوم (مقدار معین)",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00543",
@@ -8992,8 +9052,13 @@
     "work": "FSW1",
     "edition_ref": "S. 169",
     "de": "γ. Die unabhängige Thätigkeit (als synthetische Einheit)bestimmt den Wechsel (als synthetische Einheit) undumgekehrt, d. i. beide bestimmen sich gegenseitig, undsind selbst synthetisch vereinigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "γ. فعالیت مستقل (به‌عنوان وحدت ترکیبی)، دادوستد را (به‌عنوان وحدت ترکیبی) تعیین می‌کند و بالعکس؛ یعنی هر دو به‌طور متقابل یکدیگر را تعیین می‌کنند و خودشان به‌نحو ترکیبی متحد شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "γ. Die unabhängige Thätigkeit (als synthetische Einheit)bestimmt den Wechsel (als synthetische Einheit) undumgekehrt, d. i. beide bestimmen sich gegenseitig, undsind selbst synthetisch vereinigt.",
+    "terms_used": [
+      "وحدت ترکیبی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00544",
@@ -9001,8 +9066,15 @@
     "work": "FSW1",
     "edition_ref": "S. 169",
     "de": "Die Thätigkeit, als synthetische Einheit, ist ein abso-lutes Uebergehen; der Wechsel ein absolutes durch sichselbst vollständig bestimmtes Eingreifen. Die ersterebestimmt den letzteren, würde heissen: bloss dadurch,dass übergangen wird, wird das Eingreifen der Wech-selglieder gesetzt; der letztere bestimmt die erstere,würde heissen: so wie die Glieder eingreifen, muss noth-wendig die Thätigkeit von einem zum anderen übergehen.Beide bestimmen sich gegenseitig, heisst: so wie daseine gesetzt ist, ist das andere gesetzt und umgekehrt;von jedem Gliede der Vergleichung kann und muss manzu dem anderen übergehen. Alles ist Eins und Eben-dasselbe. — Das Ganze aber ist schlechthin gesetzt; esgründet sich auf sich selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فعالیت، به‌عنوان وحدت ترکیبی، گذار مطلق است؛ دادوستد، مداخلهٔ مطلقِ کاملاً تعیین‌شده از طریق خود آن است. اینکه اولی دومی را تعیین می‌کند، به این معنا خواهد بود: صرفاً به واسطهٔ اینکه گذار صورت می‌گیرد، مداخلهٔ اجزای دادوستد نهاده می‌شود؛ اینکه دومی اولی را تعیین می‌کند، به این معنا خواهد بود: همان‌طور که اجزا مداخله می‌کنند، فعالیت نیز به ناچار باید از یکی به دیگری گذار کند. اینکه هر دو متقابلاً یکدیگر را تعیین می‌کنند، یعنی: همان‌طور که یکی نهاده شده است، دیگری نیز نهاده شده است و بالعکس؛ از هر جزئی از مقایسه می‌توان و باید به جزء دیگر گذار کرد. همه چیز یکی و عین همان است. — اما کل، مطلقاً نهاده شده است؛ و خود را بر خودش بنیاد می‌نهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Thätigkeit, als synthetische Einheit, ist ein abso-lutes Uebergehen; der Wechsel ein absolutes durch sichselbst vollständig bestimmtes Eingreifen. Die ersterebestimmt den letzteren, würde heissen: bloss dadurch,dass übergangen wird, wird das Eingreifen der Wech-selglieder gesetzt; der letztere bestimmt die erstere,würde heissen: so wie die Glieder eingreifen, muss noth-wendig die Thätigkeit von einem zum anderen übergehen.Beide bestimmen sich gegenseitig, heisst: so wie daseine gesetzt ist, ist das andere gesetzt und umgekehrt;von jedem Gliede der Vergleichung kann und muss manzu dem anderen übergehen. Alles ist Eins und Eben-dasselbe. — Das Ganze aber ist schlechthin gesetzt; esgründet sich auf sich selbst.",
+    "terms_used": [
+      "وحدت ترکیبی",
+      "گذار",
+      "نهاده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00545",
@@ -9010,8 +9082,13 @@
     "work": "FSW1",
     "edition_ref": "S. 170",
     "de": "Um diesen Satz einleuchtender zu machen, und seineWichtigkeit zu zeigen, wenden wir ihn an auf die unterihm enthaltenen Sätze.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای اینکه این گزاره را قابل‌فهم‌تر سازیم و اهمیت آن را نشان دهیم، آن را بر گزاره‌های مندرج در زیر آن اعمال می‌کنیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Um diesen Satz einleuchtender zu machen, und seineWichtigkeit zu zeigen, wenden wir ihn an auf die unterihm enthaltenen Sätze.",
+    "terms_used": [
+      "گزاره"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00546",
@@ -9019,8 +9096,15 @@
     "work": "FSW1",
     "edition_ref": "S. 170",
     "de": "Die die Form des Wechsels bestimmende Thätigkeitbestimmt alles, was im Wechsel vorkommt, und umge-kehrt, alles, was im Wechsel vorkommt, bestimmt sie.Der blosse Wechsel seiner Form nach, d. i. das Eingrei-fen der Glieder in einander, ist nicht möglich, ohne dieHandlung des Uebergehens; durch das Uebergehen wirdeben das Eingreifen der Wechselglieder gesetzt. Umge-kehrt wird durch das Eingreifen der Wechselglieder dasUebergehen gesetzt; so wie sie als eingreifend gesetztwerden, wird nothwendig übergegangen. Kein Eingrei-fen, kein Uebergehen, kein Uebergehen, kein Eingreifen:beide sind Eins und Ebendasselbe, und bloss in derReflexion zu unterscheiden. Ferner bestimmt die gleicheThätigkeit das Materiale des Wechsels; durch das noth-wendige Uebergehen werden erst die Wechselglieder,als solche, gesetzt, und, da sie nur als solche gesetztsind, überhaupt erst gesetzt; und umgekehrt, so wie dieWechselglieder als solche gesetzt werden, wird die Thätigkeit, welche übergeht und übergehen soll, gesetzt.Man kann demnach ausgehen, von welchem der unter-schiedenen Momente man nur will; so wie deren einesgesetzt ist, sind die übrigen drei auch gesetzt. Die dasMateriale des Wechsels bestimmende Thätigkeit bestimmtden ganzen Wechsel; sie setzt das, woran übergegangenwerden kann, und eben darum übergegangen werdenmuss, also sie setzt die Thätigkeit der Form und durchsie alles übrige.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فعالیتی که صورت دادوستد را تعیین می‌کند، هر آن چیزی را که در دادوستد رخ می‌دهد تعیین می‌کند و بالعکس، هر آن چیزی را که در دادوستد رخ می‌دهد، آن را تعیین می‌کند. صرف دادوستد بر حسب صورت آن، یعنی مداخلهٔ اجزا در یکدیگر، بدون عمل گذار ممکن نیست؛ به واسطهٔ گذار است که دقیقاً مداخلهٔ اجزای دادوستد نهاده می‌شود. بالعکس، به واسطهٔ مداخلهٔ اجزای دادوستد، گذار نهاده می‌شود؛ به همان سان که آن‌ها به‌عنوان مداخله‌کننده نهاده می‌شوند، به‌ناچار گذار صورت می‌گیرد. هیچ مداخله‌ای در کار نیست، هیچ گذاری در کار نیست؛ هیچ گذاری در کار نیست، هیچ مداخله‌ای در کار نیست: هر دو یکی و عین همان‌اند و تنها در بازتاب قابل تمایزند. افزون بر این، همان فعالیت، امر مادی دادوستد را تعیین می‌کند؛ از طریق گذار ناگزیر است که نخست اجزای دادوستد، به‌منزلهٔ چنین اجزایی، نهاده می‌شوند و از آنجا که آن‌ها تنها به‌منزلهٔ چنین اجزایی نهاده شده‌اند، اصلاً نخست نهاده می‌شوند؛ و بالعکس، به همان سان که اجزای دادوستد به‌منزلهٔ چنین اجزایی نهاده می‌شوند، فعالیتی که گذار می‌کند و باید گذار کند، نهاده می‌شود. بنابراین می‌توان از هر یک از مؤلفه‌های متمایزی که اراده شود آغاز کرد؛ به همان سان که یکی از آن‌ها نهاده شود، سه مؤلفهٔ دیگر نیز نهاده شده‌اند. فعالیتی که امر مادی دادوستد را تعیین می‌کند، کل دادوستد را تعیین می‌کند؛ او آن چیزی را می‌نهد که می‌توان به آن گذار کرد و دقیقاً به همین دلیل باید به آن گذار کرد، پس او فعالیت صورت را می‌نهد و به واسطهٔ آن هر چیز دیگری را.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die die Form des Wechsels bestimmende Thätigkeitbestimmt alles, was im Wechsel vorkommt, und umge-kehrt, alles, was im Wechsel vorkommt, bestimmt sie.Der blosse Wechsel seiner Form nach, d. i. das Eingrei-fen der Glieder in einander, ist nicht möglich, ohne dieHandlung des Uebergehens; durch das Uebergehen wirdeben das Eingreifen der Wechselglieder gesetzt. Umge-kehrt wird durch das Eingreifen der Wechselglieder dasUebergehen gesetzt; so wie sie als eingreifend gesetztwerden, wird nothwendig übergegangen. Kein Eingrei-fen, kein Uebergehen, kein Uebergehen, kein Eingreifen:beide sind Eins und Ebendasselbe, und bloss in derReflexion zu unterscheiden. Ferner bestimmt die gleicheThätigkeit das Materiale des Wechsels; durch das noth-wendige Uebergehen werden erst die Wechselglieder,als solche, gesetzt, und, da sie nur als solche gesetztsind, überhaupt erst gesetzt; und umgekehrt, so wie dieWechselglieder als solche gesetzt werden, wird die Thätigkeit, welche übergeht und übergehen soll, gesetzt.Man kann demnach ausgehen, von welchem der unter-schiedenen Momente man nur will; so wie deren einesgesetzt ist, sind die übrigen drei auch gesetzt. Die dasMateriale des Wechsels bestimmende Thätigkeit bestimmtden ganzen Wechsel; sie setzt das, woran übergegangenwerden kann, und eben darum übergegangen werdenmuss, also sie setzt die Thätigkeit der Form und durchsie alles übrige.",
+    "terms_used": [
+      "صورت",
+      "مؤلفه",
+      "امر مادی"
+    ],
+    "review_notes": "اصلاح واژه moment به مؤلفه برابر واژه‌نامه."
   },
   {
     "id": "FSW1-p00547",
@@ -9028,8 +9112,15 @@
     "work": "FSW1",
     "edition_ref": "S. 170",
     "de": "Also die Thätigkeit geht in sich selbst zurück vermit-telst des Wechsels; und der Wechsel geht in sich selbstzurück vermittelst der Thätigkeit. Alles reproducirtsich selbst, und es ist da kein hiatus möglich; von je-dem Gliede aus wird man zu allen übrigen getrieben.Die Thätigkeit der Form bestimmt die der Materie, diesedie Materie des Wechsels, diese seine Form; die Form 113 [120] der gesammten Wissenschaftslehre. 171 dieses die Thätigkeit der Form u. s. f. Sie sind alleein und ebenderselbe synthetische Zustand. Die Hand-lung geht durch einen Kreislauf in sich zurück. Derganze Kreislauf aber ist schlechthin gesetzt. Er ist,weil er ist, und es lässt sich kein höherer Grund des-selben angeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین فعالیت به واسطهٔ دادوستد به درون خودش بازمی‌گردد؛ و دادوستد به واسطهٔ فعالیت به درون خودش بازمی‌گردد. همه چیز خودش را بازتولید می‌کند و هیچ گسستی (Hiatus) در آنجا ممکن نیست؛ از هر جزئی انسان به سوی تمام اجزای دیگر رانده می‌شود. فعالیت صورت، فعالیت ماده را تعیین می‌کند، این یکی مادهٔ دادوستد را، و این یکی صورت آن را تعیین می‌کند؛ صورت کل آموزهٔ دانش 113 [120]، فعالیت صورت و غیره را تعیین می‌کند. آن‌ها همگی یک و عین همان وضعیت ترکیبی‌اند. این عمل از طریق یک چرخه به درون خودش بازمی‌گردد. اما کل چرخه مطلقاً نهاده شده است. او هست، چونکه هست، و هیچ بنیاد برتری برای آن نمی‌توان ذکر کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also die Thätigkeit geht in sich selbst zurück vermit-telst des Wechsels; und der Wechsel geht in sich selbstzurück vermittelst der Thätigkeit. Alles reproducirtsich selbst, und es ist da kein hiatus möglich; von je-dem Gliede aus wird man zu allen übrigen getrieben.Die Thätigkeit der Form bestimmt die der Materie, diesedie Materie des Wechsels, diese seine Form; die Form 113 [120] der gesammten Wissenschaftslehre. 171 dieses die Thätigkeit der Form u. s. f. Sie sind alleein und ebenderselbe synthetische Zustand. Die Hand-lung geht durch einen Kreislauf in sich zurück. Derganze Kreislauf aber ist schlechthin gesetzt. Er ist,weil er ist, und es lässt sich kein höherer Grund des-selben angeben.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "صورت",
+      "ماده"
+    ],
+    "review_notes": "رعایت معادل آموزهٔ دانش برای Wissenschaftslehre."
   },
   {
     "id": "FSW1-p00548",
@@ -9037,8 +9128,13 @@
     "work": "FSW1",
     "edition_ref": "S. 171",
     "de": "Erst im folgenden wird die Anwendung dieses Satzes sichzeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کاربرد این گزاره تازه در ادامه آشکار خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Erst im folgenden wird die Anwendung dieses Satzes sichzeigen.",
+    "terms_used": [
+      "گزاره"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00549",
@@ -9046,8 +9142,13 @@
     "work": "FSW1",
     "edition_ref": "S. 171",
     "de": "2) Der Satz: der Wechsel, und die bis jetzt als unabhängigvon ihm betrachtete Thätigkeit sollen sich gegenseitig be-stimmen, ist jetzt anzuwenden auf die besonderen unterihm enthaltenen Fälle; zuvörderst",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) گزارهٔ: دادوستد و فعالیتی که تا اینجا مستقل از آن در نظر گرفته شده است، باید متقابلاً یکدیگر را تعیین کنند، اکنون باید بر موارد خاص مندرج در آن اعمال شود؛ مقدم بر هر چیز",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Der Satz: der Wechsel, und die bis jetzt als unabhängigvon ihm betrachtete Thätigkeit sollen sich gegenseitig be-stimmen, ist jetzt anzuwenden auf die besonderen unterihm enthaltenen Fälle; zuvörderst",
+    "terms_used": [
+      "گزاره"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00550",
@@ -9055,8 +9156,16 @@
     "work": "FSW1",
     "edition_ref": "S. 171",
     "de": "a. auf den Begriff der Wirksamkeit. — Wir untersuchen diedadurch postulirte Synthesis nach dem soeben aufgestell-ten Schema: α) im Wechsel der Wirksamkeit bestimmt dieThätigkeit der Form die der Materie und umgekehrt, β) inihm bestimmt die Form des Wechsels die Materie dessel-ben und umgekehrt. γ) Die synthetisch vereinigte Thätig-keit bestimmt den synthetisch vereinigten Wechsel undumgekehrt: d. i. sie sind selbst synthetisch vereinigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. بر مفهوم اثربخشی. — ما این تألیفِ مستند (postulirt) را بر اساس طرحواره‌ای که همین الآن اقامه شد بررسی می‌کنیم: α) در دادوستد اثربخشی، فعالیت صورت، فعالیت ماده را تعیین می‌کند و بالعکس؛ β) در آن، صورت دادوستد، مادهٔ آن را تعیین می‌کند و بالعکس. γ) فعالیت به‌نحو ترکیبی متحدشده، دادوستد به‌نحو ترکیبی متحدشده را تعیین می‌کند و بالعکس: یعنی خودشان به‌نحو ترکیبی متحد شده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "a. auf den Begriff der Wirksamkeit. — Wir untersuchen diedadurch postulirte Synthesis nach dem soeben aufgestell-ten Schema: α) im Wechsel der Wirksamkeit bestimmt dieThätigkeit der Form die der Materie und umgekehrt, β) inihm bestimmt die Form des Wechsels die Materie dessel-ben und umgekehrt. γ) Die synthetisch vereinigte Thätig-keit bestimmt den synthetisch vereinigten Wechsel undumgekehrt: d. i. sie sind selbst synthetisch vereinigt.",
+    "terms_used": [
+      "تألیف",
+      "طرحواره",
+      "صورت",
+      "ماده"
+    ],
+    "review_notes": "استفاده صحیح از طرحواره و تألیف بر اساس واژه‌نامه."
   },
   {
     "id": "FSW1-p00551",
