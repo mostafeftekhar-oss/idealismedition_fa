@@ -628,8 +628,16 @@
     "work": "FSW2",
     "edition_ref": "S. 13",
     "de": "Dieselbe Frage, die soeben über die Denkmöglichkeit desAbsoluten erhoben wurde, lässt ohne Zweifel, wenn nemlichsich finden sollte, dass alles unser wirkliches und möglichesWissen durchaus nie das absolute, sondern nur ein relatives, sooder anders bestimmtes und beschränktes Wissen sey, überdie Denkmöglichkeit des absoluten Wissens sich aufwerfen;und sie dürfte ohngefähr auf dieselbe Weise beantwortet wer-den, dass das absolute Wissen nur als Form, oder in eineranderen Weise der Ansicht, nur als Materie oder Object deswirklichen Wissens zum Bewusstseyn komme oder kommenkönne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همان پرسشی که هم‌اکنون دربارهٔ امکانِ اندیشیدن به امرِ مطلق طرح شد، بی‌تردید می‌تواند دربارهٔ امکانِ اندیشیدن به دانشِ مطلق نیز مطرح گردد، اگرکه معلوم شود تمامِ دانشِ واقعی و ممکنِ ما هرگز مطلق نیست، بلکه تنها دانشی نسبی، و بدین‌سان یا بدان‌سان متعین و محدود است؛ و این پرسش چه بسا کمابیش به همان شیوه پاسخ داده شود که دانشِ مطلق تنها به مثابهٔ صورت، یا بر حسبِ شیوه‌ای دیگر از نگرش، تنها به مثابهٔ ماده یا ابژهٔ دانشِ واقعی به آگاهی درمی‌آید یا می‌تواند درآید.",
+    "status": "ai_draft",
+    "de_normalized": "Dieselbe Frage, die soeben über die Denkmöglichkeit desAbsoluten erhoben wurde, lässt ohne Zweifel, wenn nemlichsich finden sollte, dass alles unser wirkliches und möglichesWissen durchaus nie das absolute, sondern nur ein relatives, sooder anders bestimmtes und beschränktes Wissen sey, überdie Denkmöglichkeit des absoluten Wissens sich aufwerfen;und sie dürfte ohngefähr auf dieselbe Weise beantwortet wer-den, dass das absolute Wissen nur als Form, oder in eineranderen Weise der Ansicht, nur als Materie oder Object deswirklichen Wissens zum Bewusstsein komme oder kommenkönne.",
+    "terms_used": [
+      "Form",
+      "Materie",
+      "Bewusstsein",
+      "wirklich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00042",
@@ -637,8 +645,16 @@
     "work": "FSW2",
     "edition_ref": "S. 13",
     "de": "Daher müssen auch wir insbesondere, die wir hier dasabsolute Wissen zu beschreiben gedenken, sonach von dem-selben zu wissen ohne Zweifel vermeinen, die Frage, wie wirzu diesem unserem wirklichen Wissen von dem absoluten Wis-sen gekommen, vor der Hand unbeantwortet lassen. Vielleichterblicken auch wir dasselbe, obgleich als absolutes, dennochnur in einer Relation, nemlich in der mit allem relativen Wis-sen. Wir müssen in der zu liefernden Beschreibung uns le- diglich an die unmittelbare Anschauung des Lesers halten, undihn fragen, ob das, was er dieser Beschreibung zufolge in sicherblicken wird, sich ihm wohl mit dem Bewusstseyn, dass esdas absolute Wissen sey, aufdringe: oder, falls selbst dieseAnschauung ihn verliesse, müssen wir abwarten, ob in derEntwickelung der später folgenden Sätze zugleich über diesenersten Punct ihm ein Licht aufgehen werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، ما نیز به‌ویژه، که در اینجا قصدِ توصیفِ دانشِ مطلق را داریم و بنابراین بی‌تردید گمان می‌بریم که از آن دانشی داریم، باید این پرسش را که چگونه به این دانشِ واقعیِ خود از دانشِ مطلق دست یافته‌ایم، فعلاً بی‌پاسخ واگذاریم. چه بسا ما نیز آن را، هرچند به مثابهٔ امرِ مطلق، با این حال تنها در یک نسبت بنگریم، یعنی در نسبت با تمامیِ دانشِ نسبی. ما در توصیفی که باید ارائه دهیم، ناگزیر باید صرفاً به شهودِ بی‌واسطهٔ خواننده تمسک جوییم و از او بپرسیم که آیا آنچه موافقِ این توصیف در خویشتن مشاهده خواهد کرد، به همراهِ این آگاهی که همان دانشِ مطلق است، بر وی تحمیل می‌شود یا خیر؛ یا چنانچه حتی این شهود نیز او را فرومگذارد، باید منتظر بمانیم که آیا در بسطِ قضایای بعدی، هم‌زمان نوری دربارهٔ این نخستین نکته برای او خواهد تابید یا نه.",
+    "status": "ai_draft",
+    "de_normalized": "Daher müssen auch wir insbesondere, die wir hier dasabsolute Wissen zu beschreiben gedenken, sonach von dem-selben zu wissen ohne Zweifel vermeinen, die Frage, wie wirzu diesem unserem wirklichen Wissen von dem absoluten Wis-sen gekommen, vor der Hand unbeantwortet lassen. Vielleichterblicken auch wir dasselbe, obgleich als absolutes, dennochnur in einer Relation, nemlich in der mit allem relativen Wis-sen. Wir müssen in der zu liefernden Beschreibung uns le- diglich an die unmittelbare Anschauung des Lesers halten, undihn fragen, ob das, was er dieser Beschreibung zufolge in sicherblicken wird, sich ihm wohl mit dem Bewusstsein, dass esdas absolute Wissen sey, aufdringe: oder, falls selbst dieseAnschauung ihn verliesse, müssen wir abwarten, ob in derEntwickelung der später folgenden Sätze zugleich über diesenersten Punct ihm ein Licht aufgehen werde.",
+    "terms_used": [
+      "Anschauung",
+      "Bewusstsein",
+      "Licht",
+      "wirklich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00043",
@@ -646,8 +662,14 @@
     "work": "FSW2",
     "edition_ref": "S. 14",
     "de": "Wenn es auch bei dem bleiben sollte, was einem jeden schonder Augenschein giebt, dass alles unser wirkliches Wissen einWissen von Etwas sey, — diesem Etwas, welches nicht ist jeneszweite oder jenes dritte Etwas; so ist doch ohne Zweifel jedervermögend die Betrachtung anzustellen, und zu finden, dasses nicht ein Wissen von Etwas seyn könnte, ohne eben über-haupt ein Wissen, schlechthin bloss und lediglich als Wissen,zu seyn. Inwiefern es ein Wissen von Etwas ist, ist es, injedem anderen Wissen von jedem anderen Etwas, von sichselbst verschieden; inwiefern es eben Wissen ist, ist es sichselbst in allem Etwaswissen gleich, und durchaus dasselbe, obauch dieses Etwaswissen in die Unendlichkeit fortgehe undinsofern in die Unendlichkeit hin verschieden sey. Zu diesemDenken des Wissens nun, als des Einen und sich selbst glei-chen in allem besonderen Wissen, und wodurch dieses letzterenicht dieses, sondern eben überhaupt Wissen ist, ist der Leserhier eingeladen, wo vom absoluten Wissen gesprochen wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حتی اگر قضیه بر سر همان چیزی بماند که بداهتِ حسی هم‌اینک به هر کسی می‌دهد، یعنی اینکه تمامیِ دانشِ واقعیِ ما دانشی از چیزی است ــ این چیزی که آن دومین یا سومین چیز نیست ــ، با این حال بی‌گمان هر فردی تواناییِ اقامهٔ این تأمل را دارد و درمی‌یابد که آن نمی‌تواند دانشی از چیزی باشد، مگر آنکه اصلاً فی‌نفسه دانشی باشد، مطلقاً، صرفاً و منحصراً به مثابهٔ دانش. تا آنجا که این دانش دانشی از چیزی است، در هر دانشِ دیگری از هر چیزِ دیگری، با خود متفاوت است؛ و تا آنجا که دقیقاً دانش است، در تمامیِ دانش‌به‌چیزها با خود برابر و سراسر همان است، هرچند که این دانش‌به‌چیز تا بی‌نهایت پیش رود و از این حیث تا بی‌نهایت متنوع و متفاوت باشد. اینک به این اندیشیدن به دانش، به مثابهٔ امرِ واحد و باخودبرابر در تمامیِ دانش‌های خاص، و آن چیزی که به واسطه‌اش این دانش‌های واپسین نه این دانشِ معیّن، بلکه دقیقاً دانش در کل هستند، خواننده در اینجا، آنجا که از دانشِ مطلق سخن می‌رود، فراخوانده می‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "Wenn es auch bei dem bleiben sollte, was einem jeden schonder Augenschein giebt, dass alles unser wirkliches Wissen einWissen von Etwas sey, — diesem Etwas, welches nicht ist jeneszweite oder jenes dritte Etwas; so ist doch ohne Zweifel jedervermögend die Betrachtung anzustellen, und zu finden, dasses nicht ein Wissen von Etwas seyn könnte, ohne eben über-haupt ein Wissen, schlechthin bloss und lediglich als Wissen,zu seyn. Inwiefern es ein Wissen von Etwas ist, ist es, injedem anderen Wissen von jedem anderen Etwas, von sichselbst verschieden; inwiefern es eben Wissen ist, ist es sichselbst in allem Etwaswissen gleich, und durchaus dasselbe, obauch dieses Etwaswissen in die Unendlichkeit fortgehe undinsofern in die Unendlichkeit hin verschieden sey. Zu diesemDenken des Wissens nun, als des Einen und sich selbst glei-chen in allem besonderen Wissen, und wodurch dieses letzterenicht dieses, sondern eben überhaupt Wissen ist, ist der Leserhier eingeladen, wo vom absoluten Wissen gesprochen wird.",
+    "terms_used": [
+      "Einheit",
+      "wirklich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00044",
@@ -655,8 +677,15 @@
     "work": "FSW2",
     "edition_ref": "S. 14",
     "de": "Dass wir es ihm, versteht sich als den Gedanken, der ihmangemuthet wird, noch durch einige Züge beschreiben: — Esist nicht ein Wissen von Etwas, noch ist es ein Wissen vonNichts (so dass es ein Wissen von Etwas, dieses Etwas aberNichts wäre); es ist nicht einmal ein Wissen von sich selbst;denn es ist überhaupt kein Wissen von — noch ist es ein Wis-sen (quantitativ und in der Relation), sondern es ist das Wis-sen (absolut qualitativ). Es ist kein Act, keine Begebenheit,oder dass etwas im Wissen, sondern es ist eben das Wissen,in welchem allein alle Acte und alle Begebenheiten, die dagesetzt werden, gesetzt werden können. Welchen Gebrauch der Wissenschaftslehre. 15 wir dann doch davon machen werden, muss der Leser er-warten. — Es wird nicht entgegengesetzt dem Etwas, wovongewusst wird; denn dann wäre es das Wissen von Etwas,oder das besondere Wissen selbst, sondern es wird entgegen-gesetzt dem Wissen von Etwas. (Dass man diesen Punct über-sah, darin lag der Grund, warum man die Wissenschaftslehreals auf einem Reflectir-Puncte hangen geblieben erblickte, undeinen Standpunct über ihr eingenommen zu haben glaubte, derdoch tief unter der wirklichen Wissenschaftslehre liegt.)Am Rande wird vom Verfasser bemerkt, dass dies (in der letztenRedaction des Werkes) „nur problematisch auszudrücken sey.“",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای آنکه آن را، البته به مثابهٔ اندیشه‌ای که از او مطالبه می‌شود، با چند ویژگیِ دیگر برایش توصیف کنیم: این دانش نه دانشی از چیزی است، و نه دانشی از هیچ (بدان‌سان که دانشی از چیزی باشد اما این چیز هیچ باشد)؛ این دانش حتی دانشی از خود نیز نیست؛ زیرا اصلاً دانشی «از ...» نیست ــ و نیز «یک» دانش (به نحو کمّی و در نسبت) نیست، بلکه «خودِ دانش» است (به نحو مطلق کیفی). هیچ عمل و کنشی نیست، هیچ رویدادی نیست، یا اینکه چیزی در دانش باشد، بلکه دقیقاً همان دانشی است که تنها در آن تمامیِ اَعمال و تمامیِ رویدادهایی که در آنجا وضع می‌شوند، می‌توانند وضع گردند. اینکه سرانجام ما چه استفاده‌ای از آن در آموزهٔ دانش خواهیم کرد، خواننده باید منتظر بماند. ــ این دانش در تقابل با آن چیزی که از آن دانسته می‌شود قرار داده نمی‌شود؛ زیرا در آن صورت، دانشی از چیزی، یا خودِ دانشِ خاص می‌بود، بلکه در تقابل با «دانشِ از چیزی» نهاده می‌شود. (اینکه این نکته نادیده گرفته شد، بنیادِ این امر بود که چرا آموزهٔ دانش را فرومانده در نقطه‌ای از بازتاب می‌دیدند و گمان می‌بردند موضعی فراتر از آن اتخاذ کرده‌اند، موضعی که در واقعیت فرسنگ‌ها فروتر از آموزهٔ دانشِ واقعی قرار دارد.) مؤلف در حاشیه تذکر می‌دهد که این مطلب (در آخرین ویرایش اثر) «تنها به شیوه‌ای مسئله‌ساز [پروبلماتیک] باید بیان شود».",
+    "status": "ai_draft",
+    "de_normalized": "Dass wir es ihm, versteht sich als den Gedanken, der ihmangemuthet wird, noch durch einige Züge beschreiben: — Esist nicht ein Wissen von Etwas, noch ist es ein Wissen vonNichts (so dass es ein Wissen von Etwas, dieses Etwas aberNichts wäre); es ist nicht einmal ein Wissen von sich selbst;denn es ist überhaupt kein Wissen von — noch ist es ein Wis-sen (quantitativ und in der Relation), sondern es ist das Wis-sen (absolut qualitativ). Es ist kein Act, keine Begebenheit,oder dass etwas im Wissen, sondern es ist eben das Wissen,in welchem allein alle Acte und alle Begebenheiten, die dagesetzt werden, gesetzt werden können. Welchen Gebrauch der Wissenschaftslehre. 15 wir dann doch davon machen werden, muss der Leser er-warten. — Es wird nicht entgegengesetzt dem Etwas, wovongewusst wird; denn dann wäre es das Wissen von Etwas,oder das besondere Wissen selbst, sondern es wird entgegen-gesetzt dem Wissen von Etwas. (Dass man diesen Punct über-sah, darin lag der Grund, warum man die Wissenschaftslehreals auf einem Reflectir-Puncte hangen geblieben erblickte, undeinen Standpunct über ihr eingenommen zu haben glaubte, derdoch tief unter der wirklichen Wissenschaftslehre liegt.)Am Rande wird vom Verfasser bemerkt, dass dies (in der letztenRedaction des Werkes) „nur problematisch auszudrücken sey.“",
+    "terms_used": [
+      "Wissenschaftslehre",
+      "Grund",
+      "wirklich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00045",
@@ -664,8 +693,15 @@
     "work": "FSW2",
     "edition_ref": "S. 15",
     "de": "Nun dürfte Jemand sagen, dieser Begriff des Wissens über-haupt sey doch nur eine Abstraction von allem Besonderendes Wissens: und diesem ist allerdings zuzugeben, dass manzu einem besonderen Bewusstseyn des absolut Einen und glei-chen in allem besonderen Wissen sich im Verlaufe des wirk-lichen Bewusstseyns nur durch eine freie Niederdrückung undVerdunkelung (gewöhnlich Abstraction davon genannt) des be-sonderen Charakters eines bestimmten Wissens erhebe; ohn-erachtet es auch wohl noch einen anderen Weg geben könnte,wenigstens hinterher zu diesem Bewusstseyn zu gelangen, wel-cher letztere gerade derselbe seyn dürfte, den wir in der Folgeunseren Leser zu führen gedenken. Wenn nur nicht, nach denBegriffen, dergleichen im philosophischen Publicum gäng undgäbe sind, von einer Abstraction, welche aus einer Menge vonEinzelnen herausbringen soll, was in keinem einzigen dieserEinzelnen liegt — wenn nur nicht nach diesen Begriffen durchjene Einwendung soviel gesagt werden soll, dass der Charak-ter des Wissens überhaupt, den jedes besondere Wissen ha-ben muss, keinesweges für die Möglichkeit jedes einzelnen, be-sonderen vorausgesetzt werde, sondern etwa erst, nachdemeine beträchtliche Reihe besonderer Wissensbestimmungen ab-gelaufen, in sie hineinkomme, und nun erst zu einem Wissenmache, was vorher zwar ein besonderes Wissen war, ohner-achtet es kein Wissen war!",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون چه بسا کسی بگوید، این مفهوم از دانش در کل، صرفاً انتزاعی از تمامیِ وجوهِ خاصِ دانش است: و البته باید به این سخن اذعان کرد که انسان در جریانِ آگاهیِ واقعی، تنها از طریقِ فروکوفتن و تاریک‌ساختنِ آزادانهٔ ویژگیِ خاصِ یک دانشِ معین (که معمولاً انتزاع از آن نامیده می‌شود) به آگاهیِ خاصی از امرِ مطلقاً واحد و یکسان در تمامیِ دانش‌های خاص ارتقا می‌یابد؛ صرف‌نظر از اینکه چه بسا راهِ دیگری نیز برای نیل به این آگاهی، دست‌کم پس از آن، وجود داشته باشد، راهی واپسین که چه بسا دقیقاً همان راهی باشد که ما در ادامه قصد داریم خوانندهٔ خود را بدان هدایت کنیم. به شرطِ آنکه، بر طبقِ مفاهیمی که نظایرِ آنها در میانِ عمومِ اهلِ فلسفه رایج و متداول است، از انتزاعی که قرار است از کثرتی از امورِ منفرد آنچه را در هیچ‌یک از این امورِ منفرد نیست بیرون کشد ــ به شرطِ آنکه بر طبقِ این مفاهیم با آن ایراد این سخن اراده نشده باشد که ویژگیِ دانش در کل، که هر دانشِ خاصی باید واجدِ آن باشد، به هیچ وجه برای امکانِ هر دانشِ منفرد و خاصی پیش‌فرض گرفته نمی‌شود، بلکه گویی تازه پس از آنکه رشته‌ای متنابه از تعیین‌های خاصِ دانش سپری شد، در آنها وارد می‌گردد و تازه اکنون چیزی را به دانش بدل می‌سازد که پیش‌تر گرچه دانشی خاص بود، با وجود این هیچ دانش نبود!",
+    "status": "ai_draft",
+    "de_normalized": "Nun dürfte Jemand sagen, dieser Begriff des Wissens über-haupt sey doch nur eine Abstraction von allem Besonderendes Wissens: und diesem ist allerdings zuzugeben, dass manzu einem besonderen Bewusstsein des absolut Einen und glei-chen in allem besonderen Wissen sich im Verlaufe des wirk-lichen Bewusstseins nur durch eine freie Niederdrückung undVerdunkelung (gewöhnlich Abstraction davon genannt) des be-sonderen Charakters eines bestimmten Wissens erhebe; ohn-erachtet es auch wohl noch einen anderen Weg geben könnte,wenigstens hinterher zu diesem Bewusstsein zu gelangen, wel-cher letztere gerade derselbe seyn dürfte, den wir in der Folgeunseren Leser zu führen gedenken. Wenn nur nicht, nach denBegriffen, dergleichen im philosophischen Publicum gäng undgäbe sind, von einer Abstraction, welche aus einer Menge vonEinzelnen herausbringen soll, was in keinem einzigen dieserEinzelnen liegt — wenn nur nicht nach diesen Begriffen durchjene Einwendung soviel gesagt werden soll, dass der Charak-ter des Wissens überhaupt, den jedes besondere Wissen ha-ben muss, keinesweges für die Möglichkeit jedes einzelnen, be-sonderen vorausgesetzt werde, sondern etwa erst, nachdemeine beträchtliche Reihe besonderer Wissensbestimmungen ab-gelaufen, in sie hineinkomme, und nun erst zu einem Wissenmache, was vorher zwar ein besonderes Wissen war, ohner-achtet es kein Wissen war!",
+    "terms_used": [
+      "Begriff",
+      "Bewusstsein",
+      "wirklich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00046",
@@ -673,8 +709,13 @@
     "work": "FSW2",
     "edition_ref": "S. 16",
     "de": "Zuvörderst, die Realerklärung des absoluten Wissens kannnichts Anderes seyn, als die Nachweisung dieses Wissens inunmittelbarer Anschauung. Es lässt sich nicht etwa durchDenken schliessen, welches dieses absolute Wissen seyn werde;denn da es eben das absolute seyn soll, so kann es kein hö-heres, würde heissen, kein noch absoluteres Datum des Wis-sens geben, aus welchem und von welchem aus durch einDenken geschlossen würde. Das absolute Wissen müsste da-her durch eine gleichfalls absolute Anschauung seiner selbsterfasst werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش از هر چیز، تبیینِ واقعیِ دانشِ مطلق نمی‌تواند چیزی جز اثبات و نشان‌دادنِ این دانش در شهودِ بی‌واسطه باشد. به هیچ وجه نمی‌توان از طریقِ اندیشیدن نتیجه گرفت که این دانشِ مطلق چه خواهد بود؛ زیرا از آنجا که دقیقاً بناست امرِ مطلق باشد، نمی‌تواند هیچ دادهٔ برتر، یعنی هیچ دادهٔ باز هم مطلق‌تری از دانش وجود داشته باشد که از آن و بر بنیادِ آن بتوان از طریقِ یک اندیشیدن استنتاج کرد. از این رو، دانشِ مطلق باید از طریقِ یک شهودِ به همان اندازه مطلق از خویشتن ادراک شود.",
+    "status": "ai_draft",
+    "de_normalized": "Zuvörderst, die Realerklärung des absoluten Wissens kannnichts Anderes seyn, als die Nachweisung dieses Wissens inunmittelbarer Anschauung. Es lässt sich nicht etwa durchDenken schliessen, welches dieses absolute Wissen seyn werde;denn da es eben das absolute seyn soll, so kann es kein hö-heres, würde heissen, kein noch absoluteres Datum des Wis-sens geben, aus welchem und von welchem aus durch einDenken geschlossen würde. Das absolute Wissen müsste da-her durch eine gleichfalls absolute Anschauung seiner selbsterfasst werden.",
+    "terms_used": [
+      "Anschauung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00047",
