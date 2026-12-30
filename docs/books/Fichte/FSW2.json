@@ -723,8 +723,16 @@
     "work": "FSW2",
     "edition_ref": "S. 16",
     "de": "Ferner ist klar, dass es eine solche absolute Anschauungdes absoluten Wissens geben und dem zufolge die angekün-digte Realerklärung des letzteren möglich seyn muss, wenn esüberhaupt eine Wissenschaftslehre geben soll. Denn in derAnschauung, in welcher diese besteht, soll die Vernunft, oderdas Wissen durchaus mit Einem Blicke aufgefasst werden. Aberdas besondere Wissen lässt sich nicht mit Einem, sondern nurmit besonderen, und unter sich verschiedenen Blicken auffas-sen. Sonach müsste das Wissen, sowie es schlechthin Einsund sich selbst gleich ist, d. h. das absolute Wissen, aufge-fasst werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، روشن است که چنین شهودِ مطلقی از دانشِ مطلق باید وجود داشته باشد و بر این اساس تبیینِ واقعیِ اعلام‌شده از دومی باید ممکن باشد، اگر قرار باشد به‌طور کلی یک آموزهٔ دانش وجود داشته باشد. زیرا در شهودی که این [آموزه] در آن قوام دارد، عقل یا دانش باید تماماً با یک نگاه ادراک شود. اما دانشِ خاص را نمی‌توان با یک نگاه ادراک کرد، بلکه صرفاً با نگاه‌هایی خاص و نسبت به یکدیگر متفاوت [می‌توان ادراک نمود]. بنابراین دانش، بدان‌گونه که مطلقاً یک و با خویشتن برابر است، یعنی دانشِ مطلق، باید ادراک شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner ist klar, dass es eine solche absolute Anschauungdes absoluten Wissens geben und dem zufolge die angekün-digte Realerklärung des letzteren möglich seyn muss, wenn esüberhaupt eine Wissenschaftslehre geben soll. Denn in derAnschauung, in welcher diese besteht, soll die Vernunft, oderdas Wissen durchaus mit Einem Blicke aufgefasst werden. Aberdas besondere Wissen lässt sich nicht mit Einem, sondern nurmit besonderen, und unter sich verschiedenen Blicken auffas-sen. Sonach müsste das Wissen, sowie es schlechthin Einsund sich selbst gleich ist, d. h. das absolute Wissen, aufge-fasst werden.",
+    "terms_used": [
+      "شهود",
+      "دانشِ مطلق",
+      "آموزهٔ دانش",
+      "عقل"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p00048",
@@ -732,8 +740,13 @@
     "work": "FSW2",
     "edition_ref": "S. 16",
     "de": "In der Beschreibung selbst bedienen wir uns folgenderHinleitung. Denke sich der Leser zuvörderst das Absolute,schlechthin als solches, sowie oben sein Begriff bestimmt wor-den. Er wird finden, behaupten wir, dass er es nur unterfolgenden zwei Merkmalen denken könne, theils, dass es seyschlechthin, was es sey, auf und in sich selbst ruhe durchausohne Wandel und Wanken, fest, vollendet und in sich geschlos-sen, theils, dass es sey, was es sey, schlechthin weil es sey, vonsich selbst, und durch sich selbst, ohne allen fremden Einfluss,indem neben dem Absoluten gar kein Fremdes übrig bleibt,sondern alles, was nicht das Absolute selbst ist, verschwindet.(Es kann seyn, dass diese Duplicität der Merkmale, mit wel-cher wir das Absolute fassen, und es anders gar nicht fassen der Wissenschaftslehre. 17 können, welche dem Absoluten gegenüber allerdings sonder-bar scheint, selbst Resultat unseres Denkens, also eben einesWissens ist, welches wir vorläufig unentschieden lassen müssen.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "در خودِ توصیف، ما از این تمهیدِ مقدماتی بهره می‌گیریم. خواننده پیش از هر چیز امرِ مطلق را، مطلقاً به مثابهٔ چنین امری، بدان‌سان که مفهومِ آن در بالا تعیین شد، در اندیشه آورد. ما مدعی هستیم که او درخواهد یافت که تنها تحتِ دو مشخصه می‌تواند آن را بیندیشد: از سویی، اینکه آن [امر] مطلقاً باشد آنچه هست، بر و در خود سراپا بدون دگرگونی و تزلزل بیاساید، استوار، کامل و در خود فروبسته باشد؛ و از سوی دیگر، اینکه آن باشد آنچه هست، مطلقاً از آن رو که هست، از خود و به واسطهٔ خود، بدون هرگونه تأثیرِ بیگانه، چندان که در کنارِ امرِ مطلق اصلاً هیچ امرِ بیگانه‌ای باقی نمی‌ماند، بلکه هر آنچه خودِ امرِ مطلق نیست، ناپدید می‌گردد. (شاید این دوگانگیِ مشخصه‌ها که ما با آن امرِ مطلق را ادراک می‌کنیم، و به‌گونه‌ای دیگر اصلاً نمی‌توانیم آن را ادراک کنیم ــ امری که در برابرِ امرِ مطلق به راستی شگفت می‌نماید ــ خود حاصلِ اندیشیدنِ ما، یعنی دقیقاً حاصلِ دانشی باشد که ما موقتاً باید آن را نامتعین واگذاریم.)",
+    "status": "ai_reviewed",
+    "de_normalized": "In der Beschreibung selbst bedienen wir uns folgenderHinleitung. Denke sich der Leser zuvörderst das Absolute,schlechthin als solches, sowie oben sein Begriff bestimmt wor-den. Er wird finden, behaupten wir, dass er es nur unterfolgenden zwei Merkmalen denken könne, theils, dass es seyschlechthin, was es sey, auf und in sich selbst ruhe durchausohne Wandel und Wanken, fest, vollendet und in sich geschlos-sen, theils, dass es sey, was es sey, schlechthin weil es sey, vonsich selbst, und durch sich selbst, ohne allen fremden Einfluss,indem neben dem Absoluten gar kein Fremdes übrig bleibt,sondern alles, was nicht das Absolute selbst ist, verschwindet.(Es kann seyn, dass diese Duplicität der Merkmale, mit wel-cher wir das Absolute fassen, und es anders gar nicht fassen der Wissenschaftslehre. 17 können, welche dem Absoluten gegenüber allerdings sonder-bar scheint, selbst Resultat unseres Denkens, also eben einesWissens ist, welches wir vorläufig unentschieden lassen müssen.)",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p00049",
@@ -741,8 +754,16 @@
     "work": "FSW2",
     "edition_ref": "S. 17",
     "de": "Wir können das erstere absolutes Bestehen, ruhendes Seynu. s. w. nennen; das letztere absolutes Werden oder Freiheit.Beide Ausdrücke sollen, wie sich dies von einem ehrlichenund gründlichen Vortrage versteht, nichts mehr bezeichnen,als was in der bei dem Leser vorausgesetzten Anschauung derbeiden Merkmale des Absoluten wirklich liegt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما می‌توانیم اولی را ثباتِ مطلق، هستیِ آرام و غیره بنامیم؛ و دومی را شدنِ مطلق یا آزادی. هر دو اصطلاح، چنان‌که از یک بیانِ صادقانه و بنیادین بدیهی است، نباید بر چیزی بیش از آنچه واقعاً در شهودِ مفروضِ خواننده از دو مشخصهٔ امرِ مطلق نهفته است دلالت کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir können das erstere absolutes Bestehen, ruhendes Seinu. s. w. nennen; das letztere absolutes Werden oder Freiheit.Beide Ausdrücke sollen, wie sich dies von einem ehrlichenund gründlichen Vortrage versteht, nichts mehr bezeichnen,als was in der bei dem Leser vorausgesetzten Anschauung derbeiden Merkmale des Absoluten wirklich liegt.",
+    "terms_used": [
+      "هستی",
+      "شدن",
+      "آزادی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p00050",
@@ -750,8 +771,15 @@
     "work": "FSW2",
     "edition_ref": "S. 17",
     "de": "Nun soll das Wissen absolut seyn, als Eins, eben als sichselbst gleiches, und ewig gleich bleibendes Wissen, als Ein-heit einer und eben der höchsten Anschauung, als blosse ab-solute Qualität. Im Wissen sonach müssten die beiden obenunterschiedenen Merkmale des Absoluten, schlechthin in einan-der fallen und verschmelzen, so dass beide gar nicht mehrunterscheidbar wären; und eben in dieser absoluten Verschmel-zung würde das Wesen des Wissens, als solchen, oder das ab-solute Wissen bestehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون دانش باید مطلق باشد، به مثابهٔ یک، دقیقاً به مثابهٔ دانشی برابر با خویش و جاودانه یکسان‌ماننده، به مثابهٔ وحدتِ یک و دقیقاً همان والاترین شهود، به مثابهٔ کیفیتِ صِرفاً مطلق. بنابراین در دانش، آن دو مشخصهٔ تفکیک‌شدهٔ امرِ مطلق در بالا می‌بایست مطلقاً در یکدیگر فروافتند و درآمیزند، چندان که هر دو اصلاً دیگر تمایزپذیر نباشند؛ و ذاتِ دانش، به مثابهٔ چنین دانشی، یا دانشِ مطلق، دقیقاً در همین درآمیختگیِ مطلق قوام می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun soll das Wissen absolut seyn, als Eins, eben als sichselbst gleiches, und ewig gleich bleibendes Wissen, als Ein-heit einer und eben der höchsten Anschauung, als blosse ab-solute Qualität. Im Wissen sonach müssten die beiden obenunterschiedenen Merkmale des Absoluten, schlechthin in einan-der fallen und verschmelzen, so dass beide gar nicht mehrunterscheidbar wären; und eben in dieser absoluten Verschmel-zung würde das Wesen des Wissens, als solchen, oder das ab-solute Wissen bestehen.",
+    "terms_used": [
+      "وحدت",
+      "شهود",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p00051",
@@ -759,8 +787,17 @@
     "work": "FSW2",
     "edition_ref": "S. 17",
     "de": "Ich sage, in dem zu einer untrennbaren Einheit Verschmel-zen, und im innigsten sich Durchdringen beider, so dass beideihren Charakter der Unterscheidung in der Vereinung gänzlichaufgeben und verlieren, und als Ein Wesen, und ein durchausneues Wesen dastehen, also in einer eigentlich realen Verei-nung und wahren Organisation: keinesweges aber in einemblossen Nebeneinander sich verhalten, wodurch niemand be-greift, wie sie denn doch neben einander bestehen, und ledig-lich eine formale und negative Einheit, eine Nichtverschieden-heit entsteht, die man doch auch nur, Gott weiss aus welchemGrunde, behaupten, keinesweges aber nachweisen kann. —Nicht etwa: in irgend ein, somit schon vorausgesetztes, Wis-sen tritt ein das ruhende Seyn, und tritt ein die Freiheit, unddiese beiden treten nun in diesem Wissen zusammen, und ma-chen in dieser ihrer Vereinigung das absolute Wissen, wodurchnoch ein Wissen ausser dem absoluten Wissen, und dieses in-nerhalb des ersten gesetzt würde; sondern: jenseits alles Wis-sens, nach unserer gegenwärtigen Darstellung, treten Freiheitund Seyn zusammen, und durchdringen sich, und diese innige Durchdringung und Identificirung beider zu einem neuen We-sen giebt nun erst das Wissen, eben als Wissen, als ein ab-solutes Tale. Von der Einsicht in diesen Punct hängt allesab, und die Vernachlässigung desselben hat die neuesten Mis-verständnisse veranlasst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "می‌گویم، در درآمیختن به یک وحدتِ جدایی‌ناپذیر، و در عمیق‌ترین درون‌پوییِ این دو در یکدیگر، چندان که هر دو خصلتِ تمایزیافتگیِ خود را در این یگانگی یکسره واگذارند و از دست بدهند، و به مثابهٔ یک ذات، و ذاتی سراپا نوین پدیدار شوند، یعنی در یگانگی‌ای به‌راستی واقعی و در سازمانی حقیقی: اما به هیچ وجه در یک کنارِ هم قرار گرفتنِ صِرف، که از رهگذرِ آن هیچ‌کس درنمی‌یابد چگونه آن‌ها با این حال در کنارِ یکدیگر ثبات دارند، و صرفاً وحدتی صوری و سلبی، یک عدمِ تفاوت پدید می‌آید، که آن را نیز فقط ــ خدا می‌داند بر چه اساسی ــ ادعا می‌توان کرد، اما به هیچ وجه نمی‌توان نشان داد. ــ نه چنین که: به درونِ دانشی مفروض، هستیِ آرام وارد شود و آزادی وارد شود، و این دو اکنون در این دانش به هم پیوندند، و در این پیوندشان دانشِ مطلق را بسازند، که از رهگذرِ آن دانشی دیگر بیرون از دانشِ مطلق، و این دومی در درونِ اولی نهاده شود؛ بلکه: فراتر از هر دانشی، بر طبقِ بیانِ کنونیِ ما، آزادی و هستی به هم می‌پیوندند و درون‌پویای یکدیگر می‌شوند، و این درون‌پوییِ عمیق و یکی‌شدنِ آن دو به قالبِ یک ذاتِ نوین اکنون به‌تازگی دانش را، دقیقاً به مثابهٔ دانش، به منزلهٔ یک چنینیِ مطلق پدید می‌آورد. همه چیز به بصیرت در این نکته وابسته است، و غفلت از آن موجبِ تازه‌ترین سوءفهم‌ها شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich sage, in dem zu einer untrennbaren Einheit Verschmel-zen, und im innigsten sich Durchdringen beider, so dass beideihren Charakter der Unterscheidung in der Vereinung gänzlichaufgeben und verlieren, und als Ein Wesen, und ein durchausneues Wesen dastehen, also in einer eigentlich realen Verei-nung und wahren Organisation: keinesweges aber in einembloßen Nebeneinander sich verhalten, wodurch niemand be-greift, wie sie denn doch neben einander bestehen, und ledig-lich eine formale und negative Einheit, eine Nichtverschieden-heit entsteht, die man doch auch nur, Gott weiss aus welchemGrunde, behaupten, keinesweges aber nachweisen kann. —Nicht etwa: in irgend ein, somit schon vorausgesetztes, Wis-sen tritt ein das ruhende Sein, und tritt ein die Freiheit, unddiese beiden treten nun in diesem Wissen zusammen, und ma-chen in dieser ihrer Vereinigung das absolute Wissen, wodurchnoch ein Wissen ausser dem absoluten Wissen, und dieses in-nerhalb des ersten gesetzt würde; sondern: jenseits alles Wis-sens, nach unserer gegenwärtigen Darstellung, treten Freiheitund Sein zusammen, und durchdringen sich, und diese innige Durchdringung und Identificirung beider zu einem neuen We-sen giebt nun erst das Wissen, eben als Wissen, als ein ab-solutes Tale. Von der Einsicht in diesen Punct hängt allesab, und die Vernachlässigung desselben hat die neuesten Mis-verständnisse veranlasst.",
+    "terms_used": [
+      "وحدت",
+      "ذات",
+      "هستی",
+      "آزادی",
+      "نهاده"
+    ],
+    "review_notes": "اصلاح واژه اصطلاحی Tale (چنینی / کیفیت ماهوی برگرفته از لاتین) به «یک چنینیِ مطلق» به جای ترجمه مبهم «چنین امر مطلقی»."
   },
   {
     "id": "FSW2-p00052",
@@ -768,8 +805,15 @@
     "work": "FSW2",
     "edition_ref": "S. 18",
     "de": "Wie nun wir unseres Orts, die wir ohne Zweifel doch auchnur wissend sind, dazu kommen, scheinbar über alles Wissenhinauszugehen, und das Wissen selbst aus einem Nichtwissenzu componiren; oder mit anderen Worten, wie es mit der inunserer gegenwärtigen Beschreibung dem Leser ohne Zweifelangemutheten Anschauung des absoluten Wissens selbst, diedoch wohl auch nur ein Wissen seyn kann, sich verhalte, undwie dieselbe möglich sey — eine Möglichkeit, die schon obenals Bedingung der Möglichkeit der Wissenschaftslehre sich zeigte,— ferner, wie wir dazu kommen, diese Anschauung oder die-ses Wissen wieder als ein Nichtwissen zu setzen, wie wir dochgleichfalls gethan haben, wird in der Folge sich ergeben. Die-ses Verweisen auf die Folge aber liegt in der §. 4. 7. beschrie-benen eigenthümlichen Methode der Wissenschaftslehre. Esmangelt hier an einer Klarheit, die erst das zweite Glied überdas erste zu verbreiten hat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه اکنون ما به نوبهٔ خود، که بی‌تردید صرفاً دانا هستیم، چگونه به اینجا می‌رسیم که به ظاهر فراتر از هر دانشی رویم، و خودِ دانش را از یک نا-دانش ترکیب کنیم؛ یا به تعبیری دیگر، کار با شهودِ خودِ دانشِ مطلق، که در بیانِ کنونیِ ما بی‌تردید از خواننده انتظار می‌رود و خود نیز به هر حال می‌تواند صرفاً یک دانش باشد، به چه قرار است، و چگونه این شهود ممکن است ــ امکانی که پیش‌تر در بالا به مثابهٔ شرطِ امکانِ آموزهٔ دانش پدیدار شد ــ، افزون بر این، چگونه به اینجا می‌رسیم که این شهود یا این دانش را باز هم به مثابهٔ یک نا-دانش بنهیم، چنان‌که با این وجود انجام داده‌ایم، در ادامه پدیدار خواهد شد. اما این ارجاع به ادامه، در روشِ ویژهٔ آموزهٔ دانش نهفته است که در بند ۴. ۷. توصیف شد. در اینجا نقصی از حیثِ وضوح وجود دارد که تنها حلقهٔ دوم باید آن را بر فرازِ حلقهٔ نخست بگسترد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie nun wir unseres Orts, die wir ohne Zweifel doch auchnur wissend sind, dazu kommen, scheinbar über alles Wissenhinauszugehen, und das Wissen selbst aus einem Nichtwissenzu componiren; oder mit anderen Worten, wie es mit der inunserer gegenwärtigen Beschreibung dem Leser ohne Zweifelangemutheten Anschauung des absoluten Wissens selbst, diedoch wohl auch nur ein Wissen seyn kann, sich verhalte, undwie dieselbe möglich sey — eine Möglichkeit, die schon obenals Bedingung der Möglichkeit der Wissenschaftslehre sich zeigte,— ferner, wie wir dazu kommen, diese Anschauung oder die-ses Wissen wieder als ein Nichtwissen zu setzen, wie wir dochgleichfalls gethan haben, wird in der Folge sich ergeben. Die-ses Verweisen auf die Folge aber liegt in der §. 4. 7. beschrie-benen eigenthümlichen Methode der Wissenschaftslehre. Esmangelt hier an einer Klarheit, die erst das zweite Glied überdas erste zu verbreiten hat.",
+    "terms_used": [
+      "شهود",
+      "آموزهٔ دانش",
+      "بنهیم"
+    ],
+    "review_notes": "اصلاح خلط اصطلاحی: تصحیح ترجمه Glied به «حلقه» به جای «مؤلفه» (Moment) و تصحیح Nichtwissen به «نا-دانش»."
   },
   {
     "id": "FSW2-p00053",
@@ -777,8 +821,16 @@
     "work": "FSW2",
     "edition_ref": "S. 18",
     "de": "Uebrigens ist noch zu bemerken, dass das absolute Wis-sen hier lediglich seiner Materie nach geschildert ist. Seynund Freiheit, sagten wir, treten zusammen; sie also sind dasThätige, inwiefern hier nach einem Thätigen gefragt werdensollte, und sind thätig, inwiefern sie eben noch nicht Wissen,sondern Seyn und Freiheit sind. Wie sie sich aber durch-dringen, ihre separaten Naturen aufgeben, um zu einer einigen,zu einem Wissen sich zu vereinigen, sind sie eben gegensei-tig durch einander gebunden; denn sie sind ja nur in dieserGebundenheit Wissen, ausser derselben aber separates Seynund Freiheit, und sind nun in einem ruhigen Bestehen. Diesesnennen wir nun die Materie des absoluten Wissens oder dieabsolute Materie des Wissens. Es könnte seyn, dass diese zurabsoluten Form desselben Wissens sich gerade so verhielte,wie ruhendes Seyn zur Freiheit in der absoluten Materie selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "وانگهی هنوز باید یادآور شد که دانشِ مطلق در اینجا صرفاً بر حسبِ ماده‌اش شرح داده شده است. گفتیم هستی و آزادی به هم می‌پیوندند؛ پس آنها امرِ کنشگرند، تا جایی که در اینجا باید از یک امرِ کنشگر پرسش شود، و کنشگرند تا جایی که هنوز دانش نیستند، بلکه هستی و آزادی‌اند. اما از آنجا که درون‌پویای یکدیگر می‌شوند و سرشت‌های منفصلِ خویش را وا‌می‌نهند تا در سرشتی یگانه، در یک دانش، متحد گردند، دقیقاً از طریقِ یکدیگر مقید می‌شوند؛ زیرا آنها فقط در این مقیدبودگی دانش هستند، اما بیرون از آن، هستی و آزادیِ منفصل‌اند، و اکنون در ثباتی آرام به سر می‌برند. این را ما اکنون مادهٔ دانشِ مطلق یا مادهٔ مطلقِ دانش می‌نامیم. شاید این [ماده] نسبت به صورتِ مطلقِ همین دانش، دقیقاً همان نسبتی را داشته باشد که هستیِ آرام نسبت به آزادی در خودِ مادهٔ مطلق دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Uebrigens ist noch zu bemerken, dass das absolute Wis-sen hier lediglich seiner Materie nach geschildert ist. Seinund Freiheit, sagten wir, treten zusammen; sie also sind dasThätige, inwiefern hier nach einem Thätigen gefragt werdensollte, und sind thätig, inwiefern sie eben noch nicht Wissen,sondern Sein und Freiheit sind. Wie sie sich aber durch-dringen, ihre separaten Naturen aufgeben, um zu einer einigen,zu einem Wissen sich zu vereinigen, sind sie eben gegensei-tig durch einander gebunden; denn sie sind ja nur in dieserGebundenheit Wissen, ausser derselben aber separates Seinund Freiheit, und sind nun in einem ruhigen Bestehen. Diesesnennen wir nun die Materie des absoluten Wissens oder dieabsolute Materie des Wissens. Es könnte seyn, dass diese zurabsoluten Form desselben Wissens sich gerade so verhielte,wie ruhendes Sein zur Freiheit in der absoluten Materie selbst.",
+    "terms_used": [
+      "ماده",
+      "هستی",
+      "آزادی",
+      "صورت"
+    ],
+    "review_notes": "اصلاح Thätige به «امر کنشگر/کنشگر» برای جلوگیری از خلط با فاعل (Subjekt)."
   },
   {
     "id": "FSW2-p00054",
@@ -786,8 +838,14 @@
     "work": "FSW2",
     "edition_ref": "S. 19",
     "de": "Nicht das ruhende Seyn ist das Wissen, und ebensowenigist es die Freiheit, sagten wir, sondern das absolute sich Durch-dringen und Verschmelzen beider ist das Wissen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتیم، نه هستیِ آرام دانش است و نه آزادی نیز دانش است، بلکه درون‌پویی و درآمیختگیِ مطلقِ این دو همان دانش است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nicht das ruhende Sein ist das Wissen, und ebensowenigist es die Freiheit, sagten wir, sondern das absolute sich Durch-dringen und Verschmelzen beider ist das Wissen.",
+    "terms_used": [
+      "هستی",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح خطای ترجمه تحت‌اللفظی و گمراه‌کننده ebensowenig از «نه به همان اندازه» به «و نه... نیز»."
   },
   {
     "id": "FSW2-p00055",
@@ -795,8 +853,14 @@
     "work": "FSW2",
     "edition_ref": "S. 19",
     "de": "Sonach ist eben das sich Durchdringen, ganz davon abge-sehen, was sich durchdringe, die absolute Form des Wissens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بر این اساس، دقیقاً همین درون‌پویی، کاملاً صرف‌نظر از اینکه چه چیزی در حال درون‌پویی است، صورتِ مطلقِ دانش است.",
+    "status": "ai_draft",
+    "de_normalized": "Sonach ist eben das sich Durchdringen, ganz davon abge-sehen, was sich durchdringe, die absolute Form des Wissens.",
+    "terms_used": [
+      "Form",
+      "Wissen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00056",
@@ -804,8 +868,16 @@
     "work": "FSW2",
     "edition_ref": "S. 19",
     "de": "Das Wissen ist ein für sich und in sich Seyn, und in sichWohnen und Walten und Schalten. Dieses Fürsichseyn ebenist der lebendige Lichtzustand, und die Quelle aller Erschei-nungen im Lichte, das substantielle innere Sehen, schlechthinals solches. Es ist nicht die Aufgabe die, dass du bedenkensollest, du wissest von dem Gegenstande, und nun dein Be-wusstseyn (eben vom Gegenstande) als ein subjectives, undden Gegenstand, als ein objectives, begreifest, sondern dassdu innigst lebendig erfassest, beides sey Eins, und sey einsich Durchdringen: und erst hinterher, und zufolge dieses Durch-dringens mögest du auch beides unterscheiden. Du sollst sienicht bloss nach ihrer Trennung wieder zusammenknüpfen, wiemit einem Faden, den du nirgends herzunehmen weisst, son-dern du sollst begreifen, dass sie organisch ineinander unddurcheinander verschmolzen sind, damit du nur erst sie tren-nen könnest.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دانش، هستی‌ای برای خود و در خود، و در خود سُکنی گزیدن و حکم راندن و کارسازی کردن است. دقیقاً همین هستیِ برای خود، وضعیتِ زندهٔ نور و سرچشمهٔ تمامیِ پدیدارها در نور است، دیدنِ جوهریِ درونی، مطلقاً چونان خودِ آن. تکلیف این نیست که تو تأمل کنی که از اُبژه آگاهی داری، و اکنون خودآگاهی‌ات (دقیقاً از اُبژه) را چونان امری سوبژکتیو، و اُبژه را چونان امری اوبژکتیو درک کنی؛ بلکه این است که در درونی‌ترین و زنده‌ترین وجه دریابی که هر دو یکی هستند و یک درون‌پویی‌اند: و تنها پس از آن، و بر اثرِ این درون‌پویی است که بتوانی آن دو را از یکدیگر تمیز دهی. تو نباید آن‌ها را صرفاً پس از جدایی‌شان دوباره به هم پیوند بزنی، گویی با نخی که نمی‌دانی از کجا باید بیاوری، بلکه باید درک کنی که آن‌ها به نحوی اندام‌وار در یکدیگر و از طریق یکدیگر درآمیخته‌اند، تا اصلاً بتوانی نخست آن‌ها را از هم جدا کنی.",
+    "status": "ai_draft",
+    "de_normalized": "Das Wissen ist ein für sich und in sich Sein, und in sichWohnen und Walten und Schalten. Dieses Fürsichsein ebenist der lebendige Lichtzustand, und die Quelle aller Erschei-nungen im Lichte, das substantielle innere Sehen, schlechthinals solches. Es ist nicht die Aufgabe die, dass du bedenkensollest, du wissest von dem Gegenstande, und nun dein Be-wusstseyn (eben vom Gegenstande) als ein subjectives, undden Gegenstand, als ein objectives, begreifest, sondern dassdu innigst lebendig erfassest, beides sey Eins, und sey einsich Durchdringen: und erst hinterher, und zufolge dieses Durch-dringens mögest du auch beides unterscheiden. Du sollst sienicht bloss nach ihrer Trennung wieder zusammenknüpfen, wiemit einem Faden, den du nirgends herzunehmen weisst, son-dern du sollst begreifen, dass sie organisch ineinander unddurcheinander verschmolzen sind, damit du nur erst sie tren-nen könnest.",
+    "terms_used": [
+      "Fürsichseyn",
+      "Licht",
+      "Seyn",
+      "Wissen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00057",
@@ -813,8 +885,13 @@
     "work": "FSW2",
     "edition_ref": "S. 19",
     "de": "Oder, denke nochmals das Absolute, so wie es oben be-schrieben worden. Es ist schlechthin, was es ist, und ist die-ses schlechthin, weil es ist. Aber dadurch ist ihm noch im-mer kein Auge eingesetzt, und wenn du nun fragest, für wenes sey, welche Frage du sehr natürlich erheben kannst, sieauch ohne weiteres verstehst, wenn sie durch einen anderenerhoben wird, so magst du dich nur nach einem Auge ausserihm umsehen; und wenn wir dir dieses Auge auch in der Thatschenken wollten, wie wir doch nicht können, so wirst du fer-ner die Verbindung desselben mit jenem Absoluten nimmer er-klären, sondern sie nur in den Tag hinein behaupten. Aberdieses Auge liegt nicht ausser ihm, sondern in ihm, und isteben das lebendige sich Durchdringen der Absolutheit selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "یا اینکه، دیگر بار امر مطلق را بیندیش، بدان‌سان که در بالا توصیف شد. آن مطلقاً همان است که هست، و این است مطلقاً به این دلیل که هست. اما بدین‌طریق هنوز هیچ چشمی در آن کار گذاشته نشده است، و اگر اکنون بپرسی که آن برای چه کسی هست—پرسشی که می‌توانی بسیار طبیعی پیش بکشی، و اگر توسط دیگری نیز پیش کشیده شود بی‌درنگ آن را می‌فهمی—آنگاه چه بسا فقط به دنبال چشمی بیرون از آن بگردی؛ و اگر ما نیز در واقع می‌خواستیم این چشم را به تو ببخشیم، کاری که هرگز نمی‌توانیم کرد، تو فراتر از آن پیوندِ این چشم را با آن امر مطلق هرگز تبیین نخواهی کرد، بلکه فقط بی‌بنیاد و دلبخواهی بر آن ادعا خواهی ورزید. اما این چشم در بیرون از آن جای ندارد، بلکه در درونِ آن است، و دقیقاً همان درون‌پوییِ زندهٔ خودِ مطلق‌بودگی است.",
+    "status": "ai_draft",
+    "de_normalized": "Oder, denke nochmals das Absolute, so wie es oben be-schrieben worden. Es ist schlechthin, was es ist, und ist die-ses schlechthin, weil es ist. Aber dadurch ist ihm noch im-mer kein Auge eingesetzt, und wenn du nun fragest, für wenes sey, welche Frage du sehr natürlich erheben kannst, sieauch ohne weiteres verstehst, wenn sie durch einen anderenerhoben wird, so magst du dich nur nach einem Auge ausserihm umsehen; und wenn wir dir dieses Auge auch in der Thatschenken wollten, wie wir doch nicht können, so wirst du fer-ner die Verbindung desselben mit jenem Absoluten nimmer er-klären, sondern sie nur in den Tag hinein behaupten. Aberdieses Auge liegt nicht ausser ihm, sondern in ihm, und isteben das lebendige sich Durchdringen der Absolutheit selbst.",
+    "terms_used": [
+      "Seyn"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00058",
@@ -822,8 +899,16 @@
     "work": "FSW2",
     "edition_ref": "S. 19",
     "de": "Die Wissenschaftslehre hat dieses absolute sich selbst in sich selbst Durchdringen und für sich selbst Seyn mit dem ei-nigen Worte in der Sprache, welches sie ausdrückend fand,dem der Ichheit bezeichnet. Aber wessen innerem Auge nuneinmal die Freiheit mangelt, von allem Anderen ab, und aufsich selbst sich zu kehren, dem helfen keine Hinleitungen, undkeine noch so passenden Ausdrücke, die er nur in einem ver-kehrten Sinne, zu seiner eigenen noch grösseren Verwirrung,versteht. Er ist innerlich blind, und muss es bleiben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آموزهٔ دانش این درون‌پوییِ مطلقِ خود در خود و هستیِ برای خود را با یگانه واژه‌ای در زبان که آن را بیانگرِ این امر یافت، یعنی با واژهٔ «من‌بودگی» نامید. اما آن‌کس که چشم درونش فاقد آزادی برای روی‌گرداندن از هر چیز دیگر و روی‌آوردن به خویشتن است، هیچ راهنمایی و هیچ تعبیری، هرچقدر هم که مناسب باشد، به کارش نمی‌آید، تعابیری که او فقط در معنایی واژگونه و برای سردرگمیِ حتی بیشترِ خویش آن‌ها را می‌فهمد. او از درون نابیناست و باید نابینا باقی بماند.",
+    "status": "ai_draft",
+    "de_normalized": "Die Wissenschaftslehre hat dieses absolute sich selbst in sich selbst Durchdringen und für sich selbst Sein mit dem ei-nigen Worte in der Sprache, welches sie ausdrückend fand,dem der Ichheit bezeichnet. Aber wessen innerem Auge nuneinmal die Freiheit mangelt, von allem Anderen ab, und aufsich selbst sich zu kehren, dem helfen keine Hinleitungen, undkeine noch so passenden Ausdrücke, die er nur in einem ver-kehrten Sinne, zu seiner eigenen noch grösseren Verwirrung,versteht. Er ist innerlich blind, und muss es bleiben.",
+    "terms_used": [
+      "Freiheit",
+      "Fürsichsein",
+      "Ich",
+      "Wissenschaftslehre"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00059",
@@ -831,8 +916,20 @@
     "work": "FSW2",
     "edition_ref": "S. 20",
     "de": "Besteht, wie aus dem eben Gesagten einleuchtet, in die-sem Fürsichseyn das eigentliche innere Wesen des Wissens,als eines solchen (als eines Lichtzustandes und Sehens): sobesteht das Wesen des Wissens eben in einer Form (einer Formdes Seyns und der Freiheit, nemlich ihrem absoluten sichDurchdringen), und alles Wissen ist seinem Wesen nach for-mal. Dagegen erscheint dasjenige, was wir (§. praec.) dieabsolute Materie des Wissens nannten, und was wohl über-haupt die absolute Materie als Materie bleiben dürfte, hier, wodem Wissen selbst sein selbstständiges Wesen gegeben ist, alseine Form, nemlich des Wissens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر، همان‌گونه که از آنچه هم‌اکنون گفته شد آشکار می‌گردد، ذاتِ درونیِ راستینِ دانش، چونان خودِ آن (چونان یک وضعیت نور و دیدن)، در این هستیِ برای خود بنیاد داشته باشد؛ پس ذاتِ دانش دقیقاً در یک صورت (صورتی از هستی و آزادی، یعنی درون‌پوییِ مطلقِ آن‌ها) بنیاد دارد، و سراسرِ دانش بنا بر ذاتِ خود، صوری است. در برابر، آنچه ما در بند پیشین مادهٔ مطلقِ دانش نامیدیم، و آنچه به احتمال زیاد اساساً باید چونان ماده، مادهٔ مطلق بماند، در اینجا که به خودِ دانش ذاتِ مستقلش داده شده است، چونان یک صورت، یعنی صورتِ دانش، پدیدار می‌گردد.",
+    "status": "ai_draft",
+    "de_normalized": "Besteht, wie aus dem eben Gesagten einleuchtet, in die-sem Fürsichsein das eigentliche innere Wesen des Wissens,als eines solchen (als eines Lichtzustandes und Sehens): sobesteht das Wesen des Wissens eben in einer Form (einer Formdes Seins und der Freiheit, nemlich ihrem absoluten sichDurchdringen), und alles Wissen ist seinem Wesen nach for-mal. Dagegen erscheint dasjenige, was wir (§. praec.) dieabsolute Materie des Wissens nannten, und was wohl über-haupt die absolute Materie als Materie bleiben dürfte, hier, wodem Wissen selbst sein selbstständiges Wesen gegeben ist, alseine Form, nemlich des Wissens.",
+    "terms_used": [
+      "Form",
+      "Freiheit",
+      "Fürsichsein",
+      "Licht",
+      "Sein",
+      "Stoff",
+      "Wesen",
+      "Wissen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00060",
@@ -840,8 +937,14 @@
     "work": "FSW2",
     "edition_ref": "S. 20",
     "de": "Das Wissen ist absolut, was es ist, und weil es ist. Dennerst mit dem Verschmelzen und Verströmen des Separaten,ganz davon abgesehen, was dieses Separate sey, keineswegesaber etwa mit dem Separaten, als solchem, entsteht ein Wis-sen. Dieses kann nun, als Wissen, nicht aus sich selbst her-ausgehen, wodurch es ja eben aufhörte, ein Wissen zu seyn;es kann für dasselbe nichts seyn ausser ihm selbst. Es istdaher für sich absolut und ergreift sich selbst und hebt an,als eigentliches formales Wissen, wie es §. praec. beschriebenist, als Lichtzustand und Sehen, nur, inwiefern es absolut ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دانش، به‌گونه‌ای مطلق همان است که هست، و از آن‌رو که هست. زیرا تنها با درآمیختن و فروریختنِ امرِ جداگانه، کاملاً صرف‌نظر از اینکه این امرِ جداگانه چه باشد، و به‌هیچ‌وجه با امرِ جداگانه چونان خودِ آن، دانشی پدید می‌آید. این دانش اکنون، در مقامِ دانش، نمی‌تواند از خویشتن فراتر رود، چرا که بدین‌وسیله دقیقاً از دانش‌بودن بازمی‌ایستاد؛ برای آن هیچ چیزی در بیرون از خودش نمی‌تواند باشد. ازاین‌رو برای خود مطلق است و خود را فرامی‌گیرد و چونان دانشِ صوریِ اصیل، بدان‌سان که در بند پیشین توصیف شد، چونان وضعیت نور و دیدن، آغاز می‌شود، تنها تا بدان‌جا که مطلق است.",
+    "status": "ai_draft",
+    "de_normalized": "Das Wissen ist absolut, was es ist, und weil es ist. Dennerst mit dem Verschmelzen und Verströmen des Separaten,ganz davon abgesehen, was dieses Separate sey, keineswegesaber etwa mit dem Separaten, als solchem, entsteht ein Wis-sen. Dieses kann nun, als Wissen, nicht aus sich selbst her-ausgehen, wodurch es ja eben aufhörte, ein Wissen zu seyn;es kann für dasselbe nichts seyn ausser ihm selbst. Es istdaher für sich absolut und ergreift sich selbst und hebt an,als eigentliches formales Wissen, wie es §. praec. beschriebenist, als Lichtzustand und Sehen, nur, inwiefern es absolut ist.",
+    "terms_used": [
+      "Licht",
+      "Wissen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00061",
@@ -849,8 +952,15 @@
     "work": "FSW2",
     "edition_ref": "S. 20",
     "de": "Nun aber ist es, wie gesagt, als Wissen, nur Verströmungund Verschmelzung eines Separaten zur Einheit; und wohl-gemerkt, diese Einheit ist in sich selbst, und ihrem Wesennach, was für andere Einheiten es auch noch sonst gebenmöchte, Verschmelzung des Separaten, und schlechthin keinanderer Act der Einheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اکنون، همان‌گونه که گفته شد، دانش در مقامِ دانش، تنها فروریختن و درآمیختنِ امری جداگانه به سوی وحدت است؛ و باید به نیکی توجه داشت که این وحدت در خود و بنا بر ذاتش، هر وحدتِ دیگری که علاوه بر این ممکن است وجود داشته باشد، درآمیختگیِ امرِ جداگانه است و مطلقاً هیچ کنشِ دیگری از وحدت نیست.",
+    "status": "ai_draft",
+    "de_normalized": "Nun aber ist es, wie gesagt, als Wissen, nur Verströmungund Verschmelzung eines Separaten zur Einheit; und wohl-gemerkt, diese Einheit ist in sich selbst, und ihrem Wesennach, was für andere Einheiten es auch noch sonst gebenmöchte, Verschmelzung des Separaten, und schlechthin keinanderer Act der Einheit.",
+    "terms_used": [
+      "Einheit",
+      "Wesen",
+      "Wissen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00062",
@@ -858,8 +968,15 @@
     "work": "FSW2",
     "edition_ref": "S. 21",
     "de": "Nun hebt alles Wissen mit dieser, also charakterisirtenEinheit an, worin ja die Absolutheit seines Wesens besteht;und kann sich derselben nie entledigen, noch aus ihr heraus-gehen, ohne sich selbst zu vernichten. Soweit sich daher dasWissen erstreckt, erstreckt sich diese Einheit, und das Wissenkann schlechthin nie auf eine Einheit kommen, die etwas An-deres sey, als eine Einheit des Separaten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون تمامیِ دانش با این وحدتِ این‌چنین مشخص‌شده آغاز می‌شود، وحدتی که مطلق‌بودگیِ ذاتش در آن نهفته است؛ و هرگز نمی‌تواند خود را از این وحدت رها سازد یا از آن فراتر رود، مگر آنکه خود را نابود کند. بنابراین تا آنجا که دانش گسترش می‌یابد، این وحدت گسترش می‌یابد، و دانش مطلقاً هرگز نمی‌تواند به وحدتی دست یابد که چیزی جز وحدتِ امرِ جداگانه باشد.",
+    "status": "ai_draft",
+    "de_normalized": "Nun hebt alles Wissen mit dieser, also charakterisirtenEinheit an, worin ja die Absolutheit seines Wesens besteht;und kann sich derselben nie entledigen, noch aus ihr heraus-gehen, ohne sich selbst zu vernichten. Soweit sich daher dasWissen erstreckt, erstreckt sich diese Einheit, und das Wissenkann schlechthin nie auf eine Einheit kommen, die etwas An-deres sey, als eine Einheit des Separaten.",
+    "terms_used": [
+      "Einheit",
+      "Wesen",
+      "Wissen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00063",
