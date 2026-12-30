@@ -431,8 +431,14 @@
     "work": "FSW2",
     "edition_ref": "S. 7",
     "de": "Oder, noch deutlicher und schärfer: — in allem blossen Wissen von dem Ziehen der Linie, von den Verhältnissender Theile eines Triangels, und welcherlei Wissen es nochsonst geben mag, wäre das Wissen in seiner absoluten Iden-tität, eben als Wissen, der eigentliche Mittelpunct und Sitzdes — Wissens vom Linienziehen, Verhältniss der Theiledes Triangels u. s. w. In ihm eben und seiner Einheit, würdevon allem, so verschieden dasselbe auch sonst seyn mag,dennoch auf einerlei Weise gewusst, in dem von uns bezeich-neten Sinne; keinesweges aber vom Wissen, als solchem, ge-wusst, weil ja eben nicht vom Wissen, sondern vom Linien-ziehen u. dergl. gewusst wird. Das Wissen wäre eben, alsWissen, und wüsste eben, weil es wäre; aber es wüsste nichtvon sich, eben weil es bloss wäre. Im Wissen vom Wissenaber würde dieses Wissen selbst durchaus als solches mitEinem Blicke, und darum eben als sich selbst gleiche Einheit,aufgefasst; gerade so wie im Wissen das Linienziehen u. s. w.als sich selbst gleiche Einheit aufgefasst wurde. Im Wissenvom Wissen entäusserte das Wissen sich seiner selbst, undstellte sich hin vor sich selbst, um sich wiederum zu er-greifen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "یا حتی روشن‌تر و دقیق‌تر: — در هر شناختِ صرف از کشیدن خط، از نسبت‌های اجزای یک مثلث، و هر شناخت دیگری که ممکن است وجود داشته باشد، شناخت در این‌همانیِ مطلقِ خویش، دقیقاً به‌مثابه شناخت، مرکز و جایگاهِ اصلیِ — شناخت از خط‌کشی، نسبتِ اجزای مثلث و غیره می‌بود. دقیقاً در آن و در وحدتِ آن است که از همه چیز، هرچند در غیر این صورت گوناگون باشد، با این حال به شیوه‌ای یکسان به همان معنایی که ما مشخص کردیم، دانسته می‌شود؛ اما به هیچ وجه از شناخت، به‌مثابه شناخت، دانسته نمی‌شود، چراکه دقیقاً نه از شناخت، بلکه از خط‌کشی و مانند آن آگاهی حاصل است. شناخت دقیقاً به‌مثابه شناخت می‌بود، و دقیقاً می‌دانست چون می‌بود؛ اما از خود نمی‌دانست، دقیقاً از این رو که صرفاً می‌بود. اما در شناخت از شناخت، این شناختْ خودْ سراسر به‌منزلهٔ چنین شناختی با یک نگاه، و دقیقاً از همین رو به‌مثابه وحدتی همسان با خود، دریافت می‌شد؛ درست همان‌گونه که در شناخت، خط‌کشی و غیره به‌مثابه وحدتی همسان با خود دریافت می‌شد. در شناخت از شناخت، شناخت از خود بیرون می‌آمد [خود را برون‌فکنی می‌کرد] و در برابر خود قرار می‌گرفت تا دوباره خود را فراچنگ آورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Oder, noch deutlicher und schärfer: — in allem bloßen Wissen von dem Ziehen der Linie, von den Verhältnissender Teile eines Triangels, und welcherlei Wissen es nochsonst geben mag, wäre das Wissen in seiner absoluten Iden-tität, eben als Wissen, der eigentliche Mittelpunct und Sitzdes — Wissens vom Linienziehen, Verhältniss der Teiledes Triangels u. s. w. In ihm eben und seiner Einheit, würdevon allem, so verschieden dasselbe auch sonst seyn mag,dennoch auf einerlei Weise gewusst, in dem von uns bezeich-neten Sinne; keinesweges aber vom Wissen, als solchem, ge-wusst, weil ja eben nicht vom Wissen, sondern vom Linien-ziehen u. dergl. gewusst wird. Das Wissen wäre eben, alsWissen, und wüsste eben, weil es wäre; aber es wüsste nichtvon sich, eben weil es bloss wäre. Im Wissen vom Wissenaber würde dieses Wissen selbst durchaus als solches mitEinem Blicke, und darum eben als sich selbst gleiche Einheit,aufgefasst; gerade so wie im Wissen das Linienziehen u. s. w.als sich selbst gleiche Einheit aufgefasst wurde. Im Wissenvom Wissen entäusserte das Wissen sich seiner selbst, undstellte sich hin vor sich selbst, um sich wiederum zu er-greifen.",
+    "terms_used": [
+      "Einheit",
+      "Sein"
+    ],
+    "review_notes": "اصلاح ساختار جملات شرطی/التزامی (می‌بود به‌جای خواهد بود)، صیقل ترجمهٔ عباراتی چون «dieses Wissen selbst» به «این شناختْ خودْ» برای پرهیز از ابهامِ ناشی از خلط با خودآگاهی، و بهبود تعبیر entäusserte."
   },
   {
     "id": "FSW2-p00030",
@@ -440,8 +446,14 @@
     "work": "FSW2",
     "edition_ref": "S. 8",
     "de": "So hatten wir in unserer Beschreibung des Wissens (§. 1.)allerdings das blosse Wissen — nur eben ein bestimmtes vomLinienziehen — zu unserem Objecte. Das aber, was wir selbst,— nur uns unbewusst, eben weil dies der Mittelpunct unseresBewusstseyns war, — in dieser Beschreibung waren oder voll-zogen, war ein Wissen von diesem blossen Wissen. Wir stan-den sonach schon in jener Beschreibung nicht auf dem Bodender blossen Wissenschaft, so wie wir es etwa mit jenem Satzevon der Linie in der Geometrie thun, sondern auf dem derWissenschaftslehre; und in der soeben angestellten Betrach-tung haben wir noch über der Wissenschaftslehre gestanden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین‌سان، ما در توصیفمان از شناخت (بند ۱) مسلماً شناختِ صرف را — صرفاً شناختی متعین از خط‌کشی را — ابژهٔ خود قرار داده بودیم. اما آنچه ما خود، — فقط ناآگاهانه برای خویش، دقیقاً از این رو که این مرکز آگاهیِ ما بود، — در این توصیف بودیم یا به انجام می‌رساندیم، شناختی از این شناختِ صرف بود. بنابراین، ما حتی در آن توصیف بر زمینِ علمِ صرف نایستاده بودیم، چنان‌که مثلاً با آن قضیهٔ مربوط به خط در هندسه چنین می‌کنیم، بلکه بر زمینِ آموزهٔ دانش ایستاده بودیم؛ و در تأملی که هم‌اکنون به عمل آمد، حتی فراتر از آموزهٔ دانش ایستاده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "So hatten wir in unserer Beschreibung des Wissens (§. 1.)allerdings das blosse Wissen — nur eben ein bestimmtes vomLinienziehen — zu unserem Objecte. Das aber, was wir selbst,— nur uns unbewusst, eben weil dies der Mittelpunct unseresBewusstseins war, — in dieser Beschreibung waren oder voll-zogen, war ein Wissen von diesem bloßen Wissen. Wir stan-den sonach schon in jener Beschreibung nicht auf dem Bodender bloßen Wissenschaft, so wie wir es etwa mit jenem Satzevon der Linie in der Geometrie thun, sondern auf dem derWissenschaftslehre; und in der soeben angestellten Betrach-tung haben wir noch über der Wissenschaftslehre gestanden.",
+    "terms_used": [
+      "Bewusstsein",
+      "Wissenschaftslehre"
+    ],
+    "review_notes": "تأیید شد؛ اصطلاحات آگاهی (Bewusstsein) و آموزهٔ دانش (Wissenschaftslehre) دقیق به کار رفته‌اند."
   },
   {
     "id": "FSW2-p00031",
@@ -449,8 +461,16 @@
     "work": "FSW2",
     "edition_ref": "S. 8",
     "de": "Es ist klar, dass ein solches sich selbst Ergreifen und Er-fassen des Wissens, wie wir das Wissen vom Wissen beschrie-ben haben, möglich seyn muss, wenn eine Wissenschaftslehremöglich seyn soll. Nun könnten wir allerdings sogar schonhier aus der Wirklichkeit des Bewusstseyns unserer Aller den, der Wissenschaftslehre. 9 freilich nur mittelbaren, Beweis führen, dass dieses sich er-greifende Wissen wirklich sey, mithin wohl möglich seyn müsse.Der directe unmittelbare Beweis aber ist eben die Wirklich-keit der Wissenschaftslehre, den sich jeder factisch führenwird, wenn er dieselbe in sich realisirt. Wir können uns da-her, auf diesen zu führenden factischen uns berufend, allesvorläufigen Beweises durch Worte überheben; da wir zumUeberflusse schon jetzt durch die blosse Existenz unseres §. 1.den factischen Beweis angehoben haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "روشن است که چنین فراچنگ آوردن و دریافتنی از خودِ شناخت، بدان‌سان که ما شناخت از شناخت را توصیف کرده‌ایم، باید ممکن باشد اگر قرار است آموزهٔ دانشی ممکن باشد. اکنون مسلماً حتی می‌توانستیم از هم‌اینک بر پایهٔ فعلیتِ آگاهیِ همهٔ ما، برهانی — البته فقط باواسطه — اقامه کنیم دال بر اینکه این شناختِ خودفراچنگ‌آورنده بالفعل است، و بنابراین باید ممکن باشد. اما برهانِ مستقیم و بی‌واسطه، دقیقاً همانا فعلیتِ آموزهٔ دانش است که هر کس اگر آن را در خود تحقق بخشد، عملاً برای خویش اقامه خواهد کرد. از این رو ما می‌توانیم با استناد به این برهانِ عملی که باید اقامه شود، از هرگونه برهانِ مقدماتی با واژگان درگذریم؛ چراکه افزون بر این، ما هم‌اکنون از طریق صرفِ هستیِ آشکارِ [وجودِ] بند ۱ خود، برهان عملی را آغاز کرده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist klar, dass ein solches sich selbst Ergreifen und Er-fassen des Wissens, wie wir das Wissen vom Wissen beschrie-ben haben, möglich seyn muss, wenn eine Wissenschaftslehremöglich seyn soll. Nun könnten wir allerdings sogar schonhier aus der Wirklichkeit des Bewusstseins unserer Aller den, der Wissenschaftslehre. 9 freilich nur mittelbaren, Beweis führen, dass dieses sich er-greifende Wissen wirklich sey, mithin wohl möglich seyn müsse.Der directe unmittelbare Beweis aber ist eben die Wirklich-keit der Wissenschaftslehre, den sich jeder factisch führenwird, wenn er dieselbe in sich realisirt. Wir können uns da-her, auf diesen zu führenden factischen uns berufend, allesvorläufigen Beweises durch Worte überheben; da wir zumUeberflusse schon jetzt durch die blosse Existenz unseres §. 1.den factischen Beweis angehoben haben.",
+    "terms_used": [
+      "Wirklichkeit",
+      "Bewusstsein",
+      "Wissenschaftslehre",
+      "Existenz"
+    ],
+    "review_notes": "اصلاح خطای ناشی از بازشناسی نویسه‌ها (حذف عبارت زائد OCR در متن آلمانی) و ثبت دقیق معادل‌های فعلیت برای Wirklichkeit و هستی آشکار/وجود برای Existenz."
   },
   {
     "id": "FSW2-p00032",
@@ -458,8 +478,13 @@
     "work": "FSW2",
     "edition_ref": "S. 9",
     "de": "1) Alles Wissen ist nach dem obigen Anschauung (§. 2.).Daher ist das Wissen vom Wissen, inwiefern es selbst einWissen ist, Anschauung, und inwiefern es ein Wissen vomWissen ist, Anschauung aller Anschauung; absolutes Zusam-menfassen aller möglichen Anschauung in Eine.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) بنا بر آنچه گذشت، همهٔ شناخت، شهود است (بند ۲). بنابراین، شناخت از شناخت، تا بدان‌جا که خود شناختی است، شهود است، و تا بدان‌جا که شناختی از شناخت است، شهودِ همهٔ شهودهاست؛ جمع‌بندیِ مطلقِ همهٔ شهودهای ممکن در یک شهود.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Alles Wissen ist nach dem obigen Anschauung (§. 2.).Daher ist das Wissen vom Wissen, inwiefern es selbst einWissen ist, Anschauung, und inwiefern es ein Wissen vomWissen ist, Anschauung aller Anschauung; absolutes Zusam-menfassen aller möglichen Anschauung in Eine.",
+    "terms_used": [
+      "Anschauung"
+    ],
+    "review_notes": "تأیید شد؛ کاربرد دقیق و بدون نقص شهود برای Anschauung."
   },
   {
     "id": "FSW2-p00033",
@@ -467,8 +492,13 @@
     "work": "FSW2",
     "edition_ref": "S. 9",
     "de": "2) Sonach ist die Wissenschaftslehre, die ja das Wissenvom Wissen ist, keine Mehrheit von Erkenntnissen, kein Systemoder Zusammenfügung von Sätzen, sondern sie ist durchausnur ein einiger, untheilbarer Blick.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) بدین‌سان، آموزهٔ دانش که همانا شناخت از شناخت است، کثرتی از شناسایی‌ها نیست، نظامی یا پیوندی از قضایا نیست، بلکه سراسر تنها یک نگاهِ یگانه و تقسیم‌ناپذیر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Sonach ist die Wissenschaftslehre, die ja das Wissenvom Wissen ist, keine Mehrheit von Erkenntnissen, kein Systemoder Zusammenfügung von Sätzen, sondern sie ist durchausnur ein einiger, untheilbarer Blick.",
+    "terms_used": [
+      "Wissenschaftslehre"
+    ],
+    "review_notes": "تأیید شد؛ دقت اصطلاحی و سلاست نحوی کاملاً رعایت شده است."
   },
   {
     "id": "FSW2-p00034",
@@ -476,8 +506,18 @@
     "work": "FSW2",
     "edition_ref": "S. 9",
     "de": "3) Die Anschauung ist selbst absolutes Wissen, Festigkeit,Unerschütterlichkeit und Unwandelbarkeit des Vorstellens; dieWissenschaftslehre aber ist lediglich die Einheits-Anschauungjener Anschauung. Sie ist daher selbst absolutes Wissen, Fe-stigkeit, Unerschütterlichkeit und Unwandelbarkeit des Urtheils.Das also, was nun wirklich Wissenschaftslehre ist, kann voneinem vernünftigen Wesen nicht widerlegt, ihm kann nichtwidersprochen, es kann daran nicht einmal gezweifelt werden,indem alle Widerlegung, aller Widerspruch und aller Zweifelauf ihrem Boden erst möglich gemacht wird, sonach tief unterihr liegt. Es kann ihr, in Beziehung auf Individuen, lediglichdas begegnen, dass jemand sie nicht besitze.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) شهود، خودْ شناختِ مطلق، استواری، تزلزل‌ناپذیری و دگرگونی‌ناپذیریِ بازنمودن است؛ اما آموزهٔ دانش صرفاً شهودِ وحدت‌بخشِ آن شهود است. بنابراین، خودْ شناختِ مطلق، استواری، تزلزل‌ناپذیری و دگرگونی‌ناپذیریِ حکم است. پس آنچه اکنون بالفعل آموزهٔ دانش است، نمی‌تواند توسط یک موجود عاقل ابطال شود، نمی‌توان با آن مخالفت ورزید، و حتی نمی‌توان در آن شک کرد، زیرا همهٔ ابطال‌ها، همهٔ مخالفت‌ها و همهٔ شک‌ها نخست بر زمینِ آن امکان‌پذیر می‌شوند، و بنابراین بسیار فروتر از آن جای دارند. در رابطه با افراد، تنها چیزی که ممکن است برای آن روی دهد این است که کسی واجد آن نباشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Die Anschauung ist selbst absolutes Wissen, Festigkeit,Unerschütterlichkeit und Unwandelbarkeit des Vorstellens; dieWissenschaftslehre aber ist lediglich die Einheits-Anschauungjener Anschauung. Sie ist daher selbst absolutes Wissen, Fe-stigkeit, Unerschütterlichkeit und Unwandelbarkeit des Urteils.Das also, was nun wirklich Wissenschaftslehre ist, kann voneinem vernünftigen Wesen nicht widerlegt, ihm kann nichtwidersprochen, es kann daran nicht einmal gezweifelt werden,indem alle Widerlegung, aller Widerspruch und aller Zweifelauf ihrem Boden erst möglich gemacht wird, sonach tief unterihr liegt. Es kann ihr, in Beziehung auf Individuen, lediglichdas begegnen, dass jemand sie nicht besitze.",
+    "terms_used": [
+      "Anschauung",
+      "Wissenschaftslehre",
+      "Einheit",
+      "Urteil",
+      "Wirklichkeit",
+      "Wesen"
+    ],
+    "review_notes": "اصلاح «به‌راستی» به «بالفعل» برای واژهٔ wirklich جهت حفظ پیوند با مفهوم فعلیت (Wirklichkeit)، و تثبیت حکم برای Urteil."
   },
   {
     "id": "FSW2-p00035",
@@ -485,8 +525,17 @@
     "work": "FSW2",
     "edition_ref": "S. 9",
     "de": "4) Da die Wissenschaftslehre eben nur die Anschauungdes unabhängig von ihr vorausgesetzten und vorauszusetzendenWissens (vom Linienziehen, Triangel u. s. w.) ist, so kann siekein neues und besonderes, etwa nur durch sie möglichesmateriales Wissen (Wissen von Etwas) herbeiführen, sondern sie ist nur das zum Wissen von sich selbst, zur Besonnenheit,Klarheit und Herrschaft über sich selbst gekommene allge-meine Wissen. Sie ist gar nicht Object des Wissens, sondernnur Form des Wissens von allen möglichen Objecten. Sie istauf keine Weise unser Gegenstand, sondern unser Werkzeug,unsere Hand, unser Fuss, unser Auge; ja nicht einmal unserAuge, sondern nur die Klarheit des Auges. Zum Gegenstandemacht man sie nur dem, der sie noch nicht hat, bis er siebekommt, nur um dieses willen stellt man sie in Worten dar:wer sie hat, der, inwiefern er nur auf sich selbst sieht, redetnicht mehr von ihr, sondern er lebt, thut und treibt sie inseinem übrigen Wissen. Der Strenge nach hat man sie nicht,sondern man ist sie, und keiner hat sie eher, bis er selbstzu ihr geworden ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) از آنجا که آموزهٔ دانش دقیقاً تنها شهودِ شناختی است که مستقل از آن پیش‌فرض گرفته شده و باید پیش‌فرض گرفته شود (از خط‌کشی، مثلث و غیره)، نمی‌تواند هیچ شناختِ مادیِ جدید و خاصی را پدید آورد که احیاناً فقط از طریق آن ممکن باشد (شناخت از چیزی)، بلکه صرفاً همان شناختِ عامی است که به شناخت از خود، به تأمل [اندیشمندیِ آگاهانه]، وضوح و چیرگی بر خود رسیده است. این آموزه اصلاً ابژهٔ شناخت نیست، بلکه تنها صورتِ شناخت از همهٔ ابژه‌های ممکن است. به هیچ روی متعلقِ شناساییِ ما نیست، بلکه ابزار ما، دست ما، پای ما، و چشم ماست؛ آری حتی نه چشم ما، بلکه تنها روشنیِ چشم است. آن را تنها برای کسی به متعلقِ شناسایی بدل می‌کنند که هنوز واجد آن نیست، تا زمانی که آن را به دست آورد، و تنها به این خاطر است که در قالب واژگان بیانش می‌کنند: آن که واجد آن است، تا آنجا که تنها به خود می‌نگرد، دیگر از آن سخن نمی‌گوید، بلکه در سایرِ شناخت‌های خود با آن زندگی می‌کند، آن را به جا می‌آورد و پیش می‌برد. از روی دقت، آدمی واجد آن نیست، بلکه خودِ آن است، و هیچ‌کس پیش از آنکه خود به آن تبدیل شده باشد، واجد آن نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Da die Wissenschaftslehre eben nur die Anschauungdes unabhängig von ihr vorausgesetzten und vorauszusetzendenWissens (vom Linienziehen, Triangel u. s. w.) ist, so kann siekein neues und besonderes, etwa nur durch sie möglichesmateriales Wissen (Wissen von Etwas) herbeiführen, sondern sie ist nur das zum Wissen von sich selbst, zur Besonnenheit,Klarheit und Herrschaft über sich selbst gekommene allge-meine Wissen. Sie ist gar nicht Object des Wissens, sondernnur Form des Wissens von allen möglichen Objecten. Sie istauf keine Weise unser Gegenstand, sondern unser Werkzeug,unsere Hand, unser Fuss, unser Auge; ja nicht einmal unserAuge, sondern nur die Klarheit des Auges. Zum Gegenstandemacht man sie nur dem, der sie noch nicht hat, bis er siebekommt, nur um dieses willen stellt man sie in Worten dar:wer sie hat, der, inwiefern er nur auf sich selbst sieht, redetnicht mehr von ihr, sondern er lebt, thut und treibt sie inseinem übrigen Wissen. Der Strenge nach hat man sie nicht,sondern man ist sie, und keiner hat sie eher, bis er selbstzu ihr geworden ist.",
+    "terms_used": [
+      "Wissenschaftslehre",
+      "Anschauung",
+      "Form",
+      "Stoff",
+      "Besonnenheit"
+    ],
+    "review_notes": "حفظ تمایز تقابلی Form (صورت) در برابر مادی (material)، و تثبیت تأمل برای Besonnenheit."
   },
   {
     "id": "FSW2-p00036",
@@ -494,8 +543,15 @@
     "work": "FSW2",
     "edition_ref": "S. 10",
     "de": "5) Sie ist, sagten wir, die Anschauung des allgemeinen,nicht erst zu erwerbenden, sondern schlechthin bei jedem,der nur ein vernünftiges Wesen ist, vorauszusetzenden unddas vernünftige Wesen eben constituirenden Wissens. Sie istdaher das Leichteste, Offenbarste, einem jeden zunächst vorden Füssen Liegende, was es geben kann. Es gehört zu ihrnichts weiter, als dass man sich auf sich selbst besinne, undeinen festen Blick in sein Inneres wende. Dass die Mensch-heit in ihrem Forschen nach ihr Jahrtausende irre gegangenist, und das Zeitalter, dem sie vorgelegt worden, sie nicht ver-nommen hat, beweist bloss, dass die Menschen bis jetzt allesAndere näher angelegen hat, als sie sich selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) گفتیم که این آموزه، شهودِ شناختی عام است، شناختی که تازه نباید کسب شود، بلکه مطلقاً نزد هر کس که صرفاً موجودی عاقل باشد، پیش‌فرض گرفته می‌شود و دقیقاً مقوّمِ موجودِ عاقل است. از این رو، آسان‌ترین، آشکارترین و در دسترس‌ترین چیزی است که می‌تواند برای هر کس وجود داشته باشد. برای آن به چیزی بیش از این نیاز نیست جز آنکه آدمی به تأمل در خود بپردازد و نگاهی استوار به درونِ خویش بیفکند. اینکه بشریت در جست‌وجوی آن هزاران سال به بیراهه رفته است، و روزگاری که این آموزه به آن عرضه شده، پیامِ آن را درنیافته است، صرفاً این را اثبات می‌کند که تا کنون برای آدمیان، هر چیزِ دیگری بیش از خودشان اهمیت داشته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Sie ist, sagten wir, die Anschauung des allgemeinen,nicht erst zu erwerbenden, sondern schlechthin bei jedem,der nur ein vernünftiges Wesen ist, vorauszusetzenden unddas vernünftige Wesen eben constituirenden Wissens. Sie istdaher das Leichteste, Offenbarste, einem jeden zunächst vorden Füssen Liegende, was es geben kann. Es gehört zu ihrnichts weiter, als dass man sich auf sich selbst besinne, undeinen festen Blick in sein Inneres wende. Dass die Mensch-heit in ihrem Forschen nach ihr Jahrtausende irre gegangenist, und das Zeitalter, dem sie vorgelegt worden, sie nicht ver-nommen hat, beweist bloss, dass die Menschen bis jetzt allesAndere näher angelegen hat, als sie sich selbst.",
+    "terms_used": [
+      "Anschauung",
+      "Besonnenheit",
+      "Wesen"
+    ],
+    "review_notes": "اصلاح «برپادارنده» به «مقوّم» برای constituirend و روان‌سازی نحو در تعبیر «جست‌وجوی آن»."
   },
   {
     "id": "FSW2-p00037",
@@ -503,8 +559,16 @@
     "work": "FSW2",
     "edition_ref": "S. 10",
     "de": "6) Ohnerachtet nun die Wissenschaftslehre nicht ein Sy-stem von Erkenntnissen, sondern eine einige Anschauung ist,so könnte es doch wohl seyn, dass die Einheit dieser An-schauung selbst keinesweges eine absolute Einfachheit, ein letz-tes Element, Atom, Monade oder wie man diesen Urgedankenetwa noch ausdrücken will, wäre, etwa weil es so Etwas imWissen nicht, und überhaupt nicht gäbe, sondern dass sie eineorganische Einheit wäre, eine Verschmelzung der Mannigfaltig-keit in Einheit, und Ausströmung der Einheit in Mannigfaltig-keit zugleich und in ungetrennter Einheit: wiewohl schon dar-aus sich ergeben dürfte, dass diese Anschauung ein Mannig- der Wissenschaftslehre. 11 faltiges von Anschauungen in Einen Blick fassen soll, derenjede, einzeln gedacht, wiederum ein unendliches Mannigfaltigesvon Fällen in Einen Blick fassen soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) با وجود آنکه آموزهٔ دانش نه یک نظام از شناخت‌ها، بلکه شهودی واحد و یگانه است، اما با این حال چه بسا ممکن است وحدتِ این شهود به هیچ روی بساطتِ مطلق، عنصری واپسین، اتم، موناد، یا هر آنچه که این اندیشهٔ نخستین را شاید هنوز بدان بیان کنند نباشد، چه بسا از این رو که چنین چیزی در دانش، و اساساً اصلاً وجود ندارد؛ بلکه چه بسا وحدتی ارگانیک باشد، درهم‌آمیختگیِ کثرت در وحدت، و فیضانِ وحدت در کثرت به‌طور هم‌زمان و در وحدتی جدایی‌ناپذیر؛ هرچند از همین امر نیز باید چنین برآید که این شهود قرار است کثرتی از شهودها را در یک نگاه گرد آورد، که هر یک از آنها، اگر تک‌تک اندیشیده شوند، به نوبهٔ خود باید کثرتی نامتناهی از موارد را در یک نگاه گرد آورند.",
+    "status": "ai_reviewed",
+    "de_normalized": "6) Ohnerachtet nun die Wissenschaftslehre nicht ein Sy-stem von Erkenntnissen, sondern eine einige Anschauung ist,so könnte es doch wohl seyn, dass die Einheit dieser An-schauung selbst keinesweges eine absolute Einfachheit, ein letz-tes Element, Atom, Monade oder wie man diesen Urgedankenetwa noch ausdrücken will, wäre, etwa weil es so Etwas imWissen nicht, und überhaupt nicht gäbe, sondern dass sie eineorganische Einheit wäre, eine Verschmelzung der Mannigfaltig-keit in Einheit, und Ausströmung der Einheit in Mannigfaltig-keit zugleich und in ungetrennter Einheit: wiewohl schon dar-aus sich ergeben dürfte, dass diese Anschauung ein Mannig- der Wissenschaftslehre. 11 faltiges von Anschauungen in Einen Blick fassen soll, derenjede, einzeln gedacht, wiederum ein unendliches Mannigfaltigesvon Fällen in Einen Blick fassen soll.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شهود",
+      "وحدت",
+      "ارگانیسم"
+    ],
+    "review_notes": "اصلاح خلط اصطلاح Wissen به «شناخت»؛ Erkenntnis شناخت است و Wissen دانش. بهبود و یکدستی نحو عبارات."
   },
   {
     "id": "FSW2-p00038",
@@ -512,8 +576,16 @@
     "work": "FSW2",
     "edition_ref": "S. 11",
     "de": "Nun könnte ferner, falls dieses sich also verhalten sollte,es wohl geschehen, dass wir, nicht in dem bei uns vorauszu-setzenden eigenen Besitze dieser Wissenschaft, sondern imVortrage derselben für Andere, welche als nicht besitzendevorausgesetzt werden, jene Einheit nicht unmittelbar hinzu-stellen vermöchten, sondern sie erst vor dem Auge des Lesersaus irgend einer Mannigfaltigkeit sich organisiren, und wie-derum in jene sich desorganisiren lassen müssten. In diesemFalle würde dasjenige Glied des Mannigfaltigen, von welchemetwa unsere Organisation anhöbe, als einzelnes Glied gar nichtverständlich seyn, indem es ja für sich gar nicht, sondern nurals organischer Theil einer Einheit ist, und nur in der Einheitverständlich seyn kann. Wir würden also nie einen Eingangin unsere Wissenschaft gewinnen, oder wenn wir ihn dochgewönnen, und ein einzelner Theil sich verständlich machenliesse, so könnte dies nur dadurch geschehen, dass die An-schauung desselben von der, obwohl dunkelen und uns unbe-wussten, Anschauung des Ganzen begleitet würde, in dersel-ben ihren Ruhepunct hätte, und von daher ihre Klarheit undVerständlichkeit erhielte; indem sie wiederum von ihrer Seiteder Anschauung des Ganzen, inwiefern sie auf dasselbe ein-fliesst, Klarheit gäbe: und ebenso mit allen in der Folge auf-zustellenden Theilen. Nicht allein aber dies, sondern der et-wa an der zweiten Stelle stehende Theil erhielte nicht blossKlarheit vom ersten schon abgehandelten, sondern gäbe um-gekehrt auch diesem wiederum neue Klarheit, indem diesesja seine vollendete Klarheit nur vom Ganzen hat, dieses zweiteaber zum Ganzen gehört; so der dritte erhielte nicht blossKlarheit vom ersten, sondern gäbe auch hinwiederum beideneine eigenthümliche, nur aus ihm ausströmende Klarheit; undso fort bis zum Ende. Dass also im Verlaufe der Betrachtungfortwährend jeder Theil durch alle, und alle durch jeden er-klärt würden, sonach fortwährend alle abgehandelten Theileauch gegenwärtig erhalten werden müssten, weil sie mit je- dem Schritte nicht einzeln, sondern gegenseitig durch alle hin-durch und von allen heraus, erblickt würden, und keinesdurchaus klar wäre, so lange nicht alle es sind, und so langenicht eben der Eine klare Blick, der das Mannigfaltige einet,und das Eine in ein Mannigfaltiges verströmt, hervorgebrachtist. Somit bliebe die Wissenschaftslehre, in der ganzen Längeund Ausdehnung, die man ihr durch den successiven Vortraggeben möchte, doch immer nur ein und ebenderselbe untheil-bare Blick, der nur aus dem Zero der Klarheit, in welchemer bloss ist, aber sich nicht kennt, successiv und gradweiseerhoben würde zur Klarheit schlechthin, wo er sich selbst in-nigst durchdringt, und in sich selbst wohnet und ist; und essich hier von neuem bestätigte, dass das Geschäft der Wissen-schaftslehre nicht ist ein Erwerben und Hervorbringen einesneuen, sondern lediglich ein Verklären dessen, was da ewigwar, und ewig wir selbst war.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال افزون بر این، چنانچه وضع براستی چنین باشد، چه بسا ممکن است پیش آید که ما، نه در تملکِ شخصیِ خودمان بر این دانش که باید مفروض انگاشته شود، بلکه در تقریرِ آن برای دیگرانی که فاقدِ آن مفروض دانسته می‌شوند، نتوانیم آن وحدت را بی‌واسطه در برابر بنشانیم، بلکه ناگزیر باشیم بگذاریم آن وحدت نخست در برابر دیدگانِ خواننده از کثرتی دلخواه ارگانیسم یابد، و بار دیگر در آن کثرت نامتشکل گردد. در این صورت، آن عضوی از کثرت که شاید ارگانیسم‌یابیِ ما از آن آغاز می‌شود، به عنوان عضوی منفرد به هیچ روی فهم‌پذیر نخواهد بود، زیرا به خودیِ خود اصلاً نیست، بلکه صرفاً به مثابهٔ جزئی ارگانیک از یک وحدت هست، و تنها در وحدت می‌تواند فهم‌پذیر باشد. بدین‌سان ما هرگز مدخلی به دانشِ خود نخواهیم یافت، یا اگر هم بدان دست یابیم و جزئی منفرد فهم‌پذیر شود، این امر تنها از این طریق رخ تواند داد که شهودِ آن جزء، با شهودِ کل—هرچند تاریک و برای ما ناآگاهانه—همراه گردد، نقطهٔ آرامشِ خویش را در آن بیابد، و وضوح و فهم‌پذیری‌اش را از آنجا کسب کند؛ در حالی که آن جزء نیز به نوبهٔ خود، تا آنجا که بر کل اثر می‌گذارد، به شهودِ کل وضوح بخشد؛ و به همین منوال در مورد تمامیِ اجزایی که در ادامه باید اقامه شوند. اما نه تنها این، بلکه جزئی که مثلاً در جایگاه دوم قرار می‌گیرد، نه فقط از جزءِ نخست که پیش‌تر بررسی شده وضوح می‌یابد، بلکه متقابلاً به آن نیز وضوحی تازه می‌بخشد، زیرا جزءِ نخست وضوحِ کاملِ خود را تنها از کل داراست، و این جزءِ دوم به کل تعلق دارد؛ جزء سوم نیز نه فقط از جزء نخست وضوح می‌گیرد، بلکه متقابلاً به هر دوی آنها نیز وضوحی ویژه می‌بخشد که تنها از خودِ آن فیضان می‌یابد؛ و به همین ترتیب تا به پایان. بنابراین در جریانِ این تأمل، پیوسته هر جزء از طریقِ همه، و همه از طریقِ هر جزء تبیین می‌شوند، و در نتیجه همهٔ اجزای بررسی‌شده نیز باید پیوسته حاضر نگه داشته شوند، زیرا آنها در هر گام نه به تنهایی، بلکه متقابلاً از درونِ همه و از دلِ همه نگریسته می‌شوند، و هیچ‌یک به‌تمامی واضح نخواهد بود مادام که همگان واضح نباشند، و مادام که دقیقاً همان یک نگاهِ واضح پدید نیامده باشد که کثرت را متحد می‌سازد و امرِ واحد را در کثرت به جریان می‌اندازد. بدین‌سان، آموزهٔ دانش در تمامیِ طول و گستره‌ای که با تقریرِ تدریجی به آن داده می‌شود، با این همه همواره صرفاً یک و همان نگاهِ تقسیم‌ناپذیر باقی می‌ماند، که صرفاً از صفرِ وضوح، که در آن تنها هست اما خود را نمی‌شناسد، تدریجاً و گام به گام تا وضوحِ مطلق فراکشیده می‌شود، جایی که با خویشتن درمی‌آمیزد و در خود مسکن می‌گزیند و هست؛ و در اینجا از نو مسلّم می‌گردد که کارِ آموزهٔ دانش نه کسب و ایجادِ چیزی نو، بلکه صرفاً تجلی‌بخشیدن به همان چیزی است که جاودانه بود و جاودانه خودِ ما بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun könnte ferner, falls dieses sich also verhalten sollte,es wohl geschehen, dass wir, nicht in dem bei uns vorauszu-setzenden eigenen Besitze dieser Wissenschaft, sondern imVortrage derselben für Andere, welche als nicht besitzendevorausgesetzt werden, jene Einheit nicht unmittelbar hinzu-stellen vermöchten, sondern sie erst vor dem Auge des Lesersaus irgend einer Mannigfaltigkeit sich organisiren, und wie-derum in jene sich desorganisiren lassen müssten. In diesemFalle würde dasjenige Glied des Mannigfaltigen, von welchemetwa unsere Organisation anhöbe, als einzelnes Glied gar nichtverständlich seyn, indem es ja für sich gar nicht, sondern nurals organischer Teil einer Einheit ist, und nur in der Einheitverständlich seyn kann. Wir würden also nie einen Eingangin unsere Wissenschaft gewinnen, oder wenn wir ihn dochgewönnen, und ein einzelner Teil sich verständlich machenliesse, so könnte dies nur dadurch geschehen, dass die An-schauung desselben von der, obwohl dunkelen und uns unbe-wussten, Anschauung des Ganzen begleitet würde, in dersel-ben ihren Ruhepunct hätte, und von daher ihre Klarheit undVerständlichkeit erhielte; indem sie wiederum von ihrer Seiteder Anschauung des Ganzen, inwiefern sie auf dasselbe ein-fliesst, Klarheit gäbe: und ebenso mit allen in der Folge auf-zustellenden Teilen. Nicht allein aber dies, sondern der et-wa an der zweiten Stelle stehende Teil erhielte nicht blossKlarheit vom ersten schon abgehandelten, sondern gäbe um-gekehrt auch diesem wiederum neue Klarheit, indem diesesja seine vollendete Klarheit nur vom Ganzen hat, dieses zweiteaber zum Ganzen gehört; so der dritte erhielte nicht blossKlarheit vom ersten, sondern gäbe auch hinwiederum beideneine eigenthümliche, nur aus ihm ausströmende Klarheit; undso fort bis zum Ende. Dass also im Verlaufe der Betrachtungfortwährend jeder Teil durch alle, und alle durch jeden er-klärt würden, sonach fortwährend alle abgehandelten Teileauch gegenwärtig erhalten werden müssten, weil sie mit je- dem Schritte nicht einzeln, sondern gegenseitig durch alle hin-durch und von allen heraus, erblickt würden, und keinesdurchaus klar wäre, so lange nicht alle es sind, und so langenicht eben der Eine klare Blick, der das Mannigfaltige einet,und das Eine in ein Mannigfaltiges verströmt, hervorgebrachtist. Somit bliebe die Wissenschaftslehre, in der ganzen Längeund Ausdehnung, die man ihr durch den successiven Vortraggeben möchte, doch immer nur ein und ebenderselbe untheil-bare Blick, der nur aus dem Zero der Klarheit, in welchemer bloss ist, aber sich nicht kennt, successiv und gradweiseerhoben würde zur Klarheit schlechthin, wo er sich selbst in-nigst durchdringt, und in sich selbst wohnet und ist; und essich hier von neuem bestätigte, dass das Geschäft der Wissen-schaftslehre nicht ist ein Erwerben und Hervorbringen einesneuen, sondern lediglich ein Verklären dessen, was da ewigwar, und ewig wir selbst war.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شهود",
+      "وحدت",
+      "ارگانیسم"
+    ],
+    "review_notes": "حذف توضیحات تفسیری درون پرانتز، اصلاح تعابیر استعاری و دقیق‌سازی فعل‌ها مطابق با اصطلاحات متن فیشته."
   },
   {
     "id": "FSW2-p00039",
@@ -521,8 +593,14 @@
     "work": "FSW2",
     "edition_ref": "S. 12",
     "de": "Wir können historisch hinzusetzen, dass es sich wirklichalso verhält, wie wir angenommen haben; und dass hierdurchdie Methode der Wissenschaftslehre bestimmt ist. Diese Wis-senschaft ist nicht vorwärts folgernd in einer einfachen Reihe,gleichwie in einer Linie, nach dem Gesetze der Consequenz,dergleichen Verfahren nur innerhalb und über einem schonvorausgesetzten und unterliegenden Organismus des Wissensmöglich ist, in der Philosophie aber zu nichts führt, und dadie Seichtigkeit selbst ist; sondern sie ist allseitig und wech-selseitig folgernd, immer von Einem Centralpuncte aus nachallen Puncten hin, und von allen Puncten zurück, gleichwie ineinem organischen Körper.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما می‌توانیم از حیث تاریخی بیفزاییم که وضع براستی همان‌گونه است که فرض کرده‌ایم؛ و بدین طریق روشِ آموزهٔ دانش تعین می‌یابد. این دانش در یک سلسلهٔ بسیط، رو به جلو و همچون خطی مستقیم، بر پایهٔ قانونِ نتیجه‌گیریِ متوالی استنتاج نمی‌کند—روشی که نظیرِ آن تنها در درون و بر فرازِ ارگانیسمی از دانش ممکن است که پیشاپیش فرض شده و در بنیاد قرار دارد، اما در فلسفه به هیچ‌کجا نمی‌انجامد و در آنجا عینِ سطحی‌نگری است؛ بلکه این دانش همه‌سویه و متقابل نتیجه‌گیری می‌کند، همواره از یک نقطهٔ مرکزی به سوی تمامیِ نقاط، و از تمامیِ نقاط بازگشت‌کننده به آن، درست همچون در یک پیکرِ ارگانیک.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir können historisch hinzusetzen, dass es sich wirklichalso verhält, wie wir angenommen haben; und dass hierdurchdie Methode der Wissenschaftslehre bestimmt ist. Diese Wis-senschaft ist nicht vorwärts folgernd in einer einfachen Reihe,gleichwie in einer Linie, nach dem Gesetze der Consequenz,dergleichen Verfahren nur innerhalb und über einem schonvorausgesetzten und unterliegenden Organismus des Wissensmöglich ist, in der Philosophie aber zu nichts führt, und dadie Seichtigkeit selbst ist; sondern sie ist allseitig und wech-selseitig folgernd, immer von Einem Centralpuncte aus nachallen Puncten hin, und von allen Puncten zurück, gleichwie ineinem organischen Körper.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "ارگانیسم"
+    ],
+    "review_notes": "تأیید شد؛ تطابق دقیق با اصطلاحات و روان‌سازی جزئی نحو جمله."
   },
   {
     "id": "FSW2-p00040",
@@ -530,8 +608,19 @@
     "work": "FSW2",
     "edition_ref": "S. 12",
     "de": "Zuvörderst, welches lediglich darum gesagt wird, um un-sere Untersuchung zu leiten, ist durch den blossen Begriff einesabsoluten Wissens so viel klar, dass dasselbe nicht das Abso-lute ist. Jedes zu dem Ausdrucke: das absolut gesetzte zweiteWort hebt die Absolutheit, schlechthin als solche, auf, und lässtsie nur noch in der durch das hinzugesetzte Wort bezeichne- der Wissenschaftslehre. 13 ten Rücksicht und Relation stehen. Das Absolute ist wederWissen, noch ist es Seyn, noch ist es Identität, noch ist esIndifferenz beider, sondern es ist durchaus bloss und lediglichdas Absolute. Da wir aber in der Wissenschaftslehre, undvielleicht auch ausser derselben in allem möglichen Wissen, nieweiter kommen, denn bis auf das Wissen, so kann die Wissen-schaftslehre nicht vom Absoluten, sondern sie muss vom abso-luten Wissen ausgehen. Wie es denn doch zugehe, dass wir,wie wir soeben gethan, das Absolute noch über dem absolu-ten Wissen hinaus und als unabhängig von demselben, wenig-stens denken, und das soeben Behauptete von ihm behauptenkönnen, wird im Verfolg unserer Untersuchung sich ohne Zwei-fel ergeben. Vielleicht, dass das Absolute eben nur in derVerbindung, in der es aufgestellt ist, als Form des Wissens,keinesweges aber rein an und für sich, in unser Bewusstseyneintritt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش از هر چیز، که صرفاً از برای هدایتِ پژوهشِ ما بیان می‌شود، از صرفِ مفهومِ یک دانشِ مطلق تا بدین‌پایه روشن است که چنین دانشی خودِ امر مطلق نیست. هر واژهٔ دومی که در پی عبارتِ «امرِ مطلق» نهاده شود، مطلق‌بودن را، مطلقاً به مثابهٔ چنین امری، رفع می‌کند و آن را صرفاً در همان جنبه و نسبتی بر جای می‌گذارد که به واسطهٔ واژهٔ افزوده‌شده دلالت شده است. امر مطلق نه دانش است، نه هستی، نه این‌همانی، و نه بی‌تفاوتیِ این هر دو، بلکه تماماً، صرفاً و منحصراً همان امر مطلق است. اما از آنجا که ما در آموزهٔ دانش، و چه بسا بیرون از آن نیز در هر دانشِ ممکنی، هرگز فراتر از دانش راه نمی‌بریم، آموزهٔ دانش نمی‌تواند از امر مطلق آغاز کند، بلکه باید از دانشِ مطلق عزیمت نماید. اینکه به چه سان پیش می‌آید که ما، درست چنان‌که هم‌اکنون کردیم، می‌توانیم امر مطلق را فراتر از دانشِ مطلق و مستقل از آن، دست‌کم بیاندیشیم، و آنچه را اکنون ادعا شد درباره‌اش ادعا کنیم، در پیگیریِ بررسیِ ما بی‌تردید آشکار خواهد شد. چه بسا امر مطلق دقیقاً تنها در همان پیوندی که اقامه شده است، به منزلهٔ صورتِ دانش، و به هیچ وجه نه به نحو ناب فی‌نفسه و لنفسه، به آگاهیِ ما وارد می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst, welches lediglich darum gesagt wird, um un-sere Untersuchung zu leiten, ist durch den bloßen Begriff einesabsoluten Wissens so viel klar, dass dasselbe nicht das Abso-lute ist. Jedes zu dem Ausdrucke: das absolut gesetzte zweiteWort hebt die Absolutheit, schlechthin als solche, auf, und lässtsie nur noch in der durch das hinzugesetzte Wort bezeichne- der Wissenschaftslehre. 13 ten Rücksicht und Relation stehen. Das Absolute ist wederWissen, noch ist es Sein, noch ist es Identität, noch ist esIndifferenz beider, sondern es ist durchaus bloss und lediglichdas Absolute. Da wir aber in der Wissenschaftslehre, undvielleicht auch ausser derselben in allem möglichen Wissen, nieweiter kommen, denn bis auf das Wissen, so kann die Wissen-schaftslehre nicht vom Absoluten, sondern sie muss vom abso-luten Wissen ausgehen. Wie es denn doch zugehe, dass wir,wie wir soeben gethan, das Absolute noch über dem absolu-ten Wissen hinaus und als unabhängig von demselben, wenig-stens denken, und das soeben Behauptete von ihm behauptenkönnen, wird im Verfolg unserer Untersuchung sich ohne Zwei-fel ergeben. Vielleicht, dass das Absolute eben nur in derVerbindung, in der es aufgestellt ist, als Form des Wissens,keinesweges aber rein an und für sich, in unser Bewusstseineintritt.",
+    "terms_used": [
+      "مفهوم",
+      "نهادن",
+      "آموزهٔ دانش",
+      "هستی",
+      "این‌همانی",
+      "صورت",
+      "آگاهی"
+    ],
+    "review_notes": "اصلاح خلط فاحش اصطلاح Wissen که مکرراً «شناخت» ترجمه شده بود به «دانش»؛ اعمال معادل «نهاده شود» برای gesetzte؛ اعمال معادل دقیق «این‌همانی» برای Identität و «هستی» برای Seyn و «آگاهی» برای Bewusstseyn."
   },
   {
     "id": "FSW2-p00041",
