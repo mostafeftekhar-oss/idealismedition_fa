@@ -1307,8 +1307,20 @@
     "work": "FSW2",
     "edition_ref": "S. 28",
     "de": "Richten wir jetzt unsere Betrachtung auf das innere We-sen der Reflexion, als solcher selbst. Sie ist ein Fürsichseyndes Wissens oder des Fürsichseyns, und in dieser Ansicht,der wir auch bisher gefolgt sind, erhalten wir ein doppeltesWissen, ein solches, für welches das andere ist (in der An-schauung das obere, oder das subjective), und ein solches, wel-ches für das andere ist (in der Anschauung das unten liegende,das objective). Nun wäre weder das eine, noch das andere,und daher auch beides nicht ein Wissen, und es fehlte zwi-schen ihnen das Band, wenn sie nicht zusammen Ein Wissenwären, und beides innigst sich durchdränge. Sehen wir auf der Wissenschaftslehre. 29 dieses organische sich Durchdringen des Reflectirens und desReflectirtseyns selbst, überhaupt, und besonders in unseremFalle.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون تأمل خود را معطوف کنیم به ذات درونیِ تأمل، به مثابهٔ ذاتِ آن خود. تأملْ دانشی یا هستیِ برای‌خودی است، و در این دیدگاه که تا کنون نیز از آن پیروی کرده‌ایم، دانشی مضاعف به دست می‌آوریم: دانشی که دیگری برای آن است (در شهودْ آنِ زبرین، یا ذهنی)، و دانشی که برای دیگری است (در شهودْ آنِ زیرین، یعنی عینی). حال، نه آن دیگری بود و نه این دیگری، و از این رو هر دو نیز دانشی نبودند، و پیوند میان آن‌ها غایب می‌بود، اگر آن‌ها با یکدیگر یک دانش نمی‌بودند و هر دو عمیقاً یکدیگر را درنمی‌نوردیدند. به آموزهٔ دانش بنگریم. این درنوردیدنِ ارگانیکِ تأمل‌کننده و تأمل‌یافته‌گی، به‌طور کلی، و به‌ویژه در مورد ما.",
+    "status": "ai_draft",
+    "de_normalized": "Richten wir jetzt unsere Betrachtung auf das innere We-sen der Reflexion, als solcher selbst. Sie ist ein Fürsichseindes Wissens oder des Fürsichseins, und in dieser Ansicht,der wir auch bisher gefolgt sind, erhalten wir ein doppeltesWissen, ein solches, für welches das andere ist (in der An-schauung das obere, oder das subjective), und ein solches, wel-ches für das andere ist (in der Anschauung das unten liegende,das objective). Nun wäre weder das eine, noch das andere,und daher auch beides nicht ein Wissen, und es fehlte zwi-schen ihnen das Band, wenn sie nicht zusammen Ein Wissenwären, und beides innigst sich durchdränge. Sehen wir auf der Wissenschaftslehre. 29 dieses organische sich Durchdringen des Reflectirens und desReflectirtseyns selbst, überhaupt, und besonders in unseremFalle.",
+    "terms_used": [
+      "Wesen",
+      "Reflexion",
+      "Fürsichseyndes Wissens",
+      "Fürsichseyns",
+      "Anschauung",
+      "subjective",
+      "objective",
+      "Wissenschaftslehre"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00081",
@@ -1316,8 +1328,20 @@
     "work": "FSW2",
     "edition_ref": "S. 29",
     "de": "Was in seiner Verschmelzung ein Wissen bildet, ist immerFreiheit und Seyn. Nun ist in der Reflexion, von der wir spre-chen, das obere, subjective, und ihr eigentlicher Erfolg inner-halb des Wissens ein Vereinigen, mithin ein Act oder Freiheitdes Wissens. Dieses könnte selbst zu einem Wissen nur miteinem dasselbe unmittelbar berührenden Seyn des Wissensverschmelzen. (Vorläufig: die zu ziehende Linie kann als Liniein einem Wissen vorkommen nur innerhalb eines selbst Ru-henden und fest Bestehenden.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه در ادغامِ خودْ دانشی را تشکیل می‌دهد، همواره آزادی و هستی است. اکنون، در تأکلی که از آن سخن می‌گوییم، عنصرِ زبرین، یعنی عنصر ذهنی، و دستاوردِ اصیلِ آن در درونِ دانشْ یک اتحاد است، و از این رو کنش یا آزادیِ دانش است. این امر حتی می‌توانست تنها با هستیِ دانش که به‌طور بی‌واسطه آن را لمس می‌کند، در یک دانش ادغام شود. (به‌طور مقدماتی: خطی که باید رسم شود می‌تواند تنها در درونِ امری خودْ‌ایستا و استوار به مثابهٔ خطی در یک دانش پدیدار گردد.)",
+    "status": "ai_draft",
+    "de_normalized": "Was in seiner Verschmelzung ein Wissen bildet, ist immerFreiheit und Sein. Nun ist in der Reflexion, von der wir spre-chen, das obere, subjective, und ihr eigentlicher Erfolg inner-halb des Wissens ein Vereinigen, mithin ein Act oder Freiheitdes Wissens. Dieses könnte selbst zu einem Wissen nur miteinem dasselbe unmittelbar berührenden Sein des Wissensverschmelzen. (Vorläufig: die zu ziehende Linie kann als Liniein einem Wissen vorkommen nur innerhalb eines selbst Ru-henden und fest Bestehenden.)",
+    "terms_used": [
+      "Verschmelzung",
+      "Wissen",
+      "Freiheit",
+      "Seyn",
+      "Reflexion",
+      "subjective",
+      "Act",
+      "Bestehens"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00082",
@@ -1325,8 +1349,22 @@
     "work": "FSW2",
     "edition_ref": "S. 29",
     "de": "Was in unmittelbarer Nachbarschaft und Berührung mitdem Vereinigen steht, ist laut obigem der Standpunct der ver-einigenden Reflexion in der Einheit des Punctes, welcher über-haupt ein zwiefacher seyn konnte. Das Wissen in ihm müssteseyn ein ruhiges, unveränderliches Bestehen, ein Seyn schlecht-hin, was es ist: also ein Beruhen schlechthin in dem Stand-puncte, in welchem es nun einmal ruht, ohne Wanken undWandel, keinesweges aber ein Schweben zwischen beiden.Entweder ruhte das Denken also in dem zuerst beschriebenenStandpuncte der absoluten Freiheit, so würde die Linie vonihm aus beschrieben nach dem des Seyns; das Wissen würdebetrachtet, als schlechthin sein eigener Grund, und alles Seyndes Wissens, und alles Seyn für das Wissen, inwiefern es ebenim Wissen vorkommt, als begründet durch die Freiheit. (Dermaterielle Inhalt der beschriebenen Linie wäre Beleuchtung.)Der Ausdruck dieser Ansicht wäre: es giebt schlechthin keinSeyn (für das Wissen nemlich; denn im Standpuncte desselbenruht ja diese Ansicht), ausser durch das Wissen selbst. Wirwollen diese Reihe die ideale nennen. Oder das Denken ruhtein dem zuletzt beschriebenen Standpuncte des Bestehens: sobeschriebe es seine Linie von dem Puncte des absoluten Seynsund in sich Habens des Lichts aus zur Entwickelung und Auf-fassung desselben durch absolute Freiheit (und das Materialeder Linie wäre Aufklärung). Wir wollen diese Reihe die realenennen. In einem dieser beiden Puncte aber stände das Den- ken nothwendig, und es stände sodann nicht im zweiten; undeine von beiden Richtungen erhielte die Linie nothwendig, undsodann nicht die zweite, so dass beide Richtungen nimmer sichbegegneten, noch sich aufhielten, als wodurch es nie zu einerLinie käme.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه در همجواری و تماسِ بی‌واسطه با اتحاد یافتن قرار دارد، بنا بر آنچه گفته شد، منظرِ تأملِ اتحادبخش در وحدتِ نقطه‌ای است که به‌طور کلی می‌توانست دوگانه باشد. دانش در آن می‌باید یک قوامِ آرام و تغییرناپذیر، یک هستیِ محض باشد، یعنی آنچه هست: بنابراین، یک استقرارِ محض در منزلی که بالاخره در آن آرام گرفته است، بدونِ تزلزل و دگرگونی، و به هیچ وجه یک نوسان میان هر دو. پس یا تفکر در منزلِ نخست‌توصیف‌شدهٔ آزادیِ مطلق استقرار می‌یافت، در این صورت خط از سوی آن به سوی منزلِ هستی رسم می‌شد؛ دانش چنان در نظر گرفته می‌شد که گویی مطلقاً بنیادِ خودش و بنیادِ همهٔ هستیِ دانش، و همهٔ هستی برای دانش است، از آن رو که دقیقاً در دانش پدیدار می‌شود، همچون امری که از طریقِ آزادی بنیان یافته است. (محتوای مادیِ خطِ توصیف‌شده عبارت می‌بود از نورپردازی.) بیانِ این دیدگاه این می‌بود: به‌طور مطلق هیچ هستی‌ای وجود ندارد (یعنی برای دانش؛ زیرا این دیدگاه در منزلِ خودِ آن استقرار دارد)، مگر از طریقِ خودِ دانش. ما می‌خواهیم این سلسله را «ایده‌آل» بنامیم. یا تفکر در منزلِ آخرین‌توصیف‌شدهٔ قوام استقرار می‌یابد: در این صورت، خطِ خود را از نقطهٔ هستیِ مطلق و برخورداری از نور در درونِ خود، به سوی بسط و دریافتِ همان از طریقِ آزادیِ مطلق رسم می‌کرد (و موادِ خط عبارت می‌بود از روشنایی). ما می‌خواهیم این سلسله را «رئال» بنامیم. اما تفکر به‌ناچار در یکی از این دو نقطه استقرار می‌یافت، و در این صورت در نقطهٔ دوم استقرار نمی‌یافت؛ و خط به‌ناچار یکی از این دو جهت را به دست می‌آورد، و در این صورت جهتِ دوم را به دست نمی‌آورد، چندان که این دو جهت هرگز یکدیگر را ملاقات نمی‌کردند و یکدیگر را متوقف نمی‌ساختند، امری که بر اثر آن هرگز به یک خط نمی‌انجامید.",
+    "status": "ai_draft",
+    "de_normalized": "Was in unmittelbarer Nachbarschaft und Berührung mitdem Vereinigen steht, ist laut obigem der Standpunct der ver-einigenden Reflexion in der Einheit des Punctes, welcher über-haupt ein zwiefacher seyn konnte. Das Wissen in ihm müssteseyn ein ruhiges, unveränderliches Bestehen, ein Sein schlecht-hin, was es ist: also ein Beruhen schlechthin in dem Stand-puncte, in welchem es nun einmal ruht, ohne Wanken undWandel, keinesweges aber ein Schweben zwischen beiden.Entweder ruhte das Denken also in dem zuerst beschriebenenStandpuncte der absoluten Freiheit, so würde die Linie vonihm aus beschrieben nach dem des Seins; das Wissen würdebetrachtet, als schlechthin sein eigener Grund, und alles Seindes Wissens, und alles Sein für das Wissen, inwiefern es ebenim Wissen vorkommt, als begründet durch die Freiheit. (Dermaterielle Inhalt der beschriebenen Linie wäre Beleuchtung.)Der Ausdruck dieser Ansicht wäre: es giebt schlechthin keinSein (für das Wissen nemlich; denn im Standpuncte desselbenruht ja diese Ansicht), ausser durch das Wissen selbst. Wirwollen diese Reihe die ideale nennen. Oder das Denken ruhtein dem zuletzt beschriebenen Standpuncte des Bestehens: sobeschriebe es seine Linie von dem Puncte des absoluten Seinsund in sich Habens des Lichts aus zur Entwickelung und Auf-fassung desselben durch absolute Freiheit (und das Materialeder Linie wäre Aufklärung). Wir wollen diese Reihe die realenennen. In einem dieser beiden Puncte aber stände das Den- ken nothwendig, und es stände sodann nicht im zweiten; undeine von beiden Richtungen erhielte die Linie nothwendig, undsodann nicht die zweite, so dass beide Richtungen nimmer sichbegegneten, noch sich aufhielten, als wodurch es nie zu einerLinie käme.",
+    "terms_used": [
+      "Reflexion",
+      "Einheit",
+      "Seyn",
+      "Schweben",
+      "Denken",
+      "Freiheit",
+      "Grund",
+      "Inhalt",
+      "iale",
+      "realen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00083",
@@ -1334,8 +1372,15 @@
     "work": "FSW2",
     "edition_ref": "S. 30",
     "de": "Ein Wissen, welches, durch den Zusammenhang mit sei-nem Neben-Wissen, gesetzt wird als seyend, schlechthin wases ist, ist ein Wissen von Qualität.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دانشی که از طریقِ پیوند با دانشِ همجوارِ خود، به مثابهٔ هستنده‌ای نهاده می‌شود که دقیقاً همان است که هست، دانشی از کیفیت است.",
+    "status": "ai_draft",
+    "de_normalized": "Ein Wissen, welches, durch den Zusammenhang mit sei-nem Neben-Wissen, gesetzt wird als seyend, schlechthin wases ist, ist ein Wissen von Qualität.",
+    "terms_used": [
+      "Wissen",
+      "Zusammenhang",
+      "Qualität"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00084",
@@ -1343,8 +1388,17 @@
     "work": "FSW2",
     "edition_ref": "S. 30",
     "de": "Ein solches Wissen ist nothwendig ein Denken; denn nurdas Denken ruht vermöge seiner Einheits-Form auf sich selbst,dagegen das Anschauen nie auf eine Einheit kommt, die sichnicht wieder in Separaten auflöste.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چنین دانشی به‌ناچار یک تفکر است؛ زیرا تنها تفکر است که به لطفِ صورتِ وحدتِ خویش بر روی خود استقرار می‌یابد، در حالی که شهود هرگز به وحدتی نمی‌رسد که دوباره در امورِ متفرق تجزیه نشود.",
+    "status": "ai_draft",
+    "de_normalized": "Ein solches Wissen ist nothwendig ein Denken; denn nurdas Denken ruht vermöge seiner Einheits-Form auf sich selbst,dagegen das Anschauen nie auf eine Einheit kommt, die sichnicht wieder in Separaten auflöste.",
+    "terms_used": [
+      "Denken",
+      "Einheits-Form",
+      "Anschauen",
+      "Einheit",
+      "Separaten"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00085",
@@ -1352,8 +1406,21 @@
     "work": "FSW2",
     "edition_ref": "S. 30",
     "de": "Das Wissen von Qualität, von welchem wir hier gespro-chen haben, ist das absolute Fürsichseyn des absoluten Wis-sens selbst. Aus diesem heraus, und über dasselbe hinausge-hen kann kein Wissen. Nun sind Qualitäten nur im Wissen,indem die Qualität selbst nur durch das Wissen bestimmt wer-den kann. Sonach sind die beiden hier aufgezeigten Qualitä-ten: Seyn und Freiheit, die höchsten und absoluten Qualitäten.Daher kam es auch, dass wir sie oben als nicht weiter aufzu-lösende oder zu vereinigende Qualitäten des Absoluten fanden;welches letztere wohl selbst nichts Anderes seyn dürfte, alsdie Vereinigung der beiden Urqualitäten in der formellen Ein-heit des Denkens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دانشِ کیفیت، که در اینجا از آن سخن گفتیم، هستیِ برای‌خودِ مطلقِ خودِ دانشِ مطلق است. هیچ دانشی نمی‌تواند از این [ساحت] بیرون رود و از آن فراتر رود. حال، کیفیت‌ها تنها در دانش وجود دارند، چرا که خودِ کیفیت تنها از طریقِ دانش می‌تواند تعین یابد. بر این اساس، دو کیفیتِ نمایانده‌شده در اینجا یعنی هستی و آزادی، بالاترین و مطلق‌ترین کیفیت‌ها هستند. از همین روست که ما آن‌ها را در بالا به مثابهٔ کیفیت‌های تجزیه‌ناپذیر یا اتحادناپذیرِ امر مطلق یافتیم؛ امری که احتمالاً خودْ چیز دیگری نیست مگر اتحادِ دو کیفیتِ بنیادین در صورتِ صوریِ تفکر.",
+    "status": "ai_draft",
+    "de_normalized": "Das Wissen von Qualität, von welchem wir hier gespro-chen haben, ist das absolute Fürsichsein des absoluten Wis-sens selbst. Aus diesem heraus, und über dasselbe hinausge-hen kann kein Wissen. Nun sind Qualitäten nur im Wissen,indem die Qualität selbst nur durch das Wissen bestimmt wer-den kann. Sonach sind die beiden hier aufgezeigten Qualitä-ten: Sein und Freiheit, die höchsten und absoluten Qualitäten.Daher kam es auch, dass wir sie oben als nicht weiter aufzu-lösende oder zu vereinigende Qualitäten des Absoluten fanden;welches letztere wohl selbst nichts Anderes seyn dürfte, alsdie Vereinigung der beiden Urqualitäten in der formellen Ein-heit des Denkens.",
+    "terms_used": [
+      "Qualität",
+      "Fürsichseyn",
+      "Wissens",
+      "Seyn",
+      "Freiheit",
+      "Qualitäten",
+      "Absoluten",
+      "Einheit",
+      "Denkens"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00086",
@@ -1361,8 +1428,13 @@
     "work": "FSW2",
     "edition_ref": "S. 30",
     "de": "Ueberlegen wir folgende Sätze, die aus der unmittelbarenAnschauung eines jeden bewiesen werden können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گزاره‌های زیر را از نظر بگذرانیم، که می‌توانند از شهودِ بی‌واسطهٔ هر کسی اثبات شوند.",
+    "status": "ai_draft",
+    "de_normalized": "Ueberlegen wir folgende Sätze, die aus der unmittelbarenAnschauung eines jeden bewiesen werden können.",
+    "terms_used": [
+      "Anschauung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00087",
@@ -1370,8 +1442,20 @@
     "work": "FSW2",
     "edition_ref": "S. 30",
     "de": "1) Kein absolutes, unmittelbares Wissen, ausser das vonder Freiheit (oder: nur auf die Freiheit kann das unmittelbareWissen gehen). Denn das Wissen ist Einheit von Separatenoder Entgegengesetzten: Separate werden aber zur Einheit nurin der absoluten Freiheit vereinigt (wie theils oben schon nach-gewiesen worden, wohl aber jeder in unmittelbarer Anschauunginne wird). Nur die Freiheit ist der erste unmittelbare Ge- der Wissenschaftslehre. 31 genstand eines Wissens. (Anders: das Wissen geht nur anvom Selbstbewusstseyn.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) هیچ دانشِ مطلق و بی‌واسطه‌ای وجود ندارد، مگر دانشِ مربوط به آزادی (یا: دانشِ بی‌واسطه تنها می‌تواند به سوی آزادی معطوف باشد). زیرا دانشْ وحدتِ امورِ متفرق یا متقابل است: اما امورِ متفرق تنها در آزادیِ مطلق به وحدت می‌رسند (همچنان که تا حدی در بالا نشان داده شد، و هر کس نیز آن را در شهودِ بی‌واسطه درک می‌کند). تنها آزادیْ نخستین موضوعِ بی‌واسطهٔ یک دانش است. (به بیان دیگر: دانش تنها از خودآگاهی آغاز می‌شود).",
+    "status": "ai_draft",
+    "de_normalized": "1) Kein absolutes, unmittelbares Wissen, ausser das vonder Freiheit (oder: nur auf die Freiheit kann das unmittelbareWissen gehen). Denn das Wissen ist Einheit von Separatenoder Entgegengesetzten: Separate werden aber zur Einheit nurin der absoluten Freiheit vereinigt (wie theils oben schon nach-gewiesen worden, wohl aber jeder in unmittelbarer Anschauunginne wird). Nur die Freiheit ist der erste unmittelbare Ge- der Wissenschaftslehre. 31 genstand eines Wissens. (Anders: das Wissen geht nur anvom Selbstbewusstseyn.)",
+    "terms_used": [
+      "Wissen",
+      "Freiheit",
+      "Einheit",
+      "Separaten",
+      "Entgegengesetzten",
+      "Anschauung",
+      "Gegenstand",
+      "Selbstbewusstseyn"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00088",
