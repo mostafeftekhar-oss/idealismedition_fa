@@ -9964,8 +9964,18 @@
     "work": "FSW1",
     "edition_ref": "S. 190",
     "de": "Es ist das Resultat unserer soeben aufgestellten Synthe-sis, dass beide Unrecht haben; dass jenes Gesetz weder einbloss subjectives und ideales, noch ein bloss objectives undreales sey, sondern dass der Grund desselben im Objectund Subject zugleich liegen müsse. Wie er aber in beidenliege, darüber ist die Untersuchung vor der Hand abge-schnitten, und wir bescheiden uns hierüber unserer Unwis-senheit; und das ist denn der kritische quantitative Idealis-mus, dessen Aufstellung wir oben versprachen. Da jedochdie oben gegebene Aufgabe noch nicht vollständig gelöstist, und wir noch mehrere Synthesen vor uns haben, sodürfte wohl in der Zukunft sich etwas bestimmteres überdiese Art der Begründung sagen lassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این نتیجهٔ تألیفِ به تازگی طرح‌شدهٔ ماست که هر دو در اشتباهند؛ که آن قانون نه صرفاً سُبژه‌محور و آرمانی است و نه صرفاً ابژه‌محور و واقعی، بلکه بنیادِ آن باید هم‌زمان در ابژه و سُبژه جای داشته باشد. اما اینکه بنیادِ آن چگونه در هر دو جای دارد، فعلاً بررسیِ آن متوقف است، و ما در این باب به نادانیِ خود رضا می‌دهیم؛ و این همان ایده‌آلیسمِ کمیِ استعلایی است که طرحِ آن را در بالا وعده دادیم. با وجود این، از آنجا که مسئلهٔ داده‌شده در بالا هنوز به تمامی حل نشده است، و ما هنوز چندین تألیفِ دیگر در پیش داریم، احتمالاً در آینده می‌توان چیزی معین‌تر دربارهٔ این گونه از بنیادگذاری بیان کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist das Resultat unserer soeben aufgestellten Synthe-sis, dass beide Unrecht haben; dass jenes Gesetz weder einbloss subjectives und ideales, noch ein bloss objectives undreales sey, sondern dass der Grund desselben im Objectund Subject zugleich liegen müsse. Wie er aber in beidenliege, darüber ist die Untersuchung vor der Hand abge-schnitten, und wir bescheiden uns hierüber unserer Unwis-senheit; und das ist denn der kritische quantitative Idealis-mus, dessen Aufstellung wir oben versprachen. Da jedochdie oben gegebene Aufgabe noch nicht vollständig gelöstist, und wir noch mehrere Synthesen vor uns haben, sodürfte wohl in der Zukunft sich etwas bestimmteres überdiese Art der Begründung sagen lassen.",
+    "terms_used": [
+      "تألیف",
+      "سُبژه",
+      "ابژه",
+      "بنیاد",
+      "ایده‌آلیسم",
+      "بنیادگذاری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00595",
@@ -9973,8 +9983,17 @@
     "work": "FSW1",
     "edition_ref": "S. 190",
     "de": "b. Ebenso, wie wir den Begriff der Wirksamkeit behandelthaben, behandeln wir jetzt den Begriff der Substantialität; 141 [148] der gesammten Wissenschaftslehre. 191 wir vereinigen synthetisch die Thätigkeit der Form undder Materie; — dann die Form des blossen Wechsels mit derMaterie desselben; — und endlich die dadurch entstandenensynthetischen Einheiten mit einander.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. درست همان‌گونه که مفهومِ کارایی را بررسی کرده‌ایم، اکنون مفهومِ جوهریت را بررسی می‌کنیم؛ 141 [148] کلِ آموزهٔ دانش. 191 ما فعالیتِ صورت و ماده را به‌گونه‌ای تألیفی متحد می‌کنیم؛ — سپس صورتِ تغییرِ محض را با مادهٔ همان [تغییر]؛ — و سرانجام وحدت‌های تألیفیِ پدیدآمده از این راه را با یکدیگر.",
+    "status": "ai_reviewed",
+    "de_normalized": "b. Ebenso, wie wir den Begriff der Wirksamkeit behandelthaben, behandeln wir jetzt den Begriff der Substantialität; 141 [148] der gesammten Wissenschaftslehre. 191 wir vereinigen synthetisch die Thätigkeit der Form undder Materie; — dann die Form des bloßen Wechsels mit derMaterie desselben; — und endlich die dadurch entstandenensynthetischen Einheiten mit einander.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "صورت",
+      "ماده",
+      "تألیفی",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00596",
@@ -9982,8 +10001,15 @@
     "work": "FSW1",
     "edition_ref": "S. 191",
     "de": "α. Zuvörderst die Thätigkeit der Form und der Materie.(In welchem Sinne diese Ausdrücke hier gebraucht wer-den, wird aus dem obigen als bekannt vorausgesetzt.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "α. نخست فعالیتِ صورت و ماده. (اینکه این تعابیر در اینجا به چه معنایی به کار می‌روند، بر اساسِ مواردِ بالا امری شناخته‌شده فرض می‌شود.)",
+    "status": "ai_reviewed",
+    "de_normalized": "α. Zuvörderst die Thätigkeit der Form und der Materie.(In welchem Sinne diese Ausdrücke hier gebraucht wer-den, wird aus dem obigen als bekannt vorausgesetzt.)",
+    "terms_used": [
+      "صورت",
+      "ماده",
+      "فعالیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00597",
@@ -9991,8 +10017,14 @@
     "work": "FSW1",
     "edition_ref": "S. 191",
     "de": "Die Hauptsache, worauf es bei diesem Momente so-wohl, als bei allen folgenden, eigentlich ankömmt, ist,das Charakteristische der Substantialität richtig und be-stimmt aufzufassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نکتهٔ اصلی، که کارِ بنیادین در این مؤلفه و نیز در همهٔ مؤلفه‌های بعدی در واقع بر آن استوار است، درکِ درست و معینِ ویژگیِ جوهریت است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Hauptsache, worauf es bei diesem Momente so-wohl, als bei allen folgenden, eigentlich ankömmt, ist,das Charakteristische der Substantialität richtig und be-stimmt aufzufassen.",
+    "terms_used": [
+      "مؤلفه",
+      "جوهریت"
+    ],
+    "review_notes": "اصلاح خطای گرامری das Moment به مؤلفه"
   },
   {
     "id": "FSW1-p00598",
@@ -10000,8 +10032,17 @@
     "work": "FSW1",
     "edition_ref": "S. 191",
     "de": "Die Thätigkeit der Form in diesem besonderen Wech-sel ist nach dem obigen ein Nicht-Setzen durch ein ab-solutes Setzen: das Setzen eines etwas als nicht gesetzt,durch das Setzen eines anderen als gesetzt: Negationdurch Affirmation. — Das Nichtgesetzte soll also dochgesetzt werden, es soll gesetzt werden, als nicht gesetzt.Es soll demnach nicht überhaupt vernichtet werden, wieim Wechsel der Wirksamkeit; sondern nur ausgeschlos-sen werden aus einer bestimmten Sphäre. Es ist dem-nach nicht durch das Setzen überhaupt negirt, sondernnur durch ein bestimmtes Setzen. Durch dieses Setzen,das in dieser seiner Function bestimmt, mithin als ob-jective Thätigkeit auch bestimmend ist, muss das (alsgesetzt) gesetzte gleichfalls bestimmt, d. h. es muss ineine bestimmte Sphäre gesetzt werden, als dieselbe aus-füllend. Und so lässt sich einsehen, wie durch ein sol-ches Setzen ein anderes gesetzt werden könne, als nichtgesetzt; es wird nur in diese Sphäre nicht gesetzt, undeben dadurch in sie nicht gesetzt, oder von ihr ausge-schlossen, weil das in sie gesetzte dieselbe ausfüllensoll. — Durch diese Handlung nun wird das ausgeschlos-sene noch gar nicht in eine bestimmte Sphäre gesetzt;seine Sphäre bekommt dadurch schlechthin kein anderesPrädicat, als ein negatives; es ist nicht diese Sphäre.Was für eine es seyn möge, oder ob es überhaupt einebestimmte Sphäre sey, bleibt dadurch allein gänzlich 192 Grundlage [149] 143 unausgemacht. — Also: der bestimmte Charakter derformalen Thätigkeit bei der Wechselbestimmung durchSubstantialität ist ein Ausschliessen von einer bestimm-ten, erfüllten, und insofern Totalität (des darin enthal-tenen) habenden Sphäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "فعالیتِ صورت در این تغییرِ خاص، بنا بر مواردِ بالا، عبارت است از: یک «نهادن» به واسطهٔ یک «نهادنِ مطلق»: نهادنِ چیزی به عنوانِ نهاده‌نشده، از طریقِ نهادنِ چیزی دیگر به عنوانِ نهاده‌شده: سلب به واسطهٔ ایجاب. — پس آنچه نهاده نشده است با این حال باید نهاده شود، باید به عنوانِ نهاده‌نشده نهاده شود. بنابراین، نباید علی‌الاطلاق نابود شود، چنان‌که در تغییرِ کارایی [رخ می‌دهد]؛ بلکه تنها باید از یک قلمروِ معین طرد شود. بنا بر این، نه به واسطهٔ نهادنِ علی‌الاطلاق سلب می‌شود، بلکه تنها به واسطهٔ یک نهادنِ معین. به واسطهٔ این نهادن، که در این کارکردِ خود معین و در نتیجه به عنوانِ فعالیتِ ابژه‌ای نیز تعیین‌کننده است، چیزی که (به عنوانِ نهاده‌شده) نهاده شده است نیز باید معین گردد، یعنی باید در یک قلمروِ معین به عنوانِ پرکنندهٔ آن نهاده شود. و بدین‌سان می‌توان دریافت که چگونه به واسطهٔ چنین نهادنی، چیزی دیگر می‌تواند به عنوانِ نهاده‌نشده نهاده شود؛ آن چیز صرفاً در این قلمرو نهاده نمی‌شود، و دقیقاً به این دلیل در آن نهاده نمی‌شود، یا از آن طرد می‌شود، که آنچه در آن نهاده شده است باید آن را پر کند. — حال به واسطهٔ این کنش، چیزِ طردشده اصلاً در یک قلمروِ معین نهاده نمی‌شود؛ قلمروِ آن بدین‌سان هیچ محمولی به‌جز محمولی سلبی دریافت نمی‌کند؛ آن [چیز] این قلمرو نیست. اینکه آن [قلمرو] از چه سنخی باشد، یا اساساً قلمروِ معینی باشد یا نه، از این طریق به‌تنهایی کاملاً 192 بنیاد [149] 143 ناگشوده باقی می‌ماند. — پس: ویژگیِ معینِ فعالیتِ صوری در تعیینِ متقابل به واسطهٔ جوهریت عبارت است از طرد از یک قلمروِ معین، پرشده و از این منظر دارای تمامیت (آنچه در آن دربرگرفته شده است).",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Thätigkeit der Form in diesem besonderen Wech-sel ist nach dem obigen ein Nicht-Setzen durch ein ab-solutes Setzen: das Setzen eines etwas als nicht gesetzt,durch das Setzen eines anderen als gesetzt: Negationdurch Affirmation. — Das Nichtgesetzte soll also dochgesetzt werden, es soll gesetzt werden, als nicht gesetzt.Es soll demnach nicht überhaupt vernichtet werden, wieim Wechsel der Wirksamkeit; sondern nur ausgeschlos-sen werden aus einer bestimmten Sphäre. Es ist dem-nach nicht durch das Setzen überhaupt negirt, sondernnur durch ein bestimmtes Setzen. Durch dieses Setzen,das in dieser seiner Function bestimmt, mithin als ob-jective Thätigkeit auch bestimmend ist, muss das (alsgesetzt) gesetzte gleichfalls bestimmt, d. h. es muss ineine bestimmte Sphäre gesetzt werden, als dieselbe aus-füllend. Und so lässt sich einsehen, wie durch ein sol-ches Setzen ein anderes gesetzt werden könne, als nichtgesetzt; es wird nur in diese Sphäre nicht gesetzt, undeben dadurch in sie nicht gesetzt, oder von ihr ausge-schlossen, weil das in sie gesetzte dieselbe ausfüllensoll. — Durch diese Handlung nun wird das ausgeschlos-sene noch gar nicht in eine bestimmte Sphäre gesetzt;seine Sphäre bekommt dadurch schlechthin kein anderesPrädicat, als ein negatives; es ist nicht diese Sphäre.Was für eine es seyn möge, oder ob es überhaupt einebestimmte Sphäre sey, bleibt dadurch allein gänzlich 192 Grundlage [149] 143 unausgemacht. — Also: der bestimmte Charakter derformalen Thätigkeit bei der Wechselbestimmung durchSubstantialität ist ein Ausschliessen von einer bestimm-ten, erfüllten, und insofern Totalität (des darin enthal-tenen) habenden Sphäre.",
+    "terms_used": [
+      "نهادن",
+      "سلب",
+      "تعیینِ متقابل",
+      "تمامیت",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00599",
@@ -10009,8 +10050,15 @@
     "work": "FSW1",
     "edition_ref": "S. 192",
     "de": "Die Schwierigkeit dabei ist offenbar die, dass dasausgeschlossene = B allerdings gesetzt, und nur in derSphäre von A nicht gesetzt; die Sphäre von A aberals absolute Totalität gesetzt seyn soll, woraus folgenwürde, dass B überhaupt nicht gesetzt seyn könne. Mit-hin muss die Sphäre von A gesetzt seyn als Totalitätund als Nicht-Totalität zugleich. Sie ist gesetzt als To-talität in Beziehung auf A; sie ist gesetzt als Nicht-To-talität in Beziehung auf das ausgeschlossene B. Nunaber ist die Sphäre von B selbst nicht bestimmt; sie istbloss negativ bestimmt, als die Sphäre Nicht-A. A würdemithin, wenn auf alles Rücksicht genommen wird, ge-setzt als bestimmter, und insofern totaler, vollständigerTheil eines unbestimmten, und insofern nicht vollständi-gen Ganzen. Das Setzen einer solchen höheren, beide,die bestimmte und unbestimmte, in sich fassenden Sphärewäre diejenige Thätigkeit, durch welche die soeben auf-gestellte formale Thätigkeit möglich würde; mithin dieThätigkeit der Materie, die wir suchen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دشواریِ این امر آشکارا این است که چیزِ طردشده = B مسلماً نهاده شده، و تنها در قلمروِ A نهاده نشده است؛ اما قلمروِ A باید به عنوانِ تمامیتِ مطلق نهاده شده باشد، که از آن نتیجه می‌شود که B اصلاً نمی‌تواند نهاده شده باشد. از این رو، قلمروِ A باید هم‌زمان به عنوانِ تمامیت و به عنوانِ لامتامیت نهاده شده باشد. این قلمرو در رابطه با A به عنوانِ تمامیت نهاده شده است؛ و در رابطه با Bِ طردشده به عنوانِ لامتامیت نهاده شده است. اما اکنون، خودِ قلمروِ B معین نیست؛ بلکه صرفاً به گونه‌ای سلبی به عنوانِ قلمروِ «نا-A» معین شده است. در نتیجه، A، اگر همه چیز در نظر گرفته شود، به عنوانِ جزءِ معین، و از این منظر تمام، کاملِ یک کلِ نامعین، و از این منظر ناکامل، نهاده می‌شود. نهادنِ چنین قلمروِ عالی‌تری که هر دو قلمرو، یعنی قلمروِ معین و نامعین را در خود دربرگیرد، همان فعالیتی خواهد بود که به واسطهٔ آن، فعالیتِ صوریِ به تازگی طرح‌شده ممکن می‌گردد؛ و در نتیجه، این همان فعالیتِ ماده است که ما در پیِ آن هستیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Schwierigkeit dabei ist offenbar die, dass dasausgeschlossene = B allerdings gesetzt, und nur in derSphäre von A nicht gesetzt; die Sphäre von A aberals absolute Totalität gesetzt seyn soll, woraus folgenwürde, dass B überhaupt nicht gesetzt seyn könne. Mit-hin muss die Sphäre von A gesetzt seyn als Totalitätund als Nicht-Totalität zugleich. Sie ist gesetzt als To-talität in Beziehung auf A; sie ist gesetzt als Nicht-To-talität in Beziehung auf das ausgeschlossene B. Nunaber ist die Sphäre von B selbst nicht bestimmt; sie istbloss negativ bestimmt, als die Sphäre Nicht-A. A würdemithin, wenn auf alles Rücksicht genommen wird, ge-setzt als bestimmter, und insofern totaler, vollständigerTeil eines unbestimmten, und insofern nicht vollständi-gen Ganzen. Das Setzen einer solchen höheren, beide,die bestimmte und unbestimmte, in sich fassenden Sphärewäre diejenige Thätigkeit, durch welche die soeben auf-gestellte formale Thätigkeit möglich würde; mithin dieThätigkeit der Materie, die wir suchen.",
+    "terms_used": [
+      "تمامیت",
+      "ماده",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00600",
@@ -10018,8 +10066,16 @@
     "work": "FSW1",
     "edition_ref": "S. 192",
     "de": "(Es sey gegeben das bestimmte Stück Eisen = C,welches sich fortbewegt. Ihr setzt das Eisen schlecht-hin, wie es durch seinen blossen Begriff (vermöge desSatzes A = A §. 1) gesetzt ist = A, als absolute Tota-lität, und findet in der Sphäre desselben die Bewegung= B nicht; ihr schliesst demnach, durch das Setzen vonA, B aus seiner Sphäre aus. Doch hebt ihr die Bewe-gung des Stücks Eisen = C nicht auf, ihr wollt ihreMöglichkeit gar nicht schlechthin läugnen: also ihr setztsie ausser der Sphäre von A in eine unbestimmte Sphäre,weil ihr gar nicht wisst, unter welcher Bedingung, undaus welchem Grunde das Stück Eisen = C sich bewe-gen möge. Die Sphäre A ist Totalität des Eisens, und 144 [154] der gesammten Wissenschaftslehre. 193 ist es doch auch nicht, denn die Bewegung von C, dasdoch auch Eisen ist, ist darunter nicht mit befasst. Ihrmüsst demnach um beide Sphären eine höhere ziehen,die beides, bewegtes und unbewegtes Eisen, in sich fasse.Insofern das Eisen diese höhere Sphäre erfüllt, ist esSubstanz (nicht insofern es die Sphäre A als solche er-füllt, wie man gewöhnlich irrig dafür hält; in dieserRücksicht ist es Ding an sich); Bewegung und Nicht-Bewegung sind seine Accidenzen. Dass ihm die Nicht-Bewegung in einem anderen Sinne zukomme, als die Be-wegung, und worauf das sich gründe, werden wir zuseiner Zeit sehen.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(فرض کنید قطعه آهنِ معینی = C داده شده است که به جلو حرکت می‌کند. شما آهن را علی‌الاطلاق، همان‌گونه که به واسطهٔ مفهومِ صرفِ آن (به مددِ قضیهٔ A = A §. 1) نهاده شده است = A، به عنوانِ تمامیتِ مطلق می‌نهید، و حرکت = B را در قلمروِ آن نمی‌یابید؛ در نتیجه، به واسطهٔ نهادنِ A، B را از قلمروِ آن طرد می‌کنید. با وجود این، شما حرکتِ قطعه آهن = C را رفع نمی‌کنید، و اصلاً نمی‌خواهید امکانِ آن را به‌طور مطلق انکار کنید: بنابراین، شما آن را بیرون از قلمروِ A در قلمرویی نامعین می‌نهید، زیرا اصلاً نمی‌دانید قطعه آهن = C تحتِ چه شرطی و از چه بنیادی ممکن است حرکت کند. قلمروِ A تمامیتِ آهن و 144 [154] کلِ آموزهٔ دانش است 193 و با این حال چنین نیز نیست، زیرا حرکتِ C، که با این همه او نیز آهن است، در آن دربرگرفته نشده است. بنابراین، شما باید پیرامونِ هر دو قلمرو، قلمروِ بالاتری را ترسیم کنید که هر دو، یعنی آهنِ متحرک و نامتحرک را در خود دربرگیرد. مادامی که آهن این قلمروِ بالاتر را پر کند، جوهر است (نه مادامی که قلمروِ A را به عنوانِ آنِ خود پر می‌کند، چنان‌که انسان به خطا معمولاً چنین می‌پندارد؛ از این منظر، آن شیء فی‌نفسه است)؛ حرکت و نا-حرکت عوارضِ آن هستند. اینکه نا-حرکت به معنایی دیگر نسبت به حرکت بر آن صدق می‌کند، و این امر بر چه چیزی بنیاد یافته است، به وقتِ خود خواهیم دید.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Es sey gegeben das bestimmte Stück Eisen = C,welches sich fortbewegt. Ihr setzt das Eisen schlecht-hin, wie es durch seinen bloßen Begriff (vermöge desSatzes A = A §. 1) gesetzt ist = A, als absolute Tota-lität, und findet in der Sphäre desselben die Bewegung= B nicht; ihr schliesst demnach, durch das Setzen vonA, B aus seiner Sphäre aus. Doch hebt ihr die Bewe-gung des Stücks Eisen = C nicht auf, ihr wollt ihreMöglichkeit gar nicht schlechthin läugnen: also ihr setztsie ausser der Sphäre von A in eine unbestimmte Sphäre,weil ihr gar nicht wisst, unter welcher Bedingung, undaus welchem Grunde das Stück Eisen = C sich bewe-gen möge. Die Sphäre A ist Totalität des Eisens, und 144 [154] der gesammten Wissenschaftslehre. 193 ist es doch auch nicht, denn die Bewegung von C, dasdoch auch Eisen ist, ist darunter nicht mit befasst. Ihrmüsst demnach um beide Sphären eine höhere ziehen,die beides, bewegtes und unbewegtes Eisen, in sich fasse.Insofern das Eisen diese höhere Sphäre erfüllt, ist esSubstanz (nicht insofern es die Sphäre A als solche er-füllt, wie man gewöhnlich irrig dafür hält; in dieserRücksicht ist es Ding an sich); Bewegung und Nicht-Bewegung sind seine Accidenzen. Dass ihm die Nicht-Bewegung in einem anderen Sinne zukomme, als die Be-wegung, und worauf das sich gründe, werden wir zuseiner Zeit sehen.)",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تمامیت",
+      "بنیاد",
+      "شیء فی‌نفسه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW1-p00601",
