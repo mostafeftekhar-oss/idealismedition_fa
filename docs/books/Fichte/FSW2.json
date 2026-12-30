@@ -984,8 +984,21 @@
     "work": "FSW2",
     "edition_ref": "S. 21",
     "de": "Mit anderen Worten: der §. 1. factisch gefundene Satz,dass alles Wissen Zusammenfassen des Mannigfaltigen in EinenBlick sey, ist hier abgeleitet; und dazu noch die Unendlichkeitdieser Mannigfaltigkeit, die unendliche Theilbarkeit alles Wis-sens, über welche wir bloss factisch nichts ausmachen konn-ten, sondern dazu eines Satzes vom Absoluten bedurften: undzwar ist diese unendliche Theilbarkeit alles Wissens abgeleitet ausdem absoluten Wesen des Wissens, als eines Formalen (§. 9.).",
-    "fa": "",
-    "status": "pending"
+    "fa": "به عبارت دیگر: گزاره‌ای که در بند ۱ به طور تجربی/واقعی یافت شد، یعنی این که کل دانش عبارت است از گردآوردنِ کثرت در یک نگاه، در اینجا استنتاج شده است؛ و علاوه بر آن، نامتناهی‌بودنِ این کثرت و تقسیم‌پذیریِ نامتناهیِ کلِ دانش — که درباره‌اش صرفاً به طور تجربی نمی‌توانستیم چیزی معین کنیم، بلکه در این باب به گزاره‌ای درباره‌ی امر مطلق نیازمند بودیم — استنتاج شده است؛ و این تقسیم‌پذیریِ نامتناهیِ کلِ دانش دقیقاً از ذاتِ مطلقِ دانش، به عنوان امری صوری، استنتاج گشته است (بند ۹).",
+    "status": "ai_draft",
+    "de_normalized": "Mit anderen Worten: der §. 1. factisch gefundene Satz,dass alles Wissen Zusammenfassen des Mannigfaltigen in EinenBlick sey, ist hier abgeleitet; und dazu noch die Unendlichkeitdieser Mannigfaltigkeit, die unendliche Teilbarkeit alles Wis-sens, über welche wir bloss factisch nichts ausmachen konn-ten, sondern dazu eines Satzes vom Absoluten bedurften: undzwar ist diese unendliche Teilbarkeit alles Wissens abgeleitet ausdem absoluten Wesen des Wissens, als eines Formalen (§. 9.).",
+    "terms_used": [
+      "Wissen",
+      "Zusammenfassen des Mannigfaltigen in Einen Blick",
+      "abgeleitet",
+      "Unendlichkeit",
+      "Mannigfaltigkeit",
+      "Theilbarkeit",
+      "Satz vom Absoluten",
+      "absolutes Wesen",
+      "Formalen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00064",
@@ -993,8 +1006,21 @@
     "work": "FSW2",
     "edition_ref": "S. 21",
     "de": "Was du auch auffassen mögest mit deinem Wissen, dasist Einheit, denn nur in der Einheit ist Wissen, und ergreiftsich das Wissen. Wie du aber wiederum dieses Wissen er-greifest, zerstiebt dir das Eine in Separate; und wie du wie-der irgend einen Theil dieser so Separirten, versteht sich alsEinheit, weil du nicht anders kannst, fassest, und sein Wissenfassest, zerstiebt dieser Theil dir wieder in ein Mannigfaltiges;und so wiederum die Theile dieser Theile, so lange du deinTheilen fortsetzen wirst. Setzest du es aber nicht fort, sostehst du eben bei einer Einheit, die dir nur dadurch Einheitbleibt, dass du dich nicht weiter darum kümmerst. Nun wissenur, dass du diese unendliche Theilbarkeit selbst mit dir bringst,vermittelst der absoluten Form deines Wissens, aus welcherdu eben nicht herauskannst, und welche du allemal, freilichohne dein klares Bewusstseyn, überschauest, so oft du vonunendlicher Theilbarkeit sprichst. Du wirst dir daher nichtferner einfallen lassen, dass sie etwa in einem Dinge an sichbegründet sey, welches, wenn es wahr wäre, zuletzt dochnichts weiter hiesse, als dass du den Grund nie erforschenkönntest, da sie dir in deinem Wissen selbst, als der einzigmöglichen Urquelle, nachgewiesen ist, welches freilich auchnichts mehr heisset, als dass du den Grund davon allerdings wissen und erforschen kannst, wenn du nur dich selbst rechtscharf und klar beschauest.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هرچه را که با دانشِ خود درک کنی، آن وحدت است، زیرا دانش تنها در وحدت است و دانش خود را برمی‌گیرد. امّا به نوبه خود، هرگاه این دانش را برگیری، آن امرِ واحد در نزد تو به امور جداگانه فرو می‌پاشد؛ و هرگاه باز هر بخشی از این امورِ بدین‌گونه جداشده را — بدیهی است به عنوان وحدت، چرا که چاره‌ای نداری — درک کنی و دانشِ آن را برگیری، این بخش نیز بار دیگر در نزد تو به کثیری فرو می‌پاشد؛ و به همین منوال باز بخش‌های این بخش‌ها، تا هر زمان که به تقسیم‌کردنِ خود ادامه دهی. امّا اگر آن را ادامه ندهی، در این صورت دقیقاً در کنارِ وحدتی می‌ایستی که صرفاً از آن رو برایت وحدت باقی می‌ماند که دیگر بیشتر به آن نمی‌پردازی. اکنون تنها بدان که این تقسیم‌پذیریِ نامتناهی را تو خود به‌واسطهٔ صورتِ مطلقِ دانشِ خویش به همراه می‌آوری؛ صورتی که به هیچ وجه نمی‌توانی از آن بیرون آوری، و هر بار که از تقسیم‌پذیریِ نامتناهی سخن می‌گویی، آن را زیر نظر داری، البته که بدونِ آگاهیِ روشنِ خود. بنابراین دیگر به ذهنت خطور نخواهد کرد که مبادا این تقسیم‌پذیری در یک شیء فی‌نفسه بنیاد یافته باشد؛ که اگر این درست بود، در نهایت معنایی جز این نداشت که تو هرگز نمی‌توانی به بنیادِ آن دست یابی، در حالی که این تقسیم‌پذیری در خودِ دانشِ تو، به عنوان تنها سرچشمه‌ی ممکن، بر تو اثبات گشته است؛ که البته این نیز معنایی ندارد مگر اینکه تو، هرگاه که خود را دقیق و روشن بنگری، قطعاً می‌توانی بنیادِ آن را دانسته و کاوش کنی.",
+    "status": "ai_draft",
+    "de_normalized": "Was du auch auffassen mögest mit deinem Wissen, dasist Einheit, denn nur in der Einheit ist Wissen, und ergreiftsich das Wissen. Wie du aber wiederum dieses Wissen er-greifest, zerstiebt dir das Eine in Separate; und wie du wie-der irgend einen Teil dieser so Separirten, versteht sich alsEinheit, weil du nicht anders kannst, fassest, und sein Wissenfassest, zerstiebt dieser Teil dir wieder in ein Mannigfaltiges;und so wiederum die Teile dieser Teile, so lange du deinTeilen fortsetzen wirst. Setzest du es aber nicht fort, sostehst du eben bei einer Einheit, die dir nur dadurch Einheitbleibt, dass du dich nicht weiter darum kümmerst. Nun wissenur, dass du diese unendliche Teilbarkeit selbst mit dir bringst,vermittelst der absoluten Form deines Wissens, aus welcherdu eben nicht herauskannst, und welche du allemal, freilichohne dein klares Bewusstsein, überschauest, so oft du vonunendlicher Teilbarkeit sprichst. Du wirst dir daher nichtferner einfallen lassen, dass sie etwa in einem Dinge an sichbegründet sey, welches, wenn es wahr wäre, zuletzt dochnichts weiter hiesse, als dass du den Grund nie erforschenkönntest, da sie dir in deinem Wissen selbst, als der einzigmöglichen Urquelle, nachgewiesen ist, welches freilich auchnichts mehr heisset, als dass du den Grund davon allerdings wissen und erforschen kannst, wenn du nur dich selbst rechtscharf und klar beschauest.",
+    "terms_used": [
+      "Wissen",
+      "Einheit",
+      "Separate",
+      "Mannigfaltiges",
+      "Theilen",
+      "absolute Form",
+      "Bewusstseyn",
+      "Ding an sich",
+      "Grund"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00065",
@@ -1002,8 +1028,22 @@
     "work": "FSW2",
     "edition_ref": "S. 22",
     "de": "Nun ruht, welches noch wohl zu merken ist, das Wissenkeinesweges im Vereinen, noch ruht es im Zerstreuen, sondernes ruht selbst schlechthin im Verschmelzen dieser beiden, inihrer realen Identität; denn es ist keine Einheit, ausser der derSeparaten, und es sind keine Separaten, ausser in der Einheit.Das Wissen kann nicht ausgehen von dem Bewusstseyn derElemente, die du etwa zusammensetztest, fort zur Einheit; dennalles dein Wissen kommt in Ewigkeit auf keine Elemente; nochkann es ausgehen von der Einheit, die du etwa in beliebigeTheile spaltetest, mit dem Bewusstseyn, sie bis ins unendlichespalten zu können; denn du hast gar keine Einheit für sich,sondern nur eine der Separaten. Es schwebt daher innerhalbbeider, und ist vernichtet, wenn es nicht innerhalb beiderschwebt. Es ist in sich selbst organisch.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون، نکته‌ای که باز هم باید به آن توجه شود، این است که دانش به هیچ وجه در همبستگی (وحدتِ انضمامی) آرام نمی‌گیرد، و نیز در پراکندگی آرام نمی‌گیرد، بلکه خودْ منحصراً در آمیزشِ این دو و در این‌همانیِ واقعیِ آن‌ها آرام می‌گیرد؛ زیرا هیچ وحدتی جز وحدتِ امورِ جداگانه وجود ندارد، و هیچ امرِ جداگانه‌ای جز در درونِ وحدت وجود ندارد. دانش نمی‌تواند از آگاهیِ عناصر — که احیاناً آن‌ها را به هم ترکیب کرده‌ای — به سوی وحدت آغاز کند، زیرا کلِ دانشِ تو تا ابد به هیچ عنصری نمی‌رسد؛ و همچنین نمی‌تواند از وحدتی که احیاناً آن را به اجزای دلخواه شکافته‌ای، با این آگاهی که می‌تواند آن را تا بی‌نهایت بشکافد، آغاز کند؛ زیرا تو اصلاً وحدتی به‌خودیِ‌خود نداری، بلکه صرفاً وحدتی از امورِ جداگانه داری. از این رو، دانش در میان هر دو معلق است و اگر در میان هر دو معلق نباشد، نابود شده است. دانش در خودش ارگانیک است.",
+    "status": "ai_draft",
+    "de_normalized": "Nun ruht, welches noch wohl zu merken ist, das Wissenkeinesweges im Vereinen, noch ruht es im Zerstreuen, sondernes ruht selbst schlechthin im Verschmelzen dieser beiden, inihrer realen Identität; denn es ist keine Einheit, ausser der derSeparaten, und es sind keine Separaten, ausser in der Einheit.Das Wissen kann nicht ausgehen von dem Bewusstsein derElemente, die du etwa zusammensetztest, fort zur Einheit; dennalles dein Wissen kommt in Ewigkeit auf keine Elemente; nochkann es ausgehen von der Einheit, die du etwa in beliebigeTeile spaltetest, mit dem Bewusstsein, sie bis ins unendlichespalten zu können; denn du hast gar keine Einheit für sich,sondern nur eine der Separaten. Es schwebt daher innerhalbbeider, und ist vernichtet, wenn es nicht innerhalb beiderschwebt. Es ist in sich selbst organisch.",
+    "terms_used": [
+      "Wissen",
+      "Vereinen",
+      "Zerstreuen",
+      "Verschmelzen",
+      "realen Identität",
+      "Einheit",
+      "Separaten",
+      "Bewusstseyn",
+      "Elemente",
+      "organisch"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00066",
@@ -1011,8 +1051,15 @@
     "work": "FSW2",
     "edition_ref": "S. 22",
     "de": "Das Wissen ist nicht das Absolute, aber es ist selbst alsWissen absolut.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دانش، امرِ مطلق نیست، امّا خودْ به عنوان دانش، مطلق است.",
+    "status": "ai_draft",
+    "de_normalized": "Das Wissen ist nicht das Absolute, aber es ist selbst alsWissen absolut.",
+    "terms_used": [
+      "Wissen",
+      "das Absolute",
+      "absolut"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00067",
@@ -1020,8 +1067,18 @@
     "work": "FSW2",
     "edition_ref": "S. 22",
     "de": "Nun ist das Absolute, inwiefern es als ruhig bestehend an-gesehen wird (§. 8.), schlechthin, was es ist. Was in dieserRücksicht das Wissen sey, eben welches sein absolutes We-sen, d. i. sein beharrendes Bestehen sey, haben wir im vorigen§. gesehen. Das Absolute ist ferner, von Seiten des Werdensoder der Freiheit angesehen, — und es muss von dieser Seiteangesehen werden, um als Absolutes angesehen zu werden, —was es ist, schlechthin weil es ist. Dasselbe muss vom Wis-sen, eben als Wissen, gelten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون امرِ مطلق، تا جایی که به عنوانِ به‌آرامی‌برقرار در نظر گرفته می‌شود (بند ۸)، تماماً همان چیزی است که هست. در این خصوص دیدیم که دانش چیست، یعنی ذاتِ مطلقِ آن، یعنی بقای پایدارِ آن، در بندِ پیشین چه بوده است. امرِ مطلق افزون بر این، از سویهٔ شدن یا آزادی — و باید از این سویه در نظر گرفته شود تا به عنوان امرِ مطلق در نظر گرفته شود — دقیقاً به این دلیل که هست، همان چیزی است که هست، هستیِ مطلق دارد. همین امر باید دربارهٔ دانش، دقیقاً به عنوان دانش، صادق باشد.",
+    "status": "ai_draft",
+    "de_normalized": "Nun ist das Absolute, inwiefern es als ruhig bestehend an-gesehen wird (§. 8.), schlechthin, was es ist. Was in dieserRücksicht das Wissen sey, eben welches sein absolutes We-sen, d. i. sein beharrendes Bestehen sey, haben wir im vorigen§. gesehen. Das Absolute ist ferner, von Seiten des Werdensoder der Freiheit angesehen, — und es muss von dieser Seiteangesehen werden, um als Absolutes angesehen zu werden, —was es ist, schlechthin weil es ist. Dasselbe muss vom Wis-sen, eben als Wissen, gelten.",
+    "terms_used": [
+      "das Absolute",
+      "Wissen",
+      "absolute Wesen",
+      "beharrendes Bestehen",
+      "Werdens",
+      "Freiheit"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00068",
@@ -1029,8 +1086,18 @@
     "work": "FSW2",
     "edition_ref": "S. 22",
     "de": "Zuvörderst ist klar, dass das Wissen, inwiefern es nichtals Wissen schlechtweg, sondern als absolutes Wissen, mitHinzufügung dieses Prädicates, angesehen wird, nicht mehrbloss in sich selbst ruhe, sondern sich wiederum über sichselbst erhebe, und auf sich herabsehe. Diese neue Reflexionnun vollziehen wir hier stillschweigend, und ohne weitere Re- der Wissenschaftslehre. 23 chenschaft über ihre Möglichkeit abzulegen, welche ja auchüberdies, da das Wissen ein absolutes Fürsich ist, sich vonselbst versteht. Bestimmt diese neue Reflexion mit allen ihrenFolgen aufzustellen, bleibt der Zukunft vorbehalten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست روشن است که دانش، تا جایی که دیگر صرفاً به عنوان دانش، بلکه به عنوان دانشِ مطلق، با افزودنِ این محمول، در نظر گرفته می‌شود، دیگر صرفاً در خود آرام نمی‌گیرد، بلکه بار دیگر بر فرازِ خود برمی‌خیزد و به سوی خود به زیر می‌نگرد. ما اکنون این تأملِ تازه را در اینجا به سکوت و بدونِ ارائهٔ توضیحاتِ بیشتر دربارهٔ امکانِ آن به انجام می‌رسانیم، امکانی که به هر حال، از آنجا که دانش یک «برای‌خودِ» مطلق است، خودبه‌خود فهمیده می‌شود. تبیینِ قطعیِ این تأملِ تازه با تمامیِ نتایجِ آن، به آینده واگذار شده است.",
+    "status": "ai_draft",
+    "de_normalized": "Zuvörderst ist klar, dass das Wissen, inwiefern es nichtals Wissen schlechtweg, sondern als absolutes Wissen, mitHinzufügung dieses Prädicates, angesehen wird, nicht mehrbloss in sich selbst ruhe, sondern sich wiederum über sichselbst erhebe, und auf sich herabsehe. Diese neue Reflexionnun vollziehen wir hier stillschweigend, und ohne weitere Re- der Wissenschaftslehre. 23 chenschaft über ihre Möglichkeit abzulegen, welche ja auchüberdies, da das Wissen ein absolutes Fürsich ist, sich vonselbst versteht. Bestimmt diese neue Reflexion mit allen ihrenFolgen aufzustellen, bleibt der Zukunft vorbehalten.",
+    "terms_used": [
+      "Wissen",
+      "absolutes Wissen",
+      "Prädicates",
+      "Reflexion",
+      "Wissenschaftslehre",
+      "Fürsich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00069",
@@ -1038,8 +1105,18 @@
     "work": "FSW2",
     "edition_ref": "S. 23",
     "de": "Ferner ist, zur Erreichung der vollendeten Klarheit undPräcision, hier noch zu bemerken, dass wir schon im vorigen§. auf diese Freiheit im Wissen stillschweigend gerechnet, undnur vermittelst ihrer dargestellt haben, was wir darstellten.Das Wissen ist ein Fürsich für sich selbst, sagten wir, undkommt auf diese Weise aus der Einheit der Separaten, somitaus den Separaten nie heraus. Da setzten wir ja, um nurverstanden zu werden, voraus, dass das Wissen nicht in sichfestgehalten sey, sondern ins unbedingte sich selbst ausdehnen,sich verbreiten und sich forttragen könne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، برای دستیابی به وضوح و دقتِ کامل، در اینجا باید خاطرنشان کنیم که ما از پیش در بندِ پیشین، روی این آزادی در دانش حسابِ خاموش کرده بودیم و صرفاً به‌واسطهٔ آن، آنچه را که عرضه کردیم، بازنمود نمودیم. گفتیم که دانش یک «برای‌خود» برای خویش است، و بدین سان از وحدتِ امورِ جداگانه، و در نتیجه هرگز از درونِ امورِ جداگانه بیرون نمی‌آید. در آنجا، صرفاً برای اینکه فهمیده شویم، پیش‌فرض گرفتیم که دانش در خود تثبیت نشده است، بلکه می‌تواند تا مرزِ امرِ بی‌شرط، خود را گسترش دهد، بگستراند و به پیش ببرد.",
+    "status": "ai_draft",
+    "de_normalized": "Ferner ist, zur Erreichung der vollendeten Klarheit undPräcision, hier noch zu bemerken, dass wir schon im vorigen§. auf diese Freiheit im Wissen stillschweigend gerechnet, undnur vermittelst ihrer dargestellt haben, was wir darstellten.Das Wissen ist ein Fürsich für sich selbst, sagten wir, undkommt auf diese Weise aus der Einheit der Separaten, somitaus den Separaten nie heraus. Da setzten wir ja, um nurverstanden zu werden, voraus, dass das Wissen nicht in sichfestgehalten sey, sondern ins unbedingte sich selbst ausdehnen,sich verbreiten und sich forttragen könne.",
+    "terms_used": [
+      "Klarheit und Präcision",
+      "Freiheit im Wissen",
+      "Wissen",
+      "Fürsich",
+      "Einheit der Separaten",
+      "unbedingte"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00070",
@@ -1047,8 +1124,18 @@
     "work": "FSW2",
     "edition_ref": "S. 23",
     "de": "Aber ferner, das Wissen ist als Wissen nur für sich undin sich selbst: also nur für sich kann es seyn, weil es ist;und es ist als Wissen, weil es ist, nur inwiefern es dieses Für-sich (keinesweges für ein fremdes und äusseres) innerlich insich selbst ist; oder mit einer anderen Wendung, inwiefern essich setzt, als seyend, weil es ist. Nun ist dieses Seyn, weiles ist, nicht Ausdruck des absoluten Seyns (Gesetztseyns undruhenden Bestehens) des Wissens, wie das im vorigen §. auf-gestellte und beschriebene, sondern es ist Ausdruck seinerFreiheit, und seiner absoluten Freiheit. Das sonach, wie wirzuvörderst zu erinnern haben, was unter dem Charakter die-ser Absolutheit verstanden, und durch ihn herbeigeführt wer-den wird, folgt nicht aus dem Seyn des Wissens, und diesesSeyn könnte auch ohne dasselbe seyn, wenn überhaupt einWissen ohne dasselbe seyn kann. Dieser Charakter ist, wenner ist, schlechthin, weil er ist, und er ist, wenn er nicht ist,schlechthin, weil er nicht ist; er ist eben Product der absolu-ten, durchaus unter keiner Regel oder Gesetz, oder fremdemEinflusse stehenden Freiheit des Wissens, und ist selbst dieseabsolute Freiheit. In diesem Sinne soll daher genommen wer-den, was wir darüber sagen, nicht, als ob wir es aus irgendeinem Anderen ableiten wollten, wie wir es im vorigen §. mitdem Seyn des Wissens aus dem Verschmelzen der beiden Prä- dicate des Absoluten schlechtweg, allerdings gethan haben,sondern dass wir es schlechthin setzen wollen, eben als dieinnere immanente Absolutheit und Freiheit des Wissens selbst.Soviel über das Formale dieses Freiheits-Charakters im Wissen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما افزون بر این، دانش به عنوان دانش صرفاً برای خود و در درون خود است: بنابراین، فقط برای خود می‌تواند باشد، چرا که هست؛ و به عنوان دانش، از آنجا که هست، فقط از این طریق هست که این «برای‌خود» (به‌هیچ‌وجه برای چیزی بیگانه و بیرونی) را در درون خود دارد؛ یا با تعبیری دیگر، از این طریق که خود را، از آن رو که هست، به عنوان هستنده می‌نهد. اکنون این هستی، از آن رو که هست، بیان هستیِ مطلق (هستیِ نهاده‌شده و آرام‌گرفته و استوار)ِ دانش نیست، چنان‌که در بندِ پیشین تبیین و توصیف شد، بلکه بیان آزادیِ آن و آزادیِ مطلقِ آن است. پس آنچه، چنان‌که نخست باید یادآور شویم، تحت ویژگیِ این مطلق‌بودن فهمیده می‌شود و به‌واسطهٔ آن محقق خواهد گشت، از هستیِ دانش نتیجه نمی‌شود، و این هستی می‌توانست بدون آن نیز باشد، اگر اصلاً دانشی بتواند بدون آن باشد. این ویژگی، اگر باشد، محضاً از آن روست که هست، و اگر نباشد، محضاً از آن روست که نیست؛ این ویژگی دقیقاً محصولِ آزادیِ مطلقِ دانش است که سراسر تحت هیچ قاعده، قانون یا نفوذِ بیگانه‌ای قرار ندارد، و خودْ همین آزادیِ مطلق است. بنابراین، آنچه دربارهٔ آن می‌گوییم باید در این معنا اخذ شود، نه به این نحو که بخواهیم آن را از چیزی دیگر استنتاج کنیم، چنان‌که در بندِ پیشین با هستیِ دانش از ادغامِ دو محمولِ مطلق به‌طور مطلق، البته چنین کردیم، بلکه بدین نحو که می‌خواهیم آن را محضاً نهاد کنیم، دقیقاً به عنوان مطلق‌بودنِ درونیِ ذاتی و آزادیِ خودِ دانش. این اندازه دربارهٔ جنبهٔ صوریِ این ویژگیِ آزادی در دانش.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber ferner, das Wissen ist als Wissen nur für sich undin sich selbst: also nur für sich kann es seyn, weil es ist;und es ist als Wissen, weil es ist, nur inwiefern es dieses Für-sich (keinesweges für ein fremdes und äusseres) innerlich insich selbst ist; oder mit einer anderen Wendung, inwiefern essich setzt, als seyend, weil es ist. Nun ist dieses Sein, weiles ist, nicht Ausdruck des absoluten Seins (Gesetztseyns undruhenden Bestehens) des Wissens, wie das im vorigen §. auf-gestellte und beschriebene, sondern es ist Ausdruck seinerFreiheit, und seiner absoluten Freiheit. Das sonach, wie wirzuvörderst zu erinnern haben, was unter dem Charakter die-ser Absolutheit verstanden, und durch ihn herbeigeführt wer-den wird, folgt nicht aus dem Sein des Wissens, und diesesSein könnte auch ohne dasselbe seyn, wenn überhaupt einWissen ohne dasselbe seyn kann. Dieser Charakter ist, wenner ist, schlechthin, weil er ist, und er ist, wenn er nicht ist,schlechthin, weil er nicht ist; er ist eben Product der absolu-ten, durchaus unter keiner Regel oder Gesetz, oder fremdemEinflusse stehenden Freiheit des Wissens, und ist selbst dieseabsolute Freiheit. In diesem Sinne soll daher genommen wer-den, was wir darüber sagen, nicht, als ob wir es aus irgendeinem Anderen ableiten wollten, wie wir es im vorigen §. mitdem Sein des Wissens aus dem Verschmelzen der beiden Prä- dicate des Absoluten schlechtweg, allerdings gethan haben,sondern dass wir es schlechthin setzen wollen, eben als dieinnere immanente Absolutheit und Freiheit des Wissens selbst.Soviel über das Formale dieses Freiheits-Charakters im Wissen.",
+    "terms_used": [
+      "من",
+      "نهادن",
+      "هستی",
+      "آزادی",
+      "محمول",
+      "صورت (بازنمود)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00071",
@@ -1056,8 +1143,18 @@
     "work": "FSW2",
     "edition_ref": "S. 24",
     "de": "Was nun das Materiale desselben betrifft: — ein Wissen,das in sich selbst und für sich selbst ist, weil es ist, hiesse:ein absoluter Act des Wissens, des Fürsichseyns, also eben dessich selbst Ergreifens und sich Durchdringens, des absolutenErzeugens der oben (§. 9.) beschriebenen Fürsichheit oder Ich-heit würde gesetzt, und dieser Act würde angesehen als Grundalles Seyns des Wissens. Das Wissen wäre, schlechthin, weilEs wäre, für mich; und es wäre nicht für mich, wenn Es nichtwäre. Ein Act, weil es Freiheit ist, ein Act der Ichheit, desFürsich, des sich Ergreifens, weil es Freiheit des Wissens ist.Einheit, ein durchaus untheilbarer Punct, des sich Ergreifensund Berührens, und sich Durchdringens in einem untheilbarenPuncte, weil durchaus nur der Act, schlechthin, als solcher,keinesweges aber irgend ein Seyn (des Wissens versteht sich)ausgedrückt werden soll, welches allein das Mannigfaltige (§. 10.)bei sich führt, hier aber in das Begründete fällt, und vomGrunde rein abgesondert werden muss. Ein innerer lebendi-ger Punct, absolute Aufregung des Lebens und des Lichtes insich selbst, und aus sich selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما در باب جنبهٔ مادهٔ آن: ــ دانشی که در درون خود و برای خود است، از آن رو که هست، چنین معنا خواهد داد: کنشی مطلق از دانش، از «هستیِ برای خود»، یعنی دقیقاً از چنگ آوردنِ خود و نفوذ در خود، آفرینشِ مطلقِ «برای‌خودبودن» یا «خودیت»ِ توصیف‌شده در بالا (بند ۹) نهاده می‌شد، و این کنش به عنوان بنیادِ کلِ هستیِ دانش در نظر گرفته می‌شد. دانش، محضاً از آن رو که هست، برای من می‌بود؛ و اگر نبود، برای من نمی‌بود. کنشی، از آن رو که آزادی است، کنشی از خودیت، از «برای‌خود»، از چنگ آوردنِ خود، از آن رو که آزادیِ دانش است. وحدتی، نقطه‌ای سراسر تجزیه‌ناپذیر از چنگ آوردنِ خود و لمس کردنِ خود، و نفوذ در خود در نقطه‌ای تجزیه‌ناپذیر، از آن رو که سراسر صرفاً کنش، محضاً به همین عنوان، و به‌هیچ‌وجه هیچ‌گونه هستی‌ای (البته مقصود هستیِ دانش است) نباید بیان شود که به تنهایی کثرت را (بند ۱۰) به همراه دارد، بلکه در اینجا در [محدودهٔ] امرِ بنیادیافته می‌افتد و باید به‌پاکی از بنیاد جدا شود. نقطه‌ای درونی و زنده، برانگیزندگیِ مطلقِ زندگی و نور در درون خود، و از درون خود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was nun das Materiale desselben betrifft: — ein Wissen,das in sich selbst und für sich selbst ist, weil es ist, hiesse:ein absoluter Act des Wissens, des Fürsichseins, also eben dessich selbst Ergreifens und sich Durchdringens, des absolutenErzeugens der oben (§. 9.) beschriebenen Fürsichheit oder Ich-heit würde gesetzt, und dieser Act würde angesehen als Grundalles Seins des Wissens. Das Wissen wäre, schlechthin, weilEs wäre, für mich; und es wäre nicht für mich, wenn Es nichtwäre. Ein Act, weil es Freiheit ist, ein Act der Ichheit, desFürsich, des sich Ergreifens, weil es Freiheit des Wissens ist.Einheit, ein durchaus untheilbarer Punct, des sich Ergreifensund Berührens, und sich Durchdringens in einem untheilbarenPuncte, weil durchaus nur der Act, schlechthin, als solcher,keinesweges aber irgend ein Sein (des Wissens versteht sich)ausgedrückt werden soll, welches allein das Mannigfaltige (§. 10.)bei sich führt, hier aber in das Begründete fällt, und vomGrunde rein abgesondert werden muss. Ein innerer lebendi-ger Punct, absolute Aufregung des Lebens und des Lichtes insich selbst, und aus sich selbst.",
+    "terms_used": [
+      "ماده",
+      "هستیِ برای خود",
+      "برای‌خودبودن",
+      "من",
+      "بنیاد",
+      "نور"
+    ],
+    "review_notes": "اصلاح «جنبهٔ مادی» به «جنبهٔ مادهٔ آن» مطابق واژه‌نامه Stoff"
   },
   {
     "id": "FSW2-p00072",
@@ -1065,8 +1162,16 @@
     "work": "FSW2",
     "edition_ref": "S. 24",
     "de": "Das absolute Wissen ist betrachtet, seinem inneren im-manenten, — d. h. mit Abstraction von dem Absoluten schlecht-weg (§. 5.) aufgefassten, — Wesen nach, als absolutes Seyn;es ist betrachtet, seiner inneren immanenten Erzeugung nach,als absolute Freiheit. Nun aber ist das absolute weder dasEine, noch ist es das Zweite, sondern es ist beides, als schlecht-hin Eins, und im Wissen wenigstens verschmilzt jene Duplici-tät zur Einheit. Aber selbst dieses abgerechnet ist ja die Ab-solutheit des Wissens eben die des Wissens, also, da das Wis-sen für sich ist, nur für das Wissen, welches sie nur seynkann, inwiefern die Duplicität in ihr zur Einheit verschmilzt.Es giebt daher nothwendig ein Wissen selbst, so gewiss es der Wissenschaftslehre. 25 ein Wissen ist, einen Vereinigungspunct der Duplicität seinerAbsolutheit. Auf diesen Vereinigungspunct — nicht mehr aufdie Separaten, als welche nun zur Genüge beschrieben wor-den — richten wir von nun an unsere Aufmerksamkeit. DasEine Glied der Separaten wenigstens, welches in dem zu be-schreibenden Wissen mit einem anderen zu vereinigen ist, istdie innere Freiheit des Wissens. Sonach gründet sich der hö-here Einheitspunct, den wir zu beschreiben haben, auf ab-solute Freiheit des Wissens selbst, setzt sie voraus, und istnur unter dieser Voraussetzung möglich. Er ist daher schonaus diesem Grunde selbst ein Product der absoluten Freiheit,lässt sich nicht aus irgend einem anderen ableiten, sondernnur schlechthin setzen, ist, wenn er ist, schlechthin, weil erist, und ist, wenn er nicht ist, schlechthin nicht, weil er nichtist. Soviel über seine äussere Form.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دانشِ مطلق، به لحاظِ ذاتِ درونیِ ذاتیِ خود ــ یعنی ذاتِ فهمیده‌شده با انتزاع از مطلقِ محض (بند ۵) ــ به عنوان هستیِ مطلق در نظر گرفته می‌شود؛ و به لحاظِ آفرینشِ درونیِ ذاتیِ خود، به عنوان آزادیِ مطلق در نظر گرفته می‌شود. اما اکنون امرِ مطلق نه آن دومی است و نه اولی، بلکه هر دو است به مثابهٔ وحدتی محض، و در دانش دست‌کم آن ثنویت در وحدت ادغام می‌شود. اما حتی با صرف‌نظر از این امر نیز، مطلق‌بودنِ دانش دقیقاً همان مطلق‌بودنِ دانش است، بنابر این، از آنجا که دانش برای خود است، فقط برای دانش است که می‌تواند چنین باشد، به شرطی که ثنویت در آن در وحدت ادغام شود. از این رو، به ناگزیر خودِ دانشی وجود دارد، تا آنجا که قطعی است که آموزهٔ دانش دانشی است، و نقطه‌ای اتحادبخش برای ثنویتِ مطلق‌بودنِ آن وجود دارد. از این پس توجه خود را معطوف به این نقطهٔ اتحاد ــ و دیگر نه به امورِ جداگانه، که اکنون به اندازهٔ کافی توصیف شده‌اند ــ می‌کنیم. دست‌کم یک ارکانِ امورِ جداگانه، که در دانشِ موردِ توصیف باید با ارکانی دیگر متحد شود، آزادیِ درونیِ دانش است. بر همین اساس، نقطهٔ وحدتِ والاتری که باید توصیفش کنیم، بر آزادیِ مطلقِ خودِ دانش بنیاد یافته است، آن را پیش‌فرض می‌گیرد و تنها تحت این پیش‌فرض ممکن است. از این رو، خودْ از همین بنیاد، محصولی از آزادیِ مطلق است، و نمی‌تواند از هیچ چیزِ دیگری استنتاج شود، بلکه فقط باید محضاً نهاد شود؛ اگر باشد، محضاً از آن روست که هست، و اگر نباشد، محضاً از آن روست که نیست. این اندازه دربارهٔ صورتِ بیرونیِ آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das absolute Wissen ist betrachtet, seinem inneren im-manenten, — d. h. mit Abstraction von dem Absoluten schlecht-weg (§. 5.) aufgefassten, — Wesen nach, als absolutes Sein;es ist betrachtet, seiner inneren immanenten Erzeugung nach,als absolute Freiheit. Nun aber ist das absolute weder dasEine, noch ist es das Zweite, sondern es ist beides, als schlecht-hin Eins, und im Wissen wenigstens verschmilzt jene Duplici-tät zur Einheit. Aber selbst dieses abgerechnet ist ja die Ab-solutheit des Wissens eben die des Wissens, also, da das Wis-sen für sich ist, nur für das Wissen, welches sie nur seynkann, inwiefern die Duplicität in ihr zur Einheit verschmilzt.Es giebt daher nothwendig ein Wissen selbst, so gewiss es der Wissenschaftslehre. 25 ein Wissen ist, einen Vereinigungspunct der Duplicität seinerAbsolutheit. Auf diesen Vereinigungspunct — nicht mehr aufdie Separaten, als welche nun zur Genüge beschrieben wor-den — richten wir von nun an unsere Aufmerksamkeit. DasEine Glied der Separaten wenigstens, welches in dem zu be-schreibenden Wissen mit einem anderen zu vereinigen ist, istdie innere Freiheit des Wissens. Sonach gründet sich der hö-here Einheitspunct, den wir zu beschreiben haben, auf ab-solute Freiheit des Wissens selbst, setzt sie voraus, und istnur unter dieser Voraussetzung möglich. Er ist daher schonaus diesem Grunde selbst ein Product der absoluten Freiheit,lässt sich nicht aus irgend einem anderen ableiten, sondernnur schlechthin setzen, ist, wenn er ist, schlechthin, weil erist, und ist, wenn er nicht ist, schlechthin nicht, weil er nichtist. Soviel über seine äussere Form.",
+    "terms_used": [
+      "ذات",
+      "آموزهٔ دانش",
+      "نهادن",
+      "صورت (بازنمود)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00073",
@@ -1074,8 +1179,17 @@
     "work": "FSW2",
     "edition_ref": "S. 25",
     "de": "Ferner, die Voraussetzung in dem (§. praec.) beschriebe-nen absoluten Hinwissen der Freiheit des Wissens ist, dass allesWissen von ihr, als ihrem Ursprunge ausgehe, dass daher, dadie Freiheit Einheit ist, von der Einheit fortgegangen werdezur Mannigfaltigkeit. Nur unter Voraussetzung dieses Sich-reflectirens der Freiheit wird die höhere vereinigende Refle-xion, von der wir hier reden, möglich; wie diese aber gesetztist, ist sie schlechthin möglich. Sie ruht daher mit ihremFusse unmittelbar in der Einheit, und geht aus von der Ein-heit, und ist ihrem Wesen nach nichts anderes, als ein inne-res Fürsichseyn jener Einheit, welches in einem Wissen ebenschlechthin, aber durch Freiheit möglich ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، پیش‌فرض در «دانشِ رو به جلوی» مطلقِ آزادیِ دانش که در بندِ پیشین توصیف شد، این است که کلِ دانش از آن، به عنوان سرچشمه‌اش، آغاز شود؛ و بنابراین، از آنجا که آزادی وحدت است، از وحدت به سوی کثرت پیشروی شود. تنها تحت پیش‌فرضِ همین بازتابِ خودیِ آزادی است که بازتابِ اتحادبخشِ والاتری که در اینجا از آن سخن می‌گوییم ممکن می‌شود؛ اما به محض اینکه این بازتاب نهاد شود، به شیوه‌ای محض ممکن است. از این رو، آن با پای خود مستقیماً در وحدت استقرار دارد، از وحدت آغاز می‌شود، و به لحاظ ذاتِ خود چیزی جز «هستیِ برای خودِ» درونیِ همان وحدت نیست که در دانشی به‌سادگی و به طور محض، اما به‌واسطهٔ آزادی ممکن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner, die Voraussetzung in dem (§. praec.) beschriebe-nen absoluten Hinwissen der Freiheit des Wissens ist, dass allesWissen von ihr, als ihrem Ursprunge ausgehe, dass daher, dadie Freiheit Einheit ist, von der Einheit fortgegangen werdezur Mannigfaltigkeit. Nur unter Voraussetzung dieses Sich-reflectirens der Freiheit wird die höhere vereinigende Refle-xion, von der wir hier reden, möglich; wie diese aber gesetztist, ist sie schlechthin möglich. Sie ruht daher mit ihremFusse unmittelbar in der Einheit, und geht aus von der Ein-heit, und ist ihrem Wesen nach nichts anderes, als ein inne-res Fürsichsein jener Einheit, welches in einem Wissen ebenschlechthin, aber durch Freiheit möglich ist.",
+    "terms_used": [
+      "آزادی",
+      "وحدت",
+      "نهادن",
+      "هستیِ برای خود",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00074",
@@ -1083,8 +1197,15 @@
     "work": "FSW2",
     "edition_ref": "S. 25",
     "de": "(Dieses Ruhen in der Einheit und für sich Seyn, welches,wie sich ergeben hat, selbst entsteht nur mit der absolutenFreiheit des Wissens, ist ein Denken. Dagegen ist das Schwe-ben in der Mannigfaltigkeit der separaten ein Anschauen; wel-che blosse Wortbestimmungen wir gleich hier hinzufügen kön-nen. Uebrigens bleibt es bei unserer obigen Erklärung, dassdas Wissen weder in der Einheit ruhe, noch in der Mannig-faltigkeit, sondern in und zwischen beiden; denn weder dasDenken ist ein Wissen, noch ist es die Anschauung, sondernnur beide in ihrer Vereinigung sind das Wissen.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(این استقرار در وحدت و هستیِ برای خود، که همان‌طور که مشخص شد، تنها به همراه آزادیِ مطلقِ دانش پدید می‌آید، یک اندیشیدن است. در مقابل، معلق بودن در کثرتِ امورِ جداگانه یک شهود است؛ تعاریفِ لفظیِ صرفی که همین‌جا می‌توانیم آن‌ها را بیفزاییم. گذشته از این، بنا بر تبیینِ پیشینِ ما این امر برقرار می‌ماند که دانش نه در وحدت استقرار دارد و نه در کثرت، بلکه در میان هر دو و درون هر دو است؛ زیرا نه اندیشیدن یک دانش است و نه شهود، بلکه صرفاً هر دوی آن‌ها در اتحادشان دانش هستند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Dieses Ruhen in der Einheit und für sich Sein, welches,wie sich ergeben hat, selbst entsteht nur mit der absolutenFreiheit des Wissens, ist ein Denken. Dagegen ist das Schwe-ben in der Mannigfaltigkeit der separaten ein Anschauen; wel-che blosse Wortbestimmungen wir gleich hier hinzufügen kön-nen. Uebrigens bleibt es bei unserer obigen Erklärung, dassdas Wissen weder in der Einheit ruhe, noch in der Mannig-faltigkeit, sondern in und zwischen beiden; denn weder dasDenken ist ein Wissen, noch ist es die Anschauung, sondernnur beide in ihrer Vereinigung sind das Wissen.)",
+    "terms_used": [
+      "هستیِ برای خود",
+      "آزادی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00075",
