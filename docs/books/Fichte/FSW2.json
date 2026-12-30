@@ -1463,8 +1463,18 @@
     "work": "FSW2",
     "edition_ref": "S. 31",
     "de": "2) Keine unmittelbare, absolute Freiheit, ausser in einemund für ein Wissen. Unmittelbare, sage ich: die, was sie ist,schlechthin ist, weil sie es ist; oder negativ: die durchaus kei-nen Grund ihrer Bestimmung ausser sich selbst hat (wie z. B.die Naturtriebe dergleichen wären). Denn nur eine solche Frei-heit vereinigt in sich absolut Entgegengesetzte: Entgegengesetztesind aber nur in einem Wissen vereiniget. (Im Seyn, Zustande,Ansich der Qualität, schliessen die Entgegengesetzten einan-der aus.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) هیچ آزادیِ بی‌واسطه و مطلقی وجود ندارد، مگر در یک دانش و برای یک دانش. می‌گویم بی‌واسطه: آزادی‌ای که آنچه هست، بالذات است، چرا که خودِ آن است؛ یا به زبان سلبی: آزادی‌ای که هیچ‌گونه بنیادی برای تعین‌بخشیِ خود در خارج از خویش ندارد (همچنان که مثلاً غرایز طبیعی چنین‌اند). زیرا تنها چنین آزادی‌ای است که امورِ به‌تمامی متقابل را در درونِ خود به وحدت می‌رساند: اما امورِ متقابل تنها در یک دانش به وحدت می‌رسند. (در هستی، در وضعیت، در امرِ در-خودِ کیفیت، امورِ متقابل یکدیگر را طرد می‌کنند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Keine unmittelbare, absolute Freiheit, ausser in einemund für ein Wissen. Unmittelbare, sage ich: die, was sie ist,schlechthin ist, weil sie es ist; oder negativ: die durchaus kei-nen Grund ihrer Bestimmung ausser sich selbst hat (wie z. B.die Naturtriebe dergleichen wären). Denn nur eine solche Frei-heit vereinigt in sich absolut Entgegengesetzte: Entgegengesetztesind aber nur in einem Wissen vereiniget. (Im Sein, Zustande,Ansich der Qualität, schliessen die Entgegengesetzten einan-der aus.)",
+    "terms_used": [
+      "آزادی",
+      "دانش",
+      "تعین‌بخشی",
+      "بنیاد",
+      "هستی",
+      "در-خود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00089",
@@ -1472,8 +1482,18 @@
     "work": "FSW2",
     "edition_ref": "S. 31",
     "de": "3) Also Wissen und Freiheit sind unzertrennlich vereiniget.Obwohl wir sie unterscheiden, — wie, inwiefern und warumwir dies können, wird sich zeigen, — so sind sie in der Wirk-lichkeit doch gar nicht zu scheiden, sondern schlechthin Eins.Ein Freies, unendlich Lebendiges, das für sich ist, — ein Für-sich, das seine Unendlichkeit schaut, — das Seyn und die Frei-heit dieses Lichtes in ihrer innigen Verschmelzung ist das ab-solute Wissen. Das freie Licht, das sich erblickt, als seyendes:das seyende, das auf sich ruht, als freies: — dies ist seinStandpunct.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) بنابراین، دانش و آزادی به شیوه‌ای جدایی‌ناپذیر با یکدیگر متحدند. هرچند ما آن‌ها را از یکدیگر تمایز می‌نهیم — که چگونه، تا چه اندازه و چرا چنین می‌کنیم، آشکار خواهد شد — اما آن‌ها در فعلیت به هیچ وجه از یکدیگر جداکردنی نیستند، بلکه بالذات یکی هستند. یک امرِ آزاد، بی‌نهایت زنده، که برای خود است — یک برای‌خودبودن که بی‌نهایتِ خود را شهود می‌کند — هستی و آزادیِ این نور در درآمیختگیِ درونیِشان همان دانش مطلق است. نورِ آزادی که خود را به مثابهٔ امری هستنده می‌نگرد: امرِ هستانده‌ای که بر خویش تکیه دارد، به مثابهٔ امری آزاد: — این است جایگاهِ آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Also Wissen und Freiheit sind unzertrennlich vereiniget.Obwohl wir sie unterscheiden, — wie, inwiefern und warumwir dies können, wird sich zeigen, — so sind sie in der Wirk-lichkeit doch gar nicht zu scheiden, sondern schlechthin Eins.Ein Freies, unendlich Lebendiges, das für sich ist, — ein Für-sich, das seine Unendlichkeit schaut, — das Sein und die Frei-heit dieses Lichtes in ihrer innigen Verschmelzung ist das ab-solute Wissen. Das freie Licht, das sich erblickt, als seyendes:das seyende, das auf sich ruht, als freies: — dies ist seinStandpunct.",
+    "terms_used": [
+      "دانش",
+      "آزادی",
+      "فعلیت",
+      "برای‌خودبودن",
+      "شهود",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00090",
@@ -1481,8 +1501,13 @@
     "work": "FSW2",
     "edition_ref": "S. 31",
     "de": "Diese Sätze sind entscheidend für die ganze Transcenden-tal-Philosophie.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این احکام برای سراسرِ فلسفهٔ استعلایی قاطع و سرنوشت‌سازند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Sätze sind entscheidend für die ganze Transcenden-tal-Philosophie.",
+    "terms_used": [
+      "فلسفه استعلایی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00091",
@@ -1490,8 +1515,15 @@
     "work": "FSW2",
     "edition_ref": "S. 31",
     "de": "4) Wenn dies eingesehen worden, muss gefragt werden,wie und woher es eingesehen worden? Aus welcher höherenWahrheit etwa wir es erweisen wollen? Jeder, der das Vor-hergehende verstanden, wird antworten: er sehe es schlecht-hin ein, das Wesen des Wissens sey schlechthin so; diese Ue-berzeugung drücke aus sein ursprüngliches Seyn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) هنگامی که این امر درک شد، باید پرسید: چگونه و از کجا درک شده است؟ از چه حقیقتِ والاتری احتمالاً می‌خواهیم آن را اثبات کنیم؟ هرکس که مطالبِ پیشین را فهمیده باشد، پاسخ خواهد داد: او آن را بالذات درک می‌کند، که ذاتِ دانش بالذات چنین است؛ که این یقین، هستیِ اصیلِ خود را بیان می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Wenn dies eingesehen worden, muss gefragt werden,wie und woher es eingesehen worden? Aus welcher höherenWahrheit etwa wir es erweisen wollen? Jeder, der das Vor-hergehende verstanden, wird antworten: er sehe es schlecht-hin ein, das Wesen des Wissens sey schlechthin so; diese Ue-berzeugung drücke aus sein ursprüngliches Sein.",
+    "terms_used": [
+      "ذات",
+      "دانش",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00092",
@@ -1499,8 +1531,15 @@
     "work": "FSW2",
     "edition_ref": "S. 31",
     "de": "Wir hätten also im obigen eine unmittelbare Anschauungdes absoluten Wissens in uns erzeugt, und erzeugten in die-sem Augenblicke, da wir dessen inne werden, wieder eineAnschauung (ein Fürsichseyn) dieser Anschauung. Die letztereist der Vereinigungspunct, um den es uns hier zu thun ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین ما در مواردِ فوق شهودی بی‌واسطه از دانشِ مطلق را در درونِ خود پدید آورده بودیم، و در همین لحظه که به آن آگاه می‌شویم، بار دیگر شهودی (یک برای‌خودبودنِ) از این شهود را پدید می‌آوریم. این شهودِ اخیر همان نقطهٔ اتحاد است که در اینجا کارِ ما با آن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir hätten also im obigen eine unmittelbare Anschauungdes absoluten Wissens in uns erzeugt, und erzeugten in die-sem Augenblicke, da wir dessen inne werden, wieder eineAnschauung (ein Fürsichsein) dieser Anschauung. Die letztereist der Vereinigungspunct, um den es uns hier zu thun ist.",
+    "terms_used": [
+      "شهود",
+      "دانش مطلق",
+      "برای‌خودبودن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00093",
@@ -1508,8 +1547,15 @@
     "work": "FSW2",
     "edition_ref": "S. 31",
     "de": "Wir gehen wieder zurück zur ersten Anschauung, als dem Objecte der unsrigen. In ihr war eine tiefer liegende An-schauung (Ansicht) des Wissens und ein Seyn dieses Wissensvereinigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما بار دیگر به نخستین شهود، به مثابهٔ موضوعِ شهودِ خود، بازمی‌گردیم. در آن، شهودی (نگاهی) ژرف‌تر از دانش و هستیِ این دانش با یکدیگر متحد شده بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wir gehen wieder zurück zur ersten Anschauung, als dem Objecte der unsrigen. In ihr war eine tiefer liegende An-schauung (Ansicht) des Wissens und ein Sein dieses Wissensvereinigt.",
+    "terms_used": [
+      "شهود",
+      "دانش",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00094",
@@ -1517,8 +1563,21 @@
     "work": "FSW2",
     "edition_ref": "S. 32",
     "de": "Zuvörderst von der ersteren. Kein unmittelbares Wissen,ohne von der Freiheit (§. 15, 1.). Hier wurde die innere Formdes Wissens vorausgesetzt, und von ihr auf ihr mögliches Aeus-seres, ihr Object, geschlossen. Der Augpunct war in dieserForm, und diese stellte sich selbst vor sich selbst hin, als Frei-heit. — Keine absolute Freiheit, ausser in einem Wissen (§. 15, 2.).Hier wurde die Form der Freiheit vorausgesetzt; in ihr standdie Anschauung und begriff in ihr sich selbst, eben nothwen-dig als ein Wissen. Dort: ein absolutes Fürsich- und Insich-seyn des Wissens, als realer Einheit, sich spaltend in eineäussere absolute (eben auf Freiheit gegründete) Vielheit. DerReflex, das Fürsichseyn desselben ist in der Mitte. Hier: einunmittelbares Sichergreifen der äusseren Einheit (durch Frei-heit) in der Vielheit, und Verschmelzen derselben zur innerenund realen Einheit des Wissens. Der vereinigende Reflex isthier gleichfalls in der Mitte. (Innere, äussere Einheit dienefür jetzt zum anschaulicheren Ausdruck, bis wir selbst dieserklären können.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست دربارهٔ موردِ اول. هیچ دانشِ بی‌واسطه‌ای بدونِ [دانشِ] آزادی وجود ندارد (§. 15, 1.). در اینجا صورتِ درونیِ دانش پیش‌فرض گرفته شد و از آن بر امرِ بیرونیِ ممکنِ آن، یعنی موضوعِ آن، استنتاج گردید. نقطهٔ دید در این صورت قرار داشت، و این صورت خود را در برابرِ خویش، به مثابهٔ آزادی عرضه کرد. — هیچ آزادیِ مطلقی وجود ندارد، مگر در یک دانش (§. 15, 2.). در اینجا صورتِ آزادی پیش‌فرض گرفته شد؛ در درونِ آن، شهود قرار داشت و در درونِ آن، خود را همچون یک دانش مفهوم‌سازی کرد. در آنجا: یک هستیِ مطلقاً برای‌خود و درخودِ دانش، به مثابهٔ وحدتی واقعی، که در کثرتی بیرونی (که دقیقاً بر آزادی بنیاد یافته است) منشعب می‌شود. بازتاب، یعنی برای‌خودبودنِ آن، در میانه است. در اینجا: چنگ‌زدنِ بی‌واسطه به وحدتِ بیرونی (از طریقِ آزادی) در کثرت، و درآمیختنِ آن‌ها برای تشکیلِ وحدتِ درونی و واقعیِ دانش. بازتابِ متحدکننده در اینجا نیز در میانه است. (بگذارید وحدتِ درونی و بیرونی فعلاً تا زمانی که خود بتوانیم این را تبیین کنیم، به عنوانِ تعبیری شهودپذیر به کار روند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst von der ersteren. Kein unmittelbares Wissen,ohne von der Freiheit (§. 15, 1.). Hier wurde die innere Formdes Wissens vorausgesetzt, und von ihr auf ihr mögliches Aeus-seres, ihr Object, geschlossen. Der Augpunct war in dieserForm, und diese stellte sich selbst vor sich selbst hin, als Frei-heit. — Keine absolute Freiheit, ausser in einem Wissen (§. 15, 2.).Hier wurde die Form der Freiheit vorausgesetzt; in ihr standdie Anschauung und begriff in ihr sich selbst, eben nothwen-dig als ein Wissen. Dort: ein absolutes Fürsich- und Insich-seyn des Wissens, als realer Einheit, sich spaltend in eineäussere absolute (eben auf Freiheit gegründete) Vielheit. DerReflex, das Fürsichsein desselben ist in der Mitte. Hier: einunmittelbares Sichergreifen der äusseren Einheit (durch Frei-heit) in der Vielheit, und Verschmelzen derselben zur innerenund realen Einheit des Wissens. Der vereinigende Reflex isthier gleichfalls in der Mitte. (Innere, äussere Einheit dienefür jetzt zum anschaulicheren Ausdruck, bis wir selbst dieserklären können.)",
+    "terms_used": [
+      "دانش",
+      "آزادی",
+      "صورت",
+      "شهود",
+      "مفهوم‌سازی",
+      "برای‌خود",
+      "درخود",
+      "هستی",
+      "وحدت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00095",
@@ -1526,8 +1585,17 @@
     "work": "FSW2",
     "edition_ref": "S. 32",
     "de": "Nun soll beides schlechthin Eins seyn und ebendasselbe:absolute Freiheit das Wissen, und das absolute Wissen Frei-heit. Es wird nicht angeschaut, als Eins, wie wir ja gesehenhaben, indem immer von einer der beiden Ansichten zur an-deren fortgegangen werden muss; aber es soll Eins seyn. DerMittel- und Wendepunct eben, den wir oben als Reflex des ab-soluten Wissens bezeichneten, ist dieses einige Seyn; und sosind auch die beiden möglichen Beschreibungen desselben im-mer nur Beschreibung desselben Seyns des absoluten Wissens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون هر دو باید بالذات یکی و عینِ همان باشند: آزادیِ مطلق همان دانش است، و دانشِ مطلق همان آزادی است. این [امر] به مثابهٔ وحدت شهود نمی‌شود، چنان‌که دیده‌ایم، زیرا ناگزیر باید همواره از یکی از دو دیدگاه به سوی دیگری پیش رفت؛ اما باید یکی باشد. نقطهٔ میانی و نقطه‌ی عطفِ دقیقاً همان چیزی که در بالا آن را به عنوانِ بازتابِ دانشِ مطلق توصیف کردیم، همین هستیِ واحد است؛ و به همین ترتیب، دو توصیفِ ممکن از آن نیز همواره صرفاً توصیفی است از همین هستیِ دانشِ مطلق.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun soll beides schlechthin Eins seyn und ebendasselbe:absolute Freiheit das Wissen, und das absolute Wissen Frei-heit. Es wird nicht angeschaut, als Eins, wie wir ja gesehenhaben, indem immer von einer der beiden Ansichten zur an-deren fortgegangen werden muss; aber es soll Eins seyn. DerMittel- und Wendepunct eben, den wir oben als Reflex des ab-soluten Wissens bezeichneten, ist dieses einige Sein; und sosind auch die beiden möglichen Beschreibungen desselben im-mer nur Beschreibung desselben Seins des absoluten Wissens.",
+    "terms_used": [
+      "آزادی مطلق",
+      "دانش",
+      "شهود",
+      "هستی",
+      "دانش مطلق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00096",
@@ -1535,8 +1603,16 @@
     "work": "FSW2",
     "edition_ref": "S. 32",
     "de": "Einheit dieses Seyns und seiner beiden Beschreibungenalso ist die tieferliegende Anschauung (§. 15, 4.).",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، وحدتِ این هستی و دو توصیفِ آن، همان شهودِ عمیق‌تر است (بخش ۱۵، ۴).",
+    "status": "ai_draft",
+    "de_normalized": "Einheit dieses Seins und seiner beiden Beschreibungenalso ist die tieferliegende Anschauung (§. 15, 4.).",
+    "terms_used": [
+      "Einheit",
+      "Seyn",
+      "Beschreibungen",
+      "Anschauung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00097",
@@ -1544,8 +1620,18 @@
     "work": "FSW2",
     "edition_ref": "S. 32",
     "de": "Machen wir diese jetzt selbst wieder zu ihrem Objecte,was der eigentliche Inhalt unserer Aufgabe ist; — d. h. kei-nesweges, machen wir dieses Objectmachen selbst wieder zumObjecte, sondern seyen wir vielmehr im folgenden diese An- der Wissenschaftslehre. 33 schauung, welche, da sie die Anschauung des absoluten In-telligirens selbst ist, vorzugsweise intellectuelle zu nennen wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر اکنون خودِ این [شهود] را بار دیگر به موضوعِ خویش بدل کنیم — که همان محتوایِ اصلیِ وظیفهٔ ماست؛ — یعنی به هیچ وجه، خودِ این موضوع‌سازی را بار دیگر به موضوع بدل نکنیم، بلکه در ادامه، خودِ این شهودِ آموزهٔ دانش باشیم، که از آنجا که شهودِ خودِ تعقلِ مطلق است، به ترجیح باید آن را شهودِ عقلی نامید.",
+    "status": "ai_draft",
+    "de_normalized": "Machen wir diese jetzt selbst wieder zu ihrem Objecte,was der eigentliche Inhalt unserer Aufgabe ist; — d. h. kei-nesweges, machen wir dieses Objectmachen selbst wieder zumObjecte, sondern seyen wir vielmehr im folgenden diese An- der Wissenschaftslehre. 33 schauung, welche, da sie die Anschauung des absoluten In-telligirens selbst ist, vorzugsweise intellektuelle zu nennen wäre.",
+    "terms_used": [
+      "Objecte",
+      "Inhalt",
+      "Anschauung",
+      "Wissenschaftslehre",
+      "intelligirens",
+      "intellectuelle"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00098",
@@ -1553,8 +1639,19 @@
     "work": "FSW2",
     "edition_ref": "S. 33",
     "de": "Wir sind es auf folgende Weise. In der oben beschrie-benen Anschauung erfasst offenbar das absolute Wissen sichselbst, seinem absoluten Wesen nach, auf absolute Weise. Zu-vörderst: es hat sich selbst aus sich selbst, seinem absolutenWesen nach, in der Einheit: es ist, weil es eben Wissen ist,in seinem Seyn schlechthin zugleich für sich selbst. Ferner:es erfasst, schaut an und beschreibt sich in dieser Anschauungauf die angegebene Weise, als Einheit der Freiheit und des —hier ein wenig anders angesehenen und nicht mehr absolutseyenden — Wissens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ما به طریقِ زیر چنین هستیم. در شهودِ توصیف‌شده در بالا، دانشِ مطلق آشکارا خود را، به لحاظِ ذاتِ مطلقِ خویش، به شیوهٔ مطلق درک می‌کند. نخست: آن خود را از درونِ خود، به لحاظِ ذاتِ مطلقِ خویش، در وحدت داراست: این دانش، دقیقاً از آن رو که دانش است، در هستیِ خود بالذات همزمان برایِ خود [نیز] هست. افزون بر این: او خود را در این شهود، به شیوهٔ یادشده، به مثابهٔ وحدتِ آزادی و دانشِ — که در اینجا کمی به گونه‌ای دیگر در نظر گرفته شده و دیگر به نحوِ مطلق موجود نیست — درک می‌کند، شهود می‌کند و توصیف می‌نماید.",
+    "status": "ai_draft",
+    "de_normalized": "Wir sind es auf folgende Weise. In der oben beschrie-benen Anschauung erfasst offenbar das absolute Wissen sichselbst, seinem absoluten Wesen nach, auf absolute Weise. Zu-vörderst: es hat sich selbst aus sich selbst, seinem absolutenWesen nach, in der Einheit: es ist, weil es eben Wissen ist,in seinem Sein schlechthin zugleich für sich selbst. Ferner:es erfasst, schaut an und beschreibt sich in dieser Anschauungauf die angegebene Weise, als Einheit der Freiheit und des —hier ein wenig anders angesehenen und nicht mehr absolutseyenden — Wissens.",
+    "terms_used": [
+      "Anschauung",
+      "absolute Wissen",
+      "Wesen",
+      "Einheit",
+      "Seyn",
+      "für sich selbst",
+      "Freiheit"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00099",
@@ -1562,8 +1659,18 @@
     "work": "FSW2",
     "edition_ref": "S. 33",
     "de": "Aber eben um sich in dieser Anschauung zu beschreiben,muss es sich, als Wissen (als vollzogenes Wissen), schon ha-ben. Was ist nun dieses letztere für ein Wissen? Wir habenes sattsam beschrieben: ein gediegener, auf sich selbst ruhen-der, in und durch sich selbst gebundener, seiner Form nachkeine Freiheit voraussetzender, sondern von der absoluten for-malen Freiheit selbst vorausgesetzter Gedanke (Lebens- undDenkact) jener absoluten Identität der Freiheit und des Wis-sens (der letztere Ausdruck in dem früher bestimmten, umfas-senderen Sinne, als die reine Form des Fürsich, gebraucht).",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما دانش برای آنکه خود را در این شهود توصیف کند، باید از پیش خود را به مثابهٔ دانش (دانشِ تحقق‌یافته) داشته باشد. اکنون این دانشِ اخیر چیست؟ ما آن را به حدِ کفایت توصیف کرده‌ایم: اندیشه‌ای (کنشِ زندگی و اندیشه) سترگ، استوار بر خویش، در خود و از طریقِ خود پیوندیافته، به لحاظِ صورتِ خود پیش‌فرض‌کنندهٔ هیچ آزادی‌ای نیست، بلکه خود توسطِ آزادیِ صوریِ مطلق پیش‌فرض گرفته شده است، [اندیشه‌ای] از آن این‌همانیِ مطلقِ آزادی و دانش (که اصطلاحِ اخیر در معنایِ تعیین‌شدهٔ پیشین و فراگیرتر، به عنوانِ صورتِ محضِ «برای‌خودبودن» به کار رفته است).",
+    "status": "ai_draft",
+    "de_normalized": "Aber eben um sich in dieser Anschauung zu beschreiben,muss es sich, als Wissen (als vollzogenes Wissen), schon ha-ben. Was ist nun dieses letztere für ein Wissen? Wir habenes sattsam beschrieben: ein gediegener, auf sich selbst ruhen-der, in und durch sich selbst gebundener, seiner Form nachkeine Freiheit voraussetzender, sondern von der absoluten for-malen Freiheit selbst vorausgesetzter Gedanke (Lebens- undDenkact) jener absoluten Identität der Freiheit und des Wis-sens (der letztere Ausdruck in dem früher bestimmten, umfas-senderen Sinne, als die reine Form des Fürsich, gebraucht).",
+    "terms_used": [
+      "Wissen",
+      "Form",
+      "Freiheit",
+      "Gedanke",
+      "Identität",
+      "Fürsichseyn"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00100",
@@ -1571,8 +1678,21 @@
     "work": "FSW2",
     "edition_ref": "S. 33",
     "de": "Dieser lebendige Gedanke nun ists, der in der intellectu-ellen Anschauung sich selbst anschaut: — nicht als Gedanke,sondern als Wissen, indem die in ihm liegende absolute Formdes Wissens (Fürsichseyn — absolute Möglichkeit, in jedemSeyn zugleich Reflex desselben zu seyn) sich vollzieht, weilsie sich vollziehen kann in Folge der absoluten (formalen)Freiheit des Wissens. So schaut er sich in ihr auf absolute(schlechthin freie) Weise nach seinem absoluten Wesen an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این اندیشهٔ زنده همان چیزی است که در شهودِ عقلی خود را شهود می‌کند: — نه به مثابهٔ اندیشه، بلکه به مثابهٔ دانش، چرا که صورتِ مطلقِ دانشِ نهفته در آن (برای‌خودبودن — امکانِ مطلقِ بازتابِ آن بودن در هر هستی همزمان با آن) تحقق می‌یابد، زیرا این امر می‌تواند در پیِ آزادیِ (صوریِ) مطلقِ دانش تحقق یابد. بدین‌سان، او خود را در آن به شیوهٔ مطلق (به طورِ محض آزاد) بنا بر ذاتِ مطلقِ خویش شهود می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "Dieser lebendige Gedanke nun ists, der in der intellectu-ellen Anschauung sich selbst anschaut: — nicht als Gedanke,sondern als Wissen, indem die in ihm liegende absolute Formdes Wissens (Fürsichsein — absolute Möglichkeit, in jedemSein zugleich Reflex desselben zu seyn) sich vollzieht, weilsie sich vollziehen kann in Folge der absoluten (formalen)Freiheit des Wissens. So schaut er sich in ihr auf absolute(schlechthin freie) Weise nach seinem absoluten Wesen an.",
+    "terms_used": [
+      "Gedanke",
+      "intellectuellen Anschauung",
+      "Wissen",
+      "Form",
+      "Fürsichseyn",
+      "Reflex",
+      "Seyn",
+      "Freiheit",
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00101",
@@ -1580,8 +1700,16 @@
     "work": "FSW2",
     "edition_ref": "S. 33",
     "de": "So viel genüget über den Inhalt der intellectuellen An-schauung. Jetzt über ihre Form, — wodurch wir sie gewis-sermaassen nicht mehr in uns ruhen lassen, sondern sie zumObjecte machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این اندازه دربارهٔ محتوایِ شهودِ عقلی کفایت می‌کند. اکنون [می‌پردازیم] به صورتِ آن — که از طریقِ آن، به تعبیری دیگر آن را در خود آرام نمی‌گذاریم، بلکه آن را به موضوع بدل می‌کنیم.",
+    "status": "ai_draft",
+    "de_normalized": "So viel genüget über den Inhalt der intellektuellen An-schauung. Jetzt über ihre Form, — wodurch wir sie gewis-sermaassen nicht mehr in uns ruhen lassen, sondern sie zumObjecte machen.",
+    "terms_used": [
+      "Inhalt",
+      "intellectuellen Anschauung",
+      "Form",
+      "Objecte"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00102",
@@ -1589,8 +1717,20 @@
     "work": "FSW2",
     "edition_ref": "S. 33",
     "de": "Mit absoluter Freiheit ergreift sich der Gedanke oder das Wissen (§. 16.). Dies setzt voraus ein von sich selbst sichLosreissen des Gedankens, um dann sich wieder fassen (ob-jectiviren) zu können, eine Leerheit der absoluten Freiheit, umfür sich selbst zu seyn. Die Freiheit macht sich selbst —schlechthin: welches ja allein eine Duplicität der Freiheit ist,wie sie für den Act der intellectuellen Anschauung vorausge-setzt werden muss (überhaupt für jede Reflexion, in ihrer un-endlichen, immer höher steigenden Möglichkeit), welche daher,wie sich zeigt, zum ursprünglichen Wesen des Wissens ge-hört. Eben dieses nicht Seyn der absoluten Freiheit, um dochzu seyn und zu werden, ist es, worauf hier aufmerksam ge-macht wird. Unten (im objectivirten Wissen) ist sie und dasSeyn. Hier ist beides nicht, sondern wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اندیشه یا دانش با آزادیِ مطلق به خویش چنگ می‌زند (بخش ۱۶). این امر مستلزمِ گسستنِ اندیشه از خود است تا بتواند سپس بار دیگر خود را دریابد (عینی کند)، و مستلزمِ تهی‌بودنِ آزادیِ مطلق است تا برایِ خود باشد. آزادی خود را می‌سازد — به نحوِ محض: که این البته صرفاً دوگانگیِ آزادی است، چنان‌که برایِ کنشِ شهودِ عقلی باید پیش‌فرض گرفته شود (به طورِ کلی برای هر تأمل، در امکانِ بی‌کران و همواره فزایندهٔ آن)، که از این رو، چنان‌که نشان داده می‌شود، به ذاتِ اصیلِ دانش تعلق دارد. دقیقاً همین نبودِ آزادیِ مطلق، برای آنکه با وجود این باشد و بشود، همان چیزی است که در اینجا موردِ توجه قرار می‌گیرد. در پایین (در دانشِ عینیت‌یافته) او و هستی وجود دارند. در اینجا هر دو وجود ندارند، بلکه می‌شوند.",
+    "status": "ai_draft",
+    "de_normalized": "Mit absoluter Freiheit ergreift sich der Gedanke oder das Wissen (§. 16.). Dies setzt voraus ein von sich selbst sichLosreissen des Gedankens, um dann sich wieder fassen (ob-jectiviren) zu können, eine Leerheit der absoluten Freiheit, umfür sich selbst zu seyn. Die Freiheit macht sich selbst —schlechthin: welches ja allein eine Duplicität der Freiheit ist,wie sie für den Act der intellektuellen Anschauung vorausge-setzt werden muss (überhaupt für jede Reflexion, in ihrer un-endlichen, immer höher steigenden Möglichkeit), welche daher,wie sich zeigt, zum ursprünglichen Wesen des Wissens ge-hört. Eben dieses nicht Sein der absoluten Freiheit, um dochzu seyn und zu werden, ist es, worauf hier aufmerksam ge-macht wird. Unten (im objectivirten Wissen) ist sie und dasSein. Hier ist beides nicht, sondern wird.",
+    "terms_used": [
+      "Freiheit",
+      "Gedanke",
+      "Wissen",
+      "objectiviren",
+      "Reflexion",
+      "Wesen",
+      "Seyn",
+      "werden"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00103",
@@ -1598,8 +1738,19 @@
     "work": "FSW2",
     "edition_ref": "S. 34",
     "de": "In diesem Acte nun geht das Wissen sich selbst auf: dieFreiheit, wodurch sie das Seyn beschreibt: das Seyn, das dabeschrieben wird. In diesem Acte ist beides für sich, undohne ihn wäre keins von beiden, sondern es wäre eitel Blind-heit und Tod. Hierdurch wird die Freiheit eigentlich zur Frei-heit, was ohne Mühe einleuchtet, — der Gedanke zum Gedan-ken, was zu erinnern ist. Sie bringt die Sichtbarkeit, dasLicht, erst in beide hinein und flösst es ihnen ein. Sie ist dieabsolute Reflexion: ihr Wesen ist Act (was unendlich wich-tig ist).",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون در این کنش است که دانش به خود می‌گشاید: آزادی‌ای که به واسطهٔ آن هستی را توصیف می‌کند: هستی‌ای که در آنجا توصیف می‌شود. در این کنش هر دو برایِ خود هستند و بدونِ آن هیچ‌یک از آن دو نخواهد بود، بلکه کوریِ محض و مرگ خواهد بود. از این طریق است که آزادی به معنایِ واقعی کلمه به آزادی بدل می‌شود — امری که به‌آسانی آشکار است، — و اندیشه به اندیشه بدل می‌شود — امری که باید یادآوری شود. اوست که نخست دیداری‌بودن و روشنایی را در هر دو وارد می‌کند و به آن‌ها می‌دمد. او همان تأملِ مطلق است: ذاتِ او کنش است (که بی‌نهایت اهمیت دارد).",
+    "status": "ai_draft",
+    "de_normalized": "In diesem Acte nun geht das Wissen sich selbst auf: dieFreiheit, wodurch sie das Sein beschreibt: das Sein, das dabeschrieben wird. In diesem Acte ist beides für sich, undohne ihn wäre keins von beiden, sondern es wäre eitel Blind-heit und Tod. Hierdurch wird die Freiheit eigentlich zur Frei-heit, was ohne Mühe einleuchtet, — der Gedanke zum Gedan-ken, was zu erinnern ist. Sie bringt die Sichtbarkeit, dasLicht, erst in beide hinein und flösst es ihnen ein. Sie ist dieabsolute Reflexion: ihr Wesen ist Act (was unendlich wich-tig ist).",
+    "terms_used": [
+      "Wissen",
+      "Freiheit",
+      "Seyn",
+      "Gedanke",
+      "Reflexion",
+      "Wesen",
+      "Act"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00104",
