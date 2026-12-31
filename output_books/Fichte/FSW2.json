@@ -14418,8 +14418,16 @@
     "work": "FSW2",
     "edition_ref": "S. 248",
     "de": "Dies ist es: Ich verlange etwas ausser der blossen Vor-stellung Liegendes, das da ist, und war, und seyn wird, wennauch die Vorstellung nicht wäre; und welchem die Vorstellunglediglich zusieht, ohne es hervorzubringen, oder daran das Ge-ringste zu ändern. Eine blosse Vorstellung sehe ich für eintrügendes Bild an; meine Vorstellungen sollen etwas bedeuten,und wenn meinem gesammten Wissen nichts ausser dem Wis-sen entspricht, so finde ich mich um mein ganzes Leben be-trogen. — Es ist überall nichts ausser meiner Vorstellung —ist dem natürlichen Sinne ein lächerlicher thörichter Gedanke,den kein Mensch in vollem Ernste äussern könne, und derkeine Widerlegung bedürfe. Er ist dem unterrichteten Urtheile,welches die tiefen, durch blosses Raisonnement unwiderlegba-ren Gründe desselben kennt, ein niederschlagender und ver-nichtender Gedanke.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مسئله این است: من چیزی را بیرون از بازنمودِ محض مطالبه می‌کنم، چیزی که هست، و بوده است، و خواهد بود، حتی اگر بازنمود وجود نمی‌داشت؛ و بازنمود صرفاً ناظر آن است، بدون اینکه آن را پدید آورد، یا کوچک‌ترین تغییری در آن ایجاد کند. من یک بازنمودِ محض را تصویری فریبنده می‌دانم؛ بازنمودهای من باید معنایی داشته باشند، و اگر در برابر کل دانشِ من هیچ‌چیز در بیرون از دانش قرار نداشته باشد، می‌بینم که سراسر زندگی‌ام به یغما رفته است. — اینکه «در همه جا هیچ‌چیز جز بازنمودِ من وجود ندارد» — در نظرِ طبیعی اندیشه‌ای خنده‌دار و احمقانه است که هیچ‌کس نمی‌تواند آن را با جدیت تام بر زبان آورد، و نیازی به هیچ ابطالی ندارد. این اندیشه در نظرِ مطلع و داوری‌یافته، که دلایلِ ژرفِ آن را می‌شناسد که از طریق استدلالِ محض (Raisonnement) ابطال‌ناپذیرند، اندیشه‌ای سرکوبگر و نابودکننده است.",
+    "status": "ai_draft",
+    "de_normalized": "Dies ist es: Ich verlange etwas ausser der bloßen Vor-stellung Liegendes, das da ist, und war, und seyn wird, wennauch die Vorstellung nicht wäre; und welchem die Vorstellunglediglich zusieht, ohne es hervorzubringen, oder daran das Ge-ringste zu ändern. Eine blosse Vorstellung sehe ich für eintrügendes Bild an; meine Vorstellungen sollen etwas bedeuten,und wenn meinem gesammten Wissen nichts ausser dem Wis-sen entspricht, so finde ich mich um mein ganzes Leben be-trogen. — Es ist überall nichts ausser meiner Vorstellung —ist dem natürlichen Sinne ein lächerlicher thörichter Gedanke,den kein Mensch in vollem Ernste äussern könne, und derkeine Widerlegung bedürfe. Er ist dem unterrichteten Urteile,welches die tiefen, durch blosses Raisonnement unwiderlegba-ren Gründe desselben kennt, ein niederschlagender und ver-nichtender Gedanke.",
+    "terms_used": [
+      "Vorstellung",
+      "Wissen",
+      "Urtheil",
+      "Raisonnement"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00864",
@@ -14427,8 +14435,14 @@
     "work": "FSW2",
     "edition_ref": "S. 248",
     "de": "Und welches ist denn dieses ausser der Vorstellung Lie-gende, das ich mit meinem heissesten Sehnen umfasse? Wel-ches die Gewalt, mit der es sich mir aufdringt? Welches ist 482 Die Bestimmung des Menschen. 249 der Mittelpunct in meiner Seele, an welchen es sich hängt undanheftet — nur zugleich mit ihr selbst vertilgbar?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس این چه چیزی در بیرون از بازنمود است که آن را با سوزان‌ترین اشتیاقم دربرمی‌گیرم؟ این چه نیرویی است که با آن خود را بر من تحمیل می‌کند؟ نقطه‌ی کانونی در جانِ من کجاست که این چیز به آن آویخته و چسبیده است — و فقط هم‌زمان با خودِ آن قابل نابودی است؟",
+    "status": "ai_draft",
+    "de_normalized": "Und welches ist denn dieses ausser der Vorstellung Lie-gende, das ich mit meinem heissesten Sehnen umfasse? Wel-ches die Gewalt, mit der es sich mir aufdringt? Welches ist 482 Die Bestimmung des Menschen. 249 der Mittelpunct in meiner Seele, an welchen es sich hängt undanheftet — nur zugleich mit ihr selbst vertilgbar?",
+    "terms_used": [
+      "Vorstellung",
+      "Seele"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00865",
@@ -14436,8 +14450,17 @@
     "work": "FSW2",
     "edition_ref": "S. 249",
     "de": "Nicht blosses Wissen, sondern nach deinem Wissen Thunist deine Bestimmung: so ertönt es laut im Innersten meinerSeele, sobald ich nur einen Augenblick mich sammle und aufmich selbst merke. Nicht zum müssigen Beschauen und Be-trachten deiner selbst, oder zum Brüten über andächtigen Em-pfindungen, — nein, zum Handeln bist du da; dein Handelnund allein dein Handeln bestimmt deinen Werth.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نه صرفِ دانش، بلکه عمل‌کردن مطابق با دانشَت، رسالتِ توست: این بانگ به‌تعجیل در درونی‌ترین لایه‌ی جانِ من طنین می‌افکند، به محض اینکه لحظه‌ای خود را جمع‌وجور کنم و به خودم توجه نمایم. تو نه برای تماشا و نظاره‌ی بیکارانه‌ی خویش، و نه برای درجا زدن در احساساتِ مؤمنانه، — بلکه برای عمل‌کردن وجود داری؛ عملِ تو و صرفاً عملِ تو ارزشِ تو را تعیین می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "Nicht blosses Wissen, sondern nach deinem Wissen Thunist deine Bestimmung: so ertönt es laut im Innersten meinerSeele, sobald ich nur einen Augenblick mich sammle und aufmich selbst merke. Nicht zum müssigen Beschauen und Be-trachten deiner selbst, oder zum Brüten über andächtigen Em-pfindungen, — nein, zum Handeln bist du da; dein Handelnund allein dein Handeln bestimmt deinen Werth.",
+    "terms_used": [
+      "Wissen",
+      "Bestimmung",
+      "Seele",
+      "Handeln",
+      "Gefühl"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00866",
@@ -14445,8 +14468,16 @@
     "work": "FSW2",
     "edition_ref": "S. 249",
     "de": "Diese Stimme führet mich ja aus der Vorstellung, aus demblossen Wissen heraus auf etwas ausser demselben Liegendesund ihm völlig Entgegengesetztes; auf etwas, das da mehr undhöher ist, denn alles Wissen, und den Endzweck des Wissensselbst in sich enthält. Wenn ich handeln werde, so werdeich ohne Zweifel wissen, dass ich handle, und wie ich handle;aber dieses Wissen wird nicht das Handeln selbst seyn, son-dern ihm nur zusehen. — Diese Stimme also kündigt mir ge-rade das an, was ich suchte; ein ausser dem Wissen Liegen-des, und seinem Seyn nach von ihm völlig Unabhängiges.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌راستی که این صدا مرا از بازنمود، از دانشِ محض بیرون می‌کشد به سوی چیزی که در بیرون از آن قرار دارد و کاملاً در تقابل با آن است؛ به سوی چیزی که بیش و بالاتر از همه‌ی دانش است، و غایتِ غاییِ خودِ دانش را در درونِ خود جای داده است. هنگامی که عمل کنم، بدون شک خواهم دانست که عمل می‌کنم، و چگونه عمل می‌کنم؛ اما این دانش خودِ عمل نخواهد بود، بلکه تنها ناظرِ آن خواهد بود. — پس این صدا دقیقاً همان چیزی را به من اعلام می‌کند که جویای آن بودم؛ چیزی در بیرون از دانش، و از حیثِ هستی کاملاً مستقل از آن.",
+    "status": "ai_draft",
+    "de_normalized": "Diese Stimme führet mich ja aus der Vorstellung, aus dembloßen Wissen heraus auf etwas ausser demselben Liegendesund ihm völlig Entgegengesetztes; auf etwas, das da mehr undhöher ist, denn alles Wissen, und den Endzweck des Wissensselbst in sich enthält. Wenn ich handeln werde, so werdeich ohne Zweifel wissen, dass ich handle, und wie ich handle;aber dieses Wissen wird nicht das Handeln selbst seyn, son-dern ihm nur zusehen. — Diese Stimme also kündigt mir ge-rade das an, was ich suchte; ein ausser dem Wissen Liegen-des, und seinem Sein nach von ihm völlig Unabhängiges.",
+    "terms_used": [
+      "Vorstellung",
+      "Wissen",
+      "Handeln",
+      "Sein"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00867",
@@ -14454,8 +14485,14 @@
     "work": "FSW2",
     "edition_ref": "S. 249",
     "de": "So ist es, ich weiss es unmittelbar. Aber ich habe mitder Speculation mich einmal eingelassen; die Zweifel, welchesie in mir erregt hat, werden insgeheim fortdauern, und michbeunruhigen. Nachdem ich nun in diese Lage mich gesetzthabe, kann ich keine vollkommene Befriedigung erhalten, ehenicht alles, was ich annehme, selbst vor dem Richterstuhle derSpeculation gerechtfertigt ist. Ich habe mich sonach zu fra-gen: wie wird es so? Woher entsteht jene Stimme in meinemInnern, welche mich aus der Vorstellung herausweist?",
-    "fa": "",
-    "status": "pending"
+    "fa": "چنین است، من آن را بی‌واسطه می‌دانم. اما من یک‌بار با سودازگری (Speculation) درگیر شده‌ام؛ تردیدهایی که آن در درونِ من برانگیخته است، همچنان در پنهان ادامه خواهند یافت و مرا مضطرب خواهند ساخت. اکنون که خود را در این وضع قرار داده‌ام، نمی‌توانم به آرامشِ تام دست یابم، مگر اینکه هرآنچه را که می‌پذیرم، خود در پیشگاهِ کرسیِ داوریِ سودازگری (Speculation) توجیه شده باشد. از این رو ناگزیرم از خودم بپرسم: این امر چگونه رخ می‌دهد؟ آن صدا در درونِ من از کجا برمی‌خیزد که مرا از بازنمود بیرون می‌راند؟",
+    "status": "ai_draft",
+    "de_normalized": "So ist es, ich weiss es unmittelbar. Aber ich habe mitder Speculation mich einmal eingelassen; die Zweifel, welchesie in mir erregt hat, werden insgeheim fortdauern, und michbeunruhigen. Nachdem ich nun in diese Lage mich gesetzthabe, kann ich keine vollkommene Befriedigung erhalten, ehenicht alles, was ich annehme, selbst vor dem Richterstuhle derSpeculation gerechtfertigt ist. Ich habe mich sonach zu fra-gen: wie wird es so? Woher entsteht jene Stimme in meinemInnern, welche mich aus der Vorstellung herausweist?",
+    "terms_used": [
+      "Speculation",
+      "Vorstellung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00868",
@@ -14463,8 +14500,16 @@
     "work": "FSW2",
     "edition_ref": "S. 249",
     "de": "Es ist in mir ein Trieb zu absoluter, unabhängiger Selbst-thätigkeit. Nichts ist mir unausstehlicher, als nur an einemanderen, für ein anderes, und durch ein anderes zu seyn: ichwill für und durch mich selbst etwas seyn und werden. Die-sen Trieb fühle ich, sowie ich nur mich selbst wahrnehme; erist unzertrennlich vereinigt mit dem Bewusstseyn meiner selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در درونِ من سائقی سوی خودفعالیتِ مطلق و مستقل وجود دارد. هیچ‌چیز برای من غیرقابل‌تحمل‌تر از این نیست که صرفاً نزدِ دیگری، برای دیگری، و از طریقِ دیگری باشم: من می‌خواهم برای و از طریقِ خودِ خویش چیزی باشم و شوم. این سائق را، به محض اینکه خود را ادراک کنم، احساس می‌کنم؛ این سائق به‌گونه‌ای جدایی‌ناپذیر با خودآگاهیِ من پیوند خورده است.",
+    "status": "ai_draft",
+    "de_normalized": "Es ist in mir ein Trieb zu absoluter, unabhängiger Selbst-thätigkeit. Nichts ist mir unausstehlicher, als nur an einemanderen, für ein anderes, und durch ein anderes zu seyn: ichwill für und durch mich selbst etwas seyn und werden. Die-sen Trieb fühle ich, sowie ich nur mich selbst wahrnehme; erist unzertrennlich vereinigt mit dem Bewusstsein meiner selbst.",
+    "terms_used": [
+      "Trieb",
+      "Sein",
+      "werden",
+      "Bewusstseyn"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00869",
@@ -14472,8 +14517,22 @@
     "work": "FSW2",
     "edition_ref": "S. 249",
     "de": "Ich mache mir das Gefühl desselben durch das Denkendeutlich, und setze gleichsam dem an sich blinden Triebe Au-gen ein, durch den Begriff. Ich soll, zufolge dieses Triebes, als ein schlechthin selbstständiges Wesen handeln; so fasseund übersetze ich jenen Trieb. Ich soll selbstständig seyn. —Wer bin Ich? Subject und Object in Einem, das allgegenwär-tig Bewusstseyende und Bewusste, Anschauende und Ange-schaute, Denkende und Gedachte zugleich. Als beides soll ichdurch mich selbst seyn, was ich bin, schlechthin durch michselbst Begriffe entwerfen, schlechthin durch mich selbst einenausser dem Begriffe liegenden Zustand hervorbringen. Aberwie ist das letztere möglich? Schlechthin an Nichts kann ichkein Seyn anknüpfen; aus Nichts wird nimmer Etwas; meinobjectives Denken ist nothwendig vermittelnd. Ein Seyn aber,das an ein anderes Seyn angeknüpft wird, wird eben dadurchdurch dieses andere Seyn begründet, und ist kein erstes ur-sprüngliches und die Reihe anhebendes, sondern ein abgelei-tetes Seyn. Anknüpfen muss ich; an ein Seyn kann ich nichtanknüpfen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من احساسِ این سائق را از طریقِ تفکر برای خود واضح می‌سازم، و به طریقی به سائقی که فی‌نفسه کور است، به واسطه‌ی مفهوم، چشمانی عاریت می‌دهم. من، بنا بر این سائق، باید همچون موجودی سراسر مستقل عمل کنم؛ من آن سائق را بدین‌گونه درمی‌یابم و ترجمه می‌کنم. من باید مستقل باشم. — من کیستم؟ فاعل (Subject) و ممتکح (Object) در یک‌ چیز، آن کسی که هم‌زمان همه‌جا حاضر و آگاه و آگاه‌شونده است، هم شهودکننده و هم شهودشده، هم اندیشنده و هم اندیشیده‌شده. به عنوانِ هر دو باید از طریقِ خودم باشم آنچه هستم، کاملاً از طریقِ خودم مفاهیمی را طرح‌ریزی کنم، کاملاً از طریقِ خودم وضعیتی را پدید آورم که در بیرون از مفهوم قرار دارد. اما امرِ مؤخر چگونه ممکن است؟ من نمی‌توانم هیچ هستی‌ای را صرفاً به هیچ پیوند بزنم؛ از نیستی هرگز چیزی به وجود نمی‌آید؛ تفکرِ عینیِ من ضرورتاً میانجی‌گر است. اما هستی‌ای که به هستیِ دیگری پیوند زده می‌شود، دقیقاً به واسطه‌ی همین هستیِ دیگر بنیاد گذاشته می‌شود، و هستی‌ای نخستین، اصیل و آغازگرِ یک سلسله نیست، بلکه هستی‌ای مشتق‌شده است. من باید پیوند بزنم؛ اما نمی‌توانم به یک هستی پیوند بزنم.",
+    "status": "ai_draft",
+    "de_normalized": "Ich mache mir das Gefühl desselben durch das Denkendeutlich, und setze gleichsam dem an sich blinden Triebe Au-gen ein, durch den Begriff. Ich soll, zufolge dieses Triebes, als ein schlechthin selbstständiges Wesen handeln; so fasseund übersetze ich jenen Trieb. Ich soll selbstständig seyn. —Wer bin Ich? Subject und Object in Einem, das allgegenwär-tig Bewusstseyende und Bewusste, Anschauende und Ange-schaute, Denkende und Gedachte zugleich. Als beides soll ichdurch mich selbst seyn, was ich bin, schlechthin durch michselbst Begriffe entwerfen, schlechthin durch mich selbst einenausser dem Begriffe liegenden Zustand hervorbringen. Aberwie ist das letztere möglich? Schlechthin an Nichts kann ichkein Sein anknüpfen; aus Nichts wird nimmer Etwas; meinobjectives Denken ist nothwendig vermittelnd. Ein Sein aber,das an ein anderes Sein angeknüpft wird, wird eben dadurchdurch dieses andere Sein begründet, und ist kein erstes ur-sprüngliches und die Reihe anhebendes, sondern ein abgelei-tetes Sein. Anknüpfen muss ich; an ein Sein kann ich nichtanknüpfen.",
+    "terms_used": [
+      "Gefühl",
+      "Begriff",
+      "Wesen",
+      "Subject",
+      "Object",
+      "Anschauende",
+      "Denkende",
+      "Nichts",
+      "Seyn",
+      "vermittelnd"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00870",
@@ -14481,8 +14540,16 @@
     "work": "FSW2",
     "edition_ref": "S. 250",
     "de": "Nun aber ist mein Denken und Entwerfen eines Zweck-begriffes seiner Natur nach absolut frei — und etwas aus demNichts hervorbringend. An ein solches Denken müsste ich meinHandeln anknüpfen, wenn es als frei und als schlechthin ausmir selbst hervorgehend soll betrachtet werden können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اکنون تفکرِ من و طرح‌ریزی‌ام از یک مفهومِ غایت، بنا بر سرشتِ خود، مطلقاً آزاد است — و چیزی را از نیستی پدید می‌آورد. عملِ خود را باید به چنین تفکری پیوند بزنم، اگر قرار باشد بتوان آن را به عنوانِ امری آزاد و به‌شکلِ سراسر برخاسته از خودِ من در نظر گرفت.",
+    "status": "ai_draft",
+    "de_normalized": "Nun aber ist mein Denken und Entwerfen eines Zweck-begriffes seiner Natur nach absolut frei — und etwas aus demNichts hervorbringend. An ein solches Denken müsste ich meinHandeln anknüpfen, wenn es als frei und als schlechthin ausmir selbst hervorgehend soll betrachtet werden können.",
+    "terms_used": [
+      "Begriff",
+      "Nichts",
+      "Seyn",
+      "Handeln"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p00871",
