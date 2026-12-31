@@ -22069,8 +22069,16 @@
     "work": "FSW2",
     "edition_ref": "S. 411",
     "de": "Ich suche die Wissenschaft — nicht etwa bloss die äus-sere systematische Form, sondern das Innere eines Wissens,dasjenige, auf welchem allein es beruht, dass ein Wissen, eineUeberzeugung, eine Unerschütterlichkeit des Bewusstseyns statt-findet — in ihrer Urquelle zu ergreifen. Ihr dagegen, so guteRaisonneurs Ihr übrigens der logischen Form nach seyn möget,welchen Ruhm ich hierdurch jedem unter Euch in jedem Gradezugestehen will, in dem er ihn zu behaupten vermag — Ihrhabt von jenem Inneren eines Wissens auch nicht die leisesteAhndung. Die ganze Tiefe Eures Wesens reicht nicht bis da-hin, sondern nur bis zum historischen Glauben; und EuerGeschäft ist, die Ueberlieferungen dieses Glaubens raisonnirendweiter zu zerlegen. Ihr habt in Eurem Leben nicht gewusst,und wisst daher gar nicht, wie Einem zu Muthe ist, der daweiss. Ihr erinnert Euch, wie Ihr gelacht habt, wenn mander intellectuellen Anschauung erwähnte, Hättet Ihr je gewusst, 412 Sonnenklarer Bericht an das grössere Publicum 210 und vom Wissen gewusst; Ihr hättet diese Anschauung wahr-lich nicht lächerlich gefunden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من می‌کوشم علم را — نه صرفاً صورت بیرونیِ نظام‌مند، بلکه امر درونیِ یک دانش را، یعنی همان چیزی را که به‌تنهایی بنیان تحقق یک دانش، یک ایقان و تزلزل‌ناپذیریِ آگاهی است — در سرچشمهٔ نخستین‌اش درک کنم. در مقابل، شما، هرچند ممکن است به لحاظ صورت منطقی استدلال‌بافانِ زبردستی باشید — افتخاری که بدین‌وسیله به هر یک از شما به هر میزانی که قادر به حفظ و اثبات آن باشد واگذار می‌کنم — از آن امر درونیِ دانش حتی کم‌ترین بویی نبرده‌اید. تمامی ژرفای ذات شما تا بدان‌جا نمی‌رسد، بلکه تنها تا باورِ تاریخی قد می‌دهد؛ و کار شما چیزی نیست جز آنکه مواریث این باور را با استدلال‌بافی بیشتر تجزیه کنید. شما در تمام زندگی‌تان ندانسته‌اید و از همین رو ابداً نمی‌دانید بر کسی که می‌داند چه می‌گذرد. به یاد دارید هنگامی که سخن از شهود عقلی به میان می‌آمد چگونه می‌خندیدید؛ اگر زمانی دانسته بودید و از دانستن آگاهی داشتید، به‌راستی این شهود را مضحک نمی‌یافتید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich suche die Wissenschaft — nicht etwa bloss die äus-sere systematische Form, sondern das Innere eines Wissens,dasjenige, auf welchem allein es beruht, dass ein Wissen, eineUeberzeugung, eine Unerschütterlichkeit des Bewusstseins statt-findet — in ihrer Urquelle zu ergreifen. Ihr dagegen, so guteRaisonneurs Ihr übrigens der logischen Form nach seyn möget,welchen Ruhm ich hierdurch jedem unter Euch in jedem Gradezugestehen will, in dem er ihn zu behaupten vermag — Ihrhabt von jenem Inneren eines Wissens auch nicht die leisesteAhndung. Die ganze Tiefe Eures Wesens reicht nicht bis da-hin, sondern nur bis zum historischen Glauben; und EuerGeschäft ist, die Ueberlieferungen dieses Glaubens raisonnirendweiter zu zerlegen. Ihr habt in Eurem Leben nicht gewusst,und wisst daher gar nicht, wie Einem zu Muthe ist, der daweiss. Ihr erinnert Euch, wie Ihr gelacht habt, wenn mander intellektuellen Anschauung erwähnte, Hättet Ihr je gewusst, 412 Sonnenklarer Bericht an das grössere Publicum 210 und vom Wissen gewusst; Ihr hättet diese Anschauung wahr-lich nicht lächerlich gefunden.",
+    "terms_used": [
+      "صورت",
+      "آگاهی",
+      "ذات",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد؛ دقت در برگردان اصطلاحات صورت، آگاهی و شهود عقلی."
   },
   {
     "id": "FSW2-p01363",
@@ -22078,8 +22086,14 @@
     "work": "FSW2",
     "edition_ref": "S. 412",
     "de": "Aber nicht genug, dass Ihr davon keine Ahndung habt:es ist Euch sogar in einer dunkeln Tradition ein Schatten je-nes Unbekannten zugekommen, nach welcher Ihr dasselbe fürden schlimmsten Abweg haltet, und für die ungeheuerste Ver-irrung, in die ein menschlicher Geist gerathen kann. Das sindSchwärmereien, Wortklaubereien, scholastischer Dunst, elendeSpitzfindigkeiten; diese überschlagt Ihr, wo Ihr sie findet, umgeschwind bei den — Resultaten (d. i. historisch zu erlernen-den und in das Gedächtniss zu fassenden Sätzen) anzukommen,und, wie einige Eurer Repräsentanten reden, Euch an Dingezu halten, die Kopf und Herz interessiren. Darin eben bestehtdie hohe Aufklärung und Bildung und Humanität des gegen-wärtigen philosophischen Jahrhunderts, dass Ihr Euch dieseraltfränkischen Pedantereien entledigt habt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این بس نیست که از آن هیچ بویی نبرده‌اید: بلکه حتی در سنتی تاریک، سایه‌ای از آن امر ناشناخته به شما رسیده است که مطابق آن، همان را بدترین کژراهه و سهمگین‌ترین گمراهی‌ای می‌دانید که روحی انسانی می‌تواند بدان گرفتار آید. [می‌گویید] این‌ها شوریده‌سری، موشکافی‌های لفظی، مه‌آلودگی مدرسی، و باریک‌بینی‌های حقیرانه است؛ هر جا این‌ها را می‌یابید از رویشان می‌گذرید تا به‌شتاب به — نتایج برسید (یعنی قضایایی که باید به شیوه‌ای تاریخی فراگرفته شده و به حافظه سپرده شوند)، و همان‌طور که برخی از نمایندگانتان سخن می‌گویند، به چیزهایی بچسبید که توجه ذهن و دل را به خود جلب می‌کنند. روشنگریِ والا و فرهنگ و انسانیت سدهٔ فلسفیِ کنونی دقیقاً در همین نهفته است که شما خود را از شر این فضل‌فروشی‌های کهنه‌مآب خلاص کرده‌اید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber nicht genug, dass Ihr davon keine Ahndung habt:es ist Euch sogar in einer dunkeln Tradition ein Schatten je-nes Unbekannten zugekommen, nach welcher Ihr dasselbe fürden schlimmsten Abweg haltet, und für die ungeheuerste Ver-irrung, in die ein menschlicher Geist gerathen kann. Das sindSchwärmereien, Wortklaubereien, scholastischer Dunst, elendeSpitzfindigkeiten; diese überschlagt Ihr, wo Ihr sie findet, umgeschwind bei den — Resultaten (d. i. historisch zu erlernen-den und in das Gedächtniss zu fassenden Sätzen) anzukommen,und, wie einige Eurer Repräsentanten reden, Euch an Dingezu halten, die Kopf und Herz interessiren. Darin eben bestehtdie hohe Aufklärung und Bildung und Humanität des gegen-wärtigen philosophischen Jahrhunderts, dass Ihr Euch dieseraltfränkischen Pedantereien entledigt habt.",
+    "terms_used": [
+      "روح",
+      "انسانیت"
+    ],
+    "review_notes": "تأیید اصطلاحات Geist به روح و Humanität به انسانیت؛ اصلاح جزئی نحو فارسی."
   },
   {
     "id": "FSW2-p01364",
@@ -22087,8 +22101,13 @@
     "work": "FSW2",
     "edition_ref": "S. 412",
     "de": "Ich aber achte gerade das, und strebe ihm aus allenKräften nach, was Ihr verachtet und aus allen Kräften flieht.Wir haben eine durchaus entgegengesetzte Ansicht von dem,was würdig ist, Ziel zu seyn, und anständig und löblich; undwenn diese Entgegengesetztheit nicht schon früher heftig aus-gebrochen, so kam dies lediglich von Eurer gutmüthigen Mei-nung, dass jene Scholastik nur eine temporaire Verirrung sey,dass ich am Ende doch auch auf dasselbe ausginge, woraufIhr ausgeht, auf eine populaire erbauliche Lebensphilosophie.Wohl habt Ihr von den Zeichen der Zeit gesprochen, dass mandarauf auszugehen scheine, die alte Barbarei, die ich freilichanders, die ich die alte Gründlichkeit nenne, wieder zurück-zuführen, und dass die Aufklärung und schöne Literatur derDeutschen, welche ich die Seichtigkeit und die Frivolität derDeutschen nenne, die soeben erst gut in den Gang gekommen,in Verfall zu gerathen drohe: vermuthlich, um dadurch demVerfalle vorzubeugen. Es wird immermehr einleuchten, wiearg es über diesen Punct mit der Wissenschaftslehre bestelltist, und dass, wenn es nach ihr ginge, jene Barbarei sicherwiederkehren, und diese schöne Aufklärung völlig zu Grundegehen würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما من دقیقاً برای همان چیزی ارزش قائلم و با تمام قوا در پی همان چیزی هستم که شما خوار می‌شمارید و با تمام قوا از آن می‌گریزید. ما دربارهٔ آنچه شایستهٔ هدف‌بودن، و پسندیده و ستودنی است، دیدگاهی کاملاً متضاد داریم؛ و اگر این تضاد پیش‌تر با شدتی تمام رخ ننموده است، صرفاً ناشی از گمان ساده‌دلانهٔ شما بود مبنی بر اینکه آن مَدرسی‌گری تنها یک گمراهی گذراست، و من در نهایت بر سر همان چیزی خواهم رفت که شما می‌روید، یعنی یک فلسفهٔ زندگیِ عامه‌پسند و تسلی‌بخش. آری، شما از نشانه‌های زمانه سخن گفتید، از اینکه گویی بناست بربریت کهن — که البته من آن را به نام دیگری، یعنی ریشه‌داری و دقت کهن می‌خوانم — بازگردانده شود، و اینکه روشنگری و ادبیات زیبای آلمانی‌ها — که من آن را سطحی‌نگری و هرزه‌دراییِ آلمانی‌ها می‌خوانم — که تازه به راه افتاده بود، در معرض برافتادن قرار گرفته است: احتمالاً برای آنکه از این زوال پیش‌گیری کنید. بیش از پیش آشکار خواهد شد که اوضاع پیرامون این نکته در آموزهٔ دانش تا چه حد وخیم است، و اینکه اگر کار به دست آن می‌افتاد، آن بربریت بی‌گمان بازمی‌گشت و این روشنگری زیبا یکسره تباه می‌گشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich aber achte gerade das, und strebe ihm aus allenKräften nach, was Ihr verachtet und aus allen Kräften flieht.Wir haben eine durchaus entgegengesetzte Ansicht von dem,was würdig ist, Ziel zu seyn, und anständig und löblich; undwenn diese Entgegengesetztheit nicht schon früher heftig aus-gebrochen, so kam dies lediglich von Eurer gutmüthigen Mei-nung, dass jene Scholastik nur eine temporaire Verirrung sey,dass ich am Ende doch auch auf dasselbe ausginge, woraufIhr ausgeht, auf eine populaire erbauliche Lebensphilosophie.Wohl habt Ihr von den Zeichen der Zeit gesprochen, dass mandarauf auszugehen scheine, die alte Barbarei, die ich freilichanders, die ich die alte Gründlichkeit nenne, wieder zurück-zuführen, und dass die Aufklärung und schöne Literatur derDeutschen, welche ich die Seichtigkeit und die Frivolität derDeutschen nenne, die soeben erst gut in den Gang gekommen,in Verfall zu gerathen drohe: vermuthlich, um dadurch demVerfalle vorzubeugen. Es wird immermehr einleuchten, wiearg es über diesen Punct mit der Wissenschaftslehre bestelltist, und dass, wenn es nach ihr ginge, jene Barbarei sicherwiederkehren, und diese schöne Aufklärung völlig zu Grundegehen würde.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "حفظ Wissenschaftslehre به‌صورت آموزهٔ دانش و اصلاح تعابیر برای لحن جدلی فیشته."
   },
   {
     "id": "FSW2-p01365",
@@ -22096,8 +22115,14 @@
     "work": "FSW2",
     "edition_ref": "S. 413",
     "de": "Also, bis zum historischen Glauben geht Euer Wesen, undnicht weiter. Zuvörderst habt Ihr da Euer eigenes Leben, andessen Vorhandenseyn Ihr eben glaubt, weil Andere auch daranglauben; denn wenn Ihr auch nur das wüsstet, dass Ihr lebt,so würde es schon deswegen ganz anders um Euch stehen.Dann schwimmen im Strome der Zeiten zerschellte Trümmerehemaliger Wissenschaft. Ihr habt Euch sagen lassen, dassdiese Werth hätten, und sucht davon aufzufischen, so viel Ihrvermögt, und zeigt es den Neugierigen vor. Ihr geht sorgfäl-tig um mit diesen Trümmern, dass Ihr sie ja nicht zerbrecht,zerdrückt, oder auf irgend eine Weise aus ihrer Form bringt,damit Ihr sie Euren Erben und Erbnehmern unbeschädigt über-liefern, und diese sie wiederum den Neugierigen der Nach-welt vorzeigen können. Höchstens putzt Ihr sie zuweilen sau-ber ab.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، ذات شما تا باور تاریخی پیش می‌رود و نه فراتر. نخست، شما زندگی خودتان را دارید، که صرفاً به این دلیل به وجود آن باور دارید که دیگران نیز بدان باور دارند؛ چراکه اگر حتی فقط همین را می‌دانستید که زنده‌اید، وضع شما صرفاً به همین دلیل کاملاً دگرگون می‌شد. سپس، بر پهنهٔ سیلاب زمانه‌ها پاره‌های درهم‌شکستهٔ علم پیشین شناورند. به گوشتان رسانده‌اند که این پاره‌ها ارزش دارند، و شما تا آنجا که در توانتان است می‌کوشید از آن‌ها صید کنید و به کنجکاوان نشان دهید. با این پاره‌ها با احتیاط رفتار می‌کنید تا مبادا آن‌ها را بشکنید، خرد کنید، یا به هر نحوی از صورتشان خارج سازید، تا بتوانید آن‌ها را دست‌نخورده به وارثان و میراث‌بران خود منتقل کنید، و آنان نیز به نوبهٔ خود بتوانند آن‌ها را به کنجکاوان آیندگان نشان دهند. در بهترین حالت، گهگاه گرد و غبارشان را پاکیزه می‌زدایید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also, bis zum historischen Glauben geht Euer Wesen, undnicht weiter. Zuvörderst habt Ihr da Euer eigenes Leben, andessen Vorhandenseyn Ihr eben glaubt, weil Andere auch daranglauben; denn wenn Ihr auch nur das wüsstet, dass Ihr lebt,so würde es schon deswegen ganz anders um Euch stehen.Dann schwimmen im Strome der Zeiten zerschellte Trümmerehemaliger Wissenschaft. Ihr habt Euch sagen lassen, dassdiese Werth hätten, und sucht davon aufzufischen, so viel Ihrvermögt, und zeigt es den Neugierigen vor. Ihr geht sorgfäl-tig um mit diesen Trümmern, dass Ihr sie ja nicht zerbrecht,zerdrückt, oder auf irgend eine Weise aus ihrer Form bringt,damit Ihr sie Euren Erben und Erbnehmern unbeschädigt über-liefern, und diese sie wiederum den Neugierigen der Nach-welt vorzeigen können. Höchstens putzt Ihr sie zuweilen sau-ber ab.",
+    "terms_used": [
+      "ذات",
+      "صورت"
+    ],
+    "review_notes": "حذف قید نادرست «بالفعل» برای Vorhandenseyn جهت پیش‌گیری از خلط با Wirklichkeit، و تثبیت صورت برای Form."
   },
   {
     "id": "FSW2-p01366",
@@ -22105,8 +22130,11 @@
     "work": "FSW2",
     "edition_ref": "S. 413",
     "de": "Ich bin unter Euch gerathen, und Ihr habt mir die Ehreerzeigt, mich für Euren Genossen zu halten. Ihr habt mir col-legialische Dienste zu erweisen gesucht, mich zuziehen, war-nen, berathen wollen. Hierbei ist es Euch nun ergangen, wiefolget: und so wird es Euch immer ergehen, wenn Ihr nichtdas Geschäft ganz aufgebt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من در میان شما افتاده‌ام، و شما بر من منت نهاده‌اید که مرا همتای خویش شمردید. کوشیده‌اید به من خدمات همکارانه ارزانی دارید، خواسته‌اید مرا به جمع خود درآورید، هشدارم دهید، و اندرزم بخشید. در این میان کار شما به شرح زیر پیش رفته است؛ و اگر این پیشه را به تمامی رها نکنید، همواره کارتان به همین منوال خواهد گذشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich bin unter Euch gerathen, und Ihr habt mir die Ehreerzeigt, mich für Euren Genossen zu halten. Ihr habt mir col-legialische Dienste zu erweisen gesucht, mich zuziehen, war-nen, berathen wollen. Hierbei ist es Euch nun ergangen, wiefolget: und so wird es Euch immer ergehen, wenn Ihr nichtdas Geschäft ganz aufgebt.",
+    "terms_used": [],
+    "review_notes": "تأیید شد؛ متن فاقد اصطلاحات کلیدی واژه‌نامه بود و نحو آن پیراسته شد."
   },
   {
     "id": "FSW2-p01367",
@@ -22114,8 +22142,19 @@
     "work": "FSW2",
     "edition_ref": "S. 413",
     "de": "Zuvörderst habt Ihr, was ich vortrug, für Historie gehal-ten; zuerst für Brocken aus dem Kantischen Strome, und dawolltet Ihr sie mit Euren Sammlungen vergleichen: als diesnicht ging, wenigstens für Brocken aus dem Strome des em-pirischen Lebens. Was ich auch sagen, versichern, betheuern,wie ich mich auch verwahren mag; Ihr könnt es durchausnicht unterlassen, meine wissenschaftlichen Sätze in Erfahrungs-sätze, meine Anschauungen in Wahrnehmungen, meine Philo-sophie in Psychologie zu verwandeln. Dies ist noch unlängstEinem unter Euch mit dem zweiten Buche meiner Bestimmungdes Menschen, in welchem ich doch wahrlich klar gewesenzu seyn glaube, in der Erlanger Literatur-Zeitung begegnet.Dieser verweiset dem dort redend eingeführten Geiste derSpeculation schon die blosse Frage nach dem Bewusstseyn desHörens, Sehens u. s. w., und entdeckt schon in dieser Frageglücklich die Täuschung. Er für seine Person weiss durchs 414 Sonnenklarer Bericht an das grössere Publicum 215 Hören, Sehen u. s. w., ohne dass er vom Hören, Sehen u. s. w.weiss: und der Mann hat in seiner Art ganz recht. — DassEuch dies nun so begegnen muss, weiss ich sehr wohl, undweiss auch den Grund davon. Die Anschauung habt Ihr nicht,und könnt Ihr nicht erschwingen; es bleibt Euch daher nurdie Wahrnehmung übrig, und wenn Ihr diese nicht haben sollt,so habt Ihr gar nichts unter den Händen. Aber ich wollteeben, dass Ihr gar nichts hättet; wie ich Euch dieses tieferunten noch näher auseinandersetzen werde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست اینکه، آنچه را من عرضه کردم تاریخ پنداشتید؛ ابتدا تکه‌پاره‌هایی از سیلاب کانتی، و آنگاه خواستید آن‌ها را با مجموعه‌های خود بسنجید؛ چون این کار میسر نشد، دست‌کم تکه‌پاره‌هایی از سیلاب زندگی تجربی‌اش دانستید. من هر چه بگویم، اطمینان دهم، سوگند یاد کنم، و هر چه اعتراض نمایم؛ شما مطلقاً نمی‌توانید دست از این کار بردارید که قضایای علمی مرا به قضایای تجربی، شهودهای مرا به ادراک‌های حسی، و فلسفهٔ مرا به روان‌شناسی بدل نسازید. این امر چندی پیش برای یکی از شما در مجلهٔ ادبی ارلانگن دربارهٔ کتاب دوم «رسالت انسانِ» من رخ داد، کتابی که در آن به‌راستی گمان می‌بردم شفاف بوده‌ام. او بر روحِ تأمل که در آنجا به سخن درآمده است، حتی صِرف پرسش از آگاهیِ از شنیدن، دیدن و غیره را خرده می‌گیرد و خوش‌خیالانه در همین پرسش فریب را کشف می‌کند. او به نوبهٔ خود از طریق شنیدن، دیدن و غیره می‌داند، بدون آنکه از شنیدن، دیدن و غیره بداند: و این مرد به شیوهٔ خویش کاملاً حق دارد. — من به‌خوبی می‌دانم که چرا ناگزیر چنین پیش‌آمدی برای شما رخ می‌دهد، و بنیادِ آن را نیز می‌دانم. شما شهود را در اختیار ندارید و نمی‌توانید بدان دست یابید؛ از این رو برایتان تنها ادراک حسی باقی می‌ماند، و اگر بنا باشد این را هم نداشته باشید، هیچ‌چیز در دستانتان نخواهد بود. اما من دقیقاً می‌خواستم که شما هیچ در دست نداشته باشید؛ چنان‌که این نکته را پایین‌تر برایتان روشن‌تر شرح خواهم داد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst habt Ihr, was ich vortrug, für Historie gehal-ten; zuerst für Brocken aus dem Kantischen Strome, und dawolltet Ihr sie mit Euren Sammlungen vergleichen: als diesnicht ging, wenigstens für Brocken aus dem Strome des em-pirischen Lebens. Was ich auch sagen, versichern, betheuern,wie ich mich auch verwahren mag; Ihr könnt es durchausnicht unterlassen, meine wissenschaftlichen Sätze in Erfahrungs-sätze, meine Anschauungen in Wahrnehmungen, meine Philo-sophie in Psychologie zu verwandeln. Dies ist noch unlängstEinem unter Euch mit dem zweiten Buche meiner Bestimmungdes Menschen, in welchem ich doch wahrlich klar gewesenzu seyn glaube, in der Erlanger Literatur-Zeitung begegnet.Dieser verweiset dem dort redend eingeführten Geiste derSpeculation schon die blosse Frage nach dem Bewusstsein desHörens, Sehens u. s. w., und entdeckt schon in dieser Frageglücklich die Täuschung. Er für seine Person weiss durchs 414 Sonnenklarer Bericht an das grössere Publicum 215 Hören, Sehen u. s. w., ohne dass er vom Hören, Sehen u. s. w.weiss: und der Mann hat in seiner Art ganz recht. — DassEuch dies nun so begegnen muss, weiss ich sehr wohl, undweiss auch den Grund davon. Die Anschauung habt Ihr nicht,und könnt Ihr nicht erschwingen; es bleibt Euch daher nurdie Wahrnehmung übrig, und wenn Ihr diese nicht haben sollt,so habt Ihr gar nichts unter den Händen. Aber ich wollteeben, dass Ihr gar nichts hättet; wie ich Euch dieses tieferunten noch näher auseinandersetzen werde.",
+    "terms_used": [
+      "تعین‌بخشی",
+      "شهود",
+      "ادراک حسی",
+      "روح",
+      "آگاهی",
+      "حق",
+      "بنیادِ هستی"
+    ],
+    "review_notes": "اصلاح خطای ترجمه در عبارت «Dass Euch dies nun so begegnen muss» (به‌جای «این‌گونه با شما مواجه می‌شود» -> «چنین پیش‌آمدی برای شما رخ می‌دهد») و حفظ تمایز شهود (Anschauung) و ادراک حسی (Wahrnehmung)."
   },
   {
     "id": "FSW2-p01368",
