@@ -13813,8 +13813,15 @@
     "work": "FSW2",
     "edition_ref": "S. 239",
     "de": "D. G. — Keine Einwendungen gegen den kühnern Aus-druck desselben Satzes: dass wir bei dem, was wir Erkennt-niss und Betrachtung der Dinge nennen, immer und ewig nuruns selbst erkennen und betrachten, und in allem unseremBewusstseyn schlechterdings von nichts wissen, als von unsselbst, und unseren eigenen Bestimmungen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. — هیچ اعتراضی به بیان دلیرانه‌ترِ همان گزاره نداری: اینکه ما در آنچه شناخت و تأملِ امور می‌نامیم، همیشه و جاودانه تنها خود را می‌شناسیم و تأمل می‌کنیم، و در تمام آگاهیِ خود به‌طور مطلق از هیچ‌چیز، جز از خودِ خویش و تعیّناتِ خودِ خویش، آگاهی نداریم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. — Keine Einwendungen gegen den kühnern Aus-druck desselben Satzes: dass wir bei dem, was wir Erkennt-niss und Betrachtung der Dinge nennen, immer und ewig nuruns selbst erkennen und betrachten, und in allem unseremBewusstsein schlechterdings von nichts wissen, als von unsselbst, und unseren eigenen Bestimmungen?",
+    "terms_used": [
+      "آگاهی",
+      "تعیّنات",
+      "خود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00824",
@@ -13822,8 +13829,15 @@
     "work": "FSW2",
     "edition_ref": "S. 239",
     "de": "Ich sage: auch dagegen wirst du nichts einwenden kön-nen; denn wenn einmal das Ausseruns überhaupt uns nurdurch unser Bewusstseyn selbst entsteht, so kann ohne Zwei-fel auch das Besondere und Mannigfaltige dieser Aussenweltauf keinem anderen Wege entstehen; und wenn der Zusam-menhang dieses Ausseruns mit uns selbst nur ein Zusammen-hang in unseren Gedanken ist, so ist der Zusammenhang dermannigfaltigen Dinge unter einander selbst ohne Zweifel keinanderer. Ich könnte die Gesetze, nach denen dir ein Mannig-faltiges von Gegenständen entsteht, die doch unter sich zu-sammenhängen, mit eiserner Nothwendigkeit einander gegen-seitig bestimmen, und auf diese Weise ein Weltsystem bilden,wie du es dir selbst sehr wohl beschrieben hast — ich könnte diese Gesetze dir eben so klar in deinem eigenen Denken nach-weisen, als ich jetzt die Entstehung eines Gegenstandes über-haupt und seines Zusammenhanges mit dir selbst dir darinnachgewiesen habe; und ich überhebe mich dieses Geschäfteslediglich darum, weil ich finde, dass du mir das Resultat, wor-auf allein es mir ankommt, ohne dies zugeben musst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من می‌گویم: تو در برابر این نیز نخواهی توانست هیچ اعتراضی بکنی؛ زیرا هنگامی که امرِ خارج‌ازخود، به‌طور کلی، تنها از طریقِ خودِ آگاهیِ ما پدید می‌آید، پس بدون شک امرِ خاص و متکثرِ این جهانِ خارج نیز به هیچ راهِ دیگری نمی‌تواند پدید آید؛ و اگر پیوندِ این امرِ خارج‌ازخود با خودِ ما صرفاً پیوندی در اندیشه‌های ما باشد، پس خودِ پیوندِ امورِ متکثر در میانِ یکدیگر نیز بدون شک پیوندِ دیگری نیست. من می‌توانم قوانینی را که بر اساسِ آن‌ها مجموعه‌ای متکثر از متعلقات برایت پدید می‌آید که با وجود این، در درونِ خود به هم پیوسته‌اند، با ضرورتی آهنین یکدیگر را متقابلاً تعیین می‌کنند و بدین‌سان سیستمی جهانی را شکل می‌دهند — همان‌گونه که خودت آن را به بسیار نیکوترین وجه توصیف کرده‌ای — با همان وضوح در اندیشهٔ خودِ تو اثبات کنم که اکنون پیدایشِ یک متعلق به‌طور کلی و پیوندِ آن با خودِ تو را در آن اثبات کرده‌ام؛ و من صرفاً به این دلیل از عهده‌داریِ این کار چشم‌پوشی می‌کنم که می‌بینم تو ناگزیر باید نتیجه‌ای را که تماماً کارم به آن تعلق دارد، بدون این کار بپذیری.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich sage: auch dagegen wirst du nichts einwenden kön-nen; denn wenn einmal das Ausseruns überhaupt uns nurdurch unser Bewusstsein selbst entsteht, so kann ohne Zwei-fel auch das Besondere und Mannigfaltige dieser Aussenweltauf keinem anderen Wege entstehen; und wenn der Zusam-menhang dieses Ausseruns mit uns selbst nur ein Zusammen-hang in unseren Gedanken ist, so ist der Zusammenhang dermannigfaltigen Dinge unter einander selbst ohne Zweifel keinanderer. Ich könnte die Gesetze, nach denen dir ein Mannig-faltiges von Gegenständen entsteht, die doch unter sich zu-sammenhängen, mit eiserner Nothwendigkeit einander gegen-seitig bestimmen, und auf diese Weise ein Weltsystem bilden,wie du es dir selbst sehr wohl beschrieben hast — ich könnte diese Gesetze dir eben so klar in deinem eigenen Denken nach-weisen, als ich jetzt die Entstehung eines Gegenstandes über-haupt und seines Zusammenhanges mit dir selbst dir darinnachgewiesen habe; und ich überhebe mich dieses Geschäfteslediglich darum, weil ich finde, dass du mir das Resultat, wor-auf allein es mir ankommt, ohne dies zugeben musst.",
+    "terms_used": [
+      "آگاهی",
+      "تعیین",
+      "ضرورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00825",
@@ -13831,8 +13845,13 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "Ich. Ich sehe alles ein, und muss dir alles zugeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. من همهٔ این‌ها را درمی‌یابم و باید همه چیز را به تو اعتراف کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Ich sehe alles ein, und muss dir alles zugeben.",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00826",
@@ -13840,8 +13859,15 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "D. G. Und mit dieser Einsicht, Sterblicher, sey frei, undauf ewig erlöset von der Furcht, die dich erniedrigte undquälte. Du wirst nun nicht länger vor einer Nothwendigkeitzittern, die nur in deinem Denken ist, nicht länger fürchtenvon Dingen unterdrückt zu werden, die deine eigenen Pro-ducte sind, nicht länger dich, das Denkende, mit dem aus dirselbst hervorgehenden Gedachten in Eine Klasse stellen. Solange du glauben konntest, dass ein solches System der Dinge,wie du es dir beschrieben, unabhängig von dir ausser dir wirk-lich existire, und dass du selbst ein Glied in der Kette diesesSystems seyn möchtest, war diese Furcht gegründet. Jetztnachdem du eingesehen hast, dass alles dies nur in dir selbstund durch dich selbst ist, wirst du ohne Zweifel nicht vordem dich fürchten, was du für dein eigenes Geschöpf er-kannt hast.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. و با این بینش، ای انسانِ میراث‌دارِ مرگ، آزاد باش و تا ابد از ترسی که تو را خوار و شکنجه می‌کرد، رها شو. تو از این پس دیگر از ضرورتی که تنها در اندیشهٔ توست نخواهی لرزید، دیگر نخواهی ترسید که مغلوبِ چیزهایی شوی که فرآورده‌های خودِ تو هستند، دیگر خودت را، یعنی آنِ اندیشنده را، در یک ردیف با امرِ اندیشیده‌شده‌ای که از درونِ خودت سر برمی‌آورد، قرار نخواهی داد. تا زمانی که می‌توانستی باور کنی که چنین سیستمی از امور، آن‌گونه که تو آن را توصیف کرده‌ای، به‌گونه‌ای مستقل از تو در خارج از تو به‌واقع وجود دارد، و اینکه خودت نیز می‌توانی حلقه‌ای در زنجیرِ این سیستم باشی، این ترس بنیان‌داشت. اکنون پس از آنکه درمی‌یابی که تمام این‌ها تنها در خودِ تو و از طریقِ خودِ توست، بدون شک از آنچه آن را آفریدهٔ خودِ خویش شناخته‌ای، نخواهی ترسید.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Und mit dieser Einsicht, Sterblicher, sey frei, undauf ewig erlöset von der Furcht, die dich erniedrigte undquälte. Du wirst nun nicht länger vor einer Nothwendigkeitzittern, die nur in deinem Denken ist, nicht länger fürchtenvon Dingen unterdrückt zu werden, die deine eigenen Pro-ducte sind, nicht länger dich, das Denkende, mit dem aus dirselbst hervorgehenden Gedachten in Eine Klasse stellen. Solange du glauben konntest, dass ein solches System der Dinge,wie du es dir beschrieben, unabhängig von dir ausser dir wirk-lich existire, und dass du selbst ein Glied in der Kette diesesSystems seyn möchtest, war diese Furcht gegründet. Jetztnachdem du eingesehen hast, dass alles dies nur in dir selbstund durch dich selbst ist, wirst du ohne Zweifel nicht vordem dich fürchten, was du für dein eigenes Geschöpf er-kannt hast.",
+    "terms_used": [
+      "باور",
+      "واقع",
+      "ضرورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00827",
@@ -13849,8 +13875,13 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "Von dieser Furcht nur wollte ich dich befreien. Jetztbist du von ihr erlöst, und ich überlasse dich dir selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من تنها می‌خواستم تو را از این ترس رها کنم. اکنون تو از آن رها شده‌ای، و من تو را به خودت واگذار می‌کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Von dieser Furcht nur wollte ich dich befreien. Jetztbist du von ihr erlöst, und ich überlasse dich dir selbst.",
+    "terms_used": [
+      "خود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00828",
@@ -13858,8 +13889,16 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "Ich. Halt, betrüglicher Geist. Ist dies die Weisheit ganz,zu der du mir Hoffnung gemacht hast, und rühmst du, dassdu so mich befreiest? — Du befreiest mich, es ist wahr: dusprichst mich von aller Abhängigkeit los; indem du mich selbstin Nichts, und alles um mich herum, wovon ich abhängenkönnte, in Nichts verwandelst. Du hebst die Nothwendigkeitauf, dadurch, dass du alles Seyn aufhebst und rein vertilgst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. ایست، ای روحِ فریبکار. آیا این تمامِ آن حکمتی است که به آن امیدواری‌ام داده‌ای، و می‌نازی که مرا چنین می‌رهانی؟ — تو مرا می‌رهانی، این راست است: تو مرا از هرگونه وابستگی آزاد می‌کنی؛ آن‌گاه که خودِ مرا به نیستی، و هرآنچه را پیرامونم هست و ممکن است به آن وابسته باشم، به نیستی تبدیل می‌کنی. تو ضرورت را رفع می‌کنی، از طریقِ اینکه تمامِ هستی را رفع می‌کنی و به‌تمامی نابود می‌سازی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Halt, betrüglicher Geist. Ist dies die Weisheit ganz,zu der du mir Hoffnung gemacht hast, und rühmst du, dassdu so mich befreiest? — Du befreiest mich, es ist wahr: dusprichst mich von aller Abhängigkeit los; indem du mich selbstin Nichts, und alles um mich herum, wovon ich abhängenkönnte, in Nichts verwandelst. Du hebst die Nothwendigkeitauf, dadurch, dass du alles Sein aufhebst und rein vertilgst.",
+    "terms_used": [
+      "روح",
+      "نیستی",
+      "هستی",
+      "ضرورت"
+    ],
+    "review_notes": "اصلاح واژگان بنیادین منطق هگل (نیستی و هستی)"
   },
   {
     "id": "FSW2-p00829",
@@ -13867,8 +13906,11 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "D. G. Sollte die Gefahr so gross seyn?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. آیا خطر باید چنین بزرگ باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Sollte die Gefahr so gross seyn?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00830",
@@ -13876,8 +13918,11 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "Ich. Du kannst noch spotten? — Nach deinem Sy-steme? —",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. تو هنوز می‌توانی استهزا کنی؟ — بر اساسِ سیستمِ تو؟ —",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Du kannst noch spotten? — Nach deinem Sy-steme? —",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00831",
@@ -13885,8 +13930,13 @@
     "work": "FSW2",
     "edition_ref": "S. 240",
     "de": "D. G. Meinem Systeme? Worüber wir übereingekommen sind, haben wir gemeinschaftlich mit einander erzeugt: wirhaben beide daran gearbeitet, und du hast alles so wohl ein-gesehen, als ich selbst; meine wahre vollständige Denkart abererrathen zu wollen, möchte vor der Hand noch dir schwerlichanstehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. سیستمِ من؟ آنچه درباره‌اش به توافق رسیده‌ایم، به یاریِ هم و به طور مشترک پدید آورده‌ایم: هر دو بر روی آن کار کرده‌ایم، و تو همه چیز را به همان خوبی دریافته‌ای که خودِ من؛ اما اینکه بخواهی طرز تفکرِ حقیقی و کاملِ مرا حدس بزنی، بعید است در این مرحله برایت چندان آسان یا خوشایند باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Meinem Systeme? Worüber wir übereingekommen sind, haben wir gemeinschaftlich mit einander erzeugt: wirhaben beide daran gearbeitet, und du hast alles so wohl ein-gesehen, als ich selbst; meine wahre vollständige Denkart abererrathen zu wollen, möchte vor der Hand noch dir schwerlichanstehen.",
+    "terms_used": [
+      "Denkart"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00832",
@@ -13894,8 +13944,16 @@
     "work": "FSW2",
     "edition_ref": "S. 241",
     "de": "Ich. Nenne deine Gedanken, wie du willst; kurz, nachallem bisherigen ist nichts, absolut nichts als Vorstellungen,Bestimmungen eines Bewusstseyns, als blossen Bewusst-seyns. Die Vorstellung aber ist mir nur Bild, nur Schatteneiner Realität; sie kann mir an sich selbst nicht genü-gen, und ist an sich selbst nicht von dem geringstenWerthe. Ich könnte mir gefallen lassen, dass diese Körper-welt ausser mir in eine blosse Vorstellung verschwände, undin Schatten sich auflösete; an ihr hängt mein Sinn nicht; abernach allem Bisherigen verschwinde ich selbst nicht minderdenn sie; gehe ich selbst über in ein blosses Vorstellen ohneBedeutung und ohne Zweck. Oder sage mir selbst, ist es anders?",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. تفکراتت را هر طور که می‌خواهی بنام؛ خلاصه، طبقِ تمامِ آنچه تا کنون گفته شده، هیچ چیز، مطلقاً هیچ چیز جز بازنمودها، تعین‌های یک آگاهی، و به عنوان صرفِ آگاهی وجود ندارد. اما بازنمود نزدِ من صرفاً تصویر است، صرفاً سایه‌ای از یک واقعیت؛ بازنمود به‌خودیِ‌خود نمی‌تواند برای من کافی باشد، و به‌خودیِ‌خود کوچک‌ترین ارزشی ندارد. من می‌توانم تحمل کنم که این جهانِ مادی در خارج از من در یک بازنمودِ محض محو شود و در سایه‌ها حل گردد؛ حسِ من به آن وابسته نیست؛ اما بر طبقِ تمامِ آنچه تا کنون گفته شده، خودِ من نیز به هیچ‌وجه کمتر از آن محو نمی‌شوم؛ خودِ من نیز به یک بازنمودِ محض بدونِ معنا و بدونِ غایت تبدیل می‌شوم. یا خودت به من بگو، آیا امر غیر از این است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Nenne deine Gedanken, wie du willst; kurz, nachallem bisherigen ist nichts, absolut nichts als Vorstellungen,Bestimmungen eines Bewusstseins, als bloßen Bewusst-seyns. Die Vorstellung aber ist mir nur Bild, nur Schatteneiner Realität; sie kann mir an sich selbst nicht genü-gen, und ist an sich selbst nicht von dem geringstenWerthe. Ich könnte mir gefallen lassen, dass diese Körper-welt ausser mir in eine blosse Vorstellung verschwände, undin Schatten sich auflösete; an ihr hängt mein Sinn nicht; abernach allem Bisherigen verschwinde ich selbst nicht minderdenn sie; gehe ich selbst über in ein blosses Vorstellen ohneBedeutung und ohne Zweck. Oder sage mir selbst, ist es anders?",
+    "terms_used": [
+      "Vorstellung",
+      "Bewusstsein",
+      "Realität",
+      "an sich"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00833",
@@ -13903,8 +13961,11 @@
     "work": "FSW2",
     "edition_ref": "S. 241",
     "de": "D. G. Ich sage gar nichts in meinem Namen. Untersucheselbst, hilf dir selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. من اصلاً به نامِ خودم چیزی نمی‌گویم. خودت تحقیق کن، خودت به خودت کمک کن.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Ich sage gar nichts in meinem Namen. Untersucheselbst, hilf dir selbst.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00834",
@@ -13912,8 +13973,14 @@
     "work": "FSW2",
     "edition_ref": "S. 241",
     "de": "Ich. Ich schwebe mir selbst vor als Körper im Raume,mit Sinnenwerkzeugen, Handelswerkzeugen, als physische Kraft,bestimmbar durch einen Willen. Du wirst von allem diesemsagen, was du oben überhaupt von Gegenständen ausser mir,dem Denkenden, sagtest, dass es ein zusammengesetztes Pro-duct aus meinem Empfinden, Anschauen, Denken sey.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. من خودم را در مقامِ جسمی در فضا، با ابزارهای حسی، ابزارهای کنش، به عنوانِ نیرویی فیزیکی، که توسطِ یک اراده قابلِ تعین است، پیشِ روی خود مجسم می‌کنم. تو درباره‌ی همه‌ی این‌ها همان چیزی را خواهی گفت که بالا به طورِ کلی درباره‌ی موضوعاتِ خارج از من، یعنی منِ متفکر، گفتی؛ اینکه این محصولی مرکب از حس کردن، شهود کردن و تفکرِ من است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Ich schwebe mir selbst vor als Körper im Raume,mit Sinnenwerkzeugen, Handelswerkzeugen, als physische Kraft,bestimmbar durch einen Willen. Du wirst von allem diesemsagen, was du oben überhaupt von Gegenständen ausser mir,dem Denkenden, sagtest, dass es ein zusammengesetztes Pro-duct aus meinem Empfinden, Anschauen, Denken sey.",
+    "terms_used": [
+      "Ich",
+      "Anschauung"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00835",
@@ -13921,8 +13988,14 @@
     "work": "FSW2",
     "edition_ref": "S. 241",
     "de": "D. G. Ohne Zweifel werde ich das. Ich werde dir so-gar, wenn du es verlangst, Schritt vor Schritt die Gesetze auf-zeigen, nach denen du dir in deinem Bewusstseyn zu einemorganischen Leibe, mit solchen Sinnen, zu einer physischenKraft u. s. w. wirst, und du wirst gezwungen werden, mir inallem Recht zu geben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. بدونِ تردید چنین خواهد شد. من حتی، اگر تقاضا کنی، گام‌به‌گام قوانینی را به تو نشان خواهم داد که بر اساسِ آن‌ها در آگاهیِ خود به یک پیکرِ ارگانیک، با چنان حواس و با چنان نیروی فیزیکی و غیره تبدیل می‌شوی، و تو مجبور خواهی شد در همه‌چیز به من حق بدهی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Ohne Zweifel werde ich das. Ich werde dir so-gar, wenn du es verlangst, Schritt vor Schritt die Gesetze auf-zeigen, nach denen du dir in deinem Bewusstsein zu einemorganischen Leibe, mit solchen Sinnen, zu einer physischenKraft u. s. w. wirst, und du wirst gezwungen werden, mir inallem Recht zu geben.",
+    "terms_used": [
+      "Bewusstsein",
+      "Recht"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00836",
@@ -13930,8 +14003,15 @@
     "work": "FSW2",
     "edition_ref": "S. 241",
     "de": "Ich. Das sehe ich voraus. Wie ich zugeben musste, dassdas Süsse, Rothe, Harte und dergleichen nichts sey, als meineigener innerer Zustand, und dass es nur durch die An-schauung und das Denken aus mir heraus in den Raum ver-setzt, und als Eigenschaft eines unabhängig von mir existiren-den Dinges betrachtet werde; ebenso werde ich zugeben müs- sen, dass dieser Leib mit seinen Werkzeugen nichts ist, alseine Versinnlichung meiner selbst, des innerlich Denkenden,zu einer bestimmten Raumerfüllung; werde zugeben müssen,dass Ich, das Geistige, die reine Intelligenz, und Ich, dieserLeib in der Körperwelt, ganz und gar Eins sind und eben-dasselbe; — nur angesehen von zwei Seiten, — nur aufgefasstdurch zwei verschiedene Vermögen, die erste durch das reineDenken, der zweite durch die äussere Anschauung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. این را پیش‌بینی می‌کنم. همان‌طور که مجبور بودم اعتراف کنم که امرِ شیرین، سرخ، سخت و امثالِ آن چیزی نیست جز حالتِ درونیِ خودم، و اینکه این امور صرفاً از طریقِ شهود و تفکر از درونِ من به درونِ فضا منتقل شده و به عنوانِ صفتِ شیئی مستقل و موجود خارج از من در نظر گرفته می‌شوند؛ به همان سان نیز مجبور خواهم بود اعتراف کنم که این تن با ابزارهای‌اش چیزی نیست جز عینیت‌یافتن و ملموس‌شدنِ خودِ من، یعنی همان امرِ متفکرِ درونی، به واسطه‌ی پُرسازیِ معینی از فضا؛ مجبور خواهم بود اعتراف کنم که من، یعنی آن امرِ روحی، هوشِ محض، و من، یعنی این تن در جهانِ مادی، تماماً و کمالاً یکی هستند و عینِ همانندند؛ — که صرفاً از دو زاویه در نظر گرفته شده‌اند — صرفاً توسطِ دو قوهٔ مختلف ادراک شده‌اند، اولی از طریقِ تفکرِ محض، دومی از طریقِ شهودِ خارجی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Das sehe ich voraus. Wie ich zugeben musste, dassdas Süsse, Rothe, Harte und dergleichen nichts sey, als meineigener innerer Zustand, und dass es nur durch die An-schauung und das Denken aus mir heraus in den Raum ver-setzt, und als Eigenschaft eines unabhängig von mir existiren-den Dinges betrachtet werde; ebenso werde ich zugeben müs- sen, dass dieser Leib mit seinen Werkzeugen nichts ist, alseine Versinnlichung meiner selbst, des innerlich Denkenden,zu einer bestimmten Raumerfüllung; werde zugeben müssen,dass Ich, das Geistige, die reine Intelligenz, und Ich, dieserLeib in der Körperwelt, ganz und gar Eins sind und eben-dasselbe; — nur angesehen von zwei Seiten, — nur aufgefasstdurch zwei verschiedene Vermögen, die erste durch das reineDenken, der zweite durch die äussere Anschauung.",
+    "terms_used": [
+      "Anschauung",
+      "Geist",
+      "Vermögen"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00837",
@@ -13939,8 +14019,11 @@
     "work": "FSW2",
     "edition_ref": "S. 242",
     "de": "D. G. So würde das Resultat einer angestellten Unter-suchung allerdings ausfallen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. نتیجه‌ی یک پژوهشِ انجام‌گرفته مسلماً چنین از آب درخواهد آمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. So würde das Resultat einer angestellten Unter-suchung allerdings ausfallen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00838",
@@ -13948,8 +14031,15 @@
     "work": "FSW2",
     "edition_ref": "S. 242",
     "de": "Ich. Und jenes denkende, geistige Wesen, jene Intelligenz,die durch die Anschauung in einen irdischen Leib verwandeltwird, was kann sie selbst nach diesen Grundsätzen seyn, alsein Product meines Denkens, etwas bloss und lediglich — Er-dachtes, weil ich nun einmal, nach einem mir unbegreiflichen,von nichts ausgehenden, — und zu nichts hingehenden Ge-setze — gerade so erdichten muss.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. و آن ذاتِ متفکرِ روحی، آن هوشی که از طریقِ شهود به یک تنِ زمینی تبدیل می‌شود، بر اساسِ این اصول خود چه می‌تواند باشد، جز محصولی از تفکرِ من، چیزی صرفاً و منحصراً — خیالی و ساخته‌وپرداخته، از آن رو که من، بر اساسِ قوانینی که برایم نامفهوم است و از هیچ آغاز می‌شود و به هیچ ختم می‌گردد — درست به همین سان باید تخیل کنم و بسازم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Und jenes denkende, geistige Wesen, jene Intelligenz,die durch die Anschauung in einen irdischen Leib verwandeltwird, was kann sie selbst nach diesen Grundsätzen seyn, alsein Product meines Denkens, etwas bloss und lediglich — Er-dachtes, weil ich nun einmal, nach einem mir unbegreiflichen,von nichts ausgehenden, — und zu nichts hingehenden Ge-setze — gerade so erdichten muss.",
+    "terms_used": [
+      "Wesen",
+      "Geist",
+      "Anschauung"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00839",
@@ -13957,8 +14047,11 @@
     "work": "FSW2",
     "edition_ref": "S. 242",
     "de": "D. G. Wohl möglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. بسیار ممکن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Wohl möglich.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00840",
@@ -13966,8 +14059,11 @@
     "work": "FSW2",
     "edition_ref": "S. 242",
     "de": "Ich. Du wirst kleinlaut und einsylbig. Es ist nicht nurmöglich: es ist nach diesen Grundsätzen nothwendig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. تو کم‌حرف و تک‌هجایی می‌شوی. این نه تنها ممکن است، بلکه بر اساس این اصول ضروری است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Du wirst kleinlaut und einsylbig. Es ist nicht nurmöglich: es ist nach diesen Grundsätzen nothwendig.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00841",
@@ -13975,8 +14071,19 @@
     "work": "FSW2",
     "edition_ref": "S. 242",
     "de": "Jenes vorstellende, denkende, wollende, intelligente We-sen, oder wie du es nennen magst, welches das Vermögenvorzustellen, zu denken u. s. w. hat, in welchem dieses Ver-mögen ruht, oder wie du etwa diesen Gedanken fassen willst— wie gelange ich denn dazu? Werde ich desselben mir un-mittelbar bewusst? Wie könnte ich? Nur des wirklichen be-stimmten Vorstellens, Denkens, Wollens, als einer bestimmtenBegebenheit, in mir, werde ich mir unmittelbar bewusst, kei-nesweges aber des Vermögens dazu, und noch weniger einesWesens, in dem dieses Vermögen ruhen soll. Ich schaue un-mittelbar an dieses bestimmte Denken, das ich im gegenwär-tigen Momente vornehme, und dieses und dieses in anderenMomenten; und hierbei hat diese innere intellectuelle An-schauung, dieses unmittelbare Bewusstseyn sein Ende. Diesesinnerlich angeschaute Denken denke ich nun selbst wieder;aber dasselbe ist nach den Gesetzen, unter denen nun einmalmein Denken steht, ein Halbes und Unvollständiges für mein 468 Die Bestimmung des Menschen: 243 Denken; eben so wie oben das Denken meines blossen Zu-standes in der Empfindung nur ein halber Gedanke war. Wieich oben zu dem Leiden unvermerkt eine Thätigkeit hinzu-dachte, so denke ich hier zu dem bestimmten (meinem wirk-lichen Denken oder Wollen) ein bestimmbares (ein unendlichmannigfaltiges mögliches Denken oder Wollen) hinzu: weil ichmuss, und aus demselben Grunde, ohne meines Hinzudenkens,als eines solchen, mir bewusst zu werden. Dieses möglicheDenken fasse ich weiter als ein bestimmtes Ganze auf; aber-mals weil ich muss, da ich nichts Unbestimmtes fassen kann,und so wird es mir ein endliches Vermögen zu denken; undsogar, da durch dieses Denken mir etwas unabhängig von demDenken Vorhandenes vorgestellt wird, ein Seyn und Wesen,das dieses Vermögen hat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن ذاتِ بازنمودکننده، متفکر، اراده‌کننده، هوشمند، یا هر نام دیگری که بر آن می‌نهی، که قوهٔ بازنمود کردن، تفکر کردن و غیره را داراست، که این قوه در آن استقرار دارد، یا هر گونه که می‌خواهی این اندیشه را درک کنی — پس من چگونه به آن دست می‌یابم؟ آیا بلاواسطه از آن آگاه می‌شوم؟ چگونه می‌توانم باشم؟ من تنها از بازنمود، تفکر و ارادهٔ واقعیِ متعین، به مثابهٔ یک رویداد متعین در درونِ خودم، بلاواسطه آگاه می‌شوم، اما به هیچ وجه از قوهٔ آن، و به مراتب کمتر از ذاتی که این قوه باید در آن استقرار داشته باشد. من بلاواسطه به این تفکرِ متعینی که در مؤلفهٔ کنونی انجام می‌دهم نگاه می‌کنم، و به این و آن در مؤلفه‌های دیگر؛ و در اینجا این شهودِ درونیِ عقلی، این آگاهیِ بلاواسطه به پایان خود می‌رسد. این تفکرِ دروناً شهودشده را اکنون خودم بار دیگر می‌اندیشم؛ اما همان‌گونه که از قوانین حاکم بر تفکرِ من برمی‌آید، این امر برای تفکرِ من امری ناقص و نیمه‌کاره است؛ دقیقاً همان‌طور که در بالا تفکرِ صرفاً حالتم در احساس، تنها یک اندیشهٔ نیمه‌کاره بود. همان‌گونه که در بالا به امر انفعالی ناخودآگاهانه یک فعالیت را افزودم، در اینجا نیز به امر متعین (تفکر یا ارادهٔ واقعیِ خودم) یک امرِ قابل‌تعین (یک تفکر یا ارادهٔ ممکنِ بی‌نهایت متکثر) را می‌افزایم: زیرا ناگزیرم، و به همان دلیل، بدون آنکه این افزودن، به عنوان چنین امری، بر من آشکار شود، آگاه شوم. این تفکرِ ممکن را من فراتر از آن به مثابهٔ یک کل متعین درک می‌کنم؛ بار دیگر از آن رو که ناگزیرم، چرا که نمی‌توانم هیچ امر نامتعینی را درک کنم، و بدین سان برای من به قوهٔ متفکری متناهی تبدیل می‌شود؛ و حتی، از آنجا که از طریقِ این تفکر، چیزی مستقل از تفکرِ موجود به من بازنموده می‌شود، به هستی و ذاتی تبدیل می‌شود که این قوه را داراست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jenes vorstellende, denkende, wollende, intelligente We-sen, oder wie du es nennen magst, welches das Vermögenvorzustellen, zu denken u. s. w. hat, in welchem dieses Ver-mögen ruht, oder wie du etwa diesen Gedanken fassen willst— wie gelange ich denn dazu? Werde ich desselben mir un-mittelbar bewusst? Wie könnte ich? Nur des wirklichen be-stimmten Vorstellens, Denkens, Wollens, als einer bestimmtenBegebenheit, in mir, werde ich mir unmittelbar bewusst, kei-nesweges aber des Vermögens dazu, und noch weniger einesWesens, in dem dieses Vermögen ruhen soll. Ich schaue un-mittelbar an dieses bestimmte Denken, das ich im gegenwär-tigen Momente vornehme, und dieses und dieses in anderenMomenten; und hierbei hat diese innere intellektuelle An-schauung, dieses unmittelbare Bewusstsein sein Ende. Diesesinnerlich angeschaute Denken denke ich nun selbst wieder;aber dasselbe ist nach den Gesetzen, unter denen nun einmalmein Denken steht, ein Halbes und Unvollständiges für mein 468 Die Bestimmung des Menschen: 243 Denken; eben so wie oben das Denken meines bloßen Zu-standes in der Empfindung nur ein halber Gedanke war. Wieich oben zu dem Leiden unvermerkt eine Thätigkeit hinzu-dachte, so denke ich hier zu dem bestimmten (meinem wirk-lichen Denken oder Wollen) ein bestimmbares (ein unendlichmannigfaltiges mögliches Denken oder Wollen) hinzu: weil ichmuss, und aus demselben Grunde, ohne meines Hinzudenkens,als eines solchen, mir bewusst zu werden. Dieses möglicheDenken fasse ich weiter als ein bestimmtes Ganze auf; aber-mals weil ich muss, da ich nichts Unbestimmtes fassen kann,und so wird es mir ein endliches Vermögen zu denken; undsogar, da durch dieses Denken mir etwas unabhängig von demDenken Vorhandenes vorgestellt wird, ein Sein und Wesen,das dieses Vermögen hat.",
+    "terms_used": [
+      "قوه",
+      "بازنمود",
+      "شهود",
+      "آگاهی",
+      "مؤلفه",
+      "ذات",
+      "هستی"
+    ],
+    "review_notes": "اصلاح شهود استعلایی به شهود عقلی (intellectuelle Anschauung) و اصلاح نحو."
   },
   {
     "id": "FSW2-p00842",
@@ -13984,8 +14091,16 @@
     "work": "FSW2",
     "edition_ref": "S. 243",
     "de": "Doch: es lässt sich aus höheren Principien noch anschau-licher machen, wie dieses denkende Wesen bloss durch seineigenes Denken sich erzeugt. — Mein Denken ist überhauptgenetisch: — eine Erzeugung des unmittelbar Gegebenen vor-aussetzend, und dieselbe beschreibend. Die Anschauung liefertdas nackte Factum, und nichts weiter. Das Denken erklärtdieses Factum, und knüpft es an ein anderes, in der An-schauung keinesweges liegendes, sondern rein durch das Den-ken selbst erzeugtes, aus welchem es (dieses Factum) hervor-gehe. So hier. Ich bin mir eines bestimmten Denkens be-wusst; so weit und nicht weiter das anschauende Bewusstseyn.Ich denke dieses bestimmte Denken; das heisst, ich lasse esaus einer, jedoch bestimmbaren, Unbestimmtheit hervorgehen.— So verfahre ich mit jedem Bestimmten, das im unmittelba-ren Bewusstseyn vorkommt, und daher entstehen mir alle dieseReihen von Vermögen und von Wesen, die diese Vermögenbesitzen, welche ich annehme.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با وجود این: از طریق اصولِ عالی‌تر می‌توان حتی با وضوح بیشتری نشان داد که چگونه این ذاتِ متفکر صرفاً از طریقِ تفکرِ خودش تولید می‌شود. — تفکرِ من کلاً ژنتیک است: — یعنی تولیدِ امرِ بلاواسطه اعطاشده را پیش‌فرض می‌گیرد و آن را توصیف می‌کند. شهود واقعیتِ عریان را فراهم می‌کند، و هیچ بیشتر. تفکر این واقعیت را تبیین می‌کند، و آن را به واقعیتی دیگر پیوند می‌دهد که به هیچ وجه در شهود قرار ندارد، بلکه صرفاً توسط خودِ تفکر تولید شده است، و این واقعیت از آن سر برمی‌آورد. در اینجا نیز چنین است. من از یک تفکرِ متعین آگاه هستم؛ تا آنجا و نه بیشتر، آگاهیِ شهودکننده. من این تفکرِ متعین را می‌اندیشم؛ یعنی اجازه می‌دهم که از یک نامعینیِ قابل‌تعین سر برآورد. — من با هر امرِ متعینی که در آگاهیِ بلاواسطه رخ می‌دهد چنین عمل می‌کنم، و از این روست که تمامیِ این سلسله‌های قوا و ذواتی که این قوا را دارا هستند و من آن‌ها را فرض می‌کنم، برای من پدید می‌آیند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch: es lässt sich aus höheren Prinzipien noch anschau-licher machen, wie dieses denkende Wesen bloss durch seineigenes Denken sich erzeugt. — Mein Denken ist überhauptgenetisch: — eine Erzeugung des unmittelbar Gegebenen vor-aussetzend, und dieselbe beschreibend. Die Anschauung liefertdas nackte Factum, und nichts weiter. Das Denken erklärtdieses Factum, und knüpft es an ein anderes, in der An-schauung keinesweges liegendes, sondern rein durch das Den-ken selbst erzeugtes, aus welchem es (dieses Factum) hervor-gehe. So hier. Ich bin mir eines bestimmten Denkens be-wusst; so weit und nicht weiter das anschauende Bewusstsein.Ich denke dieses bestimmte Denken; das heisst, ich lasse esaus einer, jedoch bestimmbaren, Unbestimmtheit hervorgehen.— So verfahre ich mit jedem Bestimmten, das im unmittelba-ren Bewusstsein vorkommt, und daher entstehen mir alle dieseReihen von Vermögen und von Wesen, die diese Vermögenbesitzen, welche ich annehme.",
+    "terms_used": [
+      "قوه",
+      "ذات",
+      "آگاهی",
+      "شهود"
+    ],
+    "review_notes": "اصلاح خطای تایپی «سلسله‌های قوای و ذواتی» به «سلسله‌های قوا و ذواتی»."
   },
   {
     "id": "FSW2-p00843",
@@ -13993,8 +14108,15 @@
     "work": "FSW2",
     "edition_ref": "S. 243",
     "de": "D. G. Du bist dir sonach, auch in Absicht deiner selbst,nur bewusst, dass du diesen oder jenen bestimmten Zustandempfindest, so bestimmt anschauest, so bestimmt denkest?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. آیا در نتیجه، حتی در رابطه با خودِ خویشتن، تنها از این آگاهی که این یا آن حالتِ متعین را احساس می‌کنی، چنین متعین شهود می‌کنی، چنین متعین می‌اندیشی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Du bist dir sonach, auch in Absicht deiner selbst,nur bewusst, dass du diesen oder jenen bestimmten Zustandempfindest, so bestimmt anschauest, so bestimmt denkest?",
+    "terms_used": [
+      "احساس",
+      "شهود",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00844",
@@ -14002,8 +14124,15 @@
     "work": "FSW2",
     "edition_ref": "S. 243",
     "de": "Ich. Dass Ich empfinde, Ich anschaue, Ich denke? — alsRealgrund das Empfinden, Anschauen, Denken hervorbringe? — Keinesweges. Auch nicht so viel lassen mir deine Grund-sätze übrig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. که من احساس می‌کنم، من شهود می‌کنم، من می‌اندیشم؟ — که به عنوان بنیادِ هستی، احساس کردن، شهود کردن، تفکر کردن را پدید می‌آورم؟ — به هیچ وجه. اصولِ تو حتی این قدر نیز برای من باقی نمی‌گذارند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Dass Ich empfinde, Ich anschaue, Ich denke? — alsRealgrund das Empfinden, Anschauen, Denken hervorbringe? — Keinesweges. Auch nicht so viel lassen mir deine Grund-sätze übrig.",
+    "terms_used": [
+      "بنیاد هستی",
+      "احساس",
+      "شهود"
+    ],
+    "review_notes": "اصلاح «بنیادِ واقعی» به «بنیادِ هستی» مطابق واژه‌نامه برای Realgrund."
   },
   {
     "id": "FSW2-p00845",
@@ -14011,8 +14140,11 @@
     "work": "FSW2",
     "edition_ref": "S. 244",
     "de": "D. G. Auch wohl möglich!",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. این هم ممکن است!",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Auch wohl möglich!",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00846",
@@ -14020,8 +14152,17 @@
     "work": "FSW2",
     "edition_ref": "S. 244",
     "de": "Ich. Auch nothwendig, denn siehe nur selbst: Alles, wasich weiss, ist mein Bewusstseyn selbst. Jedes Bewusstseynist entweder ein unmittelbares, oder ein vermitteltes. Das er-stere ist Selbstbewusstseyn, das zweite, Bewusstseyn dessen,was nicht ich selbst ist. Was ich Ich nenne, ist sonachschlechthin nichts Anderes, als eine gewisse Modification desBewusstseyns, welche Modification Ich heisst, eben weil sieein unmittelbares, ein in sich zurückgehendes, und nicht nachaussen gerichtetes Bewusstseyn ist. — Da alles Bewusstseynnur unter Bedingung des unmittelbaren Bewusstseyns möglichist, so versteht sich, dass das Bewusstseyn Ich alle meine Vor-stellungen begleitet, in ihnen, wenn auch nicht immer von mirdeutlich bemerkt, nothwendig liegt, und ich in jedem Momentemeines Bewusstseyns sage: Ich, Ich, Ich, und immer Ich —nemlich Ich, und nicht das bestimmte in diesem Momente ge-dachte Ding ausser mir. — Auf diese Weise würde mir dasIch in jedem Momente verschwinden und wieder neu wer-den; zu jeder neuen Vorstellung würde ein neues Ich ent-stehen; und Ich würde nie etwas Anderes bedeuten, alsNichtding.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. این هم ضروری است، زیرا خودت بنگر: هر آنچه من می‌دانم، خودِ آگاهیِ من است. هر آگاهی یا بلاواسطه است، یا باواسطه. آگاهیِ نخستین خودآگاهی است، آگاهیِ دوم، آگاهی از آن چیزی است که خودِ من نیست. آنچه من من می‌نامم، در نتیجه، قاطعانه هیچ چیزی جز اصلاحیه‌ی معینی از آگاهی نیست، اصلاحیه‌ای که من نامیده می‌شود، دقیقاً به این دلیل که آگاهی‌ای است بلاواسطه، درون‌رو و نه رو به بیرون. — از آنجا که همه آگاهی تنها تحت شرطِ آگاهیِ بلاواسطه ممکن است، روشن است که آگاهیِ من تمامیِ بازنمودهای مرا همراهی می‌کند، در آن‌ها، اگرچه نه همیشه به وضوح مورد توجهِ من، به طور ضروری قرار دارد، و من در هر مؤلفه‌ای از آگاهی‌ام می‌گویم: من، من، من، و همواره من — یعنی من، و نه آن چیزِ متعینی که در این مؤلفه در خارج از من اندیشیده شده است. — بدین طریق من در هر مؤلفه‌ای ناپدید می‌شود و بار دیگر نو می‌شود؛ با هر بازنمودِ تازه‌ای یک منِ تازه پدید می‌آید؛ و من هرگز معنای دیگری نخواهد داشت، جز نیستی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Auch nothwendig, denn siehe nur selbst: Alles, wasich weiss, ist mein Bewusstsein selbst. Jedes Bewusstseinist entweder ein unmittelbares, oder ein vermitteltes. Das er-stere ist Selbstbewusstseyn, das zweite, Bewusstsein dessen,was nicht ich selbst ist. Was ich Ich nenne, ist sonachschlechthin nichts Anderes, als eine gewisse Modification desBewusstseins, welche Modification Ich heisst, eben weil sieein unmittelbares, ein in sich zurückgehendes, und nicht nachaussen gerichtetes Bewusstsein ist. — Da alles Bewusstseinnur unter Bedingung des unmittelbaren Bewusstseins möglichist, so versteht sich, dass das Bewusstsein Ich alle meine Vor-stellungen begleitet, in ihnen, wenn auch nicht immer von mirdeutlich bemerkt, nothwendig liegt, und ich in jedem Momentemeines Bewusstseins sage: Ich, Ich, Ich, und immer Ich —nemlich Ich, und nicht das bestimmte in diesem Momente ge-dachte Ding ausser mir. — Auf diese Weise würde mir dasIch in jedem Momente verschwinden und wieder neu wer-den; zu jeder neuen Vorstellung würde ein neues Ich ent-stehen; und Ich würde nie etwas Anderes bedeuten, alsNichtding.",
+    "terms_used": [
+      "آگاهی",
+      "خودآگاهی",
+      "بازنمود",
+      "مؤلفه",
+      "نیستی"
+    ],
+    "review_notes": "اصلاح «عدمِ شیء» به «نیستی» مطابق واژه‌نامه برای Nichtding/Nichts و استفاده از «مؤلفه» برای das Moment."
   },
   {
     "id": "FSW2-p00847",
@@ -14029,8 +14170,22 @@
     "work": "FSW2",
     "edition_ref": "S. 244",
     "de": "Dieses zerstreute Selbstbewusstseyn wird nun durch dasDenken, durch das blosse Denken, sage ich, in der Einheitdes — erdichteten Vermögens vorzustellen, zusammengefasst.Alle Vorstellungen, die von dem unmittelbaren Bewusstseynmeines Vorstellens begleitet werden, sollen, zufolge dieser Er-dichtung, aus Einem und demselben Vermögen, das in Einemund demselben Wesen ruht, hervorgehen; und so erst entstehtmir der Gedanke von Identität und Persönlichkeit meines Ichund von einer wirkenden und reellen Kraft dieser Person;nothwendig eine blosse Erdichtung, da jenes Vermögen undjenes Wesen selbst nur erdichtet ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این خودآگاهیِ پراکنده اکنون از راهِ تفکر، از راهِ صرفِ تفکر، می‌گویم، در وحدتِ قوهٔ برساختهٔ بازنمودن گرد آورده می‌شود. همهٔ بازنمودهایی که با آگاهیِ بلاواسطهٔ بازنمودنِ من همراهی می‌شوند، به اقتضای این برساختهٔ نظری، باید از یک و همان قوه، که در یک و همان ذات استقرار دارد، برآیند؛ و بدین‌سان تازه اندیشهٔ این‌همانی و شخص‌بودگیِ منِ خویش و نیز اندیشهٔ نیرویی فاعله و واقعی از این شخص برای من پدید می‌آید؛ ناگزیر برساخته‌ای نظری محض، چرا که آن قوه و آن ذاتِ خود تنها برساخته‌ای نظری است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses zerstreute Selbstbewusstseyn wird nun durch dasDenken, durch das blosse Denken, sage ich, in der Einheitdes — erdichteten Vermögens vorzustellen, zusammengefasst.Alle Vorstellungen, die von dem unmittelbaren Bewusstseinmeines Vorstellens begleitet werden, sollen, zufolge dieser Er-dichtung, aus Einem und demselben Vermögen, das in Einemund demselben Wesen ruht, hervorgehen; und so erst entstehtmir der Gedanke von Identität und Persönlichkeit meines Ichund von einer wirkenden und reellen Kraft dieser Person;nothwendig eine blosse Erdichtung, da jenes Vermögen undjenes Wesen selbst nur erdichtet ist.",
+    "terms_used": [
+      "خودآگاهی",
+      "وحدت",
+      "قوه",
+      "بازنمودن",
+      "بازنمود",
+      "ذات",
+      "این‌همانی",
+      "شخص‌بودگی",
+      "من",
+      "برساختهٔ نظری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00848",
@@ -14038,8 +14193,11 @@
     "work": "FSW2",
     "edition_ref": "S. 244",
     "de": "D. G. Du folgerst richtig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. تو به درستی استنتاج می‌کنی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Du folgerst richtig.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00849",
@@ -14047,8 +14205,17 @@
     "work": "FSW2",
     "edition_ref": "S. 244",
     "de": "Ich. Und du hast deine Freude daran? — Ich kann so-nach wohl sagen: es wird gedacht — doch: kaum kann ich 172 Die Bestimmung des Menschen. 245 auch dies sagen — also, vorsichtiger, es erscheint der Gedanke:dass ich empfinde, anschaue, denke; keinesweges aber: ichempfinde, schaue an, denke. Nur das erstere ist Factum; daszweite ist hinzu erdichtet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. و تو از این لذت می‌بری؟ — من پس به حق می‌توانم بگویم: اندیشیده می‌شود — با این حال: به سختی می‌توانم این را هم بگویم — پس، با احتیاط بیشتر، اندیشه پدیدار می‌شود که: من حس می‌کنم، شهود می‌کنم، می‌اندیشم؛ اما به هیچ وجه: من حس می‌کنم، شهود می‌کنم، می‌اندیشم. تنها موردِ نخست واقعیت است؛ موردِ دوم افزوده و برساخته شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Und du hast deine Freude daran? — Ich kann so-nach wohl sagen: es wird gedacht — doch: kaum kann ich 172 Die Bestimmung des Menschen. 245 auch dies sagen — also, vorsichtiger, es erscheint der Gedanke:dass ich empfinde, anschaue, denke; keinesweges aber: ichempfinde, schaue an, denke. Nur das erstere ist Factum; daszweite ist hinzu erdichtet.",
+    "terms_used": [
+      "من",
+      "اندیشه",
+      "شهود",
+      "واقعیت",
+      "برساخته"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00850",
@@ -14056,8 +14223,11 @@
     "work": "FSW2",
     "edition_ref": "S. 245",
     "de": "D. G. Wohl ausgedrückt!",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. چه نیکو بیان کردی!",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Wohl ausgedrückt!",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00851",
@@ -14065,8 +14235,19 @@
     "work": "FSW2",
     "edition_ref": "S. 245",
     "de": "Ich. Es giebt überall kein Dauerndes, weder ausser mir,noch in mir, sondern nur einen unaufhörlichen Wechsel. Ichweiss überall von keinem Seyn, und auch nicht von meinemeigenen. Es ist kein Seyn. — Ich selbst weiss überhaupt nicht,und bin nicht. Bilder sind: sie sind das Einzige, was da ist,und sie wissen von sich, nach Weise der Bilder: — Bilder, dievorüberschweben, ohne dass etwas sey, dem sie vorüberschwe-ben; die durch Bilder von den Bildern zusammenhängen, Bil-der, ohne etwas in ihnen Abgebildetes, ohne Bedeutung undZweck. Ich selbst bin eins dieser Bilder; ja, ich bin selbstdies nicht, sondern nur ein verworrenes Bild von den Bildern.— Alle Realität verwandelt sich in einen wunderbaren Traum,ohne ein Leben, von welchem geträumt wird, und ohne einenGeist, dem da träumt; in einen Traum, der in einem Traumevon sich selbst zusammenhängt. Das Anschauen ist der Traum;das Denken, — die Quelle alles Seyns und aller Realität, dieich mir einbilde, meines Seyns, meiner Kraft, meiner Zwecke,— ist der Traum von jenem Traume.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. در همه جا هیچ چیزِ پایداری وجود ندارد، نه در خارج از من و نه در درونِ من، بلکه تنها تغییری بی‌وقفه هست. من در همه جا از هیچ هستی‌ای آگاه نیستم، و همچنین از هستیِ خودم نیز آگاه نیستم. هیچ هستی‌ای در کار نیست. — خودِ من اصلاً آگاه نیستم، و نیستم. تصاویر وجود دارند: آن‌ها تنها چیزهایی هستند که حضور دارند، و به شیوهٔ تصاویر از خود آگاهند: — تصاویری که در گذرند، بدون آنکه چیزی وجود داشته باشد که از آن عبور کنند؛ تصاویری که از طریقِ تصاویر به یکدیگر پیوسته‌اند، تصاویری بدون هیچ‌گونه امر تصویرشده‌ای در درونِ خود، بدون معنا و غایت. خودِ من یکی از این تصاویرم؛ آری، حتی من خود نیز این نیستم، بلکه تنها تصویری آشفته از تصاویرم. — همهٔ واقعیت به خوابی شگفت‌انگیز تبدیل می‌شود، بدون زندگی‌ای که در آن رؤیا دیده شود، و بدون روحی که در آن رؤیا ببیند؛ به خوابی که در درونِ رؤیایی از خودش به هم پیوسته است. شهود همان خواب است؛ تفکر، — یعنی سرچشمهٔ هرگونه هستی و هرگونه واقعیتی که من در خیال خود می‌آورم، [سرچشمه‌ی] هستیِ من، نیروی من، غایاتِ من، — رؤیای آن رؤیاست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Es giebt überall kein Dauerndes, weder ausser mir,noch in mir, sondern nur einen unaufhörlichen Wechsel. Ichweiss überall von keinem Sein, und auch nicht von meinemeigenen. Es ist kein Sein. — Ich selbst weiss überhaupt nicht,und bin nicht. Bilder sind: sie sind das Einzige, was da ist,und sie wissen von sich, nach Weise der Bilder: — Bilder, dievorüberschweben, ohne dass etwas sey, dem sie vorüberschwe-ben; die durch Bilder von den Bildern zusammenhängen, Bil-der, ohne etwas in ihnen Abgebildetes, ohne Bedeutung undZweck. Ich selbst bin eins dieser Bilder; ja, ich bin selbstdies nicht, sondern nur ein verworrenes Bild von den Bildern.— Alle Realität verwandelt sich in einen wunderbaren Traum,ohne ein Leben, von welchem geträumt wird, und ohne einenGeist, dem da träumt; in einen Traum, der in einem Traumevon sich selbst zusammenhängt. Das Anschauen ist der Traum;das Denken, — die Quelle alles Seins und aller Realität, dieich mir einbilde, meines Seins, meiner Kraft, meiner Zwecke,— ist der Traum von jenem Traume.",
+    "terms_used": [
+      "هستی",
+      "من",
+      "آگاه",
+      "تصاویر",
+      "واقعیت",
+      "شهود",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00852",
@@ -14074,8 +14255,13 @@
     "work": "FSW2",
     "edition_ref": "S. 245",
     "de": "D. G. Du hast alles sehr gut gefasst. Bediene dich immerder schneidendsten Ausdrücke und Wendungen, um dieses Re-sultat verhasst zu machen, wenn du dich ihm nur unterwerfenmusst. Und dies musst du. Du hast klar eingesehen, dasses nun einmal nicht anders ist. Oder — möchtest du etwadein Geständniss zurücknehmen, und diese Zurücknahme mitGründen rechtfertigen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. تو همه چیز را بسیار نیکو دریافته‌ای. پیوسته از برنده‌ترین تعابیر و رویکردها بهره بگیر تا این نتیجه را منفور سازی، مشروط بر اینکه ناچار شوی تن به تسلیم در برابر آن بدهی. و تو ناچاری. تو به روشنی دريافته‌ای که کار به گونه‌ای دیگر نیست. یا — آیا می‌خواهی اعترافِ خود را پس بگیری، و این پس‌گرفتن را با دلایلی توجیه کنی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Du hast alles sehr gut gefasst. Bediene dich immerder schneidendsten Ausdrücke und Wendungen, um dieses Re-sultat verhasst zu machen, wenn du dich ihm nur unterwerfenmusst. Und dies musst du. Du hast klar eingesehen, dasses nun einmal nicht anders ist. Oder — möchtest du etwadein Geständniss zurücknehmen, und diese Zurücknahme mitGründen rechtfertigen?",
+    "terms_used": [
+      "دریافته‌ای"
+    ],
+    "review_notes": "اصلاح املای واژه دریافتن"
   },
   {
     "id": "FSW2-p00853",
@@ -14083,8 +14269,15 @@
     "work": "FSW2",
     "edition_ref": "S. 245",
     "de": "Ich. Keinesweges. Ich habe eingesehen, und sehe klarein, dass es so ist; ich kann es nur nicht glauben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. به هیچ وجه. من دريافته‌ام، و به روشنی دريافته‌ام که چنین است؛ تنها نمی‌توانم آن را باور کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Keinesweges. Ich habe eingesehen, und sehe klarein, dass es so ist; ich kann es nur nicht glauben.",
+    "terms_used": [
+      "من",
+      "دريافته‌ام",
+      "باور کنم"
+    ],
+    "review_notes": "اصلاح املای واژه دریافتن"
   },
   {
     "id": "FSW2-p00854",
@@ -14092,8 +14285,14 @@
     "work": "FSW2",
     "edition_ref": "S. 245",
     "de": "D. G. Du siehst es ein; und kannst es nur nicht glauben?Das ist ein anderes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. تو آن را دريافته‌ای؛ و تنها نمی‌توانی آن را باور کنی؟ این مقولهٔ دیگری است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Du siehst es ein; und kannst es nur nicht glauben?Das ist ein anderes.",
+    "terms_used": [
+      "دريافته‌ای",
+      "مقوله"
+    ],
+    "review_notes": "اصلاح املای واژه دریافتن"
   },
   {
     "id": "FSW2-p00855",
@@ -14101,8 +14300,14 @@
     "work": "FSW2",
     "edition_ref": "S. 245",
     "de": "Ich. Du bist ein ruchloser Geist: deine Erkenntniss selbstist Ruchlosigkeit und stammt aus Ruchlosigkeit, und ich kannes dir nicht danken, dass du mich auf diesen Weg gebracht hast.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من. تو روحی گناه‌کار و بی‌باک هستی: شناخت خودِ تو نیز بی‌باکی است و از بی‌باکی سرچشمه می‌گیرد، و من نمی‌توانم از تو سپاسگزار باشم که مرا در این راه قرار داده‌ای.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich. Du bist ein ruchloser Geist: deine Erkenntniss selbstist Ruchlosigkeit und stammt aus Ruchlosigkeit, und ich kannes dir nicht danken, dass du mich auf diesen Weg gebracht hast.",
+    "terms_used": [
+      "من",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00856",
@@ -14110,8 +14315,14 @@
     "work": "FSW2",
     "edition_ref": "S. 246",
     "de": "D. G. Kurzsichtiger! Das nennen deines Gleichen Ruch-losigkeit, wenn man sich getraut, zu sehen, was da ist, undso weit sieht, als sie selbst; und dann auch noch weiter. —Ich habe dich nach Wohlgefallen die Resultate unserer Unter-suchung ziehen, auseinandersetzen, in gehässige Ausdrückefassen lassen. Glaubtest du denn, dass diese Resultate mirweniger bekannt wären, und dass ich nicht so wohl begriffe,als du, wie durch jene Grundsätze alle Realität durchaus ver-nichtet, und in einen Traum verwandelt würde? Hast du michdenn für einen blinden Verehrer und Lobredner dieses Systems,als vollständigen Systems des menschlichen Geistes, gehalten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. گ. کوته‌نظر! همتایانت این را بی‌باکی می‌نامند، هنگامی که آدم جرئت کند ببیند آنچه را که آنجا هست، و به اندازه‌ی خودِ آنان ببیند؛ و سپس حتا فراتر از آن. — من با کمال میل گذاشتم نتایج بررسی ما استخراج شود، تبیین گردد، و به عباراتی کینه‌توزانه درآید. آیا پس گمان می‌کردی که این نتایج برای من کمتر شناخته‌شده است، و اینکه من به اندازه‌ی تو درک نمی‌کنم که چگونه از طریق آن اصول، همه‌ی واقعیت به تمام و کمال نابود می‌شود و به رؤیا تبدیل می‌گردد؟ آیا پس مرا ستایشگر و مداح کورِ این سیستم، به عنوان سیستم کاملی از روح انسانی، پنداشته بودی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. G. Kurzsichtiger! Das nennen deines Gleichen Ruch-losigkeit, wenn man sich getraut, zu sehen, was da ist, undso weit sieht, als sie selbst; und dann auch noch weiter. —Ich habe dich nach Wohlgefallen die Resultate unserer Unter-suchung ziehen, auseinandersetzen, in gehässige Ausdrückefassen lassen. Glaubtest du denn, dass diese Resultate mirweniger bekannt wären, und dass ich nicht so wohl begriffe,als du, wie durch jene Grundsätze alle Realität durchaus ver-nichtet, und in einen Traum verwandelt würde? Hast du michdenn für einen blinden Verehrer und Lobredner dieses Systems,als vollständigen Systems des menschlichen Geistes, gehalten?",
+    "terms_used": [
+      "واقعیت",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00857",
@@ -14119,8 +14330,13 @@
     "work": "FSW2",
     "edition_ref": "S. 246",
     "de": "Du wolltest wissen, und hattest dafür einen sehr falschenWeg eingeschlagen; du suchtest das Wissen da, wohin keinWissen reicht, und hattest dich schon überredet, etwas einzu-sehen, das gegen das innere Wesen aller Einsicht streitet. Ichfand dich in diesem Zustande. Ich wollte dich von deinemfalschen Wissen befreien; keinesweges aber dir das wahrebeibringen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تو می‌خواستی بشناسی، و برای این کار راه بسیار خطایی را در پیش گرفته بودی؛ تو شناخت را در آنجا می‌جستی که هیچ شناختی به آن نمی‌رسد، و پیش‌تر خود را متقاعد کرده بودی که چیزی را درک می‌کنی که بر ضد ذات درونی همه‌ی بینش‌ها ستیز می‌کند. من تو را در این وضعیت یافتم. می‌خواستم تو را از شناخت خطایت آزاد کنم؛ اما به هیچ وجه نمی‌خواستم شناخت درست را به تو بیاموزم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Du wolltest wissen, und hattest dafür einen sehr falschenWeg eingeschlagen; du suchtest das Wissen da, wohin keinWissen reicht, und hattest dich schon überredet, etwas einzu-sehen, das gegen das innere Wesen aller Einsicht streitet. Ichfand dich in diesem Zustande. Ich wollte dich von deinemfalschen Wissen befreien; keinesweges aber dir das wahrebeibringen.",
+    "terms_used": [
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00858",
@@ -14128,8 +14344,15 @@
     "work": "FSW2",
     "edition_ref": "S. 246",
     "de": "Du wolltest wissen von deinem Wissen. Wunderst dudich, dass du auf diesem Wege auch nichts weiter erfuhrst,als — wovon du wissen wolltest, von deinem Wissen selbst;und möchtest du, dass es anders sey? Was durch das Wis-sen, und aus dem Wissen entsteht, ist nur ein Wissen. AllesWissen aber ist nur Abbildung, und es wird in ihm immeretwas gefordert, das dem Bilde entspreche. Diese Forderungkann durch kein Wissen befriedigt werden; und ein Systemdes Wissens ist nothwendig ein System blosser Bilder, ohnealle Realität, Bedeutung und Zweck. Hast du etwas Andereserwartet? Willst du das innere Wesen deines Geistes än-dern, und deinem Wissen anmuthen mehr zu seyn, denn einWissen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "تو می‌خواستی از شناخت خودت، شناخت حاصل کنی. آیا تعجب می‌کنی که در این راه نیز چیزی بیشتر از این نیافتی — که از چه چیزی می‌خواستی شناخت داشته باشی، یعنی از خودِ شناختت؛ و آیا می‌خواستی که جور دیگری باشد؟ آنچه از طریق شناخت و از شناخت پدید می‌آید، فقط یک شناخت است. اما همه‌ی شناخت صرفاً بازنمایی است، و در آن همواره چیزی مطالبه می‌شود که با تصویر مطابقت داشته باشد. این مطالبه توسط هیچ شناختی برآورده نمی‌شود؛ و سیستم شناخت ناگزیر سیستمی از تصاویر صرف است، بدون هرگونه واقعیت، معنا و غایتی. آیا چیز دیگری انتظار داشتی؟ آیا می‌خواستی ذات درونی روح خود را تغییر دهی و از شناخت خود توقع داشته باشی که چیزی بیش از یک شناخت باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Du wolltest wissen von deinem Wissen. Wunderst dudich, dass du auf diesem Wege auch nichts weiter erfuhrst,als — wovon du wissen wolltest, von deinem Wissen selbst;und möchtest du, dass es anders sey? Was durch das Wis-sen, und aus dem Wissen entsteht, ist nur ein Wissen. AllesWissen aber ist nur Abbildung, und es wird in ihm immeretwas gefordert, das dem Bilde entspreche. Diese Forderungkann durch kein Wissen befriedigt werden; und ein Systemdes Wissens ist nothwendig ein System blosser Bilder, ohnealle Realität, Bedeutung und Zweck. Hast du etwas Andereserwartet? Willst du das innere Wesen deines Geistes än-dern, und deinem Wissen anmuthen mehr zu seyn, denn einWissen?",
+    "terms_used": [
+      "واقعیت",
+      "ذات",
+      "روح"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00859",
@@ -14137,8 +14360,15 @@
     "work": "FSW2",
     "edition_ref": "S. 246",
     "de": "Die Realität, die du schon erblickt zu haben glaubtest, eineunabhängig von dir vorhandene Sinnenwelt, deren Sklav duzu werden fürchtetest, ist dir verschwunden; denn diese ganzeSinnenwelt entsteht nur durch das Wissen, und ist selbst un-ser Wissen; aber Wissen ist nicht Realität, eben darum, weiles Wissen ist. Du hast die Täuschung eingesehen, und kannst, ohne deine bessere Einsicht zu verläugnen, dich nie derselbenwieder hingeben. Und dies ist denn das einige Verdienst, dasich an dem Systeme, das wir soeben mit einander gefunden,rühme: es zerstört und vernichtet den Irrthum. Wahrheit ge-ben kann es nicht; denn es ist in sich selbst absolut leer.Nun suchst du denn doch etwas, ausser dem blossen Bildeliegendes Reelles — mit deinem guten Rechte, wie ich wohlweiss — und eine andere Realität, als die soeben vernichtete,wie ich gleichfalls weiss. Aber du würdest dich vergebensbemühen, sie durch dein Wissen, und aus deinem Wissen zuerschaffen, und mit deiner Erkenntniss zu umfassen. Hast dukein anderes Organ, sie zu ergreifen, so wirst du sie nimmerfinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "واقعیتی که گمان می‌کردی پیش‌تر دیده‌ای، یعنی جهان حسیِ موجودِ مستقل از تو که از برده‌ی آن شدن بیم داشتی، از برابر تو ناپدید شده است؛ زیرا این سراسر جهان حسی تنها از طریق شناخت پدید می‌آید، و خود همان شناختِ ماست؛ اما شناخت واقعیت نیست، درست به همین دلیل که شناخت است. تو فریب را درک کرده‌ای، و بدون انکار کردن بینش بهتر خود، هرگز نمی‌توانی دوباره خود را تسلیم آن سازی. و این همان تنها مزیتی است که من در سیستمی که هم‌اکنون با یکدیگر یافته‌ایم، ستایش می‌کنم: این سیستم خطا را تخریب و نابود می‌کند. بخشیدن حقیقت از عهده‌ی آن ساخته نیست؛ زیرا در ذات خود کاملاً تهی است. حالا پس تو با این وجود چیزی را می‌جویی که فراتر از تصویرِ صرف قرار دارد و واقعی است — با حق مشروع خود، همان‌طور که من به خوبی می‌دانم — و واقعیتی دیگر را می‌جویی، متفاوت از آنچه هم‌اکنون نابود شد، چنان‌که من نیز به همان سان می‌دانم. اما بیهوده تلاش خواهی کرد که آن را از طریق شناخت خود و به مدد شناخت خود پدید آوری و در چنگ شناخت خود بگیری. اگر اندام‌واره‌ای دیگر برای درک آن نداری، هرگز آن را نخواهی یافت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Realität, die du schon erblickt zu haben glaubtest, eineunabhängig von dir vorhandene Sinnenwelt, deren Sklav duzu werden fürchtetest, ist dir verschwunden; denn diese ganzeSinnenwelt entsteht nur durch das Wissen, und ist selbst un-ser Wissen; aber Wissen ist nicht Realität, eben darum, weiles Wissen ist. Du hast die Täuschung eingesehen, und kannst, ohne deine bessere Einsicht zu verläugnen, dich nie derselbenwieder hingeben. Und dies ist denn das einige Verdienst, dasich an dem Systeme, das wir soeben mit einander gefunden,rühme: es zerstört und vernichtet den Irrthum. Wahrheit ge-ben kann es nicht; denn es ist in sich selbst absolut leer.Nun suchst du denn doch etwas, ausser dem bloßen Bildeliegendes Reelles — mit deinem guten Rechte, wie ich wohlweiss — und eine andere Realität, als die soeben vernichtete,wie ich gleichfalls weiss. Aber du würdest dich vergebensbemühen, sie durch dein Wissen, und aus deinem Wissen zuerschaffen, und mit deiner Erkenntniss zu umfassen. Hast dukein anderes Organ, sie zu ergreifen, so wirst du sie nimmerfinden.",
+    "terms_used": [
+      "واقعیت",
+      "حق",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00860",
@@ -14146,8 +14376,11 @@
     "work": "FSW2",
     "edition_ref": "S. 247",
     "de": "Aber du hast ein solches Organ. Belebe es nur, und er-wärme es; und du wirst zur vollkommensten Ruhe gelangen.Ich lasse dich mit dir selbst allein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما تو چنین اندام‌واره‌ای داری. فقط آن را زنده کن و گرمی ببخش؛ و به کامل‌ترین آرامش دست خواهی یافت. من تو را با خودت تنها می‌گذارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber du hast ein solches Organ. Belebe es nur, und er-wärme es; und du wirst zur vollkommensten Ruhe gelangen.Ich lasse dich mit dir selbst allein.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00861",
@@ -14155,8 +14388,14 @@
     "work": "FSW2",
     "edition_ref": "S. 248",
     "de": "Deine Unterredung hat mich niedergeschmettert, furchtba-rer Geist. Aber du verweisest mich an mich selbst. Und waswäre ich auch, wenn irgend etwas ausser mir mich unwieder-bringlich niederschlagen könnte? Ich werde, o ich werde sicher deinem Rathe folgen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفتگوی تو مرا در هم کوفت، ای روح هولناک. اما تو مرا به خودم ارجاع می‌دهی. و اگر چیزی بیرون از من توان آن را داشت که مرا به شکلی برگشت‌ناپذیر در هم بشکند، اصلاً چه می‌بودم؟ من، آه، من قطعاً از پند تو پیروی خواهم کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Deine Unterredung hat mich niedergeschmettert, furchtba-rer Geist. Aber du verweisest mich an mich selbst. Und waswäre ich auch, wenn irgend etwas ausser mir mich unwieder-bringlich niederschlagen könnte? Ich werde, o ich werde sicher deinem Rathe folgen.",
+    "terms_used": [
+      "روح",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00862",
@@ -14164,8 +14403,14 @@
     "work": "FSW2",
     "edition_ref": "S. 248",
     "de": "Was suchest du doch, mein klagendes Herz? Was ist es,das dich gegen ein Lehrgebäude empört, dem mein Verstandnicht die geringste Einrede entgegensetzen kann?",
-    "fa": "",
-    "status": "pending"
+    "fa": "راستی چه می‌جویی، ای قلب نالان من؟ چیست آن چیزی که علیه نظامی فکری شورش می‌کند که فاهمه‌ام نمی‌تواند کوچک‌ترین ایرادی بر آن وارد سازد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Was suchest du doch, mein klagendes Herz? Was ist es,das dich gegen ein Lehrgebäude empört, dem mein Verstandnicht die geringste Einrede entgegensetzen kann?",
+    "terms_used": [
+      "من",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00863",
