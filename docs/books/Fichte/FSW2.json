@@ -19155,8 +19155,16 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. L. Ohne Zweifel; und ich habe wirklich und in derThat, als ich deine obige Frage, ob ich mich selbst vom Bucheunterscheide, beantwortete, auf nichts weiter reflectirt, als aufdas letztere.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. بدون تردید؛ و من واقعاً و حقیقتاً، هنگامی که به پرسش پیشین تو دربارهٔ اینکه آیا من خودم را از کتاب تمیز می‌دهم پاسخ دادم، بر هیچ چیز دیگری بازتاب نکردم، مگر بر همین امرِ مؤخر.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Ohne Zweifel; und ich habe wirklich und in derThat, als ich deine obige Frage, ob ich mich selbst vom Bucheunterscheide, beantwortete, auf nichts weiter reflectirt, als aufdas letztere.",
+    "terms_used": [
+      "reflectiren",
+      "Gegenstand",
+      "Denkenden",
+      "Gedachten"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01165",
@@ -19164,8 +19172,14 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. A. Du unterscheidest sonach jeden Gegenstand vondir, dem Denkenden, und es giebt für dich keinen Gegenstand,ausser durch, und vermittelst dieser Untersuchung?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. پس تو هر ابژه‌ای را از خودت، یعنی از آنِ امرِ اندیشنده، تمیز می‌دهی، و هیچ ابژه‌ای برای تو وجود ندارد مگر از رهگذر و به واسطهٔ این تمیز دادن؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Du unterscheidest sonach jeden Gegenstand vondir, dem Denkenden, und es giebt für dich keinen Gegenstand,ausser durch, und vermittelst dieser Untersuchung?",
+    "terms_used": [
+      "Gegenstand",
+      "Denkenden"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01166",
@@ -19173,8 +19187,11 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. L. So ist es.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. چنین است.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. So ist es.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01167",
@@ -19182,8 +19199,15 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. A. Jetzt denke dich. Du kannst ohne Zweifel auchhier eines Denkenden und eines Gedachten dir bewusst wer-den. Fällt nun auch hier das Denkende und das Gedachtedir auseinander, soll auch hier beides zweierlei seyn?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اکنون خودت را بیندیش. تو بدون تردید در اینجا نیز می‌توانی از یک امرِ اندیشنده و یک امرِ اندیشیده آگاه شوی. آیا اکنون در اینجا نیز امرِ اندیشنده و امرِ اندیشیده از یکدیگر فاصله می‌گیرند، آیا در اینجا نیز هر دو باید امری دوگانه باشند؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Jetzt denke dich. Du kannst ohne Zweifel auchhier eines Denkenden und eines Gedachten dir bewusst wer-den. Fällt nun auch hier das Denkende und das Gedachtedir auseinander, soll auch hier beides zweierlei seyn?",
+    "terms_used": [
+      "Denkenden",
+      "Gedachten",
+      "bewusst"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01168",
@@ -19191,8 +19215,16 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. L. Nein; eben indem ich mich selbst denke, bin ichja das Denkende, denn sonst dächte ich nicht, und zugleichdas gedacht Werdende, denn sonst dächte ich nicht mich, son-dern etwa einen Gegenstand, wie das Buch.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. نه؛ دقیقاً در همان هنگام که خودم را می‌اندیشم، من همانا امرِ اندیشنده‌ام، چرا که در غیر این صورت نمی‌اندیشیدم، و هم‌زمان امر در حالِ اندیشیده شدن هستم، چرا که در غیر این صورت خودم را نمی‌اندیشیدم، بلکه مثلاً ابژه‌ای چون کتاب را می‌اندیشیدم.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Nein; eben indem ich mich selbst denke, bin ichja das Denkende, denn sonst dächte ich nicht, und zugleichdas gedacht Werdende, denn sonst dächte ich nicht mich, son-dern etwa einen Gegenstand, wie das Buch.",
+    "terms_used": [
+      "Ich",
+      "Denkende",
+      "Gedacht Werdende",
+      "Gegenstand"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01169",
@@ -19200,8 +19232,18 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. A. Nun hast du wohl freilich zunächst dich, d. i. die-ses bestimmte Individuum, diesen Cajus oder Sempronius, oderwie du sonst heissen magst, gedacht. Ohne Zweifel aberkannst du von diesen besonderen Bestimmungen deiner Per-sönlichkeit absehen, so wie du oben von den besonderen Be-stimmungen dieses Buches absehen konntest; und lediglich aufdas Zusammenfallen des Denkenden und Gedachten reflectiren,so wie du oben auf das Auseinanderfallen beider reflectirtest;und du hast es denn auch in diesem Augenblicke, da du mirvon dem Dichdenken erklärtest, dass in demselben Denkendesund Gedachtes dir zusammenfalle, wirklich gethan.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اکنون تو البته در نخستین گام خودت را، یعنی این فردِ معین، این کایوس یا سمپرونیوس، یا هر نام دیگری که داشته باشی، اندیشیده‌ای. اما بدون تردید تو می‌توانی از این تعیّن‌های خاصِ شخصیتِ خود چشم‌پوشی کنی، درستهمان‌طور که در بالا توانستی از تعیّن‌های خاصِ این کتاب چشم‌پوشی کنی؛ و صرفاً بر انطباقِ امرِ اندیشنده و امرِ اندیشیده بازتاب کنی، درستهمان‌طور که در بالا بر فاصله گرفتنِ هر دو از یکدیگر بازتاب می‌کردی؛ و تو در همین لحظه نیز، هنگامی که به من دربارهٔ اندیشیدنِ خودت توضیح دادی که در آن، امرِ اندیشنده و امرِ اندیشیده بر تو منطبق می‌شوند، واقعاً همین کار را کرده‌ای.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Nun hast du wohl freilich zunächst dich, d. i. die-ses bestimmte Individuum, diesen Cajus oder Sempronius, oderwie du sonst heissen magst, gedacht. Ohne Zweifel aberkannst du von diesen besonderen Bestimmungen deiner Per-sönlichkeit absehen, so wie du oben von den besonderen Be-stimmungen dieses Buches absehen konntest; und lediglich aufdas Zusammenfallen des Denkenden und Gedachten reflectiren,so wie du oben auf das Auseinanderfallen beider reflectirtest;und du hast es denn auch in diesem Augenblicke, da du mirvon dem Dichdenken erklärtest, dass in demselben Denkendesund Gedachtes dir zusammenfalle, wirklich gethan.",
+    "terms_used": [
+      "Individuum",
+      "Bestimmungen",
+      "Denkenden",
+      "Gedachten",
+      "reflectiren",
+      "Zusammenfallen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01170",
@@ -19209,8 +19251,20 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "Und so findest du denn in diesem Zusammenfallen dasIch, im Gegensatze des Objects, in dessen Denken Den-kendes und Gedachtes dir auseinanderfällt; sonach den we-sentlichen Charakter des Ich; jenes berüchtigte reine Ich, anwelchem sich die derzeitigen Philosophen seit Jahren die Köpfezerbrochen, es noch immer für eine psychologische, — schreibepsychologische Täuschung erklären, und es unendlich spasshaft gefunden haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و بدین‌سان تو در این انطباق، من را می‌یابی، در تقابل با ابژه، که در اندیشیدنِ به آن، امرِ اندیشنده و امرِ اندیشیده از یکدیگر فاصله می‌گیرند؛ پس در نتیجه، ویژگیِ ذاتیِ من؛ همان منِ استعلاییِ بدنام، که فیلسوفانِ معاصر سال‌هاست بر سرِ آن کَله‌های خود را شکسته‌اند، آن را همچنان خطایی روان‌شناختی، ـ بنویس خطایی روان‌شناختی ـ اعلام کرده‌اند، و آن را بی‌نهایت خنده‌آور یافته‌اند.",
+    "status": "ai_draft",
+    "de_normalized": "Und so findest du denn in diesem Zusammenfallen dasIch, im Gegensatze des Objects, in dessen Denken Den-kendes und Gedachtes dir auseinanderfällt; sonach den we-sentlichen Charakter des Ich; jenes berüchtigte reine Ich, anwelchem sich die derzeitigen Philosophen seit Jahren die Köpfezerbrochen, es noch immer für eine psychologische, — schreibepsychologische Täuschung erklären, und es unendlich spasshaft gefunden haben.",
+    "terms_used": [
+      "Zusammenfallen",
+      "Ich",
+      "Object",
+      "Denkendes",
+      "Gedachtes",
+      "charakter",
+      "reine Ich",
+      "psychologische"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01171",
@@ -19218,8 +19272,16 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. L. Sie mögen wohl geglaubt haben, dass so ein rei-nes Ich, ein zusammenfallendes und in sich zurückgehendesDing, ungefähr wie ein Einlegemesser, ursprünglich im Ge-müthe, so wie das Waffel-Eisen der Formen bei den Kantia-nern, vorgefunden werden sollte; haben eifrig nach diesemEinlegemesser gesucht, und keins gefunden, und schliessen nun,dass diejenigen, die es gesehen haben wollen, sich getäuscht haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. آنان شاید چنین باور داشته‌اند که چنین منِ استعلایی‌ای، چیزی منطبق‌شونده و بازگردنده به درونِ خود، تقریباً همچون یک چاقوی ضامن‌دار، باید به طورِ بدوی در جان، درست همچون قالبِ وافل‌سازیِ نزدِ کانت‌گرایان، یافت شود؛ با اشتیاق به دنبالِ این چاقوی ضامن‌دار گشته‌اند، و هیچ نیافته‌اند، و اکنون نتیجه می‌گیرند که کسانی که خواسته‌اند آن را ببینند، دچار خطا شده‌اند.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Sie mögen wohl geglaubt haben, dass so ein rei-nes Ich, ein zusammenfallendes und in sich zurückgehendesDing, ungefähr wie ein Einlegemesser, ursprünglich im Ge-müthe, so wie das Waffel-Eisen der Formen bei den Kantia-nern, vorgefunden werden sollte; haben eifrig nach diesemEinlegemesser gesucht, und keins gefunden, und schliessen nun,dass diejenigen, die es gesehen haben wollen, sich getäuscht haben.",
+    "terms_used": [
+      "reine Ich",
+      "Ding",
+      "Gemüthe",
+      "Kantianerner"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01172",
@@ -19227,8 +19289,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. A. Es kann wohl seyn. — Wie fandest du denn die-ses Zusammenfallen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. بسیار ممکن است. — پس این هم‌رویدادی را چگونه یافتی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Es kann wohl seyn. — Wie fandest du denn die-ses Zusammenfallen?",
+    "terms_used": [
+      "هم‌رویدادی"
+    ],
+    "review_notes": "اصلاح ترجمه Zusammenfallen برای دقت فلسفی."
   },
   {
     "id": "FSW2-p01173",
@@ -19236,8 +19303,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. L. Indem ich mich selbst dachte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. با اندیشیدن به خویشتنِ خود.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Indem ich mich selbst dachte.",
+    "terms_used": [
+      "خویشتن"
+    ],
+    "review_notes": "اصلاح نحو و رعایت دقیق واژه‌نامه برای Ich."
   },
   {
     "id": "FSW2-p01174",
@@ -19245,8 +19317,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. A. Denken wohl andere Leute sich selbst auch?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا مردمانِ دیگر نیز به خویشتنِ خود می‌اندیشند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Denken wohl andere Leute sich selbst auch?",
+    "terms_used": [
+      "خویشتن"
+    ],
+    "review_notes": "هماهنگی با اصطلاح‌شناسی متن."
   },
   {
     "id": "FSW2-p01175",
@@ -19254,8 +19331,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. L. Falls sie nicht reden, ohne zu denken, ohne Zwei-fel; denn sie reden Alle von sich selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. بی‌شک، اگر بی‌اندیشیدن سخن نگویند؛ زیرا همگی از خویشتن سخن می‌گویند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Falls sie nicht reden, ohne zu denken, ohne Zwei-fel; denn sie reden Alle von sich selbst.",
+    "terms_used": [
+      "خویشتن"
+    ],
+    "review_notes": "اصلاح افتادگی بندهای فرعی و نحو نامتعارف."
   },
   {
     "id": "FSW2-p01176",
@@ -19263,8 +19345,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. A. Verfahren sie wohl bei diesem Denken ihrer selbstebenso, wie du dabei verfährst?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا آنان نیز در این اندیشیدن به خویشتنِ خود، همان‌گونه عمل می‌کنند که تو عمل می‌کنی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Verfahren sie wohl bei diesem Denken ihrer selbstebenso, wie du dabei verfährst?",
+    "terms_used": [
+      "خویشتن"
+    ],
+    "review_notes": "روان‌سازی ترجمه تحت‌اللفظی."
   },
   {
     "id": "FSW2-p01177",
@@ -19272,8 +19359,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. L. Ich glaube, ja.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. یقین بی‌واسطه دارم که چنین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich glaube, ja.",
+    "terms_used": [
+      "یقین بی‌واسطه"
+    ],
+    "review_notes": "رعایت دقیق واژه‌نامه برای Glaube در متن یاکوبی."
   },
   {
     "id": "FSW2-p01178",
@@ -19281,8 +19373,13 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. A. Können sie wohl auch dieses ihr Verfahren beob-achten, wie du soeben das deinige beobachtet hast?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا آنان نیز می‌توانند این شیوهٔ خود را مشاهده کنند، چنان‌که تو همین حالا شیوهٔ خود را مشاهده کردی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Können sie wohl auch dieses ihr Verfahren beob-achten, wie du soeben das deinige beobachtet hast?",
+    "terms_used": [
+      "شیوه"
+    ],
+    "review_notes": "بهبود روانی متن و دقت در واژگان."
   },
   {
     "id": "FSW2-p01179",
@@ -19290,8 +19387,11 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. L. Ich zweifle nicht daran.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. در این تردیدی ندارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich zweifle nicht daran.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01180",
@@ -19299,8 +19399,17 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "D. A. Und wenn sie dieses denn im Sichselbstdenken thun,so werden sie jenes Zusammenfallen gleichfalls finden; wennsie es aber nicht thun, so werden sie es nicht finden: dies istunsere Meinung. Es ist hier nicht von dem Funde eines schonFertigen, sondern von dem Funde eines durch ein freies Den-ken erst zu Erzeugenden die Rede. Die Wissenschaftslehre istnicht Psychologie, welche letztere selbst nichts ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و اگر آن‌ها این کار را در تفکرِ خویش‌محور انجام دهند، آنگاه این انطباق را نیز خواهند یافت؛ اما اگر این کار را نکنند، آن را نخواهند یافت: این است نظر ما. در اینجا سخن از یافتن چیزی ازپیش‌آماده نیست، بلکه سخن از یافتن چیزی است که تازه باید به واسطهٔ یک تفکر آزاد تولید شود. آموزهٔ دانش روان‌شناسی نیست، که دومی خودش هیچ است.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Und wenn sie dieses denn im Sichselbstdenken thun,so werden sie jenes Zusammenfallen gleichfalls finden; wennsie es aber nicht thun, so werden sie es nicht finden: dies istunsere Meinung. Es ist hier nicht von dem Funde eines schonFertigen, sondern von dem Funde eines durch ein freies Den-ken erst zu Erzeugenden die Rede. Die Wissenschaftslehre istnicht Psychologie, welche letztere selbst nichts ist.",
+    "terms_used": [
+      "Sichselbstdenken",
+      "Zusammenfallen",
+      "Wissenschaftslehre",
+      "Psychologie",
+      "Nichts"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01181",
@@ -19308,8 +19417,16 @@
     "work": "FSW2",
     "edition_ref": "S. 365",
     "de": "Jetzt aber wünschte ich von dir eine entscheidende Ant-wort, ob du im Ernste annimmst, dass ich, und andere ver-nünftige Wesen beim Denken ihrer selbst ebenso verfahren 366 Sonnenklarer Bericht an das grössere Publicum 93 wie du, d. h. das Denkende und das Gedachte in diesem Den-ken für Eins halten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون اما از تو پاسخی قاطع می‌خواهم که آیا تو به جد می‌پذیری که من و سایر موجودات عقلانی در تفکر دربارهٔ خودِ خویش نیز دقیقاً به همان سانِ تو عمل می‌کنیم، یعنی در این تفکر، امرِ اندیشنده و امرِ اندیشیده‌شده را یکی می‌دانیم؟",
+    "status": "ai_draft",
+    "de_normalized": "Jetzt aber wünschte ich von dir eine entscheidende Ant-wort, ob du im Ernste annimmst, dass ich, und andere ver-nünftige Wesen beim Denken ihrer selbst ebenso verfahren 366 Sonnenklarer Bericht an das grössere Publicum 93 wie du, d. h. das Denkende und das Gedachte in diesem Den-ken für Eins halten?",
+    "terms_used": [
+      "vernünftige Wesen",
+      "Denken",
+      "das Denkende",
+      "das Gedachte"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01182",
@@ -19317,8 +19434,15 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "D. L. Ich nehme dies nicht bloss an, sondern ich be-haupte es, als durchaus gewiss, und halte eine Ausnahme da-von für schlechthin unmöglich. Der Gedanke Ich kömmt nichtzu Stande, ausser durch dieses Verfahren; und dieses Verfah-ren ist selbst der Gedanke Ich. Jeder sonach, der nur sichdenkt, verfährt ebenso.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. من نه تنها این را می‌پذیرم، بلکه آن را به عنوان امری کاملاً قطعی ادعا می‌کنم و وجود هرگونه استثنایی را برای آن مطلقاً ناممکن می‌دانم. اندیشهٔ من محقق نمی‌شود، مگر به واسطهٔ این روش؛ و خودِ این روش همان اندیشهٔ من است. بنابراین، هر کس که صرفاً به خود می‌اندیشد، دقیقاً به همین سان عمل می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Ich nehme dies nicht bloss an, sondern ich be-haupte es, als durchaus gewiss, und halte eine Ausnahme da-von für schlechthin unmöglich. Der Gedanke Ich kömmt nichtzu Stande, ausser durch dieses Verfahren; und dieses Verfah-ren ist selbst der Gedanke Ich. Jeder sonach, der nur sichdenkt, verfährt ebenso.",
+    "terms_used": [
+      "Ich",
+      "Gedanke",
+      "Verfahren"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01183",
@@ -19326,8 +19450,15 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "D. A. Ich bitte dich, mein Leser, denkst du denn inmeine, und in aller vernünftigen Wesen Seele hinein; oderwenn du selbst das könntest, hast du denn allè vernünftigenWesen übersehen und durchgelaufen, um in ihrer aller Seelenetwas zu behaupten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. از تو خواهش می‌کنم، ای خوانندهٔ من، آیا تو در روانِ من و در روانِ همهٔ موجودات عقلانی نظر می‌افکنی؛ یا اگر خودت توانایی این کار را داشتی، آیا همهٔ موجودات عقلانی را از نظر گذرانده و بررسی کرده‌ای تا بتوانی در روانِ تک‌تک آن‌ها ادعایی را مطرح کنی؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Ich bitte dich, mein Leser, denkst du denn inmeine, und in aller vernünftigen Wesen Seele hinein; oderwenn du selbst das könntest, hast du denn allè vernünftigenWesen übersehen und durchgelaufen, um in ihrer aller Seelenetwas zu behaupten?",
+    "terms_used": [
+      "Leser",
+      "vernünftige Wesen",
+      "Seele"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01184",
@@ -19335,8 +19466,14 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "D. L. Keinesweges; und dennoch kann ich nicht zurück-nehmen, was ich behauptete. Ja, indem ich meiner selbstrecht inne werde, finde ich, dass ich noch mehr behaupte,als das Gesagte — noch überdies behaupte, dass jeder vonsich selbst heraus in Absicht aller Anderen dasselbe behaup-ten muss.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. به هیچ وجه؛ و با این حال نمی‌توانم آنچه را که ادعا کردم پس بگیرم. آری، هنگامی که به درستی به خودِ خویش آگاه می‌شوم، درمی‌یابم که بیش از آنچه گفته شد ادعا می‌کنم ـ و علاوه بر آن ادعا می‌کنم که هر کسی از درونِ خود و با در نظر گرفتن همهٔ دیگران باید همین را ادعا کند.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Keinesweges; und dennoch kann ich nicht zurück-nehmen, was ich behauptete. Ja, indem ich meiner selbstrecht inne werde, finde ich, dass ich noch mehr behaupte,als das Gesagte — noch überdies behaupte, dass jeder vonsich selbst heraus in Absicht aller Anderen dasselbe behaup-ten muss.",
+    "terms_used": [
+      "meiner selbst recht inne werde",
+      "behaupte"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01185",
@@ -19344,8 +19481,13 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "D. A. Und wie magst du zu diesen Behauptungenkommen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و چگونه به این ادعاها دست می‌یابی؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Und wie magst du zu diesen Behauptungenkommen?",
+    "terms_used": [
+      "Behauptungen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01186",
@@ -19353,8 +19495,16 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "D. L. Wenn ich meiner selbst recht inne werde, findeich, dass sich an mein Verfahren unmittelbar die unwidersteh-liche und unabtreibliche Ueberzeugung anknüpft, dass wederich, noch irgend ein vernünftiges Wesen jemals anders werdeverfahren können.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. هنگامی که به درستی به خودِ خویش آگاه می‌شوم، درمی‌یابم که به روشِ من بی‌درنگ این باورِ مقاومت‌ناپذیر و سلب‌ناپذیر پیوند می‌خورد که نه من و نه هیچ موجود عقلانیِ دیگری هرگز نمی‌توانیم به شیوه‌ای دیگر عمل کنیم.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wenn ich meiner selbst recht inne werde, findeich, dass sich an mein Verfahren unmittelbar die unwidersteh-liche und unabtreibliche Ueberzeugung anknüpft, dass wederich, noch irgend ein vernünftiges Wesen jemals anders werdeverfahren können.",
+    "terms_used": [
+      "meiner selbst recht inne werde",
+      "Verfahren",
+      "Ueberzeugung",
+      "vernünftiges Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01187",
@@ -19362,8 +19512,16 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "D. A. Du schreibst sonach durch dieses Verfahren dirund allen vernünftigen Wesen ein Gesetz vor; und hast hieranzugleich ein Beispiel von der oben erwähnten unmittelbarenEvidenz.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. بنابراین تو به واسطهٔ این روش، قانونی را برای خودت و برای همهٔ موجودات عقلانی تجویز می‌کنی؛ و از این طریق هم‌زمان نمونه‌ای از آن بداهت بی‌درنگی که پیش‌تر ذکر شد به دست می‌دهی.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Du schreibst sonach durch dieses Verfahren dirund allen vernünftigen Wesen ein Gesetz vor; und hast hieranzugleich ein Beispiel von der oben erwähnten unmittelbarenEvidenz.",
+    "terms_used": [
+      "Verfahren",
+      "vernünftige Wesen",
+      "Gesetz",
+      "Evidenz"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01188",
@@ -19371,8 +19529,11 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "Jetzt aber zurück zu unserem Vorhaben!",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اکنون به سراغ طرح خود بازگردیم!",
+    "status": "ai_draft",
+    "de_normalized": "Jetzt aber zurück zu unserem Vorhaben!",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01189",
@@ -19380,8 +19541,15 @@
     "work": "FSW2",
     "edition_ref": "S. 366",
     "de": "Diese Grund- und charakteristische Bestimmung des Selbst-bewusstseyns findet der Philosoph noch ausserhalb seiner Wis-senschaft, und unabhängig von ihr. Sie kann in der Wissen-schaft nicht bewiesen werden, und ist überhaupt, als Satz, 96 über das eigentliche Wesen der neuesten Philosophie. 367 keines Beweises fähig. Sie ist unmittelbar klar. Auch alsGrundsatz der Wissenschaftslehre kann sie nicht bewiesen wer-den, ausser durch die That selbst, d. h. dadurch, dass von ihraus die verlangte Ableitung wirklich möglich ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این تعیین‌بخشی بنیادین و مشخصهٔ خودآگاهی را فیلسوف حتی بیرون از آموزهٔ دانش خود و مستقل از آن می‌یابد. این امر در آموزهٔ دانش قابل اثبات نیست و اصلاً به عنوان یک گزاره، قابلیت هیچ اثباتی را ندارد. این امر به‌طور بی‌درنگ روشن است. این امر حتی به عنوان اصل موضوعهٔ آموزهٔ دانش نیز نمی‌تواند اثبات شود، مگر از طریق خودِ عمل، یعنی از این طریق که استنتاجِ مطالبه‌شده از درون آن به‌راستی امکان‌پذیر باشد.",
+    "status": "ai_draft",
+    "de_normalized": "Diese Grund- und charakteristische Bestimmung des Selbst-bewusstseyns findet der Philosoph noch ausserhalb seiner Wis-senschaft, und unabhängig von ihr. Sie kann in der Wissen-schaft nicht bewiesen werden, und ist überhaupt, als Satz, 96 über das eigentliche Wesen der neuesten Philosophie. 367 keines Beweises fähig. Sie ist unmittelbar klar. Auch alsGrundsatz der Wissenschaftslehre kann sie nicht bewiesen wer-den, ausser durch die That selbst, d. h. dadurch, dass von ihraus die verlangte Ableitung wirklich möglich ist.",
+    "terms_used": [
+      "Bestimmung",
+      "Selbstbewusstsein",
+      "Wissenschaftslehre"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01190",
@@ -19389,8 +19557,15 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "In dieser Ableitung wird nun folgendermaassen verfahren:Beim Denken meiner selbst, sagt sich der Wissenschaftslehrer,verfahre ich also, wie wir eben gesehen. Knüpft sich nunetwa an dieses Verfahren ein anderes an, so dass wir einenneuen Grundzug des Bewusstseyns erhielten; und an diesenletzteren vielleicht wieder ein anderes u. s. f., bis wir bei demdurchaus bestimmten Selbstbewusstseyn ankommen: und soeine systematische Ableitung des Ganzen erhalten? —",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون در این استنتاج به ترتیب زیر عمل می‌شود: آموزگارِ آموزهٔ دانش می‌گوید: به هنگام اندیشیدن به خویشتن، من بدین‌سان عمل می‌کنم، همان‌گونه که هم‌اکنون دیدیم. حال آیا به این روش روش دیگری گره می‌خورد، چنان‌که ما ویژگی بنیادین تازه‌ای از آگاهی را به دست آوریم؛ و شاید باز روش دیگری به این ویژگی اخیر گره بخورد و الی آخر، تا آنجا که به خودآگاهی کاملاً معین برسیم: و بدین‌سان استنتاجی نظام‌مند از کل را به دست آوریم؟ —",
+    "status": "ai_draft",
+    "de_normalized": "In dieser Ableitung wird nun folgendermaassen verfahren:Beim Denken meiner selbst, sagt sich der Wissenschaftslehrer,verfahre ich also, wie wir eben gesehen. Knüpft sich nunetwa an dieses Verfahren ein anderes an, so dass wir einenneuen Grundzug des Bewusstseins erhielten; und an diesenletzteren vielleicht wieder ein anderes u. s. f., bis wir bei demdurchaus bestimmten Selbstbewusstseyn ankommen: und soeine systematische Ableitung des Ganzen erhalten? —",
+    "terms_used": [
+      "Wissenschaftslehre",
+      "Bewusstsein",
+      "Selbstbewusstsein"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01191",
@@ -19398,8 +19573,14 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "D. L. Ich verstehe dich abermals nicht. — Ob sich et-was Anderes, ohne Zweifel eine Bestimmung des Bewusstseyns,anknüpfe, fragst du. Wie soll es sich denn anknüpfen, woranund worin? Wenigstens bin ich mir in dem eben vollzogenenDenken keines Anderen bewusst worden, als der Identität desDenkenden und Gedachten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من بار دیگر تو را درک نمی‌کنم. — تو می‌پرسی که آیا چیز دیگری، بدون شک یکی از تعین‌بخش‌های آگاهی، به آن گره می‌خورد یا نه. پس این امر چگونه باید گره بخورد، به چه چیزی و در کجا؟ دست‌کم من در همین اندیشیدنِ به انجام‌رسیده‌ای که داشتم، به هیچ چیز دیگری جز این‌همانیِ اندیشنده و اندیشیده‌شده آگاه نشده‌ام.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Ich verstehe dich abermals nicht. — Ob sich et-was Anderes, ohne Zweifel eine Bestimmung des Bewusstseins,anknüpfe, fragst du. Wie soll es sich denn anknüpfen, woranund worin? Wenigstens bin ich mir in dem eben vollzogenenDenken keines Anderen bewusst worden, als der Identität desDenkenden und Gedachten.",
+    "terms_used": [
+      "Bewusstsein",
+      "Identität"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01192",
@@ -19407,8 +19588,13 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "D. A. Und hast doch, meiner Aufforderung und deinereigenen Bemerkung gemäss, abgesehen von manchem Anderen,das du im Denken deiner selbst zugleich mit dachtest? Diesjedoch solltest du; und dieses Abgesonderte in der Verwir-rung, in welcher es liegt, wieder aufzunehmen, würde dieWissenschaft zu nichts führen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و با وجود این، بنا بر فراخوانِ من و ملاحظهٔ خودِ تو، از بسیاری چیزهای دیگری که به هنگام اندیشیدن به خویشتن در همان دم با آن‌ها می‌اندیشیدی، چشم‌پوشی کرده بودی؟ با وجود این، تو باید چنین می‌کردی؛ و بازآوردنِ این امورِ جداافتاده از اندرونِ این آشفتگی‌ای که در آن قرار دارند، دانش را به هیچ‌کجا رهنمون نخواهد شد.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Und hast doch, meiner Aufforderung und deinereigenen Bemerkung gemäss, abgesehen von manchem Anderen,das du im Denken deiner selbst zugleich mit dachtest? Diesjedoch solltest du; und dieses Abgesonderte in der Verwir-rung, in welcher es liegt, wieder aufzunehmen, würde dieWissenschaft zu nichts führen.",
+    "terms_used": [
+      "Aufforderung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01193",
@@ -19416,8 +19602,11 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "Aber selbst in derjenigen Abstraction, in welcher du deinDenken auffassen solltest, knüpft sich Etwas daran, und duwirst es finden, wenn du nur recht hinsiehst. Erscheint dirz. B. dieses Denken deiner selbst nicht als ein Uebergehenaus einem anderen Zustande in diesen bestimmten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما حتی در همان انتزاعی که باید اندیشهٔ خود را در آن درک می‌کردی، چیزی به آن گره می‌خورد، و اگر تنها به دقت نگاه کنی، آن را خواهی یافت. برای نمونه، آیا این اندیشیدنِ به خویشتن، برای تو به مثابهٔ گذاری از حالتی دیگر به این حالتِ معین جلوه نمی‌کند؟",
+    "status": "ai_draft",
+    "de_normalized": "Aber selbst in derjenigen Abstraction, in welcher du deinDenken auffassen solltest, knüpft sich Etwas daran, und duwirst es finden, wenn du nur recht hinsiehst. Erscheint dirz. B. dieses Denken deiner selbst nicht als ein Uebergehenaus einem anderen Zustande in diesen bestimmten?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01194",
@@ -19425,8 +19614,11 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "D. L. So ist es allerdings.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. قطعاً چنین است.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. So ist es allerdings.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01195",
@@ -19434,8 +19626,11 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "D. A. Glaubst du wohl auch hier, dass es jedem Ande-ren so erscheinen, und dass, wenn er nur recht hinsehen, eres ebenso finden werde?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا در اینجا نیز باور داری که این امر بر هر کس دیگری نیز همین‌گونه جلوه خواهد کرد، و اگر او تنها به دقت نگاه کند، آن را دقیقا به همین شکل خواهد یافت؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Glaubst du wohl auch hier, dass es jedem Ande-ren so erscheinen, und dass, wenn er nur recht hinsehen, eres ebenso finden werde?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01196",
@@ -19443,8 +19638,13 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "D. L. Allerdings glaube ich das, wenn ich meiner rechtinne werde, und muthe es ihnen an. Es ist hier dieselbe un-mittelbare Evidenz, wie oben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. البته که چنین باور دارم، هرگاه به وجدان خود رجوع کنم، و آن را از دیگران نیز توقع دارم. در اینجا همان بداهت بی‌واسطه وجود دارد، همانند آنچه در بالا آمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Allerdings glaube ich das, wenn ich meiner rechtinne werde, und muthe es ihnen an. Es ist hier dieselbe un-mittelbare Evidenz, wie oben.",
+    "terms_used": [
+      "وجدان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01197",
@@ -19452,8 +19652,15 @@
     "work": "FSW2",
     "edition_ref": "S. 367",
     "de": "D. A. Auf dieselbe Weise fügt sich nun an diese Erschei- nung, wenn man nur sie gehörig in das Auge fasst, eine an-dere, und an diese, unter derselben Bedingung eine dritte;und so geht die Wissenschaftslehre Schritt vor Schritt fort, bissie alles Mannigfaltige des Bewusstseyns erschöpft hat, undin das vollkommen abgeleitete bestimmte Selbstbewusstseynsich endigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. به همان شیء، هنگامی که انسان صرفاً آن را به شایستگی مد نظر قرار دهد، پدیدار دیگری به این پدیدار ملحق می‌گردد، و تحت همان شرط، پدیداری سوم به این یکی؛ و بدین‌سان آموزه دانش گام به گام پیش می‌رود، تا زمانی که تمام کثرتِ آگاهی را به فرجام رساند، و در خودآگاهیِ تماماً مشتق‌شده و معین به پایان رسد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Auf dieselbe Weise fügt sich nun an diese Erschei- nung, wenn man nur sie gehörig in das Auge fasst, eine an-dere, und an diese, unter derselben Bedingung eine dritte;und so geht die Wissenschaftslehre Schritt vor Schritt fort, bissie alles Mannigfaltige des Bewusstseins erschöpft hat, undin das vollkommen abgeleitete bestimmte Selbstbewusstseynsich endigt.",
+    "terms_used": [
+      "آموزه دانش",
+      "آگاهی",
+      "خودآگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01198",
@@ -19461,8 +19668,14 @@
     "work": "FSW2",
     "edition_ref": "S. 368",
     "de": "Und so ist es in einer gewissen Rücksicht der Wissen-schaftslehrer selbst, der sein System des Bewusstseyns er-zeugt; das doch in einer anderen Rücksicht wiederum sichselbst erzeugt. Der erstere nemlich giebt die Veranlassungund Bedingung des Selbsterzeugens her. Indem er aber denktund construirt, was er beabsichtigte, entsteht ihm etwas An-deres, das er keinesweges beabsichtigte, schlechthin nothwen-dig, und begleitet von der evidenten Ueberzeugung, dass esallen vernünftigen Wesen ebenso entstehen müsse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و بدین‌سان، از یک منظر، این خود آموزگار آموزه دانش است که نظام آگاهیِ خویش را تولید می‌کند؛ نظامی که از منظری دیگر، به نوبه خود، خویشتن را تولید می‌کند. به این معنا که اولی، انگیزه و شرطِ خودتولیدگری را فراهم می‌سازد. اما در حالی که او آنچه را قصد کرده بود، می‌اندیشد و ساختاربندی می‌کند، چیزی دیگر برایش پدید می‌آید که به هیچ وجه آن را قصد نکرده بود، بلکه کاملاً ضروری است، و با این باورِ بدیهی همراه است که این امر باید برای تمامی موجودات عقلانی نیز به همین نحو پدید آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Und so ist es in einer gewissen Rücksicht der Wissen-schaftslehrer selbst, der sein System des Bewusstseins er-zeugt; das doch in einer anderen Rücksicht wiederum sichselbst erzeugt. Der erstere nemlich giebt die Veranlassungund Bedingung des Selbsterzeugens her. Indem er aber denktund construirt, was er beabsichtigte, entsteht ihm etwas An-deres, das er keinesweges beabsichtigte, schlechthin nothwen-dig, und begleitet von der evidenten Ueberzeugung, dass esallen vernünftigen Wesen ebenso entstehen müsse.",
+    "terms_used": [
+      "آموزه دانش",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01199",
@@ -19470,8 +19683,15 @@
     "work": "FSW2",
     "edition_ref": "S. 368",
     "de": "Nur den Ursprung und das erste Glied seiner Kette er-zeugt der Wissenschaftslehrer mit absoluter Freiheit. Von die-sem Ursprunge aus wird er geleitet; nicht aber getrieben.Jedes neue Glied, das ihm in der Construction des vorherge-gangenen entsteht, hat er mit Freiheit wiederum besonders zuconstruiren, und es wird sodann an dasselbe abermals einneues sich anschliessen, mit dem er verfahren wird, wie mitdem vorhergehenden; und auf diese Weise kommt ihm seinSystem allmählig zu Stande. Hier sonach, in diesem Anknü-pfen eines Mannigfaltigen an das andere, äussern sich die Ge-setze des Bewusstseyns, über welche du Frage erhobest. Umdas Auffassen derselben ist es ihm zuletzt nicht einmal zuthun, sondern lediglich um ihr Resultat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آموزگار آموزه دانش تنها منشا و نخستین حلقه زنجیره خویش را با آزادی مطلق تولید می‌کند. از این منشا به بعد، او هدایت می‌شود؛ اما رانده نمی‌شود. هر حلقه جدیدی که در ساختاربندیِ حلقه پیشین برای او پدید می‌آید، باید بار دیگر به طور خاص و با آزادی ساختاربندی کند، و سپس حلقه جدیدی به آن متصل خواهد شد که با آن نیز همچون حلقه پیشین رفتار خواهد کرد؛ و از این طریق نظام او به تدریج تحقق می‌یابد. بنابراین در اینجا، در همین پیوند دادنِ تکثرها به یکدیگر است که قوانین آگاهی —که درباره‌شان پرسش طرح کردی— بروز می‌یابند. هدف او در نهایت حتی درک کردنِ این قوانین نیست، بلکه صرفاً دستیابی به نتیجه آن‌هاست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nur den Ursprung und das erste Glied seiner Kette er-zeugt der Wissenschaftslehrer mit absoluter Freiheit. Von die-sem Ursprunge aus wird er geleitet; nicht aber getrieben.Jedes neue Glied, das ihm in der Construction des vorherge-gangenen entsteht, hat er mit Freiheit wiederum besonders zuconstruiren, und es wird sodann an dasselbe abermals einneues sich anschliessen, mit dem er verfahren wird, wie mitdem vorhergehenden; und auf diese Weise kommt ihm seinSystem allmählig zu Stande. Hier sonach, in diesem Anknü-pfen eines Mannigfaltigen an das andere, äussern sich die Ge-setze des Bewusstseins, über welche du Frage erhobest. Umdas Auffassen derselben ist es ihm zuletzt nicht einmal zuthun, sondern lediglich um ihr Resultat.",
+    "terms_used": [
+      "آموزه دانش",
+      "آگاهی",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01200",
@@ -19479,8 +19699,13 @@
     "work": "FSW2",
     "edition_ref": "S. 368",
     "de": "D. L. Ich erinnere mich gehört zu haben, dass man euchvorrückt: euer System wäre wohl richtig und consequent,wenn man euch euren Grundsatz zugäbe. Was hat es wohlmit diesem Vorwurfe für eine Bewandtniss?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. به خاطر دارم شنیده باشم که به شما ایراد می‌گیرند: نظام شما درست و پی‌گیر است، به شرط آنکه اصل بنیادین شما پذیرفته شود. این ایراد چه معنا و سرانجامی دارد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich erinnere mich gehört zu haben, dass man euchvorrückt: euer System wäre wohl richtig und consequent,wenn man euch euren Grundsatz zugäbe. Was hat es wohlmit diesem Vorwurfe für eine Bewandtniss?",
+    "terms_used": [
+      "اصل بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01201",
@@ -19488,8 +19713,13 @@
     "work": "FSW2",
     "edition_ref": "S. 368",
     "de": "D. A. Wenn nicht etwa der Ort und die Bedeutung desganzen Systems sowohl, als des Grundsatzes, durchaus ver-kannt, und in einem Sinne genommen werden, in welchem sie unrichtig sind, und daher nimmermehr bewiesen werden kön-nen; kurz, wenn sie nicht etwa für psychologisch genommenwerden: so kann die Forderung, ihnen den Grundsatz zu erweisen, nur folgende Bedeutungen haben:",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. مگر آنکه مکان و معنای کل نظام و همچنین اصل بنیادین به کلی سوءفهمیده شده باشد، و در معنایی اخذ شود که نادرست است و از این رو هرگز قابل اثبات نیست؛ خلاصه، مگر آنکه آن‌ها به گونه‌ای روان‌شناختی درک شوند: در این صورت، مطالبه اثباتِ اصل بنیادین به آن‌ها، تنها می‌تواند معنای زیر را داشته باشد:",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Wenn nicht etwa der Ort und die Bedeutung desganzen Systems sowohl, als des Grundsatzes, durchaus ver-kannt, und in einem Sinne genommen werden, in welchem sie unrichtig sind, und daher nimmermehr bewiesen werden kön-nen; kurz, wenn sie nicht etwa für psychologisch genommenwerden: so kann die Forderung, ihnen den Grundsatz zu erweisen, nur folgende Bedeutungen haben:",
+    "terms_used": [
+      "اصل بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01202",
@@ -19497,8 +19727,18 @@
     "work": "FSW2",
     "edition_ref": "S. 369",
     "de": "Entweder fordern sie einen Erweis unseres Rechtes, sozu philosophiren, wie wir thun, und keinesweges so, wie siethun. Mit dieser Forderung wären sie nun ohne Weiteres ab-zuweisen, aus dem sehr natürlichen Grunde, weil jeder Menschunstreitig das Recht hat, eine Wissenschaft zu treiben, welcheer will. Lassen sie nur unsere Wissenschaftslehre für einebesondere, ihnen noch unbekannte Wissenschaft gelten; wo-gegen wir auch ihre Philosophien für Alles gelten lassen wol-len, wofür sie dieselben ausgeben. Nur sodann, wenn wirsagten: ihre Philosophien seyen gar nichts — wie wir diesdenn allerdings denken, und am gehörigen Orte es auch sagen— könnten sie uns zum Beweise anhalten. Dieser Beweisaber wird vollständig und entscheidend nur durch unsereganze Wissenschaftslehre geführt; und sie müssen sich sonachdoch immer vorläufig, und ehe ihnen ein Beweis der Recht-mässigkeit dieses Verfahrens geliefert werden kann, auf dasStudium dieser Wissenschaft einlassen. — Oder, sie verlangen,der Satz solle als Grundsatz des Systems vor dem Systemevorher bewiesen werden; welche Forderung ungereimt ist.Oder sie wollen die Wahrheit des Inhalts jenes Satzes durcheine Zergliederung der in ihm liegenden Begriffe demonstrirthaben. Dies würde beweisen, dass sie durchaus keinen Be-griff oder Sinn für Wissenschaftlichkeit hätten, die nie aufBegriffen, sondern immer nur auf Anschauung der unmittelba-ren Evidenz beruht. Man müsste sie dann stehen lassen, ohnemit ihnen die Zeit weiter zu verderben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "یا آن‌ها اثبات حقِ ما را مطالبه می‌کنند تا آن‌گونه که ما فلسفه‌ورزی می‌کنیم فلسفه‌ورزی کنیم، و به هیچ وجه آن‌گونه که آن‌ها عمل می‌کنند عمل نکنند. با این مطالبه، اکنون باید بدون فوت وقت آن‌ها را رد کرد، به این دلیل بسیار طبیعی که هر انسانی بی‌شک حق دارد علمی را دنبال کند که خود می‌خواهد. بگذارید آن‌ها دست‌کم آموزه دانش ما را به عنوان علمی ویژه و هنوز ناشناخته برای خود بپذیرند؛ در مقابل، ما نیز می‌خواهیم فلسفه‌های آن‌ها را برای هر آنچه ادعای آن را دارند، معتبر بدانیم. تنها در این صورت که اگر بگوییم فلسفه‌های آن‌ها هیچ است —همان‌گونه که ما در واقع چنین می‌پنداریم و در جای خود نیز بیان می‌کنیم— آن‌ها می‌توانند ما را به اثبات آن وادارند. اما این اثبات تنها از طریق کل آموزه دانش ما به شکلی کامل و قاطع انجام می‌شود؛ و بنابراین آن‌ها ناچارند همواره پیشاپیش، و پیش از آنکه اثباتِ مشروعیتِ این روش به آن‌ها ارائه شود، به مطالعه این علم تن دردهند. — یا اینکه آن‌ها تقاضا دارند که آن حکم به عنوان اصل بنیادین نظام، پیش از خودِ نظام اثبات شود؛ مطالبه‌ای که نامعقول است. یا آن‌ها می‌خواهندستی حقیقتِ محتوای آن حکم از طریق تحلیلِ مفاهیمِ نهفته در آن اثبات شود. این امر اثبات خواهد کرد که آن‌ها به هیچ وجه مفهوم یا درکی از علمی بودن ندارند، امری که هرگز بر مفاهیم استوار نیست، بلکه همواره تنها بر شهودِ بداهتِ بی‌واسطه استوار است. در آن صورت باید آن‌ها را به حال خود رها کرد بدون اینکه وقت را بیشتر از این با آن‌ها تلف کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Entweder fordern sie einen Erweis unseres Rechtes, sozu philosophiren, wie wir thun, und keinesweges so, wie siethun. Mit dieser Forderung wären sie nun ohne Weiteres ab-zuweisen, aus dem sehr natürlichen Grunde, weil jeder Menschunstreitig das Recht hat, eine Wissenschaft zu treiben, welcheer will. Lassen sie nur unsere Wissenschaftslehre für einebesondere, ihnen noch unbekannte Wissenschaft gelten; wo-gegen wir auch ihre Philosophien für Alles gelten lassen wol-len, wofür sie dieselben ausgeben. Nur sodann, wenn wirsagten: ihre Philosophien seyen gar nichts — wie wir diesdenn allerdings denken, und am gehörigen Orte es auch sagen— könnten sie uns zum Beweise anhalten. Dieser Beweisaber wird vollständig und entscheidend nur durch unsereganze Wissenschaftslehre geführt; und sie müssen sich sonachdoch immer vorläufig, und ehe ihnen ein Beweis der Recht-mässigkeit dieses Verfahrens geliefert werden kann, auf dasStudium dieser Wissenschaft einlassen. — Oder, sie verlangen,der Satz solle als Grundsatz des Systems vor dem Systemevorher bewiesen werden; welche Forderung ungereimt ist.Oder sie wollen die Wahrheit des Inhalts jenes Satzes durcheine Zergliederung der in ihm liegenden Begriffe demonstrirthaben. Dies würde beweisen, dass sie durchaus keinen Be-griff oder Sinn für Wissenschaftlichkeit hätten, die nie aufBegriffen, sondern immer nur auf Anschauung der unmittelba-ren Evidenz beruht. Man müsste sie dann stehen lassen, ohnemit ihnen die Zeit weiter zu verderben.",
+    "terms_used": [
+      "آموزه دانش",
+      "اصل بنیادین",
+      "محتوا",
+      "صورت",
+      "مفهوم",
+      "شهود"
+    ],
+    "review_notes": "اصلاح واژگان و رفع خطاهای ترجمه تحت‌اللفظی انجام شد."
   },
   {
     "id": "FSW2-p01203",
@@ -19506,8 +19746,14 @@
     "work": "FSW2",
     "edition_ref": "S. 369",
     "de": "D. L. Aber ich befürchte sehr, dass gerade das Letztereder Punct ist, an welchen sie sich stossen. Wenn sich jedernur auf seine Anschauung berufen, und dieselbe allen Ande-ren anmuthen darf, ohne ordentlich aus Begriffen seinen Be-weis zu führen, so kann er ja alles behaupten, was er nurwill: jede Thorheit muss ungezüchtigt bleiben, und aller 370 Sonnenklarer Bericht an das grössere Publicum 403 Schwärmerei ist Thor und Thür eröffnet: so, fürchte ich, wer-den sie sagen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اما من بسیار بیم آن دارم که درست همین نکته همان نقطه‌ای باشد که آن‌ها بر سر آن نزاع دارند. اگر هر کس مجاز باشد تنها به شهودِ خود استناد کند و آن را به همه دیگران نیز تحمیل نماید، بدون اینکه به درستی اثبات خود را از طریق مفاهیم ارائه دهد، در این صورت او می‌تواند هر آنچه می‌خواهد ادعا کند: هر حماقتی باید مصون بماند و دروازه برای هرگونه خیال‌پردازی و شوریده‌سری باز است: من بیم آن دارم که آن‌ها چنین بگویند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Aber ich befürchte sehr, dass gerade das Letztereder Punct ist, an welchen sie sich stossen. Wenn sich jedernur auf seine Anschauung berufen, und dieselbe allen Ande-ren anmuthen darf, ohne ordentlich aus Begriffen seinen Be-weis zu führen, so kann er ja alles behaupten, was er nurwill: jede Thorheit muss ungezüchtigt bleiben, und aller 370 Sonnenklarer Bericht an das grössere Publicum 403 Schwärmerei ist Thor und Thür eröffnet: so, fürchte ich, wer-den sie sagen.",
+    "terms_used": [
+      "شهود",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01204",
@@ -19515,8 +19761,14 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. A. Daran kann niemand sie hindern; auch mögen die-jenigen, die ihres Gleichen sind, ihnen glauben. An sie hatdie Wissenschaft allen Anspruch verloren. Dir aber, mein Le-ser, der du unbefangen bist, und dem, ohnerachtet du auf dasStudium der Philosophie selbst dich einlassen, und zu der die-ser Wissenschaft eigenthümlichen Anschauung dich erhebennicht willst, dennoch ein Begriff von der Philosophie beige-bracht werden soll — dir lässt aus anderen leichteren Beispie-len die Natur und die Möglichkeit der Anschauung sich be-schreiben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. هیچ‌کس نمی‌تواند مانع آن‌ها شود؛ و کسانی نیز که هم‌سنخِ آن‌ها هستند، ممکن است به آنان ایمان بیاورند. علم تمامی ادعای خود را در برابر آن‌ها از دست داده است. اما تو، ای خواننده من، که بی‌طرفی، و با وجود اینکه نمی‌خواهی خود را به مطالعه فلسفه واگذاری و به شهودِ مختصِ این علم ارتقا دهی، با این همه باید مفهومی از فلسفه به تو آموخته شود — طبیعت و امکانِ شهود برای تو از طریق مثال‌های ساده‌تر قابل توصیف است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Daran kann niemand sie hindern; auch mögen die-jenigen, die ihres Gleichen sind, ihnen glauben. An sie hatdie Wissenschaft allen Anspruch verloren. Dir aber, mein Le-ser, der du unbefangen bist, und dem, ohnerachtet du auf dasStudium der Philosophie selbst dich einlassen, und zu der die-ser Wissenschaft eigenthümlichen Anschauung dich erhebennicht willst, dennoch ein Begriff von der Philosophie beige-bracht werden soll — dir lässt aus anderen leichteren Beispie-len die Natur und die Möglichkeit der Anschauung sich be-schreiben.",
+    "terms_used": [
+      "شهود",
+      "مفهوم"
+    ],
+    "review_notes": "ترجمه «glaube» به ایمان و بهبود نحو فارسی برای خوانایی بیشتر."
   },
   {
     "id": "FSW2-p01205",
@@ -19524,8 +19776,13 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "Du nimmst doch an, dass ein geradliniger Triangel durchzwei Seiten und den eingeschlossenen Winkel, oder durcheine Seite und die zwei anliegenden Winkel vollkommen be-stimmt ist, d. h. dass unter Voraussetzung der gegebenenStücke gerade solche andere Stücke angefügt werden müssen,wie da angefügt werden, wenn es ein Triangel werden soll?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. تو دستکم این فرض را می‌پذیری که یک مثلثِ مسطح از طریق دو ضلع و زاویه میان آن‌ها، یا از طریق یک ضلع و دو زاویه مجاور کاملاً معین است، یعنی با فرضِ اجزای داده‌شده، دقیقاً همان‌گونه سایر اجزا باید افزوده شوند که در آنجا افزوده می‌شوند، اگر قرار است مثلثی گردد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Du nimmst doch an, dass ein geradliniger Triangel durchzwei Seiten und den eingeschlossenen Winkel, oder durcheine Seite und die zwei anliegenden Winkel vollkommen be-stimmt ist, d. h. dass unter Voraussetzung der gegebenenStücke gerade solche andere Stücke angefügt werden müssen,wie da angefügt werden, wenn es ein Triangel werden soll?",
+    "terms_used": [
+      "گردیدن"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی برای روانی نحو و استفاده از «گردیدن» برای werden."
   },
   {
     "id": "FSW2-p01206",
@@ -19533,8 +19790,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. L. Ich nehme das an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من این را می‌پذیرم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich nehme das an.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01207",
@@ -19542,8 +19802,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. A. Befürchtest du nicht, dass denn doch ein Fall vor-kommen dürfte, in welchem es sich nicht so verhielte?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا بیم آن نداری که با این همه، موردی پیش آید که در آن، امر چنین نباشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Befürchtest du nicht, dass denn doch ein Fall vor-kommen dürfte, in welchem es sich nicht so verhielte?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01208",
@@ -19551,8 +19814,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. L. Das befürchte ich keinesweges.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من به هیچ وجه چنین بیمی ندارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Das befürchte ich keinesweges.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01209",
@@ -19560,8 +19826,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. A. Oder befürchtest du, dass irgend ein vernünftigesWesen, das nur deine Worte verstünde, dir diese Behauptungabläugnen werde?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. یا آیا بیم آن داری که هر موجودِ عاقلِ دیگری که صرفاً سخنان تو را بفهمد، این ادعا را از تو انکار کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Oder befürchtest du, dass irgend ein vernünftigesWesen, das nur deine Worte verstünde, dir diese Behauptungabläugnen werde?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01210",
@@ -19569,8 +19838,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. L. Auch dies befürchte ich nicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. از این نیز بیمی ندارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Auch dies befürchte ich nicht.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01211",
@@ -19578,8 +19850,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. A. Hast du denn deinen Satz an allen möglichen Trian-geln versucht; oder hast du alle mögliche vernünftige Wesenüber ihre Uebereinstimmung befragt?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. پس آیا گزاره خود را بر روی تمامی مثلث‌های ممکن آزموده‌ای؛ یا از تمامی موجودات عاقلِ ممکن درباره توافقشان پرسش کرده‌ای؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Hast du denn deinen Satz an allen möglichen Trian-geln versucht; oder hast du alle mögliche vernünftige Wesenüber ihre Uebereinstimmung befragt?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01212",
@@ -19587,8 +19862,11 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. L. Wie hätte ich dies doch vermocht!",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. چگونه می‌توانستم چنین کاری کنم؟",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wie hätte ich dies doch vermocht!",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01213",
@@ -19596,8 +19874,13 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. A. Wie kommst du denn also zu jener Ueberzeugung,die zuvörderst für dich für alle Fälle schlechthin ohne alleAusnahme, und sodann für alle andere vernünftige Wesen,gleichfalls ohne Ausnahme, gelten soll?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. پس چگونه به آن باوری می‌رسی که پیش از هر چیز باید برای خودت در تمامی موارد به‌طور مطلق و بدون هیچ‌گونه استثنایی، و سپس برای تمامی دیگر موجودات عاقل، باز هم بدون استثنا، معتبر باشد؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Wie kommst du denn also zu jener Ueberzeugung,die zuvörderst für dich für alle Fälle schlechthin ohne alleAusnahme, und sodann für alle andere vernünftige Wesen,gleichfalls ohne Ausnahme, gelten soll?",
+    "terms_used": [
+      "موجودات عاقل"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01214",
@@ -19605,8 +19888,14 @@
     "work": "FSW2",
     "edition_ref": "S. 370",
     "de": "D. L. Ich will beim ersten Falle, da zwei Seiten und dereingeschlossene Winkel vorausgesetzt werden, stehen bleiben.— Wenn ich meiner recht inne werde, auf folgende Weise: Ich zeichne in meiner Phantasie irgend einen Winkel, mit be-grenzten Seiten, wie ich eben nicht anders kann, schliessedie Oeffnung zwischen den Schenkeln dieses Winkels durcheine gerade Linie; finde, dass schlechthin nur Eine gerade Li-nie möglich ist, die diese Oeffnung verschliesse; dass diesean beiden Seiten in einer gewissen Neigung gegen die beidengegebenen Schenkel (gewisse Winkel machend) sich an sieanlege; und sie schlechthin nur in diesen Neigungen sich an-legen könne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من در مورد مورد نخست، یعنی آنجا که دو ضلع و زاویه میان‌شان فرض شده‌اند، می‌ایستم. — اگر به‌درستی به خویشتن آگاه شوم، به این طریق: من در تخیلم هر زاویه‌ای را با اضلاع محدود ترسیم می‌کنم، چنان‌که اصلاً جز این نمی‌توانم، دهانه میان ساق‌های این زاویه را با خطی راست می‌بندم؛ می‌یابم که به‌طور مطلق تنها یک خط راست ممکن است که این دهانه را ببندد؛ که این خط در هر دو طرف با شیبی معین نسبت به دو ساق داده‌شده (و زوایایی معین را ساختن) بر آن‌ها منطبق می‌شود؛ و به‌طور مطلق تنها در همین شیب‌هاست که می‌تواند بر آن‌ها منطبق گردد.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Ich will beim ersten Falle, da zwei Seiten und dereingeschlossene Winkel vorausgesetzt werden, stehen bleiben.— Wenn ich meiner recht inne werde, auf folgende Weise: Ich zeichne in meiner Phantasie irgend einen Winkel, mit be-grenzten Seiten, wie ich eben nicht anders kann, schliessedie Oeffnung zwischen den Schenkeln dieses Winkels durcheine gerade Linie; finde, dass schlechthin nur Eine gerade Li-nie möglich ist, die diese Oeffnung verschliesse; dass diesean beiden Seiten in einer gewissen Neigung gegen die beidengegebenen Schenkel (gewisse Winkel machend) sich an sieanlege; und sie schlechthin nur in diesen Neigungen sich an-legen könne.",
+    "terms_used": [
+      "خویشتن",
+      "ادراک حسی"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01215",
@@ -19614,8 +19903,11 @@
     "work": "FSW2",
     "edition_ref": "S. 371",
     "de": "D. A. Nun aber war doch dein willkürlich gezogenerWinkel ein bestimmter, von so und so viel Graden. Oderist es anders; hast du etwa einen Winkel überhaupt be-schrieben?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اما اکنون، زاویه‌ای که تو به دلخواه ترسیم کرده بودی، زاویه‌ای معین و دارای فلان‌قدر درجه بود. یا قضیه جور دیگری است؛ آیا به‌نحوِ کلی زاویه‌ای را ترسیم کرده بودی؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Nun aber war doch dein willkürlich gezogenerWinkel ein bestimmter, von so und so viel Graden. Oderist es anders; hast du etwa einen Winkel überhaupt be-schrieben?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01216",
@@ -19623,8 +19915,11 @@
     "work": "FSW2",
     "edition_ref": "S. 371",
     "de": "D. L. Wie könnte ich? Ich vermag keinen anderen, alseinen bestimmten Winkel zu beschreiben, wenn ich auch etwasein Maass nicht weiss, noch beabsichtige. Durch die blosseBeschreibung wird er mir zu einem bestimmten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. چگونه می‌توانستم؟ من توان ترسیم هیچ زاویه‌ای جز زاویه‌ای معین را ندارم، حتی اگر اندازه‌ای را نه بدانم و نه قصد آن را داشته باشم. زاویه به واسطه همین ترسیمِ محض برای من به زاویه‌ای معین بدل می‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wie könnte ich? Ich vermag keinen anderen, alseinen bestimmten Winkel zu beschreiben, wenn ich auch etwasein Maass nicht weiss, noch beabsichtige. Durch die blosseBeschreibung wird er mir zu einem bestimmten.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01217",
@@ -19632,8 +19927,13 @@
     "work": "FSW2",
     "edition_ref": "S. 371",
     "de": "D. A. Und so waren gleichfalls die vorausgesetzten Sei-ten bestimmte, von einer gewissen Länge. — Du könntest so-nach (denn eine Menge anderer Schwierigkeiten will ich dirschenken) mit Recht sagen: in diesem bestimmten Falle, beiVoraussetzung dieses bestimmten Winkels und dieser bestimm-ten Seiten, lasse sich der Triangel nur durch Eine möglicheSeite, die bestimmte, welche dir entsteht, und nur durch einmögliches Paar Winkel, die bestimmten, welche dir entstehen,schliessen. Denn weiter liegt doch in deiner inneren Wahr-nehmung, die ja offenbar von bestimmten Voraussetzungen aus-geht, nichts. Du möchtest es nun mit einem anderen Winkelund anderen Seiten versuchen, und könntest von diesen das-selbe aussagen, wenn es sich in der Wahrnehmung etwa ebenso fände: und so immer fort. Nie aber könntest du es über dieFälle, an denen du es nicht versucht hast, und am allerwe-nigsten so keck und kühn über die Unendlichkeit aller Fälleausdehnen, welche du durch deine Versuche doch unmöglicherschöpfen kannst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و به همین ترتیب، اضلاع فرض‌شده نیز اضلاعی معین و با طول معینی بودند. — پس تو می‌توانی (زیرا از انبوهی دشواری‌های دیگر چشم‌پوشی می‌کنم) به حق بگویی: در این موردِ معین، با فرضِ این زاویه معین و این اضلاع معین، مثلث تنها به واسطه یک ضلعِ ممکنِ معین، یعنی همان ضلعی که برایت حاصل می‌شود، و تنها به واسطه یک جفتِ زاویه ممکنِ معین، یعنی همان زوایایی که برایت حاصل می‌شوند، بسته می‌شود. زیرا فراتر از این، در ادراک حسیِ درونی‌ات که آشکارا از مقدماتِ معینی آغاز می‌شود، هیچ چیز دیگری وجود ندارد. تو می‌توانی این کار را با زاویه‌ای دیگر و اضلاع دیگری بیازمایی، و اگر در ادراک حسی نیز وضع به همین منوال باشد، می‌توانی درباره آن‌ها نیز همان را ابراز کنی: و این کار را همین‌طور ادامه دهی. اما هرگز نمی‌توانی آن را به مواردی که نیازموده‌ای تسری دهی، و از همه کمتر با چنان گستاخی و دلیرانه‌ای به بی‌نهایتِ تمامی مواردی تسری دهی که به‌هیچ‌وجه نمی‌توانی آن‌ها را از طریق آزمایش‌هایت به پایان ببری.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Und so waren gleichfalls die vorausgesetzten Sei-ten bestimmte, von einer gewissen Länge. — Du könntest so-nach (denn eine Menge anderer Schwierigkeiten will ich dirschenken) mit Recht sagen: in diesem bestimmten Falle, beiVoraussetzung dieses bestimmten Winkels und dieser bestimm-ten Seiten, lasse sich der Triangel nur durch Eine möglicheSeite, die bestimmte, welche dir entsteht, und nur durch einmögliches Paar Winkel, die bestimmten, welche dir entstehen,schliessen. Denn weiter liegt doch in deiner inneren Wahr-nehmung, die ja offenbar von bestimmten Voraussetzungen aus-geht, nichts. Du möchtest es nun mit einem anderen Winkelund anderen Seiten versuchen, und könntest von diesen das-selbe aussagen, wenn es sich in der Wahrnehmung etwa ebenso fände: und so immer fort. Nie aber könntest du es über dieFälle, an denen du es nicht versucht hast, und am allerwe-nigsten so keck und kühn über die Unendlichkeit aller Fälleausdehnen, welche du durch deine Versuche doch unmöglicherschöpfen kannst.",
+    "terms_used": [
+      "ادراک حسی"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01218",
@@ -19641,8 +19941,11 @@
     "work": "FSW2",
     "edition_ref": "S. 371",
     "de": "Willst du sonach nicht etwa den Ausdruck verbessern, 372 Sonnenklarer Bericht an das grössere Publicum 408 und mit deiner Behauptung dich beschränken auf die Fälle,mit denen du den Versuch angestellt hast?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس آیا نمی‌خواهی تعبیرِ گزارشِ روشنِ آفتابی به مخاطبان عام را بهبود بخشی و با دعویِ خود، خودت را به همان مواردی محدود کنی که آزمایش را روی آن‌ها انجام داده‌ای؟",
+    "status": "ai_draft",
+    "de_normalized": "Willst du sonach nicht etwa den Ausdruck verbessern, 372 Sonnenklarer Bericht an das grössere Publicum 408 und mit deiner Behauptung dich beschränken auf die Fälle,mit denen du den Versuch angestellt hast?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01219",
@@ -19650,8 +19953,13 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "D. L. Wenn ich mich recht beobachte und in mein In-neres schaue, keinesweges. Ich kann es gar nicht unterlassen,meiner Behauptung Allgemeingültigkeit durchaus ohne Aus-nahme zuzuschreiben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اگر خود را به‌درستی بپایم و به درونِ خود بنگرم، به هیچ وجه. من اصلاً نمی‌توانم از این‌که اعتبارِ عام را به‌طور مطلق و بدون هیچ استثنایی به دعویِ خویش نسبت دهم، خودداری کنم.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wenn ich mich recht beobachte und in mein In-neres schaue, keinesweges. Ich kann es gar nicht unterlassen,meiner Behauptung Allgemeingültigkeit durchaus ohne Aus-nahme zuzuschreiben.",
+    "terms_used": [
+      "خویشتن"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01220",
@@ -19659,8 +19967,14 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "D. A. Du magst wohl willkürlich die vielen Fälle, in de-nen es immer ohne Ausnahme zugetroffen hat, zur Allgemein-heit erheben, und nur der Analógie nach, durch Angewöhnung,Ideenassociation, oder wie man dies noch nennen mag, ähn-liche Fälle erwarten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. تو شاید به میل خود موارد بسیار زیادی را که در آن‌ها این امر همواره بدون هیچ استثنایی رخ داده است، به کلیت ارتقا دهی، و تنها بر حسب قیاس، از طریق عادت، تداعی ایده، یا هر نام دیگری که بتوان بر آن نهاد، انتظار موارد مشابهی را داشته باشی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Du magst wohl willkürlich die vielen Fälle, in de-nen es immer ohne Ausnahme zugetroffen hat, zur Allgemein-heit erheben, und nur der Analógie nach, durch Angewöhnung,Ideenassociation, oder wie man dies noch nennen mag, ähn-liche Fälle erwarten.",
+    "terms_used": [
+      "کلیت",
+      "ایده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01221",
@@ -19668,8 +19982,13 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "D. L. Das glaube ich nicht. Ein einiger Versuch reichtmir vollkommen hin und nöthigt mich, so gut als tausend, zumallgemeinen Urtheile.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من چنین باوری ندارم. یک آزمایشِ منفرد کاملاً برای من کفایت می‌کند و مرا، به همان خوبیِ هزار آزمایش، به سوی حکمِ کلی سوق می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Das glaube ich nicht. Ein einiger Versuch reichtmir vollkommen hin und nöthigt mich, so gut als tausend, zumallgemeinen Urteile.",
+    "terms_used": [
+      "حکم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01222",
@@ -19677,8 +19996,14 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "D. A. Ich glaube es im Ernste ebensowenig; und jenerSatz von der willkürlichen Erhebung der vielen eingetroffenenFälle zur Allgemeinheit scheint mir der Grundsatz der absolu-ten Unvernunft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. من نیز به جد چنین باوری ندارم؛ و آن اصلِ بنیادینِ ارتقای خودسرانه‌ی موارد پرتعدادِ رخ‌داده به کلیت، به نظر من اصلِ بنیادینِ خردستیزیِ مطلق می‌رسد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Ich glaube es im Ernste ebensowenig; und jenerSatz von der willkürlichen Erhebung der vielen eingetroffenenFälle zur Allgemeinheit scheint mir der Grundsatz der absolu-ten Unvernunft.",
+    "terms_used": [
+      "اصل بنیادین",
+      "کلیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01223",
@@ -19686,8 +20011,13 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "Aber jetzt, mein Leser, erlaube mir die kleine Zudringlich-keit, dich nicht aus der Stelle zu lassen, bis du mir Rechen-schaft abgelegt, wie durch dein oben beschriebenes Verfahrenin Construction des Triangels die Allgemeinheit deiner Behaup-tung, die du ja doch nicht aufgeben willst, begründet wer-den möge.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اکنون، ای خواننده من، به من این فضولیِ کوچک را ببخش که تو را تا زمانی که به من حساب پس نداده‌ای رها نکنم — که چگونه از طریق روندِ توصیف‌شده‌ی بالا در ساختارِ مثلث، کلیتِ دعویِ تو، که به هر حال نمی‌خواهی از آن دست بکشی، می‌تواند بنیاد نهاده شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber jetzt, mein Leser, erlaube mir die kleine Zudringlich-keit, dich nicht aus der Stelle zu lassen, bis du mir Rechen-schaft abgelegt, wie durch dein oben beschriebenes Verfahrenin Construction des Triangels die Allgemeinheit deiner Behaup-tung, die du ja doch nicht aufgeben willst, begründet wer-den möge.",
+    "terms_used": [
+      "کلیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01224",
@@ -19695,8 +20025,14 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "D. L. Offenbar sehe ich in der Allgemeinheit meiner Be-hauptung von der Bestimmtheit des Winkels und der Seiten,die ich voraussetzte und durch die dritte Seite schloss, ab;dies ist factisch, und ergiebt sich durch die blosse Analysemeiner Behauptung selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آشکارا من از کلیتِ دعویِ خویش در بابِ تعیّنِ زاویه و اضلاع، که آن را پیش‌فرض گرفته بودم و از طریق ضلعِ سوم نتیجه می‌گرفتم، چشم‌پوشی می‌کنم؛ این امری واقعی است و از طریق تحلیلِ صرفِ خودِ دعویِ من حاصل می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Offenbar sehe ich in der Allgemeinheit meiner Be-hauptung von der Bestimmtheit des Winkels und der Seiten,die ich voraussetzte und durch die dritte Seite schloss, ab;dies ist factisch, und ergiebt sich durch die blosse Analysemeiner Behauptung selbst.",
+    "terms_used": [
+      "کلیت",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01225",
@@ -19704,8 +20040,15 @@
     "work": "FSW2",
     "edition_ref": "S. 372",
     "de": "Ich muss sonach auch in der Construction des Triangelsselbst, und in meiner Beobachtung derselben, als worauf jameine Behauptung sich gründet, gleichfalls von jener Bestimmt-heit abgesehen haben, nur ohne mir dessen so recht bewusstzu werden; denn ausserdem müsste ja in der Conclusion noth-wendig liegen, was in der Prämisse gelegen hätte. Aber wennvon aller Bestimmtheit des Winkels oder der Seiten abgesehenwird, so bleiben gar keine Winkel oder Seiten, als vorliegende gegebene Gegenstände übrig; es bliebe sonach gar nichts fürmeine Beobachtung übrig, oder, wenn ihr etwa die Beobach-tung eines Vorliegenden und Gegebenen ausschliessend Wahr-nehmung nennt, wie ich bemerkt zu haben glaube: es bliebedurchaus keine Wahrnehmung übrig. Da nun aber doch eineBeobachtung, und etwas für dieselbe übrigbleiben muss, in-dem ich ausserdem gar nichts behaupten würde, so kann diesUebrigbleibende nichts anderes seyn, als mein blosses Ziehenvon Linien und Winkeln. Dieses sonach müsste es eigentlichseyn, was ich beobachtet hätte. — Mit dieser Voraussetzungstimmt denn auch dasjenige, dessen ich mir über jenes Ver-fahren wirklich und deutlich bewusst bin, sehr wohl überein.Ich ging, als ich meinen Winkel beschrieb, gar nicht daraufaus einen Winkel von so und so viel Graden, sondern nurüberhaupt einen Winkel, noch Seiten von solcher Länge, son-dern nur überhaupt Seiten zu beschreiben. Bestimmt wurdensie mir nicht durch meine Absicht, sondern durch die Noth-wendigkeit. Als es zum wirklichen Beschreiben kam, fielensie mir eben bestimmt aus, und Gott mag wissen, warum ge-rade so bestimmt, wie sie ausfielen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین من نیز در خودِ ساختارِ مثلث و در مشاهده‌ی آن، به عنوان امری که دعویِ من بر آن بنیاد یافته است، به ناچار باید از آن تعیّن چشم‌پوشی کرده باشم، منتها بدون آن‌که آگاهیِ درستی از آن داشته باشم؛ زیرا در غیر این صورت، آنچه در مقدمه قرار داشت باید به ناچار در نتیجه نیز جای می‌داشت. اما اگر از تمامِ تعیّناتِ زاویه یا اضلاع چشم‌پوشی شود، هیچ زاویه یا ضلعی به عنوان موضوعاتِ حاضر و داده‌شده باقی نمی‌ماند؛ بنابراین هیچ چیزی برای مشاهده‌ی من باقی نمی‌ماند، یا اگر شما احتمالاً مشاهده‌ی یک چیزِ حاضر و داده‌شده را منحصراً ادراک حسی بنامید، چنان‌که گمان می‌کنم متوجه شده باشم: قطعاً هیچ ادراک حسی‌ای باقی نمی‌ماند. از آنجا که اکنون با این همه باید مشاهده‌ای و چیزی برای آن باقی بماند، زیرا در غیراین‌صورت اصلاً ادعایی نخواهم کرد، این چیزِ باقی‌مانده نمی‌تواند چیزی جز صرفِ کشیدنِ خطوط و زوایای من باشد. بنابراین، این امر در واقع باید همان چیزی می‌بود که من مشاهده کرده بودم. — با این پیش‌فرض، آن چیزی که من از آن روند به نحو واقعی و آشکار آگاهی دارم نیز بسیار به خوبی انطباق دارد. من هنگامی که زاویه‌ام را ترسیم می‌کردم، اصلاً در پیِ ترسیمِ زاویه‌ای با فلان‌قدر درجه نبودم، بلکه تنها در پیِ ترسیمِ زاویه‌ای به نحو کلی بودم، و نیز در پیِ اضلاعِ با چنان طولِ معینی نبودم، بلکه تنها در پیِ اضلاع به نحو کلی بودم. آن‌ها نه از طریقِ قصدِ من، بلکه از طریقِ ضرورت برای من متعین شدند. هنگامی که پایِ ترسیمِ واقعی به میان آمد، آن‌ها دقیقاً به همین صورت متعین از آب درآمدند، و خدا می‌داند چرا دقیقاً به همان صورتی متعین شدند که از آب درآمدند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich muss sonach auch in der Construction des Triangelsselbst, und in meiner Beobachtung derselben, als worauf jameine Behauptung sich gründet, gleichfalls von jener Bestimmt-heit abgesehen haben, nur ohne mir dessen so recht bewusstzu werden; denn ausserdem müsste ja in der Conclusion noth-wendig liegen, was in der Prämisse gelegen hätte. Aber wennvon aller Bestimmtheit des Winkels oder der Seiten abgesehenwird, so bleiben gar keine Winkel oder Seiten, als vorliegende gegebene Gegenstände übrig; es bliebe sonach gar nichts fürmeine Beobachtung übrig, oder, wenn ihr etwa die Beobach-tung eines Vorliegenden und Gegebenen ausschliessend Wahr-nehmung nennt, wie ich bemerkt zu haben glaube: es bliebedurchaus keine Wahrnehmung übrig. Da nun aber doch eineBeobachtung, und etwas für dieselbe übrigbleiben muss, in-dem ich ausserdem gar nichts behaupten würde, so kann diesUebrigbleibende nichts anderes seyn, als mein blosses Ziehenvon Linien und Winkeln. Dieses sonach müsste es eigentlichseyn, was ich beobachtet hätte. — Mit dieser Voraussetzungstimmt denn auch dasjenige, dessen ich mir über jenes Ver-fahren wirklich und deutlich bewusst bin, sehr wohl überein.Ich ging, als ich meinen Winkel beschrieb, gar nicht daraufaus einen Winkel von so und so viel Graden, sondern nurüberhaupt einen Winkel, noch Seiten von solcher Länge, son-dern nur überhaupt Seiten zu beschreiben. Bestimmt wurdensie mir nicht durch meine Absicht, sondern durch die Noth-wendigkeit. Als es zum wirklichen Beschreiben kam, fielensie mir eben bestimmt aus, und Gott mag wissen, warum ge-rade so bestimmt, wie sie ausfielen.",
+    "terms_used": [
+      "تعیّن",
+      "تعیّنات",
+      "ادراک حسی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01226",
@@ -19713,8 +20056,13 @@
     "work": "FSW2",
     "edition_ref": "S. 373",
     "de": "Dieses über alle Wahrnehmung hinausliegende Bewusst-seyn meines Linienziehens nun ist es ohne Zweifel, was ihrAnschauung nennt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس این آگاهی از خط‌کشیدنِ خود که فراتر از هر ادراک حسی‌ای قرار دارد، بدون شک همان چیزی است که شما شهود می‌نامید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses über alle Wahrnehmung hinausliegende Bewusst-seyn meines Linienziehens nun ist es ohne Zweifel, was ihrAnschauung nennt.",
+    "terms_used": [
+      "ادراک حسی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01227",
@@ -19722,8 +20070,11 @@
     "work": "FSW2",
     "edition_ref": "S. 373",
     "de": "D. A. So ist es.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. چنین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. So ist es.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01228",
@@ -19731,8 +20082,16 @@
     "work": "FSW2",
     "edition_ref": "S. 373",
     "de": "D. L. Mit dieser Anschauung meines Construirens einesTriangels müsste nun, um meine allgemeine Behauptung zu be-gründen, unmittelbar verknüpft seyn die absolute Ueberzeugung,dass ich nie und in keinem Falle anders construiren könne; inder Anschauung sonach ergriffe und umfasste ich mein ganzesConstructionsvermögen mit Einem Male, und auf Einen Blick,durch ein unmittelbares Bewusstseyn, nicht dieses bestimmtenConstruirens, sondern schlechthin alles meines Construirensüberhaupt, und zwar, als eines solchen. Dass sonach der Satz:durch die drei Stücke des Triangels sind die anderen drei be-stimmt, eigentlich so viel hiesse: durch mein Construiren derdrei Stücke ist mein Construiren der übrigen drei Stücke be-stimmt: und die Allgemeinheit, die ich setze, keinesweges durch 374 Sonnenklarer Bericht an das grössere Publicum 113 Auffassung des Mannigfaltigen unter die Einheit, sondern viel-mehr durch Herleitung des unendlich Mannigfaltigen aus derin Einem Blicke aufgefassten Einheit desselben, entstanden wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. با این شهودِ ترسیمِ من از یک مثلث، اکنون، به منظور بنیاد گذاشتن ادعای کلیِ من، باید بی‌واسطه پیوند خورده باشد این یقینِ مطلق که من هرگز و تحت هیچ شرایطی نمی‌توانم به گونه‌ای دیگر ترسیم کنم؛ پس در شهود، من تمامِ تواناییِ ترسیمِ خود را یک‌جا و با یک نگاه، از طریقِ آگاهی‌ای بی‌واسطه، نه از این ترسیمِ معین، بلکه به صراحت از کلِ ترسیمِ خودم به‌طورکلی، و اتفاقاً به عنوانِ چنین چیزی، درک و احاطه می‌کنم. پس این که این گزاره: از طریقِ سه جزءِ مثلث، سه جزءِ دیگر تعیین می‌شوند، در واقع به این معناست: از طریقِ ترسیمِ من از سه جزء، ترسیمِ من از سه جزءِ دیگر تعیین می‌شود؛ و کلیتی که من می‌گذارم، به هیچ وجه از طریقِ دریافتِ کثرت تحتِ وحدت، بلکه بسیار بیشتر از طریقِ استنتاجِ کثرتِ بی‌نهایت از وحدتِ همان کثرت که در یک نگاه درک شده است، پدید آمده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Mit dieser Anschauung meines Construirens einesTriangels müsste nun, um meine allgemeine Behauptung zu be-gründen, unmittelbar verknüpft seyn die absolute Ueberzeugung,dass ich nie und in keinem Falle anders construiren könne; inder Anschauung sonach ergriffe und umfasste ich mein ganzesConstructionsvermögen mit Einem Male, und auf Einen Blick,durch ein unmittelbares Bewusstsein, nicht dieses bestimmtenConstruirens, sondern schlechthin alles meines Construirensüberhaupt, und zwar, als eines solchen. Dass sonach der Satz:durch die drei Stücke des Triangels sind die anderen drei be-stimmt, eigentlich so viel hiesse: durch mein Construiren derdrei Stücke ist mein Construiren der übrigen drei Stücke be-stimmt: und die Allgemeinheit, die ich setze, keinesweges durch 374 Sonnenklarer Bericht an das grössere Publicum 113 Auffassung des Mannigfaltigen unter die Einheit, sondern viel-mehr durch Herleitung des unendlich Mannigfaltigen aus derin Einem Blicke aufgefassten Einheit desselben, entstanden wäre.",
+    "terms_used": [
+      "شهود",
+      "آگاهی",
+      "وحدت",
+      "کلیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01229",
@@ -19740,8 +20099,14 @@
     "work": "FSW2",
     "edition_ref": "S. 374",
     "de": "D. A. Nun muthest du ferner diesen Satz in seiner All-gemeinheit gleichfalls allgemein und ohne Ausnahme allen ver-nünftigen Wesen an?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اکنون آیا تو فراتر از این، این گزاره را در کلیتِ آن، به‌سانِ امری کلی و بدونِ استثنا، به تمامِ موجوداتِ خردمند نسبت می‌دهی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Nun muthest du ferner diesen Satz in seiner All-gemeinheit gleichfalls allgemein und ohne Ausnahme allen ver-nünftigen Wesen an?",
+    "terms_used": [
+      "کلیت",
+      "عقل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01230",
@@ -19749,8 +20114,16 @@
     "work": "FSW2",
     "edition_ref": "S. 374",
     "de": "D. L. So thue ich; und ich kann dieses Anspruches aufAllgemeingültigkeit für Alle mich ebensowenig begeben, als desAnspruchs der Allgemeingültigkeit von Allen. Um ihn zu be-gründen müsste ich annehmen, dass ich in jener unmittelbarenAnschauung meines Verfahrens dieses mein Verfahren nicht alsVerfahren dieser oder jener bestimmten Person, die ich nuneben bin, sondern als Verfahren eines vernünftigen Wesensüberhaupt, mit der unmittelbaren Ueberzeugung, dass es schlecht-hin so sey, angeschaut hätte. Die Anschauung wäre daher diesich selbst unmittelbar als solche constituirende Auffassung derHandelsweise der Vernunft überhaupt, auf einmal, und mit Ei-nem Blicke: und auch diese Allgemeingültigkeit für alle Perso-nen wäre nicht durch die Aufsammlung der Vielen unter dieEinheit, sondern vielmehr durch die Ableitung der unendlichverschiedenen Personen aus der Einheit derselben Vernunftentstanden. Es lässt sich begreifen, wie auf diese Anschauungund auf sie allein, unmittelbare Evidenz, Nothwendigkeit undAllgemeingültigkeit von Allen und für Alle, sonach alle Wissen-schaftlichkeit, sich gründet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. چنین می‌کنم؛ و من به همان اندازه که نمی‌توانم از ادعای اعتبارِ کلی برای همه دست بکشم، از ادعای اعتبارِ کلی از سوی همه نیز نمی‌توانم دست بکشم. برای بنیاد گذاشتنِ آن باید فرض کنم که من در آن شهودِ بی‌واسطه از روشِ خود، این روشِ خود را نه به عنوانِ روشِ این یا آن شخصِ معین که اکنون هستم، بلکه به عنوانِ روشِ یک موجودِ خردمند به‌طورکلی، با یقینِ بی‌واسطه بر اینکه امر به صراحت چنین است، شهود کرده‌ام. بنابراین، شهود عبارت خواهد بود از دریابی از شیوهٔ عملِ عقلِ به‌طورکلی که خود را بی‌واسطه به عنوانِ چنین چیزی می‌سازد، یک‌جا و با یک نگاه: و این اعتبارِ کلی برای همهٔ اشخاص نیز نه از طریقِ گردآوریِ کثیرین تحتِ وحدت، بلکه بسیار بیشتر از طریقِ اشتقاقِ اشخاصِ بی‌نهایت متکثر از وحدتِ همان عقل پدید آمده است. می‌توان فهمید چگونه بر روی این شهود و تنها بر روی آن، بداهتِ بی‌واسطه، ضرورت و اعتبارِ کلی از سوی همه و برای همه، و در نتیجه تمامِ علمیت، بنیاد می‌گیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. So thue ich; und ich kann dieses Anspruches aufAllgemeingültigkeit für Alle mich ebensowenig begeben, als desAnspruchs der Allgemeingültigkeit von Allen. Um ihn zu be-gründen müsste ich annehmen, dass ich in jener unmittelbarenAnschauung meines Verfahrens dieses mein Verfahren nicht alsVerfahren dieser oder jener bestimmten Person, die ich nuneben bin, sondern als Verfahren eines vernünftigen Wesensüberhaupt, mit der unmittelbaren Ueberzeugung, dass es schlecht-hin so sey, angeschaut hätte. Die Anschauung wäre daher diesich selbst unmittelbar als solche constituirende Auffassung derHandelsweise der Vernunft überhaupt, auf einmal, und mit Ei-nem Blicke: und auch diese Allgemeingültigkeit für alle Perso-nen wäre nicht durch die Aufsammlung der Vielen unter dieEinheit, sondern vielmehr durch die Ableitung der unendlichverschiedenen Personen aus der Einheit derselben Vernunftentstanden. Es lässt sich begreifen, wie auf diese Anschauungund auf sie allein, unmittelbare Evidenz, Nothwendigkeit undAllgemeingültigkeit von Allen und für Alle, sonach alle Wissen-schaftlichkeit, sich gründet.",
+    "terms_used": [
+      "شهود",
+      "عقل",
+      "وحدت",
+      "بی‌واسطه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01231",
@@ -19758,8 +20131,13 @@
     "work": "FSW2",
     "edition_ref": "S. 374",
     "de": "D. A. Du hast dich selbst sehr wohl verstanden, und ichwünsche, dass du allen Lesern, deren Repräsentant du bist,die Sache ebenso begreiflich machen mögest.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. تو خودت را بسیار خوب فهمیده‌ای، و من آرزو می‌کنم که بتوانی مطلب را به همین اندازه برای همهٔ خوانندگانی که نماینده‌شان هستی، قابل‌فهم سازی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Du hast dich selbst sehr wohl verstanden, und ichwünsche, dass du allen Lesern, deren Repräsentant du bist,die Sache ebenso begreiflich machen mögest.",
+    "terms_used": [
+      "فهمیده‌ای"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01232",
@@ -19767,8 +20145,13 @@
     "work": "FSW2",
     "edition_ref": "S. 374",
     "de": "Du kannst nun selbst beurtheilen, welchen Werth jenerEinwurf gegen die Begründung unserer Wissenschaft durch An-schauung haben möge, und inwiefern man bei wissenschaftli-chen Verhandlungen auf diejenigen rechnen könne, die ihn vor-bringen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون خودت می‌توانی قضاوت کنی که آن ایراد در برابرِ بنیادگذاریِ علمِ ما از طریقِ شهود چه ارزشی می‌تواند داشته باشد، و تا چه حد در مباحثِ علمی می‌توان روی کسانی حساب کرد که آن را مطرح می‌کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Du kannst nun selbst beurtheilen, welchen Werth jenerEinwurf gegen die Begründung unserer Wissenschaft durch An-schauung haben möge, und inwiefern man bei wissenschaftli-chen Verhandlungen auf diejenigen rechnen könne, die ihn vor-bringen.",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01233",
@@ -19776,8 +20159,16 @@
     "work": "FSW2",
     "edition_ref": "S. 374",
     "de": "Wenn nun auf die von dir soeben als Bedingung der Geo-metrie nachgewiesene und beschriebene Anschauung, aber inihrer höchsten Abgezogenheit, die Wissenschaftslehre sich grün-dete, und die ganze Reihe derselben darlegte; — ja wenn sie von derselben in ihrer höchsten Abgezogenheit sogar ausginge;wenn diese Anschauung für sich selbst, also die sich selbst inihrem einzigen Mittelpuncte auffassende und für immer bestim-mende allgemeine Vernunft selbst, das erste Glied in ihrerKette, diese eben sich selbst, als Vernunft fassende Vernunft,sonach das schon oben beschriebene reine Ich im höchstenSinne dieses Wortes wäre: so wird es dir, wenn du sonst dieLiteratur unseres Zeitalters kennst, sehr begreiflich werden,warum die Gelehrten der letzten Hälfte des achtzehnten Jahr-hunderts dieses reine Ich in sich gar nicht anzutreffen ver-mochten. Es wird dir zugleich einleuchten, was für Leute dassind, die über das Princip der Wissenschaftslehre, schreibe dieabsolute Anschauung der Vernunft durch sich selbst, noch hin-ausgehen wollen, und glauben, dass wirklich darüber hinaus-gegangen worden sey.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال اگر آموزهٔ دانش بر روی آن شهودی که اکنون توسطِ تو به عنوانِ شرطِ هندسه اثبات و توصیف شد، اما در بالاترین تجریدِ آن، بنیاد می‌گرفت و کلِ سلسلهٔ آن را عرضه می‌کرد؛ ــ آری اگر حتی از همان شهود در بالاترین تجریدِ آن آغاز می‌شد؛ اگر این شهود برای خودش، یعنی عقلِ کلی‌ای که خود را در تک‌نقطهٔ خویش درک می‌کند و برای همیشه تعیین می‌نماید، نخستین حلقه در زنجیرِ خود، یعنی همین عقلی که خود را به عنوانِ عقل درک می‌کند، در نتیجه همان «منِ» محضِ توصیف‌شده در بالا در بالاترین معنای این کلمه می‌بود: در این صورت، اگر تو در غیر این صورت با ادبیاتِ عصرِ ما آشنا باشی، برایت بسیار قابل‌فهم خواهد شد که چرا دانشمندانِ نیمهٔ دومِ قرنِ هجدهم به هیچ وجه توان نداشتند این «منِ» محض را در درونِ خود بیابند. در همان زمان برایت روشن خواهد شد که آن چه کسانی هستند که می‌خواهند از اصلِ آموزهٔ دانش، بنویس شهودِ مطلقِ عقل از طریقِ خودِ آن، فراتر بروند و باور دارند که واقعاً از آن فراتر رفته شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn nun auf die von dir soeben als Bedingung der Geo-metrie nachgewiesene und beschriebene Anschauung, aber inihrer höchsten Abgezogenheit, die Wissenschaftslehre sich grün-dete, und die ganze Reihe derselben darlegte; — ja wenn sie von derselben in ihrer höchsten Abgezogenheit sogar ausginge;wenn diese Anschauung für sich selbst, also die sich selbst inihrem einzigen Mittelpuncte auffassende und für immer bestim-mende allgemeine Vernunft selbst, das erste Glied in ihrerKette, diese eben sich selbst, als Vernunft fassende Vernunft,sonach das schon oben beschriebene reine Ich im höchstenSinne dieses Wortes wäre: so wird es dir, wenn du sonst dieLiteratur unseres Zeitalters kennst, sehr begreiflich werden,warum die Gelehrten der letzten Hälfte des achtzehnten Jahr-hunderts dieses reine Ich in sich gar nicht anzutreffen ver-mochten. Es wird dir zugleich einleuchten, was für Leute dassind, die über das Prinzip der Wissenschaftslehre, schreibe dieabsolute Anschauung der Vernunft durch sich selbst, noch hin-ausgehen wollen, und glauben, dass wirklich darüber hinaus-gegangen worden sey.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شهود",
+      "عقل",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01234",
@@ -19785,8 +20176,15 @@
     "work": "FSW2",
     "edition_ref": "S. 375",
     "de": "D. L. Von jenem reinen Ich sonach, oder der Anschauungin ihrer höchsten Abgezogenheit, hebt die Wissenschaftslehrenur an; mit jedem Schritte aber, den sie thut, fügt sich in ihrein neues Glied an die Kette an, dessen nothwendige Anfügungeben in der Anschauung nachgewiesen wird?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. بنابراین، آموزهٔ دانش صرفاً از آن «منِ» محض، یا از شهود در بالاترین تجریدِ آن، آغاز می‌شود؛ اما با هر گامی که برمی‌دارد، حلقه‌ای تازه به زنجیرِ خود می‌افزاید که پیوندِ ضروریِ آن دقیقاً در شهود اثبات می‌شود؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Von jenem reinen Ich sonach, oder der Anschauungin ihrer höchsten Abgezogenheit, hebt die Wissenschaftslehrenur an; mit jedem Schritte aber, den sie thut, fügt sich in ihrein neues Glied an die Kette an, dessen nothwendige Anfügungeben in der Anschauung nachgewiesen wird?",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "من",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01235",
@@ -19794,8 +20192,13 @@
     "work": "FSW2",
     "edition_ref": "S. 375",
     "de": "D. A. So ist es: wie es in der Geometrie auch ist, woin jedem neuen Satze zu dem Bisherigen ein Neues hinzuge-fügt wird, dessen Nothwendigkeit gleichfalls nur in der An-schauung dargethan wird. Es muss so seyn in jeder reellen,wirklich fortschreitenden, nicht in einem Kreise sich herum-treibenden Wissenschaft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. چنین است: همان‌گونه که در هندسه نیز چنین است، جایی که در هر گزارهٔ جدید، چیزی تازه به امرِ پیشین افزوده می‌شود که ضرورتِ آن نیز صرفاً در شهود نشان داده می‌شود. در هر علمِ واقعی، به راستی پیش‌رونده، و نه آن که در یک دایره دور خود بچرخد، باید چنین باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. So ist es: wie es in der Geometrie auch ist, woin jedem neuen Satze zu dem Bisherigen ein Neues hinzuge-fügt wird, dessen Nothwendigkeit gleichfalls nur in der An-schauung dargethan wird. Es muss so seyn in jeder reellen,wirklich fortschreitenden, nicht in einem Kreise sich herum-treibenden Wissenschaft.",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01236",
@@ -19803,8 +20206,15 @@
     "work": "FSW2",
     "edition_ref": "S. 375",
     "de": "D. L. Mir ist gesagt worden, dass ihr aus dem voraus-gesetzten Begriffe des Ich eure ganze Wissenschaft herauswik-keltet, wie aus einer Zwiebel; dass ihr nichts thätet, als die-sen Begriff analysiren und zeigen, dass alle übrigen Begriffe,die ihr aufstellt, in demselben, wiewohl dunkel, schon enthal-ten wären; und dass man eben einen solchen Begriff Grund-begriff, und den Satz, in welchem er vorkomme, Grundsatznenne,",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. به من گفته شده است که شما کلِ آموزهٔ دانشِ خود را از مفهومِ پیش‌فرض‌شدهٔ من، چونان پیازی، بیرون می‌کشید؛ که هیچ کاری نمی‌کنید جز اینکه این مفهوم را تحلیل کنید و نشان دهید که تمامِ مفاهیمِ دیگر که برمی‌سازید، از پیش در آن، هرچند به شکلی تیره و تار، مندرج‌اند؛ و اینکه درست چنین مفهومی را «اصلِ بنیادین» و گزاره‌ای را که در آن ظاهر می‌شود، «اصلِ بنیادین» می‌نامند،",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Mir ist gesagt worden, dass ihr aus dem voraus-gesetzten Begriffe des Ich eure ganze Wissenschaft herauswik-keltet, wie aus einer Zwiebel; dass ihr nichts thätet, als die-sen Begriff analysiren und zeigen, dass alle übrigen Begriffe,die ihr aufstellt, in demselben, wiewohl dunkel, schon enthal-ten wären; und dass man eben einen solchen Begriff Grund-begriff, und den Satz, in welchem er vorkomme, Grundsatznenne,",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "من",
+      "اصلِ بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01237",
@@ -19812,8 +20222,11 @@
     "work": "FSW2",
     "edition_ref": "S. 376",
     "de": "D. A. Du warst wohl gutmüthig, um dir so etwas auf-binden zu lassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. تو لابد ساده‌دل بوده‌ای که اجازه داده‌ای چنین چیزی را به تو قالب کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Du warst wohl gutmüthig, um dir so etwas auf-binden zu lassen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01238",
@@ -19821,8 +20234,15 @@
     "work": "FSW2",
     "edition_ref": "S. 376",
     "de": "D. L. Ich glaube jetzt klar einzusehen, wie ihr eure Wis-senschaft zu Stande bringen mögt; auch sehe ich, worauf sichder Anspruch ihrer Allgemeingültigkeit als Wissenschaft grün-det: auf die Anschauung nemlich, die ja Anschauung des Ver-fahrens aller Vernunft ist, sonach für Alle gilt, die so wie ihrverfahren, d. i. diese Wissenschaft in sich erzeugen werden.Kurz — das Product eurer Wissenschaft ist, von der angenom-menen Voraussetzung aus, schlechthin nur so zu Stande zubringen, wie ihr es zu Stande gebracht habt, gleichwie einTriangel, nachdem die drei Stücke so vorausgesetzt worden,schlechthin nur durch diese Seite und diese Winkel geschlos-sen werden kann. Vorausgesetzt, dass ihr wirklich in der An-schauung nachweisen könnt, was ihr behauptet, habe ich nichtsgegen euern Anspruch, so lange ihr nur das Product eurerWissenschaft für ein blosses Product eurer Phantasie, und fürnichts mehr, ausgebt; gleichwie der oft erwähnte Triangel ebenauch nichts weiter ist, als ein solches Product.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من اکنون گمان می‌کنم به روشنی درمی‌یابم که شما چگونه ممکن است آموزهٔ دانشِ خود را به سرانجام برسانید؛ همچنین می‌بینم که ادعای اعتبارِ عامِ آن چونان یک علم، بر چه چیزی بنیاد می‌یابد: یعنی بر شهودی که همانا شهودِ روندِ تمامِ عقل است، و در نتیجه برای همه کسانی اعتبار دارد که به سانِ شما عمل خواهند کرد، یعنی این آموزهٔ دانش را در خود پدید خواهند آورد. به کوتاه سخن — فرآوردهٔ آموزهٔ دانشِ شما، از حیثِ پیش‌فرضِ پذیرفته‌شده، مطلقاً فقط به همان گونه‌ای به سرانجام می‌رسد که شما آن را به سرانجام رسانده‌اید، درست مانندِ یک مثلث که پس از آنکه سه پاره‌خط بدین‌سان پیش‌فرض شدند، مطلقاً فقط از طریقِ همین ضلع و همین زاویه می‌تواند بسته شود. با فرضِ اینکه شما واقعاً بتوانید در شهود اثبات کنید آنچه را که ادعا می‌کنید، من هیچ مخالفتی با ادعای شما ندارم، به شرط آنکه فرآوردهٔ آموزهٔ دانشِ خود را صرفاً چونان فرآورده‌ای از تخیلِ خود، و نه بیشتر، عرضه کنید؛ درست همان‌طور که مثلثِ بارها یادشده نیز چیزی بیشتر از چنین فرآورده‌ای نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich glaube jetzt klar einzusehen, wie ihr eure Wis-senschaft zu Stande bringen mögt; auch sehe ich, worauf sichder Anspruch ihrer Allgemeingültigkeit als Wissenschaft grün-det: auf die Anschauung nemlich, die ja Anschauung des Ver-fahrens aller Vernunft ist, sonach für Alle gilt, die so wie ihrverfahren, d. i. diese Wissenschaft in sich erzeugen werden.Kurz — das Product eurer Wissenschaft ist, von der angenom-menen Voraussetzung aus, schlechthin nur so zu Stande zubringen, wie ihr es zu Stande gebracht habt, gleichwie einTriangel, nachdem die drei Stücke so vorausgesetzt worden,schlechthin nur durch diese Seite und diese Winkel geschlos-sen werden kann. Vorausgesetzt, dass ihr wirklich in der An-schauung nachweisen könnt, was ihr behauptet, habe ich nichtsgegen euern Anspruch, so lange ihr nur das Product eurerWissenschaft für ein blosses Product eurer Phantasie, und fürnichts mehr, ausgebt; gleichwie der oft erwähnte Triangel ebenauch nichts weiter ist, als ein solches Product.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "عقل",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01239",
@@ -19830,8 +20250,13 @@
     "work": "FSW2",
     "edition_ref": "S. 376",
     "de": "Aber hierbei lasst ihr es, wie ich aus deinen oben geführ-ten Reden schliesse, keinesweges bewenden. Ihr begnügt euchnicht, euer Product, als in sich selbst bestehend und mit sichselbst übereinstimmend darzustellen, sondern ihr geht überdies noch heraus aus demselben. Es soll ein Bild seyn deswahren wirklichen, ohne alles Zuthun der Philosophie, vorhan-denen Bewusstseyns, das wir alle haben: in diesem Bewusst-seyn soll dasselbe Mannigfaltige liegen, und in eben dem Ver-hältnisse zu einander stehen, in welchem dasselbe in dem Pro-ducte eures Systemes steht. — Jedoch ich gestehe, dass ichselbst nicht recht begreife, was ihr hierüber eigentlich behaup-tet, und noch weniger, wie ihr irgend einen weiteren Anspruch,als den euch soeben zugestandenen begründen wollt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما همان‌گونه که از سخنانِ پیشینِ تو نتیجه می‌گیرم، شما به این امر هرگز اکتفا نمی‌کنید. شما به این قانع نمی‌شوید که فرآوردهٔ خود را چونان امری که در خود برقرار است و با خود سازگار است نمایش دهید، بلکه علاوه بر این، از آن بیرون نیز می‌روید. این امر باید تصویری باشد از آگاهیِ راستین، واقعی و موجودِ همگان که بدونِ هیچ دخالتی از سوی فلسفه وجود دارد: در این آگاهی باید همین کثرت وجود داشته باشد و در همان نسبتی با یکدیگر قرار داشته باشد که در فرآوردهٔ سیستمِ شما قرار دارد. — با این وجود، اعتراف می‌کنم که من خود به درستی درنمی‌یابم شما در اینجا در واقع چه چیزی را ادعا می‌کنید، و بسیار کمتر درمی‌یابم که چگونه می‌خواهید هرگونه ادعای دیگری را، فراتر از آنچه هم‌اکنون به شما اعطا شد، مدلل سازید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber hierbei lasst ihr es, wie ich aus deinen oben geführ-ten Reden schliesse, keinesweges bewenden. Ihr begnügt euchnicht, euer Product, als in sich selbst bestehend und mit sichselbst übereinstimmend darzustellen, sondern ihr geht überdies noch heraus aus demselben. Es soll ein Bild seyn deswahren wirklichen, ohne alles Zuthun der Philosophie, vorhan-denen Bewusstseins, das wir alle haben: in diesem Bewusst-seyn soll dasselbe Mannigfaltige liegen, und in eben dem Ver-hältnisse zu einander stehen, in welchem dasselbe in dem Pro-ducte eures Systemes steht. — Jedoch ich gestehe, dass ichselbst nicht recht begreife, was ihr hierüber eigentlich behaup-tet, und noch weniger, wie ihr irgend einen weiteren Anspruch,als den euch soeben zugestandenen begründen wollt.",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01240",
@@ -19839,8 +20264,14 @@
     "work": "FSW2",
     "edition_ref": "S. 376",
     "de": "D. A. Du giebst auch der Geometrie eine Anwendungauf das wirkliche Bewusstseyn im Leben, und hältst sie, ebensowie wir die Wissenschaftslehre, für ein Bild eines Theiles deswirklichen Bewusstseyns. Erkläre und begründe nur diesen deinen Anspruch. Vielleicht wird eben dadurch auch der un-serige begründet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. تو نیز هندسه را بر آگاهیِ واقعی در زندگی اعمال می‌کنی و آن را، درست همان‌گونه که ما آموزهٔ دانش را می‌پذیریم، تصویری از بخشی از آگاهیِ واقعی می‌دانی. پس فقط همین ادعای خود را تبیین و مدلل ساز. شاید از همین طریق ادعای ما نیز مدلل گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Du giebst auch der Geometrie eine Anwendungauf das wirkliche Bewusstsein im Leben, und hältst sie, ebensowie wir die Wissenschaftslehre, für ein Bild eines Teiles deswirklichen Bewusstseins. Erkläre und begründe nur diesen deinen Anspruch. Vielleicht wird eben dadurch auch der un-serige begründet.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01241",
@@ -19848,8 +20279,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "Du ziehest in der wissenschaftlichen Geometrie die Linie,mit der du deinen willkürlich entworfenen Winkel mit seinenwillkürlich gezogenen Seiten schliessest. Du findest im Feldeeinen Triangel mit einem durch sich bestimmten Winkel, unddurch sich bestimmten zwei Seiten, die du missest. Bedarfstdu es nun noch, auch die dritte Seite zu messen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "تو در هندسه‌ی علمی، خطی را رسم می‌کنی که با آن زاویه‌ی دلخواهت را با اضلاعِ دلخواهت می‌بندی. تو در میدانِ عمل، مثلثی را با یک زاویه و دو ضلعِ معینِ بالذات می‌یابی که آن‌ها را اندازه‌گیری می‌کنی. آیا اکنون نیاز داری که ضلعِ سوم را نیز اندازه‌گیری کنی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Du ziehest in der wissenschaftlichen Geometrie die Linie,mit der du deinen willkürlich entworfenen Winkel mit seinenwillkürlich gezogenen Seiten schliessest. Du findest im Feldeeinen Triangel mit einem durch sich bestimmten Winkel, unddurch sich bestimmten zwei Seiten, die du missest. Bedarfstdu es nun noch, auch die dritte Seite zu messen?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01242",
@@ -19857,8 +20291,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. L. Keinesweges; ich kann durch das mir aus der Geo-metrie bekannte unveränderliche Verhältniss dieser dritten Seitezu den beiden anderen und zu dem gegenüberstehenden Win-kel, ihre wirkliche Länge durch blosses Rechnen finden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. به هیچ وجه؛ من می‌توانم از طریقِ نسبتِ تغییرناپذیرِ این ضلعِ سوم با دو ضلعِ دیگر و با زاویه‌ی مقابل که از هندسه برایم شناخته‌شده است، طولِ واقعیِ آن را از راهِ صرفِ محاسبه بیابم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Keinesweges; ich kann durch das mir aus der Geo-metrie bekannte unveränderliche Verhältniss dieser dritten Seitezu den beiden anderen und zu dem gegenüberstehenden Win-kel, ihre wirkliche Länge durch blosses Rechnen finden.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01243",
@@ -19866,8 +20303,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. A. Ihre wirkliche Länge, was heisst das?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. طولِ واقعیِ آن، این یعنی چه؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Ihre wirkliche Länge, was heisst das?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01244",
@@ -19875,8 +20315,15 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. L. Wenn ich sie etwa wirklich mit meinen Instrumen-ten mässe, so wie ich die ersten beiden gemessen habe, sowürde sich in dieser Messung gerade dieselbe Länge ergeben,welche ich durch Rechnung herausgebracht habe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اگر من فرضاً آن را واقعاً با ابزارهایم اندازه‌گیری می‌کردم، همان‌طور که دو تای اول را اندازه‌گیری کرده‌ام، در این اندازه‌گیری دقیقاً همان طول به دست می‌آمد که من از طریق محاسبه به دست آورده‌ام.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wenn ich sie etwa wirklich mit meinen Instrumen-ten mässe, so wie ich die ersten beiden gemessen habe, sowürde sich in dieser Messung gerade dieselbe Länge ergeben,welche ich durch Rechnung herausgebracht habe.",
+    "terms_used": [
+      "Wirklichkeit",
+      "Messen",
+      "Anschauung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01245",
@@ -19884,8 +20331,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. A. Und davon bist du festiglich überzeugt?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و آیا به این امر محکم و استوار متقاعد شده‌ای؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Und davon bist du festiglich überzeugt?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01246",
@@ -19893,8 +20343,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. L. Das bin ich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من چنین هستم.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Das bin ich.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01247",
@@ -19902,8 +20355,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. A. Und bist bereit dasselbe Verfahren bei allen mög-lichen Triangeln, die du im Felde antreffen möchtest, anzuwen-den, und befürchtest nicht, dass dir doch einer vorkommenkönnte, der eine Ausnahme von der Regel mache?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و آیا آماده‌ای که همین روش را در مورد تمام مثلث‌های ممکنی که ممکن است در میدان با آن‌ها روبه‌رو شوی به کار بب르ی، و نمی‌ترسی که مبادا با مثلثی مواجه شوی که استثنایی بر قاعده باشد؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Und bist bereit dasselbe Verfahren bei allen mög-lichen Triangeln, die du im Felde antreffen möchtest, anzuwen-den, und befürchtest nicht, dass dir doch einer vorkommenkönnte, der eine Ausnahme von der Regel mache?",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01248",
@@ -19911,8 +20367,11 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. L. Dies befürchte ich nicht; und es ist mir schlecht-hin unmöglich, es zu befürchten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من از این نمی‌ترسم؛ و برای من اصلاً و ابداً ناممکن است که از آن بترسم.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Dies befürchte ich nicht; und es ist mir schlecht-hin unmöglich, es zu befürchten.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01249",
@@ -19920,8 +20379,14 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. A. Worauf mag nun diese deine feste Ueberzeugungvon der Richtigkeit deines Bestimmens des wirklichen Maassesdieser dritten Seite, unabhängig von allem wirklichen Mes-sen derselben, und vor allem wirklichen Messen vorher, sichgründen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اکنون این باورِ راسخِ تو به درستیِ تعیینِ مقیاسِ واقعیِ این ضلعِ سوم، مستقل از هرگونه اندازه‌گیریِ واقعیِ آن و پیش از هر اندازه‌گیریِ واقعیِ آن، بر چه چیزی می‌تواند استوار باشد؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Worauf mag nun diese deine feste Ueberzeugungvon der Richtigkeit deines Bestimmens des wirklichen Maassesdieser dritten Seite, unabhängig von allem wirklichen Mes-sen derselben, und vor allem wirklichen Messen vorher, sichgründen?",
+    "terms_used": [
+      "Wirklichkeit",
+      "Bestimmen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01250",
@@ -19929,8 +20394,13 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "D. L. Wenn ich meiner recht inne werde, so muss ichmir dieses so denken, und kann es ungefähr auf folgende Weiseaussprechen:",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اگر من به درستی به خویشتن آگاه شوم، ناگزیرم این را چنین بیندیشم و می‌توانم آن را تقریباً به طریق زیر بیان کنم:",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wenn ich meiner recht inne werde, so muss ichmir dieses so denken, und kann es ungefähr auf folgende Weiseaussprechen:",
+    "terms_used": [
+      "Ich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01251",
@@ -19938,8 +20408,13 @@
     "work": "FSW2",
     "edition_ref": "S. 377",
     "de": "Wenn zwei Linien und der eingeschlossene Winkel als be-stimmt vorausgesetzt worden, kann dieser Winkel nur durchEine mögliche bestimmte, d. i. zu den vorausgesetzten Stückenin diesem bestimmten Verhältnisse stehende Seite geschlossen werden. Dies gilt für die Construction des Triangels in derfreien Phantasie, und wird durch die Anschauung unmittelbarklar und gewiss.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هنگامی که دو ضلع و زاویه میان آن‌ها به عنوان اموری معین فرض شده باشند، این زاویه تنها می‌تواند به واسطه یک ضلعِ معینِ ممکن، یعنی ضعی که در این نسبتِ معین با اجزای پیش‌فرض قرار دارد، بسته شود. این امر برای ترسیم مثلث در تخیل آزاد معتبر است، و به واسطه شهود بلافاصله روشن و یقین‌آور می‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "Wenn zwei Linien und der eingeschlossene Winkel als be-stimmt vorausgesetzt worden, kann dieser Winkel nur durchEine mögliche bestimmte, d. i. zu den vorausgesetzten Stückenin diesem bestimmten Verhältnisse stehende Seite geschlossen werden. Dies gilt für die Construction des Triangels in derfreien Phantasie, und wird durch die Anschauung unmittelbarklar und gewiss.",
+    "terms_used": [
+      "Anschauung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01252",
@@ -19947,8 +20422,16 @@
     "work": "FSW2",
     "edition_ref": "S. 378",
     "de": "Nun behandle ich ohne Weiteres, und mit derselben Ge-wissheit, gleich als ob auch dies mit in der Anschauung ent-halten wäre, den wirklichen Triangel nach den Gesetzen desnur construirten. Ich setze sonach factisch voraus, dass dasRecht zu dieser Anwendung wirklich in der Anschauung mitenthalten sey; ich betrachte die wirkliche Linie als eine gleich-sam, ich sage gleichsam, durch meine freie Construction ent-standene, und behandle sie also. Wie es sich mit dem Ent-stehen derselben in der That verhalte, darnach frage ich nicht;das Messen wenigstens ist ein Wiederconstruiren, ein Nachcon-struiren der vorhandenen Linie, und von diesem bin ich ge-nöthigt anzunehmen, es sey einem nur gleichnissweise voraus-zusetzenden ursprünglichen Construiren derselben Linie, aufdessen Wirklichkeit oder Nichtwirklichkeit ich mich übrigensnicht einlasse, vollkommen gleich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون بدون مقدمه، و با همان یقین، درست گویی که این نیز در شهود گنجانده شده است، مثلث واقعی را مطابق با قوانینِ مثلثی که صرفاً ترسیم شده است، بررسی می‌کنم. پس من واقعاً پیش‌فرض می‌گیرم که حقِ این کاربرد به راستی در شهود نیز گنجانده شده است؛ من خط واقعی را به گونه‌ای در نظر می‌گیرم که گویی — می‌گویم به گونه‌ای که گویی — به واسطه ترسیم آزادِ من پدید آمده است، و بنابراین با آن چنین رفتار می‌کنم. اینکه امرِ پیدایشِ آن در واقع چگونه است، از این امر نمی‌پُرسم؛ دست‌کم اندازه‌گیری، یک بازترسیم، یک پس‌ترسیمِ خط موجود است، و من ناگزیرم از این امر فرض کنم که آن کاملاً برابر است با یک ترسیمِ نخستینِ همان خط که صرفاً به نحو تمثیلی باید پیش‌فرض گرفته شود — ترسیمی که من در هر حال واردِ فعلیت یا عدمِ فعلیتِ آن نمی‌شوم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun behandle ich ohne Weiteres, und mit derselben Ge-wissheit, gleich als ob auch dies mit in der Anschauung ent-halten wäre, den wirklichen Triangel nach den Gesetzen desnur construirten. Ich setze sonach factisch voraus, dass dasRecht zu dieser Anwendung wirklich in der Anschauung mitenthalten sey; ich betrachte die wirkliche Linie als eine gleich-sam, ich sage gleichsam, durch meine freie Construction ent-standene, und behandle sie also. Wie es sich mit dem Ent-stehen derselben in der That verhalte, darnach frage ich nicht;das Messen wenigstens ist ein Wiederconstruiren, ein Nachcon-struiren der vorhandenen Linie, und von diesem bin ich ge-nöthigt anzunehmen, es sey einem nur gleichnissweise voraus-zusetzenden ursprünglichen Construiren derselben Linie, aufdessen Wirklichkeit oder Nichtwirklichkeit ich mich übrigensnicht einlasse, vollkommen gleich.",
+    "terms_used": [
+      "شهود",
+      "فعلیت",
+      "پیش‌فرض",
+      "ترسیم"
+    ],
+    "review_notes": "اصلاح واژه «تیمار می‌کنم» به «بررسی می‌کنم» برای تطابق با متن فلسفی."
   },
   {
     "id": "FSW2-p01253",
@@ -19956,8 +20439,16 @@
     "work": "FSW2",
     "edition_ref": "S. 378",
     "de": "D. A. Und hierdurch hast du zugleich sehr klar beschrie-ben, wie es sich mit dem Anspruche der Wissenschaftslehreauf eine Gültigkeit im wirklichen Bewusstseyn verhalte. Sowie in der ursprünglichen Construction des Triangels die dritteSeite sich bestimmt findet durch die anderen zwei und deneingeschlossenen Winkel; ebenso findet sich, der Wissenschafts-lehre zufolge, in der ursprünglichen Construction ein Gewissesim Bewusstseyn bestimmt durch ein Anderes im Bewusstseyn.Dies sind aber nur durch freie Phantasie gebildete, keineswe-ges wirkliche Bestimmungen des Bewusstseyns, so wie die Li-nien des Geometers nicht die Linien im Felde sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. و تو از این طریق هم‌زمان بسیار به روشنی توصیف کرده‌ای که ادعای آموزهٔ دانش به داشتنِ اعتبار در آگاهیِ واقعی چگونه است. همچنان‌که در ترسیم نخستین مثلث، ضلع سوم به واسطه دو ضلع دیگر و زاویه میان آن‌ها، به صورتِ متعین یافت می‌شود؛ به همین سان، به اقتضای آموزهٔ دانش، در ترسیم نخستین، امری معین در آگاهی به واسطه امری دیگر در آگاهی متعین یافت می‌شود. اما این‌ها صرفاً تعین‌های آگاهی هستند که به واسطه تخیل آزاد شکل گرفته‌اند، و به هیچ وجه تعین‌های واقعیِ آگاهی نیستند، همچنان‌که خطوطِ هندسه‌دان، خطوطِ درونِ مزرعه نیستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Und hierdurch hast du zugleich sehr klar beschrie-ben, wie es sich mit dem Anspruche der Wissenschaftslehreauf eine Gültigkeit im wirklichen Bewusstsein verhalte. Sowie in der ursprünglichen Construction des Triangels die dritteSeite sich bestimmt findet durch die anderen zwei und deneingeschlossenen Winkel; ebenso findet sich, der Wissenschafts-lehre zufolge, in der ursprünglichen Construction ein Gewissesim Bewusstsein bestimmt durch ein Anderes im Bewusstsein.Dies sind aber nur durch freie Phantasie gebildete, keineswe-ges wirkliche Bestimmungen des Bewusstseins, so wie die Li-nien des Geometers nicht die Linien im Felde sind.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی",
+      "متعین",
+      "تعین‌"
+    ],
+    "review_notes": "تأیید شد. هماهنگ با واژه‌نامه."
   },
   {
     "id": "FSW2-p01254",
@@ -19965,8 +20456,16 @@
     "work": "FSW2",
     "edition_ref": "S. 378",
     "de": "Es tritt jetzt eine dort gebildete Bestimmung des Bewusst-seyns wirklich ein; ebenso wie ein Winkel und zwei Seiten,deren freie Construction möglich war, im Felde gefunden wer-den. Du kannst ebenso fest glauben, dass mit der eingetrete-nen wirklichen Bestimmung zugleich die in dem Bilde als un-zertrennlich von der ersteren gefundenen, in der Wirklichkeiteingetreten — bestimmt so eingetreten sind, wie sie dort be-schrieben werden, und du wirst es, falls du die Beobachtung anstellst, wirklich so finden. Davon ist jeder, der sich zu die-ser Speculation erhebt, ebenso gewiss überzeugt, als es derGeometer davon ist, dass die Messung der wirklichen Linieseine Rechnung bestätigen werde. Die Bestimmungen des wirk-lichen Bewusstseyns, auf die er die Gesetze des frei construir-ten Bewusstseyns anzuwenden gezwungen ist, ebenso wie derGeometer die Gesetze des frei construirten Triangels auf denim Felde gefundenen, sind ihm nun auch gleichsam Resultateeiner ursprünglichen Construction, und werden in jener Beur-theilung so behandelt. Ob nun wirklich eine solche ursprüng-liche Construction des Bewusstseyns vor allem Bewusstseynvorher vorgegangen, darauf lässt er sich nicht ein; ja dieseFrage ist für ihn völlig ohne allen Sinn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون یک تعینِ آگاهی که در آنجا شکل گرفته است، به طور واقعی فعلیت می‌یابد؛ درست مانند زاویه و دو ضلعی که ترسیمِ آزادِ آن‌ها ممکن بود، و می‌توان آن‌ها را در مزرعه یافت. تو می‌توانی به همان اندازه راسخ باور داشته باشی که با وقوعِ تعینِ واقعیِ محقق‌شده، آن تعیناتی نیز که در تصویر به عنوانِ جدایی‌ناپذیر از تعینِ نخستین یافت شده بودند، در فعلیت تحقق یافته‌اند — به همان گونه‌ای متعین تحقق یافته‌اند که در آنجا توصیف می‌شوند؛ و تو نیز، اگر دست به مشاهده بزنی، آن را واقعاً چنین خواهی یافت. هر کس که به این تأمل برمی‌خیزد، از این امر به همان اندازه یقین‌آور متقاعد شده است که هندسه‌دان متقاعد است از اینکه اندازه‌گیریِ خطِ واقعی، حسابِ او را تأیید خواهد کرد. تعین‌های آگاهیِ واقعی، که او ناچار است قوانینِ آگاهیِ آزادانه ترسیم‌شده را بر آن‌ها اعمال کند — درست همانند هندسه‌دانی که قوانینِ مثلثِ آزادانه ترسیم‌شده را بر مثلثِ یافت‌شده در مزرعه اعمال می‌کند — اکنون برای او نیز به گونه‌ای، نتایجِ یک ترسیمِ نخستین هستند، و در آن داوری به همین سان با آن‌ها رفتار می‌شود. اینکه آیا واقعاً چنین ترسیمِ نخستینِ آگاهی‌ای پیش از هرگونه آگاهی‌ای رخ داده است یا نه، او وارد این بحث نمی‌شود؛ بلکه این پرسش برای او کاملاً فاقدِ هرگونه معنایی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es tritt jetzt eine dort gebildete Bestimmung des Bewusst-seyns wirklich ein; ebenso wie ein Winkel und zwei Seiten,deren freie Construction möglich war, im Felde gefunden wer-den. Du kannst ebenso fest glauben, dass mit der eingetrete-nen wirklichen Bestimmung zugleich die in dem Bilde als un-zertrennlich von der ersteren gefundenen, in der Wirklichkeiteingetreten — bestimmt so eingetreten sind, wie sie dort be-schrieben werden, und du wirst es, falls du die Beobachtung anstellst, wirklich so finden. Davon ist jeder, der sich zu die-ser Speculation erhebt, ebenso gewiss überzeugt, als es derGeometer davon ist, dass die Messung der wirklichen Linieseine Rechnung bestätigen werde. Die Bestimmungen des wirk-lichen Bewusstseins, auf die er die Gesetze des frei construir-ten Bewusstseins anzuwenden gezwungen ist, ebenso wie derGeometer die Gesetze des frei construirten Triangels auf denim Felde gefundenen, sind ihm nun auch gleichsam Resultateeiner ursprünglichen Construction, und werden in jener Beur-theilung so behandelt. Ob nun wirklich eine solche ursprüng-liche Construction des Bewusstseins vor allem Bewusstseinvorher vorgegangen, darauf lässt er sich nicht ein; ja dieseFrage ist für ihn völlig ohne allen Sinn.",
+    "terms_used": [
+      "تعین",
+      "فعلیت",
+      "آگاهی",
+      "تأمل"
+    ],
+    "review_notes": "اصلاح واژه «تحقق می‌یابد» به «فعلیت می‌یابد» برای حفظ تفکیک Wirklichkeit از Realität."
   },
   {
     "id": "FSW2-p01255",
@@ -19974,8 +20473,16 @@
     "work": "FSW2",
     "edition_ref": "S. 379",
     "de": "Das Urtheilen wenigstens ist ein Nachconstruiren, so wiebeim Geometer das Messen. Dieses muss mit einem, gleich-nissweise vorauszusetzenden, ursprünglichen Construiren desBeurtheilten übereinstimmen, und stimmt ganz sicher damitüberein, wenn richtig geurtheilt wird; so wie die Messung derLinie mit der Rechnung sicher übereinstimmt, wenn richtig ge-messen wird. Dies, und weiter nichts, soll der Anspruch derWissenschaftslehre auf eine Gültigkeit auch noch ausser ihrselbst, für das wirkliche Bewusstseyn im Leben, bedeuten; undso gründet dieser Anspruch, ebenso wie die ganze Wissen-schaft, sich auf dieselbe unmittelbare Anschauung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حکم کردن دست‌کم یک پس‌ترسیم است، درست مانند اندازه‌گیری در نزد هندسه‌دان. این امر باید با یک ترسیمِ نخستینِ امرِ مورد حکم — که به نحو تمثیلی باید پیش‌فرض گرفته شود — انطباق داشته باشد، و اگر به درستی حکم شود، قطعا با آن انطباق می‌یابد؛ همچنان‌که اگر به درستی اندازه‌گیری شود، اندازه‌گیریِ خط قطعاً با محاسبه انطباق می‌یابد. این، و نه هیچ چیز دیگر، معنای ادعای آموزهٔ دانش به داشتنِ اعتباری فراتر از خودِ آن، برای آگاهیِ واقعی در زندگی است؛ و بدین سان، این ادعا، هم‌چون تمامیِ علم، بر همین شهودِ بی‌واسطه استوار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Urteilen wenigstens ist ein Nachconstruiren, so wiebeim Geometer das Messen. Dieses muss mit einem, gleich-nissweise vorauszusetzenden, ursprünglichen Construiren desBeurtheilten übereinstimmen, und stimmt ganz sicher damitüberein, wenn richtig geurtheilt wird; so wie die Messung derLinie mit der Rechnung sicher übereinstimmt, wenn richtig ge-messen wird. Dies, und weiter nichts, soll der Anspruch derWissenschaftslehre auf eine Gültigkeit auch noch ausser ihrselbst, für das wirkliche Bewusstsein im Leben, bedeuten; undso gründet dieser Anspruch, ebenso wie die ganze Wissen-schaft, sich auf dieselbe unmittelbare Anschauung.",
+    "terms_used": [
+      "حکم",
+      "آموزهٔ دانش",
+      "آگاهی",
+      "شهود"
+    ],
+    "review_notes": "اصلاح «امر مورد داوری» به «امر مورد حکم» برای حفظ ریشه Urteil."
   },
   {
     "id": "FSW2-p01256",
@@ -19983,8 +20490,17 @@
     "work": "FSW2",
     "edition_ref": "S. 379",
     "de": "Und so glaube ich dir denn einen hinlänglich klaren Be-griff nicht nur von der Absicht der Wissenschaftslehre über-haupt, sondern auch von dem Verfahren derselben, und denGründen dieses Verfahrens, gegeben zu haben. Sie construirtdas gesammte gemeinsame Bewusstseyn aller vernünftigen We-sen schlechthin a priori, seinen Grundzügen nach, ebenso wiedie Geometrie die allgemeinen Begrenzungsweisen des Raumesdurch alle vernünftige Wesen schlechthin a priori construirt.Sie hebt an von der einfachsten und durchaus charakteristi-schen Bestimmung des Selbstbewusstseyns, der Anschauungoder Ichheit, und geht in der Voraussetzung, dass das voll-ständig bestimmte Selbstbewusstseyn letztes Resultat aller an-deren Bestimmungen des Bewusstseyns sey, fort, bis dieses ab- geleitet ist; indem sich ihr an jedes Glied ihrer Kette stets einneues anknüpft, wovon ihr in unmittelbarer Anschauung klarist, dass es bei jedem vernünftigen Wesen sich eben also an-knüpfen müsse.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و ازاین‌رو گمان می‌کنم که مفهومی به اندازه کافی روشن، نه تنها از غایتِ آموزهٔ دانش به طور کلی، بلکه همچنین از رویهٔ آن و بنیادهایِ این رویه، به تو داده‌ام. این علم، تمامِ آگاهیِ مشترکِ تمامی موجودات عقلانی را تماماً پیشینی، بر اساس بنیادهای بنیادینِ آن، ترسیم می‌کند؛ درست همان‌طور که هندسه، شیوه‌های عامِ محدودسازیِ فضا توسط تمامی موجودات عقلانی را تماماً پیشینی ترسیم می‌کند. این علم از ساده‌ترین و سراسر مشخص‌ترین تعینِ خودآگاهی، یعنی شهود یا خویشتن‌بودگی (Ichheit) آغاز می‌کند، و با این پیش‌فرض پیش می‌رود که خودآگاهیِ کاملاً متعین، آخرین نتیجه تمامیِ تعینات دیگرِ آگاهی است، تا زمانی که این خودآگاهی اشتقاق یابد؛ به گونه‌ای که در هر حلقه از زنجیرهٔ خود، پیوسته پیوندِ تازه‌ای به آن می‌افزاید که به واسطهٔ شهودِ بی‌واسطه برای آن روشن است که باید در هر موجود عقلانی نیز دقیقاً به همین شکل پیوند بخورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Und so glaube ich dir denn einen hinlänglich klaren Be-griff nicht nur von der Absicht der Wissenschaftslehre über-haupt, sondern auch von dem Verfahren derselben, und denGründen dieses Verfahrens, gegeben zu haben. Sie construirtdas gesammte gemeinsame Bewusstsein aller vernünftigen We-sen schlechthin a priori, seinen Grundzügen nach, ebenso wiedie Geometrie die allgemeinen Begrenzungsweisen des Raumesdurch alle vernünftige Wesen schlechthin a priori construirt.Sie hebt an von der einfachsten und durchaus charakteristi-schen Bestimmung des Selbstbewusstseyns, der Anschauungoder Ichheit, und geht in der Voraussetzung, dass das voll-ständig bestimmte Selbstbewusstseyn letztes Resultat aller an-deren Bestimmungen des Bewusstseins sey, fort, bis dieses ab- geleitet ist; indem sich ihr an jedes Glied ihrer Kette stets einneues anknüpft, wovon ihr in unmittelbarer Anschauung klarist, dass es bei jedem vernünftigen Wesen sich eben also an-knüpfen müsse.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "پیشینی",
+      "خودآگاهی",
+      "شهود",
+      "خویشتن‌بودگی"
+    ],
+    "review_notes": "تأیید شد. استفاده دقیق از اصطلاحات واژه‌نامه."
   },
   {
     "id": "FSW2-p01257",
@@ -19992,8 +20508,15 @@
     "work": "FSW2",
     "edition_ref": "S. 380",
     "de": "Setze Ich = A, so findet sich in der Anschauung des Con-struirens dieses A, dass unabtrennlich ein B daran sich schliesse;in der Anschauung des Construirens dieses B, dass an diesessich wiederum ein C anschliesse; und so immerfort, bis manbei dem letzten Gliede des A, dem vollständigen Selbstbewusst-seyn ankommt, das durch sich selbst geschlossen und vollstän-dig erscheint.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر من = A گذاشته شود، آنگاه در شهودِ ترسیمِ این A چنین یافت می‌شود که یک B به نحو جدایی‌ناپذیری به آن ملحق می‌شود؛ و در شهودِ ترسیمِ این B، چنین یافت می‌شود که باز هم یک C به آن ملحق می‌شود؛ و این روند پیوسته ادامه می‌یابد، تا زمانی که به آخرین حلقهٔ A، یعنی خودآگاهیِ کامل برسیم که از طریقِ خودِ خویش بسته و کامل به نظر می‌رسد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Setze Ich = A, so findet sich in der Anschauung des Con-struirens dieses A, dass unabtrennlich ein B daran sich schliesse;in der Anschauung des Construirens dieses B, dass an diesessich wiederum ein C anschliesse; und so immerfort, bis manbei dem letzten Gliede des A, dem vollständigen Selbstbewusst-seyn ankommt, das durch sich selbst geschlossen und vollstän-dig erscheint.",
+    "terms_used": [
+      "من",
+      "شهود",
+      "خودآگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01258",
@@ -20001,8 +20524,14 @@
     "work": "FSW2",
     "edition_ref": "S. 380",
     "de": "D. A. Es wird gesagt, dass ein gewisses System des Be-wusstseyns für das vernünftige Wesen sey, so wie dieses We-sen nur selbst sey. Lässt das in diesem Bewusstseyn Enthal-tene sich bei jedem Menschen voraussetzen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. گفته می‌شود که نظامِ معینی از آگاهی برای موجودِ عقلانی وجود دارد، درست همان‌طور که خودِ این موجود نیز فقط وجود دارد. آیا می‌توان آنچه را که در این آگاهی گنجانده شده است، در مورد هر انسانی پیش‌فرض گرفت؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Es wird gesagt, dass ein gewisses System des Be-wusstseyns für das vernünftige Wesen sey, so wie dieses We-sen nur selbst sey. Lässt das in diesem Bewusstsein Enthal-tene sich bei jedem Menschen voraussetzen?",
+    "terms_used": [
+      "آگاهی",
+      "پیش‌فرض"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01259",
@@ -20010,8 +20539,13 @@
     "work": "FSW2",
     "edition_ref": "S. 380",
     "de": "D. L. Ohne Zweifel. Es liegt ja schon unmittelbar in dei-ner Beschreibung jenes Systemes, dass dasselbe allen Menschengemeinschaftlich sey.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. بدون تردید. اصلاً در همان توصیفِ تو از آن نظام به طور بی‌واسطه نهفته است که این نظام برای همه انسان‌ها مشترک است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ohne Zweifel. Es liegt ja schon unmittelbar in dei-ner Beschreibung jenes Systemes, dass dasselbe allen Menschengemeinschaftlich sey.",
+    "terms_used": [
+      "بی‌واسطه"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01260",
@@ -20019,8 +20553,14 @@
     "work": "FSW2",
     "edition_ref": "S. 380",
     "de": "D. A. Lässt sich auch voraussetzen, dass Jeder die Ge-genstände hieraus richtig beurtheilen, und von einem auf dasandere ohne Fehl schliessen werde?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا همچنین می‌توان پیش‌فرض گرفت که هر کس بتواند اشیاء را از این رهگذر به درستی داوری کند و بدون خطا از یکی به دیگری استنتاج نماید؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Lässt sich auch voraussetzen, dass Jeder die Ge-genstände hieraus richtig beurtheilen, und von einem auf dasandere ohne Fehl schliessen werde?",
+    "terms_used": [
+      "Urteil",
+      "schliessen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01261",
@@ -20028,8 +20568,15 @@
     "work": "FSW2",
     "edition_ref": "S. 380",
     "de": "D. L. Wenn er das Allen angeborene und zu jenem Sy-steme gleichfalls gehörende Vermögen des Urtheils einigermaas-sen geübt hat, allerdings. Es ist sogar billig, dass man diesemässige Uebung der Urtheilskraft bei jedem ohne weiteres vor-aussetze, bis das Gegentheil bewiesen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اگر او قوه حکم را که در همه انسان‌ها به فطرت بهدیه شده و کماکان متعلق به آن نظام است تا حدی تمرین داده باشد، قطعاً چنین است. حتی منصفانه است که این میزان تمرینِ قوهٔ حکم در مورد هر کس بدون مقدمه پیش‌فرض گرفته شود، تا زمانی که خلاف آن ثابت شود.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Wenn er das Allen angeborene und zu jenem Sy-steme gleichfalls gehörende Vermögen des Urteils einigermaas-sen geübt hat, allerdings. Es ist sogar billig, dass man diesemässige Uebung der Urteilskraft bei jedem ohne weiteres vor-aussetze, bis das Gegentheil bewiesen ist.",
+    "terms_used": [
+      "Vermögen",
+      "Urtheil",
+      "Urtheilskraft"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01262",
@@ -20037,8 +20584,15 @@
     "work": "FSW2",
     "edition_ref": "S. 380",
     "de": "D. A. Was aber in jenem, allen Menschen gleichsam zurAusstattung mitgegebenen allgemeinen Systeme nicht liegt,sondern erst durch eine willkürliche und freie Abstraction und Reflexion hervorgebracht werden muss, lässt sich dies auchbei jedwedem ohne weiteres als bekannt voraussetzen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اما آنچه در آن نظام عام که گویی به عنوان توشه و تجهیزات به همه انسان‌ها داده شده است قرار ندارد، بلکه تنها باید از طریق انتزاع و تأملی دلخواهمند و آزاد پدید آورده شود، آیا می‌توان این را نیز در مورد هر فردی بدون مقدمه به عنوان امری شناخته‌شده پیش‌فرض گرفت؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Was aber in jenem, allen Menschen gleichsam zurAusstattung mitgegebenen allgemeinen Systeme nicht liegt,sondern erst durch eine willkürliche und freie Abstraction und Reflexion hervorgebracht werden muss, lässt sich dies auchbei jedwedem ohne weiteres als bekannt voraussetzen?",
+    "terms_used": [
+      "Abstraction",
+      "Reflexion",
+      "frei"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01263",
@@ -20046,8 +20600,14 @@
     "work": "FSW2",
     "edition_ref": "S. 381",
     "de": "D. L. Offenbar nicht. Jeder erhält es erst dadurch, dasser die erforderliche Abstraction mit Freiheit vornimmt, und aus-serdem hat er es nicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آشکار است که خیر. هر کس آن را تنها از این راه به دست می‌آورد که انتزاعِ لازم را با آزادی انجام دهد، وگرنه آن را ندارد.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Offenbar nicht. Jeder erhält es erst dadurch, dasser die erforderliche Abstraction mit Freiheit vornimmt, und aus-serdem hat er es nicht.",
+    "terms_used": [
+      "Abstraction",
+      "Freiheit"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01264",
@@ -20055,8 +20615,17 @@
     "work": "FSW2",
     "edition_ref": "S. 381",
     "de": "D. A. Wenn sonach etwa jemand über das oben sattsambeschriebene Ich, von welchem die Wissenschaftslehre ausgeht,sein Urtheil abgeben wollte, und dieses Ich in dem gemeinenBewusstseyn als ein gegebenes suchte: könnte dessen Redezur Sache passen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. بنابراین اگر فرضاً کسی می‌خواست دربارهٔ «من» که در بالا به کفایت توصیف شد و آموزهٔ دانش از آن آغاز می‌شود، حکم خود را صادر کند و این «من» را در آگاهی متعارف به عنوان امری داده‌شده بجوید: آیا سخن او می‌توانست به اصل مطلب اصابت کند؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Wenn sonach etwa jemand über das oben sattsambeschriebene Ich, von welchem die Wissenschaftslehre ausgeht,sein Urteil abgeben wollte, und dieses Ich in dem gemeinenBewusstsein als ein gegebenes suchte: könnte dessen Redezur Sache passen?",
+    "terms_used": [
+      "Ich",
+      "Wissenschaftslehre",
+      "Urtheil",
+      "Bewusstseyn",
+      "gegebenes"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01265",
@@ -20064,8 +20633,14 @@
     "work": "FSW2",
     "edition_ref": "S. 381",
     "de": "D. L. Offenbar nicht: denn dasjenige, wovon geredetwird, wird gar nicht im gemeinen Bewusstseyn gefunden, son-dern es muss erst durch eine freie Abstraction erzeugt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آشکار است که خیر: زیرا آنچه درباره‌اش سخن گفته می‌شود، اصلاً در آگاهی متعارف یافت نمی‌شود، بلکه نخست باید از طریق یک انتزاع آزاد تولید شود.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Offenbar nicht: denn dasjenige, wovon geredetwird, wird gar nicht im gemeinen Bewusstsein gefunden, son-dern es muss erst durch eine freie Abstraction erzeugt werden.",
+    "terms_used": [
+      "Bewusstseyn",
+      "Abstraction"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01266",
@@ -20073,8 +20648,16 @@
     "work": "FSW2",
     "edition_ref": "S. 381",
     "de": "D. A. Ferner, der Wissenschaftslehrer beschreibt, so wiewir sein Verfahren haben kennen lernen, von diesem erstenGliede aus eine stätige Reihe von Bestimmungen des Bewusst-seyns, in welche an jedes vorhergehende Glied in der Reihesich ein zweites, an dieses ein drittes hängt, u. s. w. DieseGlieder seiner Kette nun sind es, von welchen er spricht, undseine Sätze und Behauptungen aussaget. Auf welche Weisekann nun wohl jemand von dem ersten aus zum zweiten, vondiesem zum dritten, u. s. f. kommen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. افزون بر این، آموزگارِ آموزهٔ دانش، چنان‌که روش او را شناخته‌ایم، از این رکن نخست، سلسله‌ای پیوسته از تعیّناتِ آگاهی را توصیف می‌کند که در آن، به هر رکن پیشین در این سلسله، رکنی دوم، و به این یکی رکنی سوم و الی آخر پیوند می‌خورد. حالا این ارکانِ زنجیرهٔ او هستند که او درباره‌شان سخن می‌گوید و احکام و دعاوی خود را درباره‌شان بیان می‌کند. اکنون کسی چگونه ممکن است از رکن نخست به رکن دوم، از این یکی به سوم و الی آخر برسد؟",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Ferner, der Wissenschaftslehrer beschreibt, so wiewir sein Verfahren haben kennen lernen, von diesem erstenGliede aus eine stätige Reihe von Bestimmungen des Bewusst-seyns, in welche an jedes vorhergehende Glied in der Reihesich ein zweites, an dieses ein drittes hängt, u. s. w. DieseGlieder seiner Kette nun sind es, von welchen er spricht, undseine Sätze und Behauptungen aussaget. Auf welche Weisekann nun wohl jemand von dem ersten aus zum zweiten, vondiesem zum dritten, u. s. f. kommen?",
+    "terms_used": [
+      "Wissenschaftslehre",
+      "Glied",
+      "Bestimmungen",
+      "Bewusstseyn"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01267",
@@ -20082,8 +20665,14 @@
     "work": "FSW2",
     "edition_ref": "S. 381",
     "de": "D. L. Deiner Beschreibung nach lediglich dadurch, dasser das erste wirklich innerlich in sich selbst construirt, dabeiin sich hineinsieht, ob ihm in der Construction desselben einzweites entstehe, und was dieses sey: dieses zweite wiederumconstruirt, und attendirt, ob ihm ein drittes entstehe, und wel-ches, u. s. w. Nur in dieser Anschauung seines Construirenserhält er den Gegenstand, von dem Etwas ausgesagt wird; undohne dieses Construiren ist für ihn gar nichts da, wovon ge-redet wurde. So nemlich müsste sich die Sache deiner obi-gen Beschreibung nach verhalten: und so hast du ohne Zwei-fel gewollt, dass ich dir antworte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. بنا بر توصیفِ تو، صرفاً از این راه که او رکن نخست را به راستی و در درون خودِ خویشتن بسازد (کانستروئه کند)، در این اثنا در درون خود بنگرد که آیا در جریانِ ساختنِ آن، رکنی دوم برایش پدید می‌آید و این رکن چیست؛ سپس این رکن دوم را نیز بسازد، و توجه کند که آیا رکنی سوم برایش پدید می‌آید و کدام است، الی آخر. تنها در این شهودِ ساختنِ خویش است که او آن موضوعی را به چنگ می‌آورد که چیزی درباره‌اش حکم می‌شود؛ و بدون این ساختن، هیچ‌چیزِ دیگری برای او در کار نیست که درباره‌اش سخن رفته باشد. با کانونی‌شدن بر توصیفِ پیشینِ تو، امر باید بدین منوال باشد: و تو بی‌تردید خواسته‌ای که من این‌گونه به تو پاسخ دهم.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Deiner Beschreibung nach lediglich dadurch, dasser das erste wirklich innerlich in sich selbst construirt, dabeiin sich hineinsieht, ob ihm in der Construction desselben einzweites entstehe, und was dieses sey: dieses zweite wiederumconstruirt, und attendirt, ob ihm ein drittes entstehe, und wel-ches, u. s. w. Nur in dieser Anschauung seines Construirenserhält er den Gegenstand, von dem Etwas ausgesagt wird; undohne dieses Construiren ist für ihn gar nichts da, wovon ge-redet wurde. So nemlich müsste sich die Sache deiner obi-gen Beschreibung nach verhalten: und so hast du ohne Zwei-fel gewollt, dass ich dir antworte.",
+    "terms_used": [
+      "Anschauung",
+      "Gegenstand"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01268",
@@ -20091,8 +20680,16 @@
     "work": "FSW2",
     "edition_ref": "S. 381",
     "de": "Mir aber stösst hierbei noch folgender Zweifel auf. DieseReihe, die der Wissenschaftslehrer beschreibt, besteht aus ge-trennten, besonderen Bestimmungen des Bewusstseyns. Aberauch in dem wirklichen gemeinen Bewusstseyn, welches einem 382 Sonnenklarer Bericht an das grössere Publicum 133 jeden ohne alle Wissenschaftslehre zukommt, giebt es abgeson-derte Mannigfaltige des Bewusstseyns. Sind nun die ersterendieselben, auf eben diese Weise getrennt und geschieden, wiedie letzteren: so sind die Elemente in der Reihe der Wissen-schaftslehre auch aus dem wirklichen Bewusstseyn bekannt;und es bedarf gerade nicht der Anschauung, um dieselbenkennbar zu machen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما در این میان، این تردیدِ دیگر برای من پیش می‌آید. این سلسله‌ای که آموزهٔ دانش آن را توصیف می‌کند، از تعیّن‌های مجزا و ویژه‌ای از آگاهی تشکیل شده است. اما در آگاهیِ متعارفِ واقعی نیز — آگاهی‌ای که هر کسی، بدون هیچ‌گونه آموزهٔ دانش، از آن بهره‌مند است — کثرت‌های مجزایی از آگاهی وجود دارد. اکنون اگر اولی‌ها همان آگاهی‌های پیشین باشند، که درست به همان سان مجزا و تفکیک شده‌اند که دومی‌ها: در این صورت، عناصرِ موجود در سلسلهٔ آموزهٔ دانش نیز از آگاهیِ واقعی شناخته‌شده هستند؛ و برای قابل‌شناساساختنِ آن‌ها، اصلاً نیازی به شهود نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Mir aber stösst hierbei noch folgender Zweifel auf. DieseReihe, die der Wissenschaftslehrer beschreibt, besteht aus ge-trennten, besonderen Bestimmungen des Bewusstseins. Aberauch in dem wirklichen gemeinen Bewusstsein, welches einem 382 Sonnenklarer Bericht an das grössere Publicum 133 jeden ohne alle Wissenschaftslehre zukommt, giebt es abgeson-derte Mannigfaltige des Bewusstseins. Sind nun die ersterendieselben, auf eben diese Weise getrennt und geschieden, wiedie letzteren: so sind die Elemente in der Reihe der Wissen-schaftslehre auch aus dem wirklichen Bewusstsein bekannt;und es bedarf gerade nicht der Anschauung, um dieselbenkennbar zu machen.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تعیّن‌",
+      "آگاهی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01269",
@@ -20100,8 +20697,15 @@
     "work": "FSW2",
     "edition_ref": "S. 382",
     "de": "D. A. Es reicht hier vollkommen hin, dir nur kurz undhistorisch zu sagen, dass die Absonderungen der Wissenschafts-lehre und die des wirklichen Bewusstseyns durchaus nichtdieselben, sondern völlig verschieden sind. Zwar kommen diedes Bewusstseyns in der Wissenschaftslehre gleichfalls vor, abernur als letztes Abgeleitetes. Auf dem Wege ihrer Ableitungaber liegen in der philosophischen Construction und Anschauungnoch ganz andere Elemente, durch deren Vereinigung erst einabgesondertes Ganzes des wirklichen Bewusstseyns überhauptentsteht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. در اینجا کاملاً کفایت می‌کند که به اختصار و به شیوه‌ای تاریخی به تو بگویم که تفکیک‌های آموزهٔ دانش و تفکیک‌های آگاهیِ واقعی به هیچ وجه یکسان نیستند، بلکه کاملاً با یکدیگر متفاوتند. درست است که مواردِ مربوط به آگاهی در آموزهٔ دانش نیز به نوبهٔ خود ظاهر می‌شوند، اما صرفاً به عنوان امری مشتق‌شدهٔ متاخر. با این حال، در مسیرِ اشتقاقِ آن‌ها، عناصر کاملاً متفاوتی در ساختار و شهودِ فلسفی قرار دارند که از طریقِ اتحادِ آن‌هاست که در وهلهٔ نخست، کلیتی تفکیک‌شده از آگاهیِ واقعی به طور کلی پدید می‌آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Es reicht hier vollkommen hin, dir nur kurz undhistorisch zu sagen, dass die Absonderungen der Wissenschafts-lehre und die des wirklichen Bewusstseins durchaus nichtdieselben, sondern völlig verschieden sind. Zwar kommen diedes Bewusstseins in der Wissenschaftslehre gleichfalls vor, abernur als letztes Abgeleitetes. Auf dem Wege ihrer Ableitungaber liegen in der philosophischen Construction und Anschauungnoch ganz andere Elemente, durch deren Vereinigung erst einabgesondertes Ganzes des wirklichen Bewusstseins überhauptentsteht.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01270",
@@ -20109,8 +20713,17 @@
     "work": "FSW2",
     "edition_ref": "S. 382",
     "de": "Dass ich hiervon ein Beispiel anführe! — Das Ich des wirk-lichen Bewusstseyns ist allerdings auch ein besonderes undabgetrenntes: es ist eine Person unter mehreren Personen, wel-che insgesammt, jeder für sich, sich gleichfalls Ich nennen; undeben bis zum Bewusstseyn dieser Persönlichkeit setzt die Wis-senschaftslehre ihre Ableitung fort. Ganz etwas anderes istdas Ich, von welchem die Wissenschaftslehre ausgeht: es istdurchaus nichts weiter, als die Identität des Bewusstseyendenund Bewussten; und zu dieser Absonderung muss man sicherst durch Abstraction, von allem Uebrigen in der Persönlich-keit, erheben. — Diejenigen, die da versichern, sie könnten imBegriffe des Ich von dem der Individualität nicht absehen, ha-ben ganz recht, wenn sie davon reden, wie sie im gemeinenBewusstseyn sich finden; denn da, in der Wahrnehmung, istjene Identität, die sie gewöhnlich ganz übersehen, und dieseIndividualität, auf die sie nicht nur mit, sondern beinahe alleinattendiren, unzertrennlich vereinigt. Vermögen sie aber über-haupt nicht von dem wirklichen Bewusstseyn und seinen That-sachen zu abstrahiren, so hat die Wissenschaftslehre alle An-sprüche an sie verloren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ای کاش مثالی از این امر می‌زدم! — منِ آگاهیِ واقعی بدون تردید امری ویژه و تفکیک‌شده نیز هست: این من، شخصی در میان چندین شخص است که همگیِ آن‌ها، هر یک به سهمِ خود، خود را نیز «من» می‌نامند؛ و آموزهٔ دانش، اشتقاقِ خود را دقیقاً تا سرحدِ آگاهی نسبت به این شخص‌بودگی ادامه می‌دهد. «من»ی که آموزهٔ دانش از آن آغاز می‌کند، کاملاً چیز دیگری است: این «من» چیزی بیش از این‌همانیِ امرِ آگاه‌شونده و امرِ آگاه‌شده نیست؛ و انسان بی‌گمان باید نخست از طریق انتزاع از هر چیزِ دیگری که در شخص‌بودگی وجود دارد، خود را به این تفکیک ارتقا دهد. — کسانی که اطمینان می‌دهند که در مفهومِ من نمی‌توانند از مفهومِ فردیت چشم‌پوشی کنند، کاملاً حق دارند وقتی از آن چیزی سخن می‌گویند که خود را در آگاهیِ متعارف بازمی‌یابند؛ زیرا در آنجا، یعنی در ادراک حسی، آن این‌همانی‌ای که آنان معمولاً کاملاً نادیده‌اش می‌گیرند، با این فردیتی که آنان نه تنها همراه با آن، بلکه تقریباً منحصراً به آن توجه می‌کنند، به شکلی تفکیک‌ناپذیر با یکدیگر متحد شده است. اما اگر آنان اصلا تواناییِ انتزاع‌جستن از آگاهیِ واقعی و حقایقِ مستندِ آن را نداشته باشند، در این صورت آموزهٔ دانش تمامی ادعاهای خود را نسبت به آنان از دست داده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dass ich hiervon ein Beispiel anführe! — Das Ich des wirk-lichen Bewusstseins ist allerdings auch ein besonderes undabgetrenntes: es ist eine Person unter mehreren Personen, wel-che insgesammt, jeder für sich, sich gleichfalls Ich nennen; undeben bis zum Bewusstsein dieser Persönlichkeit setzt die Wis-senschaftslehre ihre Ableitung fort. Ganz etwas anderes istdas Ich, von welchem die Wissenschaftslehre ausgeht: es istdurchaus nichts weiter, als die Identität des Bewusstseyendenund Bewussten; und zu dieser Absonderung muss man sicherst durch Abstraction, von allem Uebrigen in der Persönlich-keit, erheben. — Diejenigen, die da versichern, sie könnten imBegriffe des Ich von dem der Individualität nicht absehen, ha-ben ganz recht, wenn sie davon reden, wie sie im gemeinenBewusstsein sich finden; denn da, in der Wahrnehmung, istjene Identität, die sie gewöhnlich ganz übersehen, und dieseIndividualität, auf die sie nicht nur mit, sondern beinahe alleinattendiren, unzertrennlich vereinigt. Vermögen sie aber über-haupt nicht von dem wirklichen Bewusstsein und seinen That-sachen zu abstrahiren, so hat die Wissenschaftslehre alle An-sprüche an sie verloren.",
+    "terms_used": [
+      "من",
+      "آموزهٔ دانش",
+      "شخص‌بودگی",
+      "این‌همانی",
+      "ادراک حسی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01271",
@@ -20118,8 +20731,16 @@
     "work": "FSW2",
     "edition_ref": "S. 383",
     "de": "In den bisherigen philosophischen Systemen, welche ins-gesammt, nur ohne es selbst recht deutlich zu wissen, auf dieBeschreibung derselben Reihe ausgingen, welche die Wissen-schaftslehre beschreibt, und dieselbe stückweise auch rechtgut trafen, kommt ein Theil dieser Absonderungen und Benen-nungen für dieselben vor, z. B. Substanz, Accidens u. dergl.Aber theils versteht ohne Anschauung auch diese keiner, son-dern erhält nur ein leeres Wort statt der Sache, wie sie dennauch wirklich von geistlosen Philosophen für bestehende Dingegehalten worden sind; theils setzt die Wissenschaftslehre, dasie sich zu einer höheren Abstractiou erhebt, als jene Systemealle, diese Abgesonderte aus weit einfacheren Elementen, alsoganz anders, zusammen; endlich sind jene in den bisherigenSystemen vorhandenen künstlichen Begriffe zum Theil sogarunrichtig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بر این اساس، در تمامی نظام‌های فلسفیِ پیشین — نظام‌هایی که همگیِ آن‌ها، صرفاً بدون آنکه خود به درستی بدانند، در پیِ توصیفِ همان سلسله‌ای بودند که آموزهٔ دانش آن را توصیف می‌کند، و همان سلسله را تکه‌تکه و به درستی نیز هدف قرار دادند — پاره‌ای از این تفکیک‌ها و نام‌گذاری‌ها برای آن‌ها ظاهر می‌شود، برای نمونه: جوهر، عرض و امثالهم. اما از سویی، هیچ‌کس بدون شهود این‌ها را نیز درک نمی‌کند، بلکه به‌جای خودِ امر، صرفاً واژه‌ای تهی به دست می‌آورد، چنان‌که این مفاهیم واقعاً توسط فیلسوفانِ بی‌روح نیز اشیاءِ موجود پنداشته شده‌اند؛ و از سوی دیگر، آموزهٔ دانش، از آنجا که خود را به سطحی بالاتر از تمامیِ آن نظام‌ها ارتقا می‌دهد، این امورِ تفکیک‌شده را از عناصرِ بسیار ساده‌تری و در نتیجه به شکلی کاملاً متفاوت با یکدیگر ترکیب می‌کند؛ و سرانجام اینکه، آن مفاهیمِ مصنوعیِ موجود در نظام‌های پیشین، پاره‌ای اوقات حتی نادرست نیز هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "In den bisherigen philosophischen Systemen, welche ins-gesammt, nur ohne es selbst recht deutlich zu wissen, auf dieBeschreibung derselben Reihe ausgingen, welche die Wissen-schaftslehre beschreibt, und dieselbe stückweise auch rechtgut trafen, kommt ein Teil dieser Absonderungen und Benen-nungen für dieselben vor, z. B. Substanz, Accidens u. dergl.Aber theils versteht ohne Anschauung auch diese keiner, son-dern erhält nur ein leeres Wort statt der Sache, wie sie dennauch wirklich von geistlosen Philosophen für bestehende Dingegehalten worden sind; theils setzt die Wissenschaftslehre, dasie sich zu einer höheren Abstractiou erhebt, als jene Systemealle, diese Abgesonderte aus weit einfacheren Elementen, alsoganz anders, zusammen; endlich sind jene in den bisherigenSystemen vorhandenen künstlichen Begriffe zum Teil sogarunrichtig.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "جوهر",
+      "شهود",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01272",
@@ -20127,8 +20748,14 @@
     "work": "FSW2",
     "edition_ref": "S. 383",
     "de": "Alles dasjenige sonach, wovon diese Wissenschaft redet,ist schlechthin nur in der Anschauung und für sie da, für den,der jene Reihe wirklich construirt, und ausser dieser Bedin-gung durchaus nicht: und alle Sätze der Wissenschaftslehresind ohne diese Construction durchaus ohne allen Sinn undBedeutung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنا بر این، تمام آن چیزی که این علم از آن سخن می‌گوید، منحصراً و صرفاً در شهود و برای آن وجود دارد، یعنی برای کسی که آن سلسله را به راستی می‌سازد، و بدون این شرط به هیچ وجه وجود ندارد؛ و تمامی قضایای آموزهٔ دانش بدون این ساختار، سراسر فاقد هرگونه معنا و دلالتی هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Alles dasjenige sonach, wovon diese Wissenschaft redet,ist schlechthin nur in der Anschauung und für sie da, für den,der jene Reihe wirklich construirt, und ausser dieser Bedin-gung durchaus nicht: und alle Sätze der Wissenschaftslehresind ohne diese Construction durchaus ohne allen Sinn undBedeutung.",
+    "terms_used": [
+      "شهود",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01273",
@@ -20136,8 +20763,11 @@
     "work": "FSW2",
     "edition_ref": "S. 383",
     "de": "D. L. Ist dies dein ganzer Ernst, und soll ich es in derhöchsten Strenge nehmen, und ohne einige Uebertreibung ab-zurechnen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آیا این تمامِ جدیّتِ توست، و آیا باید آن را در بالاترین سطحِ سخت‌گیری تلقی کنم و بدون کسرِ هیچ‌گونه مبالغه‌ای حساب کنم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ist dies dein ganzer Ernst, und soll ich es in derhöchsten Strenge nehmen, und ohne einige Uebertreibung ab-zurechnen?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01274",
@@ -20145,8 +20775,13 @@
     "work": "FSW2",
     "edition_ref": "S. 383",
     "de": "D. A. Allerdings sollst du es in der höchsten Strenge neh-men. Ich wünschte, dass man nur über diesen Punct uns end-lich einmal Glauben zustellen möchte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. قطعاً باید آن را در بالاترین سطحِ سخت‌گیری تلقی کنی. من آرزو داشتم که انسان‌ها سرانجام در بابِ این نکته به ما ایمان معرفتیِ خویش را ارزانی می‌داشتند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Allerdings sollst du es in der höchsten Strenge neh-men. Ich wünschte, dass man nur über diesen Punct uns end-lich einmal Glauben zustellen möchte.",
+    "terms_used": [
+      "ایمان معرفتی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01275",
@@ -20154,8 +20789,13 @@
     "work": "FSW2",
     "edition_ref": "S. 383",
     "de": "D. L. Aber sodann würde in Beziehung auf die Wissen-schaftslehre nur Eins von beiden möglich seyn: entweder Ver-stehen, oder durchaus Nichtverstehen, das Rechte sehen, odergar nichts sehen. Aber bei weitem die Wenigsten erklären,dass sie euch durchaus nicht verständen; sie glauben euchsehr wohl zu verstehen, und finden bloss, dass ihr Unrechthabt; und ihr erklärt, dass sie euch misverstehen. Sie müssensonach allerdings aus euren Aeusserungen irgend einen Ver-stand herausbringen; nur nicht den rechten, von euch beab- 384 Sonnenklarer Bericht an das grössere Publicum 138 sichtigten. Wie ist dies nach deinen soeben geschehenen Aeus-serungen möglich?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اما در این صورت، در رابطه با آموزهٔ دانش، تنها یکی از دو امر ممکن خواهد بود: یا فهمیدن، یا سراسر نفهمیدن؛ حق را دیدن، یا اصلاً هیچ چیز را ندیدن. با این حال، به ندرت کسی اعلام می‌کند که شما را اصلا نمی‌فهمد؛ بلکه آن‌ها گمان می‌کنند که شما را بسیار خوب می‌فهمند، و صرفاً بر این باورند که شما ناحق می‌گویید؛ و شما اعلام می‌کنید که آن‌ها شما را سوءتفاهم می‌کنند. بر این اساس، آن‌ها ناگزیرند از اظهاراتِ شما معنایی را بیرون بکشند؛ اما نه معنای درستی را که مورد نظرِ شما بوده است. با توجه به اظهاراتی که همین الآن از تو سر زد، این امر چگونه ممکن است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Aber sodann würde in Beziehung auf die Wissen-schaftslehre nur Eins von beiden möglich seyn: entweder Ver-stehen, oder durchaus Nichtverstehen, das Rechte sehen, odergar nichts sehen. Aber bei weitem die Wenigsten erklären,dass sie euch durchaus nicht verständen; sie glauben euchsehr wohl zu verstehen, und finden bloss, dass ihr Unrechthabt; und ihr erklärt, dass sie euch misverstehen. Sie müssensonach allerdings aus euren Aeusserungen irgend einen Ver-stand herausbringen; nur nicht den rechten, von euch beab- 384 Sonnenklarer Bericht an das grössere Publicum 138 sichtigten. Wie ist dies nach deinen soeben geschehenen Aeus-serungen möglich?",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01276",
@@ -20163,8 +20803,17 @@
     "work": "FSW2",
     "edition_ref": "S. 384",
     "de": "D. A. Dadurch, dass die Wissenschaftslehre mit einemVortrage in der vorhandenen Wörtersprache anheben musste.Hätte sie sogleich anfangen können, wie sie freilich endigenwird, dadurch, dass sie sich ein ihr durchaus eigenthümlichesZeichensystem geschaffen hätte, dessen Zeichen nur ihre An-schauungen und die Verhältnisse derselben zu einander, undschlechthin nichts ausser diesen, bedeuten, so hätte sie freilichnicht misverstanden werden können, aber sie würde auch nieverstanden worden, und aus dem Geiste ihres ersten Urhebersin andere Geister übergegangen seyn. Jetzt aber hat sie dasschwierige Unternehmen zu bestehen, von der Verworrenheitder Wörter aus, welche Gedanken im Bauche man neuerlichsogar zu Richtern über die Vernunft hat erheben wollen, An-dere zur Anschauung zu leiten. Bei einem Worte hat bis jetztJeder Etwas gedacht, und indem er es hört, besinnt er sich,was er bis jetzt dabei gedacht habe; und das soll er freilich,auch unserer Absicht nach. Vermag er aber nicht über dieseWorte, die blosse Hülfslinien sind, und über die ganze bishe-rige Bedeutung derselben hinweg, sich zur Sache selbst, zurAnschauung zu erheben, so misversteht er nothwendig, auchwo er am allerbesten versteht; denn das, worauf es ankommt,ist bisher nicht gesagt, noch durch das Wort bezeichnet wor-den, auch lässt es sich nicht sagen, sondern nur anschauen.Das Höchste, was sich durch die Wort-Erklärung herausbrin-gen lässt, ist ein bestimmter Begriff: und eben darum in derWissenschaftslehre das durchaus Falsche.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. از آنجا که آموزهٔ دانش ناچار بود با بیانی در زبانِ واژگانِ موجود آغاز کند. اگر می‌توانست بلافاصله همان‌گونه آغاز کند که البته پایان خواهد پذیرفت — یعنی با خلقِ دستگاهِ نشانگانی که کاملاً مختصِ خودِ اوست و نشانگانِ آن صرفاً شهودهای او و مناسباتِ میان آن‌ها و به‌راستی هیچ‌چیزِ دیگری را بیرون از این‌ها اراده نمی‌کنند — در این صورت البته امکان نداشت دچار سوءتفاهم شود، اما هرگز نیز فهمیده نمی‌شد و از روحِ نخستینِ مؤلفِ خود به دیگر ارواح انتقال نمی‌یافت. اما اکنون این امرِ خطیر را بر عهده دارد که از آشفتگیِ واژگان — که در این اواخر حتا خواسته‌اند افکار را در شکمِ آن‌ها به مقامِ داورانِ عقل برسانند — دیگران را به سوی شهود هدایت کند. تا به امروز، هرکس به یک واژه چیزی اندیشیده است و به محضِ شنیدنِ آن، درزمینهٔ آنچه تاکنون در این باره اندیشیده است تأمل می‌کند؛ و البته، مطابق با مقصودِ ما نیز باید چنین کند. اما اگر او نتواند از این واژگان که صرفاً خطوطِ راهنمای کمکی‌اند و از سراسرِ معنای پیشینِ آن‌ها درگذرد و خود را تا خودِ امرِ واقع، تا شهود برکشَد، در این صورت حتا در جایی که بهترینِ فهم را دارد به‌ناچار دچار سوءتفاهم می‌شود؛ زیرا آنچه امرِ دایر بر آن است، تا کنون نه گفته شده و نه با واژه نشان داده شده است، و حتا نمی‌توان آن را گفت، بلکه تنها می‌توان آن را شهود کرد. بالاترین چیزی که از راهِ توضیحِ واژگانی به دست می‌آید، یک مفهومِ معین است: و دقیقاً به همین دلیل، در آموزهٔ دانش این امر کاملاً نادرست است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Dadurch, dass die Wissenschaftslehre mit einemVortrage in der vorhandenen Wörtersprache anheben musste.Hätte sie sogleich anfangen können, wie sie freilich endigenwird, dadurch, dass sie sich ein ihr durchaus eigenthümlichesZeichensystem geschaffen hätte, dessen Zeichen nur ihre An-schauungen und die Verhältnisse derselben zu einander, undschlechthin nichts ausser diesen, bedeuten, so hätte sie freilichnicht misverstanden werden können, aber sie würde auch nieverstanden worden, und aus dem Geiste ihres ersten Urhebersin andere Geister übergegangen seyn. Jetzt aber hat sie dasschwierige Unternehmen zu bestehen, von der Verworrenheitder Wörter aus, welche Gedanken im Bauche man neuerlichsogar zu Richtern über die Vernunft hat erheben wollen, An-dere zur Anschauung zu leiten. Bei einem Worte hat bis jetztJeder Etwas gedacht, und indem er es hört, besinnt er sich,was er bis jetzt dabei gedacht habe; und das soll er freilich,auch unserer Absicht nach. Vermag er aber nicht über dieseWorte, die blosse Hülfslinien sind, und über die ganze bishe-rige Bedeutung derselben hinweg, sich zur Sache selbst, zurAnschauung zu erheben, so misversteht er nothwendig, auchwo er am allerbesten versteht; denn das, worauf es ankommt,ist bisher nicht gesagt, noch durch das Wort bezeichnet wor-den, auch lässt es sich nicht sagen, sondern nur anschauen.Das Höchste, was sich durch die Wort-Erklärung herausbrin-gen lässt, ist ein bestimmter Begriff: und eben darum in derWissenschaftslehre das durchaus Falsche.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شهود",
+      "روح",
+      "عقل",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01277",
@@ -20172,8 +20821,15 @@
     "work": "FSW2",
     "edition_ref": "S. 384",
     "de": "Diese Wissenschaft beschreibt eine fortlaufende Reihe derAnschauung. Jedes folgende Glied schliesst sich an sein vor-hergehendes, und ist dadurch bestimmt, d. i. eben dieser Zu-sammenhang erklärt es, und gehört mit zu seiner Charakteri-stik; und nur in diesem Zusammenhange angeschaut, ist esrichtig angeschaut. Wiederum das dritte ist durch das zweite,und da dieses letztere durch das erste bestimmt ist, mittelbarauch durch das erste bestimmt; und so fort bis zu Ende. Soerklärt alles Frühere das Folgende: und hinwiederum (in einem organischen Systeme, dessen Glieder nicht bloss durch Con-sequenz, sondern durch Wechselbestimmung zusammenhängen,ist dies nicht anders) jedes Folgende bestimmt weiter allesFrühere.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این علم سلسله‌ای پیوسته از شهود را توصیف می‌کند. هر رکنِ پسین به رکنِ پیشینِ خود می‌پیوندد و از این طریق تعین می‌یابد، یعنی دقیقاً همین پیوند آن را توضیح می‌دهد و جزءِ ویژگیِ آن به شمار می‌رود؛ و تنها در این پیوند است که به شکلی درست شهود می‌شود. به نوبهٔ خود، رکنِ سوم به واسطهٔ رکنِ دوم، و از آنجا که این دومی به واسطهٔ اولی تعین یافته است، به‌واسطهٔ اولی نیز به شکلی غیرمستقیم تعین می‌یابد؛ و همین‌طور تا پایان. بدین‌سان، هرچه مقدم است مؤخر را توضیح می‌دهد: و بالعکس (در یک نظامِ ارگانیک که ارکانِ آن نه صرفاً از رهگذرِ استنتاج، بلکه از طریقِ تعیینِ متقابل با یکدیگر پیوند دارند، امر جز این نیست)، هر مؤخری نیز به نوبهٔ خود هرچیزِ مقدمی را بیشتر تعین می‌بخشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Wissenschaft beschreibt eine fortlaufende Reihe derAnschauung. Jedes folgende Glied schliesst sich an sein vor-hergehendes, und ist dadurch bestimmt, d. i. eben dieser Zu-sammenhang erklärt es, und gehört mit zu seiner Charakteri-stik; und nur in diesem Zusammenhange angeschaut, ist esrichtig angeschaut. Wiederum das dritte ist durch das zweite,und da dieses letztere durch das erste bestimmt ist, mittelbarauch durch das erste bestimmt; und so fort bis zu Ende. Soerklärt alles Frühere das Folgende: und hinwiederum (in einem organischen Systeme, dessen Glieder nicht bloss durch Con-sequenz, sondern durch Wechselbestimmung zusammenhängen,ist dies nicht anders) jedes Folgende bestimmt weiter allesFrühere.",
+    "terms_used": [
+      "شهود",
+      "تعین",
+      "تعیینِ متقابل"
+    ],
+    "review_notes": "اصلاح واژه کلیدی تعیین متقابل بر اساس واژه‌نامه."
   },
   {
     "id": "FSW2-p01278",
@@ -20181,8 +20837,13 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "Kann man daher irgend ein Glied aus der Wissenschafts-lehre richtig fassen, wenn man nicht alle vorhergehende rich-tig gefasst, und in Auffassung des letzteren sie gegenwärtig hat?",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، آیا می‌توان هیچ‌یک از ارکانِ آموزهٔ دانش را به درستی درک کرد، بدون آنکه تمام ارکانِ پیشین را به درستی درک کرده باشد و هنگامِ درکِ رکنِ واپسین، آن‌ها را حاضر داشته باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Kann man daher irgend ein Glied aus der Wissenschafts-lehre richtig fassen, wenn man nicht alle vorhergehende rich-tig gefasst, und in Auffassung des letzteren sie gegenwärtig hat?",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01279",
@@ -20190,8 +20851,11 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "D. L. Nein.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. نه.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Nein.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01280",
@@ -20199,8 +20863,11 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "D. A. Versteht man irgend ein Glied durchaus und voll-ständig, ehe man das ganze System vollendet hat?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. آیا انسان پیش از تکمیلِ تمامِ نظام، هیچ‌یک از ارکان را به تمامی و کمال درک می‌کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Versteht man irgend ein Glied durchaus und voll-ständig, ehe man das ganze System vollendet hat?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01281",
@@ -20208,8 +20875,11 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "D. L. Nach dem, was du eben gesagt hast, keinesweges.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. بر اساسِ آنچه همین الآن گفتی، به هیچ وجه.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Nach dem, was du eben gesagt hast, keinesweges.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01282",
@@ -20217,8 +20887,11 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "Man kann über jeden Punct nur aus seinem Zusammen-hange urtheilen; aber da jeder mit dem Ganzen zusammen-hängt, über keinen vollständig, ohne das Ganze gefasst zuhaben. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "دربارهٔ هر نقطه تنها می‌توان بر اساسِ پیوندِ آن داوری کرد؛ اما از آنجا که هر نقطه با کل پیوند دارد، دربارهٔ هیچ‌یک نمی‌توان به تمامی داوری کرد، مگر آنکه کل را درک کرده باشد. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Man kann über jeden Punct nur aus seinem Zusammen-hange urtheilen; aber da jeder mit dem Ganzen zusammen-hängt, über keinen vollständig, ohne das Ganze gefasst zuhaben. —",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01283",
@@ -20226,8 +20899,14 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "D. A. Es versteht sich, über keinen Punct, der aus derwirklichen Wissenschaft herausgenommen ist. Denn über denblossen Begriff dieser Wissenschaft, über ihr Wesen, Zweck,Verfahren, kann man urtheilen, ohne die Wissenschaft selbstzu besitzen; indem der Begriff aus dem Gebiete des gemeinenBewusstseyns herausgenommen und abgeleitet wird. DiesenBegriff kennen zu lernen, und über denselben zu urtheilen,habe ieh dich, populairer Leser, eingeladen; welches über ir-gend einen inneren Punct des Systems zu thun ich mich wohlhüten würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. روشن است، دربارهٔ هیچ نقطه‌ای که از علمِ واقعی بیرون کشیده شده باشد. زیرا دربارهٔ مفهومِ محضِ این علم، دربارهٔ ذاتِ آن، مقصدِ آن، و روندِ آن، می‌توان بدونِ در اختیار داشتنِ خودِ علم داوری کرد؛ چرا که مفهوم از حوزهٔ آگاهیِ عرفی بیرون کشیده و استنتاج می‌شود. من تو را ای خوانندهٔ عامه‌پسند دعوت کرده‌ام تا این مفهوم را بشناسی و دربارهٔ آن داوری کنی؛ کاری که من از انجامِ آن دربارهٔ هر نقطهٔ درونیِ نظام به شدت پرهیز خواهم کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Es versteht sich, über keinen Punct, der aus derwirklichen Wissenschaft herausgenommen ist. Denn über denbloßen Begriff dieser Wissenschaft, über ihr Wesen, Zweck,Verfahren, kann man urtheilen, ohne die Wissenschaft selbstzu besitzen; indem der Begriff aus dem Gebiete des gemeinenBewusstseins herausgenommen und abgeleitet wird. DiesenBegriff kennen zu lernen, und über denselben zu urtheilen,habe ieh dich, populairer Leser, eingeladen; welches über ir-gend einen inneren Punct des Systems zu thun ich mich wohlhüten würde.",
+    "terms_used": [
+      "مفهوم",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01284",
@@ -20235,8 +20914,14 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "Ebenso fällt das Ende des Systems, sein letztes Resultat,in die Sphäre des gemeinen Bewusstseyns, und auch in Ab-sicht dieses kann jeder urtheilen, nicht ob es richtig abgelei-tet ist, als wovon er nichts versteht, sondern ob es im gemei-nen Bewusstseyn ebenso vorkommt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به همین سان، پایان سیستم و آخرین نتیجهٔ آن، در قلمرو آگاهی عرفی می‌افتد، و در خصوص این یکی نیز همگان می‌توانند داوری کنند، نه از این رو که آیا به درستی استنتاج شده است یا خیر — که از آن سر در نمی‌آورند — بلکه از این رو که آیا در آگاهی عرفی نیز به همین شکل رخ می‌دهد یا خیر.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ebenso fällt das Ende des Systems, sein letztes Resultat,in die Sphäre des gemeinen Bewusstseins, und auch in Ab-sicht dieses kann jeder urtheilen, nicht ob es richtig abgelei-tet ist, als wovon er nichts versteht, sondern ob es im gemei-nen Bewusstsein ebenso vorkommt.",
+    "terms_used": [
+      "آگاهی",
+      "داوری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01285",
@@ -20244,8 +20929,15 @@
     "work": "FSW2",
     "edition_ref": "S. 385",
     "de": "Also, innerhalb des gemeinen Bewusstseyns und der Gren-zen des jedem billigerweise zuzutrauenden Urtheils fallen dieBestandtheile und Sätze dieses Systems nicht. Sie werden nurdurch Freiheit und Abstraction erschaffen, und sind durch ih-ren Zusammenhang bestimmt, und keiner, der nicht diese Ab-straction und Construction vorgenommen, und sie bis zum Zielefortgeführt, auch das Ganze immer gegenwärtig und ohne Wan- 386 Sonnenklarer Bericht an das grössere Publicum 142 ken festhält, hat über Gegenstände dieser Art das mindesteUrtheil? —",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، مؤلفه‌ها و قضایای این سیستم در درون آگاهی عرفی و در محدودهٔ داوری‌ای که منصفانه بتوان به هر کسی نسبت داد، قرار نمی‌گیرند. آن‌ها تنها از طریق آزادی و انتزاع آفریده می‌شوند و به واسطهٔ پیوند خود تعیین می‌گردند، و هیچ‌کس — آن که این انتزاع و ساختاردهی را انجام نداده و آن را تا به مقصد پیش نبرده است، و نیز آن که کل را همواره حاضر و بدون لغزش نگاه نمی‌دارد — کوچک‌ترین داوری‌ای دربارهٔ اموری از این دست ندارد؟ —",
+    "status": "ai_reviewed",
+    "de_normalized": "Also, innerhalb des gemeinen Bewusstseins und der Gren-zen des jedem billigerweise zuzutrauenden Urteils fallen dieBestandtheile und Sätze dieses Systems nicht. Sie werden nurdurch Freiheit und Abstraction erschaffen, und sind durch ih-ren Zusammenhang bestimmt, und keiner, der nicht diese Ab-straction und Construction vorgenommen, und sie bis zum Zielefortgeführt, auch das Ganze immer gegenwärtig und ohne Wan- 386 Sonnenklarer Bericht an das grössere Publicum 142 ken festhält, hat über Gegenstände dieser Art das mindesteUrteil? —",
+    "terms_used": [
+      "آگاهی",
+      "آزادی",
+      "داوری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01286",
@@ -20253,8 +20945,11 @@
     "work": "FSW2",
     "edition_ref": "S. 386",
     "de": "D. L. So ist es freilich, wie ich sehr wohl einsehe. Je-der sonach, der da mitsprechen wollte, müsste das ganze Sy-stem selbst erfinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. البته که چنین است، چنان‌که بسیار خوب درمی‌یابم. بنابراین هر کسی که می‌خواست در اینجا سخنی بگوید، باید خودِ کلِ سیستم را ابداع می‌کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. So ist es freilich, wie ich sehr wohl einsehe. Je-der sonach, der da mitsprechen wollte, müsste das ganze Sy-stem selbst erfinden.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01287",
@@ -20262,8 +20957,13 @@
     "work": "FSW2",
     "edition_ref": "S. 386",
     "de": "D. A. Allerdings. — Da sich jedoch gezeigt hat, dass dieMenschheit Jahrtausende philosophirt, und, wie sich klar auf-weisen liesse, zu verschiedenenmalen dem eigentlichen Punctebis zu eines Haares Breite nahe gewesen, ohne doch die Wis-senschaftslehre wirklich zu finden, und daher sich erwartenlässt, dass, wenn sie jetzt wieder verloren ginge, sie sobaldnicht wieder erfunden werden würde, so dürfte es gut seyn,von der endlich zufälligerweise geschehenen Erfindung denGebrauch zu machen, dass man sie sich vorläufig vorerfindenliesse, und sie so dem Urheber und ihren Besitzern nacherfände;wie es z. B. mit der Geometrie, deren Erfindung wohl auchZeit gekostet haben mag, gehalten wird: also, dass man dasSystem studirte, und es so lange studirte, bis man es zu sei-ner eigenen Erfindung gemacht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. قطعاً. — با این حال، از آنجا که آشکار گشته است که ابناء بشر هزاره‌هاست فلسفه‌ورزی می‌کنند و، چنان‌که به روشنی می‌توان نشان داد، در چندین نوبت به اندازهٔ مویی به نقطهٔ اصلی نزدیک بوده‌اند، بی‌آنکه با این وجود آموزهٔ دانش را به واقع بیابند، و از همین رو می‌توان انتظار داشت که اگر این آموزه اکنون بار دیگر از دست می‌رفت، به این زودی‌ها بازیافته نمی‌شد، پس شاید نیکو آن باشد که از این ابداعِ سرانجام تصادفی‌گشته چنان استفاده شود که بگذاریم آدمیان آن را پیشاپیش برای خود بازابداع کنند، و آن را به تبعِ پدیدآورنده و صاحبانش بازابداع نمایند؛ درست همان‌طور که مثلاً با هندسه رفتار می‌شود که ابداعِ آن نیز احتمالاً زمان برده است: بدین‌سان که انسان سیستم را مطالعه کند، و آن را چندان مطالعه کند تا آن را به ابداعِ خودِ خویش مبدل سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Allerdings. — Da sich jedoch gezeigt hat, dass dieMenschheit Jahrtausende philosophirt, und, wie sich klar auf-weisen liesse, zu verschiedenenmalen dem eigentlichen Punctebis zu eines Haares Breite nahe gewesen, ohne doch die Wis-senschaftslehre wirklich zu finden, und daher sich erwartenlässt, dass, wenn sie jetzt wieder verloren ginge, sie sobaldnicht wieder erfunden werden würde, so dürfte es gut seyn,von der endlich zufälligerweise geschehenen Erfindung denGebrauch zu machen, dass man sie sich vorläufig vorerfindenliesse, und sie so dem Urheber und ihren Besitzern nacherfände;wie es z. B. mit der Geometrie, deren Erfindung wohl auchZeit gekostet haben mag, gehalten wird: also, dass man dasSystem studirte, und es so lange studirte, bis man es zu sei-ner eigenen Erfindung gemacht.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01288",
@@ -20271,8 +20971,15 @@
     "work": "FSW2",
     "edition_ref": "S. 386",
     "de": "Dass sonach schlechthin keiner, der nicht entweder durchdie That beweist, dass er die Wissenschaftslehre selbst erfun-den; oder wenn er in diesem Falle nicht ist, der sich nichtbewusst ist, dieselbe so lange studirt zu haben, bis er sie durch-aus zu seiner eigenen Erfindung gemacht; oder — denn diesist hier die einzig mögliche Alternative — ein anderes, dem derWissenschaftslehre entgegengesetztes System der intellectuellenAnschauung nachweisen kann, — ein Urtheil über irgend einenSatz dieser Wissenschaft, und falls sie die einzigmögliche Phi-losophie seyn sollte, wie sie allerdings behauptet, über irgendeinen philosophischen Satz haben könnte?",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین آیا مطلقاً هیچ‌کس — که یا از طریق عمل ثابت نکند که خود آموزهٔ دانش را ابداع کرده است؛ یا اگر در این وضعیت نیست، آگاه نباشد که آن را چندان مطالعه کرده است تا سراسر آن را به ابداعِ خود تبدیل نموده است؛ یا — زیرا در اینجا این تنها گزینهٔ ممکن است — بتواند سیستم دیگری از شهود عقلانی را نشان دهد که در تقابل با آموزهٔ دانش است — می‌تواند داوری‌ای دربارهٔ هر قضیه‌ای از این علم، و در صورتی که این علم تنها فلسفهٔ ممکن باشد، چنان‌که البته مدعی آن است، دربارهٔ هر قضیهٔ فلسفی‌ای داشته باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Dass sonach schlechthin keiner, der nicht entweder durchdie That beweist, dass er die Wissenschaftslehre selbst erfun-den; oder wenn er in diesem Falle nicht ist, der sich nichtbewusst ist, dieselbe so lange studirt zu haben, bis er sie durch-aus zu seiner eigenen Erfindung gemacht; oder — denn diesist hier die einzig mögliche Alternative — ein anderes, dem derWissenschaftslehre entgegengesetztes System der intellektuellenAnschauung nachweisen kann, — ein Urteil über irgend einenSatz dieser Wissenschaft, und falls sie die einzigmögliche Phi-losophie seyn sollte, wie sie allerdings behauptet, über irgendeinen philosophischen Satz haben könnte?",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تقابل‌نهادن",
+      "داوری"
+    ],
+    "review_notes": "اصلاح اصطلاح تقابل‌نهادن در برابر entgegengesetztes"
   },
   {
     "id": "FSW2-p01289",
@@ -20280,8 +20987,11 @@
     "work": "FSW2",
     "edition_ref": "S. 386",
     "de": "D. L. Ich mag mich wenden, wie ich will; ich kann nichtläugnen, dass es sich also verhält.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. هر جور که می‌خواهم روی بگردانم؛ نمی‌توانم انکار کنم که امر از این قرار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich mag mich wenden, wie ich will; ich kann nichtläugnen, dass es sich also verhält.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01290",
@@ -20289,8 +20999,13 @@
     "work": "FSW2",
     "edition_ref": "S. 386",
     "de": "Hinwiederum aber kann ich es auch anderen Philosophennicht verdenken, wenn sie zu euren Ansprüchen, sie alle ins-gesammt wiederum in die Schule zu nehmen, unfreundlich drein sehen. Sie sind sich bewusst, ihre Wissenschaft alle so gutstudirt zu haben, als ihr; und zum Theil zu einer Zeit, da ihrselbst noch die ersten Anfangsgründe lerntet, für Meister inderselben gegolten zu haben. Sie setzen voraus, und ihr selbstgesteht es, dass ihr erst durch sie mit aus dem Traume euresGeistes gezogen worden seyd. Und nun sollen sie, zum Theilmit ihren grauen Bärten, wieder bei euch in die Lehre gehen,oder sich von euch das Reden verbieten lassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما از سوی دیگر، من نمی‌توانم بر دیگر فیلسوفان نیز خرده بگیرم اگر آن‌ها با چهره‌ای ناخوشایند به این ادعای شما بنگرند که همگی‌شان را بار دیگر به مکتب بازمی‌گردانید. آن‌ها خود آگاهند که علم خود را به اندازهٔ شما به خوبی مطالعه کرده‌اند؛ و برخی از آن‌ها، در زمانی که شما هنوز نخستین اصول مقدماتی را می‌آموختید، به عنوان استادان همان علم شناخته می‌شده‌اند. آن‌ها فرض می‌گیرند — و خودِ شما نیز اعتراف می‌کنید — که شما صرفاً به واسطهٔ آن‌ها از خوابِ ذهن خویش بیرون کشیده شده‌اید. و اکنون قرار است آن‌ها، پاره‌ای با ریش‌های سفیدِ خویش، بار دیگر نزد شما به مکتب بروند، یا اجازه دهند که شما سخن گفتن را بر آن‌ها ممنوع سازید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hinwiederum aber kann ich es auch anderen Philosophennicht verdenken, wenn sie zu euren Ansprüchen, sie alle ins-gesammt wiederum in die Schule zu nehmen, unfreundlich drein sehen. Sie sind sich bewusst, ihre Wissenschaft alle so gutstudirt zu haben, als ihr; und zum Teil zu einer Zeit, da ihrselbst noch die ersten Anfangsgründe lerntet, für Meister inderselben gegolten zu haben. Sie setzen voraus, und ihr selbstgesteht es, dass ihr erst durch sie mit aus dem Traume euresGeistes gezogen worden seyd. Und nun sollen sie, zum Teilmit ihren grauen Bärten, wieder bei euch in die Lehre gehen,oder sich von euch das Reden verbieten lassen.",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01291",
@@ -20298,8 +21013,13 @@
     "work": "FSW2",
     "edition_ref": "S. 387",
     "de": "D. A. Wenn sie irgend etwas auf der Welt noch mehrlieben, als Wahrheit und Wissenschaft, so ist freilich ihr Schick-sal hart. Aber es lässt sich nicht ändern. Da sie sich einmalgar wohl bewusst sind, dass sie dasjenige, was wir zu habenversichern, evidente Wissenschaft, nie zu haben auch nur ge-glaubt, und immer Verzicht darauf geleistet haben, so müssensie denn doch, so sauer es ihnen auch ankommen möchte,hinsehen, wie es sich mit diesem unserem unerhörten Vorge-ben eigentlich verhalte. — Weisst du ausser dem Studium derWissenschaftslehre noch einen anderen Ausweg für sie, als den,dass sie im Guten ohne vorläufige Erinnerung stillschweigenund vom Schauplatze abtreten?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اگر آن‌ها در جهان چیزی را حتی بیشتر از حقیقت و علم دوست بدارند، سرنوشتشان البته سخت است. اما چاره‌ای نیست. از آنجا که یک بار به خوبی آگاهند که آن چیزی را که ما یقین داریم داریم — یعنی علم بدیهی — هرگز حتی گمان نکرده‌اند که دارند، و همواره از آن چشم‌پوشیده بوده و انصراف داده‌اند، پس — هرچقدر هم که برایشان گران تمام شود — ناگزیرند بنگرند که کارِ این ادعای بی‌سابقهٔ ما در واقع از چه قرار است. — آیا تو به جز مطالعهٔ آموزهٔ دانش راه چارهٔ دیگری برای آن‌ها می‌شناسی، به‌جز اینکه به نیکی و بدون یادآوریِ قبلی، خاموش بمانند و از صحنه کناره‌گیری کنند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Wenn sie irgend etwas auf der Welt noch mehrlieben, als Wahrheit und Wissenschaft, so ist freilich ihr Schick-sal hart. Aber es lässt sich nicht ändern. Da sie sich einmalgar wohl bewusst sind, dass sie dasjenige, was wir zu habenversichern, evidente Wissenschaft, nie zu haben auch nur ge-glaubt, und immer Verzicht darauf geleistet haben, so müssensie denn doch, so sauer es ihnen auch ankommen möchte,hinsehen, wie es sich mit diesem unserem unerhörten Vorge-ben eigentlich verhalte. — Weisst du ausser dem Studium derWissenschaftslehre noch einen anderen Ausweg für sie, als den,dass sie im Guten ohne vorläufige Erinnerung stillschweigenund vom Schauplatze abtreten?",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01292",
@@ -20307,8 +21027,13 @@
     "work": "FSW2",
     "edition_ref": "S. 387",
     "de": "D. L. Dann werden sie — ich habe ein solches Vögel-chen schon singen gehört — sagen: ihr hättet einen solchenWurm, dass ihr Anderen anmuthetet, sich selbst gegen euchzu verachten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آنگاه آن‌ها — من شنیده‌ام که چنین پرنده‌ای آواز می‌خواند — خواهند گفت: شما چنین دردی دارید که از دیگران توقع دارید خود را در برابر شما حقیر بشمارند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Dann werden sie — ich habe ein solches Vögel-chen schon singen gehört — sagen: ihr hättet einen solchenWurm, dass ihr Anderen anmuthetet, sich selbst gegen euchzu verachten.",
+    "terms_used": [
+      "توقع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01293",
@@ -20316,8 +21041,13 @@
     "work": "FSW2",
     "edition_ref": "S. 387",
     "de": "D. A. Dies ist bloss so eine invidiöse Wendung, welcheihrer Sache nichts hilft. Wir muthen ihnen nicht an, von ih-ren Talenten überhaupt, und den Kenntnissen, die sie wirklichzu besitzen bis jetzt Anspruch gemacht, gering zu denken; wirerweisen vielmehr den ersten Ehrerbietung, indem wir ihnenunsere Wissenschaft zur Erklärung und Beurtheilung antragen.Dass Wir es sind, welche die Erfindung gemacht haben, undnicht Sie, schreiben wir einem glücklichen Zufalle und demZeitpuncte zu, und maassen uns für unsere Person dabei durch-aus kein Verdienst an. Dass sie nun dafür achten sollen, wirseyen im Besitze dieser Erfindung, und nicht sie, wie sie jaauch vorher nie vorgegeben haben; dass sie unseren Berichtüber diese Erfindung vernehmen sollen: ist ebensowenig eine 388 147 Anmuthung an sie, sich zu verachten, als wir uns verach-ten, wenn wir ihre Bücher lesen, in der Voraussetzung, dasssie doch Etwas gedacht haben könnten, das wir nicht gedachthaben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. این صرفاً تعبیری مغرضانه است که هیچ کمکی به کارشان نمی‌کند. ما از آن‌ها توقع نداریم که استعدادی به‌طور کلی و دانش‌هایی را که تا به امروز ادعای داشتنِ واقعیِ آن‌ها را داشته‌اند، ناچیز بشمارند؛ بلکه برعکس، ما با عرضه داشتنِ علم خود به آن‌ها برای تبیین و داوری، به اولیای دانش ادای احترام می‌کنیم. اینکه این ماییم که دست به ابداع زده‌ایم و نه آن‌ها، را به اتفاقی فرخنده و زمانه نسبت می‌دهیم و از این رو برای شخصِ خودمان به هیچ وجه مزیتی قائل نیستیم. اینکه آن‌ها اکنون باید بدانند که ما در تملک این ابداع هستیم و نه آن‌ها — همان‌طور که پیش‌تر نیز هرگز ادعایی نکرده بودند — و اینکه آن‌ها باید گزارشِ ما را درباره‌ی این ابداع بشنوند، به همان اندازه توقعِ بی‌حرمتی به خودشان نیست که ما هنگامی که کتاب‌هایشان را می‌خوانیم به خودمان بی‌حرمتی می‌کنیم، آن هم با این فرض که آن‌ها بالاخره ممکن است چیزی اندیشیده باشند که ما نمی‌اندیشیده‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Dies ist bloss so eine invidiöse Wendung, welcheihrer Sache nichts hilft. Wir muthen ihnen nicht an, von ih-ren Talenten überhaupt, und den Kenntnissen, die sie wirklichzu besitzen bis jetzt Anspruch gemacht, gering zu denken; wirerweisen vielmehr den ersten Ehrerbietung, indem wir ihnenunsere Wissenschaft zur Erklärung und Beurtheilung antragen.Dass Wir es sind, welche die Erfindung gemacht haben, undnicht Sie, schreiben wir einem glücklichen Zufalle und demZeitpuncte zu, und maassen uns für unsere Person dabei durch-aus kein Verdienst an. Dass sie nun dafür achten sollen, wirseyen im Besitze dieser Erfindung, und nicht sie, wie sie jaauch vorher nie vorgegeben haben; dass sie unseren Berichtüber diese Erfindung vernehmen sollen: ist ebensowenig eine 388 147 Anmuthung an sie, sich zu verachten, als wir uns verach-ten, wenn wir ihre Bücher lesen, in der Voraussetzung, dasssie doch Etwas gedacht haben könnten, das wir nicht gedachthaben.",
+    "terms_used": [
+      "علم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01294",
@@ -20325,8 +21055,13 @@
     "work": "FSW2",
     "edition_ref": "S. 388",
     "de": "Jeder, der über irgend etwas Wissenschaftliches sich indie Lehre giebt, setzt voraus, dass der Lehrer darüber mehrwisse, als er; sonst begäbe er sich nicht in die Lehre, undder Lehrer setzt dasselbe voraus, ausserdem übernähme erden Antrag nicht. Aber der Erstere verachtet sich darum wahr-lich nicht, denn er hofft die Wissenschaft ebensogut zu begrei-fen, als sein Lehrer; und dies eben ist sein Zweck.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هرکس که در هر امر علمی‌ای تن به آموزش می‌دهد، پیش‌فرض می‌گیرد که آموزگار در آن باب بیشتر از او می‌داند؛ وگرنه تن به آموزش نمی‌داد، و آموزگار نیز همین را پیش‌فرض می‌گیرد، وگرنه این تقاضا را نمی‌پذیرفت. اما اولی به این دلیل به راستی خود را حقیر نمی‌شمارد، چرا که امیدوار است علم را به همان خوبیِ آموزگارش درک کند؛ و این دقیقاً همان غایتِ اوست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jeder, der über irgend etwas Wissenschaftliches sich indie Lehre giebt, setzt voraus, dass der Lehrer darüber mehrwisse, als er; sonst begäbe er sich nicht in die Lehre, undder Lehrer setzt dasselbe voraus, ausserdem übernähme erden Antrag nicht. Aber der Erstere verachtet sich darum wahr-lich nicht, denn er hofft die Wissenschaft ebensogut zu begrei-fen, als sein Lehrer; und dies eben ist sein Zweck.",
+    "terms_used": [
+      "علم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01295",
@@ -20334,8 +21069,13 @@
     "work": "FSW2",
     "edition_ref": "S. 388",
     "de": "D. L. Ferner können sie im voraus immer nicht wissen,ob auch Etwas hinter eurer Sache ist, und ob dieselbe dieMühe des schweren und anhaltenden Studiums, das ihr ihnenanmuthet, belohnen wird. Sie sind schon so oft durch dieVersprechungen grosser Weisheit getäuscht worden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. افزون بر این، آن‌ها از پیش هرگز نمی‌توانند بدانند که آیا اساساً چیزی پشت کار شما هست یا نه، و آیا این امر پاداشِ زحمتِ آن مطالعه‌ی دشوار و مداومی خواهد بود که شما از آن‌ها توقع دارید. آن‌ها تا به امروز چه بسیار بار توسط وعده‌های حکمتِ بزرگ فریب خورده‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ferner können sie im voraus immer nicht wissen,ob auch Etwas hinter eurer Sache ist, und ob dieselbe dieMühe des schweren und anhaltenden Studiums, das ihr ihnenanmuthet, belohnen wird. Sie sind schon so oft durch dieVersprechungen grosser Weisheit getäuscht worden.",
+    "terms_used": [
+      "حکمت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01296",
@@ -20343,8 +21083,14 @@
     "work": "FSW2",
     "edition_ref": "S. 388",
     "de": "D. A. Das können sie allerdings nicht wissen, ehe sieden Versuch anstellen; denn die Anmuthung, dass sie unsererVersicherung glauben sollten, wäre lächerlich. Aber wederwir noch sie haben bei irgend einer Wissenschaft, die wir er-lernt, den Nutzen und die Wichtigkeit derselben vorher ge-wusst, und haben es doch allenthalben, auf die Gefahr, unsereZeit zu verlieren, wagen müssen. Oder, ist ihnen dies viel-leicht nur, so lange sie noch unter der Zuchtruthe ihrer Leh-rer standen, begegnet, und haben sie es nie mehr gethan, seit-dem sie ihre eigenen Herren geworden?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. البته پیش از آنکه دست به آزمون بزنند، نمی‌توانند این را بدانند؛ زیرا این توقع که آن‌ها باید به تضمینِ ما ایمان معرفتی بیاورند، مضحک خواهد بود. اما نه ما و نه آن‌ها در هیچ‌یک از علوم که آموخته‌ایم، سودمندی و اهمیتِ آن را از پیش نمی‌دانستیم، و با این حال ناچار بوده‌ایم همه‌جا به بهایِ خطر از دست دادنِ وقتِ خود، دست به قمار بزنیم. یا شاید این امر تنها تا زمانی برای آن‌ها رخ داده است که هنوز زیر چوبه‌ی تربیتیِ آموزگارانشان بوده‌اند، و از زمانی که اربابِ خودِ خود شده‌اند، دیگر هرگز چنین نکرده‌اند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Das können sie allerdings nicht wissen, ehe sieden Versuch anstellen; denn die Anmuthung, dass sie unsererVersicherung glauben sollten, wäre lächerlich. Aber wederwir noch sie haben bei irgend einer Wissenschaft, die wir er-lernt, den Nutzen und die Wichtigkeit derselben vorher ge-wusst, und haben es doch allenthalben, auf die Gefahr, unsereZeit zu verlieren, wagen müssen. Oder, ist ihnen dies viel-leicht nur, so lange sie noch unter der Zuchtruthe ihrer Leh-rer standen, begegnet, und haben sie es nie mehr gethan, seit-dem sie ihre eigenen Herren geworden?",
+    "terms_used": [
+      "ایمان معرفتی",
+      "خود"
+    ],
+    "review_notes": "اصلاح واژه Glaube به ایمان معرفتی برابر واژه‌نامه."
   },
   {
     "id": "FSW2-p01297",
@@ -20352,8 +21098,13 @@
     "work": "FSW2",
     "edition_ref": "S. 388",
     "de": "Sie müssten es eben mit dieser Sache auch wagen, wiesie es mit anderen gewagt haben. Oder sind sie für ihr gan-zes Leben von jedem Wagen abgeschreckt, so bleibt ihnen derallersicherste Ausweg übrig, stillzuschweigen, und sich inirgend ein Fach zu werfen, wovon zu hoffen ist, dass sich dieAnmaassungen der Wissenschaftsgelehrten sobald nicht darübererstrecken werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن‌ها ناچارند با این امر نیز، همان‌طور که با دیگر امور قمار کرده‌اند، دست به قمار بزنند. یا اگر برای تمامِ دورانِ زندگی‌شان از هرگونه دست‌به‌قمارزدن ترسیده‌اند، در این صورت مطمئن‌ترین راهِ چاره برایشان باقی می‌ماند: خاموش بمانند و خود را در حوزه‌ای بیندازند که جای امیدواری است که مدعیانِ علم به این زودی‌ها دامنهٔ خود را به آن نگسترانند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sie müssten es eben mit dieser Sache auch wagen, wiesie es mit anderen gewagt haben. Oder sind sie für ihr gan-zes Leben von jedem Wagen abgeschreckt, so bleibt ihnen derallersicherste Ausweg übrig, stillzuschweigen, und sich inirgend ein Fach zu werfen, wovon zu hoffen ist, dass sich dieAnmaassungen der Wissenschaftsgelehrten sobald nicht darübererstrecken werden.",
+    "terms_used": [
+      "علم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01298",
@@ -20361,8 +21112,14 @@
     "work": "FSW2",
     "edition_ref": "S. 388",
     "de": "D. L. Wenn sie auch nur wenigstens die Aussicht hät-ten, dass ihr und eure Wissenschaftslehre Mode werden könn-ten. Aber dagegen habt ihr euch selbst muthwilligerweise,gegen alle Warnungen derer, die es wohl mit euch meinten, 150 über das eigentliche Wesen der neuesten Philosophie. 389 den Weg versperrt. Ihr habt den Kunstverwandten zu wenigZutrauen und Liebe zu euren Personen eingeflösst, als dasssie je geneigt seyn sollten, euch Mode zu machen. Ihr seydnicht alt genug. Ihr habt die alten löblichen Zunftgebräuchevernachlässigt; euch nicht erst durch eine Vorrede eines eu-rer Lehrer als einen fleissigen Schüler einführen lassen, sodannVerbindungen gesucht, euch auf rechtlichem und anständigemWege, durch Zuschriften, Bitte um Rath und Belehrung, Cita-tionen und Lob Anderer, Lob und Beifall zu erwerben gesucht,euch an eine recensirende Gesellschaft angeschlossen, und euchso ganz allmählig und unvermerkt emporgehoben. Nein, ihrseyd auf einmal, wie aus dem Boden heraus, mit allen eurenAnsprüchen, wohl so arrogant, als ihr jetzt seyd, hervorge-sprungen. Ihr habt beinahe niemanden citirt und gelobt, alseuch selbst untereinander. Aber wie habt ihr getadelt undeure Kriege geführt! Gegen alles literarische Völkerrecht undHerkommen: habt nie Accord und Ausgleichung angeboten,habt euren Gegnern sogleich Alles widerlegt, ihnen in keinemStücke recht gelassen, wo sie es nicht hatten, ihres übrigenScharfsinnes mit keiner Sylbe erwähnt, seyd auf Vernichtungausgegangen. Ihr seyd fähig, die bekannteste vom Anfangeder Welt an geltende Wahrheit abzuläugnen, und sie einemarmen Gegner unter den Händen in Staub zu verwandeln, undes weiss gar kein ehrlicher Mann mehr, aus welcher Prämisseer gegen euch disputiren soll. Daher haben sich denn auchViele vorgenommen, und versichern es laut, dass sie von euchgewiss nichts lernen wollten, indem ihr es nicht werth seyet,dass man von euch etwas lerne; und andere zweifeln sogar,ob man mit Ehren auch nur eure Namen in den Mund neh-men könne.Ein Recensent in der Erlanger Literatur-Zeitung, vor dem Beitritte deszweiten Redacteurs, zweifelt, ob man meinen Namen mit Ehre in den Mundnehmen könne,",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. اگر آن‌ها دست‌کم این چشم‌انداز را می‌داشتند که شما و آموزهٔ دانشِ شما می‌توانید مُد روز شوید. اما در برابرِ این، شما خودسرانه، بر خلافِ تمامِ هشدارهای کسانی که خیرخواه شما بودند، راه را بر خود مسدود کرده‌اید. شما به خویشاوندانِ هنرِ خود به اندازه‌ای اعتماد و عشق در جانِ اشخاص ندمیده‌اید که آن‌ها هرگز مستعد آن باشند که شما را مُد روز کنند. شما به اندازهٔ کافی پیر نیستید. شما رسومِ کهن و ستودهٔ اصناف را به دست فراموشی سپرده‌اید؛ نگذاشته‌اید ابتدا یکی از آموزگارتان با مقدمه‌ای شما را به عنوان شاگردی کوشا معرفی کند، و سپس به دنبالِ پیوندها نگشته‌اید تا از راهِ مشروع و آبرومندانه — یعنی از طریقِ مکاتبات، خواهشِ راهنمایی و آموزش، ارجاعات و تمجیدِ دیگران — برای خود تحسین و تأیید کسب کنید، و خود را به انجمنی نقدکننده ملحق سازید و بدین‌سان کاملاً به تدریج و ناخودآگاه بالا بکشید. نه، شما یک‌باره، چونان روییده از دلِ زمین، با تمامِ ادعاهایتان، به همان اندازه که اکنون متکبّر هستید، بیرون جسته‌اید. شما تقریباً هیچ‌کس را ارجاع نداده و ستایش نکرده‌اید، مگر خودتان را در میانِ یکدیگر. اما چگونه نکوهش کرده‌اید و جنگ‌های خود را به پیش برده‌اید! برخلافِ تمامِ حقوقِ بین‌الملل ادبی و رسوم: هرگز سازش و توافق پیشنهاد نکرده‌اید، بلافاصله همهٔ سخنانِ مخالفانتان را رد کرده‌اید، در هیچ موردی که حق با آن‌ها نبوده به آن‌ها حق نداده‌اید، با هیچ هجایی به سایرِ حدّتِ ذهنیِ آن‌ها اشاره نکرده‌اید، و به سوی نابودیِ آن‌ها گام برداشته‌اید. شما توانایی آن را دارید که شناخته‌شده‌ترین حقیقتِ معتبر از آغازِ جهان را انکار کنید و آن را در زیرِ دستانِ خود برای یک رقیبِ تهیدست به خاکستر تبدیل سازید، و دیگر هیچ انسانِ شریفی نمی‌داند از کدام مقدمه باید علیه شما به مناظره بپردازد. از این روست که بسیاری تصمیم گرفته‌اند و با صدای بلند تضمین می‌کنند که قطعاً نمی‌خواهند چیزی از شما بیاموزند، از این رو که شما شایستهٔ آن نیستید که انسان از شما چیزی بیاموزد؛ و دیگران حتی تردید دارند که آیا انسان می‌تواند حتی با آبرو نامِ شما را به زبان بیاورد. (یک منتقد در روزنامهٔ ادبی ارلانگن، پیش از پیوستنِ ویراستار دوم، تردید دارد که آیا می‌توان نامِ مرا با آبرو به زبان آورد،)",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Wenn sie auch nur wenigstens die Aussicht hät-ten, dass ihr und eure Wissenschaftslehre Mode werden könn-ten. Aber dagegen habt ihr euch selbst muthwilligerweise,gegen alle Warnungen derer, die es wohl mit euch meinten, 150 über das eigentliche Wesen der neuesten Philosophie. 389 den Weg versperrt. Ihr habt den Kunstverwandten zu wenigZutrauen und Liebe zu euren Personen eingeflösst, als dasssie je geneigt seyn sollten, euch Mode zu machen. Ihr seydnicht alt genug. Ihr habt die alten löblichen Zunftgebräuchevernachlässigt; euch nicht erst durch eine Vorrede eines eu-rer Lehrer als einen fleissigen Schüler einführen lassen, sodannVerbindungen gesucht, euch auf rechtlichem und anständigemWege, durch Zuschriften, Bitte um Rath und Belehrung, Cita-tionen und Lob Anderer, Lob und Beifall zu erwerben gesucht,euch an eine recensirende Gesellschaft angeschlossen, und euchso ganz allmählig und unvermerkt emporgehoben. Nein, ihrseyd auf einmal, wie aus dem Boden heraus, mit allen eurenAnsprüchen, wohl so arrogant, als ihr jetzt seyd, hervorge-sprungen. Ihr habt beinahe niemanden citirt und gelobt, alseuch selbst untereinander. Aber wie habt ihr getadelt undeure Kriege geführt! Gegen alles literarische Völkerrecht undHerkommen: habt nie Accord und Ausgleichung angeboten,habt euren Gegnern sogleich Alles widerlegt, ihnen in keinemStücke recht gelassen, wo sie es nicht hatten, ihres übrigenScharfsinnes mit keiner Sylbe erwähnt, seyd auf Vernichtungausgegangen. Ihr seyd fähig, die bekannteste vom Anfangeder Welt an geltende Wahrheit abzuläugnen, und sie einemarmen Gegner unter den Händen in Staub zu verwandeln, undes weiss gar kein ehrlicher Mann mehr, aus welcher Prämisseer gegen euch disputiren soll. Daher haben sich denn auchViele vorgenommen, und versichern es laut, dass sie von euchgewiss nichts lernen wollten, indem ihr es nicht werth seyet,dass man von euch etwas lerne; und andere zweifeln sogar,ob man mit Ehren auch nur eure Namen in den Mund neh-men könne.Ein Recensent in der Erlanger Literatur-Zeitung, vor dem Beitritte deszweiten Redacteurs, zweifelt, ob man meinen Namen mit Ehre in den Mundnehmen könne,",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "حق"
+    ],
+    "review_notes": "اصلاح Wissenschaftslehre به آموزهٔ دانش."
   },
   {
     "id": "FSW2-p01299",
@@ -20370,8 +21127,11 @@
     "work": "FSW2",
     "edition_ref": "S. 389",
     "de": "D. A. Nun, wir wollen es uns eben gefallen lassen, dassdiese nichts lernen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. خب، ما دقیقاً تن به این امر خواهیم داد که این افراد چیزی نیاموزند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Nun, wir wollen es uns eben gefallen lassen, dassdiese nichts lernen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01300",
