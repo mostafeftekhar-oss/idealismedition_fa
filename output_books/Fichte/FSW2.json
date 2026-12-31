@@ -21139,8 +21139,13 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "Ist wohl jeder Mensch im Besitze der Grund-Anschauung,die wir oben beschrieben haben?",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا واقعاً هر انسانی صاحب آن شهود بنیادین است که در بالا توصیف کردیم؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Ist wohl jeder Mensch im Besitze der Grund-Anschauung,die wir oben beschrieben haben?",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01301",
@@ -21148,8 +21153,15 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "D. L. Deiner Beschreibung zufolge, nothwendig, so gewisser auch nur einmal in seinem Leben einen einzigen allgemein-gültigen Satz, als solchen, nicht etwa bloss nachsagt, sondernmit eigener Ueberzeugung aussagt, oder irgend einem Anderenschlechtweg anmuthet, eine Sache gerade so zu finden, wie Ersie findet: denn wir haben eingesehen, dass diese Nothwen-digkeit und Allgemeinheit lediglich von jener Anschauung aus-geht und sich darauf gründet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. خ. بر طبق توصیف تو، ضرورتاً [چنین است]، به همان یقینی که اگر او حتی یک‌بار در زندگی‌اش گزاره‌ای دارای اعتبار عام را، به مثابه چنین گزاره‌ای، صرفاً طوطی‌وار تکرار نکند، بلکه با باور و یقین شخصی خود بیان دارد، یا به‌سادگی از دیگری متوقع باشد که چیزی را دقیقاً همان‌گونه بیابد که خود او می‌یابد؛ چراکه ما دریافتیم که این ضرورت و کلیت منحصراً از آن شهود ناشی می‌شود و بر آن بنیاد نهاده شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Deiner Beschreibung zufolge, nothwendig, so gewisser auch nur einmal in seinem Leben einen einzigen allgemein-gültigen Satz, als solchen, nicht etwa bloss nachsagt, sondernmit eigener Ueberzeugung aussagt, oder irgend einem Anderenschlechtweg anmuthet, eine Sache gerade so zu finden, wie Ersie findet: denn wir haben eingesehen, dass diese Nothwen-digkeit und Allgemeinheit lediglich von jener Anschauung aus-geht und sich darauf gründet.",
+    "terms_used": [
+      "شهود",
+      "کلیت",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01302",
@@ -21157,8 +21169,14 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "D. A. Aber erhebt sich auch wohl jeder zum deutlichenBewusstseyn wiederum dieser Anschauung?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. اما آیا هر کسی واقعاً به آگاهیِ واضح از خودِ این شهود نیز اعتلا می‌یابد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Aber erhebt sich auch wohl jeder zum deutlichenBewusstsein wiederum dieser Anschauung?",
+    "terms_used": [
+      "آگاهی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01303",
@@ -21166,8 +21184,16 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "D. L. Wenigstens folgt dies nicht, so wie die Anschauungselbst, unmittelbar aus dem Factum einer absoluten Behaup-tung; denn diese wird als schlechthin und auf sich selbst ge-gründet, ohne weitere Frage nach einem höheren Grunde, undohne Bewusstseyn eines solchen ausgesprochen. Man muss,wie es scheint, um zu diesem Bewusstseyn sich zu erheben,erst auf jenes absolute Behaupten selbst reflectiren, und sichRechenschaft darüber ablegen. Und dieses scheint bei weitemnicht so allgemein und so nothwendig in der Natur des ver-nünftigen Wesens gegründet zu seyn, als das absolute Behaup-ten selbst, ohne welches beinahe alle Mittheilung und Einver-ständigung unter den Menschen aufhören würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. خ. دست‌کم این امر، بر خلاف خودِ شهود، مستقیماً از امر واقعِ یک اظهارِ مطلق حاصل نمی‌شود؛ زیرا این اظهار، به نحوی مطلق و مبتنی بر خویشتن، بدون پرسش بیشتر از بنیادی والاتر، و بدون آگاهی از چنین بنیادی بیان می‌گردد. چنان‌که به نظر می‌رسد، برای اعتلا به این آگاهی، انسان باید نخست بر خودِ آن اظهار مطلق تأمل ورزد و به خویشتن در این‌باره حساب پس دهد. و چنین می‌نماید که این امر به هیچ‌وجه آن‌چنان عام و ضروری در سرشتِ موجود عاقل بنیاد نداشته باشد، آن‌گونه که خودِ اظهار مطلق چنین است، که بدون آن تقریباً تمامی مراودات و تفاهم میان انسان‌ها از میان می‌رفت.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Wenigstens folgt dies nicht, so wie die Anschauungselbst, unmittelbar aus dem Factum einer absoluten Behaup-tung; denn diese wird als schlechthin und auf sich selbst ge-gründet, ohne weitere Frage nach einem höheren Grunde, undohne Bewusstsein eines solchen ausgesprochen. Man muss,wie es scheint, um zu diesem Bewusstsein sich zu erheben,erst auf jenes absolute Behaupten selbst reflectiren, und sichRechenschaft darüber ablegen. Und dieses scheint bei weitemnicht so allgemein und so nothwendig in der Natur des ver-nünftigen Wesens gegründet zu seyn, als das absolute Behaup-ten selbst, ohne welches beinahe alle Mittheilung und Einver-ständigung unter den Menschen aufhören würde.",
+    "terms_used": [
+      "شهود",
+      "آگاهی",
+      "بنیاد",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01304",
@@ -21175,8 +21201,14 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "Doch aber könnte jeder die Ueberlegung anstellen, die wirz. B. in der vorigen Lehrstunde angestellt haben, und so sichzum Bewusstseyn jener Anschauung erheben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، هر کسی می‌تواند تأملی را به کار بندد که ما برای نمونه در جلسه درس پیشین به کار بستیم، و بدین‌سان خویشتن را به آگاهی از آن شهود اعتلا بخشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch aber könnte jeder die Ueberlegung anstellen, die wirz. B. in der vorigen Lehrstunde angestellt haben, und so sichzum Bewusstsein jener Anschauung erheben.",
+    "terms_used": [
+      "آگاهی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01305",
@@ -21184,8 +21216,15 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "D. A. Ohne Zweifel könnte es jeder: ebensowohl, wiejeder durch Freiheit sich zur reinen Moralität, oder durch eineandere, der philosophisch-wissenschaftlichen sehr nahe ver-wandte Anschauung, sich zur Poesie erheben könnte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. بی‌تردید هر کسی می‌توانست چنین کند؛ درست همان‌گونه که هر فرد می‌توانست از طریق آزادی خویشتن را به اخلاق فردی محض، یا از طریق شهودی دیگر که خویشاوندی بسیار نزدیکی با [شهودِ] فلسفی-علمی دارد، به شعر اعتلا بخشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Ohne Zweifel könnte es jeder: ebensowohl, wiejeder durch Freiheit sich zur reinen Moralität, oder durch eineandere, der philosophisch-wissenschaftlichen sehr nahe ver-wandte Anschauung, sich zur Poesie erheben könnte.",
+    "terms_used": [
+      "آزادی",
+      "اخلاق فردی",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01306",
@@ -21193,8 +21232,17 @@
     "work": "FSW2",
     "edition_ref": "S. 390",
     "de": "Hierüber ist unsere Meinung die, — welche es hinreicht,dir bloss historisch vorzutragen. Durchaus absprechen kannm n keinem Menschen diese Fähigkeit, sich zum Bewusstseynder wissenschaftlichen Anschauung zu erheben, ebensowenig,als das Vermögen, moralisch wiedergeboren, oder ein Poet zuwerden. Aber ebensowenig kann man — eben weil diese Fä- 155 über das eigentliche Wesen der neuesten Philosophie. 391 higkeiten und Vermögen ein durchaus erstes sind, und in kei-ner ablaufenden Reihe von Gründen liegen — erklären, warumsie hier sich einstellen, dort wegbleiben. So viel aber lehrtdie eben aus Gründen nicht zu erklärende Erfahrung, dass ei-nige Menschen, was man auch immer mit ihnen anfange, undwie man sie auch leiten möge, sich nicht dazu erheben. Inder Jugend, wo der Mensch noch bildsam ist, erhebt er sicham leichtesten zur Wissenschaft, wie zur Poesie. Hat er dieseJugend verstreichen lassen, und sich durch Gedächtnisswerk,Vielwisserei und Recensiren ein halbes Leben hindurch zuGrunde gerichtet, so kann man ihm, ohne grosse Gefahr, durchden Erfolg widerlegt zu werden, die Fähigkeit für Wissenschaftwie für Poesie wohl absprechen; obwohl man ihm seine Un-fähigkeit nicht demonstriren kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "درباره این موضوع، نظر ما چنین است ــ که بسنده است آن را صرفاً به نحوی تاریخی به تو عرضه کنیم. به هیچ‌وجه نمی‌توان از هیچ انسانی این قابلیت را سلب کرد که خویشتن را به آگاهی از شهود علمی اعتلا بخشد، درست همان‌گونه که نمی‌توان قوه نوزایی اخلاقی یا شاعر شدن را از او نفی کرد. اما به همان اندازه نیز نمی‌توان ــ دقیقاً از آن‌رو که این قابلیت‌ها و قوا امری مطلقاً نخستین‌اند و در هیچ سلسله‌ای متوالی از بنیادها قرار نمی‌گیرند ــ توضیح داد که چرا آن‌ها در این‌جا پدیدار می‌شوند و در آن‌جا غایب می‌مانند. با این‌همه، تجربه‌ای که دقیقاً از روی بنیادها قابل تبیین نیست، این مقدار به ما می‌آموزد که برخی از آدمیان، هر چه هم که با آنان آغاز شود و به هر نحوی که هدایت گردند، به آن اعتلا نمی‌یابند. در جوانی، آن‌گاه که انسان هنوز شکل‌پذیر است، آسان‌تر از هر زمان به علم، همچون به شعر، اعتلا می‌یابد. اما اگر او این جوانی را از دست بنهد و نیمی از عمر خود را با کار حافظه‌محور، همه‌چیزدانیِ سطحی و نقدنویسی به تباهی کشانده باشد، در این صورت می‌توان بی هیچ خطر بزرگی مبنی بر اینکه پیامدِ کارْ خلافش را نشان دهد، قابلیتِ پرداختن به علم و نیز به شعر را از او سلب کرد؛ هرچند نمی‌توان ناتوانی‌اش را به وی به اثبات رساند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hierüber ist unsere Meinung die, — welche es hinreicht,dir bloss historisch vorzutragen. Durchaus absprechen kannm n keinem Menschen diese Fähigkeit, sich zum Bewusstseinder wissenschaftlichen Anschauung zu erheben, ebensowenig,als das Vermögen, moralisch wiedergeboren, oder ein Poet zuwerden. Aber ebensowenig kann man — eben weil diese Fä- 155 über das eigentliche Wesen der neuesten Philosophie. 391 higkeiten und Vermögen ein durchaus erstes sind, und in kei-ner ablaufenden Reihe von Gründen liegen — erklären, warumsie hier sich einstellen, dort wegbleiben. So viel aber lehrtdie eben aus Gründen nicht zu erklärende Erfahrung, dass ei-nige Menschen, was man auch immer mit ihnen anfange, undwie man sie auch leiten möge, sich nicht dazu erheben. Inder Jugend, wo der Mensch noch bildsam ist, erhebt er sicham leichtesten zur Wissenschaft, wie zur Poesie. Hat er dieseJugend verstreichen lassen, und sich durch Gedächtnisswerk,Vielwisserei und Recensiren ein halbes Leben hindurch zuGrunde gerichtet, so kann man ihm, ohne grosse Gefahr, durchden Erfolg widerlegt zu werden, die Fähigkeit für Wissenschaftwie für Poesie wohl absprechen; obwohl man ihm seine Un-fähigkeit nicht demonstriren kann.",
+    "terms_used": [
+      "آگاهی",
+      "شهود",
+      "قوه",
+      "شدن",
+      "بنیاد"
+    ],
+    "review_notes": "اصلاح خطای تایپی در عبارت 'سلسله متوالیِ از بنیادها' به 'سلسله‌ای متوالی از بنیادها'."
   },
   {
     "id": "FSW2-p01307",
@@ -21202,8 +21250,14 @@
     "work": "FSW2",
     "edition_ref": "S. 391",
     "de": "Uebel sollte es keiner nehmen, wenn ihm diese Gabe. derAnschauung von der Anschauung abgesprochen wird; ebenso-wenig, als es jemand übel nimmt, dem man das poetische Ta-lent abspricht. In Rücksicht des letzteren tröstet man sichschon seit langem durch den Spruch, dass die Poeten geborenwerden, und nicht gemacht: warum will man denn nicht eilen,diesen Trostspruch auch mit über die Philosophie auszudehnen?Billigdenkende werden ihn in der letzteren Rücksicht sowenigläugnen, als sie ihn bisher in der ersteren geläugnet haben.Leider hat man sich gewöhnt, die Philosophie bloss für eineSache des gemeinen Urtheils zu halten, und glaubt sich durchAbsprechung des philosophischen Talentes jenes abgesprochenzu sehen. Dies wäre freilich beleidigend; aber im Munde derWissenschaftslehre hat wahrlich jener Satz einen ganz anderenSinn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هیچ‌کس نباید به دل بگیرد اگر این موهبت، یعنی شهودِ شهود، از او سلب شود؛ درست همان‌طور که اگر قریحه شاعرانگی از کسی نفی گردد، بر او گران نمی‌آید. در مورد دومی، دیرزمانی است که با این سخن تسلی می‌یابند که شاعران زاده می‌شوند، نه ساخته: پس چرا نباید شتافت تا این کلام تسلی‌بخش را به فلسفه نیز تعمیم داد؟ منصفان آن را در مورد دومی به همان اندازه اندک انکار خواهند کرد که تاکنون در مورد اولی انکار کرده‌اند. متأسفانه این عادت پدید آمده است که فلسفه را صرفاً امری مربوط به حکم عرفی بدانند، و آدمی می‌پندارد که با سلب قریحه فلسفی، آن [قوه حکم عرفی] از او سلب شده است. بی‌تردید این امر توهین‌آمیز می‌بود؛ اما در زبان آموزه دانش، آن گزاره براستی معنایی کاملاً دیگر دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Uebel sollte es keiner nehmen, wenn ihm diese Gabe. derAnschauung von der Anschauung abgesprochen wird; ebenso-wenig, als es jemand übel nimmt, dem man das poetische Ta-lent abspricht. In Rücksicht des letzteren tröstet man sichschon seit langem durch den Spruch, dass die Poeten geborenwerden, und nicht gemacht: warum will man denn nicht eilen,diesen Trostspruch auch mit über die Philosophie auszudehnen?Billigdenkende werden ihn in der letzteren Rücksicht sowenigläugnen, als sie ihn bisher in der ersteren geläugnet haben.Leider hat man sich gewöhnt, die Philosophie bloss für eineSache des gemeinen Urteils zu halten, und glaubt sich durchAbsprechung des philosophischen Talentes jenes abgesprochenzu sehen. Dies wäre freilich beleidigend; aber im Munde derWissenschaftslehre hat wahrlich jener Satz einen ganz anderenSinn.",
+    "terms_used": [
+      "شهود",
+      "حکم"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01308",
@@ -21211,8 +21265,18 @@
     "work": "FSW2",
     "edition_ref": "S. 391",
     "de": "Aber es ist nicht genug, jene Fähigkeit im Ganzen undAllgemeinen zu haben; man muss zugleich das Vermögen be-sitzen, die Anschauung festzuhalten, sie in jedem Augenblicke,da man ihrer bedarf, hervorzurufen, sich mit Willkür in diedurchaus eigenthümliche Welt, die sie uns eröffnet, zu ver-setzen, und in derselben mit gutem Bewusstseyn, wo man sey,zu verbleiben. — Es ist, besonders bei jungen Leuten, nichtsUngewöhnliches, dass ihnen auf einmal das Licht aufgeht, und 392 Sonnenklarer Bericht an das grössere Publicum 158 wie ein Blitz die alte Finsterniss durchleuchtet; aber ehe mansichs versieht, hat sich das Auge wieder verschlossen, die vo-rige Nacht ist da, und man muss den Augenblick einer neuenErleuchtung abwarten. Dieser Zustand taugt nicht zum anhal-tenden und systematischen Studium. Die Anschauung mussdurchaus frei werden, und völlig in unsere eigene Gewalt kom-men. Diese Freiheit aber wird bloss durch anhaltende Uebungerworben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما داشتن آن توانایی به نحو کلی و عام کافی نیست؛ انسان باید هم‌زمان واجد این قوه باشد که شهود را محکم نگاه دارد، آن را در هر لحظه‌ای که بدان نیاز دارد فرابخواند، به اختیار خویش خود را به درون آن جهان یکسره ویژه‌ای منتقل سازد که شهود به رویش می‌گشاید، و در همان جهان، با آگاهی کامل از اینکه کجاست، باقی بماند. — به‌ویژه نزد جوانان، این امر نامعمولی نیست که ناگهان نوری بر ایشان بتابد و تاریکی دیرین را همچون آذرخشی روشن سازد؛ اما پیش از آنکه متوجه شوند، چشم بار دیگر بسته شده، شبِ پیشین فرا رسیده است و باید منتظر لحظه اشراقی نو ماند. این وضعیت برای مطالعه پیوسته و نظام‌مند مناسب نیست. شهود باید سراسر آزاد گردد و کاملاً در حیطه اختیار خود ما درآید. اما این آزادی صرفاً از طریق تمرین پیوسته حاصل می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber es ist nicht genug, jene Fähigkeit im Ganzen undAllgemeinen zu haben; man muss zugleich das Vermögen be-sitzen, die Anschauung festzuhalten, sie in jedem Augenblicke,da man ihrer bedarf, hervorzurufen, sich mit Willkür in diedurchaus eigenthümliche Welt, die sie uns eröffnet, zu ver-setzen, und in derselben mit gutem Bewusstsein, wo man sey,zu verbleiben. — Es ist, besonders bei jungen Leuten, nichtsUngewöhnliches, dass ihnen auf einmal das Licht aufgeht, und 392 Sonnenklarer Bericht an das grössere Publicum 158 wie ein Blitz die alte Finsterniss durchleuchtet; aber ehe mansichs versieht, hat sich das Auge wieder verschlossen, die vo-rige Nacht ist da, und man muss den Augenblick einer neuenErleuchtung abwarten. Dieser Zustand taugt nicht zum anhal-tenden und systematischen Studium. Die Anschauung mussdurchaus frei werden, und völlig in unsere eigene Gewalt kom-men. Diese Freiheit aber wird bloss durch anhaltende Uebungerworben.",
+    "terms_used": [
+      "قوه",
+      "شهود",
+      "آگاهی",
+      "نور",
+      "تاریکی",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد؛ دقت در معادل‌های قوه، شهود و آزادی و لحن متن فیشته."
   },
   {
     "id": "FSW2-p01309",
@@ -21220,8 +21284,19 @@
     "work": "FSW2",
     "edition_ref": "S. 392",
     "de": "Ferner, schon zum systematischen Denken, als solchem,gehört die Freiheit des Geistes, mit absoluter Willkür seinemDenken die Richtung zu geben; auf diesen Gegenstand es zuheften, und es über demselben zu erhalten, bis er hinlänglichfür unsere Absicht bearbeitet ist, und von allem Anderen esabzuziehen, und das Andringen desselben von sich abzuhalten.Diese Freiheit wird dem Menschen nicht angeboren, sondernsie muss durch Fleiss und Uebung der zum ungebundenenHerumschweifen geneigten Natur abgedrungen werden. Nunist insbesondere das transcendentale Denken von dem gewöhn-lichen darin durchaus verschieden, dass das letztere durchein unten liegendes, das schon durch seine Natur abgesondertund bestimmt seyn soll, gehalten und gleichsam getragen wird,das erstere aber schlechthin nichts zum Object hat, ausser sichselbst, daher nur von sich selbst getragen, und nur durch sichselbst gesondert, getheilt und bestimmt wird. Sogar der Geo-meter hat die Linien und Figuren an der Tafel, durch die erseine Anschauung fixirt; der Wissenschaftslehrer hat durchausnichts, als sich selbst und seine freie Reflexion. Diese soll ernun durch eine lange Reihe hindurch tragen, bei jedem neuenGliede alles Vorhergehende durchaus bestimmt gegenwärtig ha-ben; und bei dieser Festigkeit dennoch die ganze Reihe hin-durch zugleich auch im Schweben bleiben, und keine Bestim-mung ganz abschliessen, indem er bei jedem folgenden Gliedealle vorhergehenden wiederum weiter wird bestimmen müssen.Es leuchtet ein, dass bei ihm nicht bloss das gewöhnliche Ver-mögen der Aufmerksamkeit und Selbstthätigkeit des Geistes,sondern zugleich die habituell gewordene Fähigkeit vorausge-setzt werde, seinen ganzen Geist vor sich hinzustellen und zu fixiren, in demselben auf das feinste, oder gröbste, zu sondern,zusammenzusetzen, und das Zusammengesetzte wieder zu son-dern, mit fester unverrückter Hand, und mit der Sicherheit,dass stets Alles ihm so bleibe, wie er es gelassen hat. Esleuchtet ein, dass dieses nicht bloss ein höherer Grad, son-dern eine ganz neue Art von Geistes-Arbeit sey, dessen glei-chen es zuvor nicht gegeben; dass die Uebung für diese Ar-beit wohl nur an dem einzigen vorhandenen Gegenstande der-selben erworben werden könne, und dass selbst die ander-wärts sattsam geübten und gewandten Denker Zeit und Fleissbrauchen werden, um in dieser Wissenschaft sich festzusetzen,keinesweges aber auf die erste oder zweite Lesung darüberwerden urtheilen können. Und es sollten rohe, unwissenschaft-liche Menschen, die keine Bildung haben, als die des Gedächt-nisses, und nicht einmal fähig sind, ein objectiv-wissenschaft-liches Raisonnement zusammenhängend zu führen, über jedenausgerissenen Punct, so wie sie ihn etwa in einer Zeitung er-blickt haben, von Stund an fähig seyn, ein Urtheil abzugeben;gleichsam, als ob sie nur auszusagen hätten, ob sie ebendas-selbe auch schon irgendwo einmal gehört?",
-    "fa": "",
-    "status": "pending"
+    "fa": "افزون بر این، حتی برای تفکر نظام‌مند فی‌نفسه، آزادی روح لازم است تا با اختیاری مطلق به اندیشه خویش جهت بخشد؛ آن را بر این ابژه معطوف سازد و بر فراز آن نگاه دارد تا زمانی که به قدر کافی برای مقصود ما پرورده شود، و آن را از هر چیز دیگری منصرف کند و هجوم دیگری را از خود بازدارد. این آزادی به صورت مادرزادی به انسان داده نمی‌شود، بلکه باید با کوشش و ممارست از طبیعتی که مایل به سرگردانی بی‌قید است، بازستانده شود. حال، تفکر استعلایی به‌ویژه از این حیث با تفکر متعارف سراسر تفاوت دارد که تفکر متعارف به وساطت امری بنیادین که بناست از پیش بنا به طبیعت خود مجزا و متعین باشد نگاه داشته می‌شود و گویی بر دوش آن حمل می‌گردد، در حالی که تفکر استعلایی مطلقاً هیچ‌چیز جز خود را به عنوان ابژه ندارد، از این‌رو تنها متکی به خود است و فقط از طریق خود تفکیک، انقسام و تعین می‌یابد. حتی هندسه‌دان نیز خطوط و اشکال را بر روی تخته دارد که از طریق آن‌ها شهود خویش را تثبیت می‌کند؛ اما معلم آموزهٔ دانش مطلقاً چیزی جز خویشتن و تأمل آزاد خود ندارد. او باید این تأمل را در سراسر یک سلسله طولانی پیش ببرد، در هر حلقه جدید تمام حلقه‌های پیشین را به گونه‌ای کاملاً معین در پیش چشم داشته باشد؛ و با وجود این استحکام، در سراسر این سلسله هم‌زمان در نوسان نیز باقی بماند و هیچ تعینی را به پایان نرساند، چرا که او در هر حلقه بعدی باید تمام حلقه‌های پیشین را دوباره بیش‌تر تعین بخشد. آشکار است که نزد او نه فقط قوه متعارف توجه و خودفعالی روح، بلکه هم‌زمان تواناییِ مَلَکه‌شده پیش‌فرض گرفته می‌شود که تمامی روح خویش را در برابر خود بنهد و تثبیت کند، در همان روح با دستی استوار و بی‌لغزش، به ظریف‌ترین یا زمخت‌ترین شکل دست به تفکیک و ترکیب بزند و مجدداً ترکیب‌یافته را تفکیک کند، و با این اطمینان خاطر همراه باشد که همه چیز همواره برای او همان‌گونه باقی می‌ماند که رهایش ساخته بود. آشکار است که این صرفاً درجه‌ای والاتر نیست، بلکه نوعی سراسر نو از کارِ روح است که مانند آن پیش از این وجود نداشته است؛ تمرین برای این کار چه بسا تنها بر یگانه عینِ موجود آن حاصل تواند شد، و حتی متفکرانی که در دیگر زمینه‌ها به قدر کفایت ورزیده و چیره‌دست‌اند، برای استقرار یافتن در این علم به وقت و ممارست نیاز خواهند داشت، و هرگز نخواهند توانست با نخستین یا دومین بار خواندن، درباره آن حکم کنند. و آیا رواست که آدمیان عامی و ناآشنا با علم، که هیچ پرورشی جز پرورش حافظه ندارند و حتی قادر نیستند استدلالی عینی-علمی را به گونه‌ای منسجم پیش ببرند، درباره هر نکته گزینش‌شده، بدان‌گونه که فی‌المثل در روزنامه‌ای دیده‌اند، بی‌درنگ قادر به صدور یک حکم باشند؛ گویی تنها باید اظهار نظر کنند که آیا همین مطلب را پیش‌تر در جایی دیگر نیز شنیده‌اند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner, schon zum systematischen Denken, als solchem,gehört die Freiheit des Geistes, mit absoluter Willkür seinemDenken die Richtung zu geben; auf diesen Gegenstand es zuheften, und es über demselben zu erhalten, bis er hinlänglichfür unsere Absicht bearbeitet ist, und von allem Anderen esabzuziehen, und das Andringen desselben von sich abzuhalten.Diese Freiheit wird dem Menschen nicht angeboren, sondernsie muss durch Fleiss und Uebung der zum ungebundenenHerumschweifen geneigten Natur abgedrungen werden. Nunist insbesondere das transcendentale Denken von dem gewöhn-lichen darin durchaus verschieden, dass das letztere durchein unten liegendes, das schon durch seine Natur abgesondertund bestimmt seyn soll, gehalten und gleichsam getragen wird,das erstere aber schlechthin nichts zum Object hat, ausser sichselbst, daher nur von sich selbst getragen, und nur durch sichselbst gesondert, getheilt und bestimmt wird. Sogar der Geo-meter hat die Linien und Figuren an der Tafel, durch die erseine Anschauung fixirt; der Wissenschaftslehrer hat durchausnichts, als sich selbst und seine freie Reflexion. Diese soll ernun durch eine lange Reihe hindurch tragen, bei jedem neuenGliede alles Vorhergehende durchaus bestimmt gegenwärtig ha-ben; und bei dieser Festigkeit dennoch die ganze Reihe hin-durch zugleich auch im Schweben bleiben, und keine Bestim-mung ganz abschliessen, indem er bei jedem folgenden Gliedealle vorhergehenden wiederum weiter wird bestimmen müssen.Es leuchtet ein, dass bei ihm nicht bloss das gewöhnliche Ver-mögen der Aufmerksamkeit und Selbstthätigkeit des Geistes,sondern zugleich die habituell gewordene Fähigkeit vorausge-setzt werde, seinen ganzen Geist vor sich hinzustellen und zu fixiren, in demselben auf das feinste, oder gröbste, zu sondern,zusammenzusetzen, und das Zusammengesetzte wieder zu son-dern, mit fester unverrückter Hand, und mit der Sicherheit,dass stets Alles ihm so bleibe, wie er es gelassen hat. Esleuchtet ein, dass dieses nicht bloss ein höherer Grad, son-dern eine ganz neue Art von Geistes-Arbeit sey, dessen glei-chen es zuvor nicht gegeben; dass die Uebung für diese Ar-beit wohl nur an dem einzigen vorhandenen Gegenstande der-selben erworben werden könne, und dass selbst die ander-wärts sattsam geübten und gewandten Denker Zeit und Fleissbrauchen werden, um in dieser Wissenschaft sich festzusetzen,keinesweges aber auf die erste oder zweite Lesung darüberwerden urtheilen können. Und es sollten rohe, unwissenschaft-liche Menschen, die keine Bildung haben, als die des Gedächt-nisses, und nicht einmal fähig sind, ein objectiv-wissenschaft-liches Raisonnement zusammenhängend zu führen, über jedenausgerissenen Punct, so wie sie ihn etwa in einer Zeitung er-blickt haben, von Stund an fähig seyn, ein Urteil abzugeben;gleichsam, als ob sie nur auszusagen hätten, ob sie ebendas-selbe auch schon irgendwo einmal gehört?",
+    "terms_used": [
+      "روح",
+      "آموزهٔ دانش",
+      "شهود",
+      "تأمل",
+      "نوسان",
+      "قوه",
+      "حکم"
+    ],
+    "review_notes": "اصلاح Wissenschaftslehrer به «معلم آموزهٔ دانش» به جای «آموزگار دانش» برای حفظ ارجاع به Wissenschaftslehre."
   },
   {
     "id": "FSW2-p01310",
@@ -21229,8 +21304,14 @@
     "work": "FSW2",
     "edition_ref": "S. 393",
     "de": "Dennoch ist hinwiederum von einer anderen Seite nichtsleichter, als das Studium dieser Wissenschaft, sobald einemnur der erste Lichtschimmer über sie aufgegangen ist. Sie setztdurchaus keine Vorkenntnisse von irgend einer Art, sondernnur die gewöhnliche Geistes-Uebung voraus. Sie spannt denGeist nicht ab, sondern stärkt und belebt ihn. Ihr Gang istohne Abbrechungen, und ihre Methode äusserst einfach und inKurzem begriffen. Jeder einzelne verstandene Punct in ihr öff-net das Auge zum Verständniss aller übrigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این همه، از سویی دیگر، هیچ چیز آسان‌تر از آموختن این علم نیست، به محض آنکه تنها نخستین پرتو نور در باب آن بر کسی آشکار شده باشد. این علم مطلقاً هیچ پیش‌دانشی از هیچ نوع را پیش‌فرض نمی‌گیرد، بلکه تنها ورزیدگی متعارف روح را مفروض می‌دارد. این علم روح را خسته نمی‌سازد، بلکه آن را توانمند و سرزنده می‌کند. سیر آن بی‌گسست است و روش آن بی‌نهایت ساده و در مدتی کوتاه فهمیده‌شدنی است. هر نکته منفرد که در آن فهمیده شود، چشم را بر فهم تمام نکات دیگر می‌گشاید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dennoch ist hinwiederum von einer anderen Seite nichtsleichter, als das Studium dieser Wissenschaft, sobald einemnur der erste Lichtschimmer über sie aufgegangen ist. Sie setztdurchaus keine Vorkenntnisse von irgend einer Art, sondernnur die gewöhnliche Geistes-Uebung voraus. Sie spannt denGeist nicht ab, sondern stärkt und belebt ihn. Ihr Gang istohne Abbrechungen, und ihre Methode äusserst einfach und inKurzem begriffen. Jeder einzelne verstandene Punct in ihr öff-net das Auge zum Verständniss aller übrigen.",
+    "terms_used": [
+      "نور",
+      "روح"
+    ],
+    "review_notes": "اصلاح عبارت «in Kurzem begriffen» به «در مدتی کوتاه فهمیده‌شدنی است» جهت پرهیز از گرته‌برداری نامأنوس."
   },
   {
     "id": "FSW2-p01311",
@@ -21238,8 +21319,13 @@
     "work": "FSW2",
     "edition_ref": "S. 393",
     "de": "Also — die Wissenschaftslehre ist dem Menschen nichtangeboren, so wie seine fünf Sinne, sondern man gelangt nurdadurch zu ihr, dass man sie irgend einmal in seinem Lebenordentlich studirt. Davon, mein Leser, habe ich dich überzeu-gen wollen, damit du, falls du sie nicht studirt hast, auch nichtLust hast sie zu studiren, dich gerade so, wie vor jeder an-deren Lächerlichkeit, vor der hütest, in Angelegenheiten dieserArt deine Stimme abzugeben; auch damit du wissest, wie du es zu nehmen hast, wenn andere, und seyen es übrigens hoch-studirte Personen, die denn doch wenigstens die Wissenschafts-lehre ebensowenig studirt haben, als du, ihre Stimme darüberabgeben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین — آموزهٔ دانش همچون حواس پنج‌گانه به صورت مادرزادی در انسان نیست، بلکه انسان تنها از آن طریق بدان نائل می‌گردد که زمانی در زندگی خویش آن را به درستی مطالعه کند. من، ای خواننده من، خواسته‌ام تو را به این امر متقاعد سازم، تا در صورتی که آن را مطالعه نکرده‌ای و رغبتی نیز به مطالعه‌اش نداری، همان‌گونه که از هر مضحکه دیگری پرهیز می‌کنی، از اظهار نظر در اموری از این دست برحذر باشی؛ و نیز تا بدانی که چگونه باید برخورد کنی اگر دیگران، و گیرم افرادی بسیار تحصیل‌کرده، که دست‌کم آموزهٔ دانش را درست مثل تو نخوانده‌اند، رأی خود را درباره آن صادر کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also — die Wissenschaftslehre ist dem Menschen nichtangeboren, so wie seine fünf Sinne, sondern man gelangt nurdadurch zu ihr, dass man sie irgend einmal in seinem Lebenordentlich studirt. Davon, mein Leser, habe ich dich überzeu-gen wollen, damit du, falls du sie nicht studirt hast, auch nichtLust hast sie zu studiren, dich gerade so, wie vor jeder an-deren Lächerlichkeit, vor der hütest, in Angelegenheiten dieserArt deine Stimme abzugeben; auch damit du wissest, wie du es zu nehmen hast, wenn andere, und seyen es übrigens hoch-studirte Personen, die denn doch wenigstens die Wissenschafts-lehre ebensowenig studirt haben, als du, ihre Stimme darüberabgeben.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تصحیح خطای معنایی نفی در عبارت «ebensowenig ... als du» (اصلاحِ «به همان اندازه اندک فراگرفته‌اند» به «درست مثل تو نخوانده‌اند»)."
   },
   {
     "id": "FSW2-p01312",
@@ -21247,8 +21333,14 @@
     "work": "FSW2",
     "edition_ref": "S. 394",
     "de": "D. A. Das durch die Wissenschaftslehre Abgeleitete soll,der Absicht nach, eine getroffene und vollständige Abbildungdes ganzen Grundbewusstseyns seyn. Kann nun dasselbe mehrenthalten, oder weniger, oder irgend etwas anderes Bestimm-tes, als im wirklichen Bewusstseyn vorkommt?",
-    "fa": "",
-    "status": "pending"
+    "fa": "شنونده: آنچه به میانجی آموزهٔ دانش استنتاج می‌شود، بنا بر قصد و مقصود، باید تصویری منطبق و کامل از تمامی آگاهی بنیادین باشد. آیا این امر می‌تواند حاوی چیزی بیش‌تر، کمتر، یا هر چیز معین دیگری جز آنچه در آگاهی واقعی رخ می‌دهد باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Das durch die Wissenschaftslehre Abgeleitete soll,der Absicht nach, eine getroffene und vollständige Abbildungdes ganzen Grundbewusstseyns seyn. Kann nun dasselbe mehrenthalten, oder weniger, oder irgend etwas anderes Bestimm-tes, als im wirklichen Bewusstsein vorkommt?",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد؛ تبدیل «فعلی» به «واقعی» برای wirklichen Bewusstseyn جهت وضوح بیشتر."
   },
   {
     "id": "FSW2-p01313",
@@ -21256,8 +21348,14 @@
     "work": "FSW2",
     "edition_ref": "S. 394",
     "de": "D. L. Keinesweges, so gewiss die Wissenschaftslehre ihrenZweck erfüllt. Jede Abweichung derselben von dem wirkli-chen Bewusstseyn wäre der sicherste Beweis der Unrichtigkeitihrer Ableitung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آموزگار: به‌هیچ‌وجه، به همان یقینی که آموزهٔ دانش غایت خویش را برمی‌آورد. هرگونه انحراف آن از آگاهی واقعی، محکم‌ترین برهان بر نادرستی استنتاج آن خواهد بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Keinesweges, so gewiss die Wissenschaftslehre ihrenZweck erfüllt. Jede Abweichung derselben von dem wirkli-chen Bewusstsein wäre der sicherste Beweis der Unrichtigkeitihrer Ableitung.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01314",
@@ -21265,8 +21363,13 @@
     "work": "FSW2",
     "edition_ref": "S. 394",
     "de": "D. A. Demnach wäre, zufolge alles bisher Gesagten, imganzen Bewusstseyn eines endlichen vernünftigen Wesens,nur Folgendes möglich:",
-    "fa": "",
-    "status": "pending"
+    "fa": "شنونده: بنا بر این، مطابق با هر آنچه تاکنون گفته شد، در تمامی آگاهیِ یک موجود متناهیِ عاقل، تنها امر زیر ممکن خواهد بود:",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Demnach wäre, zufolge alles bisher Gesagten, imganzen Bewusstsein eines endlichen vernünftigen Wesens,nur Folgendes möglich:",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01315",
@@ -21274,8 +21377,19 @@
     "work": "FSW2",
     "edition_ref": "S. 394",
     "de": "Zuvörderst die ersten und Grundbestimmungen seines Le-bens als solche; das gemeine Bewusstseyn, das in unmittelba-rer Erfahrung vorkommende, oder wie man es nennen will.Dieses ist ein durchaus geschlossenes vollendetes System; füralle, lediglich die durchaus individuellen Bestimmungen abge-rechnet, völlig dasselbe. Die oben charakterisirte erste Potenz.Sodann die Reflexion hierüber und Repräsentation desselben,das freie Trennen, Zusammensetzen und Beurtheilen ins Un-endliche; welches von der Freiheit abhängt, und nach demverschiedenen Gebrauche derselben verschieden ist. Die obensogenannten höheren Potenzen, — gleichsam die mittlere Regionin unserem Geiste. Es ist dabei nicht aus der Acht zu lassen, über das eigentliche Wesen der neuesten Philosophie. 395 dass nichts in diesen höheren Potenzen vorkommen kann, dasnicht wenigstens seinen Elementen nach in der ersten gelegen.Die Freiheit des Geistes kann ins Unendliche trennen und verbinden das im Grundbewusstseyn Gegebene, aber sie kannnicht erschaffen. — Endlich eine vollständige Ableitung desder ersten Potenz ohne alle Rücksicht auf die wirkliche Er-fahrung, aus dem blossen nothwendigen Verfahren der Intelli-genz überhaupt; gleich als ob das Grundbewusstseyn Resultatdieses Verfahrens wäre: — die Wissenschaftslehre, als absoluthöchste Potenz, über welche kein Bewusstseyn sich erhebenkann. Auch in dieser kann durchaus nichts vorkommen, wasnicht im wirklichen Bewusstseyn, oder in der Erfahrung, derhöchsten Bedeutung des Wortes nach, liegt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش از هر چیز، نخستین تعیّن‌ها و تعیّن‌های بنیادینِ زندگی‌اش به منزلهٔ چنان تعیّن‌هایی؛ آگاهیِ عام، آنچه در تجربهٔ بی‌واسطه پدید می‌آید، یا هر آن‌گونه که بخواهند بنامندش. این، نظامی سراسر بسته و کامل است؛ برای همگان، صرفاً با کسر کردن تعیّن‌های سراپا فردی، کاملاً یکسان است. همان قوهٔ نخستین که در بالا توصیف شد. سپس تأمل دربارهٔ آن و بازنماییِ آن، تفکیک، ترکیب و داوریِ آزاد تا بی‌نهایت؛ امری که به آزادی وابسته است و برحسب کاربردهای گوناگونِ آن، متفاوت است. همان قوه‌های به‌اصطلاح بالاتر در بالا، — گویی ناحیهٔ میانی در روحِ ما. در این میان نباید از نظر دور داشت که هیچ‌چیز نمی‌تواند در این قوه‌های بالاتر پدید آید که دست‌کم به لحاظ عناصرش در [قوهٔ] نخستین جای نداشته باشد. آزادیِ روح می‌تواند امرِ داده‌شده در آگاهیِ بنیادین را تا بی‌نهایت تفکیک کند و پیوند زند، اما نمی‌تواند خلق کند. — در نهایت، استنتاجی کامل از [محتوای] قوهٔ نخستین بدون هرگونه توجه به تجربهٔ واقعی، صرفاً برآمده از شیوهٔ عملِ ضروریِ هوشمندی به‌طور کلی؛ گویی که آگاهیِ بنیادین برآمده از این شیوهٔ عمل باشد: — آموزهٔ دانش، به منزلهٔ مطلقاً بالاترین قوه، که هیچ آگاهی‌ای نمی‌تواند فراتر از آن فرا رود. در این [آموزه] نیز مطلقاً هیچ‌چیز نمی‌تواند پدید آید که در آگاهیِ واقعی، یا در تجربه، به والاترین معنای کلمه، جای نداشته باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst die ersten und Grundbestimmungen seines Le-bens als solche; das gemeine Bewusstsein, das in unmittelba-rer Erfahrung vorkommende, oder wie man es nennen will.Dieses ist ein durchaus geschlossenes vollendetes System; füralle, lediglich die durchaus individuellen Bestimmungen abge-rechnet, völlig dasselbe. Die oben charakterisirte erste Potenz.Sodann die Reflexion hierüber und Repräsentation desselben,das freie Trennen, Zusammensetzen und Beurtheilen ins Un-endliche; welches von der Freiheit abhängt, und nach demverschiedenen Gebrauche derselben verschieden ist. Die obensogenannten höheren Potenzen, — gleichsam die mittlere Regionin unserem Geiste. Es ist dabei nicht aus der Acht zu lassen, über das eigentliche Wesen der neuesten Philosophie. 395 dass nichts in diesen höheren Potenzen vorkommen kann, dasnicht wenigstens seinen Elementen nach in der ersten gelegen.Die Freiheit des Geistes kann ins Unendliche trennen und verbinden das im Grundbewusstseyn Gegebene, aber sie kannnicht erschaffen. — Endlich eine vollständige Ableitung desder ersten Potenz ohne alle Rücksicht auf die wirkliche Er-fahrung, aus dem bloßen nothwendigen Verfahren der Intelli-genz überhaupt; gleich als ob das Grundbewusstseyn Resultatdieses Verfahrens wäre: — die Wissenschaftslehre, als absoluthöchste Potenz, über welche kein Bewusstsein sich erhebenkann. Auch in dieser kann durchaus nichts vorkommen, wasnicht im wirklichen Bewusstsein, oder in der Erfahrung, derhöchsten Bedeutung des Wortes nach, liegt.",
+    "terms_used": [
+      "قوه",
+      "روح",
+      "آزادی",
+      "تأمل",
+      "بازنمایی",
+      "آموزهٔ دانش",
+      "آگاهی"
+    ],
+    "review_notes": "اصلاح «آگاهی عامیانه» به «آگاهی عام» برای gemeines Bewusstsein و روان‌سازی نحو در بندهای پایانی."
   },
   {
     "id": "FSW2-p01316",
@@ -21283,8 +21397,16 @@
     "work": "FSW2",
     "edition_ref": "S. 395",
     "de": "Sonach kann, unseren Grundsätzen zufolge, schlechter-dings in keiner Rücksicht irgend etwas in das Bewusstseynirgend eines vernünftigen Wesens eintreten und Eingang darinfinden, das nicht seinen Elementen nach in der Erfahrung,und in der Erfahrung Aller ohne Ausnahme, liege. Allehaben dieselbe Ausstattung erhalten, und dieselbe Freiheit,jene gemeinsame Ausstattung weiter zu entwickeln und zubearbeiten; keiner aber kann sich etwas erschaffen. UnserePhilosophie ist sonach allerdings jene für den gemeinen Men-schenverstand wohlwollend gesinnte und die Rechte desselbensichernde Philosophie, die wir oben versprachen; und jedeandere, die ihr in dieser Absicht zuwider ist, ist eine Gegne-rin des gemeinen Verstandes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، مطابق با اصول بنیادینِ ما، مطلقاً و از هیچ حیث نمی‌تواند چیزی به آگاهیِ موجودی عاقل درآید و در آن راه یابد که به لحاظ عناصرش در تجربه، و در تجربهٔ همگان بدون استثنا، جای نداشته باشد. همگان از موهبتی یکسان برخوردار شده‌اند، و از همان آزادی برای بسط دادن و پروردنِ بیش‌ترِ آن موهبتِ مشترک؛ اما هیچ‌کس نمی‌تواند چیزی برای خود بیافریند. بدین ترتیب، فلسفهٔ ما بی‌گمان همان فلسفه‌ای است که نسبت به فاهمهٔ عام سلیمِ بشری با حسن‌نیت می‌نگرد و حقوقِ آن را تضمین می‌کند، چنان‌که در بالا وعده دادیم؛ و هر فلسفهٔ دیگری که در این مقصود با آن ضدیت ورزد، هماوردِ فاهمهٔ عام است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sonach kann, unseren Grundsätzen zufolge, schlechter-dings in keiner Rücksicht irgend etwas in das Bewusstseinirgend eines vernünftigen Wesens eintreten und Eingang darinfinden, das nicht seinen Elementen nach in der Erfahrung,und in der Erfahrung Aller ohne Ausnahme, liege. Allehaben dieselbe Ausstattung erhalten, und dieselbe Freiheit,jene gemeinsame Ausstattung weiter zu entwickeln und zubearbeiten; keiner aber kann sich etwas erschaffen. UnserePhilosophie ist sonach allerdings jene für den gemeinen Men-schenverstand wohlwollend gesinnte und die Rechte desselbensichernde Philosophie, die wir oben versprachen; und jedeandere, die ihr in dieser Absicht zuwider ist, ist eine Gegne-rin des gemeinen Verstandes.",
+    "terms_used": [
+      "آگاهی",
+      "آزادی",
+      "حق",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد؛ تفکیک اصطلاحات، به‌ویژه فاهمه برای Verstand و حقوق برای Rechte، به‌درستی رعایت شده است."
   },
   {
     "id": "FSW2-p01317",
@@ -21292,8 +21414,14 @@
     "work": "FSW2",
     "edition_ref": "S. 395",
     "de": "Die Wissenschaftslehre soll ein getroffenes Bild des Grund-bewusstseyns geben, haben wir gesagt. Kann nun dieses Bilddie Sache selbst seyn, und giebt es sich für die Sache?",
-    "fa": "",
-    "status": "pending"
+    "fa": "گفته بودیم آموزهٔ دانش باید تصویری منطبق و درخور از آگاهیِ بنیادین به دست دهد. حال آیا این تصویر می‌تواند خودِ چیز باشد، و آیا خود را به جای خودِ چیز قلمداد می‌کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Wissenschaftslehre soll ein getroffenes Bild des Grund-bewusstseyns geben, haben wir gesagt. Kann nun dieses Bilddie Sache selbst seyn, und giebt es sich für die Sache?",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01318",
@@ -21301,8 +21429,14 @@
     "work": "FSW2",
     "edition_ref": "S. 395",
     "de": "D. L. Wie ich von dir vernommen und selbst sehr wohleingesehen habe, keinesweges. Es muss den in ihr und durchsie aufgestellten Bestimmungen des Lebens nothwendig dasEindringende und Ergreifende fehlen, wodurch sie uns unserSelbst entreissen, und es in sich eintauchen. Wir werfen un-ser Selbst hier lediglich in das Construiren dieser Bestimmung,keinesweges in die Bestimmung selbst, als Bestimmung; ebensowie ich das meinige in das Repräsentiren der gestrigen An- 396 Sonnenklarer Bericht an das grössere Publicum 168 wesenheit meines Freundes, keinesweges aber in diese Anwe-senheit selbst geworfen, und in ihr mich vergessen hatte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "خواننده: چنان‌که از تو شنیده‌ام و خود نیز بسیار خوب دریافته‌ام، به‌هیچ‌وجه. تعیّن‌های زندگی که در آن و به واسطهٔ آن برقرار می‌شوند، ضرورتاً فاقد آن نفوذ و گیرایی هستند که به واسطهٔ آن خویشتن‌مان را از چنگ ما برمی‌کشند و آن را در خود غوطه‌ور می‌سازند. ما در اینجا خویشتنِ خود را صرفاً به برساختنِ این تعیّن می‌افکنیم، و به‌هیچ‌وجه به درونِ خودِ تعیّن به منزلهٔ تعیّن؛ درست همان‌گونه که من [خویشتنِ] خود را به بازنماییِ حضورِ دیروز دوستم افکنده بودم، و به‌هیچ‌وجه به درونِ خودِ این حضور نینداخته و در آن خود را فراموش نکرده بودم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Wie ich von dir vernommen und selbst sehr wohleingesehen habe, keinesweges. Es muss den in ihr und durchsie aufgestellten Bestimmungen des Lebens nothwendig dasEindringende und Ergreifende fehlen, wodurch sie uns unserSelbst entreissen, und es in sich eintauchen. Wir werfen un-ser Selbst hier lediglich in das Construiren dieser Bestimmung,keinesweges in die Bestimmung selbst, als Bestimmung; ebensowie ich das meinige in das Repräsentiren der gestrigen An- 396 Sonnenklarer Bericht an das grössere Publicum 168 wesenheit meines Freundes, keinesweges aber in diese Anwe-senheit selbst geworfen, und in ihr mich vergessen hatte.",
+    "terms_used": [
+      "تعیّن",
+      "بازنمایی"
+    ],
+    "review_notes": "تعدیل لحن و اصلاح حشوهای جزئی؛ کاربرد اصطلاحات با واژه‌نامه همخوان است."
   },
   {
     "id": "FSW2-p01319",
@@ -21310,8 +21444,13 @@
     "work": "FSW2",
     "edition_ref": "S. 396",
     "de": "D. A. So ist es. Die Wissenschaftslehre giebt sich blossfür eine Abbildung des Lebens, keinesweges für das wirklicheLeben selbst aus. Wer sie für das letztere nimmt, der mis-versteht sie durchaus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نویسنده: همین‌گونه است. آموزهٔ دانش خود را صرفاً تصویری از زندگی قلمداد می‌کند، و به‌هیچ‌وجه خودِ زندگیِ واقعی. هر کس آن را دومی بپندارد، آن را سراسر به غلط فهمیده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. So ist es. Die Wissenschaftslehre giebt sich blossfür eine Abbildung des Lebens, keinesweges für das wirklicheLeben selbst aus. Wer sie für das letztere nimmt, der mis-versteht sie durchaus.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01320",
@@ -21319,8 +21458,13 @@
     "work": "FSW2",
     "edition_ref": "S. 396",
     "de": "Kein einziger ihrer Gedanken, Sätze, Aussprüche, ist einerdes wirklichen Lebens, noch passend in das wirkliche Leben.Es sind eigentlich nur Gedanken von Gedanken, die man hat,oder haben sollte, Sätze von Sätzen, die man sich zu eigenmachen, Aussprüche von Aussprüchen, die man selbst ausspre-chen soll. Dass man sich so schwer davon entwöhnen kann,sie für mehr zu halten, kommt daher, weil die vorhergehendenPhilosophien Ansprüche machten, mehr zu seyn, und man esnicht leicht über sich erhalten kann, die neue nicht für einejenen gleiche zu achten. Jene wollten nicht bloss Wissenschaft,sondern zugleich die Weisheit selbst, die Weltweisheit, dieLebensweisheit, und wie sie sich noch sonst übersetzten, vor-stellen; und wurden darüber keins von beiden. Die unsrigebegnügt sich, Wissenschaft zu seyn, und hat vom Anfange anjeden anderen Anspruch, schon durch den Namen, den sieannahm, feierlich aufgegeben. Sie kann den Menschen nichtweise, gut, religiös demonstriren, ebensowenig, als es eine dervorhergehenden Philosophien konnte; aber sie weiss es, dasssie es nicht kann, und will nicht, wovon sie dies weiss. Siewill die, welche sich ihr widmen können, nur wissenschaftlichmachen. Was sie über Weisheit, Tugend, Religion sagt, musserst wirklich erlebt und gelebt werden, um in wirkliche Weis-heit, Tugend und Religiosität überzugehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حتی یکی از اندیشه‌ها، قضایا یا گزاره‌های آن، از جنسِ اندیشه‌های زندگیِ واقعی نیست و نه با زندگیِ واقعی تناسب دارد. آن‌ها در واقع تنها اندیشه‌هایی دربارهٔ اندیشه‌هایی هستند که انسان دارد، یا باید داشته باشد؛ قضایایی دربارهٔ قضایایی که انسان برمی‌گیرد؛ گزاره‌هایی دربارهٔ گزاره‌هایی که خود باید بر زبان آورد. این‌که رهایی از این عادت که آن را چیزی بیش‌تر بدانند این‌قدر دشوار است، از آنجا ناشی می‌شود که فلسفه‌های پیشین ادعا می‌کردند چیزی بیش‌ترند، و انسان نمی‌تواند به آسانی بر خود هموار کند که این [فلسفهٔ] نو را هم‌ردیفِ آن فلسفه‌ها به شمار نیاورد. آن فلسفه‌ها نه صرفاً می‌خواستند علم باشند، بلکه هم‌زمان خودِ فرزانگی، حکمت جهان، حکمت زندگی، و هر آنچه را که بدان برگردانده می‌شدند بازنمایند؛ و در این میانه هیچ‌یک از آن دو نشدند. فلسفهٔ ما بسنده می‌کند به این‌که علم باشد، و از همان آغاز هر ادعای دیگری را، از طریق همان نامی که برگزید، رسماً وانهاد. این فلسفه نمی‌تواند انسان را از راه برهانْ فرزانه، نیک و دیندار سازد، درست همان‌طور که هیچ‌یک از فلسفه‌های پیشین نیز نتوانستند؛ اما می‌داند که نمی‌تواند، و آنچه را می‌داند که از عهده‌اش برنمی‌آید، اراده نیز نمی‌کند. این فلسفه صرفاً می‌خواهد کسانی را که می‌توانند خود را وقف آن کنند، اهل علم سازد. آنچه دربارهٔ فرزانگی، فضیلت و دین می‌گوید، ابتدا باید به‌راستی تجربه و زیسته شود تا به فرزانگی، فضیلت و دینداریِ واقعی گذار کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Kein einziger ihrer Gedanken, Sätze, Aussprüche, ist einerdes wirklichen Lebens, noch passend in das wirkliche Leben.Es sind eigentlich nur Gedanken von Gedanken, die man hat,oder haben sollte, Sätze von Sätzen, die man sich zu eigenmachen, Aussprüche von Aussprüchen, die man selbst ausspre-chen soll. Dass man sich so schwer davon entwöhnen kann,sie für mehr zu halten, kommt daher, weil die vorhergehendenPhilosophien Ansprüche machten, mehr zu seyn, und man esnicht leicht über sich erhalten kann, die neue nicht für einejenen gleiche zu achten. Jene wollten nicht bloss Wissenschaft,sondern zugleich die Weisheit selbst, die Weltweisheit, dieLebensweisheit, und wie sie sich noch sonst übersetzten, vor-stellen; und wurden darüber keins von beiden. Die unsrigebegnügt sich, Wissenschaft zu seyn, und hat vom Anfange anjeden anderen Anspruch, schon durch den Namen, den sieannahm, feierlich aufgegeben. Sie kann den Menschen nichtweise, gut, religiös demonstriren, ebensowenig, als es eine dervorhergehenden Philosophien konnte; aber sie weiss es, dasssie es nicht kann, und will nicht, wovon sie dies weiss. Siewill die, welche sich ihr widmen können, nur wissenschaftlichmachen. Was sie über Weisheit, Tugend, Religion sagt, musserst wirklich erlebt und gelebt werden, um in wirkliche Weis-heit, Tugend und Religiosität überzugehen.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "روان‌سازی عبارت «به خود اختصاص می‌دهد» به «برمی‌گیرد» برای Sätze zu eigen machen، و تصحیح نحو بند پایانی."
   },
   {
     "id": "FSW2-p01321",
@@ -21328,8 +21472,11 @@
     "work": "FSW2",
     "edition_ref": "S. 396",
     "de": "D. L. Sie macht daher auch wohl ihr Studium und ihrVerständniss keinesweges zur Bedingung der Weisheit undeines guten Lebenswandels?",
-    "fa": "",
-    "status": "pending"
+    "fa": "خواننده: از این رو، آیا مطالعهٔ آن و فهمِ آن را نیز به‌هیچ‌وجه شرطِ فرزانگی و زیستِ نیک قرار نمی‌دهد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Sie macht daher auch wohl ihr Studium und ihrVerständniss keinesweges zur Bedingung der Weisheit undeines guten Lebenswandels?",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01322",
@@ -21337,8 +21484,14 @@
     "work": "FSW2",
     "edition_ref": "S. 396",
     "de": "D. A. So wenig, dass sie vielmehr eine erklärte Gegne-rin derjenigen ist, welche alle Bildung und Erziehung desMenschen in die Aufklärung seines Verstandes setzen, undmeinen, dass sie Alles gewonnen haben, wenn sie denselbenzu einem geläufigen Raisonneur gemacht. Sie weiss sehr wohl, 171 über das eigentliche Wesen der neuesten Philosophie. 397 dass das Leben nur durch das Leben selbst gebildet wird, undvergisst dieses nirgends.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نویسنده: چنان کم که حتی برعکس، هماوردِ صریحِ کسانی است که تمامیِ تکوین و پرورشِ انسان را در روشنگریِ فاهمهٔ او می‌نهند، و می‌پندارند که اگر او را به یک بحث‌گرِ چالاک بدل ساخته باشند، همه‌چیز را به چنگ آورده‌اند. این فلسفه بسیار خوب می‌داند که زندگی تنها از طریق خودِ زندگی پرورده می‌شود، و این نکته را در هیچ جا از یاد نمی‌برد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. So wenig, dass sie vielmehr eine erklärte Gegne-rin derjenigen ist, welche alle Bildung und Erziehung desMenschen in die Aufklärung seines Verstandes setzen, undmeinen, dass sie Alles gewonnen haben, wenn sie denselbenzu einem geläufigen Raisonneur gemacht. Sie weiss sehr wohl, 171 über das eigentliche Wesen der neuesten Philosophie. 397 dass das Leben nur durch das Leben selbst gebildet wird, undvergisst dieses nirgends.",
+    "terms_used": [
+      "نهادن",
+      "فاهمه"
+    ],
+    "review_notes": "حفظ معادل «نهادن» برای setzen و تفکیک «فاهمه» برای Verstand."
   },
   {
     "id": "FSW2-p01323",
@@ -21346,8 +21499,11 @@
     "work": "FSW2",
     "edition_ref": "S. 397",
     "de": "D. L. Auch muthet sie wohl dieses Studium nicht jeder-mann an?",
-    "fa": "",
-    "status": "pending"
+    "fa": "خواننده: و لابد این مطالعه را از هرکسی انتظار ندارد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Auch muthet sie wohl dieses Studium nicht jeder-mann an?",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01324",
@@ -21355,8 +21511,13 @@
     "work": "FSW2",
     "edition_ref": "S. 397",
     "de": "D. A. So wenig, dass sie es vielmehr sehr beklagt, dasshalbwahre philosophische Sätze in Menge aus anderen Syste-men schon jetzt unter das grosse Volk gebracht sind. Diesaber — denn nichts verhindert, alle Ansprüche derselbenschon jetzt zu offenbaren, ohnerachtet es wohl ein Jahrhundertbis zur Erfüllung derselben noch hin seyn möchte — dies for-dert sie: dass jeder, der eine Wissenschaft treibt, ferner jeder,der mit der Menschenerziehung im Ganzen zu thun hat, unddessen Geschäft die Regierung oder die Volksbildung ist, die-selbe besitze.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نویسنده: چنان کم که برعکس، بسیار افسوس می‌خورد که احکام فلسفیِ نیمه‌حقیقی به مقدار فراوان از نظام‌های دیگر هم‌اکنون به میان تودهٔ مردم برده شده است. اما این امر را — چراکه هیچ‌چیز مانع آن نیست که تمامیِ دعاویِ آن را هم‌اکنون آشکار کنیم، گرچه شاید تا تحقق آن‌ها هنوز یک قرن باقی مانده باشد — این امر را مطالبه می‌کند: که هرکس که به دانشی می‌پردازد، و افزون بر این هرکس که با پرورش انسان در کلیت آن سر و کار دارد، و پیشه‌اش حکومت یا آموزش تودهٔ مردم است، واجد آن باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. So wenig, dass sie es vielmehr sehr beklagt, dasshalbwahre philosophische Sätze in Menge aus anderen Syste-men schon jetzt unter das grosse Volk gebracht sind. Diesaber — denn nichts verhindert, alle Ansprüche derselbenschon jetzt zu offenbaren, ohnerachtet es wohl ein Jahrhundertbis zur Erfüllung derselben noch hin seyn möchte — dies for-dert sie: dass jeder, der eine Wissenschaft treibt, ferner jeder,der mit der Menschenerziehung im Ganzen zu thun hat, unddessen Geschäft die Regierung oder die Volksbildung ist, die-selbe besitze.",
+    "terms_used": [
+      "حکم"
+    ],
+    "review_notes": "اصلاح Sätze به «احکام» و روان‌سازی لحن در بند پایانی."
   },
   {
     "id": "FSW2-p01325",
@@ -21364,8 +21525,14 @@
     "work": "FSW2",
     "edition_ref": "S. 397",
     "de": "D. L. Aber ohnerachtet dieser Uebereinstimmung eurerLehre mit dem gemeinen Menschenverstande, die ihr uns zu-sichert, könnt ihr doch wohl nicht läugnen, dass ihr sagt: Al-les, was für uns da sey, werde durch uns selbst hervorge-bracht. Dies ist doch ohne Zweifel eine Behauptung, die demgemeinen Bewusstseyn geradezu ins Gesicht widerspricht. Wirsind uns nicht bewusst, dass wir das Daseyende hervorbrin-gen, sondern dass es eben da ist, schlechthin da ist: dass wires finden, und vorfinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "خواننده: اما صرف‌نظر از این هم‌نواییِ آموزهٔ شما با فهمِ عامهٔ بشری، که شما به ما اطمینان می‌دهید، مسلماً نمی‌توانید انکار کنید که می‌گویید: هرآنچه برای ما حاضر است، از طریق خودِ ما پدید آورده می‌شود. این بی‌تردید ادعایی است که مستقیماً و آشکارا با آگاهیِ عامه تناقض دارد. ما آگاه نیستیم از اینکه امرِ هستنده را پدید می‌آوریم، بلکه از این آگاهیم که این امر درست حاضر است، مطلقاً حاضر است: اینکه ما آن را می‌یابیم، و پیش‌روی خود می‌یابیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Aber ohnerachtet dieser Uebereinstimmung eurerLehre mit dem gemeinen Menschenverstande, die ihr uns zu-sichert, könnt ihr doch wohl nicht läugnen, dass ihr sagt: Al-les, was für uns da sey, werde durch uns selbst hervorge-bracht. Dies ist doch ohne Zweifel eine Behauptung, die demgemeinen Bewusstsein geradezu ins Gesicht widerspricht. Wirsind uns nicht bewusst, dass wir das Daseyende hervorbrin-gen, sondern dass es eben da ist, schlechthin da ist: dass wires finden, und vorfinden.",
+    "terms_used": [
+      "آگاهی",
+      "هستی"
+    ],
+    "review_notes": "حذف استفهام نابجا در جمله اول (könnt ihr doch wohl nicht läugnen)، تصحیح ترجمه Menschenverstand به فهم عامه و دقت در معادل Bewusstseyn."
   },
   {
     "id": "FSW2-p01326",
@@ -21373,8 +21540,11 @@
     "work": "FSW2",
     "edition_ref": "S. 397",
     "de": "D. A. Ich verstehe nicht einmal recht die Behauptung,die du uns zuschreibst; dass ich sonach nicht weiss, ob ichsie als die unsrige anerkennen, oder sie abläugnen soll. Dochlass uns dieselbe erwägen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نویسنده: من حتی ادعایی را که به ما نسبت می‌دهی به‌درستی درنمی‌یابم؛ ازاین‌رو نمی‌دانم که آیا باید آن را به‌منزله ادعای خودمان به رسمیت بشناسم، یا آن را انکار کنم. با این حال بگذار آن را بسنجیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Ich verstehe nicht einmal recht die Behauptung,die du uns zuschreibst; dass ich sonach nicht weiss, ob ichsie als die unsrige anerkennen, oder sie abläugnen soll. Dochlass uns dieselbe erwägen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01327",
@@ -21382,8 +21552,15 @@
     "work": "FSW2",
     "edition_ref": "S. 397",
     "de": "Dass in der Wissenschaftslehre jeder, der dieselbe in sicherzeugt, das Bild des wirklichen Bewusstseyns, sonach dieReihe der Bilder alles dessen, was im Bewusstseyn als da-seyend gefunden wird, selbst hervorbringe, und sich zusehe,wie er sie hervorbringt, liegt in der Beschreibung unsererWissenschaft, und jeder, der sie studirt und versteht, wird esals unmittelbares Factum in sich selbst finden. Dass nun eben-so im gemeinen Bewusstseyn diese Reihe erzeugt werde, würdenicht nur diesem unmittelbaren Bewusstseyn selbst, sondernsogar der eigenen Behauptung der Wissenschaftslehre wider- sprechen, und ihr ganzes System aufheben. Das Bewusstseyn istnach dieser Lehre ein vollständiges System, und kein einzelnerTheil desselben kann seyn, ohne dass alle übrigen, noch alle übri-gen, ohne dass jeder einzelne sey. Es kann sonach, nach derselbenLehre, im gemeinen Bewusstseyn keinesweges allmählig, und ineiner Reihe, erst ein einzelnes A, sodann ein B u. s. w. erzeugtwerden, indem ja keines ohne das andere möglich ist, sondernwenn ja von einer Erzeugung geredet werden sollte, so müsstedas Ganze, mit allen seinen einzelnen Theilen, schlechthin durchEinen Schlag erzeugt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه در آموزهٔ دانش هرکس که آن را در خود ایجاد می‌کند، تصویرِ آگاهیِ بالفعل، و ازاین‌رو سلسلهٔ تصاویرِ هرآنچه را در آگاهی به‌منزله امری هستنده یافته می‌شود، خود پدید می‌آورد و نظاره‌گر خویش است در اینکه چگونه آن را پدید می‌آورد، در توصیفِ علمِ ما نهفته است، و هرکس که آن را مطالعه کند و بفهمد، آن را به‌منزله یک امر واقعِ بی‌واسطه در خود خواهد یافت. اینکه اکنون در آگاهیِ عامه نیز این سلسله به همین ترتیب پدید آورده شود، نه‌تنها با خودِ این آگاهیِ بی‌واسطه، بلکه حتی با ادعای خودِ آموزهٔ دانش در تناقض خواهد بود، و کلِ نظامِ آن را رفع خواهد کرد. آگاهی بر وفق این آموزه نظامی کامل است، و هیچ بخش منفردی از آن نمی‌تواند باشد، بدون آنکه همه بخش‌های دیگر باشند، و نه هیچ‌یک از بخش‌های دیگر، بدون آنکه هر بخش منفرد باشد. ازاین‌رو بر طبق همین آموزه، در آگاهیِ عامه به‌هیچ‌وجه نمی‌تواند به‌تدریج، و در یک سلسله، ابتدا یک A منفرد و سپس یک B و غیره پدید آورده شود، زیرا هیچ‌کدام بدون دیگری ممکن نیست، بلکه اگر قرار بود اصلاً از یک پدیدآوردن سخن رود، کل باید همراه با همه بخش‌های منفردش، مطلقاً با یک ضربه پدید آورده می‌شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dass in der Wissenschaftslehre jeder, der dieselbe in sicherzeugt, das Bild des wirklichen Bewusstseins, sonach dieReihe der Bilder alles dessen, was im Bewusstsein als da-seyend gefunden wird, selbst hervorbringe, und sich zusehe,wie er sie hervorbringt, liegt in der Beschreibung unsererWissenschaft, und jeder, der sie studirt und versteht, wird esals unmittelbares Factum in sich selbst finden. Dass nun eben-so im gemeinen Bewusstsein diese Reihe erzeugt werde, würdenicht nur diesem unmittelbaren Bewusstsein selbst, sondernsogar der eigenen Behauptung der Wissenschaftslehre wider- sprechen, und ihr ganzes System aufheben. Das Bewusstsein istnach dieser Lehre ein vollständiges System, und kein einzelnerTeil desselben kann seyn, ohne dass alle übrigen, noch alle übri-gen, ohne dass jeder einzelne sey. Es kann sonach, nach derselbenLehre, im gemeinen Bewusstsein keinesweges allmählig, und ineiner Reihe, erst ein einzelnes A, sodann ein B u. s. w. erzeugtwerden, indem ja keines ohne das andere möglich ist, sondernwenn ja von einer Erzeugung geredet werden sollte, so müsstedas Ganze, mit allen seinen einzelnen Teilen, schlechthin durchEinen Schlag erzeugt werden.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی",
+      "رفع"
+    ],
+    "review_notes": "اصلاح و تثبیت اصطلاحات کلیدی: Wissenschaftslehre به «آموزهٔ دانش»، Aufheben به «رفع» و تنظیم لحن فلسفی."
   },
   {
     "id": "FSW2-p01328",
@@ -21391,8 +21568,15 @@
     "work": "FSW2",
     "edition_ref": "S. 398",
     "de": "Aber warum wollten wir auch hier von Erzeugung reden?Das wirkliche Bewusstseyn ist; es ist ganz und durchaus fer-tig, so wie nur wir selbst fertig sind und Selbstbewusstseynhaben, mit welchem, als mit ihrem letzten Gliede, die Wissen-schaftslehre schliesst. Unsere bestehende Welt ist fertig, un-streitig nach Aller Urtheil, so wie nur Wir sind. Unser wirk-liches Leben kann nichts weiter thun, als dieser Welt, Stückfür Stück, so wie der unerklärliche Zufall es fügt, inne werden;dieselbe durchlaufen, analysiren und beurtheilen. Eine Erzeu-gung im wirklichen Leben zu behaupten hat durchaus keinenSinn. Das Leben ist kein Erzeugen, sondern ein Finden. Ebendem vermeinten Erzeugen anderer Philosophien widersprichtdie unsrige, und weist es ab.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما چرا می‌بایست در اینجا نیز از پدیدآوردن سخن بگوییم؟ آگاهیِ بالفعل هست؛ به‌تمامی و سراسر آماده است، درست همان‌گونه که ما خود آماده‌ایم و خودآگاهی داریم، که آموزهٔ دانش با آن، به‌منزله واپسین حلقهٔ خود، به پایان می‌رسد. جهانِ موجودِ ما آماده است، بی‌تردید بر وفق حکمِ همگان، درست همان‌گونه که ما هستیم. زندگیِ بالفعل ما نمی‌تواند کاری بیش از این انجام دهد که از این جهان، پاره به پاره، بدان‌گونه که تصادفِ تبیین‌ناپذیر رقم می‌زند، آگاه شود؛ آن را بپیماید، تحلیل کند و درباره‌اش حکم براند. ادعای یک پدیدآوردن در زندگیِ بالفعل سراپا هیچ معنایی ندارد. زندگی پدیدآوردن نیست، بلکه یافتن است. آموزهٔ ما درست با همین پدیدآوردنِ موهومِ فلسفه‌های دیگر مخالفت می‌ورزد و آن را رد می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber warum wollten wir auch hier von Erzeugung reden?Das wirkliche Bewusstsein ist; es ist ganz und durchaus fer-tig, so wie nur wir selbst fertig sind und Selbstbewusstseynhaben, mit welchem, als mit ihrem letzten Gliede, die Wissen-schaftslehre schliesst. Unsere bestehende Welt ist fertig, un-streitig nach Aller Urteil, so wie nur Wir sind. Unser wirk-liches Leben kann nichts weiter thun, als dieser Welt, Stückfür Stück, so wie der unerklärliche Zufall es fügt, inne werden;dieselbe durchlaufen, analysiren und beurtheilen. Eine Erzeu-gung im wirklichen Leben zu behaupten hat durchaus keinenSinn. Das Leben ist kein Erzeugen, sondern ein Finden. Ebendem vermeinten Erzeugen anderer Philosophien widersprichtdie unsrige, und weist es ab.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی",
+      "حکم"
+    ],
+    "review_notes": "تطبیق کامل با واژه‌نامه (Urtheil به حکم، Bewusstseyn به آگاهی)؛ ساختار متنی و شیوایی تأیید شد."
   },
   {
     "id": "FSW2-p01329",
@@ -21400,8 +21584,14 @@
     "work": "FSW2",
     "edition_ref": "S. 398",
     "de": "Dieses absolut Vorhandene nun lässt, zufolge unserer Phi-losophie, im wirklichen Leben sich behandeln und beurtheilen,gleich als ob es durch eine ursprüngliche Construction, so wiedie Wissenschaftslehre eine vollzieht, entstanden sey: das wirk-liche Leben lässt nach den Gesetzen einer solchen Constructionsich ergänzen und suppliren, und man kann sicher seyn, dassdie wirkliche Beobachtung eine solche Ergänzung bestätigenwerde. Man braucht nicht gerade Alles, alle Mittelglieder, zuleben und zu erleben; ebenso wie man, durch eine wissen-schaftliche Geometrie unterstützt, nicht alle Linien wirklich zumessen braucht, sondern mehrere durch blosse Berechnungfinden kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این امرِ مطلقاً حاضر اکنون بر وفق فلسفهٔ ما، می‌گذارد در زندگیِ بالفعل چنان با آن رفتار شود و مورد حکم قرار گیرد که گویی از طریق یک برساختِ اصیل، بدان‌گونه که آموزهٔ دانش به انجام می‌رساند، پدید آمده است: زندگیِ بالفعل امکان می‌دهد که بر وفق قوانینِ چنین برساختی تتمیم و تکمیل شود، و می‌توان مطمئن بود که مشاهدهٔ بالفعل چنین تتمیمی را تأیید خواهد کرد. لازم نیست آدمی دقیقاً همه‌چیز، یعنی همه حلقه‌های واسط را زندگی و تجربه کند؛ درست همان‌طور که با یاریِ یک هندسهٔ علمی، نیازی نیست که همه خطوط را به‌طور بالفعل اندازه بگیرد، بلکه می‌تواند چندین خط را از طریق محاسبهٔ صرف بیابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses absolut Vorhandene nun lässt, zufolge unserer Phi-losophie, im wirklichen Leben sich behandeln und beurtheilen,gleich als ob es durch eine ursprüngliche Construction, so wiedie Wissenschaftslehre eine vollzieht, entstanden sey: das wirk-liche Leben lässt nach den Gesetzen einer solchen Constructionsich ergänzen und suppliren, und man kann sicher seyn, dassdie wirkliche Beobachtung eine solche Ergänzung bestätigenwerde. Man braucht nicht gerade Alles, alle Mittelglieder, zuleben und zu erleben; ebenso wie man, durch eine wissen-schaftliche Geometrie unterstützt, nicht alle Linien wirklich zumessen braucht, sondern mehrere durch blosse Berechnungfinden kann.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "حکم"
+    ],
+    "review_notes": "اصلاح ساختار مجهولِ lässt sich behandeln und beurtheilen به نحو طبیعی و دقیق فارسی."
   },
   {
     "id": "FSW2-p01330",
@@ -21409,8 +21599,15 @@
     "work": "FSW2",
     "edition_ref": "S. 398",
     "de": "Dieses gleich als ob für ein kategorisches dass, diese Fic-tion für die Erzählung einer wahren, irgend einmal zu irgend einer Zeit eingetretenen Begebenheit zu halten, ist ein groberMisverstand. Glauben sie denn, dass wir an der Constructiondes Grundbewusstseyns in der Wissenschaftslehre eine Histo-rie von den Thathandlungen des Bewusstseyns, ehe das Be-wusstseyn war, die Lebensgeschichte eines Mannes vor seinerGeburt, liefern wollen? Wie könnten wir doch, da wir selbsterklären, dass das Bewusstseyn nur mit allen seinen Bestim-mungen zugleich ist; und kein Bewusstseyn vor allem Bewusst-seyn, und ohne alles Bewusstseyn, begehren? Dies sind Mis-verständnisse, gegen welche man keine Vorkehrungen trifft,weil sie einem nicht beifallen, bis sie sich wirklich ereignen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این «گویی که» را به‌جای یک «اینکه»ی تنجیزی گرفتن، و این امرِ ساختگی را به‌منزله روایتی از یک رویدادِ حقیقی که زمانی در وقتی رخ داده تلقی کردن، یک سوءفهم فاحش است. آیا آنان واقعاً باور دارند که ما می‌خواهیم با برساختِ آگاهیِ بنیادین در آموزهٔ دانش، تاریخی از کنش-واقع‌های آگاهی پیش از آنکه آگاهی باشد، یعنی سرگذشتِ یک مرد پیش از ولادتش را عرضه کنیم؟ چگونه چنین چیزی از ما برمی‌آید، درحالی‌که خود تصریح می‌کنیم که آگاهی تنها با همه تعیین‌هایش در آنِ واحد هست؛ و هیچ آگاهی‌ای را پیش از تمامیِ آگاهی و بدون تمامیِ آگاهی طلب نمی‌کنیم؟ این‌ها سوءفهم‌هایی هستند که در برابرشان هیچ تمهیدی اندیشیده نمی‌شود، زیرا تا زمانی که واقعاً رخ ندهند، به ذهن خطور نمی‌کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses gleich als ob für ein kategorisches dass, diese Fic-tion für die Erzählung einer wahren, irgend einmal zu irgend einer Zeit eingetretenen Begebenheit zu halten, ist ein groberMisverstand. Glauben sie denn, dass wir an der Constructiondes Grundbewusstseyns in der Wissenschaftslehre eine Histo-rie von den Tathandlungen des Bewusstseins, ehe das Be-wusstseyn war, die Lebensgeschichte eines Mannes vor seinerGeburt, liefern wollen? Wie könnten wir doch, da wir selbsterklären, dass das Bewusstsein nur mit allen seinen Bestim-mungen zugleich ist; und kein Bewusstsein vor allem Bewusst-seyn, und ohne alles Bewusstsein, begehren? Dies sind Mis-verständnisse, gegen welche man keine Vorkehrungen trifft,weil sie einem nicht beifallen, bis sie sich wirklich ereignen.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "کنش-واقع",
+      "آگاهی"
+    ],
+    "review_notes": "اعمال اصطلاح کلیدی Thathandlung به صورت «کنش-واقع» و انطباق کامل بندهای فرعی شرطی و تبیینی."
   },
   {
     "id": "FSW2-p01331",
