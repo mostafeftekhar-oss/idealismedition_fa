@@ -14557,8 +14557,22 @@
     "work": "FSW2",
     "edition_ref": "S. 250",
     "de": "Auf folgende Weise also denke ich meine Selbstständigkeitals Ich. Ich schreibe mir das Vermögen zu, schlechthin einenBegriff zu entwerfen, weil ich ihn entwerfe, diesen Begriff zuentwerfen, weil ich diesen entwerfe, aus absoluter Machtvoll-kommenheit meiner selbst als Intelligenz. Ich schreibe mirferner das Vermögen zu, diesen Begriff durch ein reelles Han-deln ausser dem Begriffe darzustellen; schreibe mir zu einereelle, wirksame, ein Seyn hervorbringende Kraft, die ganzetwas Anderes ist, als das blosse Vermögen der Begriffe. JeneBegriffe, Zweckbegriffe genannt, sollen nicht wie die Erkennt-nissbegriffe, Nachbilder eines Gegebenen, sondern vielmehrVorbilder eines Hervorzubringenden seyn; die reelle Kraft sollausser ihnen liegen, und als solche für sich bestehen; sie sollvon ihnen nur ihre Bestimmung erhalten, und die Erkenntnisssoll ihr zusehen. Eine solche Selbstständigkeit muthe ich mir,zufolge jenes Triebes, wirklich an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین ترتیب من استقلالِ خود را به عنوانِ من بدین‌گونه می‌اندیشم: من به خود این قوه را نسبت می‌دهم که مطلقاً مفهومی را طرح‌ریزی کند، از آن رو که من آن را طرح‌ریزی می‌کنم، [و] این مفهوم را طرح‌ریزی کند، از آن رو که من آن را طرح‌ریزی می‌کنم، از کمالِ مطلقِ خودِ خویش به عنوانِ یک هوش. من افزون بر این، به خود این قوه را نسبت می‌دهم که این مفهوم را از طریقِ کنشی واقعی در خارج از مفهوم تجسّد بخشد؛ به خود نیرویی واقعی، مؤثر و پدیدآورندهٔ هستی را نسبت می‌دهم که کاملاً چیزی دیگر است جز قوهٔ محضِ مفاهیم. آن مفاهیم، که مفاهیمِ غایت نامیده می‌شوند، نباید همچون مفاهیمِ شناختی، بازنمودی از یک امرِ داده‌شده، بلکه بسیار بیشتر پیش‌نمودی از امری باشند که باید پدید آورده شود؛ نیروی واقعی باید در خارج از آن‌ها جای داشته باشد و به عنوانِ چنین نیرویی برای خود برقرار باشد؛ این نیرو باید صرفاً غایتِ خود را از آن‌ها بگیرد و شناخت باید نظاره‌گرِ آن باشد. من بر حسبِ آن سائق، چنین استقلالی را به راستی به خود نسبت می‌دهم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf folgende Weise also denke ich meine Selbstständigkeitals Ich. Ich schreibe mir das Vermögen zu, schlechthin einenBegriff zu entwerfen, weil ich ihn entwerfe, diesen Begriff zuentwerfen, weil ich diesen entwerfe, aus absoluter Machtvoll-kommenheit meiner selbst als Intelligenz. Ich schreibe mirferner das Vermögen zu, diesen Begriff durch ein reelles Han-deln ausser dem Begriffe darzustellen; schreibe mir zu einereelle, wirksame, ein Sein hervorbringende Kraft, die ganzetwas Anderes ist, als das blosse Vermögen der Begriffe. JeneBegriffe, Zweckbegriffe genannt, sollen nicht wie die Erkennt-nissbegriffe, Nachbilder eines Gegebenen, sondern vielmehrVorbilder eines Hervorzubringenden seyn; die reelle Kraft sollausser ihnen liegen, und als solche für sich bestehen; sie sollvon ihnen nur ihre Bestimmung erhalten, und die Erkenntnisssoll ihr zusehen. Eine solche Selbstständigkeit muthe ich mir,zufolge jenes Triebes, wirklich an.",
+    "terms_used": [
+      "من",
+      "قوه",
+      "مفهوم",
+      "هوش",
+      "کنش",
+      "هستی",
+      "غایت",
+      "شناخت",
+      "سائق",
+      "استقلال"
+    ],
+    "review_notes": "ترجمه Intelligenz از «قوه شناختی» به «هوش» اصلاح شد تا با متن سازگارتر باشد."
   },
   {
     "id": "FSW2-p00872",
@@ -14566,8 +14580,17 @@
     "work": "FSW2",
     "edition_ref": "S. 251",
     "de": "Hier, scheint es, liegt der Punct, an welchen das Bewusst-seyn aller Realität sich anknüpft; die reelle Wirksamkeit mei-nes Begriffes, und die reelle Thatkraft, die ich mir zufolge je-ner zuzuschreiben genöthigt bin, ist dieser Punct. Verhalte essich indess mit der Realität einer Sinnenwelt ausser mir wiees wolle: Realität habe ich, und fasse ich: sie liegt in mir, undist in mir selbst einheimisch.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در اینجا، به نظر می‌رسد، نقطه‌ای قرار دارد که آگاهیِ سرتاسرِ واقعیت به آن پیوند می‌خورد؛ اثربخشیِ واقعیِ مفهومِ من و نیروی عملِ واقعی، که من بر حسبِ آن سائق ناچارم به خود نسبت دهم، همین نقطه است. با این همه، وضعیتِ واقعیتِ جهانِ حسی در خارج از من هرچه می‌خواهد باشد: من واقعیت دارم و آن را درک می‌کنم: این واقعیت در من است و در خودِ من بومی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Hier, scheint es, liegt der Punct, an welchen das Bewusst-seyn aller Realität sich anknüpft; die reelle Wirksamkeit mei-nes Begriffes, und die reelle Thatkraft, die ich mir zufolge je-ner zuzuschreiben genöthigt bin, ist dieser Punct. Verhalte essich indess mit der Realität einer Sinnenwelt ausser mir wiees wolle: Realität habe ich, und fasse ich: sie liegt in mir, undist in mir selbst einheimisch.",
+    "terms_used": [
+      "آگاهی",
+      "واقعیت",
+      "مفهوم",
+      "سائق",
+      "جهانِ حسی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00873",
@@ -14575,8 +14598,17 @@
     "work": "FSW2",
     "edition_ref": "S. 251",
     "de": "Ich denke diese meine reelle Thatkraft, aber ich erdenkesie nicht. Es liegt diesem Gedanken das unmittelbare Gefühlmeines Triebes zur Selbstthätigkeit zu Grunde; der Gedankethut nichts als dieses Gefühl abbilden, und es aufnehmen inseine eigene Form, die Form des Denkens. Dieses Verfahrenscheint vor dem Richterstuhle der Speculation bestehen zukönnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من این نیروی عملِ واقعیِ خود را می‌اندیشم، اما آن را با اندیشیدن برنمی‌سازم. بنیادِ این اندیشه، احساسِ بی‌واسطهٔ سائقِ من به سوی خودفعالیتی است؛ اندیشه کاری نمی‌کند جز اینکه این احساس را بازنمایی کند و آن را در صورتِ خاصِ خود، یعنی صورتِ اندیشه، جای دهد. به نظر می‌رسد این روش بتواند در برابرِ مسندِ قضاوتِ تفکرِ فلسفی دوام بیاورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich denke diese meine reelle Thatkraft, aber ich erdenkesie nicht. Es liegt diesem Gedanken das unmittelbare Gefühlmeines Triebes zur Selbstthätigkeit zu Grunde; der Gedankethut nichts als dieses Gefühl abbilden, und es aufnehmen inseine eigene Form, die Form des Denkens. Dieses Verfahrenscheint vor dem Richterstuhle der Speculation bestehen zukönnen.",
+    "terms_used": [
+      "بنیاد",
+      "احساس",
+      "سائق",
+      "صورت",
+      "تفکر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00874",
@@ -14584,8 +14616,14 @@
     "work": "FSW2",
     "edition_ref": "S. 251",
     "de": "Wie? will ich abermals wissentlich und absichtlich michselbst täuschen? Dieses Verfahren kann vor jenem strengenGerichte schlechterdings nicht bestehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چگونه؟ آیا می‌خواهم بار دیگر آگاهانه و عامدانه خودم را بفریبم؟ این روش به هیچ وجه نمی‌تواند در برابرِ آن دادگاهِ سخت‌گیر دوام بیاورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie? will ich abermals wissentlich und absichtlich michselbst täuschen? Dieses Verfahren kann vor jenem strengenGerichte schlechterdings nicht bestehen.",
+    "terms_used": [
+      "روش",
+      "آگاهانه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00875",
@@ -14593,8 +14631,21 @@
     "work": "FSW2",
     "edition_ref": "S. 251",
     "de": "Ich fühle in mir ein Treiben und Streben weiter hinaus;dieses scheint wahr zu seyn, und das einzige Wahre, was ander Sache ist. Da Ich es bin, der dieses Treiben fühlt, undda ich über mich selbst, weder mit meinem ganzen Bewusst-seyn, noch insbesondere mit meinem Gefühle hinaus kann, dadieses — Ich selbst das letzte bin, wo ich jenes Treiben er-fasse, so erscheint es mir freilich als ein in mir selbst gegrün-detes Treiben zu einer in mir selbst gegründeten Thätigkeit.Könnte es nicht aber doch, nur von mir unbemerkt, das Trei-ben einer mir unsichtbaren fremden Kraft, und jene Meinungvon Selbstständigkeit lediglich Täuschung meines auf mich selbsteingeschränkten Gesichtskreises seyn? Ich habe keinen Grunddies anzunehmen; aber ebensowenig einen Grund, es zu läug-nen. Ich muss mir bekennen, dass ich darüber schlechthinnichts weiss, noch wissen kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من در درونِ خود تکانه و تلاشی را به سوی مرزهای دورتر احساس می‌کنم؛ به نظر می‌رسد این امر واقعی باشد، و تنها امرِ واقعی که در این میان وجود دارد. از آنجا که این من هستم که این تلاش را احساس می‌کنم، و از آنجا که من نه با تمامِ آگاهی‌ام و نه به طور خاص با احساسم می‌توانم از خودم فراتر روم — چرا که این — خودِ من آخرین نقطه‌ای است که در آن، آن تلاش را درزمینهٔ ادراک می‌گیرم — پس این تلاش برای من به راستی همچون تلاشی بنیادگرفته در خودِ من برای کنشی بنیادگرفته در خودِ من پدیدار می‌شود. اما آیا این امر نمی‌تواند، بدون آنکه من متوجه شوم، تلاشِ نیرویی بیگانه و نامرئی برای من باشد، و آن پنداشتِ استقلال، صرفاً فریبِ افقِ دیدِ محدودِ من به سوی خودم باشد؟ من هیچ بنیادی برای پذیرشِ این امر ندارم؛ اما به همان اندازه نیز هیچ بنیادی برای انکارِ آن ندارم. باید اعتراف کنم که دربارهٔ آن مطلقاً هیچ نمی‌دانم و نمی‌توانم هم بدانم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich fühle in mir ein Treiben und Streben weiter hinaus;dieses scheint wahr zu seyn, und das einzige Wahre, was ander Sache ist. Da Ich es bin, der dieses Treiben fühlt, undda ich über mich selbst, weder mit meinem ganzen Bewusst-seyn, noch insbesondere mit meinem Gefühle hinaus kann, dadieses — Ich selbst das letzte bin, wo ich jenes Treiben er-fasse, so erscheint es mir freilich als ein in mir selbst gegrün-detes Treiben zu einer in mir selbst gegründeten Thätigkeit.Könnte es nicht aber doch, nur von mir unbemerkt, das Trei-ben einer mir unsichtbaren fremden Kraft, und jene Meinungvon Selbstständigkeit lediglich Täuschung meines auf mich selbsteingeschränkten Gesichtskreises seyn? Ich habe keinen Grunddies anzunehmen; aber ebensowenig einen Grund, es zu läug-nen. Ich muss mir bekennen, dass ich darüber schlechthinnichts weiss, noch wissen kann.",
+    "terms_used": [
+      "تکانه",
+      "تلاش",
+      "آگاهی",
+      "احساس",
+      "من",
+      "کنش",
+      "استقلال",
+      "بنیاد",
+      "انکار"
+    ],
+    "review_notes": "خطای «درزمنگاه» به «زمینه» اصلاح شد و «انکارهای» به «انکارِ» تبدیل گشت."
   },
   {
     "id": "FSW2-p00876",
@@ -14602,8 +14653,17 @@
     "work": "FSW2",
     "edition_ref": "S. 251",
     "de": "Fühle ich denn etwa auch jene reelle Thatkraft, die ichmir — wunderbar genug — anmuthe, ohne etwas von ihr zuwissen? Keinesweges; sie ist das nach dem wohlbekannten 252 Die Bestimmung des Menschen. 189 Gesetze des Denkens, wodurch alle Vermögen und alle Kräftezu Stande kommen, zu dem Bestimmten, der gleichfalls erdich-teten reellen Handlung, hinzu erdichtete Bestimmbare.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا مگر من آن نیروی عملِ واقعی را نیز احساس می‌کنم که — شگفتا — به خودم نسبت می‌دهم، بی‌آنکه چیزی درباره‌اش بدانم؟ به هیچ وجه؛ این نیرو، بر طبقِ قانونِ شناخته‌شدهٔ تفکر — که به واسطهٔ آن همهٔ قوه‌ها و همهٔ نیروها تحقق می‌یابند — به منزلهٔ امری قابلِ تعینِ الحاقی است که به کنشِ واقعیِ معین‌شده و در عین حال ساختگی افزوده شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Fühle ich denn etwa auch jene reelle Thatkraft, die ichmir — wunderbar genug — anmuthe, ohne etwas von ihr zuwissen? Keinesweges; sie ist das nach dem wohlbekannten 252 Die Bestimmung des Menschen. 189 Gesetze des Denkens, wodurch alle Vermögen und alle Kräftezu Stande kommen, zu dem Bestimmten, der gleichfalls erdich-teten reellen Handlung, hinzu erdichtete Bestimmbare.",
+    "terms_used": [
+      "قوه‌ها",
+      "نیروها",
+      "تعین",
+      "کنش",
+      "معین‌شده"
+    ],
+    "review_notes": "«خوش‌آوازه» برای wohlbekannten به «شناخته‌شده» اصلاح شد."
   },
   {
     "id": "FSW2-p00877",
@@ -14611,8 +14671,19 @@
     "work": "FSW2",
     "edition_ref": "S. 252",
     "de": "Ist jenes Herausverweisen aus dem blossen Begriffe aufeine vermeinte Realisirung desselben etwas Anderes, als dasgewöhnliche und wohlbekannte Verfahren alles objectiven Den-kens, da es kein blosses Denken seyn, sondern noch etwasausser dem Denken bedeuten will? Durch welche Unredlich-keit soll dieses Verfahren hier mehr gelten, als anderwärts; —soll es bedeutender seyn, wenn zu dem Gedanken eines Den-kens noch eine Wirklichkeit dieses Denkens hinzugesetzt wird,als wenn zu dem Gedanken dieses Tisches noch ein wirklicherTisch hinzugesetzt würde? — „Der Zweckbegriff, eine beson-dere Bestimmung der Begebenheiten in mir, erscheint doppelt,theils als ein Subjectives, ein Denken, theils als ein Objectives,ein Handeln,“ — welche Vernunftgründe könnte ich aufbringengegen diese Erklärung, die ohne Zweifel auch einer geneti-schen Deduction nicht ermangeln würde?",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا آن ارجاعِ به بیرون از مفهومِ محض به سوی تحققِ ادعاییِ آن، چیزی جز همان روشِ معمولی و شناخته‌شدهٔ همهٔ تفکرِ عینی است، آنجا که نمی‌خواهد صرفاً یک تفکر باشد، بلکه می‌خواهد چیزی در خارج از تفکر را نیز اراده کند و معنا دهد؟ به واسطهٔ چه ناپارسایی‌ای باید این روش در اینجا اعتبارِ بیشتری داشته باشد تا در جاهای دیگر؛ — آیا باید معنادارتر باشد هنگامی که به اندیشهٔ یک تفکر، فعلیتی از این تفکر افزوده می‌شود، تا هنگامی که به اندیشهٔ این میز، میزِ فعلی‌ای افزوده می‌شود؟ — «مفهومِ غایت، یعنی تعیّنی ویژه از رویدادها در درونِ من، دوگانه پدیدار می‌شود، گاه به عنوانِ امری ذهنی، یعنی یک تفکر، گاه به عنوانِ امری عینی، یعنی یک کنش،» — چه مبانیِ عقلی‌ای می‌توانم در برابرِ این تبیین اقامه کنم که بدونِ تردید از یک استنتاجِ ژنتیکی نیز بی‌بهره نخواهد بود؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Ist jenes Herausverweisen aus dem bloßen Begriffe aufeine vermeinte Realisirung desselben etwas Anderes, als dasgewöhnliche und wohlbekannte Verfahren alles objectiven Den-kens, da es kein blosses Denken seyn, sondern noch etwasausser dem Denken bedeuten will? Durch welche Unredlich-keit soll dieses Verfahren hier mehr gelten, als anderwärts; —soll es bedeutender seyn, wenn zu dem Gedanken eines Den-kens noch eine Wirklichkeit dieses Denkens hinzugesetzt wird,als wenn zu dem Gedanken dieses Tisches noch ein wirklicherTisch hinzugesetzt würde? — „Der Zweckbegriff, eine beson-dere Bestimmung der Begebenheiten in mir, erscheint doppelt,theils als ein Subjectives, ein Denken, theils als ein Objectives,ein Handeln,“ — welche Vernunftgründe könnte ich aufbringengegen diese Erklärung, die ohne Zweifel auch einer geneti-schen Deduction nicht ermangeln würde?",
+    "terms_used": [
+      "مفهوم",
+      "تفکر",
+      "فعلیت",
+      "مفهومِ غایت",
+      "تعیّن",
+      "کنش",
+      "استنتاج"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p00878",
@@ -14620,8 +14691,20 @@
     "work": "FSW2",
     "edition_ref": "S. 252",
     "de": "Ich fühle nun einmal jenes Treiben, sage ich: das sageich denn doch wohl selbst, und denke es, indem ich es sage?Fühle ich denn nun auch wirklich, oder denke ich etwa nurzu fühlen: ist nicht etwa alles, was ich Gefühl nenne, lediglichdurch mein objectivirendes Denken vor mich hingestellt, undetwa der eigentliche erste Durchgangspunct alles Objectivirens?Und denke ich denn auch wirklich oder denke ich nur zudenken? Und denke ich wirklich zu denken, oder denke ichetwa nur ein Denken des Denkens? Was kann die Specula-tion verhindern, so zu fragen, und so fortzufragen ins Unend-liche? Was kann ich ihr antworten, und wo ist ein Punct, daich ihren Fragen Stillestand gebieten könnte? — Ich weiss al-lerdings, und muss der Speculation gestehen, dass man aufjede Bestimmung des Bewusstseyns wieder reflectiren, und einneues Bewusstseyn des ersten Bewusstseyns erzeugen könne,dass man dadurch das unmittelbare Bewusstseyn stets um eineStufe höher rückt, und das erste verdunkelt und zweifelhaftmacht; und dass diese Leiter keine höchste Stufe hat. Ichweiss, dass alle Skepsis auf dieses Verfahren, ich weiss, dass 191 Die Bestimmung des Menschen. 253 jenes Lehrgebäude, das mich so gewaltig erschüttert hat, aufdie Durchführung und auf das deutliche Bewusstseyn diesesVerfahrens sich gründet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من بالاخره آن تلاش را احساس می‌کنم، چنین می‌گویم: بالاخره این را خودم می‌گویم و در حالی که آن را می‌گویم، می‌اندیشمش؟ آیا اکنون به راستی احساس می‌کنم، یا فقط می‌پندارم که احساس می‌کنم: آیا هر آنچه احساس می‌نامم، صرفاً به واسطهٔ تفکرِ عینیت‌بخشم در برابرِ من نهاده نشده است، و آیا نقطهٔ گذرِ نخستینِ اصیلِ همهٔ عینیت‌بخشی‌ها نیست؟ و آیا من به راستی می‌اندیشم یا فقط می‌پندارم که می‌اندیشم؟ و اگر به راستی می‌اندیشم که می‌اندیشم، یا آیا صرفاً اندیشیدنِ اندیشه را می‌اندیشم؟ چه چیزی می‌تواند تفکرِ فلسفی را بازدارد که چنین بپرسد و پیوسته تا بی‌نهایت به پرسیدن ادامه دهد؟ چه چیزی می‌توانم به آن پاسخ دهم، و کجا نقطه‌ای است که بتوانم فرمانِ ایست به پرسش‌هایش دهم؟ — من البته آگاه هستم، و باید به تفکرِ فلسفی اعتراف کنم که بر روی هر تعیّنی از آگاهی می‌توان بار دیگر بازاندیشید و آگاهیِ جدیدی از آگاهیِ نخستین تولید کرد، که به واسطهٔ آن می‌توان آگاهیِ بی‌واسطه را همواره یک درجه بالاتر برد، و آگاهیِ نخستین را تیره و مشکوک ساخت؛ و این نردبان هیچ بالاترین درجه‌ای ندارد. من می‌دانم که همهٔ شک‌گرایی بر این روش بنیاد یافته است، من می‌دانم که آن نظام‌وارهٔ علمی، که مرا چنین نیرومند به لرزه درآورده است، بر اجرای این روش و آگاهیِ آشکار از آن استوار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich fühle nun einmal jenes Treiben, sage ich: das sageich denn doch wohl selbst, und denke es, indem ich es sage?Fühle ich denn nun auch wirklich, oder denke ich etwa nurzu fühlen: ist nicht etwa alles, was ich Gefühl nenne, lediglichdurch mein objectivirendes Denken vor mich hingestellt, undetwa der eigentliche erste Durchgangspunct alles Objectivirens?Und denke ich denn auch wirklich oder denke ich nur zudenken? Und denke ich wirklich zu denken, oder denke ichetwa nur ein Denken des Denkens? Was kann die Specula-tion verhindern, so zu fragen, und so fortzufragen ins Unend-liche? Was kann ich ihr antworten, und wo ist ein Punct, daich ihren Fragen Stillestand gebieten könnte? — Ich weiss al-lerdings, und muss der Speculation gestehen, dass man aufjede Bestimmung des Bewusstseins wieder reflectiren, und einneues Bewusstsein des ersten Bewusstseins erzeugen könne,dass man dadurch das unmittelbare Bewusstsein stets um eineStufe höher rückt, und das erste verdunkelt und zweifelhaftmacht; und dass diese Leiter keine höchste Stufe hat. Ichweiss, dass alle Skepsis auf dieses Verfahren, ich weiss, dass 191 Die Bestimmung des Menschen. 253 jenes Lehrgebäude, das mich so gewaltig erschüttert hat, aufdie Durchführung und auf das deutliche Bewusstsein diesesVerfahrens sich gründet.",
+    "terms_used": [
+      "تلاش",
+      "احساس",
+      "تفکر",
+      "عینیت‌بخش",
+      "آگاهی",
+      "تعیّن",
+      "شک‌گرایی",
+      "روش"
+    ],
+    "review_notes": "«البه» به «البته» اصلاح شد."
   },
   {
     "id": "FSW2-p00879",
