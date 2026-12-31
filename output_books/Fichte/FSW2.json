@@ -22405,8 +22405,15 @@
     "work": "FSW2",
     "edition_ref": "S. 422",
     "de": "„Dass es solche Vermögen gebe, ist Thatsache, über wel-che hinauszugehen dem Philosophen nicht erlaubt ist; wir ken-nen jene Vermögen nur dadurch, dass sie gegeben sind, undwie sie gegeben sind; können und sollen sie in der Philoso-phie nur so aufstellen, wie wir sie finden.“",
-    "fa": "",
-    "status": "pending"
+    "fa": "«اینکه چنین قوایی وجود دارند، امر واقعی است که فیلسوف مجاز نیست از آن فراتر رود؛ ما آن قوا را تنها از این طریق می‌شناسیم که داده شده‌اند و به چه شکلی داده شده‌اند؛ و در فلسفه تنها می‌توانیم و باید آن‌ها را همان‌گونه که می‌یابیم، تقریر کنیم.»",
+    "status": "ai_reviewed",
+    "de_normalized": "„Dass es solche Vermögen gebe, ist Tatsache, über wel-che hinauszugehen dem Philosophen nicht erlaubt ist; wir ken-nen jene Vermögen nur dadurch, dass sie gegeben sind, undwie sie gegeben sind; können und sollen sie in der Philoso-phie nur so aufstellen, wie wir sie finden.“",
+    "terms_used": [
+      "قوا",
+      "امر واقعی",
+      "فلسفه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01386",
@@ -22414,8 +22421,14 @@
     "work": "FSW2",
     "edition_ref": "S. 422",
     "de": "Bis hierher Herrn Schmids eigene Worte. Jetzt unserebestimmtere Erklärung dieser Sätze, und Folgerungen daraus;wobei uns alles darauf ankommt, dass man sich überzeuge,diese Folgesätze liegen wirklich in den von Herrn Schmid auf-gestellten Prämissen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تا اینجا سخنان خودِ آقای اشمید بود. اکنون تبیین دقیق‌تر ما از این احکام و نتایج حاصل از آن‌ها؛ در این میان، همه‌چیز برای ما به این بستگی دارد که شخص متقاعد شود که این احکامِ نتیجه، واقعاً در مقدماتی که آقای اشمید تقریر کرده است، جای دارند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Bis hierher Herrn Schmids eigene Worte. Jetzt unserebestimmtere Erklärung dieser Sätze, und Folgerungen daraus;wobei uns alles darauf ankommt, dass man sich überzeuge,diese Folgesätze liegen wirklich in den von Herrn Schmid auf-gestellten Prämissen.",
+    "terms_used": [
+      "تبیین",
+      "مقدمات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01387",
@@ -22423,8 +22436,17 @@
     "work": "FSW2",
     "edition_ref": "S. 422",
     "de": "Sonach sind, nach Herrn Schmid — man muss sich deskategorischen Ausdruckes bedienen, da die Thatsachen des Be-wusstseyns, und nur sie, das letzte und höchste aller Erkennt-niss geben — es sind, sage ich, vorläufig zwei abgesonderteVermögen ursprünglich vorhanden, die, inwiefern sie sind, wassie sind, Verstand und Willen als solche, nur durch sich, ab-solut durch sich selbst bestimmt sind. Sie sind nicht abzulei-ten von einem höheren Vermögen; denn wie könnte man das,ohne über die Thatsache, durch welche sie gegeben sind, hin-auszugehen, welches man nicht soll: sie sind nicht zu beschrei-ben, als durch Wechselwirkung anderer Vermögen entstanden;sie sind, was sie sind, durch sich selbst. Zwar hat das Ver-nunftgesetz Beziehbarkeit auf dieselbe, wird auch durch denPhilosophen wirklich auf sie bezogen; aber nicht erst durchdiese Beziehung werden sie, sondern sie sind Verstand undWille ohne alle Beziehung, und vor aller Beziehung vorher.Wir haben sonach vorläufig zwei Absoluta: ein absolutes Ver- aufgestellten Systems mit der Wissenschaftslehre. 423 standesvermögen, und eine absolute Willenheit. — Man ver-zeihe mir dieses Wort, das keinesweges von Herrn Schmid,sondern von mir ist, und das mir nöthig schien, um den Ge-danken scharf zu bezeichnen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، به زعفرانِ آقای اشمید —باید از بیان قاطع استفاده کرد، چرا که امور واقعِ آگاهی، و فقط آن‌ها، آخرین و بالاترین معرفت را به دست می‌دهند— می‌گویم که، علی‌الرأس دو قوهٔ مجزا به طور اصیلی موجودند که، تا آنجایی که هستند آنچه هستند، یعنی فاهمه و اراده به عنوان چنین قوایی، صرفاً از طریق خودشان، به شکلی مطلقاً خودبنیاد تعیین شده‌اند. آن‌ها را نمی‌توان از قوه‌ای برتر استنتاج کرد؛ زیرا چگونه می‌توان چنین کاری کرد بدون آنکه از امرِ واقعی که به واسطهٔ آن داده شده‌اند فراتر رفت، کاری که نباید انجام داد: آن‌ها را نمی‌توان توصیف کرد مگر به این صورت که از طریق اثر متقابلِ قوای دیگر پدید آمده‌اند؛ آن‌ها از طریق خودشان همان چیزی هستند که هستند. درست است که قانون عقل قابلیتِ ارجاع به آن‌ها را دارد، و واقعاً نیز توسط فیلسوف به آن‌ها ارجاع داده می‌شود؛ اما آن‌ها نخست به واسطهٔ این ارجاع تبدیل به فاهمه و اراده نمی‌شوند، بلکه بدون هرگونه ارجاعی، و پیش از هر ارجاعی، فاهمه و اراده هستند. ما بنابراین علی‌الرأس دو امرِ مطلق داریم: یک قوهٔ فاهمهٔ مطلق، و یک اراده‌مندیِ مطلق. — این واژه را بر من ببخشید، واژه‌ای که به‌هیچ‌وجه از آقای اشمید نیست، بلکه از آنِ من است، و به نظرم برای تعیین دقیقِ اندیشه ضروری می‌آمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sonach sind, nach Herrn Schmid — man muss sich deskategorischen Ausdruckes bedienen, da die Tatsachen des Be-wusstseyns, und nur sie, das letzte und höchste aller Erkennt-niss geben — es sind, sage ich, vorläufig zwei abgesonderteVermögen ursprünglich vorhanden, die, inwiefern sie sind, wassie sind, Verstand und Willen als solche, nur durch sich, ab-solut durch sich selbst bestimmt sind. Sie sind nicht abzulei-ten von einem höheren Vermögen; denn wie könnte man das,ohne über die Tatsache, durch welche sie gegeben sind, hin-auszugehen, welches man nicht soll: sie sind nicht zu beschrei-ben, als durch Wechselwirkung anderer Vermögen entstanden;sie sind, was sie sind, durch sich selbst. Zwar hat das Ver-nunftgesetz Beziehbarkeit auf dieselbe, wird auch durch denPhilosophen wirklich auf sie bezogen; aber nicht erst durchdiese Beziehung werden sie, sondern sie sind Verstand undWille ohne alle Beziehung, und vor aller Beziehung vorher.Wir haben sonach vorläufig zwei Absoluta: ein absolutes Ver- aufgestellten Systems mit der Wissenschaftslehre. 423 standesvermögen, und eine absolute Willenheit. — Man ver-zeihe mir dieses Wort, das keinesweges von Herrn Schmid,sondern von mir ist, und das mir nöthig schien, um den Ge-danken scharf zu bezeichnen.",
+    "terms_used": [
+      "امر واقعی",
+      "فاهمه",
+      "عقل",
+      "اراده",
+      "قوه"
+    ],
+    "review_notes": "اصلاح خطاهای ترجمه تحت‌اللفظی و انطباق با واژه‌نامه"
   },
   {
     "id": "FSW2-p01388",
@@ -22432,8 +22454,15 @@
     "work": "FSW2",
     "edition_ref": "S. 423",
     "de": "Gegen die Vernunft, dies sind Herrn Schmids eigene Be-hauptungen, verhalten sie sich lediglich als Objecte ihrer An-wendung (S. 117.). Diese Vernunft ist selbst das Ich: beidesind nur Eins und ebendasselbe (S. 112.).",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن‌ها در برابر عقل —این‌ها دعاوی خودِ آقای اشمید است— صرفاً به عنوان موضوعاتِ کاربردِ آن رفتار می‌کنند (ص. ۱۱۷). این عقل خودْ من است: هر دو فقط یکی و عینِ همان هستند (ص. ۱۱۲).",
+    "status": "ai_reviewed",
+    "de_normalized": "Gegen die Vernunft, dies sind Herrn Schmids eigene Be-hauptungen, verhalten sie sich lediglich als Objecte ihrer An-wendung (S. 117.). Diese Vernunft ist selbst das Ich: beidesind nur Eins und ebendasselbe (S. 112.).",
+    "terms_used": [
+      "عقل",
+      "من",
+      "موضوعات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01389",
@@ -22441,8 +22470,17 @@
     "work": "FSW2",
     "edition_ref": "S. 423",
     "de": "Es ist hierbei eine wichtige Frage, wie die beiden genann-ten Vermögen, Verstand und Wille, zum Ich gehören; ob sieauch Ich sind, so wie die Vernunft, oder nicht?",
-    "fa": "",
-    "status": "pending"
+    "fa": "در اینجا این پرسش مهم مطرح است که دو قوهٔ نام‌برده، یعنی فاهمه و اراده، چگونه به من تعلق دارند؛ آیا آن‌ها نیز، همچون عقل، من هستند یا خیر؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Es ist hierbei eine wichtige Frage, wie die beiden genann-ten Vermögen, Verstand und Wille, zum Ich gehören; ob sieauch Ich sind, so wie die Vernunft, oder nicht?",
+    "terms_used": [
+      "قوه",
+      "فاهمه",
+      "اراده",
+      "عقل",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01390",
@@ -22450,8 +22488,22 @@
     "work": "FSW2",
     "edition_ref": "S. 423",
     "de": "„Wir sind uns dieser beiden Vermögen a priori bewusst,sagt hierüber Herr Schmid (S. 118.), und ohne sie vermögenwir nicht uns als uns selbst zu denken.“ Man vergesse nicht,dass diese Denkunmöglichkeit bloss und lediglich der Ausdruckeiner Thatsache sey, keinesweges aber auf einem zu verste-henden, oder auch nur vorhandenen Grunde beruhe. „Sie —Verstand und Wille — sagt Herr Schmid weiter, liegen in Ei-nem Bewusstseyn mit der Vernunft.“ Also, es ist zuvörderstgegeben das Bewusstseyn: ich weiss nicht, wem es gegebenist, vermuthlich, welches das wahrscheinlichste ist, sich selbst.Das Bewusstseyn ist selbst ein Factum des Bewusstseyns. —Diesem Bewusstseyn ist gegeben Vernunft, Verstand und Wille;also ein dreifaches Absolutes. Der Verstand und der Willesind von einander gänzlich abgesondert und haben nichts ge-mein; aber auf beide kann das Vernunftgesetz bezogen wer-den, d. h. das in ihnen Vorkommende kann durch die Philo-sophie mit dem Vernunftgesetze verglichen, an dasselbe gehal-ten werden, ob es damit übereinstimme, oder nicht. Nun aberist keinesweges, wie man etwa denken möchte, jenes Eine Be-wusstseyn das Ich, sondern die Vernunft ist das Ich. Die Ver-nunft oder das Ich ist beschrieben (S. 112.), als ein Strebennach Einheit im Mannigfaltigen. Nun geht nicht etwa aus die-sem Streben das Bewusstseyn hervor, und lässt von ihm sichableiten; indem man ja über die Thatsachen des Bewusstseynsnicht, vielweniger sonach über das Bewusstseyn selbst hinausphilosophiren darf, Das Bewusstseyn ist sonach nicht das Ich, aber es gehört, zufolge seines Gegebenseyns a priori, nothwen-dig zu dem Ich; es ist — wie lässt sich dies in Worte fassen?— es ist ein nothwendiges Accidens des Ich, über dessen Ver-bindungsgrund mit dem Ich Rechenschaft ablegen zu wollenunsinnig ist, wie es denn auch keinen solchen Verbindungs-grund giebt, noch geben kann. Das Bewusstseyn ist auch einAbsolutum, und es giebt ihrer sonach vier an der Zahl. Die-ses Bewusstseyn hat wieder an seiner Seite nothwendige Ac-cidenzen, einen Verstand und einen Willen; nach dem Verbin-dungsgrunde der letzteren mit dem Bewusstseyn zu fragen, istabermals unsinnig; die Verbindung ist a priori gegeben. Esist mir etwas gegeben, heisst: ich finde es als Object meinerReflexion in der Erfahrung. Jene nothwendige Verbindung istsonach Resultat einer Erfahrung a priori.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«ما به شکلی پیشینی از این دو قوه آگاهیم،» آقای اشمید در این باب می‌گوید (ص. ۱۱۸)، «و بدون آن‌ها یارای آن را نداریم که خود را به مثابهٔ خودمان بیندیشیم.» نباید فراموش کرد که این امتناعِ تفکر صرفاً و منحصراً بیانِ یک امر واقع است، اما به‌هیچ‌وجه بر بنیادی قابل‌فهم یا حتی موجود استوار نیست. «آن‌ها —فاهمه و اراده— آقای اشمید در ادامه می‌گوید، در یک آگاهی همراه با عقل جای دارند.» بنا بر این، در قدم نخست آگاهی داده شده است: نمی‌دانم به چه کسی داده شده است، احتمالاً، که محتمل‌تر نیز هست، به خودش. آگاهی خودْ واقعیتِ آگاهی است. — به این آگاهی، عقل، فاهمه و اراده داده شده است؛ یعنی یک امر مطلقِ سه‌گانه. فاهمه و اراده کاملاً از یکدیگر مجزا هستند و هیچ اشتراکی ندارند؛ اما قانون عقل را می‌توان به هر دو ارجاع داد، یعنی آنچه در آن‌ها رخ می‌دهد را می‌توان به واسطهٔ فلسفه با قانون عقل مقایسه کرد و در برابر آن سنجید که آیا با آن انطباق دارد یا خیر. اما اکنون به‌هیچ‌وجه چنین نیست —همان‌طور که شاید کسی بپندارد— که آن آگاهیِ واحد، من باشد، بلکه عقلْ من است. عقل یا من توصیف شده است (ص. ۱۱۲)، به عنوان تلاشی برای رسیدن به وحدت در کثرت. اکنون آگاهی از این تلاش سر بر نمی‌آورد و نمی‌تواند از آن استنتاج شود؛ چرا که انسان اساساً نباید از امور واقعِ آگاهی، و به تبعِ آن بسیار کمتر از خودِ آگاهی، فراتر رفته و فلسفه‌ورزی کند. بنابراین آگاهیْ من نیست، اما پیروِ داده‌بودگیِ پیشینیِ خود، به طور ضروری به من تعلق دارد؛ آگاهی است —چگونه می‌توان این را در قالب واژگان درآورد؟— آگاهی عارضه‌ای ضروری از من است که خواستنِ حساب پس دادن دربارهٔ بنیادِ پیوندِ آن با من، امری است نامعقول، همچنان‌که هیچ بنیادِ پیوندی از این دست وجود ندارد و نمی‌تواند وجود داشته باشد. آگاهی نیز امری مطلق است، و بنابراین تعداد آن‌ها چهار تاست. این آگاهی نیز به نوبهٔ خود در کنار خویش عوارضِ ضروری دارد، یعنی فاهمه و اراده را؛ پرسیدن از بنیادِ پیوندِ دومی با آگاهی، بار دیگر امری نامعقول است؛ این پیوند به شکلی پیشینی داده شده است. اینکه چیزی به من داده شده است یعنی: من آن را به عنوان موضوعِ تأملِ خود در تجربه می‌یابم. بنابراین آن پیوندِ ضروری، نتیجهٔ تجربه‌ای پیشینی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "„Wir sind uns dieser beiden Vermögen a priori bewusst,sagt hierüber Herr Schmid (S. 118.), und ohne sie vermögenwir nicht uns als uns selbst zu denken.“ Man vergesse nicht,dass diese Denkunmöglichkeit bloss und lediglich der Ausdruckeiner Tatsache sey, keinesweges aber auf einem zu verste-henden, oder auch nur vorhandenen Grunde beruhe. „Sie —Verstand und Wille — sagt Herr Schmid weiter, liegen in Ei-nem Bewusstsein mit der Vernunft.“ Also, es ist zuvörderstgegeben das Bewusstsein: ich weiss nicht, wem es gegebenist, vermuthlich, welches das wahrscheinlichste ist, sich selbst.Das Bewusstsein ist selbst ein Factum des Bewusstseins. —Diesem Bewusstsein ist gegeben Vernunft, Verstand und Wille;also ein dreifaches Absolutes. Der Verstand und der Willesind von einander gänzlich abgesondert und haben nichts ge-mein; aber auf beide kann das Vernunftgesetz bezogen wer-den, d. h. das in ihnen Vorkommende kann durch die Philo-sophie mit dem Vernunftgesetze verglichen, an dasselbe gehal-ten werden, ob es damit übereinstimme, oder nicht. Nun aberist keinesweges, wie man etwa denken möchte, jenes Eine Be-wusstseyn das Ich, sondern die Vernunft ist das Ich. Die Ver-nunft oder das Ich ist beschrieben (S. 112.), als ein Strebennach Einheit im Mannigfaltigen. Nun geht nicht etwa aus die-sem Streben das Bewusstsein hervor, und lässt von ihm sichableiten; indem man ja über die Tatsachen des Bewusstseinsnicht, vielweniger sonach über das Bewusstsein selbst hinausphilosophiren darf, Das Bewusstsein ist sonach nicht das Ich, aber es gehört, zufolge seines Gegebenseyns a priori, nothwen-dig zu dem Ich; es ist — wie lässt sich dies in Worte fassen?— es ist ein nothwendiges Accidens des Ich, über dessen Ver-bindungsgrund mit dem Ich Rechenschaft ablegen zu wollenunsinnig ist, wie es denn auch keinen solchen Verbindungs-grund giebt, noch geben kann. Das Bewusstsein ist auch einAbsolutum, und es giebt ihrer sonach vier an der Zahl. Die-ses Bewusstsein hat wieder an seiner Seite nothwendige Ac-cidenzen, einen Verstand und einen Willen; nach dem Verbin-dungsgrunde der letzteren mit dem Bewusstsein zu fragen, istabermals unsinnig; die Verbindung ist a priori gegeben. Esist mir etwas gegeben, heisst: ich finde es als Object meinerReflexion in der Erfahrung. Jene nothwendige Verbindung istsonach Resultat einer Erfahrung a priori.",
+    "terms_used": [
+      "پیشینی",
+      "قوه",
+      "امر واقع",
+      "فاهمه",
+      "اراده",
+      "آگاهی",
+      "عقل",
+      "من",
+      "وحدت",
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01391",
@@ -22459,8 +22511,16 @@
     "work": "FSW2",
     "edition_ref": "S. 424",
     "de": "Man muss nicht sagen: ich bin mein Bewusstseyn, ich binmein Verstand, ich bin mein Wille, sondern ich habe Bewusst-seyn, Verstand und Willen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نباید گفت: من آگاهیِ خود هستم، من فاهمهٔ خود هستم، من ارادهٔ خود هستم، بلکه باید گفت: من آگاهی، فاهمه و اراده دارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Man muss nicht sagen: ich bin mein Bewusstsein, ich binmein Verstand, ich bin mein Wille, sondern ich habe Bewusst-seyn, Verstand und Willen.",
+    "terms_used": [
+      "آگاهی",
+      "فاهمه",
+      "اراده",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01392",
