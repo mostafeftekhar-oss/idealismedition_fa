@@ -18410,8 +18410,18 @@
     "work": "FSW2",
     "edition_ref": "S. 355",
     "de": "Diese Grundbestimmungen des Bewusstseyns führt nun, sowie die Wissenschaftslehre sie zum Objecte hat, ebensowohldie Wahrnehmung bei sich; oder vielmehr jene Grundbestim-mungen des Bewusstseyns sind selbst die Wahrnehmung; nurhaben beide Dasselbe auf eine andere Weise zum Objecte.Wie sich oben verhielt das Bewusstseyn von der wirklichenAnwesenheit deines Freundes zu dem Repräsentiren dieserAnwesenheit, wie sich verhält die wirkliche Uhr zu der De-monstration der Uhr: ebenso verhält sich das wirkliche Be-wusstseyn zur Wissenschaftslehre. Nicht in jene Grundbestim-mungen des Bewusstseyns selbst, sondern in das Abbildenund Verzeichnen dieser Bestimmungen wird im Philosophirendas Selbst eingesenkt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این تعیّن‌های بنیادینِ آگاهی را اکنون، همان‌گونه که آموزهٔ دانش آن‌ها را به عنوان موضوعِ خود دارد، ادراک حسی نیز با خود به همراه دارد؛ یا بهتر است بگوییم خودِ آن تعیّن‌های بنیادینِ آگاهی همان ادراک حسی هستند؛ تنها با این تفاوت که هر دو، همان چیزِ واحد را به شیوه‌ای دیگر به عنوان موضوعِ خود دارند. همان‌طور که پیش‌تر، آگاهی از حضورِ واقعیِ دوستِ تو نسبت به بازنمودِ این حضور نسبت داشت، و همان‌طور که ساعتِ واقعی نسبت به برهانِ ساعت نسبت دارد: آگاهیِ واقعی نیز دقیقاً همین‌نسبت را با آموزهٔ دانش دارد. در جریانِ فلسفه‌ورزی، «من» نه در خودِ آن تعیّن‌های بنیادینِ آگاهی، بلکه در تصویر کردن و ترسیمِ این تعیّن‌ها غوطه‌ور می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Grundbestimmungen des Bewusstseins führt nun, sowie die Wissenschaftslehre sie zum Objecte hat, ebensowohldie Wahrnehmung bei sich; oder vielmehr jene Grundbestim-mungen des Bewusstseins sind selbst die Wahrnehmung; nurhaben beide Dasselbe auf eine andere Weise zum Objecte.Wie sich oben verhielt das Bewusstsein von der wirklichenAnwesenheit deines Freundes zu dem Repräsentiren dieserAnwesenheit, wie sich verhält die wirkliche Uhr zu der De-monstration der Uhr: ebenso verhält sich das wirkliche Be-wusstseyn zur Wissenschaftslehre. Nicht in jene Grundbestim-mungen des Bewusstseins selbst, sondern in das Abbildenund Verzeichnen dieser Bestimmungen wird im Philosophirendas Selbst eingesenkt.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تعیّن‌های بنیادین",
+      "آگاهی",
+      "ادراک حسی",
+      "موضوع",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01117",
@@ -18419,8 +18429,17 @@
     "work": "FSW2",
     "edition_ref": "S. 355",
     "de": "Die Wissenschaftslehre leitet sonach, ohne alle Rücksichtauf die Wahrnehmung, a priori ab, was ihr zufolge eben inder Wahrnehmung, also a posteriori, vorkommen soll. Ihrbedeuten sonach diese Ausdrücke nicht verschiedene Objecte,sondern nur eine verschiedene Ansicht eines und ebendessel-ben Objects; etwa so wie dieselbe Uhr in der Demonstrationvon ihr a priori, in der wirklichen Wahrnehmung a posteriori,angewendet wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، آموزهٔ دانش بدون هیچ‌گونه اعتنایی به ادراک حسی، پیشینی استنتاج می‌کند آنچه را که بنا بر ادعای او باید دقیقاً در ادراک حسی، یعنی به صورت پسینی، تحقق یابد. بنابر این، این اصطلاحات برای آن به معنای موضوعاتِ متفاوتی نیستند، بلکه تنها بیانگر منظری متفاوت نسبت به یک موضوعِ واحدند؛ به گونه‌ای که همان ساعت در برهانِ آن به صورت پیشینی و در ادراک حسیِ واقعی به صورت پسینی به کار گرفته می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Wissenschaftslehre leitet sonach, ohne alle Rücksichtauf die Wahrnehmung, a priori ab, was ihr zufolge eben inder Wahrnehmung, also a posteriori, vorkommen soll. Ihrbedeuten sonach diese Ausdrücke nicht verschiedene Objecte,sondern nur eine verschiedene Ansicht eines und ebendessel-ben Objects; etwa so wie dieselbe Uhr in der Demonstrationvon ihr a priori, in der wirklichen Wahrnehmung a posteriori,angewendet wird.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "ادراک حسی",
+      "پیشینی",
+      "پسینی",
+      "موضوعات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01118",
@@ -18428,8 +18447,14 @@
     "work": "FSW2",
     "edition_ref": "S. 355",
     "de": "Diese Bestimmung hat die Wissenschaftslehre sich selbstgegeben, seitdem sie da ist, und hat dieselbe schon durchihren Namen deutlich an der Stirn getragen. Es ist kaumzu begreifen, warum man ihr nicht glauben wollte, wassie sey.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آموزهٔ دانش این تعیّن را از همان زمان که وجود داشته، به خود اختصاص داده و آن را همواره به وضوح بر پیشانیِ خود حک کرده است. به دشواری می‌توان درک کرد که چرا آدمیان نخواستند باور کنند او چیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Bestimmung hat die Wissenschaftslehre sich selbstgegeben, seitdem sie da ist, und hat dieselbe schon durchihren Namen deutlich an der Stirn getragen. Es ist kaumzu begreifen, warum man ihr nicht glauben wollte, wassie sey.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01119",
@@ -18437,8 +18462,17 @@
     "work": "FSW2",
     "edition_ref": "S. 355",
     "de": "Auf diese Bestimmung sich beschränkend, kann sie jedeandere Philosophie seyn lassen, was sie irgend will; Liebha-berei an der Weisheit, Weisheit, Weltweisheit, Lebensweisheit,und was es noch sonst für Weisheiten geben mag. Nur macht sie die ohne Zweifel billige Forderung, selbst nicht für der ande-ren Gleiche gehalten, von ihnen aus beurtheilt und widerlegtzu werden; so wie die Bearbeiter derselben sich nur dasausbitten, zur Mitarbeit an den anderen Philosophien, undzur Kunde von ihnen, nicht genöthigt zu werden. Auf denStreit, was diesem oder jenem die Philosophie scheinen möge,und ihm scheinen möge, dass von jeher für Philosophie gehal-ten worden, lässt sie sich nicht ein. Sie beruft sich auf ihrRecht, sich selbst ihre Aufgabe zu geben; und wenn etwasAnderes Philosophie seyn soll, ausser der Lösung dieser Auf-gabe, so begehrt sie nicht Philosophie zu seyn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آموزهٔ دانش با محدود کردنِ خود به این تعیّن، می‌تواند به هر فلسفهٔ دیگری اجازه دهد هر آن چه می‌خواهد باشد؛ دل‌بستگی به حکمت، حکمت، جهان‌حکمت، حکمتِ زندگی، و هر حکمتِ دیگری که ممکن است وجود داشته باشد. تنها این درخواستِ بی‌شک منصفانه را مطرح می‌کند که خودش همتای دیگران دانسته نشود، و از موضعِ آن‌ها مورد داوری و رد قرار نگیرد؛ همان‌گونه که دست‌اندرکارانِ آن نیز تنها این خواهش را دارند که به همکاری در دیگر فلسفه‌ها و آگاهی از آن‌ها مجبور نشوند. او واردِ این نزاع نمی‌شود که فلسفه نزدِ این یا آن کس چه نمود داشته باشد، و به نظرِ او چه چیزی از دیرباز فلسفه تلقی شده است. او به «حق»ِ خود برای تعیینِ رسالتِ خویش استناد می‌کند؛ و اگر قرار باشد چیزی غیر از حلِ این رسالت، فلسفه باشد، او تمایلی ندارد که فلسفه باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf diese Bestimmung sich beschränkend, kann sie jedeandere Philosophie seyn lassen, was sie irgend will; Liebha-berei an der Weisheit, Weisheit, Weltweisheit, Lebensweisheit,und was es noch sonst für Weisheiten geben mag. Nur macht sie die ohne Zweifel billige Forderung, selbst nicht für der ande-ren Gleiche gehalten, von ihnen aus beurtheilt und widerlegtzu werden; so wie die Bearbeiter derselben sich nur dasausbitten, zur Mitarbeit an den anderen Philosophien, undzur Kunde von ihnen, nicht genöthigt zu werden. Auf denStreit, was diesem oder jenem die Philosophie scheinen möge,und ihm scheinen möge, dass von jeher für Philosophie gehal-ten worden, lässt sie sich nicht ein. Sie beruft sich auf ihrRecht, sich selbst ihre Aufgabe zu geben; und wenn etwasAnderes Philosophie seyn soll, ausser der Lösung dieser Auf-gabe, so begehrt sie nicht Philosophie zu seyn.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تعیّن",
+      "نمود",
+      "حق",
+      "رسالت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01120",
@@ -18446,8 +18480,13 @@
     "work": "FSW2",
     "edition_ref": "S. 356",
     "de": "Ich hoffe, mein Leser, dass diese Beschreibung der Wis-senschaftslehre, als blosse historische Beschreibung, durchausdeutlich und verständlich ist, und eine Zweideutigkeit gar nichtzulässt. Ich habe dich bloss darum zu ersuchen, dass du dirsie nur merkest, und sie nicht bei der ersten Gelegenheit wie-der vergessen habest; und dass du mir nur glauben mögest,es sey mir mit jener Beschreibung ganzer Ernst, und es solledabei unverrückt bleiben, und Alles, was ihr widerspreche,werde von mir verworfen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "امیدوارم، ای خوانندهٔ من، که این توصیف از آموزهٔ دانش، به عنوان توصیفی صرفاً تاریخی، کاملاً روشن و قابل‌فهم باشد و هیچ‌گونه ابهامی را برنتابد. من تنها از تو خواهم خواست که آن را به خاطر بسپاری و در نخستین فرصت دوباره به فراموشی نسپاری؛ و اینکه تنها این را باور کنی که من در آن توصیفِ سراسر جدی هستم، و این امر باید استوار و تغییرناپذیر باقی بماند، و هرآنچه با آن در تضاد باشد، از سوی من مردود شناخته خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich hoffe, mein Leser, dass diese Beschreibung der Wis-senschaftslehre, als blosse historische Beschreibung, durchausdeutlich und verständlich ist, und eine Zweideutigkeit gar nichtzulässt. Ich habe dich bloss darum zu ersuchen, dass du dirsie nur merkest, und sie nicht bei der ersten Gelegenheit wie-der vergessen habest; und dass du mir nur glauben mögest,es sey mir mit jener Beschreibung ganzer Ernst, und es solledabei unverrückt bleiben, und Alles, was ihr widerspreche,werde von mir verworfen.",
+    "terms_used": [
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01121",
@@ -18455,8 +18494,15 @@
     "work": "FSW2",
     "edition_ref": "S. 356",
     "de": "D. L. Deine Meinung von der Wissenschaftslehre glaubeich nun wohl gefasst zu haben, und historisch recht gut zuwissen, was du meinst. Auch kann ich, so lange ich bei derblossen Aehnlichkeit derselben mit der Demonstration einesmechanischen Kunstwerks stehen bleibe, die Möglichkeit dersel-ben mir so ungefähr und im Allgemeinen denken. Aber sowie ich auf die nothwendige Verschiedenheit beider, und aufdie charakteristischen Unterschiede ihrer beiderseitigen Ob- über das eigentliche Wesen der neuesten Philosophie. 357 jecte sehe, erscheint mir eine Wissenschaft, wie du sie be-schreibst, als völlig unmöglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. گمان می‌کنم اکنون نظرِ تو را دربارهٔ آموزهٔ دانش به خوبی دریافته‌ام و به لحاظ تاریخی به درستی می‌دانم چه می‌گویی. من نیز، تا زمانی که در سطحِ صرفاً شباهتِ آن با برهانِ یک اثرِ هنریِ مکانیکی باقی بمانم، می‌توانم امکانِ آن را کم‌وبیش و به نحوِ کلی در ذهنِ خود تصور کنم. اما به محض آنکه به تفاوتِ ضروریِ میانِ آن دو و به تمایزهای مشخصهٔ موضوعاتِ متقابلشان نگاه می‌کنم، فلسفه‌ای که تو توصیف می‌کنی، به نظرم کاملاً ناممکن جلوه می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Deine Meinung von der Wissenschaftslehre glaubeich nun wohl gefasst zu haben, und historisch recht gut zuwissen, was du meinst. Auch kann ich, so lange ich bei derbloßen Aehnlichkeit derselben mit der Demonstration einesmechanischen Kunstwerks stehen bleibe, die Möglichkeit dersel-ben mir so ungefähr und im Allgemeinen denken. Aber sowie ich auf die nothwendige Verschiedenheit beider, und aufdie charakteristischen Unterschiede ihrer beiderseitigen Ob- über das eigentliche Wesen der neuesten Philosophie. 357 jecte sehe, erscheint mir eine Wissenschaft, wie du sie be-schreibst, als völlig unmöglich.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "تمایزهای",
+      "موضوعات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01122",
@@ -18464,8 +18510,15 @@
     "work": "FSW2",
     "edition_ref": "S. 357",
     "de": "Der Begriff von der systematischen Verknüpfung des Man-nigfaltigen im Kunstwerke zur Hervorbringung des beabsich-tigten Resultats ist im Geiste des Künstlers vorhanden gewe-sen, ehe das Kunstwerk war: und dieses ist in der Wirklichkeiterst durch diesen Begriff, und nach ihm, zu Stande gebracht.Wir Anderen thun nichts mehr, als jenen Begriff des Künstlersnachbilden, dem Künstler das Kunstwerk nacherfinden. Undso hat es hier einen sehr bedeutenden Sinn, wenn gesagtwird, dass in dem Mannigfaltigen ein systematischer Zusam-menhang sey. Dieser systematische Zusammenhang ist im Be-griffe des Künstlers, und aller derjenigen, die sich als Künst-ler denken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مفهومِ پیوندِ سیستماتیکِ کثرت در اثرِ هنری جهتِ پدیدآوردنِ نتیجهٔ مقصود، پیش از آنکه اثرِ هنری وجود داشته باشد، در روحِ هنرمند موجود بوده است: و این اثر در فعلیت، نخست از طریقِ همین مفهوم و مطابق با آن به انجام رسیده است. ما دیگران کاری جز این نمی‌کنیم که آن مفهومِ هنرمند را بازآفرینش کنیم و اثرِ هنری را برای هنرمند از نو کشف کنیم. و از این رو، در اینجا معنایی بسیار مهم وجود دارد هنگامی که گفته می‌شود در این کثرت، همبستگیِ سیستماتیکی وجود دارد. این همبستگیِ سیستماتیک در مفهومِ هنرمند و همهٔ کسانی که خود را به عنوان هنرمند می‌پندارند، حاضر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Begriff von der systematischen Verknüpfung des Man-nigfaltigen im Kunstwerke zur Hervorbringung des beabsich-tigten Resultats ist im Geiste des Künstlers vorhanden gewe-sen, ehe das Kunstwerk war: und dieses ist in der Wirklichkeiterst durch diesen Begriff, und nach ihm, zu Stande gebracht.Wir Anderen thun nichts mehr, als jenen Begriff des Künstlersnachbilden, dem Künstler das Kunstwerk nacherfinden. Undso hat es hier einen sehr bedeutenden Sinn, wenn gesagtwird, dass in dem Mannigfaltigen ein systematischer Zusam-menhang sey. Dieser systematische Zusammenhang ist im Be-griffe des Künstlers, und aller derjenigen, die sich als Künst-ler denken.",
+    "terms_used": [
+      "مفهوم",
+      "روح",
+      "فعلیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01123",
@@ -18473,8 +18526,15 @@
     "work": "FSW2",
     "edition_ref": "S. 357",
     "de": "Soll eure Behauptung, dass im Mannigfaltigen des Bewusst-seyns ein systematischer Zusammenhang sey, gleicher Weisebedeuten: dieses Bewusstseyn sey nach dem Begriffe einessolchen Zusammenhanges durch irgend einen Künstler zuStande gebracht; und der Wissenschaftslehrer erfinde ihmdiesen Begriff nach? Wo ist dieser Künstler, wie, und wor-aus hat er das Bewusstseyn zu Stande gebracht?",
-    "fa": "",
-    "status": "pending"
+    "fa": "آیا این ادعای شما که در کثرتِ آگاهی همبستگیِ سیستماتیکی وجود دارد، باید به همین معنا باشد که: این آگاهی بر حسبِ مفهومِ چنین همبستگی‌ ای به واسطهٔ هنرمندی خلق شده است؛ و آموزهٔ دانش‌ورز این مفهوم را برای او از نو کشف می‌کند؟ کجاست این هنرمند، چگونه و از چه چیزی آگاهی را پدید آورده است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Soll eure Behauptung, dass im Mannigfaltigen des Bewusst-seyns ein systematischer Zusammenhang sey, gleicher Weisebedeuten: dieses Bewusstsein sey nach dem Begriffe einessolchen Zusammenhanges durch irgend einen Künstler zuStande gebracht; und der Wissenschaftslehrer erfinde ihmdiesen Begriff nach? Wo ist dieser Künstler, wie, und wor-aus hat er das Bewusstsein zu Stande gebracht?",
+    "terms_used": [
+      "آگاهی",
+      "مفهوم",
+      "آموزهٔ دانش‌ورز"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01124",
@@ -18482,8 +18542,18 @@
     "work": "FSW2",
     "edition_ref": "S. 357",
     "de": "D. A. Wie, wenn es dies nicht hiesse, und die Aehnlich-keit mit den Verglichenen so weit nicht ausgedehnt werdensollte? Wie, wenn der als zweideutig erscheinende Satz nurso viel sagen sollte: man kann das Mannigfaltige des Bewusst-seyns unter Anderem auch ansehen, als in einem systemati-schen Zusammenhange stehend; oder: es giebt zwei Weisen,die Bestimmungen eines Bewusstseyns anzusehen und aufzu-fassen, theils eine unmittelbare, indem man diesen Bestimmun-gen sich eben hingiebt, und so sie findet, wie sie sich geben;theils eine mittelbare, indem man systematisch ableitet, wiesie, zufolge dieses systematischen Zusammenhanges, sich gebenmüssen: — dass also diese Ansicht erst, nachdem das wirk-liche Bewusstseyn da wäre, jedoch ohne Rücksicht auf seinenInhalt, nicht aber vor dem Vorhandenseyn dieses Bewusstseynsvorher, gefasst werden könnte, und dass sie nirgends da wäre,als in demjenigen, der sie mit willkürlicher Freiheit fasste. Der 358 Sonnenklarer Bericht an das grössere Publicum 74 Wissenschaftslehrer sonach, und er allein, wäre der Künstlerdes Bewusstseyns, wenn es doch hier einen Künstler gebensollte; eigentlich der Nacherfinder des Bewusstseyns; jedochohne dass ein ursprünglicher erster Werkmeister, und ein Be-griff desselben, wonach er sein Werk zu Stande gebracht hätte,vorausgesetzt und im Ernste angenommen würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. چه می‌شد اگر قضیه از این قرار نبود، و شباهت با امور مقایسه‌شده تا بدان جا گسترش نمی‌یافت؟ چه می‌شد اگر گزاره‌ای که دوپهلو به نظر می‌رسد تنها می‌خواست این مقدار بگوید: می‌توان کثرتِ آگاهی را از جمله چنین نیز در نظر گرفت که در همبستگیِ سیستماتیکی قرار دارد؛ یا: دو شیوه برای در نظر گرفتن و فهمیدنِ تعیّن‌های یک آگاهی وجود دارد، یکی مستقیم، بدین‌سان که انسان تسلیمِ صرفِ همین تعیّن‌ها می‌شود و آن‌ها را چنان‌که خود را عرضه می‌کنند می‌یابد؛ دیگری غیرمستقیم، بدین‌سان که انسان به شکلی سیستماتیک استنتاج می‌کند که آن‌ها، به تبعِ این همبستگیِ سیستماتیک، چگونه باید خود را عرضه کنند: ـــ بنابر این، این نگاه تنها پس از آنکه آگاهیِ واقعی محقق می‌شد، اما بدونِ در نظر گرفتنِ محتوایِ آن، و نه پیش از وجودِ این آگاهی، می‌توانست اتخاذ شود، و این‌که این نگاه هیچ‌جا وجود نداشت، مگر در کسی که آن را با آزادیِ خودسرانه اتخاذ می‌کرد. پس آموزهٔ دانش، و او به تنهایی، هنرمندِ آگاهی می‌بود، اگر قرار بود اینجا هنرمندی وجود داشته باشد؛ در واقع، بازکاشفِ آگاهی؛ لکن بدونِ آن‌که استادکارِ نخستینِ اصیلی، و مفهومی از آن، که او اثرِ خود را مطابقِ آن به سرانجام رسانده باشد، پیش‌فرض گرفته شود و به جد پذیرفته گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Wie, wenn es dies nicht hiesse, und die Aehnlich-keit mit den Verglichenen so weit nicht ausgedehnt werdensollte? Wie, wenn der als zweideutig erscheinende Satz nurso viel sagen sollte: man kann das Mannigfaltige des Bewusst-seyns unter Anderem auch ansehen, als in einem systemati-schen Zusammenhange stehend; oder: es giebt zwei Weisen,die Bestimmungen eines Bewusstseins anzusehen und aufzu-fassen, theils eine unmittelbare, indem man diesen Bestimmun-gen sich eben hingiebt, und so sie findet, wie sie sich geben;theils eine mittelbare, indem man systematisch ableitet, wiesie, zufolge dieses systematischen Zusammenhanges, sich gebenmüssen: — dass also diese Ansicht erst, nachdem das wirk-liche Bewusstsein da wäre, jedoch ohne Rücksicht auf seinenInhalt, nicht aber vor dem Vorhandenseyn dieses Bewusstseinsvorher, gefasst werden könnte, und dass sie nirgends da wäre,als in demjenigen, der sie mit willkürlicher Freiheit fasste. Der 358 Sonnenklarer Bericht an das grössere Publicum 74 Wissenschaftslehrer sonach, und er allein, wäre der Künstlerdes Bewusstseins, wenn es doch hier einen Künstler gebensollte; eigentlich der Nacherfinder des Bewusstseins; jedochohne dass ein ursprünglicher erster Werkmeister, und ein Be-griff desselben, wonach er sein Werk zu Stande gebracht hätte,vorausgesetzt und im Ernste angenommen würde.",
+    "terms_used": [
+      "آگاهی",
+      "تعیّن‌",
+      "محتوا",
+      "آزادی",
+      "آموزهٔ دانش",
+      "مفهوم"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی «آموزهٔ دانش‌ورز» به «آموزهٔ دانش» و اصلاح نحو جملات طولانی مطابق با واژه‌نامه."
   },
   {
     "id": "FSW2-p01125",
@@ -18491,8 +18561,16 @@
     "work": "FSW2",
     "edition_ref": "S. 358",
     "de": "D. L. Auf folgende Weise also soll ich es mir denken,wenn ich dich recht verstanden habe: Ein Bewusstseyn, alsGrundbestimmung meines Lebens ist, so gewiss nur ich selbstbin, und damit gut. Dieses Bewusstseyn erscheint als ein un-zusammenhängendes Mannigfaltiges, und damit gut. Was fürein Bewusstseyn es sey, weiss ich eben dadurch, dass ich eshabe, und nach etwas Weiterem habe ich auf diesem Stand-puncte nicht zu fragen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. پس باید آن را به این شیوه برای خودم تصور کنم، اگر تو را به درستی فهمیده باشم: آگاهی، به عنوان تعیّنِ بنیادیِ زندگیِ من، تا آنجا که منِ خویشتن وجود دارم، یقینی است، و از این رو نیکوست. این آگاهی به عنوان کثرتی ناپیوسته نمودار می‌شود، و از این رو نیکوست. این که چه نوع آگاهی است را دقیقاً از این طریق می‌دانم که آن را دارم، و در این موضع نیازی نیست که دربارهٔ امرِ بیشترِ دیگری بپرسم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Auf folgende Weise also soll ich es mir denken,wenn ich dich recht verstanden habe: Ein Bewusstsein, alsGrundbestimmung meines Lebens ist, so gewiss nur ich selbstbin, und damit gut. Dieses Bewusstsein erscheint als ein un-zusammenhängendes Mannigfaltiges, und damit gut. Was fürein Bewusstsein es sey, weiss ich eben dadurch, dass ich eshabe, und nach etwas Weiterem habe ich auf diesem Stand-puncte nicht zu fragen.",
+    "terms_used": [
+      "آگاهی",
+      "تعیّن‌",
+      "من",
+      "نمودار می‌شود"
+    ],
+    "review_notes": "تأیید شد؛ تطابق کامل با واژه‌نامه."
   },
   {
     "id": "FSW2-p01126",
@@ -18500,8 +18578,14 @@
     "work": "FSW2",
     "edition_ref": "S. 358",
     "de": "Nun ist es aber ausserdem auch noch möglich, dass mandieses Mannigfaltige systematisch ableite, als gerade so seynmüssend, wie es ist, wenn einmal Bewusstseyn seyn sollte.Diese Ansicht, diese Ableitung, dieser systematische Zusam-menhang, der in der Ableitung sich ergiebt, sind nur für den,der diese Ansicht fasst, und absolut für keinen Anderen; undnach etwas Weiterem wird auf diesem zweiten Standpuncteauch nicht gefragt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال اما علاوه بر این نیز ممکن است که انسان این کثرت را به شکل سیستماتیک استنتاج کند، به عنوانِ دقیقاً چنان بایدنده بودن، درست همان‌گونه که هست، هرگاه قرار باشد آگاهی‌ای وجود داشته باشد. این نگاه، این استنتاج، این همبستگیِ سیستماتیک، که در استنتاج حاصل می‌شود، تنها برای کسی است که این نگاه را اتخاذ می‌کند، و مطلقاً برای هیچ‌کسِ دیگری؛ و در این موضعِ دوم نیز دربارهٔ امرِ بیشتری پرسیده نمی‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun ist es aber ausserdem auch noch möglich, dass mandieses Mannigfaltige systematisch ableite, als gerade so seynmüssend, wie es ist, wenn einmal Bewusstsein seyn sollte.Diese Ansicht, diese Ableitung, dieser systematische Zusam-menhang, der in der Ableitung sich ergiebt, sind nur für den,der diese Ansicht fasst, und absolut für keinen Anderen; undnach etwas Weiterem wird auf diesem zweiten Standpuncteauch nicht gefragt.",
+    "terms_used": [
+      "آگاهی",
+      "سیستماتیک"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01127",
@@ -18509,8 +18593,13 @@
     "work": "FSW2",
     "edition_ref": "S. 358",
     "de": "D. A. So verstehe ich es.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. من آن را چنین می‌فهمم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. So verstehe ich es.",
+    "terms_used": [
+      "فهمیدن"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01128",
@@ -18518,8 +18607,13 @@
     "work": "FSW2",
     "edition_ref": "S. 358",
     "de": "D. L. Es sey: ohnerachtet ich auch hier wieder vielmehrnur deine Meinung historisch auffasse, als dass ich sie eben be-griffe, und dass mir nicht noch sehr viele Fragen übrigblieben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. باشد: با وجود اینکه من اینجا نیز بار دیگر نظرِ تو را بیشتر به شیوه‌ای تاریخی درزمهم می‌فهمم تا اینکه آن را به راستی درک کنم، و با وجود اینکه پرسش‌های بسیار بسیار زیادی برایم باقی مانده است [چنین نیست].",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Es sey: ohnerachtet ich auch hier wieder vielmehrnur deine Meinung historisch auffasse, als dass ich sie eben be-griffe, und dass mir nicht noch sehr viele Fragen übrigblieben.",
+    "terms_used": [
+      "درک کنم"
+    ],
+    "review_notes": "اصلاح نفی‌های چندگانه و ترجمه دقیق‌تر بندهای فرعی آلمانی."
   },
   {
     "id": "FSW2-p01129",
@@ -18527,8 +18621,15 @@
     "work": "FSW2",
     "edition_ref": "S. 358",
     "de": "Aber weiter — der Künstler, der den Begriff eines me-chanischen Kunstwerks entwirft, führt in diesem Begriffe dasMannigfaltige auf die Einheit Eines Resultates zurück. DasKunstwerk soll den oder den bestimmten Zweck erfüllen, unddas Mannigfaltige und die Zusammenwirkung dieses Mannigfal-tigen enthält, nach dem Begriffe des Künstlers, die Bedingun-gen, unter denen allein das Werk diesen Zweck erfüllen kann;und diese Einheit ist vor dem Kunstwerke, und selbst vordem Begriffe des Mannigfaltigen vorher. Dieser letztere entstehterst durch den der Einheit, um ihrer willen, und wird durch sie bestimmt. Es bedarf gerade eines solchen Mannigfaltigen,weil dieser Zweck erreicht werden soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما فراتر از این ـــ هنرمندی که مفهومِ یک اثرِ هنریِ مکانیکی را طراحی می‌کند، در این مفهوم کثرت را به وحدتِ یک نتیجه بازمی‌گرداند. اثرِ هنری باید این یا آن غایتِ معیّن را برآورده سازد، و کثرت و کنشِ متقابلِ این کثرت، بنا بر مفهومِ هنرمند، شرایطی را در بر دارد که اثر تنها تحتِ آن‌ها می‌تواند این غایت را برآورده سازد؛ و این وحدت پیش از اثرِ هنری، و حتا پیش از مفهومِ کثرت قرار دارد. این کثرتِ اخیر تنها به واسطهٔ مفهومِ وحدت، به خاطرِ آن، پدید می‌آید و به واسطهٔ آن تعیین می‌شود. دقیقاً به چنین کثرتی نیازمند است، زیرا قرار است این غایت محقق شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber weiter — der Künstler, der den Begriff eines me-chanischen Kunstwerks entwirft, führt in diesem Begriffe dasMannigfaltige auf die Einheit Eines Resultates zurück. DasKunstwerk soll den oder den bestimmten Zweck erfüllen, unddas Mannigfaltige und die Zusammenwirkung dieses Mannigfal-tigen enthält, nach dem Begriffe des Künstlers, die Bedingun-gen, unter denen allein das Werk diesen Zweck erfüllen kann;und diese Einheit ist vor dem Kunstwerke, und selbst vordem Begriffe des Mannigfaltigen vorher. Dieser letztere entstehterst durch den der Einheit, um ihrer willen, und wird durch sie bestimmt. Es bedarf gerade eines solchen Mannigfaltigen,weil dieser Zweck erreicht werden soll.",
+    "terms_used": [
+      "مفهوم",
+      "وحدت",
+      "غایت"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01130",
@@ -18536,8 +18637,16 @@
     "work": "FSW2",
     "edition_ref": "S. 359",
     "de": "Ein solcher Begriff der Einheit scheint mir von dem einessystematischen Zusammenhanges durchaus unzertrennlich. DeinWissenschaftslehrer müsste sonach doch wohl den Begriff einersolchen Einheit, eines solchen Zweckes und Resultates allesBewusstseyns haben, worauf er das Mannigfaltige, als Bedin-gung desselben, zurückführte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چنین مفهومی از وحدت به گمانِ من کاملاً از مفهومِ یک همبستگیِ سیستماتیک جدایی‌ناپذیر می‌رسد. بنا بر این، آموزهٔ دانشِ شما باید به ناچار مفهومِ چنین وحدتی، چنین غایتی و چنین نتیجه‌ای از تمامِ آگاهی را داشته باشد، که کثرت را به عنوانِ شرطِ آن، به آن بازمی‌گرداند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ein solcher Begriff der Einheit scheint mir von dem einessystematischen Zusammenhanges durchaus unzertrennlich. DeinWissenschaftslehrer müsste sonach doch wohl den Begriff einersolchen Einheit, eines solchen Zweckes und Resultates allesBewusstseins haben, worauf er das Mannigfaltige, als Bedin-gung desselben, zurückführte.",
+    "terms_used": [
+      "مفهوم",
+      "وحدت",
+      "آموزهٔ دانش",
+      "آگاهی"
+    ],
+    "review_notes": "اصلاح «آموزهٔ دانش‌ورزِ شما» به «آموزهٔ دانشِ شما» مطابق با واژه‌نامه."
   },
   {
     "id": "FSW2-p01131",
@@ -18545,8 +18654,11 @@
     "work": "FSW2",
     "edition_ref": "S. 359",
     "de": "D. A. Ohne Zweifel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. بدونِ تردید.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Ohne Zweifel.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01132",
@@ -18554,8 +18666,18 @@
     "work": "FSW2",
     "edition_ref": "S. 359",
     "de": "D. L. Und zwar kann er diese Einheit nicht erst im Sy-steme finden, sondern er muss sie, ehe er seine systematischeAbleitung anhebt, schon haben; ebenso wie der Künstler wis-sen muss, welcher Zweck durch sein Werk erreicht werdensoll, ehe er die Mittel für diesen Zweck aufsuchen kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. و او در واقع نمی‌تواند این وحدت را تازه در نظام (سیستم) پیدا کند، بلکه پیش از آنکه استنتاج نظام‌مند خود را آغاز کند، باید آن را در اختیار داشته باشد؛ درست همان‌طور که هنرمند پیش از آنکه بتواند وسایلِ این غایت را جستجو کند، باید بداند چه غایتی قرار است از طریق اثرش محقق گردد.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Und zwar kann er diese Einheit nicht erst im Sy-steme finden, sondern er muss sie, ehe er seine systematischeAbleitung anhebt, schon haben; ebenso wie der Künstler wis-sen muss, welcher Zweck durch sein Werk erreicht werdensoll, ehe er die Mittel für diesen Zweck aufsuchen kann.",
+    "terms_used": [
+      "Einheit",
+      "System",
+      "Ableitung",
+      "Künstler",
+      "Zweck",
+      "Werk"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01133",
@@ -18563,8 +18685,16 @@
     "work": "FSW2",
     "edition_ref": "S. 359",
     "de": "D. A. Ohne Zweifel muss der Wissenschaftslehrer diesenBegriff der Einheit vor dem Systeme vorher haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. بدون تردید، آموزگارِ آموزهٔ دانش باید این مفهومِ وحدت را پیش از نظام (سیستم) در اختیار داشته باشد.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Ohne Zweifel muss der Wissenschaftslehrer diesenBegriff der Einheit vor dem Systeme vorher haben.",
+    "terms_used": [
+      "Wissenschaftslehrer",
+      "Begriff",
+      "Einheit",
+      "System"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01134",
@@ -18572,8 +18702,19 @@
     "work": "FSW2",
     "edition_ref": "S. 359",
     "de": "D. L. Der Künstler denkt sich mit Freiheit diesen Zweck;er erschafft ihn durch sein Denken, da die Existenz des Kunst-werks sowohl, als seine Beschaffenheit, lediglich vom Künstlerabhängt. Da der Wissenschaftslehrer keinesweges das Bewusst-seyn erst hervorzubringen hat, sondern dasselbe unabhän-gig von ihm da ist, und so da ist, wie es ist, deinem eigenenAusspruche nach, so kann er diese Einheit nicht frei erdenken;denn das wirklich und ohne Zuthun des Philosophen vorhan-dene Mannigfaltige muss sich ja darauf, gleichfalls ohne Zuthundes Philosophen, beziehen. Ebensowenig kann er sie, wieschon gesagt, in seiner systematischen Ableitung finden; dennfür die Möglichkeit dieser wird jene vorausgesetzt. Endlichkann er sie ebensowenig durch Wahrnehmungen in dem wirk-lichen Bewusstseyn finden, denn in diesem kommt der Vor-aussetzung nach nur das Mannigfaltige vor, keinesweges aberdie Einheit. Wie sonach, und auf welche Weise soll er zudieser Einheit kommen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. هنرمند با آزادی این غایت را برای خود تصور می‌کند؛ او آن را از طریق تفکرِ خود می‌آفریند، چرا که هم وجودِ اثر هنری و هم کیفیتِ آن صرفاً به هنرمند بستگی دارد. از آنجا که آموزگارِ آموزهٔ دانش به هیچ وجه قرار نیست تازه آگاهی را پدید آورد، بلکه آگاهی مستقل از او وجود دارد، و بنا بر قولِ خودِ تو، چنان وجود دارد که هست، او نمی‌تواند این وحدت را به دلخواه و آزادانه بیندیشد؛ زیرا کثرتی که به‌طور واقعی و بدون دخالت فیلسوف موجود است، به‌ناچار، آن هم باز بدون دخالت فیلسوف، باید به آن ارجاع یابد. به همین منوال، او نمی‌تواند، چنان‌که گفته شد، آن را در استنتاج نظام‌مند خود بیابد؛ زیرا برای امکانِ این استنتاج، آن [وحدت] پیش‌فرض گرفته می‌شود. سرانجام، او به همین قیاس نمی‌تواند آن را از طریق ادراک‌های حسی در آگاهی واقعی بیابد، زیرا بنا بر پیش‌فرض، در آگاهی واقعی تنها کثرت وجود دارد و به هیچ وجه وحدت در آن یافت نمی‌شود. پس چگونه، و از چه راهی، او باید به این وحدت دست یابد؟",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Der Künstler denkt sich mit Freiheit diesen Zweck;er erschafft ihn durch sein Denken, da die Existenz des Kunst-werks sowohl, als seine Beschaffenheit, lediglich vom Künstlerabhängt. Da der Wissenschaftslehrer keinesweges das Bewusst-seyn erst hervorzubringen hat, sondern dasselbe unabhän-gig von ihm da ist, und so da ist, wie es ist, deinem eigenenAusspruche nach, so kann er diese Einheit nicht frei erdenken;denn das wirklich und ohne Zuthun des Philosophen vorhan-dene Mannigfaltige muss sich ja darauf, gleichfalls ohne Zuthundes Philosophen, beziehen. Ebensowenig kann er sie, wieschon gesagt, in seiner systematischen Ableitung finden; dennfür die Möglichkeit dieser wird jene vorausgesetzt. Endlichkann er sie ebensowenig durch Wahrnehmungen in dem wirk-lichen Bewusstsein finden, denn in diesem kommt der Vor-aussetzung nach nur das Mannigfaltige vor, keinesweges aberdie Einheit. Wie sonach, und auf welche Weise soll er zudieser Einheit kommen?",
+    "terms_used": [
+      "Freiheit",
+      "Existenz",
+      "Wissenschaftslehrer",
+      "Bewusstsein",
+      "Einheit",
+      "Mannigfaltige",
+      "Wahrnehmung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01135",
@@ -18581,8 +18722,17 @@
     "work": "FSW2",
     "edition_ref": "S. 359",
     "de": "D. A. Für dich ist es genug, anzunehmen, dass dies blossdurch einen glücklichen Einfall geschehe. Er erräth dieseEinheit. Dies giebt nun freilich nur eine Vermuthung; und ermuss auf gutes Glück anfangen, sein System aufzubauen. Fin- 360 Sonnenklarer Bericht an das grössere Publicum 79 det sich nun in dieser Untersuchung, dass wirklich alles Man-nigfaltige des Bewusstseyns auf jenes Vermuthete, als auf seineEinheit sich zurückführen lässt, so ist dadurch, aber erst da-durch, erwiesen, dass seine Voraussetzung richtig war. Sieist durch die That, durch die Aufführung des Systems er-wiesen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. برای تو همین بس که فرض کنی این کار صرفاً از طریق یک حدسِ خوش‌یمن رخ می‌دهد. او این وحدت را حدس می‌زند. این کار البته تنها یک گمان به دست می‌دهد؛ و او باید با خوش‌اقبالی تمام، ساختن نظامِ خود را آغاز کند. حال اگر در این بررسی معلوم شود که واقعاً می‌توان تمامِ کثرتِ آگاهی را به آن چیزِ حدس‌زده‌شده همچون وحدتِ آن بازگرداند، در این صورت است که — و تازه در این صورت است که — ثابت می‌شود پیش‌فرضِ او درست بوده است. این امر از طریق عمل، از طریقِ برپاسازیِ نظام اثبات شده است.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Für dich ist es genug, anzunehmen, dass dies blossdurch einen glücklichen Einfall geschehe. Er erräth dieseEinheit. Dies giebt nun freilich nur eine Vermuthung; und ermuss auf gutes Glück anfangen, sein System aufzubauen. Fin- 360 Sonnenklarer Bericht an das grössere Publicum 79 det sich nun in dieser Untersuchung, dass wirklich alles Man-nigfaltige des Bewusstseins auf jenes Vermuthete, als auf seineEinheit sich zurückführen lässt, so ist dadurch, aber erst da-durch, erwiesen, dass seine Voraussetzung richtig war. Sieist durch die That, durch die Aufführung des Systems er-wiesen.",
+    "terms_used": [
+      "Einheit",
+      "Bewusstsein",
+      "Vermuthung",
+      "System",
+      "Mannigfaltige"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01136",
@@ -18590,8 +18740,20 @@
     "work": "FSW2",
     "edition_ref": "S. 360",
     "de": "D. L. Es sey auch dieses. — Aber nochmals weiter. —Der Künstler kennt vor seinem Begriffe des Kunstwerks vor-her die nothwendigen und unwandelbaren Gesetze des Mecha-nismus, auf die er in der Verbindung des Mannigfaltigen zurHervorbringung des beabzweckten Resultates rechnet; er kenntMaterialien und ihre Eigenschaften, aus denen er das Mannig-faltige bilden will, und auf deren Unveränderlichkeit er in sei-nem Begriffe gleichfalls rechnet. Ebenso müsste der Philosophvor seiner Ableitung vorher unveränderliche Gesetze kennen,nach welchen das Mannigfaltige des Bewusstseyns das vorausge-setzte Haupt-Resultat desselben hervorbrächte, und, wenn michnicht Alles täuscht, ein Materiale, das nach diesen Gesetzen schonbestimmt wäre; wäre, sage ich, ohne Zuthun des Philosophen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. فرض کنیم این‌طور باشد. — اما باز هم فراتر می‌رویم. — هنرمند پیش از مفهومِ اثر هنریِ خود، قوانینِ ضروری و تغییرناپذیرِ مکانیسم را می‌شناسد که در ترکیبِ کثرت برای تولیدِ نتیجهٔ مقصود روی آن‌ها حساب می‌کند؛ او مواد و ویژگی‌های آن‌ها را می‌شناسد که می‌خواهد کثرت را از آن‌ها بسازد، و در مفهومِ خود، به‌طریق‌اولی روی تغییرناپذیریِ آن‌ها نیز حساب می‌کند. به همین سان، فیلسوف نیز باید پیش از استنتاجِ خود، قوانینِ تغییرناپذیری را بشناسد که بر طبقِ آن‌ها کثرتِ آگاهی، نتیجهٔ اصلیِ پیش‌فرض‌شدهٔ آن را پدید می‌آورد، و، اگر همه‌چیز مرا به خطا نیندازد، نیازمندِ ماده‌ای است که از پیش بر اساسِ این قوانین تعیین شده باشد؛ می‌گویم تعیین شده باشد، بدونِ دخالتِ فیلسوف.",
+    "status": "ai_draft",
+    "de_normalized": "D. L. Es sey auch dieses. — Aber nochmals weiter. —Der Künstler kennt vor seinem Begriffe des Kunstwerks vor-her die nothwendigen und unwandelbaren Gesetze des Mecha-nismus, auf die er in der Verbindung des Mannigfaltigen zurHervorbringung des beabzweckten Resultates rechnet; er kenntMaterialien und ihre Eigenschaften, aus denen er das Mannig-faltige bilden will, und auf deren Unveränderlichkeit er in sei-nem Begriffe gleichfalls rechnet. Ebenso müsste der Philosophvor seiner Ableitung vorher unveränderliche Gesetze kennen,nach welchen das Mannigfaltige des Bewusstseins das vorausge-setzte Haupt-Resultat desselben hervorbrächte, und, wenn michnicht Alles täuscht, ein Materiale, das nach diesen Gesetzen schonbestimmt wäre; wäre, sage ich, ohne Zuthun des Philosophen.",
+    "terms_used": [
+      "Künstler",
+      "Begriff",
+      "Nothwendige",
+      "Gesetze",
+      "Resultates",
+      "Philosoph",
+      "Bewusstseyns",
+      "Ableitung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01137",
@@ -18599,8 +18761,16 @@
     "work": "FSW2",
     "edition_ref": "S. 360",
     "de": "Dass ich jetzt nur bei dem Ersten stehen bleibe — wohererhält der Philosoph die Kenntniss dieser Gesetze? Erräth ersie etwa auch nur durch einen glücklichen Einfall; bis da-durch, dass nach ihnen aus dem Mannigfaltigen des Bewusst-seyns das vorausgesetzte Haupt-Resultat sich ableiten lässt,erhellet, dass sie die richtigen sind; so wie hinwiederum dar-aus, dass gerade dieses Resultat nach diesen Gesetzen heraus-kommt, sich ergiebt, dass das vorausgesetzte Resultat das rich-tige war?",
-    "fa": "",
-    "status": "pending"
+    "fa": "دریغا که اکنون تنها در همان نکتهٔ نخست درنگ می‌کنم — فیلسوف شناختِ این قوانین را از کجا به دست می‌آورد؟ آیا او آن‌ها را نیز صرفاً از طریقِ یک حدسِ خوش‌یمن حدس می‌زند؛ تا این‌که از این طریق که بر اساسِ آن‌ها می‌توان نتیجهٔ اصلیِ پیش‌فرض‌شده را از کثرتِ آگاهی استنتاج کرد، روشن می‌شود که آن‌ها قوانینِ درستی هستند؛ درست همان‌طور که از سوی دیگر، از این واقعیت که دقیقاً همین نتیجه بر اساسِ این قوانین به دست می‌آید، آشکار می‌شود که نتیجهٔ پیش‌فرض‌شده، نتیجهٔ درستی بوده است؟",
+    "status": "ai_draft",
+    "de_normalized": "Dass ich jetzt nur bei dem Ersten stehen bleibe — wohererhält der Philosoph die Kenntniss dieser Gesetze? Erräth ersie etwa auch nur durch einen glücklichen Einfall; bis da-durch, dass nach ihnen aus dem Mannigfaltigen des Bewusst-seyns das vorausgesetzte Haupt-Resultat sich ableiten lässt,erhellet, dass sie die richtigen sind; so wie hinwiederum dar-aus, dass gerade dieses Resultat nach diesen Gesetzen heraus-kommt, sich ergiebt, dass das vorausgesetzte Resultat das rich-tige war?",
+    "terms_used": [
+      "Philosoph",
+      "Gesetze",
+      "Bewusstseyns",
+      "Resultat"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01138",
@@ -18608,8 +18778,14 @@
     "work": "FSW2",
     "edition_ref": "S. 360",
     "de": "D. A. Du spottest der Wissenschaftslehre: und mit mehrScharfsinn, als gebräuchlich ist. — Nein, die Wissenschafts-lehre verfährt nicht so, wie du annimmst: dies wäre ein greif-licher Cirkel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. الف. تو به آموزهٔ دانش ریشخند می‌زنی: و با فراستِ بیشتری نسبت به آنچه معمول است. — نه، آموزهٔ دانش آن‌گونه که تو فرض می‌كنی عمل نمی‌کند: این یک دورِ باطلِ آشکار خواهد بود.",
+    "status": "ai_draft",
+    "de_normalized": "D. A. Du spottest der Wissenschaftslehre: und mit mehrScharfsinn, als gebräuchlich ist. — Nein, die Wissenschafts-lehre verfährt nicht so, wie du annimmst: dies wäre ein greif-licher Cirkel.",
+    "terms_used": [
+      "Wissenschaftslehre",
+      "Cirkel"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01139",
@@ -18617,8 +18793,17 @@
     "work": "FSW2",
     "edition_ref": "S. 360",
     "de": "Bleibe immer bei dem gewählten Gleichnisse stehen. DerWissenschaftslehrer sey der Künstler, der das Kunstwerk desBewusstseyns aufbaut; das jedoch schon da ist, wie er selbstbehauptet — es also nur nacherfindet; jedoch rein erfindet, über das eigentliche Wesen der neuesten Philosophie. 361 indem er nach dem schon vorhandenen Kunstwerke währendseiner Arbeit nicht hinsieht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همواره در همان تشبیهِ برگزیده باقی بمان. بگذار آموزگارِ آموزهٔ دانش همان هنرمندی باشد که اثر هنریِ آگاهی را برمی‌سازد؛ اثری که با وجود این، همان‌گونه که خودِ او ادعا می‌کند، از پیش وجود دارد — و بنابراین او آن را صرفاً بازآفرینی می‌کند؛ امری که البته آن را به شکلی ناب بازآفرینی می‌کند، چرا که در حینِ کار، به اثرِ هنریِ ازپیش‌موجود نگاه نمی‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "Bleibe immer bei dem gewählten Gleichnisse stehen. DerWissenschaftslehrer sey der Künstler, der das Kunstwerk desBewusstseins aufbaut; das jedoch schon da ist, wie er selbstbehauptet — es also nur nacherfindet; jedoch rein erfindet, über das eigentliche Wesen der neuesten Philosophie. 361 indem er nach dem schon vorhandenen Kunstwerke währendseiner Arbeit nicht hinsieht.",
+    "terms_used": [
+      "Wissenschaftslehrer",
+      "Künstler",
+      "Bewusstseyns",
+      "Wesen",
+      "Philosophie"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW2-p01140",
@@ -18626,8 +18811,15 @@
     "work": "FSW2",
     "edition_ref": "S. 361",
     "de": "Aber der grosse Unterschied ist der, dass der Verfertigereines mechanischen Werkes es mit einer todten Materie zuthun hat, die er in Bewegung setzt, der Philosoph mit einerlebendigen, die sich selbst bewegt. Nicht sowohl — er er-zeugt das Bewusstseyn, als er lässt unter seinen Augen essich selbst erzeugen. Steht nun das Bewusstseyn unter Ge-setzen, so wird es ohne Zweifel in dieser seiner Selbsterzeu-gung sich darnach richten; er wird zusehen, und bei dieserGelegenheit jene Gesetze zugleich mit entdecken, ohnerachtetes ihm nicht einmal um diese, sondern lediglich um ihr Resul-tat, das gesammte Bewusstseyn, zu thun ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما تمایز بزرگ در این است که سازنده‌ی اثر مکانیکی با ماده‌ای مرده سر و کار دارد که آن را به حرکت درمی‌آورد، اما فیلسوف با ماده‌ای زنده سر و کار دارد که خود را به حرکت درمی‌آورد. بیشتر چنین است که — او آگاهی را تولید نمی‌کند، بلکه می‌گذارد تا آگاهی در برابر چشمانش خودش را تولید کند. حال اگر آگاهی تابع قوانینی باشد، بدون شک در این خودتولیدگریِ خویش از آن‌ها تبعیت خواهد کرد؛ او ناظر خواهد بود و در این مناسبت، آن قوانین را نیز هم‌زمان کشف خواهد کرد، هرچند که هدف او اساساً این قوانین نیست، بلکه صرفاً نتیجه‌ی آن‌ها یعنی کلِ آگاهی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber der grosse Unterschied ist der, dass der Verfertigereines mechanischen Werkes es mit einer todten Materie zuthun hat, die er in Bewegung setzt, der Philosoph mit einerlebendigen, die sich selbst bewegt. Nicht sowohl — er er-zeugt das Bewusstsein, als er lässt unter seinen Augen essich selbst erzeugen. Steht nun das Bewusstsein unter Ge-setzen, so wird es ohne Zweifel in dieser seiner Selbsterzeu-gung sich darnach richten; er wird zusehen, und bei dieserGelegenheit jene Gesetze zugleich mit entdecken, ohnerachtetes ihm nicht einmal um diese, sondern lediglich um ihr Resul-tat, das gesammte Bewusstsein, zu thun ist.",
+    "terms_used": [
+      "تمایز",
+      "آگاهی",
+      "من"
+    ],
+    "review_notes": "تأیید شد؛ تطابق دقیق با واژه‌نامه و روان‌سازی نحو."
   },
   {
     "id": "FSW2-p01141",
@@ -18635,8 +18827,13 @@
     "work": "FSW2",
     "edition_ref": "S. 361",
     "de": "D. L. Ein Bewusstseyn, das sich selbst erzeugt, unddoch nicht das wirkliche, uns Allen verliehene, bekannte Be-wusstseyn ist?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آگاهی‌ای که خودش را تولید می‌کند، و با این حال همان آگاهی واقعی، اعطا‌شده به همه‌ی ما، و شناخته‌شده نیست؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ein Bewusstsein, das sich selbst erzeugt, unddoch nicht das wirkliche, uns Allen verliehene, bekannte Be-wusstseyn ist?",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01142",
@@ -18644,8 +18841,13 @@
     "work": "FSW2",
     "edition_ref": "S. 361",
     "de": "D. A. Keinesweges; denn dieses erzeugt sich nicht sy-stematisch, sondern sein Mannigfaltiges ist durch das blosseUngefähr verbunden. Das unter den Augen des Philosophensich erzeugende ist lediglich eine Abbildung des wirklichenBewusstseyns.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. آ. به هیچ وجه؛ زیرا این آگاهی به شیوه‌ای سیستماتیک تولید نمی‌شود، بلکه کثرتِ آن از طریق صرفِ تصادف به هم پیوند خورده است. آگاهی‌ای که در برابر چشمان فیلسوف تولید می‌شود، صرفاً بازنمودی از آگاهی واقعی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Keinesweges; denn dieses erzeugt sich nicht sy-stematisch, sondern sein Mannigfaltiges ist durch das blosseUngefähr verbunden. Das unter den Augen des Philosophensich erzeugende ist lediglich eine Abbildung des wirklichenBewusstseins.",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01143",
@@ -18653,8 +18855,13 @@
     "work": "FSW2",
     "edition_ref": "S. 361",
     "de": "D. L. Eine Abbildung, die sich selbst erzeugt? — Ichhöre gänzlich auf, dich zu verstehen; und ich werde esnicht eher, bis du mir einen kurzen Abriss eures Verfahrensgiebst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. بازنمودی که خودش را تولید می‌کند؟ — من کاملاً از درکِ تو عاجز می‌شوم؛ و این نخواهد شد مگر زمانی که طرحی کوتاه از روشِ خودت به من بدهی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Eine Abbildung, die sich selbst erzeugt? — Ichhöre gänzlich auf, dich zu verstehen; und ich werde esnicht eher, bis du mir einen kurzen Abriss eures Verfahrensgiebst.",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01144",
@@ -18662,8 +18869,15 @@
     "work": "FSW2",
     "edition_ref": "S. 361",
     "de": "D. A. Nun wohl. Die Voraussetzung, von welcher wirausgehen, ist die, dass das letzte und höchste Resultat desBewusstseyns, d. i. dasjenige, zu welchem alles Mannigfaltigedesselben sich verhalte, wie Bedingung zum Bedingten, oderwie die Räder, Federn und Ketten in der Uhr zum Zeiger derStunde, nichts Anderes sey, als das klare und vollständige Selbst-bewusstseyn; so wie du, ich, und wir Alle uns unserer be-wusst sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. آ. بسیار خوب. پیش‌فرضی که ما از آن آغاز می‌کنیم این است که آخرین و بالاترین نتیجه‌ی آگاهی — یعنی آن چیزی که تمام کثرتِ آن نسبت به آن همچون شرط به مشروط، یا همچون چرخ‌ها، فنرها و زنجیرها در ساعت به عقربه‌ی ساعت‌شمار رفتار می‌کند — هیچ چیز دیگری نیست جز خودآگاهیِ روشن و کامل؛ همان‌گونه که تو، من، و همه‌ی ما به خویشتن آگاهیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Nun wohl. Die Voraussetzung, von welcher wirausgehen, ist die, dass das letzte und höchste Resultat desBewusstseins, d. i. dasjenige, zu welchem alles Mannigfaltigedesselben sich verhalte, wie Bedingung zum Bedingten, oderwie die Räder, Federn und Ketten in der Uhr zum Zeiger derStunde, nichts Anderes sey, als das klare und vollständige Selbst-bewusstseyn; so wie du, ich, und wir Alle uns unserer be-wusst sind.",
+    "terms_used": [
+      "آگاهی",
+      "خودآگاهی",
+      "من"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01145",
@@ -18671,8 +18885,13 @@
     "work": "FSW2",
     "edition_ref": "S. 361",
     "de": "Ich sage: so wie du, ich, und wir Alle; und schneide ebendadurch, einer obigen Bemerkung zufolge, alles Individuellerein ab, welches der Voraussetzung nach nunmehr in unserSystem gar nicht fallen kann. Was du nur dir zuschreibst, nicht aber mir, und ebenso ich von meiner Seite, bleibt aus-geschlossen: ausser, dass überhaupt du dir Etwas zuschreibst,was keinem Anderen zukommen soll; ebenso ich, und wirAlle. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "من می‌گویم: همان‌گونه که تو، من، و همه‌ی ما؛ و درست از همین طریق، مطابق با نکته‌ای که پیش‌تر ذکر شد، همه‌ی جنبه‌های فردیِ محض را کنار می‌گذارم؛ جنبه‌هایی که بر اساس پیش‌فرض، اکنون دیگر به هیچ وجه نمی‌توانند در سیستم ما جایی داشته باشند. آنچه تو تنها به خودت نسبت می‌دهی، و نه به من، و به همین سان من نیز از سهمِ خود، کنار گذاشته می‌شود: مگر از این جهت که تو به طور کلی چیزی را به خودت نسبت می‌دهی که نباید مختص هیچ فرد دیگری باشد؛ به همین سان من، و همه‌ی ما. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich sage: so wie du, ich, und wir Alle; und schneide ebendadurch, einer obigen Bemerkung zufolge, alles Individuellerein ab, welches der Voraussetzung nach nunmehr in unserSystem gar nicht fallen kann. Was du nur dir zuschreibst, nicht aber mir, und ebenso ich von meiner Seite, bleibt aus-geschlossen: ausser, dass überhaupt du dir Etwas zuschreibst,was keinem Anderen zukommen soll; ebenso ich, und wirAlle. —",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01146",
@@ -18680,8 +18899,14 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "Dieses nun, dass das vollständige Selbstbewusstseyn höch-stes und letztes Resultat alles Bewusstseyns sey, ist, wie ge-sagt, blosse Voraussetzung, die ihre Bestätigung vom Systemerwartet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این امر اکنون — یعنی اینکه خودآگاهیِ کامل بالاترین و آخرین نتیجه‌ی تمام آگاهی است — همان‌گونه که گفته شد، صرفاً پیش‌فرضی است که تأییدِ خود را از سیستم انتظار دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dieses nun, dass das vollständige Selbstbewusstseyn höch-stes und letztes Resultat alles Bewusstseins sey, ist, wie ge-sagt, blosse Voraussetzung, die ihre Bestätigung vom Systemerwartet.",
+    "terms_used": [
+      "خودآگاهی",
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01147",
@@ -18689,8 +18914,13 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "Von diesem Selbstbewusstseyn nun in seiner Grundbe-stimmung geht die Ableitung aus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال، استنتاج از این خودآگاهی در بنیادین‌ترین تعیینِ آن آغاز می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Von diesem Selbstbewusstseyn nun in seiner Grundbe-stimmung geht die Ableitung aus.",
+    "terms_used": [
+      "خودآگاهی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW2-p01148",
@@ -18698,8 +18928,13 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. L. In seiner Grundbestimmung? Was heisst das?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. در بنیادین‌ترین تعیینِ آن؟ این یعنی چه؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. In seiner Grundbestimmung? Was heisst das?",
+    "terms_used": [
+      "بنیادین‌ترین تعیین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01149",
@@ -18707,8 +18942,15 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. A. In Rücksicht desjenigen, was in ihm durchausnicht bedingt ist durch irgend ein anderes Bewusstseyn; wassonach in der Ableitung sich nicht finden konnte, sondernwovon diese vielmehr ausgehen muss. Das Mannigfaltige desBewusstseyns enthalte die Bedingungen des vollständigen Selbst-bewusstseyns, wird vorausgesetzt. Nun aber dürfte es dochin diesem Selbstbewusstseyn Etwas geben, welches durch keinAnderes bedingt wäre. Dieses ist aufzustellen, und von ihmhebt die Ableitung an.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. با عنایت به آن چیزی که در آن به هیچ وجه توسط هیچ آگاهی دیگری مشروط نشده است؛ و در نتیجه نمی‌تواند در استنتاج یافت شود، بلکه استنتاج باید اتفاقاً از آن آغاز گردد. پیش‌فرض گرفته می‌شود که کثرتِ آگاهی، شرایطِ خودآگاهیِ کامل را در بر دارد. اما حال باید چیزی در این خودآگاهی وجود داشته باشد که توسط هیچ [آگاهیِ] دیگری مشروط نباشد. این [چیز] باید نهاده شود و استنتاج از آن آغاز می‌گردد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. In Rücksicht desjenigen, was in ihm durchausnicht bedingt ist durch irgend ein anderes Bewusstsein; wassonach in der Ableitung sich nicht finden konnte, sondernwovon diese vielmehr ausgehen muss. Das Mannigfaltige desBewusstseins enthalte die Bedingungen des vollständigen Selbst-bewusstseyns, wird vorausgesetzt. Nun aber dürfte es dochin diesem Selbstbewusstseyn Etwas geben, welches durch keinAnderes bedingt wäre. Dieses ist aufzustellen, und von ihmhebt die Ableitung an.",
+    "terms_used": [
+      "آگاهی",
+      "خودآگاهی",
+      "نهاده شود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01150",
@@ -18716,8 +18958,11 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. L. Und wie findest du dies?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. و تو این را چگونه می‌یابی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Und wie findest du dies?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01151",
@@ -18725,8 +18970,13 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. A. Auch nur durch einen glücklichen Einfall; der aber,einmal gefunden, keines weiteren Beweises bedarf oder fähigist, sondern unmittelbar durch sich selbst einleuchtet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. تنها از راهِ یک شهودِ مسرت‌بخش؛ شهودی که چون یک بار یافت شد، نه به برهانِ دیگری نیازمند است و نه توانِ آن را دارد، بلکه بلاواسطه از طریقِ خودِ خویش روشن و بدیهی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Auch nur durch einen glücklichen Einfall; der aber,einmal gefunden, keines weiteren Beweises bedarf oder fähigist, sondern unmittelbar durch sich selbst einleuchtet.",
+    "terms_used": [
+      "شهود"
+    ],
+    "review_notes": "اصلاح Einfall به شهود فلسفی به جای ایده بکر."
   },
   {
     "id": "FSW2-p01152",
@@ -18734,8 +18984,13 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. L. Was ist es in dem Aufgestellten, das da unmittel-bar einleuchtet — wenn ich dir die Rechenschaft über diesesEinleuchten selbst, diese unmittelbare Evidenz, auch vorläufignoch erlassen wollte? —",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. در آنچه نهاده شده، چه چیزی هست که این‌گونه بلاواسطه روشن است — اگر حتی حساب‌پس‌دهی درباره‌ی همین روشنی، یعنی همین بداهتِ بلاواسطه را فعلاً از تو معاف می‌داشتم؟ —",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Was ist es in dem Aufgestellten, das da unmittel-bar einleuchtet — wenn ich dir die Rechenschaft über diesesEinleuchten selbst, diese unmittelbare Evidenz, auch vorläufignoch erlassen wollte? —",
+    "terms_used": [
+      "نهاده شده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01153",
@@ -18743,8 +18998,14 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. A. Dass das Aufgestellte das absolut Unbedingte undCharakteristische des Selbstbewusstseyns sey.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. اینکه آنچه نهاده شده، همان امرِ مطلقاً نامشروط و ویژگیِ مشخصه‌ی خودآگاهی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Dass das Aufgestellte das absolut Unbedingte undCharakteristische des Selbstbewusstseyns sey.",
+    "terms_used": [
+      "نهاده شده",
+      "خودآگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01154",
@@ -18752,8 +19013,13 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. L. Ich werde dich nicht eher verstehen, bis du mirdieses unmittelbar Evidente, wovon ihr ausgeht, dieses absolutUnbedingte und Charakteristische des Selbstbewusstseyns an-giebst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من تو را نخواهم فهمید تا زمانی که این امرِ بلاواسطه بدیهی را که شما از آن آغاز می‌کنید، یعنی این امرِ مطلقاً نامشروط و ویژگیِ مشخصه‌ی خودآگاهی را به من نشان دهی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich werde dich nicht eher verstehen, bis du mirdieses unmittelbar Evidente, wovon ihr ausgeht, dieses absolutUnbedingte und Charakteristische des Selbstbewusstseyns an-giebst.",
+    "terms_used": [
+      "خودآگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01155",
@@ -18761,8 +19027,16 @@
     "work": "FSW2",
     "edition_ref": "S. 362",
     "de": "D. A. Die Ichheit ist es, die Subject-Objectivität, undsonst durchaus nichts; das Setzen des Subjectiven und seines über das eigentliche Wesen der neuesten Philosophie. 363 Objectiven, des Bewusstseyns und seines Bewussten, als Eins;und schlechthin nichts weiter, ausser dieser Identität.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. این «من‌بودگی» است، یعنی فاعل-موضوع‌وارگی، و جز این به هیچ وجه هیچ چیز دیگر نیست؛ نهادنِ امر فاعلی و امر موضوعی، یعنی آگاهی و متعلقِ آگاهی، به مثابهٔ وحدتی یگانه؛ و قاطعانه هیچ چیزِ دیگر، به جز همین این‌همانی.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Die Ichheit ist es, die Subject-Objectivität, undsonst durchaus nichts; das Setzen des Subjectiven und seines über das eigentliche Wesen der neuesten Philosophie. 363 Objectiven, des Bewusstseins und seines Bewussten, als Eins;und schlechthin nichts weiter, ausser dieser Identität.",
+    "terms_used": [
+      "من‌بودگی",
+      "نهادن",
+      "آگاهی",
+      "این‌همانی"
+    ],
+    "review_notes": "اصلاح دقیق‌تر اصطلاحات Subject-Objectivität و بازبینی دقیق نفی‌ها و ساختار جملات فرعی مطابق واژه‌نامه."
   },
   {
     "id": "FSW2-p01156",
@@ -18770,8 +19044,14 @@
     "work": "FSW2",
     "edition_ref": "S. 363",
     "de": "D. L. Ich weiss von vielfältigem Hören, dass man gleichüber diesen ersten Punct, den ihr doch für durchaus klarund allgemeinverständlich halten müsst, da ihr von ihm alleseuer Verständigen anhebt, euch sehr unverständlich gefundenhat, und lächerlich obendrein. Willst du mir nicht, zur Nach-frage für Andere, Hülfsmittel an die Hand geben, es ihnen einwenig verständlicher zu machen; übrigens, ohne dich dadurchvon deinem Wege abbringen zu lassen; falls nicht etwa auchdieser Punct schon nur in die wirkliche Wissenschaftslehre,und keinesweges in eine vorläufige Berichtserstattung von der-selben gehört.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. من از شنیده‌های گوناگون می‌دانم که اتفاقاً دربارهٔ همین نقطهٔ نخستین — که شما با وجود این باید آن را کاملاً روشن و همه‌فهم بدانید، چرا که تمام فاهمه‌ورزی‌های خود را از آن آغاز می‌کنید — دیگران شما را بسیار نافهمیدنی یافته‌اند، و تازه خنده‌آور هم هست. آیا نمی‌خواهی، برای پرس‌وجو به سود دیگران، ابزاری به دست دهی تا آن را برایشان کمی فهم‌پذیرتر کنی؛ البته بدون اینکه به این واسطه بگذاری تو را از راهت منحرف کنند؛ مبادا که این نقطه اصلاً فقط به خودِ آموزهٔ دانش واقعی تعلق داشته باشد، و به هیچ وجه به گزارشی مقدماتی دربارهٔ آن تعلق نداشته باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Ich weiss von vielfältigem Hören, dass man gleichüber diesen ersten Punct, den ihr doch für durchaus klarund allgemeinverständlich halten müsst, da ihr von ihm alleseuer Verständigen anhebt, euch sehr unverständlich gefundenhat, und lächerlich obendrein. Willst du mir nicht, zur Nach-frage für Andere, Hülfsmittel an die Hand geben, es ihnen einwenig verständlicher zu machen; übrigens, ohne dich dadurchvon deinem Wege abbringen zu lassen; falls nicht etwa auchdieser Punct schon nur in die wirkliche Wissenschaftslehre,und keinesweges in eine vorläufige Berichtserstattung von der-selben gehört.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01157",
@@ -18779,8 +19059,15 @@
     "work": "FSW2",
     "edition_ref": "S. 363",
     "de": "D. A. Er gehört allerdings in diese Berichtserstattung;denn er ist der schon oben erwähnte gemeinsame Punct derWissenschaftslehre und des wirklichen Bewusstseyns, von wel-chem aus die erstere sich über das letztere erhebt. Wer einenvollkommen klaren Begriff von dieser Wissenschaft erhaltensoll, muss den Punct, von welchem sie ausgeht, kennen; undein solcher Begriff soll ja durch unsere Berichtserstattung er-zeugt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. این نقطه قطعاً به همین گزارش مقدماتی تعلق دارد؛ زیرا این همان نقطهٔ مشترکِ پیش‌تر ذکرشدهٔ آموزهٔ دانش و آگاهیِ واقعی است که آموزهٔ دانش از آنجا بر آگاهیِ واقعی برین‌ می‌شود. هرکس که باید مفهومی کاملاً روشن از این دانش به دست آورد، باید نقطه‌ای را که دانش از آن آغاز می‌شود بشناسد؛ و بناست که دقیقاً چنین مفهومی از طریق گزارش مقدماتی ما پدید بیاید.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Er gehört allerdings in diese Berichtserstattung;denn er ist der schon oben erwähnte gemeinsame Punct derWissenschaftslehre und des wirklichen Bewusstseins, von wel-chem aus die erstere sich über das letztere erhebt. Wer einenvollkommen klaren Begriff von dieser Wissenschaft erhaltensoll, muss den Punct, von welchem sie ausgeht, kennen; undein solcher Begriff soll ja durch unsere Berichtserstattung er-zeugt werden.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01158",
@@ -18788,8 +19075,13 @@
     "work": "FSW2",
     "edition_ref": "S. 363",
     "de": "Dass übrigens verlauten wolle, man habe uns über diesenPunct nicht verstanden, gehört unter die absoluten Unbegreif-lichkeiten; denn jedes Kind, das nur aufgehört hat von sichin der dritten Person zu reden, und sich selbst Ich nennt,hat schon vollzogen, worauf es ankommt, und kann uns ver-stehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه گذشته از این شایع شده است که ما را دربارهٔ این نقطه درک نکرده‌اند، در زمرهٔ امور مطلقاً درک‌ناپذیر جای دارد؛ زیرا هر کودکی که تنها دست از سخن گفتن دربارهٔ خود به شخص ثالث برداشته و خود را «من» می‌نامد، پیشاپیش آنچه را که کار بر روی آن است به انجام رسانده است و می‌تواند ما را بفهمد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dass übrigens verlauten wolle, man habe uns über diesenPunct nicht verstanden, gehört unter die absoluten Unbegreif-lichkeiten; denn jedes Kind, das nur aufgehört hat von sichin der dritten Person zu reden, und sich selbst Ich nennt,hat schon vollzogen, worauf es ankommt, und kann uns ver-stehen.",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01159",
@@ -18797,8 +19089,13 @@
     "work": "FSW2",
     "edition_ref": "S. 363",
     "de": "Ich muss eben wiederholen, was ich schon mehrmals ge-sagt habe: — Denke dir irgend Etwas, z. B. dieses Buch da,das du in der Hand hältst. Du kannst dir nun ohne Zweifeldes Buchs, als des Gedachten, und deiner selbst, als des dasBuch Denkenden bewusst werden. Erscheinst du dir nun alseinerlei mit dem Buche, oder als zweierlei?",
-    "fa": "",
-    "status": "pending"
+    "fa": "من باید همان چیزی را دوباره تکرار کنم که پیش‌تر چندین بار گفته‌ام: — هر چیزی را تصور کن، مثلاً همین کتابی را که در دست داری. اکنون بدون شک تو می‌توانی هم از این کتاب به مثابهٔ امر اندیشیده شده و هم از خودت به مثابهٔ آن‌کس که کتاب را می‌اندیشد، آگاهی یاب. آیا اکنون به نظر خودت با کتاب یکسان می‌آیی، یا دو چیز؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich muss eben wiederholen, was ich schon mehrmals ge-sagt habe: — Denke dir irgend Etwas, z. B. dieses Buch da,das du in der Hand hältst. Du kannst dir nun ohne Zweifeldes Buchs, als des Gedachten, und deiner selbst, als des dasBuch Denkenden bewusst werden. Erscheinst du dir nun alseinerlei mit dem Buche, oder als zweierlei?",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01160",
@@ -18806,8 +19103,13 @@
     "work": "FSW2",
     "edition_ref": "S. 363",
     "de": "D. L. Offenbar als zweierlei. Ich werde mich selbst niemit dem Buche verwechseln.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. آشکارا دو چیز. من هرگز خودم را با کتاب اشتباه نخواهم گرفت.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Offenbar als zweierlei. Ich werde mich selbst niemit dem Buche verwechseln.",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01161",
@@ -18815,8 +19117,11 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. A. Und, damit du mit dem Gedachten dich selbst, dasDenkende, nicht verwechselst, ist dazu erforderlich, dass esgerade ein Buch sey, und dieses Buch?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. و آیا برای اینکه خودت را، یعنی امر اندیشنده را، با امر اندیشیده اشتباه نگیری، لازم است که آن چیز دقیقاً یک کتاب باشد، و همین کتاب؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Und, damit du mit dem Gedachten dich selbst, dasDenkende, nicht verwechselst, ist dazu erforderlich, dass esgerade ein Buch sey, und dieses Buch?",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01162",
@@ -18824,8 +19129,13 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. L. Keinesweges; ich unterscheide mich selbst von je-dem Gegenstande.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. ل. به هیچ وجه؛ من خودم را از هر موضوعی تمیز می‌دهم.",
+    "status": "ai_reviewed",
+    "de_normalized": "D. L. Keinesweges; ich unterscheide mich selbst von je-dem Gegenstande.",
+    "terms_used": [
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW2-p01163",
@@ -18833,8 +19143,11 @@
     "work": "FSW2",
     "edition_ref": "S. 364",
     "de": "D. A. Du kannst sonach in dem Denken dieses Buchesvon allem demjenigen wegsehen, wodurch du es als ein Buch,und als dieses Buch denkst, und lediglich darauf reflectiren,dass du in diesem Denken dich, das Denkende, von demGedachten unterscheidest?",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. م. پس آیا تو می‌توانی در اندیشیدنِ به این کتاب، از تمام آن چیزهایی چشم‌پوشی کنی که به واسطهٔ آن‌ها کتاب را به مثابهٔ یک کتاب، و به مثابهٔ همین کتاب می‌اندیشی، و صرفاً بر این امر بازتاب کنی که تو در این اندیشیدن، خودت، یعنی امر اندیشنده را، از امر اندیشیده تمیز می‌دهی؟",
+    "status": "ai_reviewed",
+    "de_normalized": "D. A. Du kannst sonach in dem Denken dieses Buchesvon allem demjenigen wegsehen, wodurch du es als ein Buch,und als dieses Buch denkst, und lediglich darauf reflectiren,dass du in diesem Denken dich, das Denkende, von demGedachten unterscheidest?",
+    "terms_used": [],
+    "review_notes": "اصلاح واژهٔ بازتابش به بازتاب برای روانی متن"
   },
   {
     "id": "FSW2-p01164",
