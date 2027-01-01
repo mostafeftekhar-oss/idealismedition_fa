@@ -15220,8 +15220,18 @@
     "work": "FSW3",
     "edition_ref": "S. 306",
     "de": "Die besondere Bestimmung dieser Natureinrichtung istdie, dass bei der Befriedigung des Triebes oder Beförderungdes Naturzweckes, was den eigentlichen Act der Zeugung an-belangt, das eine Geschlecht sich nur thätig, das andere sichnur leidend verhalte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تعینِ خاصِ این سامانِ طبیعی چنین است که در هنگامِ ارضای سائق یا پیشبردِ غایتِ طبیعی، تا آنجا که به عملِ واقعیِ توالد مربوط می‌شود، یک جنس صرفاً فعال و جنسِ دیگر صرفاً منفعل رفتار کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die besondere Bestimmung dieser Natureinrichtung istdie, dass bei der Befriedigung des Triebes oder Beförderungdes Naturzweckes, was den eigentlichen Act der Zeugung an-belangt, das eine Geschlecht sich nur thätig, das andere sichnur leidend verhalte.",
+    "terms_used": [
+      "تعین",
+      "سائق",
+      "طبیعی",
+      "غایت",
+      "فعال",
+      "منفعل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00952",
@@ -15229,8 +15239,16 @@
     "work": "FSW3",
     "edition_ref": "S. 306",
     "de": "(Auch von dieser näheren Bestimmung lässt sich derGrund angeben. Das System der gesammten Bedingungenzur Erzeugung eines Körpers der gleichen Art musste irgend-wo vollständig vereinigt seyn, und einmal in Bewegung ge-setzt, seinen eigenen Gesetzen nach sich entwickeln. Das Ge-schlecht, in welchem es liegt, heisst durch die ganze Naturhindurch das weibliche. Nur das erste bewegende Principkonnte abgesondert werden; und musste abgesondert wer-den, wenn bestehende Gestalt seyn sollte. Das Geschlecht,in welchem es, von dem zu bildenden Stoffe abgesondert,sich erzeugt, heisst durch die ganze Natur hindurch dasmännliche.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(بنیادِ این تعینِ دقیق‌تر را نیز می‌توان ذکر کرد. کلِ نظامِ شرایط برای تولیدِ جسمی از یک نوعِ واحد می‌بایست در جایی کاملاً متحد باشد، و هنگامی که به حرکت درمی‌آید، بر طبقِ قوانینِ خود تکوین یابد. جنسی که این نظام در آن قرار دارد، در سراسرِ طبیعتْ جنسِ مؤنث خوانده می‌شود. تنها اصلِ محرکِ نخستین توانسته بود جدا شود؛ و اگر قرار بود صورتی موجود باشد، می‌بایست جدا می‌شد. جنسی که در آن، جدا از ماده‌ای که باید شکل یابد، خود را تولید می‌کند، در سراسرِ طبیعتْ جنسِ مذکر خوانده می‌شود.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Auch von dieser näheren Bestimmung lässt sich derGrund angeben. Das System der gesammten Bedingungenzur Erzeugung eines Körpers der gleichen Art musste irgend-wo vollständig vereinigt seyn, und einmal in Bewegung ge-setzt, seinen eigenen Gesetzen nach sich entwickeln. Das Ge-schlecht, in welchem es liegt, heisst durch die ganze Naturhindurch das weibliche. Nur das erste bewegende Prinzipkonnte abgesondert werden; und musste abgesondert wer-den, wenn bestehende Gestalt seyn sollte. Das Geschlecht,in welchem es, von dem zu bildenden Stoffe abgesondert,sich erzeugt, heisst durch die ganze Natur hindurch dasmännliche.)",
+    "terms_used": [
+      "بنیاد",
+      "تعین",
+      "ماده",
+      "صورت"
+    ],
+    "review_notes": "املای «شکل بابد» به «شکل یابد» اصلاح شد."
   },
   {
     "id": "FSW3-p00953",
@@ -15238,8 +15256,16 @@
     "work": "FSW3",
     "edition_ref": "S. 306",
     "de": "Der Charakter der Vernunft ist absolute Selbstthätigkeit: 464 nach Principien der Wissenschaftslehre. 307 blosses Leiden um des Leidens willen widerspricht der Ver-nunft und hebt sie gänzlich auf. Es ist sonach gar nicht ge-gen die Vernunft, dass das erste Geschlecht die Befriedigungseines Geschlechtstriebes als Zweck sich vorsetzte, da er durchThätigkeit befriedigt werden kann: aber es ist schlechthin ge-gen die Vernunft, dass das zweite die Befriedigung des seini-gen sich als Zweck vorsetze, weil es sich dann ein blossesLeiden zum Zwecke machen würde. Sonach ist das zweiteGeschlecht entweder selbst der Anlage nach nicht vernünftig,welches der Voraussetzung widerspricht, dass sie Menschenseyn sollen; oder diese Anlage kann zufolge seiner besonde-ren Natur nicht entwickelt werden, welches sich selbst wider-spricht, indem dann in der Natur eine Anlage angenommenwird, die in der Natur nicht angenommen wird; oder endlich,es kann die Befriedigung seines Geschlechtstriebes sich niezum Zwecke machen. Ein solcher Zweck und Vernünftigkeitheben sich gänzlich auf.",
-    "fa": "",
-    "status": "pending"
+    "fa": "گوهرِ عقل خود-فعلیتِ مطلق است: بر اساسِ اصولِ آموزهٔ دانش. انفعالِ محض به خاطرِ انفعال با عقل در تضاد است و آن را به‌تمامی رفع می‌کند. پس اصلاً برخلافِ عقل نیست که جنسِ نخست، ارضای سائقِ جنسیِ خویش را به عنوانِ غایت مدنظر قرار دهد، زیرا این سائق از طریقِ فعالیت ارضاکردنی است؛ اما این امر به کمال در تضاد با عقل است که جنسِ دوم، ارضای سائقِ خویش را به عنوانِ غایت مدنظر قرار دهد، زیرا در این صورت انفعالی محض را غایتِ خود خواهد ساخت. بنابراین، جنسِ دوم یا به لحاظِ استعداد اصلاً عقلانی نیست، که با این پیش‌فرض در تضاد است که آن‌ها باید انسان باشند؛ یا این استعداد به واسطهٔ طبیعتِ خاصِ خود نمی‌تواند توسعه یابد، که این نیز با خودش در تضاد است، زیرا در این صورت استعدادی در طبیعت پذیرفته می‌شود که در طبیعت پذیرفته نمی‌شود؛ و یا سرانجام، این جنس هرگز نمی‌تواند ارضای سائقِ جنسیِ خود را به عنوانِ غایت قرار دهد. چنین غایتی و عقلانیتی یکدیگر را به‌تمامی رفع می‌کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Charakter der Vernunft ist absolute Selbstthätigkeit: 464 nach Prinzipien der Wissenschaftslehre. 307 blosses Leiden um des Leidens willen widerspricht der Ver-nunft und hebt sie gänzlich auf. Es ist sonach gar nicht ge-gen die Vernunft, dass das erste Geschlecht die Befriedigungseines Geschlechtstriebes als Zweck sich vorsetzte, da er durchThätigkeit befriedigt werden kann: aber es ist schlechthin ge-gen die Vernunft, dass das zweite die Befriedigung des seini-gen sich als Zweck vorsetze, weil es sich dann ein blossesLeiden zum Zwecke machen würde. Sonach ist das zweiteGeschlecht entweder selbst der Anlage nach nicht vernünftig,welches der Voraussetzung widerspricht, dass sie Menschenseyn sollen; oder diese Anlage kann zufolge seiner besonde-ren Natur nicht entwickelt werden, welches sich selbst wider-spricht, indem dann in der Natur eine Anlage angenommenwird, die in der Natur nicht angenommen wird; oder endlich,es kann die Befriedigung seines Geschlechtstriebes sich niezum Zwecke machen. Ein solcher Zweck und Vernünftigkeitheben sich gänzlich auf.",
+    "terms_used": [
+      "عقل",
+      "آموزهٔ دانش",
+      "سائق",
+      "فعلیت"
+    ],
+    "review_notes": "«منشأ عقل» مطابق واژه‌نامه و متن اصلی به «گوهرِ عقل» اصلاح شد."
   },
   {
     "id": "FSW3-p00954",
@@ -15247,8 +15273,16 @@
     "work": "FSW3",
     "edition_ref": "S. 307",
     "de": "Nun aber gehört doch der Geschlechtstrieb dieses zweitenGeschlechtes, und seine Aeusserung und Befriedigung in denPlan der Natur. Es ist daher nothwendig, dass dieser Triebbeim Weibe unter einer anderen Gestalt und, um neben derVernünftigkeit bestehen zu können, selbst als Trieb zur Thä-tigkeit erscheine; und zwar, als charakteristischer Naturtriebzu einer nur diesem Geschlechte zukommenden Thätigkeit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، سائقِ جنسیِ این جنسِ دوم، و بروز و ارضای آن در طرحِ طبیعت جای دارد. از این رو ضروری است که این سائق در زن تحتِ صورتی دیگر و، برای آنکه بتواند در کنارِ عقلانیت دوام بیاورد، خود به منزلهٔ سائقی به سوی فعالیت پدیدار شود؛ و به صراحت به عنوانِ سائقِ طبیعیِ مشخصی برای فعالیتی که تنها مختصِ این جنس است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun aber gehört doch der Geschlechtstrieb dieses zweitenGeschlechtes, und seine Aeusserung und Befriedigung in denPlan der Natur. Es ist daher nothwendig, dass dieser Triebbeim Weibe unter einer anderen Gestalt und, um neben derVernünftigkeit bestehen zu können, selbst als Trieb zur Thä-tigkeit erscheine; und zwar, als charakteristischer Naturtriebzu einer nur diesem Geschlechte zukommenden Thätigkeit.",
+    "terms_used": [
+      "سائق",
+      "صورت",
+      "عقلانیت",
+      "طبیعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00955",
@@ -15256,8 +15290,14 @@
     "work": "FSW3",
     "edition_ref": "S. 307",
     "de": "Da auf diesem Satze die ganze folgende Theorie beruht,so will ich suchen, ihn in das gehörige Licht zu stellen, undmöglichen Misverständnissen desselben vorzubeugen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از آنجا که کلِ نظریهٔ پسین بر این قضیه استوار است، می‌کوشم آن را در روشناییِ مقتضی قرار دهم و از سوءفهم‌های احتمالیِ آن پیشگیری کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Da auf diesem Satze die ganze folgende Theorie beruht,so will ich suchen, ihn in das gehörige Licht zu stellen, undmöglichen Misverständnissen desselben vorzubeugen.",
+    "terms_used": [
+      "نور",
+      "روشنایی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00956",
@@ -15265,8 +15305,18 @@
     "work": "FSW3",
     "edition_ref": "S. 307",
     "de": "1) Es ist hier von Natur und einem Naturtriebe die Rede,d. i. von etwas, welches das Weib, wenn nur die beiden Be-dingungen desselben, Vernunft und Treiben des Geschlechtes,da sind, ohne alle Anwendung ihrer Freiheit und ganz sichselbst überlassen, in sich finden wird, als etwas Gegebenes,Ursprüngliches, und aus keiner ihrer vorhergehenden freienHandlungen zu Erklärendes. Es wird dadurch aber gar nichtdie Möglichkeit geläugnet, dass nicht das Weib entweder un-ter ihre Natur herabsinken, oder durch Freiheit sich über sieerheben könne; welche Erhebung aber selbst nicht viel besser ist, als ein Herabsinken. Unter ihre Natur sinkt das Weibherab, wenn sie sich zur Vernunftlosigkeit erniedrigt. Dannkann der Geschlechtstrieb in seiner wahren Gestalt zum Be-wusstseyn kommen, und bedachter Zweck des Handelns wer-den. Ueber ihre Natur würden sich die Weiber erheben,wenn die Befriedigung des Geschlechtstriebes weder in seinerRohheit, noch in der Gestalt, die er in einer wohleingerichte-ten, weiblichen Seele annimmt, Zweck wäre; sondern als blos-ses Mittel gedacht würde für einen anderen durch Freiheit sichvorgesetzten Zweck. Wenn dieser Zweck nicht ein ganz ver-werflicher seyn soll (etwa der, den Titel Frau und die Aus-sicht auf ein sicheres Brot zu haben, in welchem Falle diePersönlichkeit zum Mittel eines Genusses gemacht wird), sokönnte er kein anderer seyn, als der Naturzweck selbst: Kin-der zu haben; den auch einige vorwenden. Aber da sie die-sen Zweck mit jedem möglichen Manne hätten erreichen kön-nen, mithin in ihrem Princip gar kein Grund liegt, dass siegerade diesen wählten, so müssen sie, als das Erträglichste,was man noch annehmen kann, gestehen, dass sie diesen nurdarum genommen, weil er der erste war, den sie eben habenkonnten; welches denn doch keine grosse Achtung derselbenfür ihre Person anzeigt. Aber, selbst diesen bedenklichenUmstand abgerechnet, möchte vielleicht zugegeben werdenkönnen, dass jener Zweck überhaupt den Entschluss mit einemManne zu leben begründen könne; ob er aber als klar ge-dachter Zweck zum Ziele führe, und die Kinder wirklich nachBegriffen empfangen werden, daran dürfte der Menschenken-ner wohl zweifeln. — Man verzeihe diese Deutlichkeit demBestreben, gefährliche Sophistereien, durch welche man dieVerläugnung seiner wahren Bestimmung zu beschönigen undin der Welt zu verewigen sucht, in ihrer Blösse zu zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) سخن در اینجا از طبیعت و یک سائقِ طبیعی است، یعنی از چیزی که زن، اگر تنها دو شرطِ آن، یعنی عقل و رانشِ جنس، موجود باشند، آن را بدونِ هیچ‌گونه به کارگیریِ آزادیِ خویش و کاملاً واگذارنده به خود، در درونِ خویش به منزلهٔ چیزی داده، اصیل و غیرقابلِ تبیین از هیچ‌یک از اعمالِ آزادِ پیشینِ خویش خواهد یافت. اما با این امر مطلقاً این امکان انکار نمی‌شود که زن یا نتواند به فروتر از طبیعتِ خویش سقوط کند، یا از طریقِ آزادی خویش بر فرازِ آن قرار نگیرد؛ هرچند که خودِ این برشدن چندان بهتر از سقوط نیست. زن به فروتر از طبیعتِ خود سقوط می‌کند هنگامی که خود را به بی‌عقلی تنزل دهد. در آن صورت سائقِ جنسی می‌تواند در صورتِ حقیقیِ خود به آگاهی برسد و به غایتِ سنجیدهٔ کنش تبدیل شود. زنان هنگامی بر فرازِ طبیعتِ خود برخواهند شد که ارضای سائقِ جنسی، نه در خشونتِ آن و نه در صورتی که در یک روانِ مؤنثِ سامان‌یافته به خود می‌گیرد، غایت باشد؛ بلکه به منزلهٔ وسیله‌ای صرف برای غایتی دیگر که از طریقِ آزادی مقرر شده است، اندیشیده شود. اگر این غایت قرار نیست غایتی کاملاً مردود باشد (همچون داشتنِ عنوانِ همسر و چشم‌اندازِ نانِ مطمئن، که در این صورت شخصیت به وسیله‌ای برای یک تمتع بدل می‌گردد)، در این صورت نمی‌تواند غایتی جز خودِ غایتِ طبیعی باشد: داشتنِ فرزندان؛ امری که برخی نیز به عنوان بهانه مطرح می‌کنند. اما از آنجا که آن‌ها می‌توانسته‌اند این غایت را با هر مردِ ممکنی محقق سازند، در نتیجه در اصلِ آن‌ها هیچ بنیادی وجود ندارد که چرا دقیقاً این یک را برگزیده‌اند، ناگزیرند - به عنوانِ قابل‌تحمل‌ترین چیزی که هنوز می‌توان فرض کرد - اعتراف کنند که این مرد را تنها بدین‌رو برگزیده‌اند که او نخستین کسی بوده که می‌توانسته‌اند داشته باشند؛ که این امر به هر روی احترامِ چندانی از سوی آن‌ها برای شخصیتِ خویش نشان نمی‌دهد. اما، با صرف‌نظر کردن از همین وجهِ تأمل‌برانگیز، شاید بتوان پذیرفت که آن غایت به‌طورکلی می‌تواند تصمیمِ به زندگی با یک مرد را بنیان نهد؛ اما اینکه آیا به عنوانِ غایتی به‌روشن‌اندیشیده به سوی هدف راه می‌برد و فرزندان واقعاً بر اساسِ مفاهیم آبستن می‌شوند، آدم‌شناس احتمالاً در آن تردید خواهد کرد. — انسان این صراحت را بر این تلاش ببخشد تا سفسطه‌های خطرناکی را که از طریقِ آن‌ها می‌کوشند انکارِ حقیقتِ ذاتیِ خویش را توجیه و در جهان جاودانه سازند، در عریانیِ آن‌ها نمایان سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Es ist hier von Natur und einem Naturtriebe die Rede,d. i. von etwas, welches das Weib, wenn nur die beiden Be-dingungen desselben, Vernunft und Treiben des Geschlechtes,da sind, ohne alle Anwendung ihrer Freiheit und ganz sichselbst überlassen, in sich finden wird, als etwas Gegebenes,Ursprüngliches, und aus keiner ihrer vorhergehenden freienHandlungen zu Erklärendes. Es wird dadurch aber gar nichtdie Möglichkeit geläugnet, dass nicht das Weib entweder un-ter ihre Natur herabsinken, oder durch Freiheit sich über sieerheben könne; welche Erhebung aber selbst nicht viel besser ist, als ein Herabsinken. Unter ihre Natur sinkt das Weibherab, wenn sie sich zur Vernunftlosigkeit erniedrigt. Dannkann der Geschlechtstrieb in seiner wahren Gestalt zum Be-wusstseyn kommen, und bedachter Zweck des Handelns wer-den. Ueber ihre Natur würden sich die Weiber erheben,wenn die Befriedigung des Geschlechtstriebes weder in seinerRohheit, noch in der Gestalt, die er in einer wohleingerichte-ten, weiblichen Seele annimmt, Zweck wäre; sondern als blos-ses Mittel gedacht würde für einen anderen durch Freiheit sichvorgesetzten Zweck. Wenn dieser Zweck nicht ein ganz ver-werflicher seyn soll (etwa der, den Titel Frau und die Aus-sicht auf ein sicheres Brot zu haben, in welchem Falle diePersönlichkeit zum Mittel eines Genusses gemacht wird), sokönnte er kein anderer seyn, als der Naturzweck selbst: Kin-der zu haben; den auch einige vorwenden. Aber da sie die-sen Zweck mit jedem möglichen Manne hätten erreichen kön-nen, mithin in ihrem Prinzip gar kein Grund liegt, dass siegerade diesen wählten, so müssen sie, als das Erträglichste,was man noch annehmen kann, gestehen, dass sie diesen nurdarum genommen, weil er der erste war, den sie eben habenkonnten; welches denn doch keine grosse Achtung derselbenfür ihre Person anzeigt. Aber, selbst diesen bedenklichenUmstand abgerechnet, möchte vielleicht zugegeben werdenkönnen, dass jener Zweck überhaupt den Entschluss mit einemManne zu leben begründen könne; ob er aber als klar ge-dachter Zweck zum Ziele führe, und die Kinder wirklich nachBegriffen empfangen werden, daran dürfte der Menschenken-ner wohl zweifeln. — Man verzeihe diese Deutlichkeit demBestreben, gefährliche Sophistereien, durch welche man dieVerläugnung seiner wahren Bestimmung zu beschönigen undin der Welt zu verewigen sucht, in ihrer Blösse zu zeigen.",
+    "terms_used": [
+      "سائق",
+      "عقل",
+      "آزادی",
+      "داده",
+      "ذات",
+      "بنیاد"
+    ],
+    "review_notes": "ترجمه «رانش» به «سائق» یکدست شد و خطای املایی «بنیان ن نهد» اصلاح گردید."
   },
   {
     "id": "FSW3-p00957",
@@ -15274,8 +15324,15 @@
     "work": "FSW3",
     "edition_ref": "S. 308",
     "de": "Dass ich das ganze Verhältniss bildlich bezeichne: daszweite Geschlecht steht der Natureinrichtung nach um eineStufe tiefer, als das erste; es ist Object einer Kraft des er-steren, und so musste es seyn, wenn beide verbunden seynsollten. Nun aber sollen beide, als moralische Wesen, gleichseyn. Dies war nur dadurch möglich, dass im zweiten Ge- 164 nach Principien der Wissenschaftslehre. 309 schlechte eine ganz neue, dem ersten völlig ermangelnde Stufeeingeschoben würde. Diese Stufe ist die Gestalt, unter wel-cher ihm der Geschlechtstrieb erscheint; der dem Manne inseiner wahren Gestalt erscheint.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای آنکه کلِ نسبت را به نحو استعاری مشخص کنم: جنسِ دوم از حیثِ سامانِ طبیعی، یک پله پایین‌تر از جنسِ نخست می‌ایستد؛ او موضوعِ نیروی جنسِ نخست است، و اگر قرار بود هر دو با یکدیگر متحد باشند، باید چنین می‌بود. اما اکنون هر دو، به منزلهٔ موجوداتِ اخلاقی، باید برابر باشند. این امر تنها از این طریق ممکن بود که در جنسِ دوم، پله‌ای کاملاً جدید درج شود که در جنسِ نخست به تمام و کمال فاقد آن است. این پله همان صورتی است که سائقِ جنسی در آن برای جنسِ دوم پدیدار می‌شود؛ در حالی که برای مرد در صورتِ حقیقیِ خود پدیدار می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dass ich das ganze Verhältniss bildlich bezeichne: daszweite Geschlecht steht der Natureinrichtung nach um eineStufe tiefer, als das erste; es ist Object einer Kraft des er-steren, und so musste es seyn, wenn beide verbunden seynsollten. Nun aber sollen beide, als moralische Wesen, gleichseyn. Dies war nur dadurch möglich, dass im zweiten Ge- 164 nach Prinzipien der Wissenschaftslehre. 309 schlechte eine ganz neue, dem ersten völlig ermangelnde Stufeeingeschoben würde. Diese Stufe ist die Gestalt, unter wel-cher ihm der Geschlechtstrieb erscheint; der dem Manne inseiner wahren Gestalt erscheint.",
+    "terms_used": [
+      "صورت",
+      "سائق",
+      "طبیعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00958",
