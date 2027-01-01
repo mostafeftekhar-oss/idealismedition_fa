@@ -14133,8 +14133,17 @@
     "work": "FSW3",
     "edition_ref": "S. 273",
     "de": "Ferner, es war von Besserung die Rede in diesem Ver-trage. Keinesweges von moralischer der inneren Gesinnun-gen. Denn darüber ist kein Mensch der Richter des Anderen,sondern lediglich von politischer, der Sitten und Maximen fürdas wirkliche Handeln. So wie die moralische GesinnungLiebe der Pflicht um der Pflicht willen ist, so ist hingegen diepolitische, Liebe sein selbst um sein selbst willen, Sorge für dieSicherheit seiner Person und seines Eigenthumes; und derStaat kann ohne alles Bedenken als sein Grundgesetz anneh-men: liebe dich selbst über alles, und deine Mitbürger umdein selbst willen. Diese über alles gehende Liebe für sichselbst wird in der Hand des Strafgesetzes eben das Mittel,den Bürger zu nöthigen, dass er die Rechte anderer ungekränktlasse, indem jeder, was er dem Anderen übeles zufügt, sichselbst zufügt. Diese Sorge für die eigene Sicherheit ist es,welche den Menschen in den Staat trieb, und wer sie auf-giebt, hat keinen Grund in ihm zu bleiben. Sie allein ist es,durch welche jeder dem Staate die erforderliche Garantie giebt,und bei welcher allein der Staat ihn festhält. Wer sie nichthat, auf den verliert das Gesetz alle Wirksamkeit. Man ent-ledigt sich derselben auf zweierlei Art: entweder, dass mansich über sie erhebe durch reine Moralität, sein empirischesSelbst in dem Endzwecke der gesammten Vernunft vergesse; dann hat das Strafgesetz nichts zu bestimmen, indem die po-litische Gerechtigkeit, als Pflicht, von selbst erfolgt: oder da-durch, dass man unter ihr zurückbleibt, und sein eigenesWohl für nichts achtet, aus Rohheit und Verwilderung. Dannkann das Strafgesetz nicht bestimmen, und ein solcher Menschist des Lebens unter anderen schlechthin unfähig. PolitischeBesserung ist Rückkehr zur Sorge für seine eigene Sicher-heit. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "علاوه بر این، در این پیمان سخن از اصلاح بود؛ به هیچ وجه از اصلاح اخلاقی منش‌های درونی. زیرا هیچ‌کس در این باب قاضی دیگری نیست، بلکه [قاضیِ] صرفاً سیاسی رسوم و اصل عملی برای کنش فعلی است. همان‌طور که منش اخلاقی عبارت است از عشق به تکلیف به خاطر خود تکلیف، در مقابل، منش سیاسی عبارت است از عشق به خویش به خاطر خود خویش، مراقبت از امنیت شخص خود و دارایی‌ِ خود؛ و دولت می‌تواند بدون هیچ‌گونه درنگی به عنوان قانون اساسی خود فرض کند: خویش را بیش از هر چیز دوست بدار، و همشهریانَت را به خاطر خودت. این عشق به خود که فراتر از هر چیز می‌رود، در دست قانون جزا بدل به همان ابزاری می‌شود که شهروند را ناگزیر می‌سازد تا حقوق دیگران را دست‌نخورده باقی بگذارد، به این نحو که هر کس هر بدی‌ای را که بر دیگری روا می‌دارد، بر خود روا می‌دارد. همین مراقبت از امنیت خویش است که انسان را به درون دولت راند، و هر کس که آن را وارهد، هیچ بنیادی برای ماندن در آن ندارد. این مراقبت تنها چیزی است که به واسطه‌ی آن هر کس ضمانت لازم را به دولت می‌دهد، و دولت صرفاً به واسطه‌ی آن او را نگاه می‌دارد. هر کس که آن را ندارد، قانون تمام فعلیت خود را بر او از دست می‌دهد. انسان به دو گونه از آن خلاصی می‌یابد: نخست اینکه به واسطه‌ی اخلاق فردی محض، خود را برتر از آن بداند و خود تجربی‌اش را در غایت غایی عقل تام فراموش کند؛ در این صورت قانون جزا چیزی برای تعیین کردن ندارد، چرا که عدالت سیاسی، به عنوان تکلیف، به خودی خود حاصل می‌شود: یا از این راه که انسان فروتر از آن باقی بماند و از روی خامی و وقاحت، خیر خود را هیچ بشمارد. در این صورت قانون جزا نمی‌تواند تعیین‌کننده باشد، و چنین انسانی مطلقاً از زیستن در میان دیگران ناتوان است. اصلاح سیاسی بازگشت به مراقبت از امنیت خویش است. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Ferner, es war von Besserung die Rede in diesem Ver-trage. Keinesweges von moralischer der inneren Gesinnun-gen. Denn darüber ist kein Mensch der Richter des Anderen,sondern lediglich von politischer, der Sitten und Maximen fürdas wirkliche Handeln. So wie die moralische GesinnungLiebe der Pflicht um der Pflicht willen ist, so ist hingegen diepolitische, Liebe sein selbst um sein selbst willen, Sorge für dieSicherheit seiner Person und seines Eigenthumes; und derStaat kann ohne alles Bedenken als sein Grundgesetz anneh-men: liebe dich selbst über alles, und deine Mitbürger umdein selbst willen. Diese über alles gehende Liebe für sichselbst wird in der Hand des Strafgesetzes eben das Mittel,den Bürger zu nöthigen, dass er die Rechte anderer ungekränktlasse, indem jeder, was er dem Anderen übeles zufügt, sichselbst zufügt. Diese Sorge für die eigene Sicherheit ist es,welche den Menschen in den Staat trieb, und wer sie auf-giebt, hat keinen Grund in ihm zu bleiben. Sie allein ist es,durch welche jeder dem Staate die erforderliche Garantie giebt,und bei welcher allein der Staat ihn festhält. Wer sie nichthat, auf den verliert das Gesetz alle Wirksamkeit. Man ent-ledigt sich derselben auf zweierlei Art: entweder, dass mansich über sie erhebe durch reine Moralität, sein empirischesSelbst in dem Endzwecke der gesammten Vernunft vergesse; dann hat das Strafgesetz nichts zu bestimmen, indem die po-litische Gerechtigkeit, als Pflicht, von selbst erfolgt: oder da-durch, dass man unter ihr zurückbleibt, und sein eigenesWohl für nichts achtet, aus Rohheit und Verwilderung. Dannkann das Strafgesetz nicht bestimmen, und ein solcher Menschist des Lebens unter anderen schlechthin unfähig. PolitischeBesserung ist Rückkehr zur Sorge für seine eigene Sicher-heit. —",
+    "terms_used": [
+      "اصل عملی",
+      "تکلیف",
+      "عقل",
+      "فعلیت",
+      "اخلاق فردی"
+    ],
+    "review_notes": "اصطلاحات ماکسیم، فعلیت، عقل، تکلیف و اخلاق فردی طبق واژه‌نامه اصلاح شدند."
   },
   {
     "id": "FSW3-p00881",
@@ -14142,8 +14151,15 @@
     "work": "FSW3",
     "edition_ref": "S. 274",
     "de": "Wer um des Schadens willen geschadet hat, hat ausserder inneren Bosheit, darüber der Staat nicht Richter ist, eineWildheit der Sitten und eine ungewöhnliche Sorglosigkeit fürsich selbst gezeigt. Wenn nur an dic Stelle jener WildheitSanftheit und Milde träte, wenn der Schuldige nur erst anfingefür seine eigene Sicherheit Sorge zu tragen, wozu ihn dielangwierige Strafe und die mancherlei Uebel derselben wohltreiben werden, so kann er wieder in die Gesellschaft gelas-sen werden. Derselbe Fall ist es bei demjenigen, der gewalt-sam des Anderen Gut oder Leib angefallen hat. Er ist wildund unbändig. Bei dem ersten kommt noch hinzu die unge-zähmte Begierde nach des anderen Gute. Er lerne nur seineigenes lieben und schätzen, und seinen Sinn auf die Bewah-rung desselben richten. Ein guter ordentlicher Wirth ist nieein Dieb oder Räuber; nur der liederliche Wirth wird es. —Der Rebell kann oft ein gutmüthiger, nur verirrter Schwärmerseyn. Er berichtige seine Begriffe, lerne die Wohlthat derbürgerlichen Verfassung überhaupt, und insbesondere der inseinem Staate kennen, und dann wird er vielleicht einer dertrefflichsten Bürger werden. — Der Hochverräther allein hatehr- und treulos zugleich gehandelt; das Zutrauen des Volkesfür ein öffentliches Amt kann er nie wieder erhalten. Erist an Macht und Befehlen gewöhnt, und wird nicht leicht miteiner bescheidenen Dunkelheit und einem kleinen Privatge-schäfte sich begnügen wollen. Aber es käme darauf an, obman seinen Sinn soweit herunterstimmen könnte. Dies magschwer seyn: aber wer wollte die absolute Unmöglichkeit des-selben behaupten? (Dionys wurde Schulmeister zu Corinth.)Die Hauptregel dabei ist: dass man an ihrer Besserung nicht verzweifele, und sie selbst nicht verzweifeln mache; fernerdass sie noch eine gewisse Zufriedenheit mit ihrem Zustande,und die Hoffnung des besseren beibehalten. Beides wird un-ter anderem dadurch befördert, dass sie ihn selbst mit Frei-heit statt der Ausschliessung gewählt haben; sich selbst dieAufgabe der Besserung gegeben haben. Sie werden sich selbstvertrauen, weil ihnen ja der Staat vertraut.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کسی که به خاطر زیان، زیان رسانده است، علاوه بر پلیدی درونی ـ که دولت قاضی آن نیست ـ وحشی‌گری رسوم و بی‌توجهی نامعمولی نسبت به خود نشان داده است. اگر تنها به جای آن وحشی‌گری، نرم‌خویی و ملایمت بنشیند، اگر گناه‌کار تنها آغاز کند به مراقبت از امنیت خود، کاری که مجازات طولانی‌مدت و بدی‌های گوناگون آن به نیکویی او را به سوی آن خواهند راند، در این صورت او می‌تواند بار دیگر به جامعه راه داده شود. همین مورد درباره‌ی کسی نیز صادق است که به زور به اموال یا تن دیگری تعدی کرده است. او وحشی و سرکش است. در مورد نخست، میل مهارناپذیر به اموال دیگری نیز بر آن افزوده می‌شود. بگذارید او تنها بیاموزد که اموال خود را دوست بدارد و گرامی بدارد، و معنای خود را متوجه حفظ آن سازد. یک صاحب‌خانه یا مدبر نیک و منظم هرگز دزد یا راهزن نیست؛ تنها صاحب‌خانه‌ی هرزه و لاقید چنین می‌شود. — یاغی اغلب می‌تواند انسانی خوش‌سرشت، اما صرفاً خیالباف و گمگشته باشد. بگذارید او مفاهیم خود را اصلاح کند، احسان قانون مدنی به طور کلی، و به‌ویژه قانون دولت خود را بشناسد، و در این صورت او شاید یکی از برجسته‌ترین شهروندان گردد. — تنها خیانت‌کار بزرگ هم‌زمان بی‌عزت و بی‌وفا عمل کرده است؛ او هرگز نمی‌تواند اعتماد مردم را برای یک مقام عمومی دوباره به دست آورد. او به قدرت و فرمان‌ها خو کرده است، و به آسانی نخواهد خواست که به یک تاریکی متواضعانه و یک کسب‌وکار خصوصی کوچک قانع شود. اما مسئله بر سر این است که آیا می‌توان معنای او را تا به آنجا پایین آورد. این ممکن است دشوار باشد: اما چه کسی می‌خواهد ادعای ناممکنی مطلق آن را بکند؟ (دیونیسیوس معلم مدرسه‌ای در کورنت شد.) قاعده‌ی اصلی در این میان این است که انسان از اصلاح آن‌ها نومید نشود، و کاری نکند که خود آن‌ها نیز نومید شوند؛ افزون بر این، اینکه آن‌ها خرسندی معینی را نسبت به وضعیت خود، و امید به وضعیتی بهتر حفظ کنند. هر دو امر، از جمله به این واسطه تقویت می‌شود که آن‌ها خود، آن را با آزادی به جای اخراج برگزیده‌اند؛ و خود وظیفه‌ی اصلاح را به عهده گرفته‌اند. آن‌ها به خود اعتماد خواهند کرد، چرا که دولت نیز به آن‌ها اعتماد دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wer um des Schadens willen geschadet hat, hat ausserder inneren Bosheit, darüber der Staat nicht Richter ist, eineWildheit der Sitten und eine ungewöhnliche Sorglosigkeit fürsich selbst gezeigt. Wenn nur an dic Stelle jener WildheitSanftheit und Milde träte, wenn der Schuldige nur erst anfingefür seine eigene Sicherheit Sorge zu tragen, wozu ihn dielangwierige Strafe und die mancherlei Uebel derselben wohltreiben werden, so kann er wieder in die Gesellschaft gelas-sen werden. Derselbe Fall ist es bei demjenigen, der gewalt-sam des Anderen Gut oder Leib angefallen hat. Er ist wildund unbändig. Bei dem ersten kommt noch hinzu die unge-zähmte Begierde nach des anderen Gute. Er lerne nur seineigenes lieben und schätzen, und seinen Sinn auf die Bewah-rung desselben richten. Ein guter ordentlicher Wirth ist nieein Dieb oder Räuber; nur der liederliche Wirth wird es. —Der Rebell kann oft ein gutmüthiger, nur verirrter Schwärmerseyn. Er berichtige seine Begriffe, lerne die Wohlthat derbürgerlichen Verfassung überhaupt, und insbesondere der inseinem Staate kennen, und dann wird er vielleicht einer dertrefflichsten Bürger werden. — Der Hochverräther allein hatehr- und treulos zugleich gehandelt; das Zutrauen des Volkesfür ein öffentliches Amt kann er nie wieder erhalten. Erist an Macht und Befehlen gewöhnt, und wird nicht leicht miteiner bescheidenen Dunkelheit und einem kleinen Privatge-schäfte sich begnügen wollen. Aber es käme darauf an, obman seinen Sinn soweit herunterstimmen könnte. Dies magschwer seyn: aber wer wollte die absolute Unmöglichkeit des-selben behaupten? (Dionys wurde Schulmeister zu Corinth.)Die Hauptregel dabei ist: dass man an ihrer Besserung nicht verzweifele, und sie selbst nicht verzweifeln mache; fernerdass sie noch eine gewisse Zufriedenheit mit ihrem Zustande,und die Hoffnung des besseren beibehalten. Beides wird un-ter anderem dadurch befördert, dass sie ihn selbst mit Frei-heit statt der Ausschliessung gewählt haben; sich selbst dieAufgabe der Besserung gegeben haben. Sie werden sich selbstvertrauen, weil ihnen ja der Staat vertraut.",
+    "terms_used": [
+      "آزادی",
+      "مفهوم",
+      "وظیفه"
+    ],
+    "review_notes": "ترجمه واژگان کلیدی پالایش شد و خطاهای تایپی مانند «گرجی بدارد» به «گرامی بدارد» تصحیح شد."
   },
   {
     "id": "FSW3-p00882",
@@ -14151,8 +14167,15 @@
     "work": "FSW3",
     "edition_ref": "S. 275",
     "de": "Diese Besserungsanstalten nun müssen nur auch zweck-mässig eingerichtet seyn. Zuvörderst, von der Gesellschaftwirklich abgeschieden; nach dem Geiste des Gesetzes. Fürallen Schaden, den diese aus der Gesellschaft vorläufig Ausge-schlossenen anrichten, hat der Staat schwere Verantwortung.Also, sie haben insofern ihre Freiheit völlig verloren. Aberwer sich bessern soll, muss frei seyn: und über wessen Bes-serung man urtheilen soll, der muss gleichfalls frei seyn. Esist also eine Hauptmaxime: diese Menschen müssen innerhalbder nothwendigen Begrenzung frei seyn, und unter sich inGesellschaft leben. — Nichts für sie ohne Arbeit. Es würdeder grösste Fehler dieser Einrichtungen seyn, wenn den Gefangenen ihre Bedürfnisse gereicht würden, ob sie arbeitetenoder nicht; und der Müssiggang etwa durch die herabwürdi-gendste Behandlung, durch Schläge, nicht aber durch seinenatürliche Folge, durch Mangel, bestraft würde. Ferner, allerErtrag ihrer Arbeit, nach Abzug ihres Unterhaltes, muss ihnenzu eigen verbleiben. So ist ihnen auch ihr Eigenthum imStaate, wenn sie welches haben, aufzuheben, und indess indie Vormundschaft des Staates zu nehmen, so dass sie es wis-sen. Es soll Liebe der Ordnung, der Arbeit, des Eigenthumsentstehen; wie könnte dies, wenn Ordnung und Arbeit ihnennichts nutzt, und sie kein Eigenthum erwerben können. Siemüssen unter Aufsicht stehen, und auch nicht darunter stehen.Solange sie nicht gegen das Gesetz handeln, muss die Auf-sicht nicht bemerkbar seyn; sobald sie sich dagegen vergehen,muss die Strafe der Vergehung auf dem Fusse nachfolgen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این نهادهای اصلاحی نیز باید به گونه‌ای غایت‌مند سامان یابند. پیش از همه، از جامعه به راستی جدا گشته؛ بر حسب روح قانون. در قبال تمام زیانی که این افراد موقتاً اخراج‌شده از جامعه به بار می‌آورند، دولت مسئولیت سنگینی دارد. بنابراین، آن‌ها از این حیث آزادی خود را به تمام و کمال از دست داده‌اند. اما هر کس که قرار است اصلاح شود، باید آزاد باشد؛ و کسی که قرار است درباره‌ی اصلاح او داوری شود، او نیز به همین نحو باید آزاد باشد. پس این یک اصل عملیِ اصلی است: این انسان‌ها باید در درون محدودیت ضروری آزاد باشند، و در میان خود در جامعه زندگی کنند. — هیچ‌چیز برای آن‌ها بدون کار نباشد. بزرگ‌ترین خطای این نهادها این خواهد بود که نیازمندی‌های زندانیان به آن‌ها داده شود، چه کار بکنند و چه نکنند؛ و تنبلی نه به واسطه‌ی پیامد طبیعی‌اش، یعنی کمبود، بلکه شاید به واسطه‌ی تحقیرآمیزترین رفتار، یعنی ضرب و شتم، مجازات شود. افزون بر این، تمام دستاورد کار آن‌ها، پس از کسر هزینه‌ی معیشت آن‌ها، باید برای خودشان باقی بماند. به همین سان، دارایی آن‌ها در دولت نیز، اگر دارایی‌ای داشته باشند، باید رفع گردد و در این میان تحت سرپرستی دولت درآید، به گونه‌ای که آن‌ها از آن آگاه باشند. باید عشق به نظم، به کار، و به دارایی پدید آید؛ چگونه چنین چیزی ممکن است اگر نظم و کار سودی به حال آن‌ها نداشته باشد و نتوانند دارایی‌ای به دست آورند. آن‌ها باید زیر نظارت باشند، و در عین حال زیر نظارت نباشند. تا زمانی که علیه قانون عمل نمی‌کنند، نظارت نباید محسوس باشد؛ به محض اینکه علیه آن تخلف ورزند، مجازات تخلف باید پی‌درپی و بلافاصله فرا برسد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Besserungsanstalten nun müssen nur auch zweck-mässig eingerichtet seyn. Zuvörderst, von der Gesellschaftwirklich abgeschieden; nach dem Geiste des Gesetzes. Fürallen Schaden, den diese aus der Gesellschaft vorläufig Ausge-schlossenen anrichten, hat der Staat schwere Verantwortung.Also, sie haben insofern ihre Freiheit völlig verloren. Aberwer sich bessern soll, muss frei seyn: und über wessen Bes-serung man urtheilen soll, der muss gleichfalls frei seyn. Esist also eine Hauptmaxime: diese Menschen müssen innerhalbder nothwendigen Begrenzung frei seyn, und unter sich inGesellschaft leben. — Nichts für sie ohne Arbeit. Es würdeder grösste Fehler dieser Einrichtungen seyn, wenn den Gefangenen ihre Bedürfnisse gereicht würden, ob sie arbeitetenoder nicht; und der Müssiggang etwa durch die herabwürdi-gendste Behandlung, durch Schläge, nicht aber durch seinenatürliche Folge, durch Mangel, bestraft würde. Ferner, allerErtrag ihrer Arbeit, nach Abzug ihres Unterhaltes, muss ihnenzu eigen verbleiben. So ist ihnen auch ihr Eigenthum imStaate, wenn sie welches haben, aufzuheben, und indess indie Vormundschaft des Staates zu nehmen, so dass sie es wis-sen. Es soll Liebe der Ordnung, der Arbeit, des Eigenthumsentstehen; wie könnte dies, wenn Ordnung und Arbeit ihnennichts nutzt, und sie kein Eigenthum erwerben können. Siemüssen unter Aufsicht stehen, und auch nicht darunter stehen.Solange sie nicht gegen das Gesetz handeln, muss die Auf-sicht nicht bemerkbar seyn; sobald sie sich dagegen vergehen,muss die Strafe der Vergehung auf dem Fusse nachfolgen.",
+    "terms_used": [
+      "اصل عملی",
+      "روح",
+      "آزادی"
+    ],
+    "review_notes": "واژه ماکسیم به «اصل عملی» بر اساس واژه‌نامه تغییر یافت و انسجام متن بهبود یافت."
   },
   {
     "id": "FSW3-p00883",
@@ -14160,8 +14183,14 @@
     "work": "FSW3",
     "edition_ref": "S. 275",
     "de": "(Man bediene sich dazu abgelegener Gegenden, unbe-wohnter Inseln und Küsten, wenn der Staat ein seefahrenderist. Und giebt es nicht auch auf grossen Flüssen im festen 276 Grundlage des Naturrechts 417 Lande dergleichen Inseln? Der Staat, der dabei den Kosten-aufwand scheute, verdiente keine Antwort. Wozu sind denndie Einkünfte des Staats, wenn sie nicht für dergleichenZwecke sind? Auch würde der Aufwand, wenn sie nur zweck-mässig eingerichtet sind, und jede Person mit dem beschäftigtwird, was sie gelernt hat, nicht so gar gross seyn. Wer sichernähren konnte, da er allein lebte, wird es ja noch viel eherkönnen, wo eine Menge Menschen zusammenleben; und eswird dann auch noch etwas für die Kosten der Aufsichtabfallen. Freilich, wenn bei dergleichen Anstalten Verun-treuungen über Veruntreuungen stattfinden, dann werden siekostbar.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(بدین منظور می‌توان از مناطق دورافتاده، جزایر و سواحل نامسکون بهره جست، اگر دولت دریانورد باشد. و آیا در رودهای بزرگِ سرزمین اصلی نیز چنین جزایر مشابهی وجود ندارد؟ دولتی که در این میان از هزینه‌ها روی برتابد، سزاوار هیچ پاسخی نیست. درآمد دولت به چه کار می‌آید، اگر برای چنین مقاصدی نباشد؟ افزون بر این، اگر این نهادها صرفاً به گونه‌ای غایت‌مند سامان یابند و هر فرد به کاری گمارده شود که آموخته است، هزینه چندان هم هنگفت نخواهد بود. کسی که توانسته است زمانی که به تنهایی می‌زیسته خود را سیر کند، به طریق اولی زمانی که توده‌ای از انسان‌ها در کنار یکدیگر زندگی می‌کنند بسیار بیشتر خواهد توانست؛ و در آن صورت مقداری نیز برای هزینه‌های نظارت بازخواهد ماند. البته، اگر در چنین نهادهایی سوءاستفاده‌ها و اختلاس‌های پی‌درپی رخ دهد، در این صورت پرهزینه خواهند شد.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Man bediene sich dazu abgelegener Gegenden, unbe-wohnter Inseln und Küsten, wenn der Staat ein seefahrenderist. Und giebt es nicht auch auf grossen Flüssen im festen 276 Grundlage des Naturrechts 417 Lande dergleichen Inseln? Der Staat, der dabei den Kosten-aufwand scheute, verdiente keine Antwort. Wozu sind denndie Einkünfte des Staats, wenn sie nicht für dergleichenZwecke sind? Auch würde der Aufwand, wenn sie nur zweck-mässig eingerichtet sind, und jede Person mit dem beschäftigtwird, was sie gelernt hat, nicht so gar gross seyn. Wer sichernähren konnte, da er allein lebte, wird es ja noch viel eherkönnen, wo eine Menge Menschen zusammenleben; und eswird dann auch noch etwas für die Kosten der Aufsichtabfallen. Freilich, wenn bei dergleichen Anstalten Verun-treuungen über Veruntreuungen stattfinden, dann werden siekostbar.)",
+    "terms_used": [
+      "دولت",
+      "حقِ طبیعی"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی «سوءاستفاده‌ها و اختلاس‌ها پس از سوءاستفاده‌ها» به «سوءاستفاده‌ها و اختلاس‌های پی‌درپی» برای روانی نحو فارسی."
   },
   {
     "id": "FSW3-p00884",
@@ -14169,8 +14198,14 @@
     "work": "FSW3",
     "edition_ref": "S. 276",
     "de": "Der Zweck und die Bedingung, dass der Staat die Schul-digen noch erhält, ist die Besserung. Sie müssen demnachsich auch wirklich bessern, oder das Bedingte, die Geduld desStaates, fällt weg. Es würde sehr zweckmässig seyn, wennder Verbrecher sich selbst, nach Maassgabe seiner Verdorben-heit, die Zeit bestimmen dürfte, binnen welcher er gebessertseyn wollte; doch mit dem Vorbehalte, dass es ihm etwa spä-terhin freistünde, sie nach einem gewissen Maasstabe zu ver-längern. Allen aber muss nach Befinden der Umstände einperemtorischer Termin der Besserung gesetzt seyn. Es ist,wie schon oben ist eingeschärft worden, nicht von sittlicher,sondern lediglich von politischer Besserung die Rede, und esentscheiden hier nicht Worte, sondern Thaten. Und da kannes denn, bei der beschriebenen Einrichtung, besonders wennbei dem Anscheine der Besserung die Strenge der Aufsichtallmählig nachliesse, damit die wahren Gesinnungen des Zücht-lings sich freier entwickeln könnten, nicht schwer seyn, zuentscheiden, ob Liebe zum Fleisse und zur Ordnung an dieStelle der Liederlichkeit, sanfter Sinn an die Stelle der Wild-heit getreten sey. Es versteht sich, dass die zu dieser Beur-theilung Verordneten verständige und gewissenhafte Männerseyen, welche für das künftige Leben dieser Personen verant-wortlich zu machen sind.",
-    "fa": "",
-    "status": "pending"
+    "fa": "غایت و شرط اینکه دولت گناه‌کاران را همچنان حفظ کند، اصلاح است. بنا بر این، آن‌ها نیز باید به راستی اصلاح شوند، یا امر مشروط، یعنی شکیبایی دولت، از میان می‌رود. بسیار غایت‌مند خواهد بود اگر مجرم اجازه می‌داشت، متناسب با میزان تباهی‌اش، زمانی را تعیین کند که در آن می‌خواست اصلاح‌شده باشد؛ اما با این شرط که احیاناً بعداً این آزادی را داشته باشد که آن را بر اساس مقیاسی معین تمدید کند. با وجود این، بر حسب اقتضای شرایط، باید مهلتی قطعی (peremtorischer Termin) برای اصلاح به همگی تعیین شده باشد. چنان‌که پیش‌تر تأکید شده است، سخن از اصلاح اخلاقی (sittlich) نیست، بلکه صرفاً از اصلاح سیاسی سخن در میان است، و در اینجا نه کلمات، بلکه اعمال تصمیم می‌گیرند. و از این رو، با توجه به نهاد توصیف‌شده، به‌ویژه اگر با ظاهر شدنِ اصلاح، سخت‌گیری نظارت به تدریج کاهش یابد تا اغراض حقیقی زندانی آزادانه‌تر توسعه یابند، نباید دشوار باشد که تصمیم گرفته شود آیا عشق به کار و نظم جایگزین لاابالی‌گری شده است، و آیا طبع ملایم جایگزین وحشی‌گری گشته است. بدیهی است که افراد گمارده‌شده برای این داوری، مردمانی خردمند و وظیفه‌شناس هستند که باید در قبال زندگی آینده‌ی این اشخاص مسئول شناخته شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Zweck und die Bedingung, dass der Staat die Schul-digen noch erhält, ist die Besserung. Sie müssen demnachsich auch wirklich bessern, oder das Bedingte, die Geduld desStaates, fällt weg. Es würde sehr zweckmässig seyn, wennder Verbrecher sich selbst, nach Maassgabe seiner Verdorben-heit, die Zeit bestimmen dürfte, binnen welcher er gebessertseyn wollte; doch mit dem Vorbehalte, dass es ihm etwa spä-terhin freistünde, sie nach einem gewissen Maasstabe zu ver-längern. Allen aber muss nach Befinden der Umstände einperemtorischer Termin der Besserung gesetzt seyn. Es ist,wie schon oben ist eingeschärft worden, nicht von sittlicher,sondern lediglich von politischer Besserung die Rede, und esentscheiden hier nicht Worte, sondern Thaten. Und da kannes denn, bei der beschriebenen Einrichtung, besonders wennbei dem Anscheine der Besserung die Strenge der Aufsichtallmählig nachliesse, damit die wahren Gesinnungen des Zücht-lings sich freier entwickeln könnten, nicht schwer seyn, zuentscheiden, ob Liebe zum Fleisse und zur Ordnung an dieStelle der Liederlichkeit, sanfter Sinn an die Stelle der Wild-heit getreten sey. Es versteht sich, dass die zu dieser Beur-theilung Verordneten verständige und gewissenhafte Männerseyen, welche für das künftige Leben dieser Personen verant-wortlich zu machen sind.",
+    "terms_used": [
+      "دولت",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00885",
@@ -14178,8 +14213,13 @@
     "work": "FSW3",
     "edition_ref": "S. 276",
     "de": "Die Gebesserten kehren in die Gesellschaft zurück, undwerden völlig wieder in ihren vorigen Stand eingesetzt. Sie 119 nach Principien der Wissenschuftslehre. 277 sind durch die Strafe und durch die erfolgte Besserung mitder Gesellschaft vollkommen ausgesöhnt. Wenn man nur dieseAnstalten als wirkliche Besserungsmittel, und nicht bloss alsStrafe betrachtete, und nicht etwa die nur für eine ZeitlangAufbehaltenen und im Grunde durch zweckwidrige BehandlungVerschlimmerten, sondern nur die wirklich Gebesserten wiederin die Gesellschaft zurückliesse, so würde auch in der öffent-lichen Meinung kein Mistrauen gegen sie, sondern vielmehrZutrauen, stattfinden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اشخاص اصلاح‌شده به جامعه بازمی‌گردند و کاملاً بار دیگر در وضعیت پیشین خود گمارده می‌شوند. آن‌ها از طریق مجازات و اصلاح صورت‌گرفته به تمامی با جامعه آشتی داده شده‌اند. اگر انسان این نهادها را صرفاً به عنوان ابزارهای اصلاحیِ واقعی در نظر می‌گرفت، و نه صرفاً به مثابه مجازات، و اگر نه آن کسانی را که تنها برای مدتی مشخص نگاه داشته شده و در بنیاد به واسطه‌ی رفتار ضدغایت‌مند تباه‌تر گشته بودند، بلکه صرفاً افراد به‌راستی اصلاح‌شده را بار دیگر به جامعه بازمی‌گرداند، در آن صورت در افکار عمومی نیز هیچ بی‌اعتمادی‌ای نسبت به آن‌ها، بلکه بیشتر اعتماد وجود می‌داشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Gebesserten kehren in die Gesellschaft zurück, undwerden völlig wieder in ihren vorigen Stand eingesetzt. Sie 119 nach Prinzipien der Wissenschuftslehre. 277 sind durch die Strafe und durch die erfolgte Besserung mitder Gesellschaft vollkommen ausgesöhnt. Wenn man nur dieseAnstalten als wirkliche Besserungsmittel, und nicht bloss alsStrafe betrachtete, und nicht etwa die nur für eine ZeitlangAufbehaltenen und im Grunde durch zweckwidrige BehandlungVerschlimmerten, sondern nur die wirklich Gebesserten wiederin die Gesellschaft zurückliesse, so würde auch in der öffent-lichen Meinung kein Mistrauen gegen sie, sondern vielmehrZutrauen, stattfinden.",
+    "terms_used": [
+      "بنیاد"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00886",
@@ -14187,8 +14227,13 @@
     "work": "FSW3",
     "edition_ref": "S. 277",
     "de": "Die binnen des peremtorischen Termins nicht Gebesser-ten werden als unverbesserlich ausgeschlossen von der Ge-sellschaft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کسانی که در مهلت قطعی اصلاح نشده‌اند، به عنوان اصلاح‌ناپذیر از جامعه طرد و محروم می‌شوند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die binnen des peremtorischen Termins nicht Gebesser-ten werden als unverbesserlich ausgeschlossen von der Ge-sellschaft.",
+    "terms_used": [
+      "جامعه"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00887",
@@ -14196,8 +14241,14 @@
     "work": "FSW3",
     "edition_ref": "S. 277",
     "de": "Diese Anstalt soll zugleich Strafe seyn, und als solche vomVergehen abschrecken. Der Verlust der Freiheit, die Abson-derung von der Gesellschaft, die strenge Aufsicht, alles ist dem,der jetzt frei ist, fürchterlich genug; nichts verhindert über-dem, dass denen, die draussen sind, das Schicksal der Zücht-linge noch härter vorgestellt werde, als es wirklich ist, unddass Unterscheidungen mit ihnen vorgenommen werden, dieAndere schrecken, ohne an sich ein Uebel zu seyn, und dieGemüther zu verwildern: z. B. ausgezeichnete Kleidung, eineFessel, die nicht schmerzt und nicht sehr hindert. Der Zücht-ling gewöhnt sich daran, und bei dem, der draussen ist, machtes den gehörigen Eindruck.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این نهاد باید هم‌زمان مجازات باشد، و به عنوان چنین چیزی از جرم بازدارد. از دست رفتن آزادی، جداسازی از جامعه، نظارت سخت‌گیرانه، همه‌وهمه برای کسی که اکنون آزاد است به اندازه کافی هراس‌انگیز است؛ علاوه بر این، هیچ‌چیز مانع از آن نیست که به کسانی که در بیرون هستند، سرنوشت زندانیان سخت‌تر از آنچه به‌راستی هست نمایانده شود، و تمایزاتی با آن‌ها انجام گیرد که دیگران را می‌ترساند، بدون آنکه فی‌نفسه (an sich) امری شر باشد، و روان‌ها را دچار وحشت می‌کند: به عنوان مثال، پوشش برجسته، بندی که دردآور نیست و چندان مانع نمی‌شود. زندانی به آن عادت می‌کند، و برای کسی که در بیرون است، تأثیر درخور را می‌گذارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Anstalt soll zugleich Strafe seyn, und als solche vomVergehen abschrecken. Der Verlust der Freiheit, die Abson-derung von der Gesellschaft, die strenge Aufsicht, alles ist dem,der jetzt frei ist, fürchterlich genug; nichts verhindert über-dem, dass denen, die draussen sind, das Schicksal der Zücht-linge noch härter vorgestellt werde, als es wirklich ist, unddass Unterscheidungen mit ihnen vorgenommen werden, dieAndere schrecken, ohne an sich ein Uebel zu seyn, und dieGemüther zu verwildern: z. B. ausgezeichnete Kleidung, eineFessel, die nicht schmerzt und nicht sehr hindert. Der Zücht-ling gewöhnt sich daran, und bei dem, der draussen ist, machtes den gehörigen Eindruck.",
+    "terms_used": [
+      "آزادی",
+      "فی‌نفسه"
+    ],
+    "review_notes": "اصلاح انطباق با واژه‌نامه برای an sich (فی‌نفسه)."
   },
   {
     "id": "FSW3-p00888",
@@ -14205,8 +14256,16 @@
     "work": "FSW3",
     "edition_ref": "S. 277",
     "de": "V. Das einzige Verbrechen, bei welchem selbst die Be-mühung, den Verbrecher zu bessern, nicht stattfindet, und ge-gen welches sonach ohne weiteres mit absoluter Ausschlies-sung zu verfahren ist, ist absichtlicher vorbedachter Mord(nicht etwa ein solcher, der aus einer anderen Gewaltthätigkeitzufälligerweise erfolgte). Der Grund davon ist dieser: wer ge-mordet hat, von dem ist zu besorgen, dass er auch wohl wie-der morden könne. Aber der Staat hat das Recht nicht, je-manden zu nöthigen, sein Leben in Gefahr zu setzen. Erkönnte sonach keinen zwingen, die Aufsicht über einen Mör-der zu übernehmen, der doch, um sich bessern zu können,eine gewisse Freiheit haben müsste; und ebensowenig die an- 278 Grundlage des Naturrechts 120 deren für die Besserung Aufbewahrten zwingen, einen Mörderunter sich zu dulden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پنجِم. تنها جرمی که در آن حتی تلاش برای اصلاح مجرم صورت نمی‌گیرد، و بر همین اساس بدون مقدمه با طرد مطلق با آن رفتار می‌شود، قتل عمد و ازپیش‌تدبیرشده است (نه مثلاً موردی که از خشونت دیگری به طور تصادفی رخ داده باشد). بنیاد (Grund) آن این است: از کسی که مرتکب قتل شده، باید بیم داشت که چه بسا بتواند دوباره نیز به قتل دست بزند. اما دولت حق ندارد کسی را وادار کند که زندگی خود را در معرض خطر قرار دهد. بر همین اساس، دولت نمی‌تواند کسی را مجبور کند که نظارت بر قاتلی را بر عهده بگیرد که با وجود این، برای توانایی در اصلاح، باید از آزادیِ معینی برخوردار باشد؛ و به همین نسبت نمی‌تواند دیگر افراد نگاه‌داشته‌شده برای اصلاح را مجبور کند که قاتلی را در میان خود تحمل کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "V. Das einzige Verbrechen, bei welchem selbst die Be-mühung, den Verbrecher zu bessern, nicht stattfindet, und ge-gen welches sonach ohne weiteres mit absoluter Ausschlies-sung zu verfahren ist, ist absichtlicher vorbedachter Mord(nicht etwa ein solcher, der aus einer anderen Gewaltthätigkeitzufälligerweise erfolgte). Der Grund davon ist dieser: wer ge-mordet hat, von dem ist zu besorgen, dass er auch wohl wie-der morden könne. Aber der Staat hat das Recht nicht, je-manden zu nöthigen, sein Leben in Gefahr zu setzen. Erkönnte sonach keinen zwingen, die Aufsicht über einen Mör-der zu übernehmen, der doch, um sich bessern zu können,eine gewisse Freiheit haben müsste; und ebensowenig die an- 278 Grundlage des Naturrechts 120 deren für die Besserung Aufbewahrten zwingen, einen Mörderunter sich zu dulden.",
+    "terms_used": [
+      "بنیاد",
+      "دولت",
+      "حق",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح ترجمه خطای «نظارت بر مقتلی» در ترجمه اولیه به «نظارت بر قاتلی» (بر اساس de: über einen Mörder) و حفظ اصطلاح بنیاد (Grund)."
   },
   {
     "id": "FSW3-p00889",
@@ -14214,8 +14273,15 @@
     "work": "FSW3",
     "edition_ref": "S. 278",
     "de": "(Ich habe gesagt: der Staat habe nicht das Recht, jeman-den zu nöthigen, sein Leben in Gefahr zu setzen. Aber jederhat das Recht, dasselbe freiwillig in Gefahr zu begeben. Wennnun etwa Gesellschaften und milde Stiftungen vorhanden wä-ren, die es auf jede Gefahr auch mit dem Mörder auf sichnehmen wollten, den Versuch seiner Besserung zu wagen, somüsste ihnen dies verstattet werden; falls nur die Behältnisseder Mörder so verwahrt werden könnten, dass man gegenihre Entweichung gesichert wäre. Es ist, aus Gründen, diesich tiefer unten zeigen werden, zu wünschen, dass es der-gleichen Gesellschaften gebe.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(من گفته‌ام: دولت حق ندارد کسی را وادار کند که زندگی خود را در معرض خطر قرار دهد. اما هر کس این حق را دارد که آزادانه خود را در معرض همان خطر قرار دهد. اگر حال جوامع و بنیادهای خیریه‌ای وجود می‌داشتند که می‌خواستند در قبال هر خطری، حتی با قاتل، به جان بخرند تا آزمایش اصلاح او را انجام دهند، باید این امر به آن‌ها اجازه داده می‌شد؛ به شرط آنکه مکان‌های نگهداری قاتلان چنان محافظت می‌شد که انسان در برابر گریز آن‌ها در امان می‌بود. بر اساس دلایلی که در ادامه روشن خواهد شد، جای آرزوست که چنین جوامعی وجود داشته باشند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Ich habe gesagt: der Staat habe nicht das Recht, jeman-den zu nöthigen, sein Leben in Gefahr zu setzen. Aber jederhat das Recht, dasselbe freiwillig in Gefahr zu begeben. Wennnun etwa Gesellschaften und milde Stiftungen vorhanden wä-ren, die es auf jede Gefahr auch mit dem Mörder auf sichnehmen wollten, den Versuch seiner Besserung zu wagen, somüsste ihnen dies verstattet werden; falls nur die Behältnisseder Mörder so verwahrt werden könnten, dass man gegenihre Entweichung gesichert wäre. Es ist, aus Gründen, diesich tiefer unten zeigen werden, zu wünschen, dass es der-gleichen Gesellschaften gebe.)",
+    "terms_used": [
+      "دولت",
+      "حق",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00890",
@@ -14223,8 +14289,13 @@
     "work": "FSW3",
     "edition_ref": "S. 278",
     "de": "Was ist nun mit denen zu thun, welche absolut ausge-schlossen werden vom Staate, es sey ohne vorläufige Probeder Besserung, weil sie Mörder sind, oder weil sie sich dieserProbe nicht unterwerfen wollten, oder es sey nach mislunge-ner Probe? Dies ist bei weitem die wichtigste Untersuchungin der Theorie der Strafen. Wir hoffen durch sie einer MengeVerwirrungen ein Ende zu machen; und werden nicht, wie esgebräuchlich ist, bloss sagen, sondern erweisen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون با کسانی که به‌طور مطلق از دولت طرد می‌شوند چه باید کرد، خواه بدون آزمون مقدماتیِ اصلاح باشد، زیرا آن‌ها قاتل هستند، یا به این دلیل که نمی‌خواستند تن به این آزمون بدهند، یا پس از آزمونی شکست‌خورده بوده است؟ این امر به مراتب مهم‌ترین پژوهش در نظریه‌ی مجازات‌هاست. ما امیدواریم که از طریق آن به انبوهی از اغتشاشات پایان دهیم؛ و چنان‌که رسم است، صرفاً سخن نخواهیم گفت، بلکه اثبات خواهیم کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was ist nun mit denen zu thun, welche absolut ausge-schlossen werden vom Staate, es sey ohne vorläufige Probeder Besserung, weil sie Mörder sind, oder weil sie sich dieserProbe nicht unterwerfen wollten, oder es sey nach mislunge-ner Probe? Dies ist bei weitem die wichtigste Untersuchungin der Theorie der Strafen. Wir hoffen durch sie einer MengeVerwirrungen ein Ende zu machen; und werden nicht, wie esgebräuchlich ist, bloss sagen, sondern erweisen.",
+    "terms_used": [
+      "دولت"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00891",
