@@ -14303,8 +14303,15 @@
     "work": "FSW3",
     "edition_ref": "S. 278",
     "de": "a. Die Erklärung der Rechtslosigkeit ist das Höchste, wasder Staat, als solcher, gegen irgend ein vernünftiges Wesenverfügen kann. Denn der Staat ist Staat für jeden Einzelnendurch den Vertrag. Er kann nichts weiter thun, als den Ver-trag für aufgehoben erklären. Beide, der Staat und der Ein-zelne, sind von nun an, da es, ohne diesen Vertrag, gar keinRechtsverhältniss für sie giebt, einander gar nichts mehr; siesind ohne alles Verhältniss, sie sind für einander vernichtet.Was der Staat darüber hinaus noch thut, dazu hat er ausdem Vertrage kein Recht, und, da es ausser demselben garkein positives, bestimmtes und bestimmbares Recht giebt, über-haupt kein Recht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. اعلان بی‌حقوقی، والاترین فرمانی است که دولت، در مقام دولت، می‌تواند علیه هر موجود عقلانی صادر کند؛ زیرا دولت به‌واسطهٔ قرارداد است که برای هر فردْ دولت است. او نمی‌تواند کاری بیش از این انجام دهد که قرارداد را رفع‌شده اعلام کند. هر دو، یعنی دولت و فرد، از این پس برای یکدیگر ابداً هیچ نیستند، زیرا بدون این قرارداد، هیچ رابطهٔ حقوقی میان آنان وجود ندارد؛ آنان عاری از هر رابطه‌ای هستند، آنان برای یکدیگر معدوم گشته‌اند. آنچه دولت فراتر از این انجام دهد، از حیث قرارداد، هیچ حقی برای آن ندارد، و از آنجا که خارج از قرارداد، اصلاً هیچ حق ایجابی، معین و تعیین‌پذیری وجود ندارد، اساساً هیچ حقی برای آن ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "a. Die Erklärung der Rechtslosigkeit ist das Höchste, wasder Staat, als solcher, gegen irgend ein vernünftiges Wesenverfügen kann. Denn der Staat ist Staat für jeden Einzelnendurch den Vertrag. Er kann nichts weiter thun, als den Ver-trag für aufgehoben erklären. Beide, der Staat und der Ein-zelne, sind von nun an, da es, ohne diesen Vertrag, gar keinRechtsverhältniss für sie giebt, einander gar nichts mehr; siesind ohne alles Verhältniss, sie sind für einander vernichtet.Was der Staat darüber hinaus noch thut, dazu hat er ausdem Vertrage kein Recht, und, da es ausser demselben garkein positives, bestimmtes und bestimmbares Recht giebt, über-haupt kein Recht.",
+    "terms_used": [
+      "عقل",
+      "رفع",
+      "حق"
+    ],
+    "review_notes": "اصلاح «فی‌نفسه» (an sich) به «در مقام دولت» برای عبارت «als solcher»."
   },
   {
     "id": "FSW3-p00892",
@@ -14312,8 +14319,14 @@
     "work": "FSW3",
     "edition_ref": "S. 278",
     "de": "b. Was aber erfolgt denn aus der Erklärung der Rechts-losigkeit? Die völlig willkürliche Behandlung des Verurtheilten:nicht, dass man ein Recht dazu habe, sondern, dass auch keinRecht dagegen ist; also der Verurtheilte wird erklärt für eine 122 nach Principien der Wissenschaftslehre. 279 Sache, für ein Stück Vieh. — Man kann nicht sagen: ich habein Beziehung auf das Thier (aber wohl in Beziehung auf dieübrigen Bürger im Staate) ein Recht, dieses Thier zu schlach-ten; aber ebensowenig: ich habe das Recht nicht. Es ist hierüberhaupt vom Rechte gar nicht die Frage, sondern vom phy-sischen Vermögen. Von dem bloss negativen Satze: es giebtkeinen Grund dagegen, ist noch sehr weit zu dem positiven:es giebt einen Grund dafür. — So verhält es sich mit demaus dem Staate absolut Ausgeschlossenen. Es lässt sich garkein Grund aus dem (äusseren) Rechte anführen, warum ihnnicht der erste der beste, dem es einfällt, ergreifen, willkür-lich martern und tödten sollte; aber auch keiner dafür.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. اما از اعلانِ بی‌حقوقی چه نتیجه‌ای حاصل می‌شود؟ رفتارِ کاملاً دل‌بخواهی با محکوم: نه به این معنا که کسی حقی برای این کار داشته باشد، بلکه از این حیث که هیچ حقی نیز علیه آن وجود ندارد؛ بنابراین محکومْ یک شیء، و یک رأس دام اعلان می‌شود. — نمی‌توان گفت: من در نسبت با حیوان (اما آری در نسبت با سایر شهروندان در دولت) حق دارم این حیوان را ذبح کنم؛ اما به همان اندازه نیز نمی‌توان گفت: من چنین حقی ندارم. در اینجا اساساً سخن از حق در میان نیست، بلکه سخن از قوهٔ جسمانی است. از این قضیهٔ صرفاً سلبی که: «هیچ دلیلی علیه آن وجود ندارد»، راه بسیار درازی است تا این قضیهٔ ایجابی که: «دلیلی به سود آن وجود دارد». — در مورد کسی که به‌طور مطلق از دولت طرد شده است نیز وضع بر همین منوال است. هیچ دلیلی از منظر حقِ (بیرونی) نمی‌توان اقامه کرد مبنی بر اینکه چرا نخستین کسی که از راه می‌رسد و به ذهنش خطور می‌کند، نباید او را بگیرد، خودسرانه شکنجه دهد و به قتل برساند؛ اما هیچ دلیلی نیز به نفع آن نمی‌توان اقامه کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "b. Was aber erfolgt denn aus der Erklärung der Rechts-losigkeit? Die völlig willkürliche Behandlung des Verurtheilten:nicht, dass man ein Recht dazu habe, sondern, dass auch keinRecht dagegen ist; also der Verurtheilte wird erklärt für eine 122 nach Prinzipien der Wissenschaftslehre. 279 Sache, für ein Stück Vieh. — Man kann nicht sagen: ich habein Beziehung auf das Thier (aber wohl in Beziehung auf dieübrigen Bürger im Staate) ein Recht, dieses Thier zu schlach-ten; aber ebensowenig: ich habe das Recht nicht. Es ist hierüberhaupt vom Rechte gar nicht die Frage, sondern vom phy-sischen Vermögen. Von dem bloss negativen Satze: es giebtkeinen Grund dagegen, ist noch sehr weit zu dem positiven:es giebt einen Grund dafür. — So verhält es sich mit demaus dem Staate absolut Ausgeschlossenen. Es lässt sich garkein Grund aus dem (äusseren) Rechte anführen, warum ihnnicht der erste der beste, dem es einfällt, ergreifen, willkür-lich martern und tödten sollte; aber auch keiner dafür.",
+    "terms_used": [
+      "قوه",
+      "حق"
+    ],
+    "review_notes": "تأیید شد؛ کاربرد اصطلاحات قوه (Vermögen) و حق (Recht) دقیق و متن روان است."
   },
   {
     "id": "FSW3-p00893",
@@ -14321,8 +14334,13 @@
     "work": "FSW3",
     "edition_ref": "S. 279",
     "de": "c. Wird es jemand thun, und wenn es doch einer thäte:was würde erfolgen? Eine Ahndung des Staates nicht, dennder Verurtheilte hat kein Recht; aber die Verachtung allerMenschen, die Ehrlosigkeit. Wer ein Thier zur Lust martert,oder ohne den Zweck eines Vortheils tödtet, wird verachtet,als ein unmenschlicher Barbar geflohen und verabscheut, unddas mit Recht. Wie vielmehr der sich an einem Wesen, dasdoch immer menschliches Angesicht trägt, so verginge. Manunterlässt es sonach nicht wegen eines Rechts des Anderen,sondern aus Achtung gegen sich selbst und seine Mitmenschen.(Von der moralischen Ansicht dieser That ist hier noch garnicht die Rede, sondern lediglich von ihren Folgen in der Ge-sellschaft.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. آیا کسی چنین کاری خواهد کرد، و اگر احیاناً کسی مرتکب آن شود: چه رخ خواهد داد؟ بازخواست و کیفری از جانب دولت در کار نخواهد بود، زیرا محکوم هیچ حقی ندارد؛ اما تحقیرِ همهٔ انسان‌ها و بی‌آبرویی دامنگیرش خواهد شد. کسی که حیوانی را برای هوس شکنجه دهد، یا بدون غایتِ منفعتی آن را بکشد، تحقیر می‌شود، و از او همچون بربری ناانسان دوری جسته و مورد انزجار قرار می‌گیرد، و این به‌حق است. تا چه رسد به کسی که در حقِ موجودی که دست‌کم همواره چهره‌ای انسانی دارد، چنین جرمی مرتکب شود. بنابراین، انسان نه به سبب حقی متعلق به دیگری، بلکه از سرِ احترام به خویشتن و همنوعانش از این کار خودداری می‌ورزد. (در اینجا ابداً سخن از نگرش اخلاقی به این کنش در میان نیست، بلکه صرفاً از پیامدهای آن در جامعه سخن می‌رود.)",
+    "status": "ai_reviewed",
+    "de_normalized": "c. Wird es jemand thun, und wenn es doch einer thäte:was würde erfolgen? Eine Ahndung des Staates nicht, dennder Verurtheilte hat kein Recht; aber die Verachtung allerMenschen, die Ehrlosigkeit. Wer ein Thier zur Lust martert,oder ohne den Zweck eines Vortheils tödtet, wird verachtet,als ein unmenschlicher Barbar geflohen und verabscheut, unddas mit Recht. Wie vielmehr der sich an einem Wesen, dasdoch immer menschliches Angesicht trägt, so verginge. Manunterlässt es sonach nicht wegen eines Rechts des Anderen,sondern aus Achtung gegen sich selbst und seine Mitmenschen.(Von der moralischen Ansicht dieser That ist hier noch garnicht die Rede, sondern lediglich von ihren Folgen in der Ge-sellschaft.)",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "اصلاح خطای ترجمه در واژه Barbar (که به غلط «بربریتی» ترجمه شده بود) به «بربری ناانسان/نامردم»."
   },
   {
     "id": "FSW3-p00894",
@@ -14330,8 +14348,13 @@
     "work": "FSW3",
     "edition_ref": "S. 279",
     "de": "d. Wie verhält es sich in dieser Rücksicht mit dem Staate?Zuvörderst ist der Staat in Beziehung auf den Verurtheiltengar nicht mehr Staat, er ist ihm nichts mehr. Dann — alleAbbüssungen gründen sich auf einen gegenseitigen Vertrag.Der Staat hat von seiner Seite das Recht, diese Busse aufzu-legen; der Uebertreter des Gesetzes von der seinigen dasRecht, zu verlangen, dass man ihn nicht härter bestrafe. DieAusschliessung aber gründet sich nicht auf den Bürgervertrag,sondern umgekehrt auf die Nullität desselben. Ueber diesehinaus sind beide Parteien einander nichts mehr, und wennder Staat den Verbrecher tödtet, so thut er das nicht alsStaat, sondern als stärkere physische Macht, als blosse Natur- 280 Grundlage des Naturrechts 123 gewalt. — Der Staat hat die gleichen Gründe, die Tödtung zuunterlassen, welche die Privatperson hat; nicht das Recht desRechtslosen, der keines hat, sondern die Achtung vor sichselbst, vor seinen Bürgern und vor anderen Staaten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "د. در این خصوص، وضعِ دولت چگونه است؟ در درجهٔ اول، دولت در نسبت با محکوم دیگر ابداً دولت نیست، او برای محکوم دیگر هیچ نیست. سپس — تمامیِ ادای تاوان‌ها بر پایه‌ای از یک قرارداد دوجانبه استوارند. دولت از جانب خود این حق را دارد که این تاوان را وضع کند؛ و متجاوز از قانون نیز از جانب خویش این حق را دارد که مطالبه کند به مجازاتی سخت‌تر محکوم نشود. اما طرد، مبتنی بر قرارداد شهروندی نیست، بلکه برعکس، بر بطلان آن مبتنی است. فراتر از این بطلان، دو طرف برای یکدیگر دیگر هیچ نیستند، و اگر دولتْ مجرم را به قتل برساند، این کار را نه به‌مثابهٔ دولت، بلکه به‌مثابهٔ قدرتی جسمانی و نیرومندتر، به‌مثابهٔ نیروی محضِ طبیعت انجام می‌دهد. — دولت همان دلایلی را برای خودداری از قتل در اختیار دارد که شخصِ خصوصی داراست؛ نه حقِ شخصِ بی‌حقوق، که فاقد هرگونه حقی است، بلکه احترام به خویشتن، به شهروندان خود و به سایر دولت‌ها.",
+    "status": "ai_reviewed",
+    "de_normalized": "d. Wie verhält es sich in dieser Rücksicht mit dem Staate?Zuvörderst ist der Staat in Beziehung auf den Verurtheiltengar nicht mehr Staat, er ist ihm nichts mehr. Dann — alleAbbüssungen gründen sich auf einen gegenseitigen Vertrag.Der Staat hat von seiner Seite das Recht, diese Busse aufzu-legen; der Uebertreter des Gesetzes von der seinigen dasRecht, zu verlangen, dass man ihn nicht härter bestrafe. DieAusschliessung aber gründet sich nicht auf den Bürgervertrag,sondern umgekehrt auf die Nullität desselben. Ueber diesehinaus sind beide Parteien einander nichts mehr, und wennder Staat den Verbrecher tödtet, so thut er das nicht alsStaat, sondern als stärkere physische Macht, als blosse Natur- 280 Grundlage des Naturrechts 123 gewalt. — Der Staat hat die gleichen Gründe, die Tödtung zuunterlassen, welche die Privatperson hat; nicht das Recht desRechtslosen, der keines hat, sondern die Achtung vor sichselbst, vor seinen Bürgern und vor anderen Staaten.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00895",
@@ -14339,8 +14362,11 @@
     "work": "FSW3",
     "edition_ref": "S. 280",
     "de": "Doch giebt es einen möglichen Grund, der den Staat be-wegen kann, den Verbrecher zu tödten; der, dass er sich nurauf diese Weise vor ihm schützen könne. Da gar kein Grunddagegen ist, so entscheidet dieser dafür. Der Verbrecher istdann ein schädliches Thier, das niedergeschossen, ein aus-reissender Strom, der gedämmt wird, kurz, eine Naturgewalt,die durch Naturgewalt vom Staate abgetrieben wird. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، دلیلی محتمل وجود دارد که می‌تواند دولت را برانگیزد تا مجرم را به قتل برساند؛ این دلیل که دولت تنها از این طریق می‌تواند از خود در برابر او محافظت کند. از آنجا که هیچ دلیلی علیه آن در دست نیست، این دلیل، حکم به نفع آن صادر می‌کند. در این حالت، مجرم حیوانی زیان‌رسان است که با گلوله از پای درمی‌آید، سیلی طغیان‌گر است که سدّی در برابرش کشیده می‌شود؛ خلاصه، نیرویی از طبیعت است که با نیروی طبیعت از دولت پس رانده می‌شود. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch giebt es einen möglichen Grund, der den Staat be-wegen kann, den Verbrecher zu tödten; der, dass er sich nurauf diese Weise vor ihm schützen könne. Da gar kein Grunddagegen ist, so entscheidet dieser dafür. Der Verbrecher istdann ein schädliches Thier, das niedergeschossen, ein aus-reissender Strom, der gedämmt wird, kurz, eine Naturgewalt,die durch Naturgewalt vom Staate abgetrieben wird. —",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00896",
@@ -14348,8 +14374,14 @@
     "work": "FSW3",
     "edition_ref": "S. 280",
     "de": "Sein Tod ist gar nicht Strafe, sondern nur Sicherungs-mittel. Dies giebt uns die ganze Theorie der Todesstrafen.Der Staat als solcher, als Richter, tödtet nicht, er hebt blossden Vertrag auf, und dies ist seine öffentliche Handlung. Wenner hintennach noch tödtet, so geschieht dies nicht durch dierichterliche Gewalt, sondern es geschieht durch die Polizei.Der Gerichtete ist für die Gesetzgebung vernichtet, er fällt derPolizei anheim. Es geschieht nicht zufolge eines positivenRechtes, sondern aus Noth. Was nur die Noth entschuldigt,ist nichts Ehrenvolles; es muss daher, wie alles Unehrbareund doch Nothwendige, mit Scham und in Geheim geschehen. —Werde der Missethäter im Gefängnisse erdrosselt, oder ent-hauptet! Durch Zerreissung des Vertrags (der durch das Bre-chen des Stabes sehr passend bezeichnet wird) ist er schonbürgerlich todt, und aus dem Andenken der Bürger vernich-tet. Was mit dem physischen Menschen vorgenommen werde,geht den Bürger nichts weiter an. Dass keiner getödtet werdendürfe vor Aufhebung des Bürgervertrags, versteht sich ohnedies.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مرگ او به‌هیچ‌وجه مجازات نیست، بلکه صرفاً ابزارِ تأمین امنیت است. این امر کل نظریهٔ مجازات‌های مرگ را به ما عرضه می‌دارد. دولت در مقام خویش، یعنی در مقام قاضی، به قتل نمی‌رساند، بلکه صرفاً قرارداد را رفع می‌کند، و این کنشِ علنیِ اوست. اگر دولت پس از آن دست به قتل بزند، این کار از جانب قوهٔ قضاییه انجام نمی‌گیرد، بلکه توسط پلیس به انجام می‌رسد. فردِ داوری‌شده برای قانون‌گذاری معدوم است، او به چنگال پلیس می‌افتد. این امر نه برآمده از یک حقِ ایجابی، بلکه از سرِ ضرورت و اضطرار رخ می‌دهد. آنچه را که تنها ضرورت توجیه می‌کند، شرافتی در خود ندارد؛ از این رو باید، همچون هر امر ناشریف و در عین حال ضروری، با شرم و در نهان صورت پذیرد. — بگذار فرد بدکار در زندان خفه شود یا گردن زده شود! با گسستنِ قرارداد (که با شکستنِ عصا به شایستگی تمثیل می‌شود)، او پیشاپیش از حیث مدنی مرده است، و از یاد و خاطرهٔ شهروندان محو گشته است. اینکه با انسان جسمانی چه رفتاری صورت گیرد، دیگر ربطی به شهروند ندارد. این نکته که هیچ‌کس نباید پیش از رفعِ قراردادِ شهروندی کشته شود، خودبه‌خود روشن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sein Tod ist gar nicht Strafe, sondern nur Sicherungs-mittel. Dies giebt uns die ganze Theorie der Todesstrafen.Der Staat als solcher, als Richter, tödtet nicht, er hebt blossden Vertrag auf, und dies ist seine öffentliche Handlung. Wenner hintennach noch tödtet, so geschieht dies nicht durch dierichterliche Gewalt, sondern es geschieht durch die Polizei.Der Gerichtete ist für die Gesetzgebung vernichtet, er fällt derPolizei anheim. Es geschieht nicht zufolge eines positivenRechtes, sondern aus Noth. Was nur die Noth entschuldigt,ist nichts Ehrenvolles; es muss daher, wie alles Unehrbareund doch Nothwendige, mit Scham und in Geheim geschehen. —Werde der Missethäter im Gefängnisse erdrosselt, oder ent-hauptet! Durch Zerreissung des Vertrags (der durch das Bre-chen des Stabes sehr passend bezeichnet wird) ist er schonbürgerlich todt, und aus dem Andenken der Bürger vernich-tet. Was mit dem physischen Menschen vorgenommen werde,geht den Bürger nichts weiter an. Dass keiner getödtet werdendürfe vor Aufhebung des Bürgervertrags, versteht sich ohnedies.",
+    "terms_used": [
+      "رفع",
+      "حق"
+    ],
+    "review_notes": "اصلاح عبارت «دولت به‌مثابهٔ چنین نهادی» به معادل دقیق‌تر و رساتر «دولت در مقام خویش» برای «Der Staat als solcher»؛ حفظ اصطلاح «رفع» برای aufheben."
   },
   {
     "id": "FSW3-p00897",
@@ -14357,8 +14389,13 @@
     "work": "FSW3",
     "edition_ref": "S. 280",
     "de": "(Was kann die Vernunft sagen zu dem Gepränge, das beiHinrichtungen getrieben wird; oder dazu, dass man die Lei-ber der Hingerichteten aufhängt, auf das Rad flicht, u. dgl., —so wie die Wilden die Kopfhäute ihrer erschlagenen Feindeum sich herum aufhängen?)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(عقل در برابر این دبدبه و کبکبه‌ای که هنگام اعدام‌ها برپا می‌شود، یا در برابر اینکه اجسادِ اعدام‌شدگان را می‌آویزند، بر چرخِ شکنجه می‌بندند، و امثال آن، چه می‌تواند بگوید؛ — درست همان‌گونه که وحشی‌ها پوستِ سرِ دشمنان کشته‌شده‌شان را دوروبر خود می‌آویزند؟)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Was kann die Vernunft sagen zu dem Gepränge, das beiHinrichtungen getrieben wird; oder dazu, dass man die Lei-ber der Hingerichteten aufhängt, auf das Rad flicht, u. dgl., —so wie die Wilden die Kopfhäute ihrer erschlagenen Feindeum sich herum aufhängen?)",
+    "terms_used": [
+      "عقل"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00898",
@@ -14366,8 +14403,11 @@
     "work": "FSW3",
     "edition_ref": "S. 280",
     "de": "Der Tod des Verbrechers ist etwas Zufälliges, kann daherim Gesetze gar nicht angekündigt werden; aber die Ausschlies-sung vom Staate wird angekündigt. Es liegt in der Natur der Sache, dass der Tod gar wohl auf sie folgen könne. Darumgeschieht die erstere nothwendig öffentlich zur Erfüllung desGesetzes; aber nur sie. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "مرگِ مجرم امری تصادفی است، از این رو در قانون ابداً نمی‌تواند اعلان شود؛ اما طرد از دولت اعلان می‌گردد. در سرشتِ این امر نهفته است که مرگ می‌تواند کاملاً در پیِ آن بیاید. به همین دلیل، امر نخست [یعنی طرد] برای تحقق قانون، ضرورتاً به‌طور علنی انجام می‌گیرد؛ اما تنها همین امر. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Tod des Verbrechers ist etwas Zufälliges, kann daherim Gesetze gar nicht angekündigt werden; aber die Ausschlies-sung vom Staate wird angekündigt. Es liegt in der Natur der Sache, dass der Tod gar wohl auf sie folgen könne. Darumgeschieht die erstere nothwendig öffentlich zur Erfüllung desGesetzes; aber nur sie. —",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW3-p00899",
@@ -14375,8 +14415,11 @@
     "work": "FSW3",
     "edition_ref": "S. 281",
     "de": "Die Todesstrafen durch Martern schärfen, ist Barbarei. DerStaat wird dann ein wilder, schadenfroher, rachewüthenderFeind, der seinen Feind vorher noch recht quält, damit er denTod fühle (ut mori se sentiat).",
-    "fa": "",
-    "status": "pending"
+    "fa": "تشدیدِ مجازات‌های اعدام از طریقِ شکنجه، بربریت است. دولت در این صورت به دشمنی وحشی، بدخواه و کینه‌توز بدل می‌شود که پیش از آن، دشمنِ خویش را حسابی شکنجه می‌کند تا مرگ را حس کند (ut mori se sentiat).",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Todesstrafen durch Martern schärfen, ist Barbarei. DerStaat wird dann ein wilder, schadenfroher, rachewüthenderFeind, der seinen Feind vorher noch recht quält, damit er denTod fühle (ut mori se sentiat).",
+    "terms_used": [],
+    "review_notes": "تأیید شد؛ بهبود جزئی در روانی نحو فارسی."
   },
   {
     "id": "FSW3-p00900",
@@ -14384,8 +14427,16 @@
     "work": "FSW3",
     "edition_ref": "S. 281",
     "de": "(Es ist zuweilen nöthig, der Vernunft durch ErfahrungenGehör zu verschaffen. Hier ist eine sehr bekannte. In derrömischen Republik wurde dem, der das Leben (im Staate)verwirkt hatte (capitis damnato), das Exilium verstattet. Nurwenn Gefahr von ihm zu befürchten war, wie bei den Mitver-schworenen des Catilina, erlaubten sich die Römer, ihn zutödten; aber nicht öffentlich, sondern im Gefängnisse. Nichtum dieser Hinrichtung willen an sich, sondern weil dabei ge-gen die gesetzliche Form der Process der Verschworenen imSenate entschieden, nicht aber an das Volksgericht gebrachtworden, wurde der Consul Cicero in das Exilium geschickt;und insofern mit vollem Rechte).",
-    "fa": "",
-    "status": "pending"
+    "fa": "(گاه لازم است که از طریقِ تجربه‌ها، برای عقل شنوایی [و گوش شنوا] فراهم آورد. در اینجا نمونه‌ای بسیار شناخته‌شده هست: در جمهوری روم، به کسی که زندگی (در دولت) را باخته بود (capitis damnato)، اجازهٔ تبعید (Exilium) داده می‌شد. رومیان تنها هنگامی به خود اجازه می‌دادند او را به قتل برسانند که از جانبِ او بیمِ خطری در میان بود، همانندِ هم‌پیمانان در توطئهٔ کاتیلینا؛ اما نه به‌طور علنی، بلکه در زندان. کنسول سیسرو نه به‌خاطرِ صِرفِ این اعدام در خود، بلکه از آن رو به تبعید فرستاده شد که در این فقره برخلافِ صورتِ قانونی، دربارهٔ محاکمهٔ توطئه‌گران در سنا تصمیم‌گیری شد، و نه در دادگاه خلق؛ و از این حیث، با حقِ تمام بود).",
+    "status": "ai_reviewed",
+    "de_normalized": "(Es ist zuweilen nöthig, der Vernunft durch ErfahrungenGehör zu verschaffen. Hier ist eine sehr bekannte. In derrömischen Republik wurde dem, der das Leben (im Staate)verwirkt hatte (capitis damnato), das Exilium verstattet. Nurwenn Gefahr von ihm zu befürchten war, wie bei den Mitver-schworenen des Catilina, erlaubten sich die Römer, ihn zutödten; aber nicht öffentlich, sondern im Gefängnisse. Nichtum dieser Hinrichtung willen an sich, sondern weil dabei ge-gen die gesetzliche Form der Process der Verschworenen imSenate entschieden, nicht aber an das Volksgericht gebrachtworden, wurde der Consul Cicero in das Exilium geschickt;und insofern mit vollem Rechte).",
+    "terms_used": [
+      "عقل",
+      "در خود",
+      "صورت",
+      "حق"
+    ],
+    "review_notes": "تطبیق کامل با واژه‌نامه (عقل، صورت، در خود، حق)."
   },
   {
     "id": "FSW3-p00901",
@@ -14393,8 +14444,16 @@
     "work": "FSW3",
     "edition_ref": "S. 281",
     "de": "e. Es ist noch ein Umstand zu bedenken bei der Tödtungdes Verbrechers, welchen wir hier, ohnerachtet es eigentlichkeine juridische Ansicht ist, dennoch nicht übergehen können.Es ist nemlich nach dem Sittengesetz in jedem Falle schlecht-hin verboten, absichtlich zu tödten (nicht etwa das Leben desAnderen um irgend eines durch die Vernunft gebotenen Zweckeswillen nur in Gefahr zu bringen). Jeder Mensch ist anzuse-hen als Mittel zur Beförderung des Vernunftzweckes. Keinerkann den Glauben, dass der Andere, so verderbt er auch ge-genwärtig seyn möge, doch noch gebessert werden könne,aufgeben, ohne seinen eigenen durch die Vernunft ihm alsnothwendig aufgestellten Zweck aufzugeben. Der strenge Be-weis dieser Behauptung wird da, wo er zu fordern ist, ineinem Moralsysteme, geführt werden. Die Privatperson darfsonach nie tödten; eher muss sie ihr eigenes Leben in Gefahrsetzen. So nicht der Staat, hier als Polizeigewalt; der alssolcher gar keine moralische, sondern eine juridische Personist. Der Regent darf allerdings, und er kann in gewissen Fällen moralisch verbunden seyn, seine eigene Person, alsMensch, in Gefahr zu setzen, aber nicht das Leben Anderer,oder gar des Staats, d. i. das Leben, die Sicherheit und dierechtliche Verfassung Aller.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ه‍. هنوز شرایطی دیگر در بابِ به قتل رساندنِ مجرم هست که باید به آن اندیشید، شرایطی که هرچند در اصل دیدگاهی حقوقی نیست، با این حال نمی‌توانیم در اینجا از آن چشم بپوشیم. به بیانِ دقیق‌تر، بر طبقِ قانون اخلاقی، در هر حالتی به قتل رساندنِ عامدانه مطلقاً ممنوع است (نه اینکه جانِ دیگری صِرفاً به‌خاطرِ هدفی که عقل بدان امر کرده است، فقط در معرض خطر قرار گیرد). هر انسانی باید به‌مثابهٔ وسیله‌ای برای پیشبردِ غایتِ عقل نگریسته شود. هیچ‌کس نمی‌تواند این باور را که دیگری، هرچقدر هم که در حال حاضر تباه باشد، باز هم می‌تواند اصلاح شود، فروبگذارد، مگر آنکه غایتِ خویش را که عقل به‌نحوِ ضروری برای او برنهاده است، فروبگذارد. برهانِ اکید بر این مدعا در آنجایی که طلب شود، یعنی در یک نظام اخلاق، اقامه خواهد شد. از این رو، شخصِ خصوصی هرگز مجاز نیست به قتل برساند؛ بلکه باید جانِ خویش را در معرضِ خطر نهد. اما دولت، در اینجا به‌مثابهٔ قدرت پلیسی، چنین نیست؛ زیرا دولت در این مقام، به‌هیچ‌وجه شخصی اخلاقی نبوده، بلکه شخصی حقوقی است. البته زمامدار مجاز است، و چه‌بسا در مواردی معین به‌لحاظِ اخلاقی مکلف باشد که شخصِ خویش را، به‌مثابهٔ یک انسان، در معرض خطر نهد، اما مجاز نیست جانِ دیگران، یا اساساً خودِ دولت، یعنی زندگی، امنیت و نظمِ حقوقیِ همگان را به خطر افکند.",
+    "status": "ai_reviewed",
+    "de_normalized": "e. Es ist noch ein Umstand zu bedenken bei der Tödtungdes Verbrechers, welchen wir hier, ohnerachtet es eigentlichkeine juridische Ansicht ist, dennoch nicht übergehen können.Es ist nemlich nach dem Sittengesetz in jedem Falle schlecht-hin verboten, absichtlich zu tödten (nicht etwa das Leben desAnderen um irgend eines durch die Vernunft gebotenen Zweckeswillen nur in Gefahr zu bringen). Jeder Mensch ist anzuse-hen als Mittel zur Beförderung des Vernunftzweckes. Keinerkann den Glauben, dass der Andere, so verderbt er auch ge-genwärtig seyn möge, doch noch gebessert werden könne,aufgeben, ohne seinen eigenen durch die Vernunft ihm alsnothwendig aufgestellten Zweck aufzugeben. Der strenge Be-weis dieser Behauptung wird da, wo er zu fordern ist, ineinem Moralsysteme, geführt werden. Die Privatperson darfsonach nie tödten; eher muss sie ihr eigenes Leben in Gefahrsetzen. So nicht der Staat, hier als Polizeigewalt; der alssolcher gar keine moralische, sondern eine juridische Personist. Der Regent darf allerdings, und er kann in gewissen Fällen moralisch verbunden seyn, seine eigene Person, alsMensch, in Gefahr zu setzen, aber nicht das Leben Anderer,oder gar des Staats, d. i. das Leben, die Sicherheit und dierechtliche Verfassung Aller.",
+    "terms_used": [
+      "عقل",
+      "باور بی‌واسطه",
+      "نهادن",
+      "حق"
+    ],
+    "review_notes": "اصلاح حشو در معادل Glaube و ترجمه دقیق‌تر rechtliche Verfassung به «نظم حقوقی»."
   },
   {
     "id": "FSW3-p00902",
@@ -14402,8 +14461,11 @@
     "work": "FSW3",
     "edition_ref": "S. 282",
     "de": "f. Die Hinrichtung unverbesserlicher Bösewichter ist daherimmer ein Uebel, obgleich ein nothwendiges, und es ist dahereine Aufgabe für den Staat, sie unnöthig zu machen. — Wassoll nun derselbe mit den verurtheilten Verbrechern thun,wenn er sie nicht tödten soll? Ewige Gefangenschaft ist fürden Staat selbst lästig, und wie könnte er denn die Bürger,als solche, verbinden, die Kosten derselben, die für keinenihrer möglichen Zwecke verwendet werden, da ja keine Bes-serung und Wiederaufnahme in den Staat zu hoffen ist, zutragen? Es bleibt nichts übrig, als ewige Landesverweisung —nicht Deportation; diese ist ein Zuchtmittel, und über die De-portirten behält der Staat die Aufsicht. Ist zu befürchten, dassder Verbrecher wiederkomme, so brandmarke man ihn, so wenigschmerzhaft als möglich; denn der Staat muss nicht das An-sehen eines Quälers haben (wie er sich dasselbe z. B. auchdurch den mit der Landesverweisung verknüpften Staupen-schlag giebt), aber unauslöschlich. Auch dies ist nicht Strafe,sondern Sicherungsmittel und fällt der Polizei anheim.",
-    "fa": "",
-    "status": "pending"
+    "fa": "و. از این رو، اعدامِ بدکارانِ اصلاح‌ناپذیر همواره یک شرّ است، هرچند شری ضروری؛ و بنابراین، غیرضروری ساختنِ آن، تکلیفی برای دولت است. — حال اگر دولت نباید مجرمانِ محکوم‌شده را به قتل برساند، با آنان چه باید بکند؟ حبسِ ابد برای خودِ دولت زحمت و بارِ گران است، و دولت چگونه می‌تواند شهروندان را، در مقامِ شهروند، متعهد سازد هزینه‌های آن را بر دوش کشند، هزینه‌هایی که برای هیچ‌یک از غایاتِ ممکنِ آنان صرف نمی‌شود، چراکه دیگر هیچ امیدی به اصلاح و بازپذیرش در دولت نیست؟ جز نفیِ بلدِ ابدی چیزی باقی نمی‌ماند — نه تبعیدِ کیفری (Deportation)؛ زیرا این دومی یک ابزار تأدیبی است و دولت نظارتِ خویش بر تبعیدشدگان را حفظ می‌کند. اگر بیمِ آن می‌رود که مجرم بازگردد، پس باید بر او داغ نهاد، با کمترین دردِ ممکن؛ چراکه دولت نباید هیئتِ یک شکنجه‌گر را به خود بگیرد (همچنان‌که مثلاً با شلاق‌زدنی که با نفیِ بلد پیوند خورده، چنین هیئتی به خود می‌دهد)، اما این داغ باید پاک‌نشدنی باشد. این نیز مجازات نیست، بلکه وسیله‌ای تأمینی است و بر عهدهٔ پلیس قرار می‌گیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "f. Die Hinrichtung unverbesserlicher Bösewichter ist daherimmer ein Uebel, obgleich ein nothwendiges, und es ist dahereine Aufgabe für den Staat, sie unnöthig zu machen. — Wassoll nun derselbe mit den verurtheilten Verbrechern thun,wenn er sie nicht tödten soll? Ewige Gefangenschaft ist fürden Staat selbst lästig, und wie könnte er denn die Bürger,als solche, verbinden, die Kosten derselben, die für keinenihrer möglichen Zwecke verwendet werden, da ja keine Bes-serung und Wiederaufnahme in den Staat zu hoffen ist, zutragen? Es bleibt nichts übrig, als ewige Landesverweisung —nicht Deportation; diese ist ein Zuchtmittel, und über die De-portirten behält der Staat die Aufsicht. Ist zu befürchten, dassder Verbrecher wiederkomme, so brandmarke man ihn, so wenigschmerzhaft als möglich; denn der Staat muss nicht das An-sehen eines Quälers haben (wie er sich dasselbe z. B. auchdurch den mit der Landesverweisung verknüpften Staupen-schlag giebt), aber unauslöschlich. Auch dies ist nicht Strafe,sondern Sicherungsmittel und fällt der Polizei anheim.",
+    "terms_used": [],
+    "review_notes": "اصلاح خطای ترجمه در unnöthig zu machen (غیرضروری ساختنِ آن به جای ناممکن ساختن)."
   },
   {
     "id": "FSW3-p00903",
@@ -14411,8 +14473,14 @@
     "work": "FSW3",
     "edition_ref": "S. 282",
     "de": "Was soll mit dem so Gebrandmarkten und aus dem StaateGestossenen werden? so fragt nicht der Bürger, sondern derMensch. Ziehe er in eine Wildniss, lebe er unter Thieren;dies ist durch Zufall Menschen begegnet, die keine Verbrecherwaren, und jeder, der in der hier aufgestellten Verfassung dasBrandmal erhält, ist ein unverbesserlicher.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چه بر سرِ کسی که بدین‌سان داغ خورده و از دولت بیرون رانده شده است، خواهد آمد؟ نه شهروند، بلکه انسان است که چنین می‌پرسد. بگذار او به بیابان برود، در میان حیوانات زندگی کند؛ این امر به‌طور تصادفی برای انسان‌هایی نیز پیش آمده است که مجرم نبوده‌اند، و هر آن‌کس که در نظامِ برنهاده در اینجا نشانِ داغ دریافت می‌کند، اصلاح‌ناپذیر است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was soll mit dem so Gebrandmarkten und aus dem StaateGestossenen werden? so fragt nicht der Bürger, sondern derMensch. Ziehe er in eine Wildniss, lebe er unter Thieren;dies ist durch Zufall Menschen begegnet, die keine Verbrecherwaren, und jeder, der in der hier aufgestellten Verfassung dasBrandmal erhält, ist ein unverbesserlicher.",
+    "terms_used": [
+      "شدن",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح ترجمه Verfassung به «نظام» در این بافتار و روانی نحو جملات."
   },
   {
     "id": "FSW3-p00904",
