@@ -14037,8 +14037,13 @@
     "work": "FSW3",
     "edition_ref": "S. 270",
     "de": "Unmittelbar an dem Staate vergeht man sich durch Re-bellion und Hochverrath. Rebellion ist es, wenn man gegendie Gewalt des Staates sich eine Macht zu verschaffen sucht,oder sie sich wirklich verschafft, und mit derselben sich ihrwidersetzt. Hochverrath ist es, wenn man sich der vom Staateselbst verliehenen Macht bedient, um die Zwecke desselben zustören oder zu vernichten; oder auch, wenn man sich deranvertrauten Macht nicht bedient, um diese Zwecke zu beför-dern; sonach des Vertrauens der Nation sich bedient, um ihreAbsichten zu vereiteln. Nichtgebrauch der Gewalt ist der öf-fentlichen Sicherheit ebenso gefährlich, als der Misbrauch der-selben, und daher ebenso strafbar. Ob du dich der verliehe-nen Gewalt selbst zu Gewaltthätigkeiten bedienst, oder ob du durch die Nichtanwendung derselben die Gewaltthätigkeitenanderer verstattest, ist für uns dasselbe. In einem Falle, wiein dem anderen, werden wir unterdrückt. Nachdem jemanddie Gewalt übernommen, rechnet die Nation auf die Ausfüh-rung der Zwecke, für welche sie dieselbe verliehen, und trifftkeine anderweitigen Anstalten. Hätte derselbe den Auftragnur gleich abgelehnt, wozu er das vollkommene Recht hatte,so hätte die Nation einen anderen suchen müssen; aber da-durch, dass er ihn übernahm, und doch nicht vollzieht, machter, soviel an ihm ist, die Vollziehung desselben durch einenanderen unmöglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "مستقیماً از طریق شورش و خیانت بزرگ، نسبت به دولت تعدی می‌شود. شورش زمانی است که فرد در برابر اقتدار دولت درصدد فراهم آوردن قدرتی برای خویشتن برآید، یا آن را واقعاً به دست آورد، و با همان قدرت در برابر آن بایستد. خیانت بزرگ زمانی است که فرد از قدرتی که خود دولت به وی تفویض کرده است، برای برهم‌زدن یا نابود ساختن مقاصد آن استفاده کند؛ یا همچنین، هرگاه از قدرت سپرده‌شده برای پیشبرد این مقاصد استفاده نکند؛ و بدین‌سان، از اعتماد ملت برای ناکام ساختن نیات آن بهره جوید. عدم‌استفاده از قدرت درست به همان اندازهٔ سوءاستفاده از آن، برای امنیت عمومی خطرناک، و از این رو به همان میزان درخور مجازات است. خواه تو از قدرت تفویض‌شده، خود برای اعمال خشونت استفاده کنی، یا از طریق به کار نبستن آن، خشونت‌ورزی دیگران را روا بداری، برای ما یکسان است. در یک حالت، همانند حالت دیگر، ما سرکوب می‌شویم. پس از آنکه شخصی قدرت را بر عهده گرفت، ملت بر اجرای مقاصدی که به خاطرشان قدرت را تفویض نموده است حساب باز می‌کند، و هیچ تدبیر دیگری نمی‌اندیشد. اگر او همان ابتدا این مأموریت را رد کرده بود، که حق تام آن را نیز داشت، ملت ناچار می‌شد شخص دیگری را بجوید؛ اما از این طریق که او آن را بر عهده گرفت و با این حال به انجام نمی‌رساند، تا آنجا که به او مربوط است، اجرای آن را توسط دیگری ناممکن می‌سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Unmittelbar an dem Staate vergeht man sich durch Re-bellion und Hochverrath. Rebellion ist es, wenn man gegendie Gewalt des Staates sich eine Macht zu verschaffen sucht,oder sie sich wirklich verschafft, und mit derselben sich ihrwidersetzt. Hochverrath ist es, wenn man sich der vom Staateselbst verliehenen Macht bedient, um die Zwecke desselben zustören oder zu vernichten; oder auch, wenn man sich deranvertrauten Macht nicht bedient, um diese Zwecke zu beför-dern; sonach des Vertrauens der Nation sich bedient, um ihreAbsichten zu vereiteln. Nichtgebrauch der Gewalt ist der öf-fentlichen Sicherheit ebenso gefährlich, als der Misbrauch der-selben, und daher ebenso strafbar. Ob du dich der verliehe-nen Gewalt selbst zu Gewaltthätigkeiten bedienst, oder ob du durch die Nichtanwendung derselben die Gewaltthätigkeitenanderer verstattest, ist für uns dasselbe. In einem Falle, wiein dem anderen, werden wir unterdrückt. Nachdem jemanddie Gewalt übernommen, rechnet die Nation auf die Ausfüh-rung der Zwecke, für welche sie dieselbe verliehen, und trifftkeine anderweitigen Anstalten. Hätte derselbe den Auftragnur gleich abgelehnt, wozu er das vollkommene Recht hatte,so hätte die Nation einen anderen suchen müssen; aber da-durch, dass er ihn übernahm, und doch nicht vollzieht, machter, soviel an ihm ist, die Vollziehung desselben durch einenanderen unmöglich.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "بهبود سلاست و تطبیق اصطلاحات؛ واژه Recht در عبارت «حق تام» تثبیت شد."
   },
   {
     "id": "FSW3-p00874",
@@ -14046,8 +14051,11 @@
     "work": "FSW3",
     "edition_ref": "S. 271",
     "de": "Rebelliren können nur Privatpersonen; des Hochverrathssind nur die Theilhaber der öffentlichen Gewalt fähig.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تنها اشخاص خصوصی می‌توانند دست به شورش بزنند؛ و تنها سهیم‌شدگان در قدرت عمومی قادر به خیانت بزرگ هستند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Rebelliren können nur Privatpersonen; des Hochverrathssind nur die Teilhaber der öffentlichen Gewalt fähig.",
+    "terms_used": [],
+    "review_notes": "تأیید شد؛ بهبود جزئی در پیوند جملات."
   },
   {
     "id": "FSW3-p00875",
@@ -14055,8 +14063,11 @@
     "work": "FSW3",
     "edition_ref": "S. 271",
     "de": "IV. Alle die bisher aufgestellten Arten der Vergehungqualificiren sich zur absoluten Ausschliessung vom Staate;darum, weil die einzige Art der Abbüssung, die wir bis jetztkennen, die des gleichen Verlustes, nicht stattfindet. — Esbleibt immer die Frage, ob es nicht noch ein anderes Abbüs-sungsmittel, als den gleichen Verlust geben möge. Wäre dies,so wäre aus den obigen Gründen dieses Mittel, da wo es an-wendbar ist, statt der absoluten Ausschliessung vom Staats-bürgervertrage einzuführen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چهارم. تمامی انواع بزه‌هایی که تاکنون برشمرده شد، مستوجب اخراج مطلق از دولت هستند؛ از این رو که تنها گونهٔ تاوان‌دهی که تا بدین‌جا می‌شناسیم، یعنی تحمل ضرر متقابل، تحقق نمی‌یابد. — همواره این پرسش باقی می‌ماند که آیا ممکن نیست وسیلهٔ تاوان‌دهی دیگری غیر از ضرر متقابل وجود داشته باشد؟ اگر چنین می‌بود، بر پایهٔ دلایل یادشده، این وسیله می‌بایست در هر جا که قابل اِعمال است، به جای اخراج مطلق از پیمان شهروندی به کار گرفته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "IV. Alle die bisher aufgestellten Arten der Vergehungqualificiren sich zur absoluten Ausschliessung vom Staate;darum, weil die einzige Art der Abbüssung, die wir bis jetztkennen, die des gleichen Verlustes, nicht stattfindet. — Esbleibt immer die Frage, ob es nicht noch ein anderes Abbüs-sungsmittel, als den gleichen Verlust geben möge. Wäre dies,so wäre aus den obigen Gründen dieses Mittel, da wo es an-wendbar ist, statt der absoluten Ausschliessung vom Staats-bürgervertrage einzuführen.",
+    "terms_used": [],
+    "review_notes": "روان‌سازی تعابیر و اصلاح نحو شرطی و قیاسی."
   },
   {
     "id": "FSW3-p00876",
@@ -14064,8 +14075,14 @@
     "work": "FSW3",
     "edition_ref": "S. 271",
     "de": "Zuvörderst der Arme, der aus Eigennutz etwas entwendet,und nichts hat, um zu ersetzen, wenn das Entwendete nichtmehr vorhanden ist, und die Strafe zu entrichten; soll dennwirklich mit der Strafe der Ausschliessung gegen ihn verfah-ren werden? Es findet eine Auskunft statt, durch die ihm dieWohlthat des Gesetzes zu Theil werden kann. Er hat einEigenthum an seinen Kräften, und muss den Ersatz sowohl,als die Strafe abarbeiten; es versteht sich, sogleich, dehn eheabgearbeitet ist, ist er nicht Bürger; wie denn, da durch jedesVergehen der Strenge nach das Bürgerrecht verwirkt wird,dies bei allen Strafen stattfindet. Nur nach Vollziehung derStrafe ist der Verurtheilte wieder Bürger. Ferner muss dieseArbeit nothwendig unter der Aufsicht des Staates geschehen.Er verliert also bis nach erlittener Strafe seine Freiheit. —(Die Strafe des Arbeitshauses, welches vom Zucht- und Bes- serungshause, wovon tiefer unten, wohl zu unterscheiden ist.)Theils wird auf diese Weise dem Gesetze des gleichen Ver-lustes genug gethan; theils ist die Strafe von der Art, dassman, wenn nur die Polizei so eingerichtet ist, dass die Ver-borgenheit des Verbrechers nicht zu hoffen sey, wohl daraufrechnen kann, es werde jeder durch die Androhung derselbenvom Vergehen zurückgehalten werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست، بینوایی که از سرِ خودخواهی چیزی را می‌رباید، و در صورتی که مال ربوده‌شده دیگر موجود نباشد، چیزی ندارد تا غرامت بپردازد و تاوان را ادا کند؛ آیا واقعاً باید در برابر او مجازات اخراج را به کار بست؟ چاره‌ای وجود دارد که از طریق آن، عنایت قانون می‌تواند شامل حال او گردد. او مالکیتی بر قوای خویش دارد، و باید هم غرامت و هم مجازات را با کار کردن ادا کند؛ بدیهی است بی‌درنگ، زیرا پیش از آنکه با کار کردن تاوان را ادا کند، شهروند نیست؛ همان‌گونه که چون از طریق هر بزه‌ای بنا بر دقتِ نظر، حق شهروندی سلب می‌شود، این امر در تمامی مجازات‌ها جاری است. تنها پس از اجرای مجازات است که محکوم دوباره شهروند خواهد بود. افزون بر این، این کار لزوماً باید تحت نظارت دولت انجام گیرد. بنابراین، او تا پس از سپری کردنِ مجازات، آزادیِ خویش را از دست می‌دهد. — (مجازات دارالعمل، که باید به دقت از دارالتأدیب و دارالاصلاح تمییز داده شود، که در ادامه از آن سخن خواهد رفت.) از سویی، بدین طریق حقِ قانونِ ضررِ متقابل ادا می‌شود؛ و از سوی دیگر، مجازات از گونه‌ای است که اگر نظمیه چنان سامان یافته باشد که هیچ امیدی به پنهان ماندن بزهکار نرود، به راستی می‌توان روی این حساب کرد که هر فردی با تهدید به آن، از بزه بازداشته خواهد شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst der Arme, der aus Eigennutz etwas entwendet,und nichts hat, um zu ersetzen, wenn das Entwendete nichtmehr vorhanden ist, und die Strafe zu entrichten; soll dennwirklich mit der Strafe der Ausschliessung gegen ihn verfah-ren werden? Es findet eine Auskunft statt, durch die ihm dieWohlthat des Gesetzes zu Teil werden kann. Er hat einEigenthum an seinen Kräften, und muss den Ersatz sowohl,als die Strafe abarbeiten; es versteht sich, sogleich, dehn eheabgearbeitet ist, ist er nicht Bürger; wie denn, da durch jedesVergehen der Strenge nach das Bürgerrecht verwirkt wird,dies bei allen Strafen stattfindet. Nur nach Vollziehung derStrafe ist der Verurtheilte wieder Bürger. Ferner muss dieseArbeit nothwendig unter der Aufsicht des Staates geschehen.Er verliert also bis nach erlittener Strafe seine Freiheit. —(Die Strafe des Arbeitshauses, welches vom Zucht- und Bes- serungshause, wovon tiefer unten, wohl zu unterscheiden ist.)Teils wird auf diese Weise dem Gesetze des gleichen Ver-lustes genug gethan; theils ist die Strafe von der Art, dassman, wenn nur die Polizei so eingerichtet ist, dass die Ver-borgenheit des Verbrechers nicht zu hoffen sey, wohl daraufrechnen kann, es werde jeder durch die Androhung derselbenvom Vergehen zurückgehalten werden.",
+    "terms_used": [
+      "حق",
+      "آزادی"
+    ],
+    "review_notes": "تطبیق Freiheit به «آزادی»، Bürgerrecht به «حق شهروندی»، و روان‌سازی نحو عبارات."
   },
   {
     "id": "FSW3-p00877",
@@ -14073,8 +14090,13 @@
     "work": "FSW3",
     "edition_ref": "S. 272",
     "de": "Formaliter böser Wille, oder ein unmittelbares Staatsver-brechen, machen es schlechterdings unmöglich, dass bei sei-nen gegenwärtigen Gesinnungen der Verbrecher länger in derGesellschaft geduldet werde. Gegen ihn ist die Strafe derAusschliessung schlechterdings nothwendig, und durch dasRechtsgesetz, sowie durch den Zweck des Staates, schon aus-gesprochen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اراده‌ای که از حیث صوری شرور است، یا بزهِ مستقیم علیه دولت، به نحو مطلق ناممکن می‌سازد که با چنین طرز تفکری، بزهکار بیش از این در جامعه تحمل شود. در برابر او، مجازات اخراج به‌طور مطلق ضروری است، و از جانبِ قانونِ حق، و همچنین از طریق غایتِ دولت، پیشاپیش مقرر گشته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Formaliter böser Wille, oder ein unmittelbares Staatsver-brechen, machen es schlechterdings unmöglich, dass bei sei-nen gegenwärtigen Gesinnungen der Verbrecher länger in derGesellschaft geduldet werde. Gegen ihn ist die Strafe derAusschliessung schlechterdings nothwendig, und durch dasRechtsgesetz, sowie durch den Zweck des Staates, schon aus-gesprochen.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "اصلاح Formaliter böser Wille به «اراده‌ای که از حیث صوری شرور است»؛ ترجمه Rechtsgesetz به «قانون حق» و Gesinnungen به «طرز تفکر»."
   },
   {
     "id": "FSW3-p00878",
@@ -14082,8 +14104,14 @@
     "work": "FSW3",
     "edition_ref": "S. 272",
     "de": "Aber es ist nicht schlechterdings nothwendig, dass derVerbrecher in diesen Gesinnungen verharre. Es ist sonachwohl möglich, dass ein zweiter Vertrag über die Abbüssung,der für die Gegenwart ohne allen Zweifel für rechtlich zu er-kennenden Ausschliessung errichtet werde, des Inhaltes: Alleversprechen allen, ihnen Gelegenheit zu geben, sich des Le-bens in der Gesellschaft wieder fähig zu machen, wenn siedesselben für die Gegenwart unfähig befunden werden; und,was in diesem Vertrage mit liegt, sie nach erfolgter Besse-rung wieder unter sich aufzunehmen. — Ein solcher Vertragist willkürlich und wohlthätig: aber er kommt allen zu statten,und der Verbrecher erhält sonach durch ihn ein Recht aufden Versuch der Besserung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این امر به نحو مطلق ضروری نیست که بزهکار در این طرز تفکر باقی بماند. بنابراین کاملاً ممکن است که پیمان دومی در باب تاوان‌دهیِ آن اخراجی که برای زمان حاضر بی هیچ شکی برحق دانسته شده است، منعقد گردد، با این مضمون که: همگان به همگان وعده می‌دهند که به آنان فرصت دهند تا بار دیگر خود را مستعد زندگی در جامعه سازند، هرگاه آنان برای زمان حاضر نامستعد تشخیص داده شده باشند؛ و آنچه در این پیمان نیز نهفته است، اینکه پس از حاصل شدن اصلاح، بار دیگر آنان را در میان خود پذیرا شوند. — چنین پیمانی اختیاری و احسان‌بخش است: اما به سود همگان تمام می‌شود، و بزهکار بدین‌سان از طریق آن، به حقی برای تلاش در جهت اصلاح دست می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber es ist nicht schlechterdings nothwendig, dass derVerbrecher in diesen Gesinnungen verharre. Es ist sonachwohl möglich, dass ein zweiter Vertrag über die Abbüssung,der für die Gegenwart ohne allen Zweifel für rechtlich zu er-kennenden Ausschliessung errichtet werde, des Inhaltes: Alleversprechen allen, ihnen Gelegenheit zu geben, sich des Le-bens in der Gesellschaft wieder fähig zu machen, wenn siedesselben für die Gegenwart unfähig befunden werden; und,was in diesem Vertrage mit liegt, sie nach erfolgter Besse-rung wieder unter sich aufzunehmen. — Ein solcher Vertragist willkürlich und wohlthätig: aber er kommt allen zu statten,und der Verbrecher erhält sonach durch ihn ein Recht aufden Versuch der Besserung.",
+    "terms_used": [
+      "حق",
+      "محتوا (مضمون)"
+    ],
+    "review_notes": "تطبیق واژه‌نامه برای Inhalt به «مضمون»، Recht به «حق» و تدقیق Gesinnungen."
   },
   {
     "id": "FSW3-p00879",
@@ -14091,8 +14119,13 @@
     "work": "FSW3",
     "edition_ref": "S. 272",
     "de": "Zuvörderst, die Strafe, welche diesem Vertrage zufolgeaufgelegt wird, ist eine Abbüssung der gänzlichen Ausschlies-sung, also eine Rechtswohlthat für den Verbrecher. Aberman kann auf sein Recht Verzicht thun; und es steht bei je-dem, was er für Wohlthat halten wolle, und was nicht: erkündigt sich dadurch selbst an, als einen unverbesserlichenBösewicht, der die Zucht verschmäht, und ist ohne weiteresauszustossen. Man glaube nicht, dass dadurch ein Weg eröff-net werde, um der Strafe zu entgehen, und dass durch dieVerstattung dieser Wahl der Zweck des Gesetzes, vom Ver- 413 nach Principien der Wissenschaftslehre. 273 brechen abzuschrecken, vereitelt werde. Wenn der Staat ver-nünftig, und auch die benachbarten Staaten vernünftig einge-richtet sind, so ist die Ausschliessung vom Staate das schreck-lichste Schicksal, welches dem Menschen begegnen kann, wiesich dies unten näher zeigen wird; und es ist nicht zu er-warten, dass jemand sie wähle, oder, bei der Versuchung zumVerbrechen sich damit beruhige, dass er, falls sein Verge-hen entdeckt werden sollte, sie wählen werde. — (Es ist diesauch bei der Strafe des gleichen Verlustes anzumerken, dassder Schuldige sich ihr frei unterwerfen müsse, da sie gleich-falls eine Rechtswohlthat ist. Aber es ist in diesem Falle garnicht anzunehmen, dass jemand den Verlust des Ganzen, dermit der Ausschliessung unmittelbar verknüpft ist, für den Ver-lust eines Theiles wählen werde.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست، مجازاتی که به موجب این پیمان مقرر می‌شود، تاوان‌دهیِ اخراج کامل است، و بنابراین یک احسانِ حق برای بزهکار به شمار می‌رود. اما شخص می‌تواند از حقِ خود صرف‌نظر کند؛ و اختیار با هر کسی است که چه چیزی را احسان بداند و چه چیزی را نداند: او بدین طریق خود اعلام می‌دارد که شروری اصلاح‌ناپذیر است که تأدیب را خوار می‌شمارد، و باید بی‌درنگ بیرون رانده شود. نباید چنین پنداشت که از این طریق راهی برای فرار از مجازات گشوده می‌شود، و اینکه با روا داشتن این گزینش، غایت قانون مبنی بر بازداشتن از بزه ناکام می‌گردد. اگر دولت عقلانی، و دولت‌های همسایه نیز عقلانی سامان یافته باشند، اخراج از دولت هولناک‌ترین سرنوشتی است که می‌تواند برای انسان رقم بخورد، همان‌گونه که این امر در ادامه به تفصیل روشن خواهد شد؛ و انتظار نمی‌رود که کسی آن را برگزیند، یا هنگام وسوسه به بزه، با این اندیشه خود را تسکین دهد که اگر بزه‌اش کشف شود، آن را برخواهد گزید. — (این نکته در مورد مجازات ضرر متقابل نیز باید تذکر داده شود، که شخص گناهکار باید خود را آزادانه تسلیم آن سازد، چرا که آن نیز به همان نحو یک احسانِ حق است. اما در این مورد اصلاً نمی‌توان فرض کرد که کسی از دست دادن کل را، که مستقیماً با اخراج پیوند دارد، به از دست دادن یک جزء ترجیح دهد و برگزیند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst, die Strafe, welche diesem Vertrage zufolgeaufgelegt wird, ist eine Abbüssung der gänzlichen Ausschlies-sung, also eine Rechtswohlthat für den Verbrecher. Aberman kann auf sein Recht Verzicht thun; und es steht bei je-dem, was er für Wohlthat halten wolle, und was nicht: erkündigt sich dadurch selbst an, als einen unverbesserlichenBösewicht, der die Zucht verschmäht, und ist ohne weiteresauszustossen. Man glaube nicht, dass dadurch ein Weg eröff-net werde, um der Strafe zu entgehen, und dass durch dieVerstattung dieser Wahl der Zweck des Gesetzes, vom Ver- 413 nach Prinzipien der Wissenschaftslehre. 273 brechen abzuschrecken, vereitelt werde. Wenn der Staat ver-nünftig, und auch die benachbarten Staaten vernünftig einge-richtet sind, so ist die Ausschliessung vom Staate das schreck-lichste Schicksal, welches dem Menschen begegnen kann, wiesich dies unten näher zeigen wird; und es ist nicht zu er-warten, dass jemand sie wähle, oder, bei der Versuchung zumVerbrechen sich damit beruhige, dass er, falls sein Verge-hen entdeckt werden sollte, sie wählen werde. — (Es ist diesauch bei der Strafe des gleichen Verlustes anzumerken, dassder Schuldige sich ihr frei unterwerfen müsse, da sie gleich-falls eine Rechtswohlthat ist. Aber es ist in diesem Falle garnicht anzunehmen, dass jemand den Verlust des Ganzen, dermit der Ausschliessung unmittelbar verknüpft ist, für den Ver-lust eines Teiles wählen werde.)",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "حذف سرصفحه نفوذکرده در آلمانی متن اصلی (Wissenschaftslehre)، تثبیت Rechtswohlthat به «احسانِ حق» و Recht به «حق»."
   },
   {
     "id": "FSW3-p00880",
