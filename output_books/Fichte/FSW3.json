@@ -15101,8 +15101,14 @@
     "work": "FSW3",
     "edition_ref": "S. 302",
     "de": "Warum will man denn die Bürger heimlich beobachten?Damit sie sich nicht für beobachtet halten. Und warum sol-len sie denn dies nicht? Damit sie unbefangen ihre Gedankenüber die Regierung und ihre Pläne gegen sie entdecken, und ihre eigenen Verräther werden; oder, was sie sonst von ver-heimlichten gesetzwidrigen Handlungen wissen, an den Taggeben. Das erstere ist nur nöthig da, wo die Regierung unddie Unterthanen im unaufhörlichen Kriege leben, die letzterenungerechterweise unterdrückt sind, und nach Kriegsrecht ihreFreiheit wieder zu erlangen streben; das letztere nur da, wodie Polizei im Ganzen nicht wachsam genug ist, dass irgendetwas vor ihr hat heimlich gehalten werden können. Beidesfindet in dem hier beschriebenen Staate nicht statt. — DerPariser Polizeilieutenant, der seinen Auflaurern Uniform hattegeben wollen, wurde zum Gelächter eines verdorbenen Vol-kes, und rettete durch diese Unbedeutsamkeit sein Leben.Meiner Meinung nach, zeigte er gesunden unverdorbenen Sinn.In dem hier beschriebenen Staate können die PolizeibeamtenUniform haben. Sie sind nicht weniger die ehrwürdigen Zeu-gen der Unschuld, als sie die Ankläger des Verbrechens sind.Wie könnte die Unsträflichkeit das Auge der Aufsicht scheuenund hassen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "پس چرا می‌خواهند شهروندان را پنهانی زیر نظر بگیرند؟ برای اینکه خود را تحت‌نظر ندانند. و چرا اصلاً نباید خود را تحت‌نظر بدانند؟ تا آزادانه و بی‌پروا اندیشه‌های خویش را دربارهٔ حکومت و نقشه‌های خود بر ضد آن برملا سازند، و خیانت‌کار به خویشتن گردند؛ یا آنچه را از اعمال قانون‌شکنانهٔ پنهان‌شده می‌دانند، آشکار کنند. مورد نخست تنها در جایی ضروری است که حکومت و رعایا در جنگی بی‌پایان به سر ببرند، رعایا به ناحق سرکوب شده باشند، و بر پایهٔ حقِ جنگ در تلاش باشند تا آزادی خویش را بازپس گیرند؛ مورد دوم نیز تنها در جایی لازم است که پلیس در کل آن‌چنان هوشیار نباشد، به گونه‌ای که چیزی توانسته باشد از چشم آن پنهان بماند. هیچ‌یک از این دو در دولتی که در اینجا توصیف شده است رخ نمی‌دهد. — نایب‌پلیس پاریس، که می‌خواست به مأمورانِ در کمینِ خود یونیفرم بدهد، مایهٔ ریشخند مردمی فاسد شد، و با همین کارِ ناچیز جان خود را نجات بخشید. به باور من، او فهمی سالم و فاسدنشده نشان داد. در دولتی که در اینجا توصیف شد مأموران پلیس می‌توانند یونیفرم داشته باشند. آنان همان اندازه که دادستان‌های جنایت‌اند، شاهدان شریفِ بی‌گناهی نیز هستند. چگونه پاک‌دامنی و بی‌گناهی می‌تواند از چشمِ نظارت بهراسد و از آن بیزار باشد؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Warum will man denn die Bürger heimlich beobachten?Damit sie sich nicht für beobachtet halten. Und warum sol-len sie denn dies nicht? Damit sie unbefangen ihre Gedankenüber die Regierung und ihre Pläne gegen sie entdecken, und ihre eigenen Verräther werden; oder, was sie sonst von ver-heimlichten gesetzwidrigen Handlungen wissen, an den Taggeben. Das erstere ist nur nöthig da, wo die Regierung unddie Unterthanen im unaufhörlichen Kriege leben, die letzterenungerechterweise unterdrückt sind, und nach Kriegsrecht ihreFreiheit wieder zu erlangen streben; das letztere nur da, wodie Polizei im Ganzen nicht wachsam genug ist, dass irgendetwas vor ihr hat heimlich gehalten werden können. Beidesfindet in dem hier beschriebenen Staate nicht statt. — DerPariser Polizeilieutenant, der seinen Auflaurern Uniform hattegeben wollen, wurde zum Gelächter eines verdorbenen Vol-kes, und rettete durch diese Unbedeutsamkeit sein Leben.Meiner Meinung nach, zeigte er gesunden unverdorbenen Sinn.In dem hier beschriebenen Staate können die PolizeibeamtenUniform haben. Sie sind nicht weniger die ehrwürdigen Zeu-gen der Unschuld, als sie die Ankläger des Verbrechens sind.Wie könnte die Unsträflichkeit das Auge der Aufsicht scheuenund hassen?",
+    "terms_used": [
+      "Recht",
+      "Streben"
+    ],
+    "review_notes": "اصلاح ساختار بند فرعی انتهای جمله و بهبود روانی عبارت‌های پایانی؛ حفظ «حق» برای Recht و «تلاش» برای streben."
   },
   {
     "id": "FSW3-p00944",
@@ -15110,8 +15116,15 @@
     "work": "FSW3",
     "edition_ref": "S. 304",
     "de": "Gerade so, wie oben die Nothwendigkeit der Existenz meh-rerer vernünftiger Wesen neben einander, und die Beziehungderselben auf eine Sinnenwelt erst abgeleitet werden musste,um für die Anwendung des Rechtsbegriffes einen Gegenstandzu haben; ebenso müssen wir hier mit der Natur der Ehe unserst bekanntmachen, und das zwar durch eine Deduction,um den Rechtsbegriff darauf mit Verstand anwenden zu kön-nen. Ebensowenig, als vernünftige sinnliche Wesen, und eineSinnenwelt für sie, erst durch den Rechtsbegriff zu Standekommen, ebensowenig kommt die Ehe erst durch ihn zu Stande.Die Ehe ist gar nicht bloss eine juridische Gesellschaft, wieetwa der Staat; sie ist eine natürliche und moralische Ge-sellschaft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "درست همان‌گونه که در بالا ضرورتِ وجودِ چندین موجودِ عاقل در کنار یکدیگر، و نسبتِ آن‌ها با یک جهانِ حسی نخست می‌بایست استنتاج می‌شد تا موضوعی برای کاربستِ مفهومِ حق به دست آید؛ به همین سان در اینجا نیز نخست باید خود را با سرشتِ ازدواج آشنا سازیم، آن هم از طریق یک استنتاج، تا بتوانیم مفهومِ حق را با فاهمه بر آن به کار ببندیم. همان‌گونه که موجوداتِ عاقلِ حسی، و جهانی حسی برای آنان، نخست به واسطهٔ مفهومِ حق پدید نمی‌آیند، ازدواج نیز به‌هیچ‌وجه نخست از طریق آن پدید نمی‌آید. ازدواج اصلاً صرفاً یک جامعهٔ حقوقی نیست، آن‌گونه که مثلاً دولت هست؛ بلکه جامعه‌ای طبیعی و اخلاقی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Gerade so, wie oben die Nothwendigkeit der Existenz meh-rerer vernünftiger Wesen neben einander, und die Beziehungderselben auf eine Sinnenwelt erst abgeleitet werden musste,um für die Anwendung des Rechtsbegriffes einen Gegenstandzu haben; ebenso müssen wir hier mit der Natur der Ehe unserst bekanntmachen, und das zwar durch eine Deduction,um den Rechtsbegriff darauf mit Verstand anwenden zu kön-nen. Ebensowenig, als vernünftige sinnliche Wesen, und eineSinnenwelt für sie, erst durch den Rechtsbegriff zu Standekommen, ebensowenig kommt die Ehe erst durch ihn zu Stande.Die Ehe ist gar nicht bloss eine juridische Gesellschaft, wieetwa der Staat; sie ist eine natürliche und moralische Ge-sellschaft.",
+    "terms_used": [
+      "Existenz",
+      "Recht",
+      "Verstand"
+    ],
+    "review_notes": "تأیید شد؛ دقت در تمایز فاهمه (Verstand) و حق (Recht) و وجود (Existenz)."
   },
   {
     "id": "FSW3-p00945",
@@ -15119,8 +15132,13 @@
     "work": "FSW3",
     "edition_ref": "S. 304",
     "de": "Die folgende Deduction ist sonach nicht juridisch; abersie ist in einer Rechtslehre nothwendig, um eine Einsicht indie hinterher aufzustellenden juridischen Sätze zu erhalten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین استنتاج پیشِ رو حقوقی نیست؛ اما در یک آموزهٔ حق ضروری است تا بینشی نسبت به قضایای حقوقی حاصل آید که پس از این اقامه خواهند شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die folgende Deduction ist sonach nicht juridisch; abersie ist in einer Rechtslehre nothwendig, um eine Einsicht indie hinterher aufzustellenden juridischen Sätze zu erhalten.",
+    "terms_used": [
+      "Recht"
+    ],
+    "review_notes": "تأیید شد؛ معادل دقیق Rechtslehre (آموزهٔ حق)."
   },
   {
     "id": "FSW3-p00946",
@@ -15128,8 +15146,14 @@
     "work": "FSW3",
     "edition_ref": "S. 305",
     "de": "Die Natur hat ihren Zweck der Fortpflanzung des Men-schengeschlechtes auf einen Naturtrieb in zwei besonderenGeschlechtern gegründet, der nur um sein selbst willen da zuseyn, und auf nichts auszugehen scheint, als auf seine eigeneBefriedigung. Er ist selbst Zweck unserer Natur, ohnerachteter nur Mittel ist für die Natur überhaupt. Indess die Men-schen auf nichts ausgehen, als diesen Trieb zu befriedigen,wird durch die natürlichen Folgen dieser Befriedigung ohneweiteres Zuthun des Menschen der Naturzweck erreicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "طبیعت غایتِ خویش را مبنی بر بازتولیدِ نوعِ بشر، بر سائقی طبیعی در دو جنسِ متمایز بنیاد نهاده است؛ سائقی که به نظر می‌رسد تنها به خاطر خودش هست، و به هیچ چیزی جز ارضایِ خویش گرایش ندارد. این سائق خود غایتِ طبیعتِ ماست، هرچند برای طبیعت به طور کلی صرفاً یک ابزار است. در حالی که انسان‌ها در پی هیچ چیز نیستند مگر ارضای این سائق، از طریق پی‌آمدهای طبیعیِ این ارضا و بدون هیچ اقدامِ افزون‌تری از سوی انسان، غایتِ طبیعت حاصل می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Natur hat ihren Zweck der Fortpflanzung des Men-schengeschlechtes auf einen Naturtrieb in zwei besonderenGeschlechtern gegründet, der nur um sein selbst willen da zuseyn, und auf nichts auszugehen scheint, als auf seine eigeneBefriedigung. Er ist selbst Zweck unserer Natur, ohnerachteter nur Mittel ist für die Natur überhaupt. Indess die Men-schen auf nichts ausgehen, als diesen Trieb zu befriedigen,wird durch die natürlichen Folgen dieser Befriedigung ohneweiteres Zuthun des Menschen der Naturzweck erreicht.",
+    "terms_used": [
+      "Trieb",
+      "Sein"
+    ],
+    "review_notes": "تأیید کاربرد «سائق طبیعی» برای Naturtrieb و تصحیح لحن عبارات."
   },
   {
     "id": "FSW3-p00947",
@@ -15137,8 +15161,13 @@
     "work": "FSW3",
     "edition_ref": "S. 305",
     "de": "Hinterher freilich kann der Mensch durch Erfahrung undAbstraction lernen, dass dieses der Naturzweck sey, und durchsittliche Veredelung bei der Befriedigung des Triebes sich diesen Zweck vorsetzen. Aber vor der Erfahrung vorher, undin seinem natürlichen Zustande, hat er diesen Zweck nicht,sondern die blosse Befriedigung des Triebes ist letzter Zweck;und so musste es seyn, wenn der Naturzweck sicher erreichtwerden sollte. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "البته پس از آن، انسان می‌تواند از طریق تجربه و انتزاع بیاموزد که غایتِ طبیعت این است، و با پالایشِ اخلاقی در هنگام ارضایِ سائق، این غایت را پیش روی خود بنهد. اما پیش از تجربه، و در وضعیت طبیعی خویش، او این غایت را ندارد، بلکه صرفِ ارضایِ سائقْ غایتِ واپسین است؛ و اگر قرار بود غایتِ طبیعت به طور حتم حاصل شود، می‌بایست چنین می‌بود. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Hinterher freilich kann der Mensch durch Erfahrung undAbstraction lernen, dass dieses der Naturzweck sey, und durchsittliche Veredelung bei der Befriedigung des Triebes sich diesen Zweck vorsetzen. Aber vor der Erfahrung vorher, undin seinem natürlichen Zustande, hat er diesen Zweck nicht,sondern die blosse Befriedigung des Triebes ist letzter Zweck;und so musste es seyn, wenn der Naturzweck sicher erreichtwerden sollte. —",
+    "terms_used": [
+      "Trieb"
+    ],
+    "review_notes": "حذف واژه زائد «عینی» از «پالایش اخلاقی» و یکدست‌سازی معادل سائق."
   },
   {
     "id": "FSW3-p00948",
@@ -15146,8 +15175,13 @@
     "work": "FSW3",
     "edition_ref": "S. 305",
     "de": "(Den Grund, warum die Natur zwei verschiedene Ge-schlechter absondern musste, durch deren Vereinigung alleindie Fortpflanzung der Gattung möglich sey, will ich hier nurkurz angeben; da diese Untersuchung nicht eigentlich hierhergehört.",
-    "fa": "",
-    "status": "pending"
+    "fa": "(دلیلِ این را که چرا طبیعت می‌بایست دو جنسِ متمایز را جدا سازد، که تنها از طریق یگانگیِ آن‌ها بازتولیدِ نوع ممکن است، در اینجا تنها به کوتاهی بیان خواهم کرد؛ زیرا این پژوهش در واقع به اینجا تعلق ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "(Den Grund, warum die Natur zwei verschiedene Ge-schlechter absondern musste, durch deren Vereinigung alleindie Fortpflanzung der Gattung möglich sey, will ich hier nurkurz angeben; da diese Untersuchung nicht eigentlich hierhergehört.",
+    "terms_used": [
+      "Grund"
+    ],
+    "review_notes": "اصلاح Grund به «دلیل» در این بافتار نحوی."
   },
   {
     "id": "FSW3-p00949",
@@ -15155,8 +15189,15 @@
     "work": "FSW3",
     "edition_ref": "S. 305",
     "de": "Die Bildung eines Wesens seiner Art ist die letzte Stufeder bildenden Kraft in der organischen Natur, und diese Kraftwirkt nothwendig stets, wenn die Bedingungen ihrer Wirk-samkeit gegeben sind. Wären sie nun immer gegeben, sowürde in der Natur ein beständiges Uebergehen in andereGestalten, nie aber ein Bestehen derselben Gestalt, ein ewigesWerden, und niemals ein Seyn stattfinden; und da nichtsda wäre, das übergehen könnte, auch nicht einmal einUebergehen möglich seyn; ein undenkbarer, und in sich selbstwidersprechender Gedanke. (Es ist derselbe Zustand, den ichoben [S. 208. unten] den Streit des Seyns und Nichtseynsnannte.) So ist keine Natur möglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "شکل‌گیریِ موجودی هم‌نوعِ خویش، واپسین مرتبه از نیروی شکل‌دهنده در طبیعت اندام‌وار است، و این نیرو هرگاه شرایطِ کارآمدی‌اش مهیا باشد، ضرورتاً پیوسته عمل می‌کند. اکنون اگر این شرایط همواره مهیا می‌بودند، در طبیعت گذاری مداوم به صورت‌های دیگر رخ می‌داد، اما هرگز پایاییِ همان صورت، شدنی ابدی، و هرگز یک هستی رخ نمی‌داد؛ و از آنجا که هیچ چیزی وجود نمی‌داشت که بتواند گذار کند، حتی گذار نیز ممکن نمی‌بود؛ اندیشه‌ای نااندیشیدنی و در خود متناقض. (این همان وضعیتی است که در بالا [ص ۲۰۸، ذیل] آن را نزاعِ هستی و نیستی نامیدم). بدین ترتیب هیچ طبیعتی ممکن نیست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Bildung eines Wesens seiner Art ist die letzte Stufeder bildenden Kraft in der organischen Natur, und diese Kraftwirkt nothwendig stets, wenn die Bedingungen ihrer Wirk-samkeit gegeben sind. Wären sie nun immer gegeben, sowürde in der Natur ein beständiges Uebergehen in andereGestalten, nie aber ein Bestehen derselben Gestalt, ein ewigesWerden, und niemals ein Sein stattfinden; und da nichtsda wäre, das übergehen könnte, auch nicht einmal einUebergehen möglich seyn; ein undenkbarer, und in sich selbstwidersprechender Gedanke. (Es ist derselbe Zustand, den ichoben [S. 208. unten] den Streit des Seins und Nichtseynsnannte.) So ist keine Natur möglich.",
+    "terms_used": [
+      "Werden",
+      "Sein",
+      "Nichts"
+    ],
+    "review_notes": "تأیید کاربرد دقیق هستی (Sein)، نیستی (Nichtsein/Nichts) و شدن (Werden) طبق واژه‌نامه."
   },
   {
     "id": "FSW3-p00950",
@@ -15164,8 +15205,14 @@
     "work": "FSW3",
     "edition_ref": "S. 305",
     "de": "Sollte sie möglich seyn, so musste die Gattung noch eine 306 Grundlage des Naturrechts 160 andere organische Existenz haben, ausser der als Gattung;doch aber auch als Gattung da seyn, um sich fortpflanzen zukönnen. Dies war nur dadurch möglich, dass die die Gattungbildende Kraft vertheilt, gleichsam in zwei absolut zusammen-gehörende, und nur in ihrer Vereinigung ein sich fortpflan-zendes Ganzes ausmachende Hälften zerrissen würde. In die-ser Theilung bildet jene Kraft nur das Individuum. Die Indi-viduen, vereinigt, und inwiefern sie vereinigt werden können,sind erst, und bilden erst die Gattung; denn seyn und bildenist in der organischen Natur Eins. Das Individuum bestehtlediglich als Tendenz, die Gattung zu bilden. So allein kamRuhe und Stillstand der Kraft, und mit der Ruhe Gestalt indie organische Natur; und sie ward so erst Natur; darum gehtdieses Gesetz der Absonderung der zwei bildenden Geschlech-ter nothwendig durch die ganze organische Natur.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر قرار بود طبیعت ممکن باشد، نوع می‌بایست علاوه بر وجودِ خود به عنوانِ نوع، وجودی اندام‌وار از گونه‌ای دیگر نیز داشته باشد؛ با این حال، می‌بایست به منزلهٔ نوع نیز حضور داشته باشد تا بتواند به بازتولید خویش بپردازد. این امر تنها از این طریق ممکن بود که نیروی صورت‌بخشِ نوع تقسیم گردد، و گویی به دو نیمه پاره شود که مطلقاً به یکدیگر تعلق دارند و تنها در یگانگی‌شان کلیتی بازتولیدکننده را تشکیل می‌دهند. در این تقسیم، آن نیرو تنها فرد را شکل می‌دهد. افراد، در حالتِ متحد و تا آنجا که می‌توانند متحد شوند، تازه هستی می‌یابند و تازه نوع را شکل می‌دهند؛ زیرا در طبیعت اندام‌وار، هستی و شکل‌دادنْ یکی است. فرد صرفاً به منزلهٔ گرایشی برای شکل‌دادن به نوع دوام می‌آورد. تنها از این طریق بود که آرامش و سکونِ نیرو، و به همراه آرامش، صورت به طبیعت اندام‌وار وارد شد؛ و طبیعت تنها بدین‌سان طبیعت گردید؛ از این رو این قانونِ جداسازیِ دو جنسِ شکل‌دهنده ضرورتاً در سراسر طبیعتِ اندام‌وار جاری است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Sollte sie möglich seyn, so musste die Gattung noch eine 306 Grundlage des Naturrechts 160 andere organische Existenz haben, ausser der als Gattung;doch aber auch als Gattung da seyn, um sich fortpflanzen zukönnen. Dies war nur dadurch möglich, dass die die Gattungbildende Kraft vertheilt, gleichsam in zwei absolut zusammen-gehörende, und nur in ihrer Vereinigung ein sich fortpflan-zendes Ganzes ausmachende Hälften zerrissen würde. In die-ser Teilung bildet jene Kraft nur das Individuum. Die Indi-viduen, vereinigt, und inwiefern sie vereinigt werden können,sind erst, und bilden erst die Gattung; denn seyn und bildenist in der organischen Natur Eins. Das Individuum bestehtlediglich als Tendenz, die Gattung zu bilden. So allein kamRuhe und Stillstand der Kraft, und mit der Ruhe Gestalt indie organische Natur; und sie ward so erst Natur; darum gehtdieses Gesetz der Absonderung der zwei bildenden Geschlech-ter nothwendig durch die ganze organische Natur.)",
+    "terms_used": [
+      "Existenz",
+      "Sein"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی «sind erst, und bilden erst» به «تازه هستی می‌یابند و تازه نوع را شکل می‌دهند»؛ حذف سرصفحه مزاحم متن آلمانی و حفظ انطباق واژگان هستی و وجود."
   },
   {
     "id": "FSW3-p00951",
