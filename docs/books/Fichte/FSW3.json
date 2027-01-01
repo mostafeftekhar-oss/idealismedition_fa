@@ -15340,8 +15340,14 @@
     "work": "FSW3",
     "edition_ref": "S. 309",
     "de": "2) Der Mann kann, ohne seine Würde aufzugeben, sichden Geschlechtstrieb gestehen, und die Befriedigung desselbensuchen; ich meine ursprünglich. Wer in der Verbindung miteinem liebenden Weibe diese Befriedigung allein sich nochzum Zwecke machen könnte, wäre ein roher Mensch: wovondie Gründe sich tiefer unten zeigen werden. Das Weib kannsich diesen Trieb nicht gestehen. Der Mann kann freien; dasWeib nicht. Es wäre die höchste Geringschätzung ihrer selbst,wenn sie es thäte. Eine abschlägige Antwort, die der Mannerhielte, sagt nichts weiter, als: ich will mich dir nicht unter-werfen; und dies lässt sich ertragen. Eine abschlägige Ant-wort, die das Weib erhielte, würde heissen: ich will die durchdich schon geschehene Unterwerfung nicht annehmen; welchesohne Zweifel unerträglich ist. — Raisonnement aus dem Rechts-begriffe thut es hier nicht; und wenn einige Weiber meinen,sie müssten ebensowohl das Recht haben, auf die Heirath zugehen, als die Männer, so kann man sie fragen: wer ihnendenn dieses Recht streitig mache, und warum sie denn sonachdesselben sich nicht bedienen? Es ist dies gerade so, als obuntersucht würde, ob der Mensch nicht ebensowohl das Rechthabe, zu fliegen, wie der Vogel. Lassen wir lieber die Fragevom Rechte solange ruhen, bis einer wirklich fliegt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) مرد می‌تواند، بدون اینکه از کرامتِ خود دست بکشد، به سائقِ جنسیِ خود اعتراف کند و در پیِ ارضایِ آن برآید؛ منظورم به نحوِ اصیل است. کسی که در پیوند با زنی عاشق، بتواند صرفاً ارضایِ مزبور را همچنان به عنوانِ غایتِ خود قرار دهد، انسانی خشن خواهد بود: دلایلِ این امر در پایین‌تر نشان داده خواهد شد. زن نمی‌تواند به این سائق اعتراف کند. مرد می‌تواند خواستگاری کند؛ زن نمی‌تواند. اگر او چنین کاری کند، این بالاترین میزانِ تحقیرِ خویشتن خواهد بود. پاسخِ منفی‌ای که مرد دریافت می‌کند، چیزی بیش از این نمی‌گوید که: من نمی‌خواهم تسلیمِ تو شوم؛ و این امر قابلِ تحمل است. پاسخِ منفی‌ای که زن دریافت می‌کند، معنایش این خواهد بود: من تسلیمی را که پیش‌تر از سویِ تو رخ داده است نمی‌پذیرم؛ که بدونِ شک غیرقابلِ تحمل است. — استدلال از مفاهیمِ حقوقی در اینجا کاری از پیش نمی‌برد؛ و اگر برخی از زنان گمان می‌کنند که آن‌ها نیز به همان اندازهٔ مردان باید حق داشته باشند که پیش‌قدمِ ازدواج شوند، می‌توان از آن‌ها پرسید: پس چه کسی این حق را از آن‌ها سلب می‌کند، و چرا پس آن‌ها از آن استفاده نمی‌کنند؟ این دقیقاً درست مانندِ آن است که بررسی شود آیا انسان به همان اندازهٔ پرنده حق دارد که پرواز کند. بیایید ترجیحاً مسئلهٔ حق را تا زمانی نامعلوم رها کنیم که کسی واقعاً پرواز کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Der Mann kann, ohne seine Würde aufzugeben, sichden Geschlechtstrieb gestehen, und die Befriedigung desselbensuchen; ich meine ursprünglich. Wer in der Verbindung miteinem liebenden Weibe diese Befriedigung allein sich nochzum Zwecke machen könnte, wäre ein roher Mensch: wovondie Gründe sich tiefer unten zeigen werden. Das Weib kannsich diesen Trieb nicht gestehen. Der Mann kann freien; dasWeib nicht. Es wäre die höchste Geringschätzung ihrer selbst,wenn sie es thäte. Eine abschlägige Antwort, die der Mannerhielte, sagt nichts weiter, als: ich will mich dir nicht unter-werfen; und dies lässt sich ertragen. Eine abschlägige Ant-wort, die das Weib erhielte, würde heissen: ich will die durchdich schon geschehene Unterwerfung nicht annehmen; welchesohne Zweifel unerträglich ist. — Raisonnement aus dem Rechts-begriffe thut es hier nicht; und wenn einige Weiber meinen,sie müssten ebensowohl das Recht haben, auf die Heirath zugehen, als die Männer, so kann man sie fragen: wer ihnendenn dieses Recht streitig mache, und warum sie denn sonachdesselben sich nicht bedienen? Es ist dies gerade so, als obuntersucht würde, ob der Mensch nicht ebensowohl das Rechthabe, zu fliegen, wie der Vogel. Lassen wir lieber die Fragevom Rechte solange ruhen, bis einer wirklich fliegt.",
+    "terms_used": [
+      "سائق",
+      "حق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00959",
@@ -15349,8 +15355,13 @@
     "work": "FSW3",
     "edition_ref": "S. 309",
     "de": "Auf diese einzige Verschiedenheit gründet sich der ganzeübrige Unterschied der beiden Geschlechter. Aus diesem Na-turgesetze des Weibes entsteht die weibliche Schamhaftigkeit,die in dieser Art dem männlichen Geschlechte nicht zukommt.Rohe Männer prahlen sogar mit Ausübung der Wollust; aberbei der schrecklichsten Sittenlosigkeit, in welche das zweiteGeschlecht mehrmals versunken und dadurch das Verderbender Männer bei weitem übertroffen hat, hat man nie gehört,dass die Weiber dies gethan hätten; selbst die Prostituirte ge-steht lieber, dass sie ihr schändliches Gewerbe aus Gewinn-sucht, als dass sie es aus Wollust treibe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بر اساسِ همین یک تمایز است که تمامِ مابقیِ تفاوتِ میانِ دو جنس بنیاد می‌نهد. از این قانونِ طبیعیِ زن است که حجبِ زنانه پدید می‌آید، که به این نحو مختصِ جنسِ مردانه نیست. مردانِ خشن حتی به اِعمالِ شهوت مباهات می‌کنند؛ اما با وجودِ هولناک‌ترین بی‌اخلاقی‌ای که جنسِ دوم چندین بار در آن فروغلتیده و از این طریق تباهیِ مردان را به مراتب پشت سر گذاشته است، هرگز شنیده نشده است که زنان چنین کاری کرده باشند؛ حتی زنِ تن‌فروش ترجیح می‌دهد اعتراف کند که پیشهٔ شرم‌آورِ خود را به خاطرِ سودجویی انجام می‌دهد تا اینکه اعتراف کند آن را از روی شهوت می‌راند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf diese einzige Verschiedenheit gründet sich der ganzeübrige Unterschied der beiden Geschlechter. Aus diesem Na-turgesetze des Weibes entsteht die weibliche Schamhaftigkeit,die in dieser Art dem männlichen Geschlechte nicht zukommt.Rohe Männer prahlen sogar mit Ausübung der Wollust; aberbei der schrecklichsten Sittenlosigkeit, in welche das zweiteGeschlecht mehrmals versunken und dadurch das Verderbender Männer bei weitem übertroffen hat, hat man nie gehört,dass die Weiber dies gethan hätten; selbst die Prostituirte ge-steht lieber, dass sie ihr schändliches Gewerbe aus Gewinn-sucht, als dass sie es aus Wollust treibe.",
+    "terms_used": [
+      "تمایز"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00960",
@@ -15358,8 +15369,14 @@
     "work": "FSW3",
     "edition_ref": "S. 310",
     "de": "Das Weib kann sich nicht gestehen, dass sie sich hingebe— und da in dem vernünftigen Wesen etwas nur insofern ist,inwiefern es sich desselben bewusst wird — das Weib kannüberhaupt sich nicht hingeben der Geschlechtslust, um ihreneigenen Trieb zu befriedigen; und da sie sich denn doch zu-folge eines Triebes hingeben muss, kann dieser Trieb keinanderer seyn, als der, den Mann zu befriedigen. Sie wird indieser Handlung Mittel für den Zweck eines Anderen; weil sieihr eigener Zweck nicht seyn konnte, ohne ihren Endzweck,die Würde der Vernunft, aufzugeben. Sie behauptet ihreWürde, ohnerachtet sie Mittel wird, dadurch, dass sie sichfreiwillig, zufolge eines edlen Naturtriebes, des der Liebe, zumMittel macht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "زن نمی‌تواند اعتراف کند که تن به تسلیم می‌دهد — و از آنجا که در موجودِ عقلانی چیزی تنها تا آنجا وجود دارد که آگاهیِ آن را پیدا می‌کند — زن اساساً نمی‌تواند تن به شهوتِ جنسی بدهد تا سائقِ خویش را ارضا کند؛ و از آنجا که او با این همه ناگزیر است به تبعِ یک سائق تن به تسلیم دهد، این سائق نمی‌تواند چیزی جز این باشد که مرد را ارضا کند. او در این کنش به واسطه‌ای برای غایتِ دیگری بدل می‌شود؛ زیرا او نمی‌تواند غایتِ خویش باشد، بدون آنکه غایتِ غایاتِ خود، یعنی کرامتِ عقل را وانهاد. او کرامتِ خود را، به‌رغمِ اینکه به واسطه بدل می‌شود، از این طریق حفظ می‌کند که خودِ آگاهانه و داوطلبانه، به تبعِ یک سائقِ طبیعیِ اصیل، یعنی سائقِ عشق، خود را به واسطه بدل می‌سازد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Weib kann sich nicht gestehen, dass sie sich hingebe— und da in dem vernünftigen Wesen etwas nur insofern ist,inwiefern es sich desselben bewusst wird — das Weib kannüberhaupt sich nicht hingeben der Geschlechtslust, um ihreneigenen Trieb zu befriedigen; und da sie sich denn doch zu-folge eines Triebes hingeben muss, kann dieser Trieb keinanderer seyn, als der, den Mann zu befriedigen. Sie wird indieser Handlung Mittel für den Zweck eines Anderen; weil sieihr eigener Zweck nicht seyn konnte, ohne ihren Endzweck,die Würde der Vernunft, aufzugeben. Sie behauptet ihreWürde, ohnerachtet sie Mittel wird, dadurch, dass sie sichfreiwillig, zufolge eines edlen Naturtriebes, des der Liebe, zumMittel macht.",
+    "terms_used": [
+      "سائق",
+      "عقل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00961",
@@ -15367,8 +15384,16 @@
     "work": "FSW3",
     "edition_ref": "S. 310",
     "de": "Liebe also ist die Gestalt, unter welcher der Geschlechts-trieb im Weibe sich zeigt. Liebe aber ist es, wenn man umdes Andern willen, nicht zufolge eines Begriffes, sondern zu-folge eines Naturtriebes, sich aufopfert. Blosser Geschlechts-trieb sollte nie Liebe genannt werden; dies ist ein groberMisbrauch, der darauf auszugehen scheint, alles Edle in dermenschlichen Natur in Vergessenheit zu bringen. Ueberhauptsollte, meiner Meinung nach, nichts Liebe genannt werden,als das so eben Beschriebene. Im Manne ist ursprünglichnicht Liebe, sondern Geschlechtstrieb; sie ist überhaupt in ihmkein ursprünglicher, sondern nur ein mitgetheilter, abgeleite-ter, erst durch Verbindung mit einem liebenden Weibe ent-wickelter Trieb, und hat bei ihm eine ganz andere Gestalt;wie wir dies tiefer unten sehen werden. Nur dem Weibe istdie Liebe, der edelste aller Naturtriebe, angeboren; nur durchdieses kommt er unter die Menschen; sowie andere geselligeTriebe mehr, von welchen tiefer unten. Im Weibe erhielt derGeschlechtstrieb eine moralische Gestalt, weil er in seiner na-türlichen die Moralität derselben ganz aufgehoben hätte. Liebeist der innigste Vereinigungspunct der Natur und der Vernunft;sie ist das einzige Glied, wo die Natur in die Vernunft ein-greift; sie ist sonach das Vortrefflichste unter allem Natürlichen. Das Sittengesetz fordert, dass man sich in Anderen vergesse;die Liebe giebt sich selbst hin für den Anderen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین عشق همان صورتی است که سائقِ جنسی در زن تحتِ آن ظاهر می‌شود. اما عشق آن چیزی است که انسان به خاطرِ دیگری، نه به تبعِ یک مفهوم، بلکه به تبعِ یک سائقِ طبیعی، از خود قربانی می‌دهد. سائقِ صرفاً جنسی هرگز نباید عشق نامیده شود؛ این یک کژرویِ فاحش است که به نظر می‌رسد هدفِ آن به فراموشی سپردنِ هر چیزِ اصیلی در طبیعتِ انسانی است. علی‌الخصوص، به عقیدهٔ من، هیچ‌چیز نباید عشق نامیده شود مگر همین چیزی که هم‌اکنون توصیف شد. در مرد اصالتاً عشق وجود ندارد، بلکه سائقِ جنسی است؛ این سائق اساساً در او اصیل نیست، بلکه سائقی است منتقل‌شده، مشتق‌شده، که تنها از طریقِ پیوند با زنی عاشق توسعه یافته است، و نزدِ او صورتی کاملاً متفاوت دارد؛ همان‌طور که در پایین‌تر این را خواهیم دید. تنها برای زن است که عشق، اصیل‌ترینِ همگیِ سائق‌های طبیعی، ذاتی است؛ تنها از طریقِ این عشق است که عشق در میانِ انسان‌ها پدیدار می‌شود؛ درست مانندِ دیگر سائق‌های اجتماعیِ بسیار، که در پایین‌تر به آن‌ها پرداخته خواهد شد. در زن، سائقِ جنسی صورتی اخلاقی به خود گرفت، چرا که در صورتِ طبیعیِ خود، اخلاق فردیِ آن را به تمام و کمال رفع کرده بود. عشق درونی‌ترین نقطهٔ اتحادِ طبیعت و عقل است؛ عشق تنها حلقه‌ای است که در آن طبیعت در عقل دخالت می‌کند؛ بنابراین عشق عالی‌ترین چیز در میانِ همهٔ امورِ طبیعی است. قانونِ اخلاقی تقاضا می‌کند که انسان خود را در دیگران فراموش کند؛ عشق خود را تسلیمِ دیگری می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Liebe also ist die Gestalt, unter welcher der Geschlechts-trieb im Weibe sich zeigt. Liebe aber ist es, wenn man umdes Andern willen, nicht zufolge eines Begriffes, sondern zu-folge eines Naturtriebes, sich aufopfert. Blosser Geschlechts-trieb sollte nie Liebe genannt werden; dies ist ein groberMisbrauch, der darauf auszugehen scheint, alles Edle in dermenschlichen Natur in Vergessenheit zu bringen. Ueberhauptsollte, meiner Meinung nach, nichts Liebe genannt werden,als das so eben Beschriebene. Im Manne ist ursprünglichnicht Liebe, sondern Geschlechtstrieb; sie ist überhaupt in ihmkein ursprünglicher, sondern nur ein mitgetheilter, abgeleite-ter, erst durch Verbindung mit einem liebenden Weibe ent-wickelter Trieb, und hat bei ihm eine ganz andere Gestalt;wie wir dies tiefer unten sehen werden. Nur dem Weibe istdie Liebe, der edelste aller Naturtriebe, angeboren; nur durchdieses kommt er unter die Menschen; sowie andere geselligeTriebe mehr, von welchen tiefer unten. Im Weibe erhielt derGeschlechtstrieb eine moralische Gestalt, weil er in seiner na-türlichen die Moralität derselben ganz aufgehoben hätte. Liebeist der innigste Vereinigungspunct der Natur und der Vernunft;sie ist das einzige Glied, wo die Natur in die Vernunft ein-greift; sie ist sonach das Vortrefflichste unter allem Natürlichen. Das Sittengesetz fordert, dass man sich in Anderen vergesse;die Liebe giebt sich selbst hin für den Anderen.",
+    "terms_used": [
+      "سائق",
+      "مفهوم",
+      "عقل",
+      "اخلاق فردی"
+    ],
+    "review_notes": "خطای ۱ (اخلاق فردی به جای اخلاقیت/Moralität) اصلاح شد."
   },
   {
     "id": "FSW3-p00962",
@@ -15376,8 +15401,15 @@
     "work": "FSW3",
     "edition_ref": "S. 311",
     "de": "Dass ich alles kurz zusammenfasse: Im unverdorbenenWeibe äussert sich kein Geschlechtstrieb, und wohnt kein Ge-schlechtstrieb, sondern nur Liebe; und diese Liebe ist der Na-turtrieb des Weibes, einen Mann zu befriedigen. Es ist aller-dings ein Trieb, der dringend seine Befriedigung heischt: aberdiese seine Befriedigung ist nicht die sinnliche Befriedigungdes Weibes, sondern die des Mannes; für das Weib ist es nurBefriedigung des Herzens. Ihr Bedürfniss ist nur das, zu lie-ben und geliebt zu seyn. So nur erhält der Trieb, sich hin-zugeben, den Charakter der Freiheit und Thätigkeit, den erhaben musste, um neben der Vernunft bestehen zu können. —Es ist wohl kein Mann, der nicht die Absurdität fühle, es um-zukehren, und dem Manne einen ähnlichen Trieb zuzuschrei-ben, ein Bedürfniss des Weibes zu. befriedigen, welches erweder bei ihr voraussetzen, noch sich als Werkzeug desselbendenken kann, ohne bis in das Innerste seiner Seele sich zuschämen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای اینکه همه چیز را به اختصار خلاصه کنم: در زنِ دست‌نخورده هیچ سائقِ جنسی بروز نمی‌یابد، و هیچ سائقِ جنسی‌ای در او سکنا نمی‌گزیند، بلکه تنها عشق سکنا دارد؛ و این عشق همان سائقِ طبیعیِ زن برای ارضایِ یک مرد است. این قطعاً سائقی است که با اصرار خواستارِ ارضایِ خود است: اما این ارضایِ آن، ارضایِ حسیِ زن نیست، بلکه ارضایِ مرد است؛ برای زن این امر صرفاً ارضایِ قلب است. نیازِ او تنها این است که دوست بدارد و دوست داشته‌شده باشد. بدین‌سان تنهاست که سائقِ تن دادن به تسلیم، آن منشأِ آزادی و فعالیتی را به دست می‌آورد که ناگزیر باید دارا می‌بود تا بتواند در کنارِ عقل دوام بیاورد. — احتمالاً هیچ مردی وجود ندارد که پوچیِ معکوس کردنِ این امر را حس نکند، و به مرد سائقی مشابه را نسبت ندهد تا نیازی از زن را ارضا کند، نیازی که او نه می‌تواند در زن پیش‌فرض بگیرد و نه می‌تواند خود را به عنوانِ ابزارِ آن بینیشد، مگر اینکه تا درونی‌ترین لایه‌های روحِ خود شرمسار شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dass ich alles kurz zusammenfasse: Im unverdorbenenWeibe äussert sich kein Geschlechtstrieb, und wohnt kein Ge-schlechtstrieb, sondern nur Liebe; und diese Liebe ist der Na-turtrieb des Weibes, einen Mann zu befriedigen. Es ist aller-dings ein Trieb, der dringend seine Befriedigung heischt: aberdiese seine Befriedigung ist nicht die sinnliche Befriedigungdes Weibes, sondern die des Mannes; für das Weib ist es nurBefriedigung des Herzens. Ihr Bedürfniss ist nur das, zu lie-ben und geliebt zu seyn. So nur erhält der Trieb, sich hin-zugeben, den Charakter der Freiheit und Thätigkeit, den erhaben musste, um neben der Vernunft bestehen zu können. —Es ist wohl kein Mann, der nicht die Absurdität fühle, es um-zukehren, und dem Manne einen ähnlichen Trieb zuzuschrei-ben, ein Bedürfniss des Weibes zu. befriedigen, welches erweder bei ihr voraussetzen, noch sich als Werkzeug desselbendenken kann, ohne bis in das Innerste seiner Seele sich zuschämen.",
+    "terms_used": [
+      "سائق",
+      "آزادی",
+      "عقل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00963",
@@ -15385,8 +15417,11 @@
     "work": "FSW3",
     "edition_ref": "S. 311",
     "de": "Darum ist auch das Weib in der Geschlechtsvereinigungnicht in jedem Sinne Mittel für den Zweck des Mannes; sieist Mittel für ihren eigenen Zweck, ihr Herz zu befriedigen;und nur, inwiefern von sinnlicher Befriedigung die Rede ist,ist sie es für den Zweck des Mannes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به همین دلیل است که زن نیز در اتحادِ جنسی در هر معنایی ابزارِ غایتِ مرد نیست؛ او ابزارِ غایتِ خود، یعنی ارضایِ قلبِ خویش است؛ و تنها تا آنجا که صحبت از ارضایِ حسی است، او ابزارِ غایتِ مرد است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Darum ist auch das Weib in der Geschlechtsvereinigungnicht in jedem Sinne Mittel für den Zweck des Mannes; sieist Mittel für ihren eigenen Zweck, ihr Herz zu befriedigen;und nur, inwiefern von sinnlicher Befriedigung die Rede ist,ist sie es für den Zweck des Mannes.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00964",
@@ -15394,8 +15429,14 @@
     "work": "FSW3",
     "edition_ref": "S. 311",
     "de": "In dieser Denkart des Weibes eine Täuschung erkünsteln,und etwa sagen: so ist es denn doch am Ende der Geschlechts-trieb, der nur versteckterweise sie treibt, wäre eine dogma-tische Verirrung. Das Weib sieht nicht weiter, und ihre Na-tur geht nicht weiter, als bis zur Liebe: sonach ist sie nur soweit. Dass ein Mann, der die weibliche Unschuld nicht hat,noch haben soll, und der sich alles gestehen kann, diesenTrieb zergliedere, geht das Weib nichts an; für sie ist ereinfach, denn das Weib ist kein Mann. Wenn sie Mann wäre,würde man rechthaben; aber dann wäre sie auch nicht sie;und alles wäre anders. — Oder will man uns etwa den Grund-trieb der weiblichen Natur als Ding an sich zu Tage fördern?",
-    "fa": "",
-    "status": "pending"
+    "fa": "برساختنِ یک توهم در این طرزِ تفکرِ زن، و مثلاً گفتنِ اینکه: در نهایت این همان سائقِ جنسی است که او را تنها به شیوه‌ای پنهانی می‌راند، یک گمراهیِ جُزم‌اندیشانه خواهد بود. زن فراتر از این نمی‌بیند، و طبیعتِ او نیز فراتر از عشق امتداد نمی‌یابد: بنابراین او تنها تا همین‌جا پیش می‌رود. اینکه مردی که بی‌گناهیِ زنانه را ندارد، و نباید هم داشته باشد، و می‌تواند به هر چیزی در خود اعتراف کند، این سائق را تحلیل و تجزیه کند، هیچ ربطی به زن ندارد؛ برای زن این امر ساده است، زیرا زن مرد نیست. اگر او مرد بود، حق با شما می‌بود؛ اما در آن صورت او نیز خودش نمی‌بود؛ و همه چیز به گونه‌ای دیگر می‌شد. — یا آیا می‌خواهند سائقِ بنیادینِ طبیعتِ زنانه را به عنوانِ شیء فی‌نفسه برای ما به روز روشن بیاورند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "In dieser Denkart des Weibes eine Täuschung erkünsteln,und etwa sagen: so ist es denn doch am Ende der Geschlechts-trieb, der nur versteckterweise sie treibt, wäre eine dogma-tische Verirrung. Das Weib sieht nicht weiter, und ihre Na-tur geht nicht weiter, als bis zur Liebe: sonach ist sie nur soweit. Dass ein Mann, der die weibliche Unschuld nicht hat,noch haben soll, und der sich alles gestehen kann, diesenTrieb zergliedere, geht das Weib nichts an; für sie ist ereinfach, denn das Weib ist kein Mann. Wenn sie Mann wäre,würde man rechthaben; aber dann wäre sie auch nicht sie;und alles wäre anders. — Oder will man uns etwa den Grund-trieb der weiblichen Natur als Ding an sich zu Tage fördern?",
+    "terms_used": [
+      "سائق",
+      "شیء فی‌نفسه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00965",
@@ -15403,8 +15444,13 @@
     "work": "FSW3",
     "edition_ref": "S. 312",
     "de": "Das Weib giebt, indem sie sich zum Mittel der Befriedi-gung des Mannes macht, ihre Persönlichkeit; sie erhält die-selbe und ihre ganze Würde nur dadurch wieder, dass sie esaus Liebe für diesen Einen gethan habe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "زن با تسلیم کردنِ خود به عنوانِ ابزاری برای ارضای مرد، شخص‌بودگیِ خود را وا می‌نهد؛ او آن را و تمامِ کرامتِ خود را تنها از این راه بازمی‌یابد که این کار را از سرِ عشق برای همین یک تن انجام داده باشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Weib giebt, indem sie sich zum Mittel der Befriedi-gung des Mannes macht, ihre Persönlichkeit; sie erhält die-selbe und ihre ganze Würde nur dadurch wieder, dass sie esaus Liebe für diesen Einen gethan habe.",
+    "terms_used": [
+      "شخص‌بودگی (Persönlichkeit)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00966",
@@ -15412,8 +15458,13 @@
     "work": "FSW3",
     "edition_ref": "S. 312",
     "de": "Aber wenn diese Stimmung je ein Ende nehmen sollte,und das Weib einst aufhören müsste, in dem befriedigtenManne den über alle seines Geschlechtes liebenswürdigen zuerblicken; ja, wenn sie nur die Möglichkeit davon denkenkönnte, so würde sie durch diesen Gedanken in ihren eigenenAugen verächtlich werden. Wenn es möglich ist, dass er fürsie nicht der Liebenswürdigste seines Geschlechtes sey, sowäre, da sie doch ihm allein unter dem ganzen Geschlechtesich hingiebt, kein anderer Grund anzunehmen, als dass ver-steckterweise die Natur sie getrieben habe, sich nur bald undmit dem ersten, dem besten zu befriedigen; welches ohneZweifel ein entehrender Gedanke wäre. Es ist also, so ge-wiss sie mit Erhaltung ihrer Würde sich hingiebt, nothwendigihre Voraussetzung, dass ihre gegenwärtige Stimmung nie en-digen könne, sondern ewig sey, sowie sie selbst ewig ist. Diesich einmal giebt, giebt sich auf immer.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما اگر این حال و هوا روزی به پایان برسد، و زن روزی ناچار شود دست از این بردارد که در مردِ ارضاشده، آن کسی را ببیند که از میانِ تمام همجنسانش دوست‌داشتنی‌تر است؛ آری، اگر او حتی بتواند به امکانِ چنین چیزی بیندیشد، از طریقِ همین اندیشه در چشمِ خویش حقیر خواهد شد. اگر این امر ممکن باشد که او برایش دوست‌داشتنی‌ترینِ همجنسانش نباشد، در آن صورت، از آنجا که او با وجود این، از میانِ تمامِ همجنسان تنها به این مرد تن سپرده است، هیچ مبنای دیگری نمی‌توان فرض کرد جز اینکه طبیعت به شیوه‌ای پنهانی او را رانده بوده است تا هرچه زودتر و با نخستین و بهترین‌کس خود را ارضا کند؛ که بدون شک اندیشه‌ای خفت‌بار خواهد بود. پس، همان‌قدر که قطعیت دارد که او با حفظِ کرامتِ خود تن می‌دهد، پیش‌فرضِ لازمِ او نیز این است که حال و هوای کنونی‌اش هرگز نمی‌تواند پایان بپذیرد، بلکه جاودانه است، همچنان‌که خودِ او نیز جاودانه است. آن‌کس که یک‌بار خود را وا می‌نهد، برای همیشه خود را وا می‌نهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Aber wenn diese Stimmung je ein Ende nehmen sollte,und das Weib einst aufhören müsste, in dem befriedigtenManne den über alle seines Geschlechtes liebenswürdigen zuerblicken; ja, wenn sie nur die Möglichkeit davon denkenkönnte, so würde sie durch diesen Gedanken in ihren eigenenAugen verächtlich werden. Wenn es möglich ist, dass er fürsie nicht der Liebenswürdigste seines Geschlechtes sey, sowäre, da sie doch ihm allein unter dem ganzen Geschlechtesich hingiebt, kein anderer Grund anzunehmen, als dass ver-steckterweise die Natur sie getrieben habe, sich nur bald undmit dem ersten, dem besten zu befriedigen; welches ohneZweifel ein entehrender Gedanke wäre. Es ist also, so ge-wiss sie mit Erhaltung ihrer Würde sich hingiebt, nothwendigihre Voraussetzung, dass ihre gegenwärtige Stimmung nie en-digen könne, sondern ewig sey, sowie sie selbst ewig ist. Diesich einmal giebt, giebt sich auf immer.",
+    "terms_used": [
+      "مبنا (Grund)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00967",
@@ -15421,8 +15472,15 @@
     "work": "FSW3",
     "edition_ref": "S. 312",
     "de": "Diejenige, welche ihre Persönlichkeit mit Behauptung ihrerMenschenwürde hingiebt, giebt nothwendig dem Geliebten alleshin, was sie hat. Wäre die Ergebung nicht unumschränkt,und behielte sie in derselben sich das Geringste vor, so legtesie dadurch an den Tag, dass das Vorbehaltene einen höhe-ren Werth für sie hätte, als ihre eigene Person; welches ohneZweifel eine tiefe Herabwürdigung ihrer Person wäre. Ihreeigene Würde beruht darauf, das sie ganz, sowie sie lebt undist, ihres Mannes sey, und sich ohne Vorbehalt an ihn und inihm, verloren habe. Das Geringste, was daraus folgt, ist, dasssie ihm ihr Vermögen und alle ihre Rechte abtrete, und mitihm ziehe. Nur mit ihm vereinigt, nur unter seinen Augenund in seinen Geschäften hat sie noch Leben und Thätigkeit. 170 nach Principien der Wissenschaftslehre. 313 Sie hat aufgehört, das Leben eines Individuums zu führen; ihrLeben ist ein Theil seines Lebens geworden (dies wird treff-lich dadurch bezeichnet, dass sie den Namen des Mannes an-nimmt).",
-    "fa": "",
-    "status": "pending"
+    "fa": "آن زنی که شخص‌بودگیِ خویش را با حفظِ کرامتِ انسانی‌اش وا می‌نهد، ناچار همه چیزِ خود را به محبوب واگذار می‌کند. اگر این تسلیم‌شدن بی‌قید و شرط نمی‌بود، و او در جریانِ آن کوچک‌ترین چیزی را برای خود نگه می‌داشت، از این طریق آشکار می‌ساخت که آن چیزِ نگاه‌داشته‌شده ارزشِ بالاتری برای او نسبت به شخصِ خودش دارد؛ که بدون شک فروگذاریِ عمیقِ شخصِ او می‌بود. کرامتِ خودِ او بر این استوار است که او تماماً، به همان سان که می‌زیسته‌است و هست، از آنِ مردِ خویش باشد، و بدون هیچ‌گونه قید و شرطی خود را به او و در درونِ او از دست داده باشد. کوچک‌ترین نتیجه‌ای که از این امر حاصل می‌شود این است که او قوه و تمامِ حقوقِ خویش را به مرد واگذار کند و با او همراه شود. او تنها در پیوند با مرد، تنها در برابرِ چشمانِ او و در امورِ اوست که هنوز حیات و فعالیت دارد. [۱۷۰ بر اساسِ اصولِ آموزهٔ دانش. ۳۱۳] او از زیستنِ زندگیِ یک فرد دست کشیده است؛ زندگیِ او بخشی از زندگیِ مرد شده است (این امر به بهترین نحو با این واقعیت نشان داده می‌شود که او نامِ مرد را می‌پذیرد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Diejenige, welche ihre Persönlichkeit mit Behauptung ihrerMenschenwürde hingiebt, giebt nothwendig dem Geliebten alleshin, was sie hat. Wäre die Ergebung nicht unumschränkt,und behielte sie in derselben sich das Geringste vor, so legtesie dadurch an den Tag, dass das Vorbehaltene einen höhe-ren Werth für sie hätte, als ihre eigene Person; welches ohneZweifel eine tiefe Herabwürdigung ihrer Person wäre. Ihreeigene Würde beruht darauf, das sie ganz, sowie sie lebt undist, ihres Mannes sey, und sich ohne Vorbehalt an ihn und inihm, verloren habe. Das Geringste, was daraus folgt, ist, dasssie ihm ihr Vermögen und alle ihre Rechte abtrete, und mitihm ziehe. Nur mit ihm vereinigt, nur unter seinen Augenund in seinen Geschäften hat sie noch Leben und Thätigkeit. 170 nach Prinzipien der Wissenschaftslehre. 313 Sie hat aufgehört, das Leben eines Individuums zu führen; ihrLeben ist ein Teil seines Lebens geworden (dies wird treff-lich dadurch bezeichnet, dass sie den Namen des Mannes an-nimmt).",
+    "terms_used": [
+      "شخص‌بودگی (Persönlichkeit)",
+      "قوه (Vermögen)",
+      "آموزهٔ دانش (Wissenschaftslehre)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00968",
@@ -15430,8 +15488,15 @@
     "work": "FSW3",
     "edition_ref": "S. 313",
     "de": "Die Lage des Mannes dabei ist diese. Er, der alles, wasim Menschen ist, sich selbst gestehen kann, sonach die ganzeFülle der Menschheit in sich selbst findet, überschaut dasganze Verhältniss, wie das Weib selbst es nie überschauenkann. Er sieht ein ursprünglich freies Wesen mit Freiheitund unbegrenztem Zutrauen sich ihm unbedingt unterwerfen;sieht, dass sie nicht nur ihr ganzes äusseres Schicksal, son-dern auch ihre innere Seelenruhe und ihren sittlichen Cha-rakter, wenn auch nicht das Wesen desselben, doch ihreneigenen Glauben daran, von ihm gänzlich abhängig mache: daja der Glaube des Weibes an sich selbst und an ihre Un-schuld und Tugend davon abhängt, dass sie nie aufhörenmüsse, ihren Mann über alle seines Geschlechts zu achten undzu lieben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "وضعیتِ مرد در این میان از این قرار است. او که می‌تواند به هر آنچه در انسان است دربارهٔ خود اعتراف کند، و در نتیجه تمامِ غنای بشریت را در خود می‌یابد، کلِ این رابطه را چنان از بالا می‌نگرد که زن خود هرگز نمی‌تواند آن را نظاره کند. او می‌بیند که یک هستیِ فی‌نفسه آزاد با آزادی و اعتمادِ بی‌کران بی‌قید و شرط تسلیمِ او می‌شود؛ می‌بیند که زن نه تنها تمامِ سرنوشتِ بیرونیِ خود، بلکه آرامشِ درونیِ روانِ خود و منشِ اخلاقی‌اش را — اگر نه ذاتِ آن را، دست‌کم ایمان معرفتیِ خود را به آن — به تمامی وابسته به او می‌سازد: چرا که در واقع ایمان معرفتیِ زن به خودش و به بی‌گناهی و فضیلتش به این وابسته است که هرگز نباید از این امر دست بردارد که مردِ خود را برتر از تمامِ همجنسانش بستایند و دوست بدارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Lage des Mannes dabei ist diese. Er, der alles, wasim Menschen ist, sich selbst gestehen kann, sonach die ganzeFülle der Menschheit in sich selbst findet, überschaut dasganze Verhältniss, wie das Weib selbst es nie überschauenkann. Er sieht ein ursprünglich freies Wesen mit Freiheitund unbegrenztem Zutrauen sich ihm unbedingt unterwerfen;sieht, dass sie nicht nur ihr ganzes äusseres Schicksal, son-dern auch ihre innere Seelenruhe und ihren sittlichen Cha-rakter, wenn auch nicht das Wesen desselben, doch ihreneigenen Glauben daran, von ihm gänzlich abhängig mache: daja der Glaube des Weibes an sich selbst und an ihre Un-schuld und Tugend davon abhängt, dass sie nie aufhörenmüsse, ihren Mann über alle seines Geschlechts zu achten undzu lieben.",
+    "terms_used": [
+      "هستیِ فی‌نفسه (Ansichsein)",
+      "ذات (Wesen)",
+      "ایمان معرفتی (Glaube)"
+    ],
+    "review_notes": "اصلاح املایی فعل در انتهای متن (بستاید)."
   },
   {
     "id": "FSW3-p00969",
@@ -15439,8 +15504,13 @@
     "work": "FSW3",
     "edition_ref": "S. 313",
     "de": "Wie die sittliche Anlage in der Natur des Weibes sichdurch Liebe, so äussert die sittliche Anlage in der Natur desMannes sich durch Grossmuth. Er will zuerst Herr seyn; weraber mit Zutrauen ihm sich hingiebt, gegen den entkleidet ersich aller seiner Gewalt. Gegen den Unterworfenen stark zuseyn, ist nur die Sache des Entmannten, der gegen den Wi-derstand keine Kraft hat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همان‌گونه که استعدادِ اخلاقی در طبیعتِ زن از طریقِ عشق بروز می‌یابد، استعدادِ اخلاقی در طبیعتِ مرد نیز از طریقِ بزرگواری بروز می‌یابد. او می‌خواهد در ابتدا سرور باشد؛ اما هرکس که با اعتماد به او تن می‌دهد، مرد تمامِ اقتدارِ خویش را در برابرِ او از تن به در می‌کند. قوی‌بودن در برابرِ کسی که به تسلیم درآمده، کارِ کسی است که اخته شده است و در برابرِ مقاومت هیچ نیرویی ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie die sittliche Anlage in der Natur des Weibes sichdurch Liebe, so äussert die sittliche Anlage in der Natur desMannes sich durch Grossmuth. Er will zuerst Herr seyn; weraber mit Zutrauen ihm sich hingiebt, gegen den entkleidet ersich aller seiner Gewalt. Gegen den Unterworfenen stark zuseyn, ist nur die Sache des Entmannten, der gegen den Wi-derstand keine Kraft hat.",
+    "terms_used": [
+      "استعداد (Vermögen)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00970",
@@ -15448,8 +15518,13 @@
     "work": "FSW3",
     "edition_ref": "S. 313",
     "de": "Zufolge dieser natürlichen Grossmuth ist der Mann durchdas Verhältniss mit seiner Gattin zuvörderst genöthigt, ach-tungswürdig zu seyn, da ihre ganze Ruhe davon abhängt, dasssie ihn über alles achten könne. Nichts tödtet unwiederbring-licher die Liebe des Weibes, als die Niederträchtigkeit undEhrlosigkeit des Mannes. — So verzeiht überhaupt das andereGeschlecht dem unsrigen alles andere; nur nicht Feigheit undSchwäche des Charakters. Der Grund davon ist keineswegesihr eigennütziger Anschlag auf unseren Schutz; es ist lediglich das Gefühl der Unmöglichkeit, einem solchen Geschlechte sichzu unterwerfen, wie es ihre Bestimmung erfordert.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به تبعِ این بزرگواریِ طبیعی، مرد از طریقِ رابطه با همسرِ خویش در وهلهٔ نخست ناچار است که شایستهٔ احترام باشد، چرا که تمامِ آرامشِ زن به این وابسته است که بتواند او را برتر از هر چیزی ستایش کند. هیچ‌چیز به گونه‌ای جبران‌ناپذیرتر از پستی و بی‌حیثیتیِ مرد، عشقِ زن را به نابودی نمی‌کشاند. — بدین‌سان، جنسِ دیگر به‌طور کلی از همه چیزِ ما درگذر است؛ جز از بزدلی و ضعفِ منش. دلیلِ این امر به هیچ‌وجه طرحِ سودجویانهٔ آن‌ها برای محافظتِ ما نیست؛ بلکه این صرفاً احساسِ ناممکن‌بودنِ تن‌دادن به چنین جنسی است، آن‌گونه که رسالتِ آن‌ها ایجاب می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zufolge dieser natürlichen Grossmuth ist der Mann durchdas Verhältniss mit seiner Gattin zuvörderst genöthigt, ach-tungswürdig zu seyn, da ihre ganze Ruhe davon abhängt, dasssie ihn über alles achten könne. Nichts tödtet unwiederbring-licher die Liebe des Weibes, als die Niederträchtigkeit undEhrlosigkeit des Mannes. — So verzeiht überhaupt das andereGeschlecht dem unsrigen alles andere; nur nicht Feigheit undSchwäche des Charakters. Der Grund davon ist keineswegesihr eigennütziger Anschlag auf unseren Schutz; es ist lediglich das Gefühl der Unmöglichkeit, einem solchen Geschlechte sichzu unterwerfen, wie es ihre Bestimmung erfordert.",
+    "terms_used": [
+      "رسالت (Bestimmung)"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW3-p00971",
