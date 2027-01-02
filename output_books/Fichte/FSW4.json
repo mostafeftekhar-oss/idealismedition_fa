@@ -18238,8 +18238,14 @@
     "work": "FSW4",
     "edition_ref": "S. 398",
     "de": "In diesem Geiste sehe ich die gegenwärtigen Weltverhält-nisse an; in ihm werde ich sagen, was ich über sie sagenwerde. In diesem, wünschte ich auch, dass es empfangenwürde. Ich möchte Sie hineinheben in den reinen Aether derWissenschaft, und mit den edlen und hohen Gesinnungen, dieda liegen, Sie erfüllen; nicht aber unedlen Leidenschaften,die unser Aller Verhältnisse, über die wir uns eben hinweg-heben wollen, nur zu sehr erzeugen und nähren, neuen Stoffbereiten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این روح است که من به شرایط کنونی جهان می‌نگرم؛ با همین روح خواهم گفت آنچه را که دربارهٔ آن‌ها خواهم گفت. آرزو دارم که این مطالب نیز با همین روح دریافت شوند. من می‌خواهم شما را به اِتر پاک علم فرا ببرم و با فضایل اصیل و والایی که در آنجا جای دارند، سرشار سازم؛ اما نمی‌خواهم به واسطهٔ عواطفِ غیرخالصی که شرایطِ همگیِ ما — یعنی همان شرایطی را که می‌خواهیم از آن‌ها فراتر رویم — بیش از پیش تولید و تغذیه می‌کنند، محتوای تازه و خام دیگری فراهم آورم.",
+    "status": "ai_reviewed",
+    "de_normalized": "In diesem Geiste sehe ich die gegenwärtigen Weltverhält-nisse an; in ihm werde ich sagen, was ich über sie sagenwerde. In diesem, wünschte ich auch, dass es empfangenwürde. Ich möchte Sie hineinheben in den reinen Aether derWissenschaft, und mit den edlen und hohen Gesinnungen, dieda liegen, Sie erfüllen; nicht aber unedlen Leidenschaften,die unser Aller Verhältnisse, über die wir uns eben hinweg-heben wollen, nur zu sehr erzeugen und nähren, neuen Stoffbereiten.",
+    "terms_used": [
+      "روح",
+      "محتوا"
+    ],
+    "review_notes": "اصلاح واژه Stoff به محتوا مطابق واژه‌نامه"
   },
   {
     "id": "FSW4-p01095",
@@ -18247,8 +18253,13 @@
     "work": "FSW4",
     "edition_ref": "S. 398",
     "de": "An die Schüler der Wissenschaft darum, nicht an dasVolk ist die Belehrung gerichtet, und nur in diesem rein wis-senschaftlichen Sinne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، آموزش نه خطاب به تودهٔ مردم، بلکه خطاب به شاگردان علم است، و این کار تنها در همین معنای نابِ علمی صورت می‌گیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "An die Schüler der Wissenschaft darum, nicht an dasVolk ist die Belehrung gerichtet, und nur in diesem rein wis-senschaftlichen Sinne.",
+    "terms_used": [
+      "علم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01096",
@@ -18256,8 +18267,14 @@
     "work": "FSW4",
     "edition_ref": "S. 398",
     "de": "So nun Jemand aucn unter dieser Bedingung dies nichtzugeben wollte: — warum? Es könnte dann anders und bes-ser werden; das soll es nicht, in keiner möglichen Zukunft! —Was wäre da zu thun? Alle Abweichung vom Rechte entschul-digt die Noth. Wer diese Noth verewigen will, der will dasUnrecht um seiner selbst willen. Er ist Feind des menschlichenGeschlechts: dies ist auszusprechen, und Er als solcher zu be-handeln. Das Recht muss schlechthin Bahn bekommen; gehter ihm durchaus nicht aus dem Wege, so muss dieser Wegeben über ihn hinweggehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون اگر کسی حتا تحت این شرط نیز نخواهد تن دهد که — چرا؟ ممکن است اوضاع دگرگون شود و بهتر گردد؛ این کار نباید رخ دهد، در هیچ آیندهٔ ممکنی! — در آنجا چه باید کرد؟ ضرورت، هرگونه انحرافی از حق را موجه می‌سازد. کسی که می‌خواهد این ضرورت را جاودانه سازد، می‌خواهد بی‌حقی را به خاطر خودِ آن بخواهد. او دشمن نوع بشر است: این حقیقت باید بیان شود و با او به عنوان چنین کسی رفتار شود. حق باید به طور مطلق راه خود را بگشاید؛ اگر کسی مطلقاً از سر راه آن کنار نرود، این راه باید از روی او عبور کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "So nun Jemand aucn unter dieser Bedingung dies nichtzugeben wollte: — warum? Es könnte dann anders und bes-ser werden; das soll es nicht, in keiner möglichen Zukunft! —Was wäre da zu thun? Alle Abweichung vom Rechte entschul-digt die Noth. Wer diese Noth verewigen will, der will dasUnrecht um seiner selbst willen. Er ist Feind des menschlichenGeschlechts: dies ist auszusprechen, und Er als solcher zu be-handeln. Das Recht muss schlechthin Bahn bekommen; gehter ihm durchaus nicht aus dem Wege, so muss dieser Wegeben über ihn hinweggehen.",
+    "terms_used": [
+      "حق",
+      "ضرورت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01097",
@@ -18265,8 +18282,13 @@
     "work": "FSW4",
     "edition_ref": "S. 398",
     "de": "Nun möchte dies wohl nicht seyn, aber man könnte fürch-ten, dass es doch auch in der Gegenwart Schaden anrichtenmöchte, — Unordnung! — Wie denn? — „Du sagst freilich,es sey nicht für die Gegenwart: aber wenn sie dies nun über-hören, nicht achten?“ — Gut: so ist das ihre Schuld. Bän-digt auch diese Ruhestörer durch dieselben Waffen, wie Ihrandere bändigt, mit guter Billigung, ja auf Geheiss der Wis-senschaft.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون شاید این امر چندان رخ ندهد، اما ممکن است بیم آن برود که مبادا این آموزش در زمان حال نیز آسیب برساند — بی‌نظمی! — چگونه پس؟ — «تو البته می‌گویی که این آموزش برای زمان حال نیست؛ اما اگر آن‌ها این سخن را نشنیده بگیرند و به آن اعتنا نکنند؟» — بسیار خوب: پس این تقصیر خودِ آن‌هاست. این برهم‌زنندگان نظم را نیز به واسطهٔ همان سلاح‌هایی مهار کنید که دیگران را با آن‌ها مهار می‌کنید، با تایید نیکو، بلکه به فرمانِ علم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun möchte dies wohl nicht seyn, aber man könnte fürch-ten, dass es doch auch in der Gegenwart Schaden anrichtenmöchte, — Unordnung! — Wie denn? — „Du sagst freilich,es sey nicht für die Gegenwart: aber wenn sie dies nun über-hören, nicht achten?“ — Gut: so ist das ihre Schuld. Bän-digt auch diese Ruhestörer durch dieselben Waffen, wie Ihrandere bändigt, mit guter Billigung, ja auf Geheiss der Wis-senschaft.",
+    "terms_used": [
+      "علم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01098",
@@ -18274,8 +18296,14 @@
     "work": "FSW4",
     "edition_ref": "S. 398",
     "de": "„Sie können aber unvorsichtig damit umgehen: sie könnenes unter das Volk — im obigen Sinne — bringen!“ Auch da-gegen verwarnt sie die Wissenschaft ernstlich. Ich habe den Grund dieser Warnung schon oben ausgesprochen: ich willauch die Warnung noch bestimmt aussprechen. Z. B. die Theo-logen, welche Streitigkeiten über die Aechtheit der kanoni-schen Bücher, — widerstreitende Erklärungen auf die Kanzelbringen, vor dem Volke ihre kritischen und exegetischen Hefterepetiren, sind ungeschickt, lächerlich, und ich denke allge-mein verlacht. Nicht weniger lächerlich wäre ein Schüler derWissenschaft, der, um seine Kunst vom Volke bewundern zulassen, Disputirens halber unsere Sätze vorbrächte. Dies sindjugendliche Ausgelassenheiten, fremd dem Ernste der Wissen-schaft: diese kann der Schüler der Weisheit nicht früh genugablegen. Das Glück ist, dass Solche auch vom Volke verlachtwerden, das das Seyende für das absolut Nothwendige hält.Das Uebel hat sein Heilmittel selbst bei sich. — Ausserdem,wer jenes kann, der zeigt schon wissenschaftlichen Sinn, under wird auch die Klugheit haben, die denselben begleitet.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«اما آن‌ها ممکن است با این امر با بی‌احتیاطی رفتار کنند: ممکن است آن را — به معنای پیش‌گفته — در میان تودهٔ مردم ببرند!» علم با این کار نیز به جدی‌ترین وجه هشدار می‌دهد. من بنیاد این هشدار را در بالا بیان کردم؛ و می‌خواهم این هشدار را به شکلی قطعی نیز بیان کنم. به عنوان مثال، الهی‌دانانی که مناقشات دربارهٔ اصالت کتب مقدّس را — یعنی تبیین‌های متناقض را — به منبر می‌آورند، و جزوات انتقادی و تفسیری خود را در برابر تودهٔ مردم تکرار می‌کنند، ناشیانه، مضحک و گمان می‌کنم به طور عام مایهٔ ریشخند هستند. کمتر از آن مضحک نخواهد بود شاگرد علمی که برای آنکه هنر خود را به دست تودهٔ مردم بستایند، احکام ما را به خاطر مناظره مطرح کند. این‌ها زیاده‌روی‌های جوانی است که با جدیت علم بیگانه‌اند: شاگرد حکمت نمی‌تواند این‌ها را خیلی زودتر کنار بگذارد. خوشبختی در این است که چنین کسانی حتی از سوی تودهٔ مردم نیز ریشخند می‌شوند، تودهٔ مردمی که امر موجود را امر مطلقاً ضروری می‌پندارد. بدی، درمان خود را در درون خود دارد. — گذشته از این، هرکس که چنین کاری از او برآید، همین الان هم حس علمی را نشان می‌دهد و از آن فراست نیز برخوردار خواهد بود که همراه آن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "„Sie können aber unvorsichtig damit umgehen: sie könnenes unter das Volk — im obigen Sinne — bringen!“ Auch da-gegen verwarnt sie die Wissenschaft ernstlich. Ich habe den Grund dieser Warnung schon oben ausgesprochen: ich willauch die Warnung noch bestimmt aussprechen. Z. B. die Theo-logen, welche Streitigkeiten über die Aechtheit der kanoni-schen Bücher, — widerstreitende Erklärungen auf die Kanzelbringen, vor dem Volke ihre kritischen und exegetischen Hefterepetiren, sind ungeschickt, lächerlich, und ich denke allge-mein verlacht. Nicht weniger lächerlich wäre ein Schüler derWissenschaft, der, um seine Kunst vom Volke bewundern zulassen, Disputirens halber unsere Sätze vorbrächte. Dies sindjugendliche Ausgelassenheiten, fremd dem Ernste der Wissen-schaft: diese kann der Schüler der Weisheit nicht früh genugablegen. Das Glück ist, dass Solche auch vom Volke verlachtwerden, das das Seyende für das absolut Nothwendige hält.Das Uebel hat sein Heilmittel selbst bei sich. — Ausserdem,wer jenes kann, der zeigt schon wissenschaftlichen Sinn, under wird auch die Klugheit haben, die denselben begleitet.",
+    "terms_used": [
+      "بنیاد",
+      "هستی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01099",
@@ -18283,8 +18311,13 @@
     "work": "FSW4",
     "edition_ref": "S. 399",
     "de": "„Nun ja: es ist aber doch nicht die absolute Unmöglich-keit bewiesen, dass einer von jenen Misbräuchen nicht ein-trete; was ohne Dein Lehren nicht geschehen seyn würde.“Nein, gewiss nicht! Weisst Du nur andere Mittel, ausser denangegebenen, die ich gebrauchen soll, so theile sie mir mit.die Du gebrauchen kannst, so gebrauche sie. — Nein, sagtjener; Du sollst eben gar nicht lehren, so unterbleibt es sicher:das ist ja das wahre Mittel! — Verzeihung! Und dies das ein-zige, was nicht gebraucht werden kann. — Das kommt ebenauf das Vorige hinaus: die Menschenfeindschaft, und über diesehaben wir schon gesprochen. Um des Misbrauchs willen denGebrauch aufheben, heisst eben die Menschheit dazu verur-theilen, dass mit ihr Alles beim Alten bleibe. — Alles ist ge-misbraucht worden, Alles kann es, und wird es sicher; darangeschieht nichts Neues.",
-    "fa": "",
-    "status": "pending"
+    "fa": "«خب بله: با این حال، ناممکن بودنِ مطلقِ این امر اثبات نشده است که یکی از آن سوءاستفاده‌ها رخ ندهد؛ سوءاستفاده‌ای که بدونِ آموزشِ تو رخ نمی‌داد.» نه، مسلماً نه! آیا صرفاً ابزارهای دیگری جز آنچه نام برده‌ام می‌دانی که من باید به کار بندم؟ پس آن‌ها را با من در میان بگذار. ابزارهایی را که تو می‌توانی به کار ببری، به کار بند. — نه، آن شخص می‌گوید: تو اصلاً نباید آموزش دهی، در این صورت این امر با قطعیت متوقف می‌شود: این همان ابزار واقعی است! — پوزش می‌خواهم! و این تنها چیزی است که نمی‌توان آن را به کار بست. — این دقیقاً به همان نتیجهٔ قبلی ختم می‌شود: دشمنی با نوع بشر، و ما پیش‌تر دربارهٔ آن سخن گفته‌ایم. به خاطر سوءاستفاده، استفاده را رفع کردن، دقیقاً به این معناست که بشریت را محکوم کنیم تا با آن، همه چیز برهمان منوالِ سابق باقی بماند. — همه چیز مورد سوءاستفاده قرار گرفته است، همه چیز می‌تواند چنین شود، و یقیناً خواهد شد؛ در این زمینه هیچ چیز تازه‌ای رخ نمی‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "„Nun ja: es ist aber doch nicht die absolute Unmöglich-keit bewiesen, dass einer von jenen Misbräuchen nicht ein-trete; was ohne Dein Lehren nicht geschehen seyn würde.“Nein, gewiss nicht! Weisst Du nur andere Mittel, ausser denangegebenen, die ich gebrauchen soll, so theile sie mir mit.die Du gebrauchen kannst, so gebrauche sie. — Nein, sagtjener; Du sollst eben gar nicht lehren, so unterbleibt es sicher:das ist ja das wahre Mittel! — Verzeihung! Und dies das ein-zige, was nicht gebraucht werden kann. — Das kommt ebenauf das Vorige hinaus: die Menschenfeindschaft, und über diesehaben wir schon gesprochen. Um des Misbrauchs willen denGebrauch aufheben, heisst eben die Menschheit dazu verur-theilen, dass mit ihr Alles beim Alten bleibe. — Alles ist ge-misbraucht worden, Alles kann es, und wird es sicher; darangeschieht nichts Neues.",
+    "terms_used": [
+      "رفع"
+    ],
+    "review_notes": "اصلاح Aufhebung به رفع مطابق واژه‌نامه"
   },
   {
     "id": "FSW4-p01100",
@@ -18292,8 +18325,14 @@
     "work": "FSW4",
     "edition_ref": "S. 399",
     "de": "Diese Lehrfreiheit ist aber auch wirklich hergebrachter-maassen und geschichtlich in unserem christlichen Europa;und wer sie antastet, der will nicht dieses Geschichtliche er-halten, sondern selbst ein durchaus Neues und Unerhörtes einführen. Ueberall Lehranstalten, und ein philosophischesSymbol, welches nicht unverändert überliefert, sondern erwei-tert werden soll; dazu also Freiheit, und diese zu erhaltendes Lehrers Pflicht. Er kann sich irren; da mögen ihn Anderebestreiten. Die Sache bleibt auf dem Gebiete der Lehre. —Dies unser Palladium; und wer es anders will, der müssteeben die Menschheit anfeinden. Eine solche Verfassung wäreschlechthin unrechtmässig, und kein Mensch könnte mit gutemGewissen in ihr bleiben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این آزادیِ آموزش، به شیوه‌ای سنتی و تاریخی نیز در اروپای مسیحیِ ما وجود دارد؛ و هرکس به آن دست‌اندازی کند، نمی‌خواهد این امرِ تاریخی را حفظ کند، بلکه می‌خواهد امری کاملاً تازه و بی‌سابقه را خود به درون بیاورد. در همه جا مؤسسات آموزشی وجود دارند، و یک نمادِ فلسفی که قرار نیست دست‌نخورده منتقل شود، بلکه باید گسترش یابد؛ بنابراین، آزادیِ این کار و حفظِ آن، تکلیف معلم است. او ممکن است به خطا رود؛ بگذار دیگران با او به مخالفت برخیزند. موضوع در حوزهٔ آموزش باقی می‌ماند. — این پالادیومِ ماست؛ و هرکس غیر از این بخواهد، ناگزیر باید با بشریت دشمنی ورزد. چنین ساختاری مطلقاً نامشروع خواهد بود و هیچ‌کس نمی‌تواند با وجدان آسوده در آن باقی بماند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese Lehrfreiheit ist aber auch wirklich hergebrachter-maassen und geschichtlich in unserem christlichen Europa;und wer sie antastet, der will nicht dieses Geschichtliche er-halten, sondern selbst ein durchaus Neues und Unerhörtes einführen. Ueberall Lehranstalten, und ein philosophischesSymbol, welches nicht unverändert überliefert, sondern erwei-tert werden soll; dazu also Freiheit, und diese zu erhaltendes Lehrers Pflicht. Er kann sich irren; da mögen ihn Anderebestreiten. Die Sache bleibt auf dem Gebiete der Lehre. —Dies unser Palladium; und wer es anders will, der müssteeben die Menschheit anfeinden. Eine solche Verfassung wäreschlechthin unrechtmässig, und kein Mensch könnte mit gutemGewissen in ihr bleiben.",
+    "terms_used": [
+      "تکلیف",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح Pflicht به تکلیف مطابق واژه‌نامه"
   },
   {
     "id": "FSW4-p01101",
@@ -18301,8 +18340,13 @@
     "work": "FSW4",
     "edition_ref": "S. 400",
     "de": "Dies die Lehrstrenge; in der That aber ist es nicht so.Ich habe zu einer anderen Zeit gesagt, dass selbst die, mitdenen wir jetzt in einem gerechten Kriege begriffen sind, je-nes Princip in seiner Allgemeinheit nicht antasten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این سخت‌گیریِ آموزشی است؛ اما در واقع امر چنین نیست. من در زمان دیگری گفته‌ام که حتی کسانی که ما اکنون با آن‌ها در جنگی عادلانه به سر می‌بریم، آن اصل را در کلیتِ آن نقض نمی‌کنند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies die Lehrstrenge; in der That aber ist es nicht so.Ich habe zu einer anderen Zeit gesagt, dass selbst die, mitdenen wir jetzt in einem gerechten Kriege begriffen sind, je-nes Prinzip in seiner Allgemeinheit nicht antasten.",
+    "terms_used": [
+      "کلیت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01102",
@@ -18310,8 +18354,11 @@
     "work": "FSW4",
     "edition_ref": "S. 400",
     "de": "So viel zur Einleitung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تا اینجا درباره مقدمه.",
+    "status": "ai_reviewed",
+    "de_normalized": "So viel zur Einleitung.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01103",
@@ -18319,8 +18366,13 @@
     "work": "FSW4",
     "edition_ref": "S. 401",
     "de": "Lassen Sie uns indess den schulgerechten Vortrag des an-gekündigten Gegenstandes aufschieben, und uns unterbrechendurch ein allerdings dahin gehörendes Bruchstück, das zudemZeit und Umgebung uns unmittelbar darbietet: — durch dieFrage: Was ist ein eigentlicher — wahrhafter — Krieg, undwas liegt in dem Begriffe eines solchen?",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، اجازه دهید ارائه روشمند و آکادمیک موضوع اعلام‌شده را به تأخیر بیندازیم، و با تکه‌ای که قطعاً به آن تعلق دارد — و زمان و محیط نیز آن را بی‌واسطه در اختیار ما می‌گذارند — سخن خود را قطع کنیم: — با این پرسش که: جنگِ اصیل — حقیقی — چیست، و چه چیزی در مفهومِ چنین جنگی نهفته است؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Lassen Sie uns indess den schulgerechten Vortrag des an-gekündigten Gegenstandes aufschieben, und uns unterbrechendurch ein allerdings dahin gehörendes Bruchstück, das zudemZeit und Umgebung uns unmittelbar darbietet: — durch dieFrage: Was ist ein eigentlicher — wahrhafter — Krieg, undwas liegt in dem Begriffe eines solchen?",
+    "terms_used": [
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01104",
@@ -18328,8 +18380,11 @@
     "work": "FSW4",
     "edition_ref": "S. 401",
     "de": "— Ein dazu gehöriges Bruchstück: — es ist theils vorbe-reitet durch das bisher Gesagte, und nur unter Voraussetzungdesselben ganz verständlich; theils bereitet es vor, und leitetes ein vieles Künftige; — wie wir uns denn berufen werdenauf künftige weitere Auseinandersetzungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "— تکه‌ای که به این امر تعلق دارد: — این تکه از سویی به واسطه مباحث گفته‌شده تا به اینجا آماده شده و تنها با پیش‌فرض گرفتن آن‌ها کاملاً قابل فهم است؛ و از سوی دیگر، خود مقدمه‌ای است برای بسیاری از امور آینده و آن‌ها را هدایت می‌کند؛ — چرا که ما به بحث‌ها و بررسی‌های آتی بیشتر ارجاع داده خواهیم شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "— Ein dazu gehöriges Bruchstück: — es ist theils vorbe-reitet durch das bisher Gesagte, und nur unter Voraussetzungdesselben ganz verständlich; theils bereitet es vor, und leitetes ein vieles Künftige; — wie wir uns denn berufen werdenauf künftige weitere Auseinandersetzungen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01105",
@@ -18337,8 +18392,14 @@
     "work": "FSW4",
     "edition_ref": "S. 401",
     "de": "Zuvor: Ich traue Ihnen nicht die verkehrten Begriffe zu,die ich als die Begriffe des gemeinen Volks nachweisen werde;dennoch glaube ich zugleich, dass es zuträglich seyn wird, —wie es denn der Jünger der Wissenschaft wenigstens würdigist, — eine klare Einsicht in den aufzustellenden Gegensatzzu bekommen. — Dies aber zur Mittheilung und Einwirkungauf Ihre Umgebung: denn es ist unmittelbare Volkssache, zu-nächst eingreifend ins Leben. Nicht nur die Lage — sogardie unmittelbar praktische Behörde, die Regierung, hat den ge- 402 Die Staatslehre, oder 38 genwärtigen Krieg für einen wahren erklärt, ganz in dem Sinne,den ich aufstellen werde, in mehreren Verordnungen, unteranderen in der über den Landsturm. Einer der seltenen,nicht oft erlebten Fälle, wo Wissenschaft und Regierung über-einkommen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش از هر چیز: من مفاهیم نادرستی را که به‌عنوان مفاهیم توده عام نشان خواهم داد، به شما نسبت نمی‌دهم؛ با وجود این، هم‌زمان باور دارم که مفید خواهد بود — همان‌گونه که دست‌کم شایسته پوینده‌ی دانش است — که بینشی روشن نسبت به تقابل پیش‌رو به دست آوریم. — اما این کار برای انتقال و تأثیرگذاری بر پیرامون شماست: زیرا این مسئله، کاری مردمی و بی‌واسطه است که در وهله نخست در زندگی دخالت می‌کند. نه تنها وضعیت — بلکه حتی نهاد اجرایی بی‌واسطه یعنی دولت، جنگ کنونی را جنگی حقیقی اعلام کرده است، کاملاً در همان معنایی که من عرضه خواهم کرد، در چندین فرمان، از جمله در فرمان مربوط به شبه‌نظامیان مردمی (Landsturm). یکی از موارد نادر و کمیاب که در آن دانش و دولت با یکدیگر توافق دارند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvor: Ich traue Ihnen nicht die verkehrten Begriffe zu,die ich als die Begriffe des gemeinen Volks nachweisen werde;dennoch glaube ich zugleich, dass es zuträglich seyn wird, —wie es denn der Jünger der Wissenschaft wenigstens würdigist, — eine klare Einsicht in den aufzustellenden Gegensatzzu bekommen. — Dies aber zur Mittheilung und Einwirkungauf Ihre Umgebung: denn es ist unmittelbare Volkssache, zu-nächst eingreifend ins Leben. Nicht nur die Lage — sogardie unmittelbar praktische Behörde, die Regierung, hat den ge- 402 Die Staatslehre, oder 38 genwärtigen Krieg für einen wahren erklärt, ganz in dem Sinne,den ich aufstellen werde, in mehreren Verordnungen, unteranderen in der über den Landsturm. Einer der seltenen,nicht oft erlebten Fälle, wo Wissenschaft und Regierung über-einkommen.",
+    "terms_used": [
+      "مفاهیم",
+      "بی‌واسطه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01106",
@@ -18346,8 +18407,11 @@
     "work": "FSW4",
     "edition_ref": "S. 402",
     "de": "Der Gegensatz in der Ansicht des Krieges gründet sich,und folgt aus einem Gegensatze in der Ansicht des Staates,dieser wieder aus einem in der des menschlichen Lebens über-haupt. Wir müssen ausgehen von diesem letzten, um den er-sten in unserer Einsicht klar zu begründen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تقابل در نگاه به جنگ، بر تقابلی در نگاه به دولت استوار است و از آن ناشی می‌شود، و این یکی نیز بار دیگر از تقابلی در نگاه به زندگی انسانی به‌طور کلی سرچشمه می‌گیرد. ما باید از این مورد اخیر آغاز کنیم تا مورد نخست را در بینش خود به روشنی بنیاد نهیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Gegensatz in der Ansicht des Krieges gründet sich,und folgt aus einem Gegensatze in der Ansicht des Staates,dieser wieder aus einem in der des menschlichen Lebens über-haupt. Wir müssen ausgehen von diesem letzten, um den er-sten in unserer Einsicht klar zu begründen.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01107",
@@ -18355,8 +18419,16 @@
     "work": "FSW4",
     "edition_ref": "S. 402",
     "de": "Dem gewöhnlichen, natürlichen, unerleuchteten Menschenist das Leben, das durch die Wahrnehmung ihm gegebene,mithin dermalige, zeitliche und irdische Leben letzter Zweck,Zweck an sich. Denn weiter geht seine klare Erkenntnissnicht: da ists alle; — Nichts jenseits, für dessen Erscheinungihm wiederum dieses Leben gelte. Das Leben unbegriffen, undbloss angeschaut. Die historisch an ihn gekommene christlicheReligion, — die allerdings jenseits des gegenwärtigen Lebens geht,und dieses auf ein anderes, und dessen Belohnungen und Stra-fen bezieht, — bleibt, wenn sie auch geglaubt wird, eben nur ge-glaubt, an ihren Ort gestellt, ohne dass sie die ganze Erkennt-niss, und darum die Ansicht des gegenwärtigen Lebens weiterbestimmte: — an ihren Ort gestellt, eben ein besonderer, ab-gerissener Ort, höchstens Andachtsübungen und einen gewissenGottesdienst hervorbringend.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای انسان عام، طبیعی و نامتنور، زندگی — یعنی همان زندگی‌ای که از طریق ادراک حسی به او داده شده و در نتیجه زندگی کنونی، زمانی و زمینی اوست — آخرین غایت و غایت فی‌نفسه است. زیرا شناخت روشن او فراتر از این نمی‌رود: کار همان‌جا تمام است؛ — هیچ‌چیز در آن‌سوی وجود ندارد که ظهور آن بار دیگر برای او ارزش همین زندگی را داشته باشد. زندگی درک‌نشده و صرفاً شهودشده. دین مسیحی که به‌طور تاریخی به او رسیده است — دینی که البته فراتر از زندگی کنونی می‌رود و آن را به زندگی دیگری و پاداش‌ها و کیفرهای آن ارجاع می‌دهد — حتی اگر باور شود، باز هم صرفاً در حد باور در جایگاه خود باقی می‌ماند، بدون آنکه کل شناخت و از این رو نگاه به زندگی کنونی را بیشتر تعیین کند: — بلکه در جایگاه خود باقی می‌ماند، درست همچون جایگاهی خاص و منفک، که حداکثر اعمال عبادی و آیین پرستش خاصی را پدید می‌آورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dem gewöhnlichen, natürlichen, unerleuchteten Menschenist das Leben, das durch die Wahrnehmung ihm gegebene,mithin dermalige, zeitliche und irdische Leben letzter Zweck,Zweck an sich. Denn weiter geht seine klare Erkenntnissnicht: da ists alle; — Nichts jenseits, für dessen Erscheinungihm wiederum dieses Leben gelte. Das Leben unbegriffen, undbloss angeschaut. Die historisch an ihn gekommene christlicheReligion, — die allerdings jenseits des gegenwärtigen Lebens geht,und dieses auf ein anderes, und dessen Belohnungen und Stra-fen bezieht, — bleibt, wenn sie auch geglaubt wird, eben nur ge-glaubt, an ihren Ort gestellt, ohne dass sie die ganze Erkennt-niss, und darum die Ansicht des gegenwärtigen Lebens weiterbestimmte: — an ihren Ort gestellt, eben ein besonderer, ab-gerissener Ort, höchstens Andachtsübungen und einen gewissenGottesdienst hervorbringend.",
+    "terms_used": [
+      "ادراک حسی",
+      "فی‌نفسه",
+      "ظهور",
+      "باور"
+    ],
+    "review_notes": "اصلاح واژگان Wahrnehmung به ادراک حسی و Ansichsein به فی‌نفسه بر اساس واژه‌نامه."
   },
   {
     "id": "FSW4-p01108",
@@ -18364,8 +18436,11 @@
     "work": "FSW4",
     "edition_ref": "S. 402",
     "de": "Dies — das Leben — das Erste und Höchste. Das Nächstenach ihm die Mittel, dasselbe zu erhalten, es so mächtig, sobequem und so angenehm als möglich zu führen: irdische Gü-ter und Besitzthümer, immer nur bezogen auf Erhaltung undAnnehmlichkeit des irdischen Lebens, — und die Wege, umzu diesen zu gelangen, Gewerbfleiss und Handel. BlühendeGewerbe und soviel möglich Menschen durch einander in mög-lichstem Wohlstande, — dies das höchste Gut, der Himmel aufErden; etwas Höheres giebt die Erde nicht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این — یعنی زندگی — نخستین و والاترین چیز است. نزدیک‌ترین چیز به آن، ابزارهایی است برای حفظ آن و اداره آن تا حد امکان نیرومند، راحت و خوشایند: کالاها و دارایی‌های زمینی، که همگی صرفاً به حفظ و آسایش زندگی زمینی مربوط می‌شوند — و راه‌های رسیدن به آن‌ها، یعنی پیشه‌وری و تجارت. پیشه‌وری شکوفا و تا حد امکان مردمان در کنار یکدیگر با بیشترین میزان رفاه — این است والاترین خیر، بهشت بر روی زمین؛ زمین چیز والاتری عرضه نمی‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies — das Leben — das Erste und Höchste. Das Nächstenach ihm die Mittel, dasselbe zu erhalten, es so mächtig, sobequem und so angenehm als möglich zu führen: irdische Gü-ter und Besitzthümer, immer nur bezogen auf Erhaltung undAnnehmlichkeit des irdischen Lebens, — und die Wege, umzu diesen zu gelangen, Gewerbfleiss und Handel. BlühendeGewerbe und soviel möglich Menschen durch einander in mög-lichstem Wohlstande, — dies das höchste Gut, der Himmel aufErden; etwas Höheres giebt die Erde nicht.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01109",
@@ -18373,8 +18448,11 @@
     "work": "FSW4",
     "edition_ref": "S. 403",
     "de": "Warum treibt sich das Volk so, und schreit? Es will sich ernähren,Kinder zeugen, und die nähren, so gut es vermag.Merke dir Reisender das, und thue zu Hause des Gleichen!Weiter bringt es kein Mensch, stell' er sich, wie er auch will.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چرا این توده این‌قدر تقلا می‌کند و فریاد می‌کشد؟ او می‌خواهد غذا بخورد، بچه بیاورد و تا جایی که در توان دارد آن‌ها را سیر کند. مسافر، این را به خاطر بسپار و در خانه نیز چنین کن! هیچ‌کس، هرچند هم که خود را به هر دری بزند، فراتر از این نمی‌رود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Warum treibt sich das Volk so, und schreit? Es will sich ernähren,Kinder zeugen, und die nähren, so gut es vermag.Merke dir Reisender das, und thue zu Hause des Gleichen!Weiter bringt es kein Mensch, stell' er sich, wie er auch will.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01110",
