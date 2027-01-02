@@ -18460,8 +18460,15 @@
     "work": "FSW4",
     "edition_ref": "S. 403",
     "de": "Diese Mittel des Lebens, Eigenthum genannt, wie sie auchzusammengebracht seyen, gegen gewaltsamen Raub jeder Artzu schützen, dazu ist der Staat; er bloss das Mittel dazu,darum das Dritte in der Reihe. — Zuerst das Leben, sodanndas Gut, endlich der Staat, der es schützt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حفاظت از این وسایلِ زندگی، که مالکیت نامیده می‌شوند، به هر شکلی که فراهم آمده باشند، در برابر سرقت خشونت‌آمیزِ هر نوع، دولت برای همین منظور است؛ دولت صرفاً وسیله‌ای برای این کار است، از این رو سومینِ در این سلسله است. — نخست زندگی، سپس دارایی، و سرانجام دولت که از آن محافظت می‌کند.",
+    "status": "ai_draft",
+    "de_normalized": "Diese Mittel des Lebens, Eigenthum genannt, wie sie auchzusammengebracht seyen, gegen gewaltsamen Raub jeder Artzu schützen, dazu ist der Staat; er bloss das Mittel dazu,darum das Dritte in der Reihe. — Zuerst das Leben, sodanndas Gut, endlich der Staat, der es schützt.",
+    "terms_used": [
+      "Eigenthum",
+      "Staat",
+      "Dasein"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01111",
@@ -18469,8 +18476,16 @@
     "work": "FSW4",
     "edition_ref": "S. 403",
     "de": "Wie sie zusammengebracht seyen, sage ich — dieser Um-stand ist bedeutend, und gehört zu den Grundzügen dieserAnsicht. Erwerb und Handel und überhaupt alles menschlicheTreiben ist frei, und über die Gesetze des Staats durchauserhaben. Nur die Religion verbietet Meineid, der Staat, wiesich versteht, materiellen Raub; übrigens gelten alle Mittel derIndustrie. Auch findet eine Verjährung statt, selbst des Rau-bes, und bei dem Staate hat man die Producte dieser Industrienur anzuzeigen, damit er wisse, was er jedem zu schützenhabe: keinesweges aber darf er bei dem, was jeder ihm inseiner Hand vorzeigt, fragen nach dem Erwerbstitel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه آن‌ها چگونه فراهم آمده‌اند، می‌گویم — این امر حائز اهمیت است و جزو شالوده‌های بنیادینِ این دیدگاه به شمار می‌رود. کسب‌وکار و تجارت و به‌طور کلی تمام تقلاهای انسانی آزاد است و کاملاً فرا‌تر از قوانینِ دولت قرار دارد. تنها دین است که سوگند دروغ را منع می‌کند، و دولت، چنان‌که خود پیداست، سرقت مادی را؛ افزون بر این، تمام ابزارهای صنعت مجازند. همچنین مرور زمان (مشمول مرور زمان شدن) برقرار است، حتی در مورد سرقت، و در نزد دولت تنها باید فراورده‌های این صنایع را اعلام کرد تا دولت بداند از چه چیزی باید برای هر کس محافظت کند؛ اما به هیچ وجه مجاز نیست در باب آنچه هر کس در دست خود به او نشان می‌دهد، درباره عنوان کسب آن پرسش کند.",
+    "status": "ai_draft",
+    "de_normalized": "Wie sie zusammengebracht seyen, sage ich — dieser Um-stand ist bedeutend, und gehört zu den Grundzügen dieserAnsicht. Erwerb und Handel und überhaupt alles menschlicheTreiben ist frei, und über die Gesetze des Staats durchauserhaben. Nur die Religion verbietet Meineid, der Staat, wiesich versteht, materiellen Raub; übrigens gelten alle Mittel derIndustrie. Auch findet eine Verjährung statt, selbst des Rau-bes, und bei dem Staate hat man die Producte dieser Industrienur anzuzeigen, damit er wisse, was er jedem zu schützenhabe: keinesweges aber darf er bei dem, was jeder ihm inseiner Hand vorzeigt, fragen nach dem Erwerbstitel.",
+    "terms_used": [
+      "Gesetze",
+      "Staat",
+      "frei",
+      "Vermögen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01112",
@@ -18478,8 +18493,15 @@
     "work": "FSW4",
     "edition_ref": "S. 403",
     "de": "Der Staat eine Anstalt der Eigenthümer, die aus dem Na-turstande heraus, und vor allem Staate, und ohne alle Kund-nehmung des Staates, Eigenthümer sind. Die Staatsgewalt derDiener dieser Eigenthümer, der von ihnen für diese Dienstebezahlt wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "دولت نهادی است از آنِ مالکان، کسانی که از وضعیت طبیعی بیرون آمده‌اند و پیش از هر دولتی، و بدون هیچ‌گونه آگاهی‌رسانیِ دولت، مالک هستند. قدرت دولتی از آنِ خدمتکارانِ این مالکان است که از سوی آن‌ها برای این خدمات مزد می‌گیرند.",
+    "status": "ai_draft",
+    "de_normalized": "Der Staat eine Anstalt der Eigenthümer, die aus dem Na-turstande heraus, und vor allem Staate, und ohne alle Kund-nehmung des Staates, Eigenthümer sind. Die Staatsgewalt derDiener dieser Eigenthümer, der von ihnen für diese Dienstebezahlt wird.",
+    "terms_used": [
+      "Staat",
+      "Eigenthümer",
+      "Naturstand"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01113",
@@ -18487,8 +18509,16 @@
     "work": "FSW4",
     "edition_ref": "S. 403",
     "de": "Diese Ansicht des Staates ist sogar in den Schulen derWeisheit ziemlich allgemein. Sie zeigt sich in Lehren wie die:dass eigentlich die Grundeigenthümer (der Adel, vom schwe-dischen Worte Odal) die ursprünglichen Bürger und Stifterdes Staatsvereins seyen, und die nachher Hinzugekommenensich müssten gefallen lassen, was diese für Rechte ihnen ab-treten wollen; in dem Eifer für die Freiheit, das ist, Gesetzlo-sigkeit des Erwerbs, der Behauptung: dass Kirche, Schule,Handelsgilden und Innungen, und überhaupt so ziemlich alles,was sich nicht auf die bürgerliche Gesetzgebung bezieht, nichtStaatsanstalten, sondern nur Anstalten von Privatpersonenseyen, die dem Staate bloss angezeigt werden müssten für seine Schutzschuldigkeit; dass der Staat gänzlich wegfallenwürde, wenn es nur keine Räuber mehr gäbe, indem allesUebrige ausser seinem Umkreise liegt, wie oft gehört wird;und es giebt vielleicht auch unter Ihnen solche, denen dieseLehre vorgetragen worden, wie es zu geschehen pflegt, nichtohne Bissigkeit und schnippisches Wesen, und mitleidige Sei-tenblicke auf die, die zu so hoher Weisheit sich noch nichterhoben haben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این تلقی از دولت حتی در مدارسِ حکمت نیز نسبتاً عام است. این امر در آموزش‌هایی از این دست آشکار می‌شود که: اساساً مالکانِ زمین (اشراف، از واژه سوئدی Odal) شهروندان و بنیان‌گذارانِ نخستینِ اتحادیه دولتی هستند، و کسانی که بعداً به آن‌ها ملحق شده‌اند باید تن در دهند به آنچه اینان می‌خواهند از حقوق خود به ایشان واگذار کنند؛ در شور و اشتیاق برای آزادی، یعنی قانون‌گریزیِ کسب‌وکار، این ادعا که: کلیسا، مدرسه، اصناف و اتحادیه‌های تجاری، و به‌طور کلی تقریباً هر آنچه به قانون‌گذاری مدنی مربوط نمی‌شود، نه نهادهای دولتی، بلکه صرفاً نهادهای اشخاص خصوصی هستند که باید صرفاً برای انجام وظیفه حفاظتیِ دولت به آن اعلام شوند؛ اینکه اگر دیگر هیچ راهزنی وجود نداشته باشد، دولت به‌کلي از میان خواهد رفت، چرا که همه چیزِ دیگر در بیرون از حوزه پیرامونیِ آن قرار دارد، چنان‌که بارها شنیده می‌شود؛ و شاید در میان شما نیز کسانی باشند که این آموزش به آن‌ها ارائه شده است، چنان‌که رسم است، همراه با نیش‌وکنایه و منشِ سبکسرانه، و نگاه‌های عاقل اندر سفیه به کسانی که هنوز به چنان حکمت والایی صعود نکرده‌اند.",
+    "status": "ai_draft",
+    "de_normalized": "Diese Ansicht des Staates ist sogar in den Schulen derWeisheit ziemlich allgemein. Sie zeigt sich in Lehren wie die:dass eigentlich die Grundeigenthümer (der Adel, vom schwe-dischen Worte Odal) die ursprünglichen Bürger und Stifterdes Staatsvereins seyen, und die nachher Hinzugekommenensich müssten gefallen lassen, was diese für Rechte ihnen ab-treten wollen; in dem Eifer für die Freiheit, das ist, Gesetzlo-sigkeit des Erwerbs, der Behauptung: dass Kirche, Schule,Handelsgilden und Innungen, und überhaupt so ziemlich alles,was sich nicht auf die bürgerliche Gesetzgebung bezieht, nichtStaatsanstalten, sondern nur Anstalten von Privatpersonenseyen, die dem Staate bloss angezeigt werden müssten für seine Schutzschuldigkeit; dass der Staat gänzlich wegfallenwürde, wenn es nur keine Räuber mehr gäbe, indem allesUebrige ausser seinem Umkreise liegt, wie oft gehört wird;und es giebt vielleicht auch unter Ihnen solche, denen dieseLehre vorgetragen worden, wie es zu geschehen pflegt, nichtohne Bissigkeit und schnippisches Wesen, und mitleidige Sei-tenblicke auf die, die zu so hoher Weisheit sich noch nichterhoben haben.",
+    "terms_used": [
+      "Staat",
+      "Freiheit",
+      "Gesetz",
+      "Recht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01114",
@@ -18496,8 +18526,11 @@
     "work": "FSW4",
     "edition_ref": "S. 404",
     "de": "Hieraus folgt nun im Allgemeinen:",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون به‌طور کلی از این امر نتیجه می‌شود:",
+    "status": "ai_draft",
+    "de_normalized": "Hieraus folgt nun im Allgemeinen:",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01115",
@@ -18505,8 +18538,15 @@
     "work": "FSW4",
     "edition_ref": "S. 404",
     "de": "1) Die Menschheit zerfällt in zwei Grundstämme: die Eigen-thümer, und die Nichteigenthümer. Die ersteren sind nicht derStaat, — sie sind ja als solche vor allem Staate, und ohneseine Kundnehmung, wie sie es sind, — sondern sie haltenden Staat, wie ein Herr sich einen Bedienten hält, und derletztere ist in der That ihr Diener. Wer nun einen Dienerbezahlen kann, der dient nicht: mithin kommen auf die Mit-glieder der Staatsgewalt nur die Nichteigenthümer. Wer eige-nes Vermögen hat, dient nicht: der Diener dient, weil er nichtshat, um seinen Sold — der Soldat. Wer einen Diener hat, thutdie Dienste, für die er diesen bezahlt, nicht selber. Das Zei-chen — die Cantonfreiheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) بشریت به دو شاخه بنیادین تقسیم می‌شود: مالکان، و غیرمالکان. دسته اول دولت نیستند — زیرا آن‌ها به عنوان چنین اشخاصی پیش از هر دولتی و بدون آگاهیِ آن، همان‌که هستند، حضور دارند — بلکه آن‌ها دولت را حفظ می‌کنند، همچنان‌که اربابی خدمتکاری را برای خود نگه می‌دارد، و دسته دوم در واقع خدمتکارِ آن‌ها هستند. حال کسی که بتواند مزدی به خدمتکار بپردازد، خدمت نمی‌کند: از این رو اعضای قدرت دولتی تنها از میان غیرمالکان برمی‌خیزند. کسی که داراییِ خودش را دارد، خدمت نمی‌کند: خدمتکار خدمت می‌کند، چرا که چیزی ندارد تا با آن حقوقش را تأمین کند — سرباز (der Soldat). کسی که خدمتکاری دارد، خدماتی را که در ازای آن‌ها به او مزد می‌دهد، خودش انجام نمی‌دهد. نشانه — آزادی کانتونی (Cantonfreiheit).",
+    "status": "ai_draft",
+    "de_normalized": "1) Die Menschheit zerfällt in zwei Grundstämme: die Eigen-thümer, und die Nichteigenthümer. Die ersteren sind nicht derStaat, — sie sind ja als solche vor allem Staate, und ohneseine Kundnehmung, wie sie es sind, — sondern sie haltenden Staat, wie ein Herr sich einen Bedienten hält, und derletztere ist in der That ihr Diener. Wer nun einen Dienerbezahlen kann, der dient nicht: mithin kommen auf die Mit-glieder der Staatsgewalt nur die Nichteigenthümer. Wer eige-nes Vermögen hat, dient nicht: der Diener dient, weil er nichtshat, um seinen Sold — der Soldat. Wer einen Diener hat, thutdie Dienste, für die er diesen bezahlt, nicht selber. Das Zei-chen — die Cantonfreiheit.",
+    "terms_used": [
+      "Staat",
+      "Vermögen",
+      "Freiheit"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01116",
@@ -18514,8 +18554,13 @@
     "work": "FSW4",
     "edition_ref": "S. 404",
     "de": "2) Es ist den Eigenthümern durchaus gleichgültig, wer sieschützt, wenn sie nur geschützt werden; das einzige Augen-merk dabei ist: so wohlfeil als möglich. Der Staat ist einnothwendiges Uebel, weil er Geld kostet, man muss aber je-des Uebel so klein machen als möglich.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) برای مالکان کاملاً علی‌السویه است که چه کسی از آن‌ها محافظت می‌کند، مشروط بر اینکه محافظت شوند؛ تنها چشم‌انداز و هدف در این میان این است: تا حد امکان ارزان‌تر. دولت یک شرِّ ضروری است، زیرا هزینه برمی‌دارد، اما انسان باید هر شری را تا حد امکان کوچک سازد.",
+    "status": "ai_draft",
+    "de_normalized": "2) Es ist den Eigenthümern durchaus gleichgültig, wer sieschützt, wenn sie nur geschützt werden; das einzige Augen-merk dabei ist: so wohlfeil als möglich. Der Staat ist einnothwendiges Uebel, weil er Geld kostet, man muss aber je-des Uebel so klein machen als möglich.",
+    "terms_used": [
+      "Staat"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01117",
@@ -18523,8 +18568,14 @@
     "work": "FSW4",
     "edition_ref": "S. 404",
     "de": "Dies die Ansicht des Staates, als das Zweite: jetzt dasDritte. — Wenn es nun unter mehreren Staaten, die so ange-sehen werden, auch wohl sich selbst, in den Stellvertreternder Gewalt, nicht anders ansehen, zum Kriege kommt: waskann dieser bedeuten, und wie kann er geführt werden? Dader Stand der Eigenthümer in der gebildeten Welt sich, umseinen Erwerb ungehindert zu treiben, der Selbstvertheidigungbegiebt, so kann er sich auch nicht vertheidigen gegen seinenVertheidiger selbst; er steht, wie gegen alle Welt, also auch gegen ihn wehrlos da. Er kann darum auch nicht über denLohn der Vertheidigung mit ihm dingen, sondern muss ebengeben, was dieser verlangt; er kann nicht geben, was er will,sondern was sein Vertheidiger will; dieser aber wird, mit sel-tener Ausnahme, alles wollen, was der andere nur irgendgeben kann. Die Stelle eines solchen Vertheidigers dürftedarum leicht eine sehr einträgliche Stelle werden. Sie führtüberdies ihrer Natur nach dieses bei sich, dass der Willeeines solchen bindet schlechthin alle Willen in seiner Sphäre,selbst aber gebunden wird schlechthin durch keinen einzigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این بود تلقیِ دولت، به عنوان امر دوم: اکنون امر سوم. — اگر در میان چندین دولت که چنین نگریسته می‌شوند، و حتی خودِ آن‌ها نیز در چهره نمایندگانِ قدرت، به شکلی دیگر به آن نمی‌نگریستند، کار به جنگ بکشد: این جنگ چه معنایی می‌تواند داشته از و چگونه می‌تواند هدایت شود؟ از آنجا که طبقه مالکان در جهانِ پرورده و متمدن، برای آنکه کسب‌وکارِ خود را بدون مانع پیش ببرد، از دفاع از خود دست می‌کشد، پس نمی‌تواند در برابر خودِ مدافعِ خویش نیز دفاع کند؛ او همچنان‌که در برابر تمام جهان، در برابر او نیز دست‌بسته و بی‌دفاع می‌ایستد. از این رو او نمی‌تواند با او درباره مزدِ دفاع چانه‌زنی کند، بلکه ناچار است دقیقاً آنچه را که او مطالبه می‌کند بپردازد؛ او نمی‌تواند آنچه را که خود می‌خواهد ببازد یا بدهد، بلکه آنچه را که مدافعش می‌خواهد باید بدهد؛ اما مدافع، با استثنائاتی نادر، هر آنچه را که طرف مقابل به هر نحو بتواند بدهد، خواهد خواست. از این رو جایگاه چنین مدافعی به آسانی می‌تواند به جایگاهی بسیار پربار و سودآور مبدل شود. این جایگاه علاوه بر این بر حسب ذاتِ خود این پیامد را به همراه دارد که اراده چنین مدافعی مطلقاً بر تمام اراده‌ها در حوزه خود الزام‌آور است، اما خودِ آن مطلقاً توسط هیچ اراده‌ای الزام نمی‌شود.",
+    "status": "ai_draft",
+    "de_normalized": "Dies die Ansicht des Staates, als das Zweite: jetzt dasDritte. — Wenn es nun unter mehreren Staaten, die so ange-sehen werden, auch wohl sich selbst, in den Stellvertreternder Gewalt, nicht anders ansehen, zum Kriege kommt: waskann dieser bedeuten, und wie kann er geführt werden? Dader Stand der Eigenthümer in der gebildeten Welt sich, umseinen Erwerb ungehindert zu treiben, der Selbstvertheidigungbegiebt, so kann er sich auch nicht vertheidigen gegen seinenVertheidiger selbst; er steht, wie gegen alle Welt, also auch gegen ihn wehrlos da. Er kann darum auch nicht über denLohn der Vertheidigung mit ihm dingen, sondern muss ebengeben, was dieser verlangt; er kann nicht geben, was er will,sondern was sein Vertheidiger will; dieser aber wird, mit sel-tener Ausnahme, alles wollen, was der andere nur irgendgeben kann. Die Stelle eines solchen Vertheidigers dürftedarum leicht eine sehr einträgliche Stelle werden. Sie führtüberdies ihrer Natur nach dieses bei sich, dass der Willeeines solchen bindet schlechthin alle Willen in seiner Sphäre,selbst aber gebunden wird schlechthin durch keinen einzigen.",
+    "terms_used": [
+      "Staat",
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01118",
@@ -18532,8 +18583,11 @@
     "work": "FSW4",
     "edition_ref": "S. 405",
     "de": "Es ist darum sicher vorauszusehen, dass der, welcher zumBesitze dieses einzig trefflichen, das Leben, seine Kräftigkeitund seinen Genuss am allerbesten versichernden Platzes kommt,alles thun wird, um ihn auch seinen Erben und Erbnehmernzu versichern; und so wird denn die Vertheidigung der wehr-losen Eigenthümer der ganzen Welt anheimfallen einer gewis-sen Anzahl von Familien als ihr Erbbesitz.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، می‌توان با اطمینان پیش‌بینی کرد که کسی که به تملک این جایگاهِ یگانه ممتاز — جایگاهی که زندگی، نیرمندی و برخورداریِ انسان را به بهترین وجه تضمین می‌کند — نائل می‌آید، هر کاری خواهد کرد تا آن را برای وارثان و جانشینانِ خود نیز تضمین کند؛ و بدین سان، دفاع از مالکانِ بی‌دفاع در سراسر جهان، به عنوانِ مِلکِ موروثیِ خود، سهمِ تعداد معینی از خانواده‌ها خواهد شد.",
+    "status": "ai_draft",
+    "de_normalized": "Es ist darum sicher vorauszusehen, dass der, welcher zumBesitze dieses einzig trefflichen, das Leben, seine Kräftigkeitund seinen Genuss am allerbesten versichernden Platzes kommt,alles thun wird, um ihn auch seinen Erben und Erbnehmernzu versichern; und so wird denn die Vertheidigung der wehr-losen Eigenthümer der ganzen Welt anheimfallen einer gewis-sen Anzahl von Familien als ihr Erbbesitz.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01119",
@@ -18541,8 +18595,11 @@
     "work": "FSW4",
     "edition_ref": "S. 405",
     "de": "Da auf diese Weise das Vertheidigungsamt doch mehr ein-trägt, als es kostet, und, wer einmal ein bedeutendes Landvertheidigt, ziemlich mit derselben Kraftanstrengung auch dasbenachbarte vertheidigen könnte, so werden die Herrscher-familien einander zu verdrängen suchen; und so entsteht dennzwischen ihnen, den Herrscherfamilien, ein Krieg über dieFrage: ob ferner die eine oder die andere einen gewissen Di-strict vertheidigen solle, — was nichts verschlägt — und, wor-auf es eigentlich ankommt, den Gewinn, der dabei heraus-kommt, ziehen solle.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از آنجا که بدین ترتیب مقامِ دفاع منفعتِ بیشتری نسبت به هزینه‌اش به بار می‌آورد، و هرکس که روزی یک سرزمین مهم را دفاع می‌کند، با تقریباً همان مقدار تلاشِ نیرو می‌تواند سرزمینِ همسایه را نیز دفاع کند، خانواده‌های حاکم تلاش خواهند کرد یکدیگر را کنار بزنند؛ و بدین سان میان آن‌ها، یعنی خانواده‌های حاکم، جنگی درمی‌گیرد بر سرِ این پرسش که: آیا باز هم یکی یا دیگری باید ناحیه معینی را دفاع کند — که هیچ اهمیتی ندارد — و آنچه در واقع اهمیت دارد، این است که سودِ حاصل از آن را به چنگ آورد.",
+    "status": "ai_draft",
+    "de_normalized": "Da auf diese Weise das Vertheidigungsamt doch mehr ein-trägt, als es kostet, und, wer einmal ein bedeutendes Landvertheidigt, ziemlich mit derselben Kraftanstrengung auch dasbenachbarte vertheidigen könnte, so werden die Herrscher-familien einander zu verdrängen suchen; und so entsteht dennzwischen ihnen, den Herrscherfamilien, ein Krieg über dieFrage: ob ferner die eine oder die andere einen gewissen Di-strict vertheidigen solle, — was nichts verschlägt — und, wor-auf es eigentlich ankommt, den Gewinn, der dabei heraus-kommt, ziehen solle.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01120",
@@ -18550,8 +18607,11 @@
     "work": "FSW4",
     "edition_ref": "S. 405",
     "de": "Wem verschlägt nun diese Frage etwas? Eigentlich nurden beiden Herrscherfamilien: und diese mögen denn durchihre Söldner, die es sind, weil sie nichts haben, und denSchutz nicht bezahlen können, darum ihn in Person leistenmüssen, die Sache ausfechten lassen. Die Eigenthümer undGewerbtreibenden geht sie in der Regel ganz und gar nichtsan, und es wäre Thorheit, wenn sie sich hineinmengten: esist ein reiner Krieg der Herrscherfamilien. Denn ihnen ist esnur um den Schutz des Eigenthums zu thun, dieser aber wirdihnen, wer da auch siege. Daher wird auch in diesen Kriegen 406 Die Staatslehre, oder 43 die Sicherheit des Privateigenthums versprochen, nur das desStaates, heisst hier: der Herrscherfamilie, wird weggenommen,und der Bürger verliert dabei nichts, sondern gewinnt: esbleibt doch bei seinem Vertheidiger, dessen ihm durchausnichts verschlagende Person bloss verwandelt ist. Was sollteer thun? Sein Leben, seine gesunden Gliedmaassen in Gefahrsetzen? Man lebt nur einmal, das Leben ist das höchste Gut;womit will man ihm denn sein Leben und seine gesunden Glie-der bezahlen? — Seine Besitzthümer, sein Gewerbe verlassen?Nicht um eines Schrittes Breite, denn nur das Auge des eige-nen Herrn hütet wohl: sie könnten zu Schaden kommen, abernur durch sie hat sein Leben Werth, und ohne dieselbenwäre es auch nur jämmerlich. Sie sind an dasselbe gebun-den und seine Hüter: wo dies ist, da müssen sie seyn.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این پرسش برای چه کسی اهمیت دارد؟ در واقع فقط برای دو خانواده‌ی حاکم: و بگذارید آن‌ها این مسئله را به واسطه‌ی مزدورانِ خود حل‌وفصل کنند — کسانی که از این رو مزدورند که چیزی ندارند و نمی‌توانند بهای حفاظت را بپردازند، بنابراین ناچارند آن را شخصاً انجام دهند. این امر اصولاً هیچ ارتباطی با مالکان و پیشه‌وران ندارد و اگر در آن دخالت کنند حماقت خواهد بود: این یک جنگِ خالصِ میان خانواده‌های حاکم است. زیرا آن‌ها تنها به دنبالِ حفاظت از دارایی هستند، اما این حفاظت، هرکه هم که پیروز شود، برایشان فراهم خواهد شد. از این رو در این جنگ‌ها نیز (۴۰۶ فلسفه دولت، یا ۴۳ امنیتِ داراییِ خصوصی) تضمین می‌شود، و تنها داراییِ دولت — که در اینجا یعنی: خانواده‌ی حاکم — گرفته می‌شود، و شهروند در این میان چیزی از دست نمی‌دهد، بلکه سود می‌برد: کار همچنان با مدافعِ او پیش می‌رود که تنها شخصِ او، که به هیچ وجه اهمیتی ندارد، تغییر یافته است. او چه باید می‌کرد؟ زندگی و اندام‌های سالمِ خود را به خطر می‌انداخت؟ انسان فقط یک بار زندگی می‌کند، زندگی بالاترین خیر است؛ پس با چه چیزی می‌خواهند زندگی و اندام‌های سالمِ او را بپردازند؟ — دارایی‌ها و پیشه‌ی خود را رها کند؟ حتی به اندازه‌ی پهنای یک گام، زیرا فقط چشمِ اربابِ خود نگهبانِ خوبی است: آن‌ها ممکن است آسیب ببینند، اما زندگیِ او تنها به واسطه‌ی آن‌ها ارزش دارد، و بدون آن‌ها نیز صرفاً نکبت‌بار خواهد بود. آن‌ها به همان چیز پیوند خورده‌اند و نگهبانانِ آنند: هر جا که این باشد، آن‌ها نیز باید آنجا باشند.",
+    "status": "ai_draft",
+    "de_normalized": "Wem verschlägt nun diese Frage etwas? Eigentlich nurden beiden Herrscherfamilien: und diese mögen denn durchihre Söldner, die es sind, weil sie nichts haben, und denSchutz nicht bezahlen können, darum ihn in Person leistenmüssen, die Sache ausfechten lassen. Die Eigenthümer undGewerbtreibenden geht sie in der Regel ganz und gar nichtsan, und es wäre Thorheit, wenn sie sich hineinmengten: esist ein reiner Krieg der Herrscherfamilien. Denn ihnen ist esnur um den Schutz des Eigenthums zu thun, dieser aber wirdihnen, wer da auch siege. Daher wird auch in diesen Kriegen 406 Die Staatslehre, oder 43 die Sicherheit des Privateigenthums versprochen, nur das desStaates, heisst hier: der Herrscherfamilie, wird weggenommen,und der Bürger verliert dabei nichts, sondern gewinnt: esbleibt doch bei seinem Vertheidiger, dessen ihm durchausnichts verschlagende Person bloss verwandelt ist. Was sollteer thun? Sein Leben, seine gesunden Gliedmaassen in Gefahrsetzen? Man lebt nur einmal, das Leben ist das höchste Gut;womit will man ihm denn sein Leben und seine gesunden Glie-der bezahlen? — Seine Besitzthümer, sein Gewerbe verlassen?Nicht um eines Schrittes Breite, denn nur das Auge des eige-nen Herrn hütet wohl: sie könnten zu Schaden kommen, abernur durch sie hat sein Leben Werth, und ohne dieselbenwäre es auch nur jämmerlich. Sie sind an dasselbe gebun-den und seine Hüter: wo dies ist, da müssen sie seyn.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01121",
@@ -18559,8 +18619,13 @@
     "work": "FSW4",
     "edition_ref": "S. 406",
     "de": "Sobald der Feind — nicht der seinige, sondern der seinesvorigen Herrschers — sich seines Wohnsitzes nur bemächtigt,und die Söldner des anderen vertrieben hat, tritt alles wiederein in seinen vorigen Gang; seine Habe ist gesichert, und ergeht seinen Geschäften ruhig nach, wie vorher. Nur der Augen-blick, so lange er unentschieden ist, ist gefährlich; denn allerKampf verheert das Eigenthum. Während desselben ist Ruhedie erste Bürgerpflicht. — Bürger heisst Eigenthümer und Ge-werbtreibende, im Gegensatze des Söldners. Ruhe, dass erganz neutral, in sein Haus verschlossen, bei verrammelten Fen-stern, den Ausgang abwarte und sehe, wen derselbe ihm zumkünftigen Vertheidiger geben werde, wo möglich für einen gu-ten Vorrath weissen Brotes, frischen Fleisches und stärkenderGetränke gesorgt habe, mit denen er, nach Ausgang des Kam-pfes, dem Sieger, welcher von beiden es sey, sich empfehleund dessen Gewogenheit gewinne. Macht er es anders, sokönnte ja seine Person und seine Habe zu Schaden kommen.Dies in jedem Fall zu verhindern, muss ja selbst der wohlmei-nende Freund seines bisherigen Herrschers wünschen; dennman kann ja immer nicht wissen, ob nicht bei dem, so Gottwill, nächstens zu hoffenden schmählichen Frieden der Platzzurückgegeben werde: aber er wird offenbar von höherem Werthe seyn, wenn er unverwüstet ist, als wenn er verwü-stet wäre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به محض اینکه دشمن — نه دشمنِ خودش، بلکه دشمنِ حاکمِ پیشینِ او — بر اقامتگاهِ او مسلط شد و مزدورانِ دیگری را بیرون راند، همه‌چیز دوباره به روالِ پیشینِ خود بازمی‌گردد؛ دارایی‌اش ایمن است و او، درست مانند گذشته، با آرامش به کارهای خود می‌پردازد. تنها آن بازه‌ی زمانی، تا زمانی که نامشخص است، خطرناک می‌باشد؛ زیرا هر نبردی دارایی را ویران می‌کند. در طولِ آن، آرامش، بالاترین تکلیفِ شهروند است. — شهروند به معنای مالک و پیشه‌ور است، در تقابل با مزدور. آرامش، به این معنا که او کاملاً بی‌طرف، در خانه‌ی خود محبوس، با پنجره‌های تخته‌کوب‌شده، در انتظارِ پایانِ کار بماند و ببیند که آن [رویداد] چه کسی را به عنوان مدافعِ آینده‌اش به او خواهد داد، و اگر ممکن است، ذخیره‌ی خوبی از نانِ سفید، گوشتِ تازه و نوشیدنی‌های نیروبخش فراهم کرده باشد که با آن‌ها، پس از پایانِ نبرد، به پیروز — هر کدام از آن دو که باشد — عرضه بدارد و رضایتِ خاطرِ او را جلب کند. اگر جورِ دیگری رفتار کند، ممکن است شخص و دارایی‌اش آسیب ببیند. حتی دوستِ خیرخواهِ حاکمِ پیشینِ او نیز باید خودش بخواهد که از وقوعِ این امر در هر صورتی جلوگیری شود؛ زیرا آدم هرگز نمی‌تواند بداند که آیا در صلحِ شرم‌آوری که به خواستِ خدا امید می‌رود به زودی برقرار شود، این مکان پس داده نخواهد شد یا نه: اما آشکار است که اگر این مکان ویران‌نشده باشد، ارزشِ بالاتری خواهد داشت تا زمانی که ویران شده باشد.",
+    "status": "ai_draft",
+    "de_normalized": "Sobald der Feind — nicht der seinige, sondern der seinesvorigen Herrschers — sich seines Wohnsitzes nur bemächtigt,und die Söldner des anderen vertrieben hat, tritt alles wiederein in seinen vorigen Gang; seine Habe ist gesichert, und ergeht seinen Geschäften ruhig nach, wie vorher. Nur der Augen-blick, so lange er unentschieden ist, ist gefährlich; denn allerKampf verheert das Eigenthum. Während desselben ist Ruhedie erste Bürgerpflicht. — Bürger heisst Eigenthümer und Ge-werbtreibende, im Gegensatze des Söldners. Ruhe, dass erganz neutral, in sein Haus verschlossen, bei verrammelten Fen-stern, den Ausgang abwarte und sehe, wen derselbe ihm zumkünftigen Vertheidiger geben werde, wo möglich für einen gu-ten Vorrath weissen Brotes, frischen Fleisches und stärkenderGetränke gesorgt habe, mit denen er, nach Ausgang des Kam-pfes, dem Sieger, welcher von beiden es sey, sich empfehleund dessen Gewogenheit gewinne. Macht er es anders, sokönnte ja seine Person und seine Habe zu Schaden kommen.Dies in jedem Fall zu verhindern, muss ja selbst der wohlmei-nende Freund seines bisherigen Herrschers wünschen; dennman kann ja immer nicht wissen, ob nicht bei dem, so Gottwill, nächstens zu hoffenden schmählichen Frieden der Platzzurückgegeben werde: aber er wird offenbar von höherem Werthe seyn, wenn er unverwüstet ist, als wenn er verwü-stet wäre.",
+    "terms_used": [
+      "تکليف"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01122",
@@ -18568,8 +18633,13 @@
     "work": "FSW4",
     "edition_ref": "S. 407",
     "de": "Die Fortdauer des Kampfes verheert das Eigenthum, dashöchste Gut des Menschen nächst dem Leben, und bedrohetselbst Leben und Gesundheit, die allerhöchsten Güter. Manmuss dieselbe darum durch jedes Mittel abzukürzen suchen:dies ist die höchste Pflicht jedes verständigen Menschen nachausgebrochenem Kriege. Wenn also nach der bisherigen Ge-schichte schon zu vermuthen ist, wohin der Sieg sich wendenwerde, oder auch der Ausgang der ersten Schlacht dies schongezeigt hat, so muss man den unzeitigen Widerstand des dochzu Besiegenden nicht unterstützen. Alle haben sich zu vereini-gen, zu übergeben die Festungen, und Staatsgüter anzuzeigen;die Krieger, die Gewehre wegzuwerfen und überzugehen. DerSold dort ist ebenso gut.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ادامه‌ی نبرد، دارایی را ویران می‌کند که پس از زندگی، بالاترین خیرِ انسان است، و حتی خودِ زندگی و سلامت را — که بالاترینِ همه‌ی خیرها هستند — تهدید می‌کند. از این رو باید با هر وسیله‌ای کوشید تا آن را کوتاه کرد: پس از وقوعِ جنگ، این بالاترین تکلیفِ هر انسانِ خردمندی است. بنابر این، اگر بر اساسِ تاریخِ پیشین از هم‌اکنون می‌توان حدس زد که پیروزی به کدام سو مایل خواهد شد، یا اگر فرجامِ نخستین نبرد نیز این را نشان داده است، نباید از مقاومتِ بی‌هنگامِ کسی که به هر حال مغلوب خواهد شد، پشتیبانی کرد. همه باید متحد شوند، دژها را تسلیم کنند و اموالِ دولتی را نشان دهند؛ جنگاوران باید تفنگ‌های خود را به دور اندازند و تن به تسلیم دهند. جیره و مقرریِ آنجا هم به همان خوبی است.",
+    "status": "ai_draft",
+    "de_normalized": "Die Fortdauer des Kampfes verheert das Eigenthum, dashöchste Gut des Menschen nächst dem Leben, und bedrohetselbst Leben und Gesundheit, die allerhöchsten Güter. Manmuss dieselbe darum durch jedes Mittel abzukürzen suchen:dies ist die höchste Pflicht jedes verständigen Menschen nachausgebrochenem Kriege. Wenn also nach der bisherigen Ge-schichte schon zu vermuthen ist, wohin der Sieg sich wendenwerde, oder auch der Ausgang der ersten Schlacht dies schongezeigt hat, so muss man den unzeitigen Widerstand des dochzu Besiegenden nicht unterstützen. Alle haben sich zu vereini-gen, zu übergeben die Festungen, und Staatsgüter anzuzeigen;die Krieger, die Gewehre wegzuwerfen und überzugehen. DerSold dort ist ebenso gut.",
+    "terms_used": [
+      "تکليف"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01123",
@@ -18577,8 +18647,11 @@
     "work": "FSW4",
     "edition_ref": "S. 407",
     "de": "So ist gehandelt in der Seele eines vorurtheilsfreien undaufgeklärten Besitzers, der da Einsicht hat in den Werth derDinge. Vorurtheile aus barbarischen Zeiten, von göttlicherEinsetzung der Könige, Heiligkeit des Eides, Nationalehre, sindnichts für den, der klar geworden ist über die so einfachenSätze: dass das Leben das Erste, die Güter das Zweite, undder Staat erst das Dritte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این‌گونه در روانِ یک مالکِ بی‌تعصب و روشن‌اندیش عمل می‌شود که بینش در ارزشِ چیزها دارد. پیش‌داوری‌ها از روزگارانِ بربرین — از جمله انتصابِ الهیِ پادشاهان، قداستِ سوگند و شرافتِ ملی — برای کسی که درباره‌ی این گزاره‌های بسیار ساده به روشنی رسیده است هیچ پشیزی نمی‌ارزند: اینکه زندگی امرِ نخست، دارایی‌ها امرِ دوم، و دولت تازه امرِ سوم است.",
+    "status": "ai_draft",
+    "de_normalized": "So ist gehandelt in der Seele eines vorurtheilsfreien undaufgeklärten Besitzers, der da Einsicht hat in den Werth derDinge. Vorurtheile aus barbarischen Zeiten, von göttlicherEinsetzung der Könige, Heiligkeit des Eides, Nationalehre, sindnichts für den, der klar geworden ist über die so einfachenSätze: dass das Leben das Erste, die Güter das Zweite, undder Staat erst das Dritte.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01124",
