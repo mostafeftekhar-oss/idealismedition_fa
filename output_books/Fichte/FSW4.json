@@ -16490,8 +16490,14 @@
     "work": "FSW4",
     "edition_ref": "S. 363",
     "de": "Die niederen Volksklassen können ihrer Pflicht, ihr Ge-werbe höher zu bringen, kaum Genüge thun, ohne Leitung derhöheren Klassen, die im unmittelbaren Besitze der Erkenntnissesind. Es ist sonach",
-    "fa": "",
-    "status": "pending"
+    "fa": "طبقات پایین خلق به‌سختی می‌توانند بدون هدایت طبقات بالاتری که در تملک بی‌واسطه معرفت‌اند، تکلیف خود را در اعتلا بخشیدن به پیشهٔ خویش به انجام رسانند. ازاین‌رو چنین است که",
+    "status": "ai_reviewed",
+    "de_normalized": "Die niederen Volksklassen können ihrer Pflicht, ihr Ge-werbe höher zu bringen, kaum Genüge thun, ohne Leitung derhöheren Klassen, die im unmittelbaren Besitze der Erkenntnissesind. Es ist sonach",
+    "terms_used": [
+      "تکلیف",
+      "معرفت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00987",
@@ -16499,8 +16505,15 @@
     "work": "FSW4",
     "edition_ref": "S. 363",
     "de": "2) die Pflicht derselben, die Mitglieder der höheren Klassenzu ehren. Ich rede hier nicht von der Unterwürfigkeit, die siedem Verwalter der Gesetze, als solchem, nicht von derFolgsamkeit und dem Zutrauen, welches sie dem Volks-lehrer, als solchem, schuldig sind, denn dieses sind all-gemeine Pflichten; sondern von einer Achtung, die sie über-haupt für den Gelehrten und Künstler auch ausserhalbihres Amtes, als für höher gebildete Menschen haben sol-len. Diese Achtung besteht nun nicht etwa in äusserlichenEhrenbezeigungen, oder in einem stummen und sklavischenRespecte, sondern in der Voraussetzung, dass diese Männermehr verstehen, und weiter sehen, als sie selbst, und dassihrem Rathe und ihren Vorschlägen zur Verbesserung dieses oderjenes Verfahrens, der Erwerbszweige, des häuslichen Lebens,der Erziehung u. s. w. wohl Wahrheit und Einsicht zu Grundeliegen möge; nicht in einem blinden Glauben oder stummenGehorsam, den sie nicht schuldig sind, sondern nur in derblossen Aufmerksamkeit und vorläufigen Annahme, dass dieseVorschläge wohl vernünftig seyn könnten, und ihrer weiterenPrüfung würdig seyen. — Kurz: es ist, nur nicht ganz in dem-selben Grade, dieselbe Stimmung, von welcher wir eben ge-zeigt haben, dass sie erwachsenen Kindern gegen ihre Elternzukomme. — Diese Ehrerbietigkeit hängt ab von freier Ueber-legung und Reflexion, und man kann sie sonach, zwar nichtunmittelbar, wohl aber das Nachdenken, wodurch sie befördertwird, zur Pflicht machen. — Es ist ohne weiteres einleuchtend, 364 Das System der Sittenlehre 492 dass, wenn die niederen Klassen alle Vorschläge zur Verbes-serung, die von den höheren an sie kommen, ohne weiteresvon der Hand weisen, die ersteren nie weiter fortrückenwerden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) تکلیف آن‌هاست که اعضای طبقات بالاتر را ارج نهند. من در اینجا از سرسپردگی سخن نمی‌گویم که آن‌ها به عنوان کارگزار قوانین بدان مدیون‌اند، و نه از فرمانبرداری و اعتمادی که به معلم خلق به عنوان معلم مدیون‌اند، چرا که این‌ها تکالیفی عام‌اند؛ بلکه سخن از احترامی است که آن‌ها باید به‌طور کلی برای عالم و هنرمند، حتی خارج از حوزهٔ منصبشان، به عنوان انسان‌هایی با تربیت بالاتر قائل باشند. این احترام اما نه در ادای احترام‌های بیرونی یا در احترام صامت و برده‌وار، بلکه در این پیش‌فرض استوار است که این مردان بیشتر از خود آن‌ها درک می‌کنند و دورتر را می‌بینند، و این احتمال وجود دارد که حقیقت و بینش، بنیاد پیشنهادها و طرح‌های آن‌ها برای بهبود این یا آن رویه، شاخه‌های کسب‌وکار، زندگی خانوادگی، تربیت و غیره باشد؛ نه در باوری کور یا اطاعتی صامت که آن‌ها مدیون آن نیستند، بلکه تنها در توجه محض و پذیرش مقدماتی اینکه این پیشنهادها ممکن است عقلانی باشند و شایستهٔ بررسی بیشترند. — کوتاه سخن: این، البته نه کاملاً در همان درجه، همان منشی است که تازه نشان دادیم فرزندان بالغ را در برابر والدینشان سزاوار است. — این حرمت‌گذاری به تأمل و اندیشهٔ آزاد وابسته است و ازاین‌رو می‌توان بازاندیشی را که به آن یاری می‌رساند، هرچند نه به‌طور بی‌واسطه، بلکه به تکلیفی بدل ساخت. — این بی‌درنگ روشن است که اگر طبقات پایین هرگونه پیشنهاد بهبودی را که از سوی طبقات بالاتر به آن‌ها می‌رسد بی‌درنگ پس زنند، طبقات نخستین هرگز به جلو پیش نخواهند رفت.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) die Pflicht derselben, die Mitglieder der höheren Klassenzu ehren. Ich rede hier nicht von der Unterwürfigkeit, die siedem Verwalter der Gesetze, als solchem, nicht von derFolgsamkeit und dem Zutrauen, welches sie dem Volks-lehrer, als solchem, schuldig sind, denn dieses sind all-gemeine Pflichten; sondern von einer Achtung, die sie über-haupt für den Gelehrten und Künstler auch ausserhalbihres Amtes, als für höher gebildete Menschen haben sol-len. Diese Achtung besteht nun nicht etwa in äußerlichenEhrenbezeigungen, oder in einem stummen und sklavischenRespecte, sondern in der Voraussetzung, dass diese Männermehr verstehen, und weiter sehen, als sie selbst, und dassihrem Rathe und ihren Vorschlägen zur Verbesserung dieses oderjenes Verfahrens, der Erwerbszweige, des häuslichen Lebens,der Erziehung u. s. w. wohl Wahrheit und Einsicht zu Grundeliegen möge; nicht in einem blinden Glauben oder stummenGehorsam, den sie nicht schuldig sind, sondern nur in derbloßen Aufmerksamkeit und vorläufigen Annahme, dass dieseVorschläge wohl vernünftig seyn könnten, und ihrer weiterenPrüfung würdig seyen. — Kurz: es ist, nur nicht ganz in dem-selben Grade, dieselbe Stimmung, von welcher wir eben ge-zeigt haben, dass sie erwachsenen Kindern gegen ihre Elternzukomme. — Diese Ehrerbietigkeit hängt ab von freier Ueber-legung und Reflexion, und man kann sie sonach, zwar nichtunmittelbar, wohl aber das Nachdenken, wodurch sie befördertwird, zur Pflicht machen. — Es ist ohne weiteres einleuchtend, 364 Das System der Sittenlehre 492 dass, wenn die niederen Klassen alle Vorschläge zur Verbes-serung, die von den höheren an sie kommen, ohne weiteresvon der Hand weisen, die ersteren nie weiter fortrückenwerden.",
+    "terms_used": [
+      "تکلیف",
+      "تأمل",
+      "عقلانی"
+    ],
+    "review_notes": "اصلاح تطبیق واژگانی و ساختار جملات فرعی"
   },
   {
     "id": "FSW4-p00988",
@@ -16508,8 +16521,14 @@
     "work": "FSW4",
     "edition_ref": "S. 364",
     "de": "Doch ist wohl zu bedenken, dass diese Ehrerbietigkeit fastlediglich nur durch die eigene Schuld der höheren Klassen ihnenversagt wird; und dass sie grösstentheils von der Achtung ab-hängt, welche diese selbst jenen bezeigen. — Man respectireihre Freiheit: denn zu befehlen hat man ihnen doch nichts,wenn man nicht, und inwiefern man nicht ihre Obrigkeit ist;sondern nur zu rathen. Man zeige Achtung für ihr Geschäft,und lasse es an sich merken, dass man die Würde desselbenkennt. Will man auf sie wirken, so lasse man sich herab zuihnen. Es giebt keine zwecklosere Eitelkeit, als die, vor Un-gelehrten gelehrt scheinen zu wollen. Sie wissen das nichtzu schätzen. — Die Regel des Umgangs mit ihnen — welchezugleich die alles populären Vortrags ist — ist die: man gehenur nicht von Principien aus, diese verstehen sie nicht undkönnen dem Gedankengange nicht folgen, sondern führe alles,was man ihnen zu sagen hat, so gut es möglich ist, auf ihreeigene Erfahrung zurück.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با وجود این، باید به‌خوبی اندیشید که این حرمت‌گذاری تقریباً منحصراً به‌واسطهٔ خطای خود طبقات بالاتر از آن‌ها دریغ می‌شود؛ و این امر بیش از همه به احترامی وابسته است که خود اینان به آن طبقات ابراز می‌دارند. — باید آزادی آن‌ها را محترم شمرد: چرا که اگر انسان مرجع اقتدار آن‌ها نباشد و تا آنجا که نباشد، در هر حال چیزی برای دستور دادن به آن‌ها ندارد؛ بلکه تنها باید به آن‌ها مشورت داد. باید به کسب‌وکار آن‌ها احترام گذاشت و نشان داد که انسان از شأن آن آگاه است. اگر کسی می‌خواهد بر آن‌ها تأثیر بگذارد، باید خود را تا سطح آن‌ها پایین آورد. هیچ خودشیفتگی‌ای بی‌معناتر از این نیست که بخواهی در برابر بی‌سوادان عالم به نظر رسی. آن‌ها این را قدر نمی‌دانند. — قاعدهٔ معاشرت با آن‌ها — که در عین حال قاعدهٔ هرگونه تقریر همه‌فهم است — این است: انسان به هیچ وجه از اصول آغاز نکند، چرا که آن‌ها این اصول را نمی‌فهمند و نمی‌توانند جریان اندیشه را دنبال کنند، بلکه هرآنچه را که برای گفتن به آن‌ها دارد، تا جای ممکن به تجربهٔ خود آن‌ها بازگرداند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Doch ist wohl zu bedenken, dass diese Ehrerbietigkeit fastlediglich nur durch die eigene Schuld der höheren Klassen ihnenversagt wird; und dass sie grösstentheils von der Achtung ab-hängt, welche diese selbst jenen bezeigen. — Man respectireihre Freiheit: denn zu befehlen hat man ihnen doch nichts,wenn man nicht, und inwiefern man nicht ihre Obrigkeit ist;sondern nur zu rathen. Man zeige Achtung für ihr Geschäft,und lasse es an sich merken, dass man die Würde desselbenkennt. Will man auf sie wirken, so lasse man sich herab zuihnen. Es giebt keine zwecklosere Eitelkeit, als die, vor Un-gelehrten gelehrt scheinen zu wollen. Sie wissen das nichtzu schätzen. — Die Regel des Umgangs mit ihnen — welchezugleich die alles populären Vortrags ist — ist die: man gehenur nicht von Prinzipien aus, diese verstehen sie nicht undkönnen dem Gedankengange nicht folgen, sondern führe alles,was man ihnen zu sagen hat, so gut es möglich ist, auf ihreeigene Erfahrung zurück.",
+    "terms_used": [
+      "آزادی",
+      "اصل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00989",
@@ -16517,8 +16536,17 @@
     "work": "FSW4",
     "edition_ref": "S. 364",
     "de": "Ueberhaupt das richtige Verhältniss zwischen höheren undniederen Klassen, die zweckmässige Wechselwirkung beider,ist die wahre Grundstütze, auf welcher die Verbesserung desMenschengeschlechts beruht. Die höheren sind der Geist desEinen grossen Ganzen der Menschheit; die niederen die Glied-maassen desselben; die ersten das denkende und entwerfende,die letzten das ausführende. Derjenige Leib ist gesund, inwelchem unmittelbar auf die Bestimmung des Willens jede Be-wegung ungehindert erfolgt; und er bleibt gesund, inwiefernder Verstand fortdauernd die gleiche Sorgfalt für die Erhaltungaller Glieder trägt. So in der Gemeine der Menschen. Istnur dieses Verhältniss, wie es seyn soll, so stellt zwischen denübrigen Ständen sebr bald von selbst das richtige Verhältnisssich ein. Wenn die niederen Stände in ihrer Bildung gehörigfortschreiten — und sie schreiten fort, wenn sie auf den Rath 493 nach den Principien der Wissenschaftslehre. 365 der höheren merken — so sieht der Staatsmann nicht mehrherab auf den Gelehrten, als auf einen müssigen Träumer, in-dem er selbst durch den Gang der Zeiten getrieben wird, dieIdeen des letzteren zu realisiren, und sie in der Erfahrung im-mer bestätigt findet; und auch er wird nicht mehr von ihmverachtet, als ein gedankenloser Empiriker. Dann liegen auchder Gelehrte und der sogenannte Geistliche nicht mehr imStreite in mehreren, oft in einer und derselben Person, weilder gemeine Mann stets fähiger wird, mit der Cultur des Zeit-alters fortzugehen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌طور کلی، نسبت درست میان طبقات بالاتر و پایین، کنش‌واکنش مقتضی هر دو، بنیاد استواری است که بهبود نوع بشر بر آن استوار است. طبقات بالاتر روح کل بزرگ بشریت‌اند؛ طبقات پایین اعضای آن؛ طبقات نخستین، اندیشنده و طراح؛ و طبقات واپسین، اجراکننده هستند. آن تن سالم است که در آن، بلافاصله پس از تعیّن اراده، هر حرکتی بی‌مانع انجام می‌گیرد؛ و تا آنجا که فاهمه پیوسته مراقبت یکسانی برای حفظ تمامی اعضا به عمل می‌آورد، تن سالم می‌ماند. در جامعهٔ انسانی نیز چنین است. اگر صرفاً این نسبت چنان باشد که باید باشد، در میان دیگر طبقات نیز بسیار زود به‌خودیِ‌خود نسبت درست برقرار می‌شود. هنگامی که طبقات پایین در پرورش خود به‌درستی پیش می‌روند — و اگر به مشاوره بر اساس اصول آموزهٔ دانش توجه کنند، پیش می‌روند — در این صورت دولتمرد دیگر با نگاهی تحقیرآمیز، همچون به خیالبافی بیکار، به عالم نمی‌نگرد، چرا که خود او توسط جریان زمانه رانده می‌شود تا ایده‌های عالم اخیر را به فعلیت برساند و آن‌ها را پیوسته در تجربه تأییدشده می‌یابد؛ و عالم نیز دیگر او را همچون تجربه‌گرایی بی‌اندیشه تحقیر نمی‌کند. در این صورت، عالم و اصطلاحاً روحانی نیز دیگر در چند تن، و اغلب در یک و همان شخص، در نزاع با یکدیگر نیستند، زیرا انسان عامی روزبه‌روز تواناتَر می‌شود تا با فرهنگ عصر پیش برود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ueberhaupt das richtige Verhältniss zwischen höheren undniederen Klassen, die zweckmässige Wechselwirkung beider,ist die wahre Grundstütze, auf welcher die Verbesserung desMenschengeschlechts beruht. Die höheren sind der Geist desEinen grossen Ganzen der Menschheit; die niederen die Glied-maassen desselben; die ersten das denkende und entwerfende,die letzten das ausführende. Derjenige Leib ist gesund, inwelchem unmittelbar auf die Bestimmung des Willens jede Be-wegung ungehindert erfolgt; und er bleibt gesund, inwiefernder Verstand fortdauernd die gleiche Sorgfalt für die Erhaltungaller Glieder trägt. So in der Gemeine der Menschen. Istnur dieses Verhältniss, wie es seyn soll, so stellt zwischen denübrigen Ständen sebr bald von selbst das richtige Verhältnisssich ein. Wenn die niederen Stände in ihrer Bildung gehörigfortschreiten — und sie schreiten fort, wenn sie auf den Rath 493 nach den Prinzipien der Wissenschaftslehre. 365 der höheren merken — so sieht der Staatsmann nicht mehrherab auf den Gelehrten, als auf einen müssigen Träumer, in-dem er selbst durch den Gang der Zeiten getrieben wird, dieIdeen des letzteren zu realisiren, und sie in der Erfahrung im-mer bestätigt findet; und auch er wird nicht mehr von ihmverachtet, als ein gedankenloser Empiriker. Dann liegen auchder Gelehrte und der sogenannte Geistliche nicht mehr imStreite in mehreren, oft in einer und derselben Person, weilder gemeine Mann stets fähiger wird, mit der Cultur des Zeit-alters fortzugehen.",
+    "terms_used": [
+      "روح",
+      "فاهمه",
+      "تعیّن",
+      "آموزهٔ دانش",
+      "فعلیت"
+    ],
+    "review_notes": "اصلاح واژه‌های فاهمه و آموزهٔ دانش برابر واژه‌نامه"
   },
   {
     "id": "FSW4-p00990",
@@ -16526,8 +16554,13 @@
     "work": "FSW4",
     "edition_ref": "S. 365",
     "de": "Kaum könnte ich dieses Buch mit etwas zweckmässigeremschliessen, als mit der Aufzeigung des Hauptpunctes, auf wel-chem die Verbesserung unseres Geschlechts, als der Endzweckaller Sittenlehre, beruht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به‌سختی می‌توانستم این کتاب را با چیزی مقتضی‌تر از این به پایان برم که نشان دهم نقطهٔ اصلی اتکایی که بهبود نوع ما به عنوان غایت غایی تمام آموزهٔ اخلاق بر آن استوار است، کجاست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Kaum könnte ich dieses Buch mit etwas zweckmässigeremschliessen, als mit der Aufzeigung des Hauptpunctes, auf wel-chem die Verbesserung unseres Geschlechts, als der Endzweckaller Sittenlehre, beruht.",
+    "terms_used": [
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "اصلاح Sittenlehre به آموزهٔ اخلاق برابر واژه‌نامه"
   },
   {
     "id": "FSW4-p00991",
@@ -16535,8 +16568,14 @@
     "work": "FSW4",
     "edition_ref": "S. 369",
     "de": "Vorträge verschiedenen Inhaltes aus der angewendeten Philo-sophie haben wir angekündigt: — was nun zuvörderst Philo-sophie, und was angewendete sey, darüber können wir vor-läufig und mit Einem Worte nicht deutlich werden; wie wirausserdem zu dem angegebenen verschiedenen Inhalte kom-men, wird sich zeigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تقریرها با محتوای گوناگون از فلسفهٔ کاربردی را اعلام کرده‌ایم: — اینکه اکنون پیش از هر چیز فلسفه چیست، و فلسفهٔ کاربردی چه چیزی است، دربارهٔ این نمی‌توانیم به‌طور موقت و در یک کلمه به وضوح برسیم؛ اینکه افزون بر این چگونه به محتواهای گوناگون ذکرشده می‌رسیم، خود را نشان خواهد داد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Vorträge verschiedenen Inhaltes aus der angewendeten Philo-sophie haben wir angekündigt: — was nun zuvörderst Philo-sophie, und was angewendete sey, darüber können wir vor-läufig und mit Einem Worte nicht deutlich werden; wie wirausserdem zu dem angegebenen verschiedenen Inhalte kom-men, wird sich zeigen.",
+    "terms_used": [
+      "محتوا",
+      "فلسفه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00992",
@@ -16544,8 +16583,13 @@
     "work": "FSW4",
     "edition_ref": "S. 369",
     "de": "Wenn wir Philosophie anwenden, so fragt sichs, was Phi-losophie überhaupt sey? Dies beantworten wir vor allen Din-gen, indem ohne dies über alles Künftige sich keine Klarheitverbreiten kann.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هنگامی که فلسفه را به کار می‌بندیم، این پرسش پیش می‌آید که فلسفه به‌طور کلی چیست؟ ما پیش از هر چیز به این پرسش پاسخ می‌دهیم، زیرا بدون این، هیچ روشنی‌ای نمی‌تواند دربارهٔ تمامی آینده گسترش یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn wir Philosophie anwenden, so fragt sichs, was Phi-losophie überhaupt sey? Dies beantworten wir vor allen Din-gen, indem ohne dies über alles Künftige sich keine Klarheitverbreiten kann.",
+    "terms_used": [
+      "فلسفه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00993",
@@ -16553,8 +16597,13 @@
     "work": "FSW4",
     "edition_ref": "S. 369",
     "de": "Der Name in seiner ursprünglichen Wortbedeutung machtschon wahrscheinlich, dass man Etwas suche, was man selbstnicht kennt, durch Misvergnügen mit dem Bekannten und dun-kele Ahnung getrieben. — Wenn wir über diesen Zustand hin-aus sind, so ist es unsere Sache, jenen ihre Ahnung zu erklä-ren, und ihnen genau zu sagen, was sie eigentlich wollen. Indieser Lage könnte uns nun wohl begegnen:",
-    "fa": "",
-    "status": "pending"
+    "fa": "این نام در معنای اصیل واژگانی خود از هم‌اکنون محتمل می‌سازد که انسان در پی چیزی است که خود آن را نمی‌شناسد، و نارضایتی از امر شناخته‌شده و حدس و گمان مبهم او را به جلو می‌راند. — هنگامی که از این وضعیت عبور کردیم، کار ما این است که آن حدس و گمان آن‌ها را تبیین کنیم و دقیقاً به آن‌ها بگوییم که در واقع چه می‌خواهند. در این موقعیت ممکن است با این امر روبه‌رو شویم:",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Name in seiner ursprünglichen Wortbedeutung machtschon wahrscheinlich, dass man Etwas suche, was man selbstnicht kennt, durch Misvergnügen mit dem Bekannten und dun-kele Ahnung getrieben. — Wenn wir über diesen Zustand hin-aus sind, so ist es unsere Sache, jenen ihre Ahnung zu erklä-ren, und ihnen genau zu sagen, was sie eigentlich wollen. Indieser Lage könnte uns nun wohl begegnen:",
+    "terms_used": [
+      "معنا"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00994",
@@ -16562,8 +16611,15 @@
     "work": "FSW4",
     "edition_ref": "S. 369",
     "de": "a. dass keiner, der bisher darüber gesprochen, so sich er-klärt, weil sie nemlich alle nur suchten, nicht fanden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف. اینکه هیچ‌کس، از آن کسانی که تاکنون درباره‌ی آن سخن گفته‌اند، خود را بدین‌گونه تبیین نکرده است، زیرا به راستی همه‌ی آن‌ها تنها در پی جست‌وجو بوده‌اند، نه یافتن.",
+    "status": "ai_reviewed",
+    "de_normalized": "a. dass keiner, der bisher darüber gesprochen, so sich er-klärt, weil sie nemlich alle nur suchten, nicht fanden.",
+    "terms_used": [
+      "تبیین",
+      "جست‌وجو",
+      "یافتن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00995",
@@ -16571,8 +16627,15 @@
     "work": "FSW4",
     "edition_ref": "S. 369",
     "de": "b. Dass also unsere Erklärung nicht schon bekannt sey,darum schon verständlich, sondern dass man eben lernen müsse sie verstehen, indem man sie construirt, im freien Denken sichbeschreibt. — Gleich jetzt also, beim Beginne schon, habenwir ein solches Selbstdenken zu vollziehen. Die Historie würdeerinnern: „Du kennst doch!“ So nicht wir.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ب. بنابراین، اینکه تبیین ما از پیش شناخته‌شده نیست، از این رو خود قابل فهم است، بلکه انسان باید تازه فهمیدنِ آن را بیاموزد، به این صورت که آن را می‌سازد، و در تفکر آزاد برای خود توصیف می‌کند. — پس هم‌اکنون در همان آغاز، ما چنین خوداندیشی‌ای را به انجام می‌رسانیم. تاریخ یادآوری خواهد کرد: «تو که می‌دانی!» اما ما این‌گونه نیستیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "b. Dass also unsere Erklärung nicht schon bekannt sey,darum schon verständlich, sondern dass man eben lernen müsse sie verstehen, indem man sie construirt, im freien Denken sichbeschreibt. — Gleich jetzt also, beim Beginne schon, habenwir ein solches Selbstdenken zu vollziehen. Die Historie würdeerinnern: „Du kennst doch!“ So nicht wir.",
+    "terms_used": [
+      "تبیین",
+      "تفکر آزاد",
+      "خوداندیشی"
+    ],
+    "review_notes": "اصلاح معادل کُنستروئه به ساختن برای روانی متن فارسی."
   },
   {
     "id": "FSW4-p00996",
@@ -16580,8 +16643,14 @@
     "work": "FSW4",
     "edition_ref": "S. 370",
     "de": "c. Dass andere, die bisher schon darüber gesprochen ha-ben und sprechen, unwillig werden; weil, wenn wir Recht hät-ten, an den Tag käme, dass sie bisher etwas nicht gewusst,sondern es erst lernen müssten, was niemals ein Meister gernsich sagen lässt. Dies Schicksal nun müssen wir tragen unduns darein ergeben, als unabtrennlich von der Sache!",
-    "fa": "",
-    "status": "pending"
+    "fa": "ج. اینکه دیگران، کسانی که تاکنون درباره‌ی آن سخن گفته‌اند و سخن می‌گویند، ناخشنود می‌شوند؛ زیرا اگر ما حق داشتیم، آشکار می‌شد که آن‌ها تاکنون چیزی را ندانسته‌اند، بلکه تازه باید آن را بیاموزند، چیزی که هیچ‌گاه هیچ استادی به دلخواه خود اجازه نمی‌دهد به او گفته شود. حالا ما باید این سرنوشت را به جان بخریم و تن به آن بدهیم، چونان امری جدایی‌ناپذیر از موضوع!",
+    "status": "ai_reviewed",
+    "de_normalized": "c. Dass andere, die bisher schon darüber gesprochen ha-ben und sprechen, unwillig werden; weil, wenn wir Recht hät-ten, an den Tag käme, dass sie bisher etwas nicht gewusst,sondern es erst lernen müssten, was niemals ein Meister gernsich sagen lässt. Dies Schicksal nun müssen wir tragen unduns darein ergeben, als unabtrennlich von der Sache!",
+    "terms_used": [
+      "حق",
+      "موضوع"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00997",
@@ -16589,8 +16658,16 @@
     "work": "FSW4",
     "edition_ref": "S. 370",
     "de": "1) Erkennen, Wissen, Sichvorstellen, — dies kennt ein Je-der, kennt es unmittelbar, und muss es kennen, dadurch, dasser es ist: und wer es nicht kennte durch sich, dem wäre vonaussen her diese Kenntniss nicht beizubringen. Nun bemer-ken Sie wohl das Postulat, nicht überhaupt zu erkennen, son-dern das Erkennen wieder zu erkennen, als besonderes, alsEtwas, das da ist, sich hinzustellen. — Dies nun muss jederin eigener Person thun; jeder hat selbst etwas zu construirenund anzuschauen: nur dadurch ist er in unserer Methode, undnur von dem also Construirten ist die Rede, nicht von Frem-dem, bloss Erzähltem; so kann es auch keiner auffassen, diesist gegen alle philosophische Methode.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) شناخت، معرفت، بازنمودن، — این را هر کسی می‌شناسد، آن را بی‌واسطه می‌شناسد، و باید بشناسد، به این واسطه که خودش آن است: و هر کس آن را از طریق خود نمی‌شناخت، این معرفت از بیرون به او آموخته نمی‌شد. حال شما به خوبی به آن اصل موضوعه توجه کنید، که سخن از شناختِ به‌طور مطلق نیست، بلکه شناختِ دوباره‌ی شناخت است، چونان امری خاص، چونان چیزی که هست، تا خود را بنمایاند. — این را اکنون هر کسی باید شخصاً انجام دهد؛ هرکسی خود باید چیزی را بسازد و شهود کند: تنها از این طریق است که او در روش ما قرار دارد، و تنها از آنچه بدین‌گونه ساخته شده است سخن در میان است، نه از امری بیگانه و صرفاً روایت‌شده؛ وگرنه هیچ‌کس نمی‌تواند آن را دریابد، این بر خلاف همه‌ی روش فلسفی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Erkennen, Wissen, Sichvorstellen, — dies kennt ein Je-der, kennt es unmittelbar, und muss es kennen, dadurch, dasser es ist: und wer es nicht kennte durch sich, dem wäre vonaussen her diese Kenntniss nicht beizubringen. Nun bemer-ken Sie wohl das Postulat, nicht überhaupt zu erkennen, son-dern das Erkennen wieder zu erkennen, als besonderes, alsEtwas, das da ist, sich hinzustellen. — Dies nun muss jederin eigener Person thun; jeder hat selbst etwas zu construirenund anzuschauen: nur dadurch ist er in unserer Methode, undnur von dem also Construirten ist die Rede, nicht von Frem-dem, bloss Erzähltem; so kann es auch keiner auffassen, diesist gegen alle philosophische Methode.",
+    "terms_used": [
+      "شناخت",
+      "معرفت",
+      "اصل موضوعه",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00998",
@@ -16598,8 +16675,16 @@
     "work": "FSW4",
     "edition_ref": "S. 370",
     "de": "2) Philosophie wäre nun wohl Erkenntniss, Wissen; abernicht alles Wissen, vielmehr ein besonderes, unter ein gewis-ses genus gehörendes, mit seiner specifischen Differenz: — einbestimmtes im Gegensatze mit anderem. Welches nun? Rechtwär' es wohl nur durch den Besitz zu erkennen; — jetzt durchseinen Gegensatz.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) فلسفه اکنون همانا شناخت و معرفت خواهد بود؛ اما نه هر معرفتی، بلکه معرفتی خاص، متعلق به یک جنس (genus) معین، با تفاوت اختصاصیِ (specifische Differenz) آن: — امری معین در تقابل با امری دیگر. حال کدام یک؟ حقا که شناخت آن تنها از طریق تملک ممکن می‌بود؛ — اما اکنون از طریق تقابل آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Philosophie wäre nun wohl Erkenntniss, Wissen; abernicht alles Wissen, vielmehr ein besonderes, unter ein gewis-ses genus gehörendes, mit seiner specifischen Differenz: — einbestimmtes im Gegensatze mit anderem. Welches nun? Rechtwär' es wohl nur durch den Besitz zu erkennen; — jetzt durchseinen Gegensatz.",
+    "terms_used": [
+      "شناخت",
+      "معرفت",
+      "جنس",
+      "تقابل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p00999",
@@ -16607,8 +16692,15 @@
     "work": "FSW4",
     "edition_ref": "S. 370",
     "de": "Alle Erkenntniss liefert und hat ihre Welt, ihr System desSeyns. Im Gegensatze gegen die gewöhnliche Welt und ihrSystem des Seyns, liefert die Erkenntniss, von der wir spre-chen, eine durchaus neue; — sie selbst ist schöpferisches Or-gan, neues Auge, eben für eine neue Gesichtswelt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "هر شناختی جهانِ خود، یعنی نظامِ هستیِ خود را فراهم می‌کند و دارد. در تقابل با جهانِ متعارف و نظامِ هستیِ آن، شناختی که ما از آن سخن می‌گوییم، جهانی سرتاسر نو فراهم می‌کند؛ — خودِ آن اندامِ خلاق است، چشمی نو، دقیقاً برای جهانی نوین از دیدار.",
+    "status": "ai_reviewed",
+    "de_normalized": "Alle Erkenntniss liefert und hat ihre Welt, ihr System desSeins. Im Gegensatze gegen die gewöhnliche Welt und ihrSystem des Seins, liefert die Erkenntniss, von der wir spre-chen, eine durchaus neue; — sie selbst ist schöpferisches Or-gan, neues Auge, eben für eine neue Gesichtswelt.",
+    "terms_used": [
+      "شناخت",
+      "هستی",
+      "تقابل"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01000",
@@ -16616,8 +16708,16 @@
     "work": "FSW4",
     "edition_ref": "S. 370",
     "de": "Denken Sie einen Blindgeborenen: für ihn ist da, wasdurch den Gefühlssinn gegeben ist, aber kein Licht, keine Farbe,und alle die dadurch gebildeten Verhältnisse. Denken Sie, dasGesicht wird ihm geöffnet. So gerade ist es in der Philosophie. über das Verhältniss d. Urstaates zum Vernunftreiche. 371 — Durch die Geburt sind wir niedergesetzt in einem gewissenErkennen und Bewusstseyn, der Dinge, der gegebenen Erfah-rungswelt. Durch diese Erkenntniss werden eben die Dingeerkannt und gewusst: nicht einmal gewusst das Bewusstseynselbst, erkannt das Erkennen: dieses ist, in ihm geht man auf,als dem Höchsten und Letzten, dem absoluten Seyn: — nachobiger Vergleichung der innere Gefühlssinn zu nennen. Dabeinun kann der Mensch bleiben, aber auch darüber sich erhe-ben: — eben das Erkennen und Bewusstseyn selbst erkennen,wie ich Ihnen schon im Eingange angemuthet habe. — Ich habeSie dadurch in der That schon auf den Boden der Philosophieerhoben. Dies die neue Welt, gegeben durch das neue Organ.Es ist weiter auseinanderzusetzen: den Ort hätten wir gefunden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "کسی را تصور کنید که مادرزاد نابینا است: برای او آن چیزی هست که از طریق احساس داده شده است، اما هیچ نور، هیچ رنگ، و همه‌ی نسبت‌های شکل‌گرفته از این طریق وجود ندارد. تصور کنید که چشم او گشوده شود. در فلسفه نیز دقیقاً همین‌گونه است. درباره‌ی نسبت دولتِ نخستین به قلمرو عقل. ۳۷۱ — ما از طریق تولد در شناختی معین و آگاهی‌ای معین از چیزها، از جهانِ تجربه‌ی داده‌شده، قرار گرفته‌ایم. از طریق همین شناخت است که چیزها شناخته و دانسته می‌شوند: حتی خودِ آگاهی دانسته نمی‌شود، و شناخت شناخته نمی‌شود: این [شناخت] هست، و انسان در آن مستحیل می‌شود، چونان بالاترین و واپسین، چونان هستیِ مطلق: — که بنا بر قیاس پیشین، باید آن را حس درونی نامید. انسان می‌تواند در این وضعیت باقی بماند، اما همچنین می‌تواند از آن فراتر رود: — یعنی دقیقاً خودِ شناخت و آگاهی را بشناسد، همان‌گونه که من پیش‌تر در آغاز از شما خواسته بودم. — من با این کار شما را در واقع از پیش به قلمرو فلسفه فرا برده‌ام. این است جهانِ نو، که از طریق اندامِ نو داده شده است. این امر را باید بیشتر توضیح داد: مکانِ آن را یافته‌ایم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Denken Sie einen Blindgeborenen: für ihn ist da, wasdurch den Gefühlssinn gegeben ist, aber kein Licht, keine Farbe,und alle die dadurch gebildeten Verhältnisse. Denken Sie, dasGesicht wird ihm geöffnet. So gerade ist es in der Philosophie. über das Verhältniss d. Urstaates zum Vernunftreiche. 371 — Durch die Geburt sind wir niedergesetzt in einem gewissenErkennen und Bewusstsein, der Dinge, der gegebenen Erfah-rungswelt. Durch diese Erkenntniss werden eben die Dingeerkannt und gewusst: nicht einmal gewusst das Bewusstseinselbst, erkannt das Erkennen: dieses ist, in ihm geht man auf,als dem Höchsten und Letzten, dem absoluten Sein: — nachobiger Vergleichung der innere Gefühlssinn zu nennen. Dabeinun kann der Mensch bleiben, aber auch darüber sich erhe-ben: — eben das Erkennen und Bewusstsein selbst erkennen,wie ich Ihnen schon im Eingange angemuthet habe. — Ich habeSie dadurch in der That schon auf den Boden der Philosophieerhoben. Dies die neue Welt, gegeben durch das neue Organ.Es ist weiter auseinanderzusetzen: den Ort hätten wir gefunden.",
+    "terms_used": [
+      "عقل",
+      "شناخت",
+      "آگاهی",
+      "هستی"
+    ],
+    "review_notes": "اصلاح واژگانی دقیق بر اساس واژه‌نامه (حذف اضافات ترجمه تحت‌اللفظی)."
   },
   {
     "id": "FSW4-p01001",
@@ -16625,8 +16725,16 @@
     "work": "FSW4",
     "edition_ref": "S. 371",
     "de": "3) Diese Bemerkung, dass man eben wisse, vorstelle dieErfahrungswelt, kann man nun zerstreut fassen, und doch beider ersten Ansicht bleiben, dass Dinge an sich sind, kann bei-des für wahr halten, weil man seine Erkenntniss nicht zurEinheit vereinigt, unverständig und zerrissen ist. — Soll sieaber Einheit gewinnen, so kann Beides nicht wahr seyn: ent-weder nur Dinge, oder nur Bilder. Die Dinge sind durch ihrSeyn vollendet: woher denn also ihre Bilder? Woher ein Wis-sen derselben? — Umgekehrt aber folgen aus den Bildern dieDinge nothwendig, eben als die gebildeten, als der Gegenstanddes selbst als Bild erkannten, und schlechthin dafür sich ge-benden Bildes.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) این ملاحظه را که انسان جهانِ تجربه را می‌شناسد و بازنمود می‌کند، می‌توان به‌گونه‌ای پراکنده درک کرد و با این حال در همان نگاه نخست باقی ماند که چیزهای فی‌نفسه وجود دارند، و می‌توان هر دو را درست دانست، زیرا انسان شناختِ خود را به وحدت پیوند نمی‌دهد، بلکه نابخرد و ازهم‌گسیخته است. — اما اگر قرار است شناخت به وحدت دست یابد، هر دو نمی‌توانند درست باشند: یا فقط چیزها، یا فقط تصاویر. چیزها از طریق هستیِ خود کامل‌اند: پس تصاویرِ آن‌ها از کجا می‌آیند؟ شناختِ آن‌ها از کجا می‌آید؟ — اما در تقابل، چیزها به‌ناچار از تصاویر نتیجه می‌شوند، دقیقاً چونان امری تصویرشده، چونان موضوعِ تصویری که خود به عنوان تصویر شناخته می‌شود و قاطعانه خود را به عنوان آن می‌نمایاند.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Diese Bemerkung, dass man eben wisse, vorstelle dieErfahrungswelt, kann man nun zerstreut fassen, und doch beider ersten Ansicht bleiben, dass Dinge an sich sind, kann bei-des für wahr halten, weil man seine Erkenntniss nicht zurEinheit vereinigt, unverständig und zerrissen ist. — Soll sieaber Einheit gewinnen, so kann Beides nicht wahr seyn: ent-weder nur Dinge, oder nur Bilder. Die Dinge sind durch ihrSein vollendet: woher denn also ihre Bilder? Woher ein Wis-sen derselben? — Umgekehrt aber folgen aus den Bildern dieDinge nothwendig, eben als die gebildeten, als der Gegenstanddes selbst als Bild erkannten, und schlechthin dafür sich ge-benden Bildes.",
+    "terms_used": [
+      "فی‌نفسه",
+      "وحدت",
+      "شناخت",
+      "هستی"
+    ],
+    "review_notes": "رعایت دقیق معادل «فی‌نفسه» برای Ansichsein/An sich."
   },
   {
     "id": "FSW4-p01002",
@@ -16634,8 +16742,16 @@
     "work": "FSW4",
     "edition_ref": "S. 371",
     "de": "Dadurch nun hat die Welt sich uns verwandelt in eineganz andere: dort Dinge, hier nur Erkenntnisse, Begriffe; dortmaterielle Welt und geistige: uns gilt die letztere nur als dasRechte und Einzige; und darüber muss jeder mit sich selbstaufs Reine kommen. — Also dies ist festzuhalten: 1) dass nureine geistige, Begriffswelt, durchaus nicht und in keinem mög-lichen Sinne des Wortes eine materielle zugegeben werde; 2)dass wir dies nicht zufolge eines Räsonnements, sondern einesunmittelbaren Bewusstseyns erkennen. Eben nur der Bilder,der Bestimmungen des Wissens ist man sich bewusst, unddurchaus keines Anderen: zufolge der vorgegangenen Erhebung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، جهان نزد ما به جهانی کاملاً دیگرگون مبدل گشته است: در آنجا چیزها، و در اینجا صرفاً شناخت‌ها، مفهوم‌ها؛ در آنجا جهان مادی و جهان روحی: نزد ما دومی صرفاً چونان امر درست و یگانه اعتبار دارد؛ و در این باره هر کس باید با خویشتنِ خویش به توافق برسد. — بنابراین، این نکته باید ملکه ذهنی شود: ۱) اینکه صرفاً جهانی روحی و مفهومی پذیرفته شود، و به‌هیچ‌وجه و در هیچ معنای ممکنی از کلمه، جهانی مادی پذیرفته نشود؛ ۲) اینکه ما این امر را نه به پی‌آمدِ یک استدلال، بلکه بر اساسِ یک آگاهی بی‌واسطه می‌شناسیم. انسان صرفاً از تصاویر، از تعیّن‌های شناخت آگاه است، و به‌هیچ‌وجه از هیچ‌امر دیگری: به پی‌آمدِ عروجِ پیشین.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dadurch nun hat die Welt sich uns verwandelt in eineganz andere: dort Dinge, hier nur Erkenntnisse, Begriffe; dortmaterielle Welt und geistige: uns gilt die letztere nur als dasRechte und Einzige; und darüber muss jeder mit sich selbstaufs Reine kommen. — Also dies ist festzuhalten: 1) dass nureine geistige, Begriffswelt, durchaus nicht und in keinem mög-lichen Sinne des Wortes eine materielle zugegeben werde; 2)dass wir dies nicht zufolge eines Räsonnements, sondern einesunmittelbaren Bewusstseins erkennen. Eben nur der Bilder,der Bestimmungen des Wissens ist man sich bewusst, unddurchaus keines Anderen: zufolge der vorgegangenen Erhebung.",
+    "terms_used": [
+      "مفهوم",
+      "روح",
+      "آگاهی",
+      "تعیّن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01003",
@@ -16643,8 +16759,13 @@
     "work": "FSW4",
     "edition_ref": "S. 371",
     "de": "Philosophie sonach wäre ein unmittelbares Bewusstseyn, das sich nicht andisputiren lässt, ebensowenig wie dem Blin-den das Auge; das nicht erwiesen, vermittelt werden kann,oder dess Etwas, sondern nur gebildet und entwickelt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، فلسفه عبارت خواهد بود از آگاهیِ بی‌واسطه‌ای که نمی‌توان آن را به مناقشه کشید، درست همان‌گونه که نمی‌توان چشم را از فردِ نابینا سلب کرد؛ آگاهیِ که نمی‌توان آن را اثبات کرد یا میانجی‌گری نمود، یا دلیلی برای آن آورد، بلکه صرفاً می‌توان آن را پرورش داد و توسعه بخشید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Philosophie sonach wäre ein unmittelbares Bewusstsein, das sich nicht andisputiren lässt, ebensowenig wie dem Blin-den das Auge; das nicht erwiesen, vermittelt werden kann,oder dess Etwas, sondern nur gebildet und entwickelt.",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01004",
@@ -16652,8 +16773,11 @@
     "work": "FSW4",
     "edition_ref": "S. 372",
     "de": "Zur ferneren Erläuterung:",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای توضیح بیشتر:",
+    "status": "ai_reviewed",
+    "de_normalized": "Zur ferneren Erläuterung:",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01005",
@@ -16661,8 +16785,15 @@
     "work": "FSW4",
     "edition_ref": "S. 372",
     "de": "1) Der Philosophie Weltansicht, deutlich ausgesprochen, istdiese: a) Es ist etwas, fest, unwiederruflich bestimmt. — Mandenkt vielleicht, der Philosoph nehme kein Seyn an: dies istgrober Misverstand. b) Dieses Seyende ist nun kein Systemvon stehenden, auf sich beruhenden materiellen Dingen, son-dern ein System von Bildern, in denen eben ein solches Systemvon Dingen hingebildet wird. Es ist ein auf sich selbst beru-hendes und durch sich selbst bestimmtes Bewusstseyn, unddurchaus nichts Anderes. (Ich glaube Ihnen einen grossenDienst zu thun, wenn Sie auch nur diese Ansicht verstehen,und sich fest einprägen. — Für Wenige nur erinnere ich: diesist unser, die wir uns für Philosophen halten, ganzer und un-umwundener Ernst, nicht etwa bloss eine Redensart, die ansich deuteln und drehen, und mit sich unterhandeln liesse.Wir wissen es unmittelbar, wie wir unseres Lebens uns be-wusst sind: sonderbar kommt es nur denen vor, welchen jenesAuge noch nicht aufgegangen ist.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) جهان‌نگریِ فلسفه، به‌شکلی روشن بیان‌شده، چنین است: الف) امری وجود دارد، استوار و به‌شکلی برگشت‌ناپذیر متعین. — شاید انسان بیندیشد که فیلسوف هیچ هستی‌ای را نمی‌پذیرد: این سوءتفاهمی خشن است. ب) این امرِ هستنده دیگر نظامی از چیزهای مادیِ ایستا و متکی‌به‌خود نیست، بلکه نظامی از تصاویر است که در درون آن‌ها دقیقاً چنین نظامی از چیزها تصویر و ساخته می‌شود. این آگاهیْ آگاهی‌ای است متکی‌به‌خود و متعین‌گشته از طریق خود، و به‌هیچ‌وجه هیچ‌امر دیگری نیست. (من بر این باورم که خدمت بزرگی به شما می‌کنم اگر حتی همین چشم‌انداز را درک کنید و آن را محکم در ذهن خود نقش کنید. — این را تنها برای کسان معدودی یادآور می‌شوم: این جدیتِ تمام‌عیار و بی‌پرده‌ی ماست که خود را فیلسوف می‌دانیم، و نه صرفاً تعارفی کلامی که بتوان در آن اماواگر آورد، آن را پیچاند و با آن به معامله نشست. ما این امر را بی‌واسطه می‌دانیم، همان‌گونه که از زندگیِ خود آگاهیم: این امر تنها برای کسانی عجیب به نظر می‌رسد که آن چشمِ [درونی] هنوز به روی‌شان گشوده نشده است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Der Philosophie Weltansicht, deutlich ausgesprochen, istdiese: a) Es ist etwas, fest, unwiederruflich bestimmt. — Mandenkt vielleicht, der Philosoph nehme kein Sein an: dies istgrober Misverstand. b) Dieses Seyende ist nun kein Systemvon stehenden, auf sich beruhenden materiellen Dingen, son-dern ein System von Bildern, in denen eben ein solches Systemvon Dingen hingebildet wird. Es ist ein auf sich selbst beru-hendes und durch sich selbst bestimmtes Bewusstsein, unddurchaus nichts Anderes. (Ich glaube Ihnen einen grossenDienst zu thun, wenn Sie auch nur diese Ansicht verstehen,und sich fest einprägen. — Für Wenige nur erinnere ich: diesist unser, die wir uns für Philosophen halten, ganzer und un-umwundener Ernst, nicht etwa bloss eine Redensart, die ansich deuteln und drehen, und mit sich unterhandeln liesse.Wir wissen es unmittelbar, wie wir unseres Lebens uns be-wusst sind: sonderbar kommt es nur denen vor, welchen jenesAuge noch nicht aufgegangen ist.)",
+    "terms_used": [
+      "هستی",
+      "آگاهی",
+      "باور"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01006",
@@ -16670,8 +16801,17 @@
     "work": "FSW4",
     "edition_ref": "S. 372",
     "de": "2) Welches ist nun der eigentliche innere Unterschied je-ner ersten natürlichen und dieser erhöhten philosophischenWeltansicht: d. i. was ist eigentlich mit dem Menschen im Ue-bergange von der ersten zur zweiten vorgegangen? (Es istentscheidend für die Klarheit der Lehre, und von den wichtig-sten Folgen.) Die Bilder, sich darstellend als solche, setzenihr Abgebildetes. In dieser Operation des Bewusstseyns gehtder natürliche Mensch auf mit seinem ganzen Wesen: das Bilddarum selbst und dessen Seyn wird ihm nicht sichtbar. Ergeht auf darin: d. h. sein Seyn ist ein Product des ihm gänz-lich verborgenen Gesetzes des Bewusstseyns: er ist gefangenund befangen in dieser ihm dunkelbleibenden Gesetzgebung.Darin beruht sein formales Wesen. — Dagegen reisst das phi-losophische Bewusstseyn sich los von dieser Befangenheit, underhebt sich, frei über ihr schwebend, zu einem Bewusstseynihrer selbst.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) تفاوتِ درونیِ حقیقیِ میان آن جهان‌نگریِ نخستینِ طبیعی و این جهان‌نگریِ ارتقایافته‌ی فلسفی چیست: یعنی به‌راستی چه چیزی در گذر از اولی به دومی بر انسان رفته است؟ (این امر برای وضوحِ این آموزه سرنوشت‌ساز و از مهم‌ترین پیامدهاست.) تصاویر، در حالی که چونان تصویر خود را عرضه می‌کنند، امرِ تصویرشده‌ی خود را می‌نهند. در این عملِ آگاهی، انسانِ طبیعی با تمام ذاتِ خود مستحیل می‌شود: از این رو خودِ تصویر و هستیِ آن بر او آشکار نمی‌شود. او در آن مستحیل می‌شود: یعنی هستیِ او محصولِ قانونِ آگاهی است که بر او کاملاً پوشیده مانده است: او در این قانون‌گذاری که برایش تاریک می‌ماند، اسیر و گرفتار است. ذاتِ صوریِ او در این امر استوار است. — در مقابل، آگاهیِ فلسفی خود را از این گرفتاری می‌گسلد و، در حالی که آزادانه در بالای آن نوسان دارد، به آگاهیِ خودِ آن ارتقا می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Welches ist nun der eigentliche innere Unterschied je-ner ersten natürlichen und dieser erhöhten philosophischenWeltansicht: d. i. was ist eigentlich mit dem Menschen im Ue-bergange von der ersten zur zweiten vorgegangen? (Es istentscheidend für die Klarheit der Lehre, und von den wichtig-sten Folgen.) Die Bilder, sich darstellend als solche, setzenihr Abgebildetes. In dieser Operation des Bewusstseins gehtder natürliche Mensch auf mit seinem ganzen Wesen: das Bilddarum selbst und dessen Sein wird ihm nicht sichtbar. Ergeht auf darin: d. h. sein Sein ist ein Product des ihm gänz-lich verborgenen Gesetzes des Bewusstseins: er ist gefangenund befangen in dieser ihm dunkelbleibenden Gesetzgebung.Darin beruht sein formales Wesen. — Dagegen reisst das phi-losophische Bewusstsein sich los von dieser Befangenheit, underhebt sich, frei über ihr schwebend, zu einem Bewusstseinihrer selbst.",
+    "terms_used": [
+      "نهادن",
+      "هستی",
+      "آگاهی",
+      "ذات",
+      "نوسان"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01007",
@@ -16679,8 +16819,13 @@
     "work": "FSW4",
     "edition_ref": "S. 373",
     "de": "Im Vorbeigehen: Freiheit von irgend einem Gesetze giebtBewusstseyn dieses Gesetzes. (Dieses Verhältniss ist selbst einGrundgesetz. Jenes Befangenheit, Blindheit, Mechanismus. Die-ses Sehen, durch Befreiung erworben.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "در گذر: رهایی از هرگونه قانونِ معینی، آگاهیِ از این قانون را به دست می‌دهد. (این نسبت خود یک قانون بنیادین است. آن گرفتاری، کوری، مکانیسم است. این دیدن، که از راه رهایی به دست آمده است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Im Vorbeigehen: Freiheit von irgend einem Gesetze giebtBewusstsein dieses Gesetzes. (Dieses Verhältniss ist selbst einGrundgesetz. Jenes Befangenheit, Blindheit, Mechanismus. Die-ses Sehen, durch Befreiung erworben.)",
+    "terms_used": [
+      "آگاهی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01008",
@@ -16688,8 +16833,14 @@
     "work": "FSW4",
     "edition_ref": "S. 373",
     "de": "Dies das Wesen und die absolut und specifisch verschie-dene Welt der Philosophie. Wer dies gewonnen, der ist imGebiete der Philosophie, und ist derselben fähig, ohnerachteter freilich noch keinen eigentlichen philosophischen Erkennt-nissstoff sich erworben hat; wovon tiefer unten!",
-    "fa": "",
-    "status": "pending"
+    "fa": "این است ذات و جهانِ مطلقاً و به‌گونه‌ای ویژه‌ متفاوتِ فلسفه. هر کس این را به دست آورد، در قلمرو فلسفه است و قابلیتِ آن را دارد، هرچند که البته هنوز هیچ ماده شناختِ فلسفیِ واقعی‌ای را برای خود کسب نکرده است؛ که در این باب پایین‌تر سخن خواهیم گفت!",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies das Wesen und die absolut und specifisch verschie-dene Welt der Philosophie. Wer dies gewonnen, der ist imGebiete der Philosophie, und ist derselben fähig, ohnerachteter freilich noch keinen eigentlichen philosophischen Erkennt-nissstoff sich erworben hat; wovon tiefer unten!",
+    "terms_used": [
+      "ذات",
+      "ماده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01009",
@@ -16697,8 +16848,11 @@
     "work": "FSW4",
     "edition_ref": "S. 373",
     "de": "Jetzt nur zwei vorauszuschickende Bemerkungen:",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون فقط دو ملاحظه که باید پیش از هر چیز گفته شوند:",
+    "status": "ai_reviewed",
+    "de_normalized": "Jetzt nur zwei vorauszuschickende Bemerkungen:",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01010",
@@ -16706,8 +16860,15 @@
     "work": "FSW4",
     "edition_ref": "S. 373",
     "de": "1) Wer auf irgend eine Weise auch nur mit und nebender geistigen Welt eine materielle gelten lässt — Dualismusnennen sie es — ist nicht Philosoph. Räsonniren, ein Mannig-faltiges von Kenntnissen verknüpfen ist nicht Philosophiren;es kann dies in dem ganz gewöhnlichen Bewusstseyn gesche-hen. Dahin gehört der Sprachgebrauch: wir wollen darüberphilosophiren; gewöhnlich allerlei Träume und Erdichtungenschwatzen. — Die Verschiedenheit liegt in der Grundansicht.Ein Räsonniren, Sichbewegen in der Erkenntniss, frei construi-rend und Begriffe verknüpfend, kann allerdings ein Philosophi-ren seyn; aber nicht dadurch wird es dies, sondern durchseine Grundansicht. Dies weiss man gewöhnlich nicht, giebtes nicht zu, ärgert sich daran, glaubt es nicht: aber es kannalles dieses nichts helfen, so ists.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) کسی که به هر نحوی، در کنار عالم معنوی یا حتی همراه با آن، عالمی مادی را نیز معتبر بداند ــ و آن را دوگانه‌انگاری می‌نامند ــ فیلسوف نیست. استدلال‌ورزی و پیوند دادن کثرتی از معرفت‌ها، فلسفه‌ورزی نیست؛ این کار می‌تواند در آگاهی کاملاً معمولی رخ دهد. کاربرد زبانیِ «ما می‌خواهیم دربارهٔ آن فلسفه‌ورزی کنیم» از همین جنس است که معمولاً به گزافه‌گویی دربارهٔ انواع رؤیاها و برساخته‌های نظری می‌انجامد. ــ تفاوت در نگاه بنیادین نهفته است. استدلال‌ورزی، حرکت کردن در معرفت، به‌صورت آزادانه ساختن و پیوند دادن مفاهیم، البته می‌تواند فلسفه‌ورزی باشد؛ اما فلسفه‌ورزی بودنِ آن ناشی از این امور نیست، بلکه برخاسته از نگاه بنیادینِ آن است. آدمیان معمولاً این را نمی‌دانند، به آن اعتراف نمی‌کنند، از آن خشمگین می‌شوند و آن را باور نمی‌کنند: اما هیچ‌یک از این‌ها نمی‌تواند چاره‌ساز باشد، امر واقع چنین است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Wer auf irgend eine Weise auch nur mit und nebender geistigen Welt eine materielle gelten lässt — Dualismusnennen sie es — ist nicht Philosoph. Räsonniren, ein Mannig-faltiges von Kenntnissen verknüpfen ist nicht Philosophiren;es kann dies in dem ganz gewöhnlichen Bewusstsein gesche-hen. Dahin gehört der Sprachgebrauch: wir wollen darüberphilosophiren; gewöhnlich allerlei Träume und Erdichtungenschwatzen. — Die Verschiedenheit liegt in der Grundansicht.Ein Räsonniren, Sichbewegen in der Erkenntniss, frei construi-rend und Begriffe verknüpfend, kann allerdings ein Philosophi-ren seyn; aber nicht dadurch wird es dies, sondern durchseine Grundansicht. Dies weiss man gewöhnlich nicht, giebtes nicht zu, ärgert sich daran, glaubt es nicht: aber es kannalles dieses nichts helfen, so ists.",
+    "terms_used": [
+      "آگاهی",
+      "مفاهیم",
+      "برساخته‌های نظری"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01011",
@@ -16715,8 +16876,16 @@
     "work": "FSW4",
     "edition_ref": "S. 373",
     "de": "2) Jenen nichtigen Namen darum müssten wir aufgeben:offenbar wäre sie Wissen, Theorie, Lehre; und zwar, währenddas Andere Dingelehre, Seynslehre, Weltlehre (gar Weltweis-heit) sich nennte, müsste diese Erkenntniss-, Bewusstseyns-,Wissenschaftslehre heissen. a) In Absicht des unmittelbar be-wussten Seyns sagt jene: es ist eine materielle Welt; diese:es ist ein so und so bestimmtes Bewusstseyn. b) Analysirenbeide, so behauptet jene: die Welt enthält das und das; diese:das ursprüngliche Bewusstseyn enthält das. — Philosophie darumbedeutet eigentlich nichts; erst wenn sie Wissenschaftslehrewird, wird ihr ihre Aufgabe bestimmt angezeigt: das Wortkönnte wohl anders gebildet werden: aber ein anderer Begriff kann der seit Jahrtausenden dunkelgestellten Aufgabe nichtuntergelegt werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) ما باید آن نام‌های پوچ را کنار بگذاریم: آشکار است که آن [فلسفه] باید دانش، نظریه و آموزه باشد؛ و در حالی که آن دیگری «آموزهٔ چیزها»، «آموزهٔ هستی» و «آموزهٔ جهان» (و حتی حکمت جهان) نامیده می‌شد، این معرفت باید «آموزهٔ معرفت»، «آموزهٔ آگاهی» و «آموزهٔ دانش» نامیده شود. الف) در خصوص هستیِ بی‌واسطه آگاه‌شده، آن [دیدگاه] می‌گوید: جهانی مادی وجود دارد؛ این [دیدگاه] می‌گوید: آگاهی‌ای چنین و چنان متعین وجود دارد. ب) اگر هر دو به تحلیل بپردازند، آن [دیدگاه] مدعی است که جهان این چیز و آن چیز را در بر دارد؛ و این [دیدگاه] مدعی است که آگاهی اصیل، آن را در بر دارد. ــ ازاین‌رو فلسفه در اصل معنایی ندارد؛ تنها هنگامی که به آموزهٔ دانش تبدیل می‌شود، وظیفه‌اش به‌طور مشخص به آن نشان داده می‌شود: کلمات شاید می‌توانستند به نحو دیگری ساخته شوند، اما هیچ مفهوم دیگری را نمی‌توان زیربنای این وظیفه قرار داد که هزاره‌هاست در تاریکی نگاه داشته شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Jenen nichtigen Namen darum müssten wir aufgeben:offenbar wäre sie Wissen, Theorie, Lehre; und zwar, währenddas Andere Dingelehre, Seinslehre, Weltlehre (gar Weltweis-heit) sich nennte, müsste diese Erkenntniss-, Bewusstseins-,Wissenschaftslehre heissen. a) In Absicht des unmittelbar be-wussten Seins sagt jene: es ist eine materielle Welt; diese:es ist ein so und so bestimmtes Bewusstsein. b) Analysirenbeide, so behauptet jene: die Welt enthält das und das; diese:das ursprüngliche Bewusstsein enthält das. — Philosophie darumbedeutet eigentlich nichts; erst wenn sie Wissenschaftslehrewird, wird ihr ihre Aufgabe bestimmt angezeigt: das Wortkönnte wohl anders gebildet werden: aber ein anderer Begriff kann der seit Jahrtausenden dunkelgestellten Aufgabe nichtuntergelegt werden.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آگاهی",
+      "مفهوم",
+      "تعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01012",
@@ -16724,8 +16893,17 @@
     "work": "FSW4",
     "edition_ref": "S. 374",
     "de": "Misverständnisse wären es a) zu meinen, die Wissenschafts-lehre sey nur der Name für meine Schriften, Vorträge u. s. w.,um etwas historisch Gegebenes zu bezeichnen, wie: Theoriedes Vorstellungsvermögens, Kritik der Vernunft. — Nein, das,was schlechthin Allen angemuthet wird, ist sie, und was vomAnbeginn eines bis auf einen gewissen Punct klaren DenkensAlle suchten. Man könnte mir verstreiten, dass meine Schrif-ten oder Vorträge nicht die Wissenschaftslehre seyen: dies einAnderes. Dass Wissenschaftslehre überhaupt nicht sey, undnicht Philosophie — die unter dieser schwankenden Benennunggesuchte Erkenntniss über alle bekannte Erkenntniss hinaus —sey, das kann man nicht wissen, nicht verstehen, weil maneben blind ist; aber man kann es nicht verstreiten. Auf solcheinen Streit lasse ich mich gar nicht ein; ebensowenig als ichJemandem den Beweis seines Daseyns führen kann. (Dies istin der That das höhere geistige Daseyn eines Jeden, das sichihm nicht geben lässt.) b) So denke ich auch über Philosophienicht der Erste, oder allein. Kant genau so: er hat sich nurnicht mit dieser Bestimmtheit ausgesprochen. Transscenden-taler Idealismus heisst ganz dasselbe. Man hat ihn nur nichtverstanden (wohl über einiges Einzelne, nicht aber über denGrundgedanken); seit geraumer Zeit aber ihn gänzlich verlas-sen, sich tiefer als jemals in den Materialismus hineinbegeben,und will in ihm durch räsonnirendes Verknüpfen eine Philo-sophie haben: Naturphilosophie. — c) Unsere Benennung seyein neugemachtes Wort. Wohl: weil die Erkenntniss neu ist,und vorher nie dagewesen. — Man solle nicht neue Worte ma-chen. Richtig, wenn alte da sind: „Weltweisheit“ z. B.! Wielange datirt denn dieser Name zurück; und was heisst Jenendenn neu? Ihn haben die Wolffianer gemacht, und höchstunglücklich. Die Abgeschmacktheit desselben ist so allgemeingefühlt worden, dass ihn nicht leicht Jemand mehr in denMund genommen ausser der Nicolaischen Bibliothek. — Uebri-gens ist es gut, dass man, bis man zur Einsicht kommt, bei dem Worte bleibe, das die Ungewissheit bezeichnet, der Phi-losophie.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سوءفهم‌ها خواهند بود الف) این پندار که آموزهٔ دانش تنها نامی است برای نوشته‌ها، سخنرانی‌ها و غیرهٔ من، تا چیزی داده‌شده به نحو تاریخی را مشخص کند، همچون: نظریهٔ قوهٔ بازنمود، نقد عقل. ــ نه، این همان چیزی است که قاطعانه از همگان مطالبه می‌شود و همگان از آغاز تفکری که تا حدی روشن است، آن را جستجو کرده‌اند. کسی ممکن است با من مخالفت کند که نوشته‌ها یا سخنرانی‌های من آموزهٔ دانش نیستند: این امر دیگری است. اینکه اساساً آموزهٔ دانش وجود ندارد، و فلسفه ــ یعنی آن معرفتی که زیر این نام متزلزل فراتر از همهٔ معرفت‌های شناخته‌شده جستجو می‌شود ــ وجود ندارد، این را نمی‌توان دانست و فهمید، زیرا انسان دقیقاً کور است؛ اما نمی‌توان با آن ستیز کرد. من به چنین ستیزی تن نمی‌دهم؛ درست همان‌طور که نمی‌توانم اثبات هستی‌اش را به کسی ارائه دهم. (این در واقع همان هستیِ عالی‌ترِ معنویِ هرکسی است که نمی‌تواند به او داده شود.) ب) من نیز دربارهٔ فلسفه نمی‌اندیشم که نخستین یا تنهاترین هستم. کانت دقیقاً همین‌طور می‌اندیشد: او فقط خود را با این تعین بیان نکرده است. ایده‌آلیسم استعلایی دقیقاً همان چیزی را می‌نامد. انسان‌ها فقط او را نفهمیده‌اند (البته دربارهٔ برخی امور جزئی فهمیده‌اند، اما دربارهٔ اندیشهٔ بنیادین نفهمیده‌اند)؛ اما دیری است که از او کاملاً دست کشیده‌اند، بیش از هر زمان دیگری عمیقاً در ماتریالیسم فروغلتیده‌اند، و می‌خواهند در آن، از طریق پیوند دادنِ استدلال‌ورزانه، فلسفه‌ای داشته باشند: فلسفهٔ طبیعت. ــ ج) نام‌گذاری ما کلمه‌ای نوساخته باشد. بسیار خوب: زیرا معرفت جدید است و پیش از آن هرگز وجود نداشته است. ــ نباید کلمات جدید ساخت. درست است، وقتی کلمات قدیمی وجود دارند: برای مثال «حکمت جهان»! این نام تا چه زمانی قدمت دارد و مگر آن نام جدید چیست؟ آن را ولفی‌ها ساخته‌اند، و به بدترین وجهِ ممکن. ابتذال آن چنان همه‌گیر احساس شده است که دیگر به سختی کسی آن را به زبان می‌آورد، مگر کتابخانهٔ نیکولای. ــ گذشته از این، خوب است که انسان، تا زمانی که به بینش برسد، نزد همان کلمه‌ای بماند که مشخص‌کنندهٔ عدم قطعیت یعنی فلسفه است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Misverständnisse wären es a) zu meinen, die Wissenschafts-lehre sey nur der Name für meine Schriften, Vorträge u. s. w.,um etwas historisch Gegebenes zu bezeichnen, wie: Theoriedes Vorstellungsvermögens, Kritik der Vernunft. — Nein, das,was schlechthin Allen angemuthet wird, ist sie, und was vomAnbeginn eines bis auf einen gewissen Punct klaren DenkensAlle suchten. Man könnte mir verstreiten, dass meine Schrif-ten oder Vorträge nicht die Wissenschaftslehre seyen: dies einAnderes. Dass Wissenschaftslehre überhaupt nicht sey, undnicht Philosophie — die unter dieser schwankenden Benennunggesuchte Erkenntniss über alle bekannte Erkenntniss hinaus —sey, das kann man nicht wissen, nicht verstehen, weil maneben blind ist; aber man kann es nicht verstreiten. Auf solcheinen Streit lasse ich mich gar nicht ein; ebensowenig als ichJemandem den Beweis seines Daseins führen kann. (Dies istin der That das höhere geistige Dasein eines Jeden, das sichihm nicht geben lässt.) b) So denke ich auch über Philosophienicht der Erste, oder allein. Kant genau so: er hat sich nurnicht mit dieser Bestimmtheit ausgesprochen. Transscenden-taler Idealismus heisst ganz dasselbe. Man hat ihn nur nichtverstanden (wohl über einiges Einzelne, nicht aber über denGrundgedanken); seit geraumer Zeit aber ihn gänzlich verlas-sen, sich tiefer als jemals in den Materialismus hineinbegeben,und will in ihm durch räsonnirendes Verknüpfen eine Philo-sophie haben: Naturphilosophie. — c) Unsere Benennung seyein neugemachtes Wort. Wohl: weil die Erkenntniss neu ist,und vorher nie dagewesen. — Man solle nicht neue Worte ma-chen. Richtig, wenn alte da sind: „Weltweisheit“ z. B.! Wielange datirt denn dieser Name zurück; und was heisst Jenendenn neu? Ihn haben die Wolffianer gemacht, und höchstunglücklich. Die Abgeschmacktheit desselben ist so allgemeingefühlt worden, dass ihn nicht leicht Jemand mehr in denMund genommen ausser der Nicolaischen Bibliothek. — Uebri-gens ist es gut, dass man, bis man zur Einsicht kommt, bei dem Worte bleibe, das die Ungewissheit bezeichnet, der Phi-losophie.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "قوهٔ بازنمود",
+      "عقل",
+      "تعین",
+      "فلسفهٔ طبیعت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01013",
@@ -16733,8 +16911,13 @@
     "work": "FSW4",
     "edition_ref": "S. 375",
     "de": "Ehe ich weiter gehe, will ich den Grundunterschied zwi-schen der unphilosophischen Ansicht und der philosophischennoch von einer anderen Seite zeigen. (Charakteristische Grund-unterschiede erstrecken sich über das Ganze und gehen in dieTiefe.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش از آنکه پیش‌تر روم، می‌خواهم تمایز بنیادین میان نگاه نافلسفی و نگاه فلسفی را از زاویه‌ای دیگر نشان دهم. (تمایزهای بنیادینِ مشخصه، تمامیت را در بر می‌گیرند و به اعماق می‌روند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Ehe ich weiter gehe, will ich den Grundunterschied zwi-schen der unphilosophischen Ansicht und der philosophischennoch von einer anderen Seite zeigen. (Charakteristische Grund-unterschiede erstrecken sich über das Ganze und gehen in dieTiefe.)",
+    "terms_used": [
+      "تمایز بنیادین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01014",
@@ -16742,8 +16925,14 @@
     "work": "FSW4",
     "edition_ref": "S. 375",
     "de": "Für jene ist ein materielles Seyn das letzte, sagte ich. Die-ses — ein Seyn, das da eben ist, ohne irgend Etwas zu seyn,und zwar ein todt beharrendes und bestehendes, dem die Ei-genschaften, als ein inhärirendes, man weiss auch nicht wieund wodurch, aufgetragen werden: die blosse reine Substanz,ohne alle Accidenzen, — die denn doch ist: (das Gebildeteeben und Objective überhaupt aus einem Bilde).",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای آن [دیدگاه نافلسفی]، هستیی مادی آخرین امر است، چنین گفتم. این ــ هستیی که همین‌جا هست، بدون آنکه هیچ‌چیز باشد، و آن هم هستیی مرده، پایدار و موجود که صفات همچون امری متصلب، آدم هم نمی‌دانید چگونه و به چه وسیله‌ای، بر آن بار می‌شوند: جوهر محض و عاری از تمام اعراض ــ که با این همه هست: (یعنی امر پرورش‌یافته و عینی به‌طور کلی از یک تصویر).",
+    "status": "ai_reviewed",
+    "de_normalized": "Für jene ist ein materielles Sein das letzte, sagte ich. Die-ses — ein Sein, das da eben ist, ohne irgend Etwas zu seyn,und zwar ein todt beharrendes und bestehendes, dem die Ei-genschaften, als ein inhärirendes, man weiss auch nicht wieund wodurch, aufgetragen werden: die blosse reine Substanz,ohne alle Accidenzen, — die denn doch ist: (das Gebildeteeben und Objective überhaupt aus einem Bilde).",
+    "terms_used": [
+      "هستی",
+      "جوهر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01015",
@@ -16751,8 +16940,15 @@
     "work": "FSW4",
     "edition_ref": "S. 375",
     "de": "Für diese schlechthin kein solches Seyn, sondern nur eingeistiges, d. i. ein freies, lebendiges, was nur durch die Be-schränkung der Freiheit und des Lebens in ihm zu einem be-stimmten Bilde wird. — Beides also verhält sich zueinander,wie reiner Tod und reines Leben; weil Jene das Leben in ih-nen selber, das Hinbilden nicht gewahr werden, auch diesesin der That in ihnen nicht ist, sondern in dem über sie wal-tenden, und sie constituirenden Gesetze des Vorstellens.",
-    "fa": "",
-    "status": "pending"
+    "fa": "برای این [دیدگاه فلسفی]، مطلقاً هیچ‌گونه چنین هستیی وجود ندارد، بلکه فقط هستیی معنوی هست، یعنی هستیی آزاد و زنده که تنها از طریق محدود شدن آزادی و زندگی در درون آن، به تصویری متعین بدل می‌شود. ــ بنابراین، هر دو نسبت به یکدیگر چنان‌اند که مرگِ محض و زندگیِ محض؛ زیرا آن [دیدگاه نافلسفی] زندگی را در درون خودشان و تصویرگری را باز نمی‌شناسد، و در واقع نیز این امر در آن‌ها وجود ندارد، بلکه در قوانینِ بازنمودِ حاکم بر آن‌ها و سازندهٔ آن‌ها جای دارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Für diese schlechthin kein solches Sein, sondern nur eingeistiges, d. i. ein freies, lebendiges, was nur durch die Be-schränkung der Freiheit und des Lebens in ihm zu einem be-stimmten Bilde wird. — Beides also verhält sich zueinander,wie reiner Tod und reines Leben; weil Jene das Leben in ih-nen selber, das Hinbilden nicht gewahr werden, auch diesesin der That in ihnen nicht ist, sondern in dem über sie wal-tenden, und sie constituirenden Gesetze des Vorstellens.",
+    "terms_used": [
+      "آزادی",
+      "تعین",
+      "بازنمود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01016",
@@ -16760,8 +16956,19 @@
     "work": "FSW4",
     "edition_ref": "S. 375",
     "de": "Es findet sich hier ein neues Mittel, um die Ansicht derWissenschaftslehre vom Seyn mit einer neuen Klarheit darzu-stellen. — Es nehmen einige Unphilosophen eine lebendige Na-turkraft, eine Weltseele an, die ihr freies Bilden gleichsam an-halte in den bestimmten Gestalten, und ihre bildende Kraftbinde in Pflanze, Thier, Mensch, u. s. f. Dass diese Vorstel-lung an sich von dem Gesichtspuncte der Philosophie aus völ-lig unrichtig und nichtig ist, versteht sich; indem es solcheGestalten an sich, und als letztes Seyn, wie die Pflanze u. s. f.gar nicht giebt. Aber wir wollen das Bild brauchen. Ein sol-ches absolut sich selbst bildendes Leben giebt es nun aller-dings; — nur darin gehen wir ab: nicht zu objectiven Gestal-ten, — zu Bildern, die als Bilder sich verstehen, und nicht sind ausser mit diesem Begriffe vereint. Diese Bildungskraft nungestaltet sich allerdings nach inneren Gesetzen zu solchen undsolchen Bildern; und die Summe dieser Bilder ist das Bewusst-seyn unser Aller, das allein unmittelbar ist, und als seyendsich vorfindet. — (Zu diesen Bildern nun giebt es ein doppel-tes Verhältniss: entweder man ist sie selbst, oder man ist ihrBild; man beharrt im Bildseyn, oder wird Bild dieses Bildseynsselbst. — Es ist Alles so einfach, dass man es misverstehenkann nur dadurch, weil man in dieser Einfachheit es nicht auf-fassen zu dürfen glaubt, viel Entlegeneres darunter sucht.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "در اینجا وسیله‌ای تازه یافت می‌شود تا چشم‌انداز علم‌العلوم (Wissenschaftslehre) دربارهٔ هستی با وضوحی تازه ارائه شود. ــ برخی غیرفلسفه‌ورزان نیرویی طبیعی و زنده، یعنی نفسِ جهان [Weltseele] را فرض می‌کنند که تصویرسازی آزادِ خود را به طریقی در اشکال متعین متوقف می‌سازد و نیروی تصویرساز خود را در گیاه، جانور، انسان و غیره بند می‌کند. بدیهی است که این تصور فی‌نفسه از منظر فلسفه کاملاً نادرست و باطل است؛ زیرا چنین اشکالی فی‌نفسه و به عنوان آخرین هستی، همچون گیاه و غیره اصلاً وجود ندارند. اما ما می‌خواهیم از این تمثیل استفاده کنیم. هم‌اکنون چنین زندگیِ مطلقاً خود-تصویرسازی قطعاً وجود دارد؛ ــ تنها در این نکته اختلاف داریم: [این زندگی] به سوی اشکال عینی پیش نمی‌رود ــ به سوی تصاویری که به عنوان تصاویر فهمیده می‌شوند و بدون اتحاد با این مفهوم موجود نیستند. البته این نیروی تصویرساز بر اساس قوانین درونی به چنین و چنان تصاویری شکل می‌بخشد؛ و مجموع این تصاویر، آگاهی [Bewusstsein] همگی ماست که به‌تنهایی بی‌واسطه است و خود را به عنوان امری هستنده می‌یابد. ــ (اکنون نسبت به این تصاویر، نسبتی دوگانه وجود دارد: یا انسان خودِ آن‌هاست، یا تصویرِ آن‌هاست؛ انسان در تصویربودن درمی‌ماند، یا تصویرِ همین تصویربودنِ خود می‌شود. ــ همه‌چیز چنان ساده است که تنها به این دلیل می‌توان آن را سوءتفهم کرد که انسان نمی‌پذیرد که باید آن را در این سادگی درک کند، و به دنبال امری بسیار دور از دسترس در پسِ آن می‌گردد.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Es findet sich hier ein neues Mittel, um die Ansicht derWissenschaftslehre vom Sein mit einer neuen Klarheit darzu-stellen. — Es nehmen einige Unphilosophen eine lebendige Na-turkraft, eine Weltseele an, die ihr freies Bilden gleichsam an-halte in den bestimmten Gestalten, und ihre bildende Kraftbinde in Pflanze, Thier, Mensch, u. s. f. Dass diese Vorstel-lung an sich von dem Gesichtspuncte der Philosophie aus völ-lig unrichtig und nichtig ist, versteht sich; indem es solcheGestalten an sich, und als letztes Sein, wie die Pflanze u. s. f.gar nicht giebt. Aber wir wollen das Bild brauchen. Ein sol-ches absolut sich selbst bildendes Leben giebt es nun aller-dings; — nur darin gehen wir ab: nicht zu objectiven Gestal-ten, — zu Bildern, die als Bilder sich verstehen, und nicht sind ausser mit diesem Begriffe vereint. Diese Bildungskraft nungestaltet sich allerdings nach inneren Gesetzen zu solchen undsolchen Bildern; und die Summe dieser Bilder ist das Bewusst-seyn unser Aller, das allein unmittelbar ist, und als seyendsich vorfindet. — (Zu diesen Bildern nun giebt es ein doppel-tes Verhältniss: entweder man ist sie selbst, oder man ist ihrBild; man beharrt im Bildseyn, oder wird Bild dieses Bildseynsselbst. — Es ist Alles so einfach, dass man es misverstehenkann nur dadurch, weil man in dieser Einfachheit es nicht auf-fassen zu dürfen glaubt, viel Entlegeneres darunter sucht.)",
+    "terms_used": [
+      "علم‌العلوم",
+      "نفسِ جهان",
+      "هستی",
+      "فی‌نفسه",
+      "مفهوم",
+      "آگاهی",
+      "امری هستنده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01017",
@@ -16769,8 +16976,14 @@
     "work": "FSW4",
     "edition_ref": "S. 376",
     "de": "Deutlich geworden ist: der Unphilosophie sind als das letzteSeyn Dinge. Der Philosophie, wie wir bisher sie dargestellthaben, Erkenntnisse oder Bilder, welche in sich selber in ih-rem Verstandenwerden Dinge, als das in ihnen Abgebildete,setzen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این امر آشکار شده است: نزد غیرفلسفه، چیزها آخرین هستی‌اند. اما نزد فلسفه، چنان‌که تاکنون آن را ارائه کرده‌ایم، شناخت‌ها یا تصاویری‌اند که در درون خود، در فهمیده‌شدنِ خویش، چیزها را به عنوان امر تصویرشده در درونِ خود، می‌نهند [setzen].",
+    "status": "ai_reviewed",
+    "de_normalized": "Deutlich geworden ist: der Unphilosophie sind als das letzteSein Dinge. Der Philosophie, wie wir bisher sie dargestellthaben, Erkenntnisse oder Bilder, welche in sich selber in ih-rem Verstandenwerden Dinge, als das in ihnen Abgebildete,setzen.",
+    "terms_used": [
+      "هستی",
+      "می‌نهند"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01018",
@@ -16778,8 +16991,14 @@
     "work": "FSW4",
     "edition_ref": "S. 376",
     "de": "Ich sage — mit meiner Betrachtung weiter fortschreitend: —damit wäre kaum etwas gewonnen, wenn es statt Dinge, dieauf eine unbegreifliche Weise bestimmt, solche sind, — Baumu. s. w. — Bilder gäbe eines Baumes u. s. w., auf eine ebensounbegreifliche Weise bestimmt. Höchstens wäre es eine gei-stigere, lebendigere und belebendere Ansicht derselben Unbe-greiflichkeit. — Ihr Wahrheitssinn giebt mir Recht, den ich nunzu rechtfertigen habe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من ــ با پیشرویِ بیشتر در تأمل خود ــ می‌گویم: با این کار تقریباً چیزی به دست نمی‌آمد، اگر به‌جای چیزهایی که به طریقی نامفهوم متعین شده‌اند، چنین چیزهایی وجود داشتند ــ درخت و غیره ــ تصاویری از یک درخت و غیره، به طریقی به همان اندازه نامفهوم متعین می‌شدند. در نهایت، این چشم‌اندازی معنوی‌تر، زنده‌تر و زنده‌کننده‌تر از همان نامفهوم بودن بود. ــ حسِ حقیقتِ شما به من حق [Recht] می‌دهد که اکنون باید آن را توجیه کنم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich sage — mit meiner Betrachtung weiter fortschreitend: —damit wäre kaum etwas gewonnen, wenn es statt Dinge, dieauf eine unbegreifliche Weise bestimmt, solche sind, — Baumu. s. w. — Bilder gäbe eines Baumes u. s. w., auf eine ebensounbegreifliche Weise bestimmt. Höchstens wäre es eine gei-stigere, lebendigere und belebendere Ansicht derselben Unbe-greiflichkeit. — Ihr Wahrheitssinn giebt mir Recht, den ich nunzu rechtfertigen habe.",
+    "terms_used": [
+      "متعین",
+      "حق"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01019",
@@ -16787,8 +17006,16 @@
     "work": "FSW4",
     "edition_ref": "S. 376",
     "de": "Wie ist nichts gewonnen: und wer kann das sagen? Der,dessen Erkenntniss sich nicht beruhigen will bei der gegebe-nen Bestimmtheit, sondern der das Wie und Warum, die Gründederselben begreifen will: der einen Begriff (Erkenntniss) vondem Zusammenhange der Erkenntniss in sich selbst verlangt.— Was begehrt ein solcher? Ein Bild (Erkenntniss) eines Ge-setzes, durch welches das unmittelbar sich darbietende Bild-wesen bestimmt sey, und sich erkennen lasse als dadurchbestimmt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چگونه هیچ‌چیز به دست نیامده است: و چه کسی می‌تواند چنین چیزی بگوید؟ کسی که شناختش نمی‌خواهد به تعیّنِ [Bestimmtheit] داده‌شده قانع شود، بلکه می‌خواهد چگونه و چرا، و بنیادهای [Gründe] آن را بفهمد: کسی که مفهومی [Begriff] (شناخت) از پیوستگیِ شناخت در درونِ خود مطالبه می‌کند. ــ چنین کسی چه چیزی طلب می‌کند؟ تصویری (شناختی) از یک قانون، که از طریق آن، موجودِ تصویریِ ارائه‌شدهٔ بی‌واسطه، متعین گشته و اجازه دهد تا به عنوان امری متعین از این طریق شناخته شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie ist nichts gewonnen: und wer kann das sagen? Der,dessen Erkenntniss sich nicht beruhigen will bei der gegebe-nen Bestimmtheit, sondern der das Wie und Warum, die Gründederselben begreifen will: der einen Begriff (Erkenntniss) vondem Zusammenhange der Erkenntniss in sich selbst verlangt.— Was begehrt ein solcher? Ein Bild (Erkenntniss) eines Ge-setzes, durch welches das unmittelbar sich darbietende Bild-wesen bestimmt sey, und sich erkennen lasse als dadurchbestimmt.",
+    "terms_used": [
+      "تعیّن",
+      "بنیادهای",
+      "مفهومی",
+      "متعین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01020",
@@ -16796,8 +17023,11 @@
     "work": "FSW4",
     "edition_ref": "S. 376",
     "de": "Dies werde zuerst analysirt, dann durch ein Beispiel er-läutert:",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست این امر تحلیل شود، سپس از طریق یک مثال توضیح داده شود:",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies werde zuerst analysirt, dann durch ein Beispiel er-läutert:",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01021",
@@ -16805,8 +17035,18 @@
     "work": "FSW4",
     "edition_ref": "S. 376",
     "de": "Uns sind gegeben Bilder oder Erkenntnisse, als Bestim- mungen des Bewusstseyns: diese sind, und sind das einzigSeyende für die philosophische Grundansicht. — Es sind ihreraber fürs Erste zweierlei: 1) solche, die sich unmittelbar durchdas natürliche Daseyn darbieten; die von dem Unphilosophenfür Dinge gehalten, von der Philosophie für Bilder erkannt wer-den. 2) Solche, die sich nicht unmittelbar darbieten, und de-ren Wesen ist, dass aus ihnen der Grund der Bestimmtheit derersten erkannt wird.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تصاویر یا شناخت‌هایی به عنوان تعیّناتِ [Bestimmungen] آگاهی [Bewusstsein] به ما داده شده‌اند: این‌ها هستند، و تنها امر هستنده برای چشم‌انداز بنیادین فلسفی‌اند. ــ اما آن‌ها فی‌الواقع دو گونه‌اند: ۱) آن دسته از تصاویری که به‌واسطهٔ هستیِ طبیعی [Dasein] بی‌واسطه عرضه می‌شوند؛ تصاویری که توسط غیرفلسفه‌ورز چیز انگاشته می‌شوند، و توسط فلسفه تصویر شناخته می‌شوند. ۲) آن دسته از تصاویری که بی‌واسطه عرضه نمی‌شوند، و ذاتِ [Wesen] آن‌ها این است که از درونِ آن‌ها، بنیادِ [Grund] تعیّنِ [Bestimmtheit] دستهٔ اول شناخته می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Uns sind gegeben Bilder oder Erkenntnisse, als Bestim- mungen des Bewusstseins: diese sind, und sind das einzigSeyende für die philosophische Grundansicht. — Es sind ihreraber fürs Erste zweierlei: 1) solche, die sich unmittelbar durchdas natürliche Dasein darbieten; die von dem Unphilosophenfür Dinge gehalten, von der Philosophie für Bilder erkannt wer-den. 2) Solche, die sich nicht unmittelbar darbieten, und de-ren Wesen ist, dass aus ihnen der Grund der Bestimmtheit derersten erkannt wird.",
+    "terms_used": [
+      "تعیّناتِ",
+      "آگاهی",
+      "هستیِ طبیعی",
+      "ذاتِ",
+      "بنیادِ",
+      "تعیّنِ"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01022",
@@ -16814,8 +17054,11 @@
     "work": "FSW4",
     "edition_ref": "S. 377",
     "de": "Als Beispiel benutzen wir das sonst auch schon gebrauchte:— die Körper ruhen, sie bewegen sich: dieselben, die da ruh-ten, bewegen sich; die Ruhe hat einen Grad der Festigkeit,die Bewegung eine bestimmte Geschwindigkeit. — Was dortDinge, sind für uns Bilder, und zwar Bilder, die sich schlecht-hin so machen. — Nun fragt sich, ob bei dem absoluten Fac-tum (so ists, und damit gut) stehen geblieben werden müsse,ohne dass darüber hinaus eine Erkenntniss möglich wäre, inder jenes sich als Folge zeigte: — so wie uns das Ding sichals Folge zeigt des unmittelbaren Bildes. — Wenigstens fordernwir, es solle sich auf die letzte Art verhalten. — Gesetzt nun,es fände Jemand das Gesetz der Schwerkraft, der allgemeinenAnziehung der Körper, und begriffe aus demselben jedwedeRuhe, jedwede Bewegung, theils, dass sie überhaupt sey, theils,dass sie gerade mit dieser Kraft oder Geschwindigkeit sey: sohätte dieser zu einem Bilde der ersten Art, dem Falle oderder Ruhe, eines der zweiten, ein Bild von einem Gesetze die-ses Bildens. (Deutlich: die Bildungskraft würde angeschaut alsstehend unter einem Gesetze, das selbst ist ein Bild.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "به عنوان مثال، از همان چیزی استفاده می‌کنیم که پیش از این نیز به کار رفته است: ــ اجسام آرام‌اند، حرکت می‌کنند: همان چیزهایی که در آنجا آرام بودند، حرکت می‌کنند؛ آرامش دارای درجه‌ای از صلابت است، و حرکت دارای سرعتی معین است. ــ آنچه در آنجا چیزهاست، برای ما تصویر است، و آن هم تصاویری که مطلقاً خود را چنین می‌سازند. ــ اکنون این پرسش مطرح می‌شود که آیا باید در واقعیتِ مطلق (چنین است و با آن هم همه‌چیز در جای خود است) توقف کرد، بدون آنکه فراتر از آن شناختی ممکن باشد که در آن، امرِ پیشین به عنوان نتیجه آشکار شود: ــ درست‌همان‌طور که شیء به عنوان نتیجهٔ تصویر بی‌واسطه بر ما آشکار می‌شود. ــ دستکم ما تقاضا داریم که [امر] بر اساس شیوهٔ دوم رفتار کند. ــ حال فرض کنید کسی قانون جاذبه، یعنی جاذبهٔ عمومی اجسام را بیابد و از طریق آن، هر آرامشی را، هر حرکتی را بفهمد؛ از این جهت که اولاً به‌طور کلی هست، و ثانیاً درست با همین نیرو یا سرعت هست: در این صورت، او در کنار تصویری از نوع اول، یعنی سقوط یا آرامش، تصویری از نوع دوم، یعنی تصویری از قانونِ این تصویرسازی را می‌داشت. (به‌وضوح: نیروی تصویرساز به چشم آورده می‌شد به مثابهٔ قرار داشتن تحت قانونی که خود یک تصویر است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Als Beispiel benutzen wir das sonst auch schon gebrauchte:— die Körper ruhen, sie bewegen sich: dieselben, die da ruh-ten, bewegen sich; die Ruhe hat einen Grad der Festigkeit,die Bewegung eine bestimmte Geschwindigkeit. — Was dortDinge, sind für uns Bilder, und zwar Bilder, die sich schlecht-hin so machen. — Nun fragt sich, ob bei dem absoluten Fac-tum (so ists, und damit gut) stehen geblieben werden müsse,ohne dass darüber hinaus eine Erkenntniss möglich wäre, inder jenes sich als Folge zeigte: — so wie uns das Ding sichals Folge zeigt des unmittelbaren Bildes. — Wenigstens fordernwir, es solle sich auf die letzte Art verhalten. — Gesetzt nun,es fände Jemand das Gesetz der Schwerkraft, der allgemeinenAnziehung der Körper, und begriffe aus demselben jedwedeRuhe, jedwede Bewegung, theils, dass sie überhaupt sey, theils,dass sie gerade mit dieser Kraft oder Geschwindigkeit sey: sohätte dieser zu einem Bilde der ersten Art, dem Falle oderder Ruhe, eines der zweiten, ein Bild von einem Gesetze die-ses Bildens. (Deutlich: die Bildungskraft würde angeschaut alsstehend unter einem Gesetze, das selbst ist ein Bild.)",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01023",
@@ -16823,8 +17066,17 @@
     "work": "FSW4",
     "edition_ref": "S. 377",
     "de": "Wenn nun der Philosoph ausser Bildern der ersten Artsolche der zweiten fände, so wäre dadurch in der That etwasgewonnen, die Erkenntniss wäre erweitert worden. Besondersaber, was sich gleich hier anmerken und deutlichmachen lässt,wäre dies gewonnen: 1) Diese Bilder der Gesetze für andereBilder geben sich gleich geradezu und ohne nöthiges Besinnenfür reine Bilder und Begriffe: reine Gesetze, kein bestehendesSeyn, sondern eben nur bestimmend ein solches. — Schwer-kraft, Anziehung — ist sie, wo ist sie, wo hat sie ihren Sitz?Sie ist ja nur das Bestimmende des Seyns. So werden wir gewaltsam zur geistigen Ansicht erhoben. Wenn in einen un-philosophischen Kopf so etwas fällt, und er es wieder verkör-pert, was lässt sich da anfangen? — 2) Das absolute und letzteSeyn ist dadurch höher gerückt: denn es ist klar, dass die an-deren Bilder — oder Erscheinungen, wie wir sie nennen wol-len, — nur sind, um an ihnen das erste Bild, das Gesetz, dar-zulegen: das Gesetz wird bildlich und bildbar nur an seinemFalle. Die Erscheinungen sind darum eigentlich gar nicht selbst-ständige, und um ihrer selbst willen seyende Bilder, sondernnur Abbildungen des Gesetzes — die Ersichtlichkeit desselben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر اکنون فیلسوف در کنار تصاویرِ نوع اول، تصاویری از نوع دوم را می‌یافت، در این صورت فی‌الواقع چیزی به دست آمده بود و شناخت گسترش یافته بود. اما به‌ویژه، آنچه همین‌جا می‌توان به آن اشاره کرد و آن را واضح ساخت، این دستاورد بود: ۱) این تصاویرِ مربوط به قوانین برای دیگر تصاویر، درست همین‌گونه و بدون تأملِ لازم، مستقیماً خود را به عنوان تصاویر و مفاهیمِ محض عرضه می‌کنند: قوانینِ محض، نه هیچ هستیِ مستقری، بلکه دقیقاً امری که چنین هستیی را متعین می‌سازد. ــ جاذبه، کشش ــ آیا هست، کجاست، جایش کجاست؟ این [قانون] اساساً تنها امرِ تعیین‌کنندهٔ هستی است. بدین‌سان ما به زور به سوی چشم‌انداز معنوی فرا کشیده می‌شویم. اگر چنین چیزی به درونِ سرِ یک فردِ غیرفلسفی بیفتد و او دوباره آن را مجسم کند، چه می‌توان با آن آغاز کرد؟ ــ ۲) هستیِ مطلق و واپسین بدین‌وسیله بالاتر رانده شده است: زیرا واضح است که تصاویرِ دیگر ــ یا همان پدیدارهایی [Erscheinungen] که می‌خواهیم آن‌ها را چنین بنامیم ــ تنها برای این هستند که تصویرِ نخست، یعنی قانون را بر روی آن‌ها عرضه کنند: قانون تنها در سقوطِ خود است که تصویری و تصویرپذیر می‌گردد. از این روست که پدیدارها در واقع اصلاً تصاویری خودبنیاد و هستنده به خاطر خودِ نیستند، بلکه صرفاً بازنمایی‌هایی از قانون‌اند ــ یعنی آشکارگیِ [Ersichtlichkeit] آن.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wenn nun der Philosoph ausser Bildern der ersten Artsolche der zweiten fände, so wäre dadurch in der That etwasgewonnen, die Erkenntniss wäre erweitert worden. Besondersaber, was sich gleich hier anmerken und deutlichmachen lässt,wäre dies gewonnen: 1) Diese Bilder der Gesetze für andereBilder geben sich gleich geradezu und ohne nöthiges Besinnenfür reine Bilder und Begriffe: reine Gesetze, kein bestehendesSein, sondern eben nur bestimmend ein solches. — Schwer-kraft, Anziehung — ist sie, wo ist sie, wo hat sie ihren Sitz?Sie ist ja nur das Bestimmende des Seins. So werden wir gewaltsam zur geistigen Ansicht erhoben. Wenn in einen un-philosophischen Kopf so etwas fällt, und er es wieder verkör-pert, was lässt sich da anfangen? — 2) Das absolute und letzteSein ist dadurch höher gerückt: denn es ist klar, dass die an-deren Bilder — oder Erscheinungen, wie wir sie nennen wol-len, — nur sind, um an ihnen das erste Bild, das Gesetz, dar-zulegen: das Gesetz wird bildlich und bildbar nur an seinemFalle. Die Erscheinungen sind darum eigentlich gar nicht selbst-ständige, und um ihrer selbst willen seyende Bilder, sondernnur Abbildungen des Gesetzes — die Ersichtlichkeit desselben.",
+    "terms_used": [
+      "مفاهیمِ",
+      "هستیِ",
+      "متعین",
+      "هستی",
+      "پدیدارهایی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01024",
@@ -16832,8 +17084,16 @@
     "work": "FSW4",
     "edition_ref": "S. 378",
     "de": "Dadurch nun wäre die Weltansicht der Philosophie gestei-gert. Die unmittelbare Erscheinung, d. i. Alles, was sich demMenschen macht dadurch, dass er natürlich da ist, — ob die-selbe nun gehalten werde für ein System von Dingen, oder füreines von Vorstellungen, — ist nicht das Eigentliche, und wah-res Object der Erkenntniss; sondern ist nur Aeusserung einesAnderen, der Gesetze; und diese wären hier das letzte Object. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین‌سان جهان‌نگریِ فلسفه اعتلا می‌یافت. پدیدارِ بی‌واسطه، یعنی همه‌چیز که از طریقِ حضورِ طبیعیِ انسان برای او تحقق می‌یابد ــ چه این [پدیدار] نظامی از اشیاء انگاشته شود، چه نظامی از بازنمودها ــ امرِ اصیل و موضوعِ حقیقیِ شناخت نیست؛ بلکه صرفاً تجلیِ امری دیگر یعنی قوانین است؛ و این قوانین در اینجا موضوع واپسین خواهند بود. ــ",
+    "status": "ai_reviewed",
+    "de_normalized": "Dadurch nun wäre die Weltansicht der Philosophie gestei-gert. Die unmittelbare Erscheinung, d. i. Alles, was sich demMenschen macht dadurch, dass er natürlich da ist, — ob die-selbe nun gehalten werde für ein System von Dingen, oder füreines von Vorstellungen, — ist nicht das Eigentliche, und wah-res Object der Erkenntniss; sondern ist nur Aeusserung einesAnderen, der Gesetze; und diese wären hier das letzte Object. —",
+    "terms_used": [
+      "پدیدار",
+      "بازنمود",
+      "شناخت",
+      "قوانین"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01025",
@@ -16841,8 +17101,18 @@
     "work": "FSW4",
     "edition_ref": "S. 378",
     "de": "Merken Sie es gleich an dieser Stelle, wo es durch seineAbgesondertheit am klarsten in die Augen fällt: — Es ist al-lerdings das Glaubensbekenntniss der Philosophie, zu der z. B.ich mich bekenne, und zu welcher ich Alle zu erheben wün-sche, und das ich gar nicht verhülle, sondern so unumwundenals möglich auszusprechen suche, dass die gegebene Welt —ob man dieselbe nun für ein System von Dingen, oder für einSystem von Bestimmungen des Bewusstseyns halte — durch-aus nicht dasey in irgend einem gewichtigen Sinne des Wor-tes, und im Grunde und Boden Nichts sey: — und dies istmir so überschwänglich klar, dass ich vorgebliche Naturphilo-sophie, und alle Philosophie der Art über ihre Blindheit blossbemitleiden kann. — Nemlich, wenn man mich oder die Phi-losophie fragt: erscheint denn die Welt nicht, — sie ist darumnicht für das Sichhingeben an diese natürliche Erscheinung;so sage ich freilich, — Ja: wenn aber gefragt wird: ist sie fürdie Verstandes-Erkenntniss, das Sichverstehen und Begreifendieser Erscheinung aus sich als dem Grunde, so ist die Ant-wort: durchaus nicht! — Nur ein auf sich selbst ruhendes —keinen Grund ausser sich habendes — Bild kündigt ein wah- res Seyn an. — Diese ist durchaus Darstellung der Gesetze,ihr Spiegel; nur die Gesetze sind. Wer es anders nimmt, derhat sich eben nicht erworben jenen Verstand, hat das Bild-wesen in ihm noch nicht zum Verstehen seiner selbst erhoben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همین‌جا، در همین نقطه که به لطفِ عزلتِ خود آشکارترین چهره را دارد، این نکته را دریابید: ــ قطعاً این ایمان معرفتیِ فلسفه‌ای است که مثلاً من به آن معترفم و آرزو دارم همگان را به آن برکشم، و آن را اصلا پنهان نمی‌سازم بلکه می‌کوشم تا آنجا که ممکن است صریح بیان کنم: این که جهانِ داده شده ــ چه آن را نظامی از اشیاء بینگاریم یا نظامی از تعیّناتِ آگاهی ــ به‌هیچ‌وجه در هیچ معنای وزینی از این واژه، دارای هستی نیست و در بنیادِ هستی، نیستی است: ــ و این امر نزد من چنان بی‌بروبرجو روشن است که من تنها می‌توانم بر کورکاریِ به اصطلاح فلسفه‌ی طبیعت و تمامِ فلسفه‌های از این دست افسوس بخورم. ــ یعنی، اگر از من یا از فلسفه پرسیده شود: پس آیا جهان پدیدار نمی‌شود ــ جهان از این رو برای تسلیم شدن در برابرِ این پدیدارِ طبیعی نیست؛ پس من البته می‌گویم: ــ آری: اما اگر پرسیده شود: آیا جهان برای شناختِ فاهمه، برای فهم‌شدن و درک‌شدنِ این پدیدار از درونِ خودش به عنوانِ بنیاد هست، پاسخ این است: به‌هیچ‌وجه! ــ تنها تصویری که بر خود استوار است ــ و هیچ بنیادی بیرون از خود ندارد ــ هستیِ حقیقی را اعلام می‌کند. ــ این [جهان] به‌تمامی عرضهٔ قوانین است، آینه‌ی آن‌ها؛ تنها قوانین هستند. هر کس که آن را به گونه‌ای دیگر بگیرد، همان فاهمه را برای خویش به دست نیاورده است، و هنوز تصویر-گوهرِ درونِ خود را به سطحِ فهمِ خویش از خود ارتقا نداده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Merken Sie es gleich an dieser Stelle, wo es durch seineAbgesondertheit am klarsten in die Augen fällt: — Es ist al-lerdings das Glaubensbekenntniss der Philosophie, zu der z. B.ich mich bekenne, und zu welcher ich Alle zu erheben wün-sche, und das ich gar nicht verhülle, sondern so unumwundenals möglich auszusprechen suche, dass die gegebene Welt —ob man dieselbe nun für ein System von Dingen, oder für einSystem von Bestimmungen des Bewusstseins halte — durch-aus nicht dasey in irgend einem gewichtigen Sinne des Wor-tes, und im Grunde und Boden Nichts sey: — und dies istmir so überschwänglich klar, dass ich vorgebliche Naturphilo-sophie, und alle Philosophie der Art über ihre Blindheit blossbemitleiden kann. — Nemlich, wenn man mich oder die Phi-losophie fragt: erscheint denn die Welt nicht, — sie ist darumnicht für das Sichhingeben an diese natürliche Erscheinung;so sage ich freilich, — Ja: wenn aber gefragt wird: ist sie fürdie Verstandes-Erkenntniss, das Sichverstehen und Begreifendieser Erscheinung aus sich als dem Grunde, so ist die Ant-wort: durchaus nicht! — Nur ein auf sich selbst ruhendes —keinen Grund ausser sich habendes — Bild kündigt ein wah- res Sein an. — Diese ist durchaus Darstellung der Gesetze,ihr Spiegel; nur die Gesetze sind. Wer es anders nimmt, derhat sich eben nicht erworben jenen Verstand, hat das Bild-wesen in ihm noch nicht zum Verstehen seiner selbst erhoben.",
+    "terms_used": [
+      "ایمان معرفتی",
+      "آگاهی",
+      "هستی",
+      "نیستی",
+      "بنیادِ هستی",
+      "فاهمه"
+    ],
+    "review_notes": "اصلاح Glaubensbekenntniss به «ایمان معرفتی» و Im Grunde und Boden به «بنیادِ هستی» مطابق واژه‌نامه."
   },
   {
     "id": "FSW4-p01026",
@@ -16850,8 +17120,16 @@
     "work": "FSW4",
     "edition_ref": "S. 379",
     "de": "Dies ein anderer Charakter der Philosophie: sie ist Er-kenntniss, die sich selbst werden sieht, genetische Erkenntniss.Vorher: nur Erkenntniss ist, nicht Dinge; hier: Erkentniss wird.— Dort — Anerkenntniss der Erkenntniss in ihrem alleinigenSeyn: hier das Verstehen der Erkenntniss in ihrem Ursprunge;verständiges Erkennen, des Erkennens eben selbst. Dieses —philosophischer Verstand, jenes — philosophische Anschauung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این ویژگیِ دیگری از فلسفه است: فلسفه شناختی است که خود را در حالِ شدن می‌بیند، شناختی ژنتیکی. پیش از این: تنها شناخت هست، نه اشیاء؛ در اینجا: شناخت می‌شود. ــ آنجا ــ تصدیقِ شناخت در هستیِ انحصاریِ آن؛ اینجا فهمِ شناخت در منشأِ آن؛ شناختِ فهم‌ورزانه، خودِ شناخت به‌تنهایی. این ــ فاهمهٔ فلسفی، آن ــ شهودِ فلسفی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies ein anderer Charakter der Philosophie: sie ist Er-kenntniss, die sich selbst werden sieht, genetische Erkenntniss.Vorher: nur Erkenntniss ist, nicht Dinge; hier: Erkentniss wird.— Dort — Anerkenntniss der Erkenntniss in ihrem alleinigenSein: hier das Verstehen der Erkenntniss in ihrem Ursprunge;verständiges Erkennen, des Erkennens eben selbst. Dieses —philosophischer Verstand, jenes — philosophische Anschauung.",
+    "terms_used": [
+      "شدن",
+      "هستی",
+      "فاهمه",
+      "شهود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01027",
@@ -16859,8 +17137,15 @@
     "work": "FSW4",
     "edition_ref": "S. 379",
     "de": "Hieran habe ich die Form der genetischen oder verstän-digen Einsicht des Seyns (es ist aber für den philosophischenBlick nichts denn Erkenntniss) überhaupt beschrieben. Wen-den wir diese weiter an:",
-    "fa": "",
-    "status": "pending"
+    "fa": "بر این اساس، من صورتِ بینشِ ژنتیکی یا فاهمه‌ورزانهٔ هستی را (که از منظرِ فلسفی چیزی جز شناخت نیست) به طور کلی توصیف کرده‌ام. بیایید این را بیشتر به کار ببندیم:",
+    "status": "ai_reviewed",
+    "de_normalized": "Hieran habe ich die Form der genetischen oder verstän-digen Einsicht des Seins (es ist aber für den philosophischenBlick nichts denn Erkenntniss) überhaupt beschrieben. Wen-den wir diese weiter an:",
+    "terms_used": [
+      "صورت",
+      "هستی",
+      "شناخت"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01028",
@@ -16868,8 +17153,16 @@
     "work": "FSW4",
     "edition_ref": "S. 379",
     "de": "Auf diesem Standpuncte sind Gesetze, und zwar die imunmittelbar Erscheinenden und Gegebenen (der Natur) sichdarstellen, — Naturgesetze — das absolute und letzte Seyngeworden. — Wie aber, wenn sich fände, dass mit diesem Seyn= y die Erkenntniss sich auch nicht befriedigte, und ein hö-heres Gesetz = x sich zeigte, dessen blosse Darstellung wäredas Naturgesetz y, wie dessen blosse Darstellung ist z, die Na-tur selbst: so erweiterte durch dieses Aufsteigen über ihrenersten Endpunct sich die verständige Erkenntniss.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در این موضع، قوانین، و به‌ویژه قوانینِ طبیعی ــ چنان‌که در پدیدارها و داده‌های بی‌واسطه (طبیعت) عرضه می‌شوند ــ به هستیِ مطلق و واپسین بدل گشته‌اند. ــ اما چه می‌شود اگر معلوم گردد که شناخت با این هستی = y نیز قانع نمی‌شود، و قانونِ بالاتری = x نمایان می‌شود که قانونِ طبیعیِ y صرفاً عرضهٔ آن است، همان‌گونه که خودِ طبیعت عرضهٔ صرفِ آن یعنی z است: بدین‌سان شناختِ فاهمه‌ورزانه از طریقِ این صعود فراتر از نخستین نقطهٔ پایانیِ خویش، گسترش می‌یافت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf diesem Standpuncte sind Gesetze, und zwar die imunmittelbar Erscheinenden und Gegebenen (der Natur) sichdarstellen, — Naturgesetze — das absolute und letzte Seingeworden. — Wie aber, wenn sich fände, dass mit diesem Sein= y die Erkenntniss sich auch nicht befriedigte, und ein hö-heres Gesetz = x sich zeigte, dessen blosse Darstellung wäredas Naturgesetz y, wie dessen blosse Darstellung ist z, die Na-tur selbst: so erweiterte durch dieses Aufsteigen über ihrenersten Endpunct sich die verständige Erkenntniss.",
+    "terms_used": [
+      "پدیدار",
+      "هستی",
+      "شناخت",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01029",
@@ -16877,8 +17170,16 @@
     "work": "FSW4",
     "edition_ref": "S. 379",
     "de": "Es sind zwei Fälle möglich: Entweder dieses Aufsteigenvom Phänomene — dem in irgend einem Verstehen als letztesund absolutes Seyn Gesetzten — zu dem höheren Grunde des-selben geht ins Unendliche fort, — für dieses x giebt es ein u,das unverständigerweise wieder für das Absolute gehalten wer-den kann, aber von dem Verstande durchdrungen wieder re-ducirt wird auf ein t, — und so ins Unbedingte vorwärts. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "دو حالت ممکن است: یا این صعود از پدیده ــ که در هر فهمی به عنوان آخرین و مطلق‌ترین هستی گذاشته شده است ــ به سوی بنیادِ بالاترِ آن تا بی‌نهایت ادامه می‌یابد ــ برای این x یک u وجود دارد که به گونه‌ای نامعقول دوباره می‌تواند به عنوان امرِ مطلق تلقی شود، اما با نفوذِ فاهمه دوباره تقلیل می‌یابد به یک t، ــ و به همین منوال به سوی امرِ نامشروط به پیش می‌رود. ــ",
+    "status": "ai_reviewed",
+    "de_normalized": "Es sind zwei Fälle möglich: Entweder dieses Aufsteigenvom Phänomene — dem in irgend einem Verstehen als letztesund absolutes Sein Gesetzten — zu dem höheren Grunde des-selben geht ins Unendliche fort, — für dieses x giebt es ein u,das unverständigerweise wieder für das Absolute gehalten wer-den kann, aber von dem Verstande durchdrungen wieder re-ducirt wird auf ein t, — und so ins Unbedingte vorwärts. —",
+    "terms_used": [
+      "پدیده",
+      "هستی",
+      "بنیاد",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01030",
@@ -16886,8 +17187,14 @@
     "work": "FSW4",
     "edition_ref": "S. 379",
     "de": "Das Resultat davon wäre gar kein absolutes, dem VerstandeStand haltendes und ihn befriedigendes Seyn, kein Letztes;sondern nur ein solches, das eine Zeitlang durch Irrthum undUnverstand dafür gehalten würde.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نتیجهٔ این امر اصلاً هیچ هستیِ مطلقی که در برابرِ فاهمه دوام بیاورد و آن را قانع سازد نخواهد بود، هیچ امرِ واپسینی نخواهد بود؛ بلکه صرفاً امری خواهد بود که مدتی از روی خطا و بی‌فهمی به عنوانِ آن [امر مطلق] تلقی می‌شد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Resultat davon wäre gar kein absolutes, dem VerstandeStand haltendes und ihn befriedigendes Sein, kein Letztes;sondern nur ein solches, das eine Zeitlang durch Irrthum undUnverstand dafür gehalten würde.",
+    "terms_used": [
+      "هستی",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01031",
@@ -16895,8 +17202,17 @@
     "work": "FSW4",
     "edition_ref": "S. 379",
     "de": "Oder: es giebt einen letzten und absoluten Grund (einabsolutes Seyn), der den Verstand vollständig befriedigt, nicht nur die vorläufige Erkenntniss: ein Letztes, dessen Erscheinungdas Urbild wäre, das Bild überhaupt, als dessen Erscheinungnun wieder x verstanden würde, und so herunter bis auf dieschlechthin sich ergebende Erscheinung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "یا اینکه: یک بنیادِ واپسین و مطلق (یک هستیِ مطلق) وجود دارد که فاهمه را به‌تمامی قانع می‌سازد، نه فقط شناختِ مقدماتی را: امری واپسین، که پدیدارِ آن سرمشق می‌بود، خودِ تصویر به طور کلی، که اکنون دوباره x به عنوانِ پدیدارِ آن فهمیده می‌شد، و به همین ترتیب پایین می‌آمد تا به پدیداری که محضاً حاصل می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Oder: es giebt einen letzten und absoluten Grund (einabsolutes Sein), der den Verstand vollständig befriedigt, nicht nur die vorläufige Erkenntniss: ein Letztes, dessen Erscheinungdas Urbild wäre, das Bild überhaupt, als dessen Erscheinungnun wieder x verstanden würde, und so herunter bis auf dieschlechthin sich ergebende Erscheinung.",
+    "terms_used": [
+      "بنیاد",
+      "هستی",
+      "فاهمه",
+      "شناخت",
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01032",
@@ -16904,8 +17220,14 @@
     "work": "FSW4",
     "edition_ref": "S. 380",
     "de": "Die Voraussetzung einer Philosophie nimmt an: dass essich verhalte nicht auf die erste Weise, sondern auf die zweite.",
-    "fa": "",
-    "status": "pending"
+    "fa": "پیش‌فرض یک فلسفه چنین فرض می‌کند: که امر نه به شیوهٔ نخست، بلکه به شیوهٔ دوم تحقق می‌یابد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die Voraussetzung einer Philosophie nimmt an: dass essich verhalte nicht auf die erste Weise, sondern auf die zweite.",
+    "terms_used": [
+      "پیش‌فرض",
+      "فلسفه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01033",
@@ -16913,8 +17235,20 @@
     "work": "FSW4",
     "edition_ref": "S. 380",
     "de": "Denn — die durchgeführte, vollendete Philosophie, diedurchgängige Anwendung des philosophischen Blickes, ist ebendie Erkenntniss jenes absolut letzten Theiles des Bildes (derErkenntniss, des Bewusstseyns) überhaupt, und dieser Beschaf-fenheit desselben. — So darum ihre Ansicht: Es ist allerdingsein Absolutes, durch, von, aus sich Stammendes, — Gott: des-sen Offenbarung ist die Erkenntniss (und wird als solche ver-standen). Diese Erkenntniss ist nun eine solche (in diesen-bestimmten Formen sich darstellend), weil sie nur auf dieseWeise sich sichtbar machen kann: sie ist durch sich selbst undihr eigenes Wesen auf eine verständliche und von der Philo-sophie verstandene Weise also bestimmt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "زیرا — فلسفهٔ به انجام‌رسیده و تمام‌عیار، یعنی کاربردِ پیوستهٔ نگاهِ فلسفی، دقیقا همان شناختِ آن بخشِ کاملاً واپسینِ تصویر (شناخت، آگاهی) به طور کلی، و از این کیفیتِ آن است. — بنابراین دیدگاهِ آن چنین است: حقیقتاً امری مطلق وجود دارد که از طریقِ خود، از خود، و برآمده از خود است — خدا: که وحیِ او همان شناخت است (و به همین عنوان فهمیده می‌شود). این شناخت اکنون چنین شناختی است (که در این صورت‌های معین خود را نمایان می‌سازد)، زیرا تنها بدین طریق می‌تواند خود را مرئی سازد: پس به واسطهٔ خود و ذاتِ خویش، به شیوه‌ای فهم‌پذیر و فهمیده‌شده توسطِ فلسفه، بدین سان تعیین یافته است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Denn — die durchgeführte, vollendete Philosophie, diedurchgängige Anwendung des philosophischen Blickes, ist ebendie Erkenntniss jenes absolut letzten Teiles des Bildes (derErkenntniss, des Bewusstseins) überhaupt, und dieser Beschaf-fenheit desselben. — So darum ihre Ansicht: Es ist allerdingsein Absolutes, durch, von, aus sich Stammendes, — Gott: des-sen Offenbarung ist die Erkenntniss (und wird als solche ver-standen). Diese Erkenntniss ist nun eine solche (in diesen-bestimmten Formen sich darstellend), weil sie nur auf dieseWeise sich sichtbar machen kann: sie ist durch sich selbst undihr eigenes Wesen auf eine verständliche und von der Philo-sophie verstandene Weise also bestimmt.",
+    "terms_used": [
+      "فلسفه",
+      "آگاهی",
+      "خدا",
+      "وحی",
+      "شناخت",
+      "صورت",
+      "ذات",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01034",
@@ -16922,8 +17256,17 @@
     "work": "FSW4",
     "edition_ref": "S. 380",
     "de": "Sonach — jetzt ist der Begriff vollendet — wäre Philoso-phie oder Wissenschaftslehre Erkenntniss der gesammten Er-kenntniss, der Erkenntniss als ein System: und zwar durchden Verstand, oder genetische.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین — اکنون مفهوم کامل گشته است — فلسفه یا آموزهٔ دانش می‌بایست شناختِ تمامیِ شناخت باشد، شناخت به مثابه یک نظام: و این امر از طریقِ فاهمه، یا به گونه‌ای ژنتیکی انجام می‌گیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sonach — jetzt ist der Begriff vollendet — wäre Philoso-phie oder Wissenschaftslehre Erkenntniss der gesammten Er-kenntniss, der Erkenntniss als ein System: und zwar durchden Verstand, oder genetische.",
+    "terms_used": [
+      "مفهوم",
+      "فلسفه",
+      "آموزهٔ دانش",
+      "شناخت",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01035",
@@ -16931,8 +17274,20 @@
     "work": "FSW4",
     "edition_ref": "S. 380",
     "de": "Ich sage: 1) sie ist Erkenntniss durch den Verstand: durchdas Einsehen des Grundes. — Nemlich — alle Erkenntniss istBild, und setzt darum ihr Gebildetes; das Beharren darin istAnschauung: (erkannt wird wohl, aber nicht verständig er-kannt). So ist das Annehmen eines gegebenen Seyns blosseAnschauung ohne allen Verstand. Verständige Erkenntniss da-gegen sieht das Bild und das Gebildete mit ihm werden undhervorgehen aus seinem Grunde. Dies das Begreifen (Begriffin einem höheren Sinne: der Deuter und Exponent des Wesens).",
-    "fa": "",
-    "status": "pending"
+    "fa": "من می‌گویم: ۱) آن شناختی است از طریقِ فاهمه: از راهِ بینشِ به بنیاد. — یعنی — تمامِ شناخت تصویر است، و از این رو امرِ تصویریافتهٔ خود را مفروض می‌دارد؛ درنگ در آن همان شهود است: (شناخته می‌شود، اما نه به گونه‌ای فاهمه‌مند). بدین سان، فرض کردنِ یک هستیِ داده‌شده، صرفاً شهودی است بدونِ هیچ‌گونه فاهمه. در مقابل، شناختِ فاهمه‌مند، تصویر و امرِ تصویریافته را به همراهِ آن می‌بیند که از بنیادِ خویش می‌روید و پدیدار می‌شود. این همان مفهوم‌پردازی است (مفهوم در معنایی برین: تفسیرگر و نمایندهٔ ذات).",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich sage: 1) sie ist Erkenntniss durch den Verstand: durchdas Einsehen des Grundes. — Nemlich — alle Erkenntniss istBild, und setzt darum ihr Gebildetes; das Beharren darin istAnschauung: (erkannt wird wohl, aber nicht verständig er-kannt). So ist das Annehmen eines gegebenen Seins blosseAnschauung ohne allen Verstand. Verständige Erkenntniss da-gegen sieht das Bild und das Gebildete mit ihm werden undhervorgehen aus seinem Grunde. Dies das Begreifen (Begriffin einem höheren Sinne: der Deuter und Exponent des Wesens).",
+    "terms_used": [
+      "فاهمه",
+      "بنیاد",
+      "شناخت",
+      "شهود",
+      "داده",
+      "هستی",
+      "مفهوم",
+      "ذات"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01036",
@@ -16940,8 +17295,18 @@
     "work": "FSW4",
     "edition_ref": "S. 380",
     "de": "2) Sie ist eine solche (verständige) Erkenntniss — der Er-kenntniss überhaupt, in ihrer allgemeinen Form. — Am Gegen-satze werde es deutlicher: Erkenntniss der Natur durch ihrGesetz, und als Sichtbarkeit und Abbildung dieses Gesetzes —ist genetische Erkenntniss einer gewissen Erkenntniss durcheine andere, von z durch y. Falls nun dieses Gesetz wieder- erkannt wird aus einem höheren, etwa dem sittlichen, so isthier wieder Erkenntniss aus anderer Erkenntniss erkannt, nir-gends aber die Erkenntniss überhaupt, nirgends darum vollen-dete Wissenschaftslehre. — Die Erkenntniss selbst wäre nurzu erkennen aus Etwas, das nicht Erkenntniss ist, nicht Bild,nicht blosse Erscheinung eines im Hintergrunde liegenden, son-dern dies selbst: das absolute Seyn; — freilich auch ein durchden Verstand erkanntes, aber schlechthin nicht durch die Er-kenntniss gesetztes, indem im Gegentheile diese durch jenesgesetzt ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) آن چنین شناختی است (شناختی فاهمه‌مند) — از شناخت به طور کلی، در صورتِ عمومیِ آن. — به واسطهٔ تقابل، امر آشکارتر می‌گردد: شناختِ طبیعت از طریقِ قانونِ آن، و به مثابهٔ مرئی بودن و بازنماییِ این قانون — شناختی ژنتیکی است از شناختی معین به واسطهٔ شناختی دیگر، از z به واسطهٔ y. چنانچه اکنون این قانون دوباره شناخته شود از [پرتوِ] قانونی برین‌تر، همچون قانونِ اخلاقی، در اینجا نیز شناختی از شناختی دیگر شناخته شده است، اما هرگز شناخت به طور کلی، و از این رو هرگز آموزهٔ دانشِ کامل نیست. — خودِ شناخت تنها از چیزی قابل شناخت می‌بود که شناخت نیست، تصویر نیست، صرفاً پدیدارِ امری که در پس‌زمینه قرار دارد نیست، بلکه خودِ این امر است: هستیِ مطلق؛ — البته آن نیز امری است که به واسطهٔ فاهمه شناخته شده، اما به هیچ وجه به واسطهٔ شناخت گذاشته نشده است، در حالی که برعکس، این شناخت است که به واسطهٔ آن گذاشته شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Sie ist eine solche (verständige) Erkenntniss — der Er-kenntniss überhaupt, in ihrer allgemeinen Form. — Am Gegen-satze werde es deutlicher: Erkenntniss der Natur durch ihrGesetz, und als Sichtbarkeit und Abbildung dieses Gesetzes —ist genetische Erkenntniss einer gewissen Erkenntniss durcheine andere, von z durch y. Falls nun dieses Gesetz wieder- erkannt wird aus einem höheren, etwa dem sittlichen, so isthier wieder Erkenntniss aus anderer Erkenntniss erkannt, nir-gends aber die Erkenntniss überhaupt, nirgends darum vollen-dete Wissenschaftslehre. — Die Erkenntniss selbst wäre nurzu erkennen aus Etwas, das nicht Erkenntniss ist, nicht Bild,nicht blosse Erscheinung eines im Hintergrunde liegenden, son-dern dies selbst: das absolute Sein; — freilich auch ein durchden Verstand erkanntes, aber schlechthin nicht durch die Er-kenntniss gesetztes, indem im Gegentheile diese durch jenesgesetzt ist.",
+    "terms_used": [
+      "صورت",
+      "شناخت",
+      "آموزهٔ دانش",
+      "پدیدار",
+      "هستیِ مطلق",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01037",
@@ -16949,8 +17314,18 @@
     "work": "FSW4",
     "edition_ref": "S. 381",
     "de": "Bemerken Sie: 1) Wir haben die Philosophie der Unphilo-sophie darin entgegengesetzt, dass die letzte ein stehendesSeyn annehme, dagegen die erste überhaupt nur Bild, nur Er-kenntniss gelten lasse. Jetzt enden wir die Philosophie selbstin der Annahme eines absoluten Seyns. Widersprechen wiruns nicht? Nein; vielmehr haben wir dadurch Gelegenheit,den Sinn unserer Behauptung zu bestimmen. — Das Seyn desUnphilosophen ist ein im unmittelbaren Bewusstseyn gegebe-nes; dieses nun läugnen wir durchaus ab, einsehend, dass ebendarum, weil es im Bilde gegeben ist, es ist das gebildete undgewusste. Das unsere dagegen ist das durchaus nur durchden Verstand, der über alles factische Bewusstseyn sich hin-aufschwingt, gegebene. — So Alles, was schlechthin sich selbstsetzt: — das Ich ist davon das Muster. (Wir drängen hierhöchstwichtige Resultate zusammen. Wer es schon kennt, wirdes finden: wer noch nicht, der glaube es indessen, und haltediese Sätze zur Leitung fest.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "توجه کنید: ۱) ما فلسفه را در تقابل با نا-فلسفه بدین سان قرار دادیم که دومی هستیِ ایستایی را فرض می‌کند، در حالی که اولی کلاً تنها تصویر و تنها شناخت را معتبر می‌داند. اکنون ما خودِ فلسفه را در فرضِ یک هستیِ مطلق به پایان می‌بریم. آیا با خود تناقض داریم؟ نه؛ بلکه از این طریق فرصتیچنان می‌یابیم تا معنای ادعای خود را تعیین کنیم. — هستیِ فردِ نا-فیلسوف، هستی‌ای است داده‌شده در آگاهیِ بی‌واسطه؛ ما اکنون این را به‌تمامه‌ انکار می‌کنیم، و درمی‌یابیم که دقیقا به این دلیل که در تصویر داده شده است، [همان] امرِ تصویریافته و دانسته‌شده است. اما هستیِ ما هستی‌ای است که کاملاً و منحصراً از طریقِ فاهمه‌ای داده شده است که به فراسوی تمامِ آگاهیِ فاکتیک اوج می‌گیرد. — چنین است هر آن‌چه به‌تمامه‌ خود را می‌گذارد: — من نمونهٔ آن است. (ما در اینجا نتایج بسیار مهمی را در هم می‌فشاریم. هرکس که از پیش آن را می‌شناسد، آن را خواهد یافت؛ و هرکس که هنوز نمی‌شناسد، فعلاً آن را باور کند و این قضایا را به عنوان راهنما استوار نگه دارد).",
+    "status": "ai_reviewed",
+    "de_normalized": "Bemerken Sie: 1) Wir haben die Philosophie der Unphilo-sophie darin entgegengesetzt, dass die letzte ein stehendesSein annehme, dagegen die erste überhaupt nur Bild, nur Er-kenntniss gelten lasse. Jetzt enden wir die Philosophie selbstin der Annahme eines absoluten Seins. Widersprechen wiruns nicht? Nein; vielmehr haben wir dadurch Gelegenheit,den Sinn unserer Behauptung zu bestimmen. — Das Sein desUnphilosophen ist ein im unmittelbaren Bewusstsein gegebe-nes; dieses nun läugnen wir durchaus ab, einsehend, dass ebendarum, weil es im Bilde gegeben ist, es ist das gebildete undgewusste. Das unsere dagegen ist das durchaus nur durchden Verstand, der über alles factische Bewusstsein sich hin-aufschwingt, gegebene. — So Alles, was schlechthin sich selbstsetzt: — das Ich ist davon das Muster. (Wir drängen hierhöchstwichtige Resultate zusammen. Wer es schon kennt, wirdes finden: wer noch nicht, der glaube es indessen, und haltediese Sätze zur Leitung fest.)",
+    "terms_used": [
+      "فلسفه",
+      "هستی",
+      "آگاهی",
+      "داده",
+      "فاهمه",
+      "من"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01038",
@@ -16958,8 +17333,19 @@
     "work": "FSW4",
     "edition_ref": "S. 381",
     "de": "Wie auf den obigen Standpuncten, so wollen wir auch aufdiesem letzten und höchsten die Ansicht der Wissenschafts-lehre deutlich aussprechen, uns anschliessend an eine gewisseAnsicht: — Gott ist: richtig! (Wir lassen indess einen ge-wissen Punct unentschieden.) — Er offenbart sich: — richtig!— in der Erkenntniss nemlich, durchaus nur in ihr. Was ist,ist Gott in ihm selber, und seine Offenbarung: die letztere —Erkenntniss! — Was ausserdem noch zu seyn scheint, scheinteben nur zu seyn, in der Erkenntniss nemlich. — Keine Welt,ausser in ihr; weil sie eben ist Bild Gottes, und als Bild über- haupt verstanden wird. — Gott selbst ist in der Erkenntniss;aber nicht als ein unmittelbar in ihr Gegebenes, in ihr Gesetz-tes, sondern nur durch das Verstehen der Erkenntniss selbst,eben als das, als was wir sie hier verstanden haben. Unmit-telbar in der Erkenntniss ist Gott gar nicht (keine Anschauungvon ihm), sondern nur im Verstande dieser Erkenntniss selber,als seiner Offenbarung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همان‌گونه که در مواضعِ پیشین، بر این موضعِ واپسین و برین نیز می‌خواهیم دیدگاهِ آموزهٔ دانش را به وضوح بیان کنیم، و به دیدگاهی خاص بپیوندیم: — خدا هست: درست است! (با این حال ما نقطهٔ معینی را مسکوت می‌گذاریم). — او آشکار می‌شود: — درست است! — یعنی در شناخت، به‌تمامه‌ تنها در آن. آن‌چه هست، خودِ خداست در درونِ خودش، و وحیِ او: موردِ اخیر — شناخت! — آن‌چه علاوه بر این به نظر می‌رسد هست، درست در شناخت است که به نظر می‌رسد هست. — هیچ جهانی وجود ندارد، مگر در آن؛ زیرا که آن دقیقاً تصویرِ خداست، و به عنوانِ تصویر به طور کلی فهمیده می‌شود. — خودِ خدا در شناخت است؛ اما نه به مثابه امری به‌طور بی‌واسطه داده‌شده در آن، به مثابه امری گذاشته‌شده در آن، بلکه تنها از راهِ فهمِ خودِ شناخت، دقیقاً به همان گونه‌ای که ما آن را در اینجا فهمیده‌ایم. خدا به‌طور بی‌واسطه اصلاً در شناخت نیست (هیچ شهودی از او در کار نیست)، بلکه تنها در فاهمهٔ همین شناخت، به عنوانِ وحیِ اوست.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie auf den obigen Standpuncten, so wollen wir auch aufdiesem letzten und höchsten die Ansicht der Wissenschafts-lehre deutlich aussprechen, uns anschliessend an eine gewisseAnsicht: — Gott ist: richtig! (Wir lassen indess einen ge-wissen Punct unentschieden.) — Er offenbart sich: — richtig!— in der Erkenntniss nemlich, durchaus nur in ihr. Was ist,ist Gott in ihm selber, und seine Offenbarung: die letztere —Erkenntniss! — Was ausserdem noch zu seyn scheint, scheinteben nur zu seyn, in der Erkenntniss nemlich. — Keine Welt,ausser in ihr; weil sie eben ist Bild Gottes, und als Bild über- haupt verstanden wird. — Gott selbst ist in der Erkenntniss;aber nicht als ein unmittelbar in ihr Gegebenes, in ihr Gesetz-tes, sondern nur durch das Verstehen der Erkenntniss selbst,eben als das, als was wir sie hier verstanden haben. Unmit-telbar in der Erkenntniss ist Gott gar nicht (keine Anschauungvon ihm), sondern nur im Verstande dieser Erkenntniss selber,als seiner Offenbarung.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "خدا",
+      "وحی",
+      "شناخت",
+      "داده",
+      "شهودی",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01039",
@@ -16967,8 +17353,18 @@
     "work": "FSW4",
     "edition_ref": "S. 382",
     "de": "Grundcharakter der Wissenschaftslehre: Erkenntniss mitdem Charakter der Anschauung, — welche es auch sey, — istBefangenheit in irgend einem Gesetze, und Product dieses Ge-setzes. Wissenschaftslehre — vollkommenes Verstehen, durch-geführtes Sehen (dagegen sonst allenthalben etwas verborgenBleibendes, noch zu Ersehendes ist), darum vollkommene Frei-heit. Sie ist verständige Erkenntniss aller Erkenntniss, indemsie dieselbe sowohl überhaupt, dass sie ist, als insbesondereso, wie sie ist, hervorgehen sieht aus ihrem Grunde und Ge-setze. — Diese Einsicht nun ist Freiheit der Erkenntniss vomGesetze; sie ist indifferentes Darüberschweben: dagegen alleandere nicht also sich verstehende Erkenntniss, insofern An-schauung, ist durch blinde Hingegebenheit an das Gesetz. Diesebestimmt eben, wie eine blinde Naturkraft, das Vorstellen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ویژگیِ بنیادینِ آموزهٔ دانش: شناخت با ویژگیِ شهود، — هرچه که باشد — گرفتار بودن در این یا آن قانون، و فرآوردهٔ این قانون است. آموزهٔ دانش — فهمِ کامل، دیدِ به-انجام-رسیده (در حالی که در غیر این صورت در هر جا چیزی پنهان‌ماندنی و قابلِ شهودِ مجدد وجود دارد)، از این رو آزادیِ کامل است. آن، شناختِ فاهمه‌مندِ تمامِ شناخت است، به این نحو که هم به طور کلی دال بر اینکه هست، و هم به ویژه دال بر اینکه چگونه هست، می‌بیند که شناخت از بنیاد و قانونِ خویش می‌روید. — این بینش اکنون آزادیِ شناخت از قانون است؛ این بینش شناوریِ خنثی بر فرازِ آن است: در حالی که تمامِ شناختِ دیگری که خود را بدین سان نمی‌فهمد، تا جایی که شهود است، به واسطهٔ تسلیمِ کورکورانه به قانون است. این قانون دقیقاً، همانندِ نیرویی طبیعی و کور، بازنمود را تعیین می‌کند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Grundcharakter der Wissenschaftslehre: Erkenntniss mitdem Charakter der Anschauung, — welche es auch sey, — istBefangenheit in irgend einem Gesetze, und Product dieses Ge-setzes. Wissenschaftslehre — vollkommenes Verstehen, durch-geführtes Sehen (dagegen sonst allenthalben etwas verborgenBleibendes, noch zu Ersehendes ist), darum vollkommene Frei-heit. Sie ist verständige Erkenntniss aller Erkenntniss, indemsie dieselbe sowohl überhaupt, dass sie ist, als insbesondereso, wie sie ist, hervorgehen sieht aus ihrem Grunde und Ge-setze. — Diese Einsicht nun ist Freiheit der Erkenntniss vomGesetze; sie ist indifferentes Darüberschweben: dagegen alleandere nicht also sich verstehende Erkenntniss, insofern An-schauung, ist durch blinde Hingegebenheit an das Gesetz. Diesebestimmt eben, wie eine blinde Naturkraft, das Vorstellen.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شناخت",
+      "شهود",
+      "آزادی",
+      "فاهمه‌مند",
+      "بازنمود"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01040",
@@ -16976,8 +17372,17 @@
     "work": "FSW4",
     "edition_ref": "S. 382",
     "de": "Wissenschaftslehre also ist vollkommen freie, sich selbstim Besitze habende, Erkenntniss. — Die Vollkommenheit undVollendung der Freiheit folgt eben daraus, dass die Erkennt-niss selbst in ihrer Form verstanden wird aus dem, was nichtselbst Erkenntniss ist und Bild. — Und unter diesem Charakterder vollkommenen Freiheit ist hier die Wissenschaftslehre vor-züglich zu betrachten: dies die Absicht unserer Vorlesungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین آموزهٔ دانش شناختی است کاملاً آزاد و در تملکِ خویش. — کمال و تمامیتِ آزادی دقیقاً از این امر ناشی می‌شود که خودِ شناخت در صورتِ خویش از آن چیزی فهمیده می‌شود که خودْ نه شناخت است و نه تصویر. — و در این خصوصیتِ آزادیِ کامل است که در اینجا باید آموزهٔ دانش را علی‌الخصوص در نظر گرفت: این است قصدِ درس‌گفتارهای ما.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wissenschaftslehre also ist vollkommen freie, sich selbstim Besitze habende, Erkenntniss. — Die Vollkommenheit undVollendung der Freiheit folgt eben daraus, dass die Erkennt-niss selbst in ihrer Form verstanden wird aus dem, was nichtselbst Erkenntniss ist und Bild. — Und unter diesem Charakterder vollkommenen Freiheit ist hier die Wissenschaftslehre vor-züglich zu betrachten: dies die Absicht unserer Vorlesungen.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "شناخت",
+      "صورت",
+      "آزادی",
+      "تصویر"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01041",
@@ -16985,8 +17390,16 @@
     "work": "FSW4",
     "edition_ref": "S. 382",
     "de": "Hier ist nur immer die Rede gewesen von Erkenntnissen,Bildern, die ein Seyn ausser sich setzen, das eben zufolge derAussage des Bildes ist. — Nun findet das Erkennende, dasIch, sich nicht bloss erkennend, — mit dieser Bemerkung ge-hen wir über zu einer neuen Untersuchung, — sondern auch 17 über das Verhältniss d. Urstaates zum Vernunftreiche. 383 als handelndes, wirkendes: nicht bloss als habend Bilder, son-dern auch als selbstständiger Grund seyend von Bestimmungendes Seyns, die, nach der gewöhnlichen Ansicht, selbst ihre Bil-der innerhalb der Erkenntniss setzen. (Ich vernehme dieseRede, erkenne diese Schrift, und Sie gleichfalls unmittelbar.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "در اینجا همواره تنها سخن از شناخت‌ها و تصویرهایی بوده است که هستی‌ای را در بیرونِ خود می‌نهند که دقیقاً تابعِ ادعایِ تصویر است. — اکنون شناساننده، یعنی من، خود را نه صرفاً در حالِ شناخت می‌یابد، — با این ملاحظه ما به پژوهشی تازه می‌گذراییم، — بلکه هم‌چنان به عنوانِ امری کنش‌مند و اثرگذار می‌یابد: نه صرفاً به عنوانِ دارندهٔ تصویرها، بلکه هم‌چنان به عنوانِ بنیادی مستقل از تعین‌های هستی که، به روایتِ عام، خودْ تصویرهایشان را در درونِ شناخت می‌نهند. (من این سخن را می‌شنوم، این نوشته را می‌شناسم، و شما نیز به همان سان بلافاصله.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Hier ist nur immer die Rede gewesen von Erkenntnissen,Bildern, die ein Sein ausser sich setzen, das eben zufolge derAussage des Bildes ist. — Nun findet das Erkennende, dasIch, sich nicht bloss erkennend, — mit dieser Bemerkung ge-hen wir über zu einer neuen Untersuchung, — sondern auch 17 über das Verhältniss d. Urstaates zum Vernunftreiche. 383 als handelndes, wirkendes: nicht bloss als habend Bilder, son-dern auch als selbstständiger Grund seyend von Bestimmungendes Seins, die, nach der gewöhnlichen Ansicht, selbst ihre Bil-der innerhalb der Erkenntniss setzen. (Ich vernehme dieseRede, erkenne diese Schrift, und Sie gleichfalls unmittelbar.)",
+    "terms_used": [
+      "هستی",
+      "من",
+      "تعین‌های هستی",
+      "نهادن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01042",
@@ -16994,8 +17407,16 @@
     "work": "FSW4",
     "edition_ref": "S. 383",
     "de": "Wie nun übereinstimmend mit der Grundansicht der Wis-senschaftslehre dieses Handeln auch nicht etwa ein Handelnan sich, sondern im Bilde sey, nur in einem Bilde, das da wie-der setzt andere Bilder, als die Effecte des Handelns, könnenSie sich, falls Sie das Obige wohl verstanden haben, im Allge-meinen denken. Es besonders auseinanderzusetzen, ist nichtunser nächstes Vorhaben; dies geschieht in eigenen Theilender Wissenschaftslehre: — sondern auf Folgendes kommt esuns an:",
-    "fa": "",
-    "status": "pending"
+    "fa": "چگونه اکنون مطابق با بینشِ بنیادینِ آموزهٔ دانش، این کنش نیز به هیچ وجه کنشی فی‌نفسه نیست، بلکه در تصویر است، تنها در تصویری که باز همانند می‌سازد تصویرهایی دیگر را به عنوانِ اثراتِ کنش، شما می‌توانید — در صورتی که مطالبِ بالا را به خوبی فهمیده باشید — به طور کلی بیندیشید. پرداختنِ تفکیکی به آن، مقصودِ نزدیکِ ما نیست؛ این کار در بخش‌های ویژه‌ای از آموزهٔ دانش صورت می‌پذیرد: — بلکه آنچه برای ما اهمیت دارد به قرارِ زیر است:",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie nun übereinstimmend mit der Grundansicht der Wis-senschaftslehre dieses Handeln auch nicht etwa ein Handelnan sich, sondern im Bilde sey, nur in einem Bilde, das da wie-der setzt andere Bilder, als die Effecte des Handelns, könnenSie sich, falls Sie das Obige wohl verstanden haben, im Allge-meinen denken. Es besonders auseinanderzusetzen, ist nichtunser nächstes Vorhaben; dies geschieht in eigenen Teilender Wissenschaftslehre: — sondern auf Folgendes kommt esuns an:",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "کنش",
+      "تصویر",
+      "فاهمه/فهم"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01043",
@@ -17003,8 +17424,17 @@
     "work": "FSW4",
     "edition_ref": "S. 383",
     "de": "Nun kann der Mensch handeln (ebenso wie er nach Obi-gem vorstellen kann), getrieben durch irgend ein über ihm wal-tendes Gesetz, das ihm verborgen ist. — Es ist klar, dass indiesem Falle Er gar nicht handelt, nicht frei ist. Das Ich han-delt? Nein; dies ist Täuschung: Gesetz J. h. — J ist nurGlied in der Kette der Naturnothwendigkeit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون انسان می‌تواند کنش بورزد (درست همان‌طور که طبقِ مواردِ بالا می‌تواند بازنمود بسازد)، در حالی که به وسیلهٔ هر قانونِ حاکمِ دیگری که بر فرازِ اوست و بر او پوشیده است، رانده می‌شود. — روشن است که در این حالت او اصلاً کنش نمی‌ورزد و آزاد نیست. آیا من کنش می‌ورزد؟ نه؛ این توهم است: قانون چنین و چنان است. — چنین و چنان تنها حلقه‌ای است در زنجیرهٔ ضرورتِ طبیعی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun kann der Mensch handeln (ebenso wie er nach Obi-gem vorstellen kann), getrieben durch irgend ein über ihm wal-tendes Gesetz, das ihm verborgen ist. — Es ist klar, dass indiesem Falle Er gar nicht handelt, nicht frei ist. Das Ich han-delt? Nein; dies ist Täuschung: Gesetz J. h. — J ist nurGlied in der Kette der Naturnothwendigkeit.",
+    "terms_used": [
+      "کنش",
+      "بازنمود",
+      "من",
+      "آزادی",
+      "ضرورتِ طبیعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01044",
@@ -17012,8 +17442,16 @@
     "work": "FSW4",
     "edition_ref": "S. 383",
     "de": "Es kann wohl seyn, dass das Handeln der gewöhnlichenMenschen durchaus so ist. — Denken Sie eine Pflanze: sie er-hält sich selbst, nimmt in sich auf, treibt aus sich heraus, be-schreibt die Formen, die sie beschreiben muss, nach ihrem Ge-setze. Geben Sie ihr Bewusstseyn, und das Gesetz bleibe ihrverborgen; so denkt sie, sie entwickele sich mit Freiheit. Hierhebt die Bewegung an für ihr Bewusstseyn; darum ist dies ihrdas Anfangende, das, ohne welches alles Uebrige nicht wäre.— Es haben Räsonneurs die menschliche Freiheit geläugnet,als Beispiel anführend eine Kugel, mit Selbstbewusstseyn aus-gestattet. Sie steht: beweget nun die Tafel, so entsteht in ihrdie Neigung sich herunterzubewegen. Es ist ganz klar, undunter der Voraussetzung der bewusstlosen Kräfte ganz richtig:der Mensch ist auch nur ein Glied in der Reihe der Natur-kräfte, und so unwiderstehlich bestimmt: es giebt keine Freiheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ممکن است چنین باشد که کنشِ انسان‌های عادی تماماً چنین باشد. — گیاهی را در نظر بگیرید: او خود را حفظ می‌کند، در خود فرو می‌کشد، از خود بیرون می‌راند، شکل‌هایی را که باید ترسیم کند، مطابق با قانونِ خویش ترسیم می‌کند. به آن آگاهی ببخشید، و بگذارید قانون بر آن پوشیده بماند؛ در این صورت او می‌پندارد که با آزادی تکامل می‌یابد. در اینجا جنبش برای آگاهیِ آن آغاز می‌شود؛ از این رو این امر برای او همان چیزِ آغازین است، چیزی که بدونِ آن همهٔ امورِ دیگر وجود نداشتند. — استدلال‌پردازانی بوده‌اند که آزادیِ انسان را انکار کرده و گویه‌ای مجهز به خودآگاهی را به عنوانِ نمونه پیش کشیده‌اند. آن گویه ساکن است: اکنون تخته را به حرکت درآورید، پس در آن میل به پایین‌آمدن پدید می‌آید. کاملاً روشن است، و با فرضِ نیروهای بی‌شعور کاملاً درست: انسان نیز تنها حلقه‌ای است در سلسلهٔ نیروهای طبیعی، و چنین تسلیم‌ناپذیر تعیین شده است: هیچ آزادی‌ای وجود ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es kann wohl seyn, dass das Handeln der gewöhnlichenMenschen durchaus so ist. — Denken Sie eine Pflanze: sie er-hält sich selbst, nimmt in sich auf, treibt aus sich heraus, be-schreibt die Formen, die sie beschreiben muss, nach ihrem Ge-setze. Geben Sie ihr Bewusstsein, und das Gesetz bleibe ihrverborgen; so denkt sie, sie entwickele sich mit Freiheit. Hierhebt die Bewegung an für ihr Bewusstsein; darum ist dies ihrdas Anfangende, das, ohne welches alles Uebrige nicht wäre.— Es haben Räsonneurs die menschliche Freiheit geläugnet,als Beispiel anführend eine Kugel, mit Selbstbewusstseyn aus-gestattet. Sie steht: beweget nun die Tafel, so entsteht in ihrdie Neigung sich herunterzubewegen. Es ist ganz klar, undunter der Voraussetzung der bewusstlosen Kräfte ganz richtig:der Mensch ist auch nur ein Glied in der Reihe der Natur-kräfte, und so unwiderstehlich bestimmt: es giebt keine Freiheit.",
+    "terms_used": [
+      "آگاهی",
+      "خودآگاهی",
+      "آزادی",
+      "نیروهای طبیعی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01045",
@@ -17021,8 +17459,13 @@
     "work": "FSW4",
     "edition_ref": "S. 383",
     "de": "Keine Freiheit; denn es giebt kein Anfangen des Ereignis- ses, kein Principseyn. (So ist die Freiheit zu denken, so vonuns gedacht. Alles Andere ist reiner Nichtsinn.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "هیچ آزادی‌ای وجود ندارد؛ زیرا هیچ آغازیدنی از رویداد، و هیچ اصل‌بودنی وجود ندارد. (آزادی را باید این‌گونه اندیشید، و توسطِ ما این‌گونه اندیشیده شده است. هر چیزِ دیگری محْضِ بی‌معنایی است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Keine Freiheit; denn es giebt kein Anfangen des Ereignis- ses, kein Prinzipseyn. (So ist die Freiheit zu denken, so vonuns gedacht. Alles Andere ist reiner Nichtsinn.)",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01046",
@@ -17030,8 +17473,14 @@
     "work": "FSW4",
     "edition_ref": "S. 384",
     "de": "Es sollte nun doch in diesem Sinne Freiheit seyn: wiemüsste diese seyn? Wir haben sie zu denken, zu construiren.Dies unser Postulat. Ich fordere dazu Ihre Aufmerksamkeitauf: es ist nicht gerade schwer, aber über Alles bedeutend.Wie in der vorigen Woche, so will ich auch jetzt versuchen,umfassende Resultate der Forschungen meines Lebens mit Klar-heit hinzustellen, die zudem nicht sehr bekannt sind. Zugleichhoffe ich über eine Menge von Scrupeln und Verworrenheiten,in denen Sie vielleicht befangen sind, mit leichter Hand Siehinwegzuheben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، در این معنا باید آزادی وجود می‌داشت: این [آزادی] چگونه می‌بایست باشد؟ ما باید آن را بیندیشیم، و سازهٔ آن را بسازیم. این است اصلِ موضوعهٔ ما. من از شما می‌خواهم که به این امر توجه کنید: این کار چندان دشوار نیست، اما از هر چیزی معنادارتر است. همانندِ هفتهٔ پیش، اکنون نیز می‌کوشم تا نتایجِ جامعِ پژوهش‌های زندگی‌ام را با وضوح بیان کنم، نتایجی که ضمناً چندان شناخته‌شده نیستند. در عین حال امیدوارم که با دستی سبک، شما را از انبوهی از دودلی‌ها و آشفتگی‌ها که شاید در آن‌ها گرفتارید، رهانیده و بالا ببرم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Es sollte nun doch in diesem Sinne Freiheit seyn: wiemüsste diese seyn? Wir haben sie zu denken, zu construiren.Dies unser Postulat. Ich fordere dazu Ihre Aufmerksamkeitauf: es ist nicht gerade schwer, aber über Alles bedeutend.Wie in der vorigen Woche, so will ich auch jetzt versuchen,umfassende Resultate der Forschungen meines Lebens mit Klar-heit hinzustellen, die zudem nicht sehr bekannt sind. Zugleichhoffe ich über eine Menge von Scrupeln und Verworrenheiten,in denen Sie vielleicht befangen sind, mit leichter Hand Siehinwegzuheben.",
+    "terms_used": [
+      "آزادی",
+      "اصلِ موضوعه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01047",
@@ -17039,8 +17488,15 @@
     "work": "FSW4",
     "edition_ref": "S. 384",
     "de": "Auf Unbekanntschaft mit der treibenden Kraft beruhte dasBewusstseyn der Freiheit. Wenn jene nun erkannt würde, undihr Gesetz, wäre dadurch Freiheit gewonnen? Offenbar nicht:die Täuschung fiele hinweg; das Zusehen des Werdens wäregewonnen, und mehr nicht. Auch dies ist immer recht gut;und darauf eben gehen alle jene Räsonnements aus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آگاهیِ آزادی بر عدمِ آشنایی با نیروی محرک استوار بود. اگر آن نیرو و قانونِ آن اکنون شناخته می‌شد، آیا از این طریق آزادی به دست می‌آمد؟ آشکار است که خیر: توهم از میان می‌رفت؛ نظاره کردنِ شدن به دست می‌آمد، و نه بیشتر. این نیز همواره بسیار نیکوست؛ و تمامیِ آن استدلال‌ها دقیقاً به همین امر معطوف‌اند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Auf Unbekanntschaft mit der treibenden Kraft beruhte dasBewusstsein der Freiheit. Wenn jene nun erkannt würde, undihr Gesetz, wäre dadurch Freiheit gewonnen? Offenbar nicht:die Täuschung fiele hinweg; das Zusehen des Werdens wäregewonnen, und mehr nicht. Auch dies ist immer recht gut;und darauf eben gehen alle jene Räsonnements aus.",
+    "terms_used": [
+      "آگاهی",
+      "آزادی",
+      "شدن"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01048",
