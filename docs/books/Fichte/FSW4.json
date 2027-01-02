@@ -18897,8 +18897,15 @@
     "work": "FSW4",
     "edition_ref": "S. 411",
     "de": "Zuvörderst dies: Alle sind frei durch ihr Leben als Men-schen, sind die zeitliche Gestalt der Vernunft auf dieselbe Weise,haben darum gleiche Ansprüche auf Freiheit: darüber und jen-seits dieser Ansprüche nichts. Darum Alle gleich, nicht zweiStände, sondern Einer. Was irgend einer darf, und zufolge dieses Dürfens etwa, und als dessen Product, besitzt, gründetsich auf seine Freiheit, zusammenstehend mit der Freiheit al-ler; und es giebt darum hier keine Befugniss oder Besitz, dernicht stehe unter dem Gesetze, und vor dem Gesetze seineRechtmässigkeit beweisen müsse. Auch giebt es, da das Ver-nunftgesetz niemals verjährt, keine Verjährung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "نخست این: همه به واسطه‌ی زندگی‌شان به عنوان انسان آزادند، و به همان شیوه شکل زمانیِ عقل هستند، از این رو ادعاهای برابری نسبت به آزادی دارند: فراتر و آن سوی این ادعاها هیچ چیز نیست. از این رو همه برابرند، نه دو طبقه، بلکه یکی. آنچه هر کسی مجاز به انجام آن است، و به تبعِ این جواز به طور تقریبی و به عنوان دستاورد آن در تملک دارد، بر آزادیِ او بنیاد می‌یابد که با آزادیِ همگان سازگار است؛ و از این رو در اینجا هیچ اختیار یا ملکی وجود ندارد که زیر قانون قرار نداشته باشد و ناچار نباشد مشروعیت خود را در برابر قانون اثبات کند. نیز از آنجا که قانونِ عقل هرگز مشمول مرور زمان نمی‌شود، هیچ مرور زمانی وجود ندارد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst dies: Alle sind frei durch ihr Leben als Men-schen, sind die zeitliche Gestalt der Vernunft auf dieselbe Weise,haben darum gleiche Ansprüche auf Freiheit: darüber und jen-seits dieser Ansprüche nichts. Darum Alle gleich, nicht zweiStände, sondern Einer. Was irgend einer darf, und zufolge dieses Dürfens etwa, und als dessen Product, besitzt, gründetsich auf seine Freiheit, zusammenstehend mit der Freiheit al-ler; und es giebt darum hier keine Befugniss oder Besitz, dernicht stehe unter dem Gesetze, und vor dem Gesetze seineRechtmässigkeit beweisen müsse. Auch giebt es, da das Ver-nunftgesetz niemals verjährt, keine Verjährung.",
+    "terms_used": [
+      "عقل",
+      "آزادی",
+      "حق"
+    ],
+    "review_notes": "اصلاح نحو و روایی جملات برای دقت فلسفی."
   },
   {
     "id": "FSW4-p01141",
@@ -18906,8 +18913,13 @@
     "work": "FSW4",
     "edition_ref": "S. 412",
     "de": "Alle sind frei, jeder für seinen Theil: Alle müssen darumihre Freiheit selbst, für ihren Theil vertheidigen. Keine Stell-vertretung, wie in jenem Systeme.",
-    "fa": "",
-    "status": "pending"
+    "fa": "همه آزادند، هر کس به سهم خود: همگان از این رو باید آزادیِ خود را شخصاً و به سهم خود دفاع کنند. هیچ نیابتی در کار نیست، چنان‌که در آن سیستم [مذکور].",
+    "status": "ai_reviewed",
+    "de_normalized": "Alle sind frei, jeder für seinen Teil: Alle müssen darumihre Freiheit selbst, für ihren Teil vertheidigen. Keine Stell-vertretung, wie in jenem Systeme.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01142",
@@ -18915,8 +18927,13 @@
     "work": "FSW4",
     "edition_ref": "S. 412",
     "de": "6) Eine Menschenmenge, durch gemeinsame sie entwik-kelnde Geschichte zu Errichtung eines Reiches vereint, nenntman ein Volk. Dessen Selbstständigkeit und Freiheit bestehtdarin, in dem angehobenen Gange aus sich selber sich fortzu-entwickeln zu einem Reiche.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۶) انبوهی از انسان‌ها که از طریق تاریخ مشترک تکامل‌بخش خود برای برپایی یک قلمرو متحد شده‌اند، یک ملت نامیده می‌شوند. استقلال و آزادیِ آن در این امر است که در سیر آغازشده، از درون خود به سوی یک قلمرو به تکامل یافتن ادامه دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "6) Eine Menschenmenge, durch gemeinsame sie entwik-kelnde Geschichte zu Errichtung eines Reiches vereint, nenntman ein Volk. Dessen Selbstständigkeit und Freiheit bestehtdarin, in dem angehobenen Gange aus sich selber sich fortzu-entwickeln zu einem Reiche.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "اصلاح ترجمه تحت‌اللفظی برای روایی بهتر نحو فارسی."
   },
   {
     "id": "FSW4-p01143",
@@ -18924,8 +18941,15 @@
     "work": "FSW4",
     "edition_ref": "S. 412",
     "de": "7) Des Volkes Freiheit und Selbstständigkeit ist angegriffen,wenn der Gang dieser Entwickelung durch irgend eine Gewaltabgebrochen werden soll; es einverleibt werden soll einemanderen sich entwickelnden Streben zu einem Reiche, oderauch wohl zur Vernichtung alles Reiches und alles Rechtes.Das Volksleben, eingeimpft einem fremden Leben, oder Ab-sterben, ist getödtet, vernichtet und ausgestrichen aus der Reihe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۷) آزادی و استقلال ملت هنگامی مورد تهاجم قرار می‌گیرد که سیر این تکامل قرار باشد به واسطه‌ی هر نیرویی متوقف شود؛ هنگامی که قرار باشد به تلاش دیگری در حال تکامل به سوی یک قلمرو، یا حتی شاید به سوی نابودی تمامی قلمرو و تمامی حق ضمیمه گردد. زندگی ملت، که به زندگی بیگانه‌ای پیوند زده شده، یا پژمرده گشته، کشته شده، نابود شده و از فهرست خط خورده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "7) Des Volkes Freiheit und Selbstständigkeit ist angegriffen,wenn der Gang dieser Entwickelung durch irgend eine Gewaltabgebrochen werden soll; es einverleibt werden soll einemanderen sich entwickelnden Streben zu einem Reiche, oderauch wohl zur Vernichtung alles Reiches und alles Rechtes.Das Volksleben, eingeimpft einem fremden Leben, oder Ab-sterben, ist getödtet, vernichtet und ausgestrichen aus der Reihe.",
+    "terms_used": [
+      "آزادی",
+      "تلاش",
+      "حق"
+    ],
+    "review_notes": "تنظیم اصطلاح تلاش و حق بر اساس واژه‌نامه."
   },
   {
     "id": "FSW4-p01144",
@@ -18933,8 +18957,13 @@
     "work": "FSW4",
     "edition_ref": "S. 412",
     "de": "8) Da ist ein eigentlicher Krieg, nicht der Herrscherfami-lien, sondern des Volkes: die allgemeine Freiheit, und einesJeden besondere ist bedroht; ohne sie kann er leben gar nichtwollen, ohne sich für einen Nichtswürdigen zu bekennen. Esist darum jedem für die Person und ohne Stellvertretung, —denn jeder soll es ja für sich selbst thun, — aufgegeben derKampf auf Leben und Tod.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۸) آنجا جنگی به تمام معناست، نه جنگ خاندان‌های حاکم، بلکه جنگ ملت: آزادی همگان و آزادی فردی هر کس تهدید شده است؛ بدون آن [آزادی] او اصلاً نمی‌تواند بخواهد زندگی کند، مگر آنکه خود را فردی بی‌ارزش اعتراف کند. از این رو برای هر کس به شخصه و بدون نیابت — چرا که هر کس باید این کار را برای خودش انجام دهد — نبرد مرگ و زندگی تکلیف شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "8) Da ist ein eigentlicher Krieg, nicht der Herrscherfami-lien, sondern des Volkes: die allgemeine Freiheit, und einesJeden besondere ist bedroht; ohne sie kann er leben gar nichtwollen, ohne sich für einen Nichtswürdigen zu bekennen. Esist darum jedem für die Person und ohne Stellvertretung, —denn jeder soll es ja für sich selbst thun, — aufgegeben derKampf auf Leben und Tod.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01145",
@@ -18942,8 +18971,13 @@
     "work": "FSW4",
     "edition_ref": "S. 412",
     "de": "Sein Charakter: Nur frei hat das Leben Werth: ich mussdarum, da die Ueberwindung meiner Freiheit mich beraubt,nicht leben, ohne als Sieger. Der Tod ist dem Mangel derFreiheit weit vorzuziehen. Mein ewiges Leben — dies ist si-cher — dies verdiene ich eben durch den Tod, — verwirkees durch ein sklavisches Leben. Also — das Leben werde ichunbedingt aufopfern, wie vielmehr denn die Güter. Wozu kannich denn die Güter gebrauchen, wenn ich nicht leben kann?Aber ich kann unter dieser Bedingung nicht leben!",
-    "fa": "",
-    "status": "pending"
+    "fa": "منش آن: زندگی تنها هنگامی ارزش دارد که آزاد باشد: از این رو من، از آنجا که چیره شدن بر آزادی‌ام مرا محروم می‌سازد، نباید زندگی کنم، مگر به عنوان پیروز. مرگ بسیار برتر از فقدان آزادی است. زندگی جاودانه‌ی من — این قطعی است — من دقیقاً آن را از طریق مرگ به دست می‌آورم — [و] با زندگی برده‌وار آن را از دست می‌دهم. بنابراین — زندگی‌ام را بی‌قید و شرط فدا خواهم کرد، تا چه رسد به دارایی‌ها. اصلاً چرا می‌توانم از دارایی‌ها استفاده کنم، اگر نتوانم زندگی کنم؟ اما من تحت این شرط نمی‌توانم زندگی کنم!",
+    "status": "ai_reviewed",
+    "de_normalized": "Sein Charakter: Nur frei hat das Leben Werth: ich mussdarum, da die Ueberwindung meiner Freiheit mich beraubt,nicht leben, ohne als Sieger. Der Tod ist dem Mangel derFreiheit weit vorzuziehen. Mein ewiges Leben — dies ist si-cher — dies verdiene ich eben durch den Tod, — verwirkees durch ein sklavisches Leben. Also — das Leben werde ichunbedingt aufopfern, wie vielmehr denn die Güter. Wozu kannich denn die Güter gebrauchen, wenn ich nicht leben kann?Aber ich kann unter dieser Bedingung nicht leben!",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01146",
@@ -18951,8 +18985,14 @@
     "work": "FSW4",
     "edition_ref": "S. 413",
     "de": "Kein Friede, kein Vergleich, von Seiten des Einzelnen zu-vörderst. Das, worüber gestritten wird, leidet keine Theilung:die Freiheit ist, oder ist nicht. Kein Kommen und Bleiben inder Gewalt, vor allem diesem steht ja der Tod, und wer ster-ben kann, wer will denn den zwingen? Auch nicht, falls etwader zeitige Herrscher sich unterwürfe, und den Frieden schlösse.Ich wenigstens habe den Krieg erklärt, und bei mir beschlos-sen, nicht für seine Angelegenheit, sondern für die meinige,meine Freiheit: giebt auch er mir mein Wort zurück, so kannich selbst doch es mir nicht zurückgeben. Er ist, und die,welche bei ihm bleiben, auf diesen Fall als Staat, als möglicherEntwickelungspunct eines Reiches des Rechtes gestorben. Wassoll den, der frisches Leben in sich fühlt, bewegen, innerhalbder Verwesung zu verharren?",
-    "fa": "",
-    "status": "pending"
+    "fa": "هیچ صلحی، هیچ مصالحه و سازشی، پیش از هر چیز از سوی فرد. آنچه بر سر آن نزاع درگرفته، هیچ تجزیه‌پذیری‌ای را برنمی‌تابد: آزادی هست، یا نیست. هیچ آمدن و ماندنی در زیر سلطه نیست، پیش از همه‌ی این‌ها مرگ قرار دارد، و کسی که می‌تواند بمیرد، چه کسی می‌خواهد او را مجبور کند؟ حتی اگر فرضاً حاکم وقت تسلیم شود و صلح را منعقد کند. دست‌کم من اعلان جنگ داده‌ام و نزد خود تصمیم گرفته‌ام که نه برای مسئله‌ی او، بلکه برای مسئله‌ی خودم، یعنی آزادی‌ام بجنگم: حتی اگر او نیز قولش را پس بگیرد، من خودم نمی‌توانم آن را از خودم پس بگیرم. او، و کسانی که نزد او می‌مانند، در این فرض به عنوان دولت، به عنوان نقطه‌ی تکامل احتمالی قلمروی حق مرده‌اند. چه چیزی آن کسی را که زندگی تازه‌ای در خود احساس می‌کند، واخواهد داشت که در درون فساد درنگ کند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Kein Friede, kein Vergleich, von Seiten des Einzelnen zu-vörderst. Das, worüber gestritten wird, leidet keine Teilung:die Freiheit ist, oder ist nicht. Kein Kommen und Bleiben inder Gewalt, vor allem diesem steht ja der Tod, und wer ster-ben kann, wer will denn den zwingen? Auch nicht, falls etwader zeitige Herrscher sich unterwürfe, und den Frieden schlösse.Ich wenigstens habe den Krieg erklärt, und bei mir beschlos-sen, nicht für seine Angelegenheit, sondern für die meinige,meine Freiheit: giebt auch er mir mein Wort zurück, so kannich selbst doch es mir nicht zurückgeben. Er ist, und die,welche bei ihm bleiben, auf diesen Fall als Staat, als möglicherEntwickelungspunct eines Reiches des Rechtes gestorben. Wassoll den, der frisches Leben in sich fühlt, bewegen, innerhalbder Verwesung zu verharren?",
+    "terms_used": [
+      "آزادی",
+      "حق"
+    ],
+    "review_notes": "تنظیم دقیق اصطلاحات و روان‌سازی نحو."
   },
   {
     "id": "FSW4-p01147",
@@ -18960,8 +19000,13 @@
     "work": "FSW4",
     "edition_ref": "S. 413",
     "de": "Anstrengung aller Kräfte, Kampf auf Leben und Tod, kei-nen Frieden ohne vollständigen Sieg, das ist, ohne vollkommeneSicherung gegen alle Störung der Freiheit. Keine Schonung,weder des Lebens, noch Eigenthums, keine Rechnung auf künf-tigen Frieden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به کارگیری همه‌ی نیروها، نبرد مرگ و زندگی، هیچ صلحی بدون پیروزی کامل، یعنی بدون ایمنی کامل در برابر تمامی اختلالات آزادی. هیچ چشم‌پوشی‌ای، نه از زندگی و نه از مالکیت، هیچ حسابی روی صلح آینده نباید کرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Anstrengung aller Kräfte, Kampf auf Leben und Tod, kei-nen Frieden ohne vollständigen Sieg, das ist, ohne vollkommeneSicherung gegen alle Störung der Freiheit. Keine Schonung,weder des Lebens, noch Eigenthums, keine Rechnung auf künf-tigen Frieden.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01148",
