@@ -17877,8 +17877,17 @@
     "work": "FSW4",
     "edition_ref": "S. 391",
     "de": "Die gegebene Welt, inwiefern sie bestimmt ist allein durchdas Naturgesetz, ist ganz gewiss der Freiheit angemessen; dennsie ist, nach dem ursprünglichen Gesetze der Erscheinung unddes Bildwesens überhaupt, nur die Sichtbarkeit des Sittlichen,der Freiheit. — Die Freiheit ist das durchaus höhere Princip,durch welches jene in Nichts verschwindet: sie kann sich fürsich entwickeln, aber sie kann dem höheren Princip nicht wi-derstehen: dieses hebt eben an mit der Tödtung jener leerenEntwickelung für das Aufnehmen der Idee. In dieser Rücksichtalso bedarf es keiner besonderen Untersuchung über die Taug-lichkeit; dies ist von vornherein abgeschnitten. Was die Frei-heit soll, kann sie nur, nicht die Natur; Alles aber, was jenekann, nimmt diese auf ohne Widerstreben. — Aber die Freiheitkann nur auf sie wirken; nun ist diese zertheilt unter mehrereIndividuen, deren jedes in Beziehung auf die Natur unbedingtfrei ist. Diese unbedingte Freiheit der verschiedenen Willen 392 Die Staatslehre, oder 28 kann sich hindern und hemmen; und so entsteht Unfreiheitdes Einzelnen, weil Alle unbedingt freiseyn wollen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "جهانِ داده، از آن حیث که صرفاً از طریق قانونِ طبیعت تعین یافته است، کاملاً و یقیناً متناسب با آزادی است؛ زیرا آن، بر وفق قانونِ نخستینِ پدیدار و ذاتِ تصویر به‌طور کلی، تنها مرئی‌بودنِ امر اخلاقی، یعنی آزادی است. — آزادی اصلاً آن اصلِ برتر است که از طریقِ آن، جهانِ یادشده در نیستی ناپدید می‌گردد: آن جهان می‌تواند به‌خودی‌خود تکوین یابد، اما نمی‌تواند در برابر آن اصلِ برتر مقاومت ورزد؛ این اصل درست با میراندنِ آن تکوینِ تهی به‌خاطرِ پذیراشدنِ ایده آغاز می‌شود. بنابراین از این حیث، نیازی به هیچ بررسیِ خاصی دربارهٔ شایستگی نیست؛ این امر از پیش منتفی است. آنچه را که آزادی باید انجام دهد، تنها خودِ او می‌تواند، نه طبیعت؛ اما طبیعت هرآنچه را که آزادی توانایی‌اش را دارد، بدون مقاومت پذیرا می‌شود. — لیکن آزادی تنها می‌تواند بر طبیعت اثر بگذارد؛ حال آنکه این [آزادی] میان چندین فرد تقسیم شده است که هر یک از آنها در نسبت با طبیعت مطلقاً آزاد است. این آزادیِ نامشروطِ اراده‌های گوناگون می‌تواند مانع و حایل یکدیگر شود؛ و بدین‌سان ناآزادیِ فردِ منفرد پدید می‌آید، زیرا همگان می‌خواهند مطلقاً آزاد باشند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Die gegebene Welt, inwiefern sie bestimmt ist allein durchdas Naturgesetz, ist ganz gewiss der Freiheit angemessen; dennsie ist, nach dem ursprünglichen Gesetze der Erscheinung unddes Bildwesens überhaupt, nur die Sichtbarkeit des Sittlichen,der Freiheit. — Die Freiheit ist das durchaus höhere Prinzip,durch welches jene in Nichts verschwindet: sie kann sich fürsich entwickeln, aber sie kann dem höheren Prinzip nicht wi-derstehen: dieses hebt eben an mit der Tödtung jener leerenEntwickelung für das Aufnehmen der Idee. In dieser Rücksichtalso bedarf es keiner besonderen Untersuchung über die Taug-lichkeit; dies ist von vornherein abgeschnitten. Was die Frei-heit soll, kann sie nur, nicht die Natur; Alles aber, was jenekann, nimmt diese auf ohne Widerstreben. — Aber die Freiheitkann nur auf sie wirken; nun ist diese zertheilt unter mehrereIndividuen, deren jedes in Beziehung auf die Natur unbedingtfrei ist. Diese unbedingte Freiheit der verschiedenen Willen 392 Die Staatslehre, oder 28 kann sich hindern und hemmen; und so entsteht Unfreiheitdes Einzelnen, weil Alle unbedingt freiseyn wollen.",
+    "terms_used": [
+      "داده",
+      "پدیدار",
+      "آزادی",
+      "ایده",
+      "نیستی"
+    ],
+    "review_notes": "اصلاح واژه «جهان داده‌شده» به «جهان داده» مطابق مدخل Gegebenes و بهبود تعابیر."
   },
   {
     "id": "FSW4-p01071",
@@ -17886,8 +17895,13 @@
     "work": "FSW4",
     "edition_ref": "S. 392",
     "de": "Also: Ein mit sich einiger Wille, und es wäre nirgendeine Hemmung der Freiheit: unsere ganze Aufgabe fiele hinweg.Aber es sind mehrere, möglicherweise mit sich streitende Wil-len; und daher die Möglichkeit der Hemmung der Freiheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین: اراده‌ای با خود یگانه، و دیگر هیچ مانعی بر سر راهِ آزادی در میان نمی‌بود؛ سراسرِ وظیفهٔ ما منتفی می‌شد. اما اراده‌ها چندین و محتملاً در ستیز با یکدیگرند؛ و از این رو، امکانِ ایجاد مانع بر سر راهِ آزادی پدید می‌آید.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also: Ein mit sich einiger Wille, und es wäre nirgendeine Hemmung der Freiheit: unsere ganze Aufgabe fiele hinweg.Aber es sind mehrere, möglicherweise mit sich streitende Wil-len; und daher die Möglichkeit der Hemmung der Freiheit.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "بهبود لحن شرطی و اصلاح برطرف می‌شد به منتفی می‌شد."
   },
   {
     "id": "FSW4-p01072",
@@ -17895,8 +17909,13 @@
     "work": "FSW4",
     "edition_ref": "S. 392",
     "de": "Das Naturgesetz — etwa eine gewisse Natureinrichtung —kann diesen Streit nicht schlichten; denn die Natur gebietetüberhaupt nicht der Freiheit: also ein sittliches Gesetz; eines,das da an die Freiheit Aller gerichtet, in der Erkenntniss Allerniedergelegt wäre; das Grundgesetz und der Bürge gleichsamaller sittlichen Gesetze, — dadurch, dass es bestimmt, wieweit die Freiheit jedes Einzelnen gehen könne, ohne die derUebrigen zu stören. So wird gleichsam das Gebiet der Frei-heit eingetheilt in zwei Sphären: a) die der freien Wirksam-keit jedes Einzelnen, b) die, welche keiner unmittelbar berüh-ren. dürfte. — Durch dieses Gesetz wird jener Streit geschie-den, und so die einzige Gefahr, die der Freiheit entgegenstand,aufgehoben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "قانونِ طبیعت — فی‌المثل ترتیبی طبیعی از نوعی خاص — نمی‌تواند این ستیز را فیصله دهد؛ زیرا طبیعت اصلاً بر آزادی فرمان نمی‌راند: پس قانونی اخلاقی در کار است؛ قانونی که خطاب به آزادیِ همگان بوده و در شناختِ همگان ودیعه نهاده شده باشد؛ به‌منزلهٔ قانون بنیادین و، به تعبیری، ضامنِ همهٔ قوانین اخلاقی، — از این طریق که تعین می‌بخشد آزادیِ هر فردِ منفرد تا کجا می‌تواند پیش برود، بدون آنکه مخلِّ آزادیِ دیگران گردد. بدین‌سان، قلمروِ آزادی گویی به دو حوزه تقسیم می‌شود: الف) حوزهٔ اثربخشیِ آزادِ هر فردِ منفرد، ب) حوزه‌ای که هیچ‌کس نباید مستقیماً بدان دست یازد. — از طریق این قانون، آن ستیز فیصله می‌یابد، و بدین‌گونه تنها خطری که در تقابل با آزادی ایستاده بود، برداشته می‌شود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Das Naturgesetz — etwa eine gewisse Natureinrichtung —kann diesen Streit nicht schlichten; denn die Natur gebietetüberhaupt nicht der Freiheit: also ein sittliches Gesetz; eines,das da an die Freiheit Aller gerichtet, in der Erkenntniss Allerniedergelegt wäre; das Grundgesetz und der Bürge gleichsamaller sittlichen Gesetze, — dadurch, dass es bestimmt, wieweit die Freiheit jedes Einzelnen gehen könne, ohne die derUebrigen zu stören. So wird gleichsam das Gebiet der Frei-heit eingetheilt in zwei Sphären: a) die der freien Wirksam-keit jedes Einzelnen, b) die, welche keiner unmittelbar berüh-ren. dürfte. — Durch dieses Gesetz wird jener Streit geschie-den, und so die einzige Gefahr, die der Freiheit entgegenstand,aufgehoben.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد؛ تطابق دقیق با اصطلاحات و لحن فلسفی."
   },
   {
     "id": "FSW4-p01073",
@@ -17904,8 +17923,15 @@
     "work": "FSW4",
     "edition_ref": "S. 392",
     "de": "Dies nun ist das Rechtsgesetz: es ist schlechthin da, alsdie äussere Bedingung der sittlichen Freiheit: es muss darumherrschen, als absolut festes und gegebenes, als schlechthinbindend gleich einem Naturgesetze. — Jene gesuchte äussereBedingung darum ist das Recht, rechtliche Welt; das ersteGesetz hat vorläufig den Rechtszustand hervorzubringen. DieUntersuchung jener vorläufigen Bedingungen also hätte geradedies zu beschreiben: sie wäre Rechtslehre.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینک این همان قانونِ حق است: آن به‌نحو مطلق در مقامِ شرطِ بیرونیِ آزادیِ اخلاقی حاضر است: از این رو باید به‌منزلهٔ امری مطلقاً استوار و داده، به‌مثابه امری مطلقاً الزام‌آور همانند قانونی طبیعی، حاکم باشد. — بنابراین، آن شرطِ بیرونیِ مطلوب، حق، یعنی جهانِ حقوقی است؛ قانون نخستین در وهلهٔ نخست باید وضعیت حقوقی را پدید آورد. از این رو، بررسیِ آن شرایطِ مقدماتی می‌بایست دقیقاً همین را توصیف کند: چنین بررسی‌ای، آموزهٔ حق می‌بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies nun ist das Rechtsgesetz: es ist schlechthin da, alsdie äussere Bedingung der sittlichen Freiheit: es muss darumherrschen, als absolut festes und gegebenes, als schlechthinbindend gleich einem Naturgesetze. — Jene gesuchte äussereBedingung darum ist das Recht, rechtliche Welt; das ersteGesetz hat vorläufig den Rechtszustand hervorzubringen. DieUntersuchung jener vorläufigen Bedingungen also hätte geradedies zu beschreiben: sie wäre Rechtslehre.",
+    "terms_used": [
+      "حق",
+      "آزادی",
+      "داده"
+    ],
+    "review_notes": "اصلاح «داده‌شده» به «داده» بر اساس واژه‌نامه (Gegebenes)."
   },
   {
     "id": "FSW4-p01074",
@@ -17913,8 +17939,14 @@
     "work": "FSW4",
     "edition_ref": "S. 392",
     "de": "Nun ist auch das nicht meine Absicht: die Rechtslehrehabe ich voriges Jahr vorgetragen, ausserdem ein Buch dar-über geschrieben; — sondern: wir könnten das Rechtsgesetzbetrachten, nicht als setzend einen vorhandenen Zustand, alsobloss theoretisch, sondern praktisch, als ein sittliches Gebotan Alle, als das, was wir alle sollen fürs erste begreifen, so-dann jeder an seinem Theile befördern.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون این نیز مقصود من نیست: آموزهٔ حق را من سال گذشته تدریس کرده‌ام و علاوه بر آن کتابی درباره‌اش نگاشته‌ام؛ — بلکه: ما می‌توانیم قانون حق را بنگریم، نه به‌مثابه نهندهٔ وضعیتی بالفعل‌موجود و از این رو صرفاً نظری، بلکه به‌نحو عملی، در مقام فرمانی اخلاقی خطاب به همگان، در مقام آن چیزی که همهٔ ما نخست باید آن را بفهمیم، و سپس هر یک به سهم خویش آن را پیش ببریم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun ist auch das nicht meine Absicht: die Rechtslehrehabe ich voriges Jahr vorgetragen, ausserdem ein Buch dar-über geschrieben; — sondern: wir könnten das Rechtsgesetzbetrachten, nicht als setzend einen vorhandenen Zustand, alsobloss theoretisch, sondern praktisch, als ein sittliches Gebotan Alle, als das, was wir alle sollen fürs erste begreifen, so-dann jeder an seinem Teile befördern.",
+    "terms_used": [
+      "حق",
+      "نهادن"
+    ],
+    "review_notes": "تصحیح خطای لفظی «نهاننده» (که از نهفتن است) به «نهنده» (اسم فاعل از نهادن/Setzen)."
   },
   {
     "id": "FSW4-p01075",
@@ -17922,8 +17954,13 @@
     "work": "FSW4",
     "edition_ref": "S. 392",
     "de": "Dies wäre aber nur möglich, wenn in der gegenwärtigenWelt der vollendete Rechtszustand nicht allerdings eingeführt wäre; und nur inwiefern ich dies glaubte, könnte ich eine sol-che Betrachtung ankündigen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما این امر تنها زمانی ممکن می‌بود که در جهان کنونی، وضعیت حقوقیِ کامل فی‌الواقع برقرار نگشته باشد؛ و تنها از آن حیث که من به این امر باور داشتم، می‌توانستم چنین تأملی را اعلام دارم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies wäre aber nur möglich, wenn in der gegenwärtigenWelt der vollendete Rechtszustand nicht allerdings eingeführt wäre; und nur inwiefern ich dies glaubte, könnte ich eine sol-che Betrachtung ankündigen.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01076",
@@ -17931,8 +17968,13 @@
     "work": "FSW4",
     "edition_ref": "S. 393",
     "de": "Dies ist nun allerdings meine Meinung, die ich späterhinzu beweisen habe. Das Recht herrscht im gegenwärtigen Welt-zustande freilich bis auf einen gewissen Punct, herrscht auchim Ganzen (einzelne vorübergehende Auftritte der Ueberwälti-gung kommen dabei nicht in Betrachtung) weiter, als jemalsin einem früheren Weltzustande; aber es fehlt noch viel, dasses durchgehends hergestellt sey: theils, weil äusserst Wenigeden Rechtsbegriff durchaus kennen; theils, weil es bei derdermaligen Bildung des Menschengeschlechts unmöglich seynwürde, ihn auszuführen; theils endlich auch, — wir wollen diesuns nicht verbergen — weil es der Vortheil Vieler ist, dassderselbe nicht ausgeführt werde, dass selbst die Erkenntnissdesselben verdunkelt bleibe. So sind die vorhandenen Rechts-verfassungen — Nothverfassungen, die besten, die jetzt möglichsind, nur vorläufige, Stufen. Dabei soll es nun nicht bleiben,— und es wird auch nicht: wir freilich werden dies nicht er-leben, und sollen es auch nicht begehren.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینک فی‌الواقع عقیدهٔ من همین است، که باید بعداً آن را اثبات کنم. حق مسلماً در وضعیت کنونیِ جهان تا نقطه‌ای مشخص حاکم است، و در کل نیز (رویدادهای منفرد و گذرا از غلبه و زور در اینجا به شمار نمی‌آیند) گسترده‌تر از هر وضعیتِ پیشینِ جهان حکم می‌راند؛ اما هنوز بسیار مانده است تا به‌نحو سراسری برقرار گردد: تا حدی از آن رو که عدهٔ بسیار اندکی مفهومِ حق را به‌تمامی می‌شناسند؛ تا حدی از آن رو که با تربیتِ کنونیِ نوع بشر، اجرای آن ناممکن خواهد بود؛ و تا حدی سرانجام نیز — نمی‌خواهیم این را از خود پنهان داریم — از آن رو که منفعتِ بسیاری در این است که این مفهوم اجرا نشود، و حتی شناختِ آن تاریک و مبهم بماند. بدین‌سان، نظام‌های اساسیِ حقوقیِ موجود، نظام‌های اضطراری‌اند، بهترین‌هایی که اکنون ممکن‌اند، صرفاً مراحلی موقتی‌اند. کار نباید در همین‌جا متوقف بماند، — و نخواهد ماند: ما البته این [تحقق نهایی] را به چشم نخواهیم دید، و نباید تمنای آن را نیز داشته باشیم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies ist nun allerdings meine Meinung, die ich späterhinzu beweisen habe. Das Recht herrscht im gegenwärtigen Welt-zustande freilich bis auf einen gewissen Punct, herrscht auchim Ganzen (einzelne vorübergehende Auftritte der Ueberwälti-gung kommen dabei nicht in Betrachtung) weiter, als jemalsin einem früheren Weltzustande; aber es fehlt noch viel, dasses durchgehends hergestellt sey: theils, weil äusserst Wenigeden Rechtsbegriff durchaus kennen; theils, weil es bei derdermaligen Bildung des Menschengeschlechts unmöglich seynwürde, ihn auszuführen; theils endlich auch, — wir wollen diesuns nicht verbergen — weil es der Vortheil Vieler ist, dassderselbe nicht ausgeführt werde, dass selbst die Erkenntnissdesselben verdunkelt bleibe. So sind die vorhandenen Rechts-verfassungen — Nothverfassungen, die besten, die jetzt möglichsind, nur vorläufige, Stufen. Dabei soll es nun nicht bleiben,— und es wird auch nicht: wir freilich werden dies nicht er-leben, und sollen es auch nicht begehren.",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد؛ ساختار نحوی و اصطلاحات کاملاً دقیق است."
   },
   {
     "id": "FSW4-p01077",
@@ -17940,8 +17982,13 @@
     "work": "FSW4",
     "edition_ref": "S. 393",
     "de": "Also was gegenwärtiges und für die Zeit geltendes Sitten-gebot am Rechte ist, fällt in unsere Untersuchung; darum der-jenige Theil des Rechtsbegriffes, welcher dermalen noch nichtgilt. Dies genau zu merken!",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، آنچه فرمان اخلاقیِ کنونی و معتبر برای زمانه در باب حق است، در حیطهٔ بررسیِ ما جای می‌گیرد؛ از این رو، آن بخشی از مفهومِ حق که در حال حاضر هنوز اعتبار نیافته است. این نکته باید دقیقاً مورد توجه قرار گیرد!",
+    "status": "ai_reviewed",
+    "de_normalized": "Also was gegenwärtiges und für die Zeit geltendes Sitten-gebot am Rechte ist, fällt in unsere Untersuchung; darum der-jenige Teil des Rechtsbegriffes, welcher dermalen noch nichtgilt. Dies genau zu merken!",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01078",
