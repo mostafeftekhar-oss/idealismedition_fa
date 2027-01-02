@@ -17504,8 +17504,15 @@
     "work": "FSW4",
     "edition_ref": "S. 384",
     "de": "Warum ist das Ich nicht frei? Weil eine höhere Kraft ge-setzt ist, zu der die Willensbestimmung des Ich sich verhältwie Bewirktes, wie Principiat.",
-    "fa": "",
-    "status": "pending"
+    "fa": "چرا من آزاد نیست؟ زیرا نیرویی برتر نهاده شده است که نسبتِ تعینِ ارادهٔ من با آن، همچون نسبتِ معلول به علت، و متفرع بر اصل [Principiat] است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Warum ist das Ich nicht frei? Weil eine höhere Kraft ge-setzt ist, zu der die Willensbestimmung des Ich sich verhältwie Bewirktes, wie Prinzipiat.",
+    "terms_used": [
+      "من",
+      "آزادی",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح ترجمهٔ تحت‌اللفظی «sich verhält» از «رفتار می‌کند» به «نسبت داشتن» و روان‌سازی نحو عبارتی."
   },
   {
     "id": "FSW4-p01049",
@@ -17513,8 +17520,17 @@
     "work": "FSW4",
     "edition_ref": "S. 384",
     "de": "Eine solche müsste ganz hinwegfallen: kein Naturgesetz.Naturgesetz aber ist ein solches, durch dessen Gesetztseyn eingewisses anderes Seyn unwiderstehlich und mit absoluter Noth-wendigkeit gesetzt ist. Dies schliesst darum innerhalb seinesGebietes die Freiheit (das Anfangen) schlechthin aus: es istein rein analytischer Satz. — Das Ich oder der Wille selbstmüsste darum seyn die absolute Naturkraft: kein Seyn ohneihn, alles Seyn nur durch ihn, und als sein Principiat. (Es liegtim absoluten Anfangen, dem Erstes- Seyn, und ist nothwendigso gedacht. Sie können es gar nicht anders denken, und ha-ben es auch nie anders, so gewiss Sie es jemals klar gedacht:jetzt ist es nur deutlich anzuerkennen, und sich fürs Leben zumerken.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "چنین نیرویی باید یکسره ساقط شود: هیچ قانونِ طبیعتی نباید در میان باشد. اما قانونِ طبیعت چیزی است که به واسطهٔ نهاده‌بودنِ آن، هستیِ معینِ دیگری مقاوم‌ناپذیر و با ضرورتی مطلق نهاده می‌شود. از این رو، این امر در قلمروِ خویش، آزادی (آغازیدن) را مطلقاً منتفی می‌سازد: این یک حکمِ صرفاً تحلیلی است. — بنابراین، خودِ من یا اراده می‌بایست نیروی مطلقِ طبیعت باشد: هیچ هستی‌ای بدون آن نباشد، همهٔ هستی تنها از طریقِ آن و به منزلهٔ متفرع بر اصلِ [Principiat] آن باشد. (این امر در آغازیدنِ مطلق، یعنی در نخستین‌بودن نهفته است، و ضرورتاً بدین‌سان اندیشیده می‌شود. شما اصلاً نمی‌توانید آن را جز این بیندیشید، و هرگز نیز جز این نیندیشیده‌اید، به همان قطعیتی که تاکنون آن را به روشنی اندیشیده‌اید: اکنون تنها باید آن را به وضوح تصدیق کرد و برای تمامِ زندگی به خاطر سپرد.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Eine solche müsste ganz hinwegfallen: kein Naturgesetz.Naturgesetz aber ist ein solches, durch dessen Gesetztseyn eingewisses anderes Sein unwiderstehlich und mit absoluter Noth-wendigkeit gesetzt ist. Dies schliesst darum innerhalb seinesGebietes die Freiheit (das Anfangen) schlechthin aus: es istein rein analytischer Satz. — Das Ich oder der Wille selbstmüsste darum seyn die absolute Naturkraft: kein Sein ohneihn, alles Sein nur durch ihn, und als sein Prinzipiat. (Es liegtim absoluten Anfangen, dem Erstes- Sein, und ist nothwendigso gedacht. Sie können es gar nicht anders denken, und ha-ben es auch nie anders, so gewiss Sie es jemals klar gedacht:jetzt ist es nur deutlich anzuerkennen, und sich fürs Leben zumerken.)",
+    "terms_used": [
+      "آزادی",
+      "تحلیلی",
+      "من",
+      "هستی",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح معادل Satz به «حکم» مطابق ترمینولوژی ایده‌آلیسم، و روان‌سازی ساختار افعال."
   },
   {
     "id": "FSW4-p01050",
@@ -17522,8 +17538,15 @@
     "work": "FSW4",
     "edition_ref": "S. 384",
     "de": "Freiheit heisst daher: keine Natur über dem Willen, er ihreinzig möglicher Schöpfer; darum überhaupt keine absoluteNatur, keine, denn als Principiat. Wer eine absolute Natur behauptet, der kann höchstens der Intelligenz das Zusehen las-sen. Es ist klar, wie blosse rein analytische Sätze. — Hierstreiten wir unmittelbar für keines von beiden, sondern blossfür die Consequenz. Wie könnte Naturphilosophie Freiheit zu-geben!",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو آزادی یعنی: هیچ طبیعتی بر فرازِ اراده نباشد، اراده یگانه آفرینندهٔ ممکنِ آن باشد؛ بنابراین در کل هیچ طبیعتِ مطلقی در کار نباشد، هیچ طبیعتی مگر به منزلهٔ متفرع بر اصل [Principiat]. هر کس مدعیِ طبیعتی مطلق شود، حداکثر می‌تواند نظاره‌کردن را به هوش واگذارد. این امر روشن است، همچون احکامِ صرفاً تحلیلی. — در اینجا ما بی‌واسطه لهِ هیچ‌یک از این دو استدلال نمی‌کنیم، بلکه صرفاً لهِ استلزام منطقی بحث می‌کنیم. فلسفهٔ طبیعت چگونه می‌تواند به آزادی اقرار کند!",
+    "status": "ai_reviewed",
+    "de_normalized": "Freiheit heisst daher: keine Natur über dem Willen, er ihreinzig möglicher Schöpfer; darum überhaupt keine absoluteNatur, keine, denn als Prinzipiat. Wer eine absolute Natur behauptet, der kann höchstens der Intelligenz das Zusehen las-sen. Es ist klar, wie blosse rein analytische Sätze. — Hierstreiten wir unmittelbar für keines von beiden, sondern blossfür die Consequenz. Wie könnte Naturphilosophie Freiheit zu-geben!",
+    "terms_used": [
+      "آزادی",
+      "تحلیلی",
+      "فلسفهٔ طبیعت"
+    ],
+    "review_notes": "تطبیق اصطلاحات با واژه‌نامه (فلسفهٔ طبیعت، تحلیلی) و رفع حشو در ترجمهٔ Consequenz."
   },
   {
     "id": "FSW4-p01051",
@@ -17531,8 +17554,11 @@
     "work": "FSW4",
     "edition_ref": "S. 385",
     "de": "Ich will hier anhalten, um diesen der gewöhnlichen An-sicht ungewohnten Gedanken gleich an dieser Stelle klarer zumachen, indem wir ihn gar sehr brauchen werden, und unsereVertrautheit damit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "می‌خواهم در اینجا درنگ کنم تا این اندیشه را که برای دیدگاهِ عرفی ناآشناست، درست در همین نقطه روشن‌تر سازم، چرا که ما بدان و به مأنوس‌بودنمان با آن بسیار نیازمند خواهیم بود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Ich will hier anhalten, um diesen der gewöhnlichen An-sicht ungewohnten Gedanken gleich an dieser Stelle klarer zumachen, indem wir ihn gar sehr brauchen werden, und unsereVertrautheit damit.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01052",
@@ -17540,8 +17566,18 @@
     "work": "FSW4",
     "edition_ref": "S. 385",
     "de": "Keine Natur und kein Seyn, ausser durch den Willen; dieFreiheitsproducte das rechte Seyn. — Da wir nun allerdingsFreiheit behaupten dürften, so möchte dies wohl gerade un-sere Meinung seyn. — Die gegebene Sinnenwelt sänke dadurchzur Ersichtlichkeit, Vorstellbarkeit des Höheren, der Freiheits-schöpfungen herab: sie mit allen ihren Gesetzen ist nur dazuda, — der vorliegende Stoff, die Sphäre, auf welche die Frei-heit aufträgt: nicht auch an sich, sondern durch die Bildbar-keit, Darstellbarkeit ihrer selbst gesetzt. Was die Freiheit aufsie aufträgt, dies bleibt das Wahre. — Schauen Sie es im Bildean! Was schafft denn die Natur? Gehen Sie in uranfänglicheWildnisse, die nie ein menschlicher Fuss betrat: Sie möchtenkaum Etwas finden, was Sie anzieht und befriediget. Bei unsist die Vegetation geordnet, bestimmt, veredelt; so auch dieThiere: überall gewissermaassen neue Schöpfungen: mensch-liche Wohnungen und Gebäude, Rede und Schrift. Wo ist inunserer ganzen Umgebung das Geringste versteckt, das reinesNaturproduct wäre; wo ist dieselbe noch zu finden? Habendenn die Naturphilosophen nie auch nur einen Blick auf ihreUmgebung geworfen, und da nicht ein anderes Princip gefun-den, als das todte Naturgesetz?",
-    "fa": "",
-    "status": "pending"
+    "fa": "هیچ طبیعتی و هیچ هستی‌ای در کار نیست، مگر از طریقِ اراده؛ فرآورده‌های آزادی، هستیِ راستین‌اند. — حال از آنجا که ما مسلماً مجاز به اثباتِ آزادی هستیم، این امر چه بسا دقیقاً نظرِ ما باشد. — جهانِ محسوسِ مفروض از این طریق تا مرتبهٔ پدیداری و بازنمودپذیریِ امرِ والاتر، یعنی آفرینش‌های آزادی، فرو می‌افتد: این جهان با تمامیِ قوانینش تنها برای همین امر آنجاست، — مادهٔ پیشِ‌رو، حوزه‌ای که آزادی بر آن نقش می‌زند: نه آنکه در خود [نیز] نهاده شده باشد، بلکه به واسطهٔ نقش‌پذیری و بازنمایی‌پذیریِ خویش نهاده شده است. آنچه آزادی بر آن نقش می‌زند، همانا حقیقت باقی می‌ماند. — بدان در قالب تصویر بنگرید! مگر طبیعت چه می‌آفریند؟ به بیابان‌ها و طبیعت‌های بکرِ نخستین بروید که هرگز پای انسانی بدان‌ها نرسیده است: به زحمت چیزی خواهید یافت که شما را جذب کند و خشنود سازد. نزدِ ما پوششِ گیاهی سامان‌یافته، متعین و پالوده است؛ حیوانات نیز همچنین: در همه‌جا به تعبیری آفرینش‌های نوینی در کار است: مساکن و بناهای انسانی، گفتار و نوشتار. در سرتاسرِ محیطِ پیرامونِ ما کمترین چیزی در کجا پنهان است که محصولِ محضِ طبیعت باشد؛ اصلاً خودِ آن در کجا هنوز یافت می‌شود؟ آیا فیلسوفانِ طبیعت هرگز حتی نگاهی به پیرامونِ خویش نینداخته‌اند و در آنجا اصلی جز قانونِ مردهٔ طبیعت نیافته‌اند؟",
+    "status": "ai_reviewed",
+    "de_normalized": "Keine Natur und kein Sein, ausser durch den Willen; dieFreiheitsproducte das rechte Sein. — Da wir nun allerdingsFreiheit behaupten dürften, so möchte dies wohl gerade un-sere Meinung seyn. — Die gegebene Sinnenwelt sänke dadurchzur Ersichtlichkeit, Vorstellbarkeit des Höheren, der Freiheits-schöpfungen herab: sie mit allen ihren Gesetzen ist nur dazuda, — der vorliegende Stoff, die Sphäre, auf welche die Frei-heit aufträgt: nicht auch an sich, sondern durch die Bildbar-keit, Darstellbarkeit ihrer selbst gesetzt. Was die Freiheit aufsie aufträgt, dies bleibt das Wahre. — Schauen Sie es im Bildean! Was schafft denn die Natur? Gehen Sie in uranfänglicheWildnisse, die nie ein menschlicher Fuss betrat: Sie möchtenkaum Etwas finden, was Sie anzieht und befriediget. Bei unsist die Vegetation geordnet, bestimmt, veredelt; so auch dieThiere: überall gewissermaassen neue Schöpfungen: mensch-liche Wohnungen und Gebäude, Rede und Schrift. Wo ist inunserer ganzen Umgebung das Geringste versteckt, das reinesNaturproduct wäre; wo ist dieselbe noch zu finden? Habendenn die Naturphilosophen nie auch nur einen Blick auf ihreUmgebung geworfen, und da nicht ein anderes Prinzip gefun-den, als das todte Naturgesetz?",
+    "terms_used": [
+      "هستی",
+      "آزادی",
+      "ماده",
+      "در خود",
+      "نهادن",
+      "فلسفهٔ طبیعت"
+    ],
+    "review_notes": "قفل‌کردن معادل‌های «ماده» (Stoff)، «در خود» (an sich)، «نهاده‌شده» (gesetzt) و روان‌سازی لحن فلسفی."
   },
   {
     "id": "FSW4-p01053",
@@ -17549,8 +17585,17 @@
     "work": "FSW4",
     "edition_ref": "S. 385",
     "de": "Der Wille — absolut schöpferisches Princip, rein aus sichselbst erzeugend eine besondere Welt und eigene Sphäre desSeyns. — Die Natur bloss der leidende Stoff, ohne allen An-trieb. Ihre Gesetzmässigkeit, ihr Entwickelungstrieb wird ge-tödtet, um zu tragen das neue Leben und den Geist der Frei-heit. Dies das Erste!",
-    "fa": "",
-    "status": "pending"
+    "fa": "اراده — اصلِ مطلقاً خلاق است که صرفاً از خود، جهانی ویژه و قلمروِ خاصی از هستی را پدید می‌آورد. — طبیعت صرفاً مادهٔ منفعل است، بدون هرگونه انگیزش. قانون‌مندیِ آن و سائقِ تکاملِ آن نابود می‌شود تا حاملِ حیاتِ نو و روحِ آزادی باشد. این نخستین نکته!",
+    "status": "ai_reviewed",
+    "de_normalized": "Der Wille — absolut schöpferisches Prinzip, rein aus sichselbst erzeugend eine besondere Welt und eigene Sphäre desSeins. — Die Natur bloss der leidende Stoff, ohne allen An-trieb. Ihre Gesetzmässigkeit, ihr Entwickelungstrieb wird ge-tödtet, um zu tragen das neue Leben und den Geist der Frei-heit. Dies das Erste!",
+    "terms_used": [
+      "هستی",
+      "ماده",
+      "سائق",
+      "روح",
+      "آزادی"
+    ],
+    "review_notes": "تطبیق دقیق معادل‌های «سائق» (Trieb)، «ماده» (Stoff) و «روح» (Geist)."
   },
   {
     "id": "FSW4-p01054",
@@ -17558,8 +17603,16 @@
     "work": "FSW4",
     "edition_ref": "S. 385",
     "de": "Weiter aber: Inwiefern nun doch diesem absolut schöpfe- rischen Willen Bilder von seiner Wirksamkeit (Zweckbegriffe)zu Grunde liegen und vorhergehen (dass und warum diesesso sey, und seyn müsse, haben wir hier nicht zu untersuchen;es reicht hin dies vorauszusetzen, und in der wirklichen Wahr-nehmung unserer selbst im Selbstbewusstseyn es bestätigt zufinden): so sind dies solche Bilder, die durchaus kein Seyn aus-sagen, oder unmittelbar setzen, sondern die das ihnen entspre-chende Seyn bekommen könnten nur durch die freie Wirksam-keit. — (Die Rede, die ich halten will, die Schrift, die ichschreiben will, die Ordnung, die ich in den Geräthen einesZimmers, oder auch wohl in einer Gesellschaft von Menschenhervorbringen will: — alles reine Bilder oder Begriffe.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما فراتر از این: تا آنجا که با وجود این، تصاویری از اثربخشیِ اراده (مفاهیمِ غایت) در بنیادِ این ارادهٔ مطلقاً آفریننده قرار دارند و بر آن تقدم می‌یابند (اینکه این امر چرا و چگونه چنین است و باید چنین باشد، در اینجا موضوعِ بررسی ما نیست؛ کافی است این را مفروض بگیریم و در ادراکِ واقعیِ خویشتن در خودآگاهی، آن را تأییدشده بیابیم): پس این‌ها تصاویری هستند که مطلقاً از هیچ هستی‌ای خبر نمی‌دهند، یا بی‌واسطه هیچ هستی‌ای را نمی‌نهند، بلکه تنها به میانجیِ اثربخشیِ آزادانه می‌توانند هستیِ متناظر با خویش را به دست آورند. — (خطابه‌ای که می‌خواهم ایراد کنم، نوشته‌ای که می‌خواهم بنگارم، نظمی که می‌خواهم در اسباب و اثاثیهٔ یک اتاق یا حتی در جامعه‌ای از انسان‌ها پدید آورم: — همگی صرفاً تصاویر یا مفاهیم‌اند.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Weiter aber: Inwiefern nun doch diesem absolut schöpfe- rischen Willen Bilder von seiner Wirksamkeit (Zweckbegriffe)zu Grunde liegen und vorhergehen (dass und warum diesesso sey, und seyn müsse, haben wir hier nicht zu untersuchen;es reicht hin dies vorauszusetzen, und in der wirklichen Wahr-nehmung unserer selbst im Selbstbewusstseyn es bestätigt zufinden): so sind dies solche Bilder, die durchaus kein Sein aus-sagen, oder unmittelbar setzen, sondern die das ihnen entspre-chende Sein bekommen könnten nur durch die freie Wirksam-keit. — (Die Rede, die ich halten will, die Schrift, die ichschreiben will, die Ordnung, die ich in den Geräthen einesZimmers, oder auch wohl in einer Gesellschaft von Menschenhervorbringen will: — alles reine Bilder oder Begriffe.)",
+    "terms_used": [
+      "مفهوم",
+      "بنیاد",
+      "هستی",
+      "نهادن"
+    ],
+    "review_notes": "اصلاح ساختار عبارت «zu Grunde liegen» به «در بنیاد... قرار دارند» و تثبیت اصطلاحات واژه‌نامه."
   },
   {
     "id": "FSW4-p01055",
@@ -17567,8 +17620,16 @@
     "work": "FSW4",
     "edition_ref": "S. 386",
     "de": "1) Frei, absolut schöpferisch ist nur der, dessen Handelnsolche Begriffe zu Grunde liegen, die nicht stammen aus derSphäre des gegebenen Seyns: — der da handelt aus Begriffen,die klar und durchschaut ihm vorschweben, und diese darstelltin der Welt der Gegebenheit. (Ausserdem ist es ja die Sin-nennatur, die im Bilde nur wiederholt, sich auch im Seyn wie-derholt.) Dies das zweite Merkmal.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) آزاد و مطلقاً آفریننده تنها کسی است که در بنیادِ کنشِ او چنین مفاهیمی قرار دارند، مفاهیمی که از قلمروِ هستیِ داده‌شده برنخاسته‌اند: — کسی که بر اساس مفاهیمی کنش می‌ورزد که روشن و موشکافی‌شده در برابر دیدگانِ او حضور دارند، و این مفاهیم را در جهانِ داده‌بودگی بازمی‌نماید. (در غیر این صورت، این همانا طبیعتِ حسی است که آنچه را در تصویر فقط تکرار شده، در هستی نیز تکرار می‌کند.) این دومین مشخصه است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Frei, absolut schöpferisch ist nur der, dessen Handelnsolche Begriffe zu Grunde liegen, die nicht stammen aus derSphäre des gegebenen Seins: — der da handelt aus Begriffen,die klar und durchschaut ihm vorschweben, und diese darstelltin der Welt der Gegebenheit. (Ausserdem ist es ja die Sin-nennatur, die im Bilde nur wiederholt, sich auch im Sein wie-derholt.) Dies das zweite Merkmal.",
+    "terms_used": [
+      "آزادی",
+      "مفهوم",
+      "بنیاد",
+      "هستی"
+    ],
+    "review_notes": "اصلاح نحو فارسی برای بیان ساختار «Begriffe zu Grunde liegen» و بازبینی پیوند جملات داخل پرانتز."
   },
   {
     "id": "FSW4-p01056",
@@ -17576,8 +17637,19 @@
     "work": "FSW4",
     "edition_ref": "S. 386",
     "de": "2) Es ist dies dieselbe Weltansicht, die wir oben gewon-nen hatten im Namen der Wissenschaftslehre; nur ist sie hiererweitert und verklärt. Von der Erkenntniss der Bilder desgegebenen Seyns erhoben wir uns zu ihrem Gesetze = x; wirurtheilten: in Wahrheit sey nur das Gesetz, das erscheinendeSeyn aber sey lediglich der einzelne Fall (das Concrete) fürdie Anschaulichkeit und Vorstellbarkeit des Gesetzes. — Nunsagte ich ferner: dieses Gesetz selbst mit allen seinen Erschei-nungen möchte wohl auch nur wieder seyn als die Sichtbar-keit eines Höheren = y, des sittlichen Gesetzes. Dies war dortein durchaus unerklärter Ausdruck; jetzt ist er klar. Jenesspiegelt sich selbst ab, und stellt sich dar in den reinen Be-griffen, welche einem absolut freien, das Naturseyn nicht fort-setzenden, sondern ein eigenthümliches Seyn aus sich hervor-gehenlassenden Willen zu Grunde liegen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) این همان جهان‌نگری است که ما پیش‌تر به نام آموزهٔ دانش به دست آورده بودیم؛ تنها در اینجا بسط‌یافته و تابناک شده است. ما از شناختِ تصاویرِ هستیِ داده‌شده، به‌سوی قانونِ آن‌ها = x فرا رفتیم؛ داوری ما این بود: در حقیقت تنها قانون است که هست، اما هستیِ پدیدار شونده صرفاً موردی منفرد (امر انضمامی) برای وضوح شهودی و تصورپذیریِ قانون است. — حال من افزون بر این گفتم: این خودِ قانون با همه پدیدارهایش نیز چه‌بسا صرفاً به‌مثابه مرئی‌بودنِ امری والاتر = y، یعنی قانون اخلاقی، باشد. این در آنجا تعبیری کاملاً تبیین‌نشده بود؛ اکنون روشن است. آن امر والاتر خود را منعکس می‌سازد و در مفاهیم محضی بازمی‌نماید که بنیادِ اراده‌ای مطلقاً آزاد را تشکیل می‌دهند؛ اراده‌ای که هستیِ طبیعی را تداوم نمی‌بخشد، بلکه هستیِ ویژه‌ای را از درون خود پدید می‌آورد.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Es ist dies dieselbe Weltansicht, die wir oben gewon-nen hatten im Namen der Wissenschaftslehre; nur ist sie hiererweitert und verklärt. Von der Erkenntniss der Bilder desgegebenen Seins erhoben wir uns zu ihrem Gesetze = x; wirurtheilten: in Wahrheit sey nur das Gesetz, das erscheinendeSein aber sey lediglich der einzelne Fall (das Concrete) fürdie Anschaulichkeit und Vorstellbarkeit des Gesetzes. — Nunsagte ich ferner: dieses Gesetz selbst mit allen seinen Erschei-nungen möchte wohl auch nur wieder seyn als die Sichtbar-keit eines Höheren = y, des sittlichen Gesetzes. Dies war dortein durchaus unerklärter Ausdruck; jetzt ist er klar. Jenesspiegelt sich selbst ab, und stellt sich dar in den reinen Be-griffen, welche einem absolut freien, das Naturseyn nicht fort-setzenden, sondern ein eigenthümliches Sein aus sich hervor-gehenlassenden Willen zu Grunde liegen.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "هستی",
+      "قانون",
+      "پدیدار",
+      "مفهوم",
+      "آزادی",
+      "بنیاد"
+    ],
+    "review_notes": "اصلاح 'پدیدار می‌سازد' به 'پدید می‌آورد' برای جلوگیری از خلط با Erscheinung در ترجمه hervorgehen lassen؛ اصلاح verklärt به تابناک/روشن."
   },
   {
     "id": "FSW4-p01057",
@@ -17585,8 +17657,22 @@
     "work": "FSW4",
     "edition_ref": "S. 386",
     "de": "Wie darum jetzt das Verhältniss? Hier das wahre Seyn;dort nur die Sichtbarkeit für dasselbe, eben Wirkungssphäre,Stoff, auf welchen aufgetragen, und in welchem realisirt wird. 22 über das Verhältniss d. Urstaates zum Vernunftreiche. 387 Also — eine Erkenntniss, die durchaus kein Seyn aussagt, son-dern Etwas, das da in alle Ewigkeit fort nur werden soll. —Giebt es Wahrheit in unserer Erkenntniss? Ja: aber nicht inder dessen, was da ist, sondern dessen, was da ewig werdensoll durch uns und unsere Freiheit; werden soll rein aus demGeiste heraus, geschaffen und dargestellt in dem Gegebenen,das nur dazu allein da ist. Dies nicht nur sagen, sondern al-les Ernstes glauben, darin leben, das Gegentheil als eine mit-leidswürdige Jämmerlichkeit klar begreifen — ist die Ansichtder Wissenschaftslehre, die sie ganz so und unumwunden aus-spricht, nicht etwa nur als renommistische Behauptung, womitman sich ein Ansehen zu geben sucht, während man sie selbstnicht glaubt oder wahr findet. — Nicht das ist, was uns alsdaseyend erscheint, nicht einmal das, was wir Alle, und dieEdelsten und Besten unter uns sind, sondern das, nach demwir streben, und in Ewigkeit streben werden. — Was Du ge-worden, ist nur die Stufe, die Bedingung für den Moment: so-bald Du stillstehest und zu seyn wähnest, fällst Du in dasNichts.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو نسبت اکنون چگونه است؟ در اینجا هستیِ راستین؛ در آنجا صرفاً مرئی‌بودن برای همان، یعنی دقیقاً قلمروِ اثرگذاری، ماده‌ای که بر آن نقش زده می‌شود و در آن واقعیت می‌یابد. بنابراین — شناختی که به‌هیچ‌وجه حاکی از هستی نیست، بلکه حاکی از چیزی است که تا ابدیت پیوسته تنها باید بشود. — آیا حقیقتی در شناخت ما وجود دارد؟ آری: اما نه در شناختِ آنچه هست، بلکه در شناختِ آنچه باید تا ابد از طریق ما و آزادیِ ما بشود؛ باید صرفاً از دل روح، آفریده و در آن امر داده‌شده‌ای که تنها به همین منظور وجود دارد بازنموده شود. این را نه فقط بر زبان آوردن، بلکه با تمام جدیت بدان باور داشتن، در آن زیستن، و نقیض آن را به‌روشنی به‌منزله فرومایگی‌ای رقت‌انگیز فهمیدن — نگرشِ آموزهٔ دانش است، که آن را کاملاً بدین‌گونه و صریح بیان می‌دارد، نه از سر ادعایی لاف‌زنانه که بدان وسیله فرد بکوشد برای خود اعتباری دست‌وپا کند، در حالی که خود بدان باور ندارد یا آن را راست نمی‌یابد. — آنچه هست، آن چیزی نیست که به‌مثابه هستنده بر ما پدیدار می‌شود، حتی آن چیزی هم نیست که همه ما، و شریف‌ترین و بهترین‌ها در میان ما، هستیم، بلکه آن چیزی است که به سویش تلاش می‌ورزیم و تا ابد تلاش خواهیم ورزید. — آنچه تو بدان بدل شده‌ای، تنها پله و شرطی برای این لحظه است: به محض اینکه بازایستی و گمان بری که هستی، در نیستی فرو می‌افتی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wie darum jetzt das Verhältniss? Hier das wahre Sein;dort nur die Sichtbarkeit für dasselbe, eben Wirkungssphäre,Stoff, auf welchen aufgetragen, und in welchem realisirt wird. 22 über das Verhältniss d. Urstaates zum Vernunftreiche. 387 Also — eine Erkenntniss, die durchaus kein Sein aussagt, son-dern Etwas, das da in alle Ewigkeit fort nur werden soll. —Giebt es Wahrheit in unserer Erkenntniss? Ja: aber nicht inder dessen, was da ist, sondern dessen, was da ewig werdensoll durch uns und unsere Freiheit; werden soll rein aus demGeiste heraus, geschaffen und dargestellt in dem Gegebenen,das nur dazu allein da ist. Dies nicht nur sagen, sondern al-les Ernstes glauben, darin leben, das Gegentheil als eine mit-leidswürdige Jämmerlichkeit klar begreifen — ist die Ansichtder Wissenschaftslehre, die sie ganz so und unumwunden aus-spricht, nicht etwa nur als renommistische Behauptung, womitman sich ein Ansehen zu geben sucht, während man sie selbstnicht glaubt oder wahr findet. — Nicht das ist, was uns alsdaseyend erscheint, nicht einmal das, was wir Alle, und dieEdelsten und Besten unter uns sind, sondern das, nach demwir streben, und in Ewigkeit streben werden. — Was Du ge-worden, ist nur die Stufe, die Bedingung für den Moment: so-bald Du stillstehest und zu seyn wähnest, fällst Du in dasNichts.",
+    "terms_used": [
+      "هستی",
+      "ماده",
+      "واقعیت",
+      "شدن",
+      "آزادی",
+      "روح",
+      "آموزهٔ دانش",
+      "تلاش",
+      "لحظه",
+      "نیستی"
+    ],
+    "review_notes": "تأیید 'لحظه' برای der Moment (مذکر در متن آلمانی)؛ اصلاح 'گشته‌ای' به 'بدل شده‌ای/شده‌ای' مطابق با مدخل شدن؛ اصلاح نحو بازنمود در امر داده‌شده."
   },
   {
     "id": "FSW4-p01058",
@@ -17594,8 +17680,22 @@
     "work": "FSW4",
     "edition_ref": "S. 387",
     "de": "Erkenntniss ist Bild des Seyns — Gottes: nur nicht dieErkenntniss, welche wieder ein Seyn aus sich setzt, sondernwelche ein Werden: das Bild der ewig schaffenden Freiheit.Der schöpferische Wille, oben schwebend, mit seinem ewigfort in reinen Begriffen sich aussprechenden Gesetze, — diesist die Welt; und mit einer tieferen sich abfindenlassen wol-len, ist zu bemitleidender Blödsinn. — Jene wahre Welt aberliegt durchaus nur im Vorbilde, nie seyend, sondern werdensollend. Dies bestätiget recht die Ansicht der Philosophie, diewir früher aussprachen, dass nur Erkenntniss sey, und Nichtsausserdem. — Bild einer Welt, keinesweges etwa eine Weltselbst ist die Erscheinung des absoluten Seyns. (Dies wurdeignorirt, die Realität in das gegebene Seyn gesetzt, und dieSittlichkeit nur nachgeholt, als ein wunderbarer Anhang.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "شناخت، تصویر هستی است — یعنی تصویر خدا: اما نه آن شناختی که دوباره هستی‌ای را از خود می‌نهد، بلکه شناختی که یک شدن را می‌نهد: تصویر آزادیِ تا ابد آفریننده. ارادهٔ آفریننده، در نوسان بر فراز، با قانونِ خود که تا ابد پیوسته در مفاهیم محض بیان می‌شود — جهان همانا این است؛ و تن‌دادن به جهانی فرودست‌تر، حماقتی رقت‌انگیز است. — اما آن جهانِ راستین یکسره فقط در پیش‌نمونه جای دارد، هرگز هستنده نیست، بلکه باید-شونده است. این به‌درستی مؤیدِ آن نگرش فلسفه است که پیش‌تر بیان کردیم: اینکه تنها شناخت هست و جز آن، نیستی. — پدیدارِ هستیِ مطلق، تصویر یک جهان است و به‌هیچ‌روی خود یک جهان نیست. (این نکته نادیده گرفته شد، واقعیت در هستیِ داده‌شده نهاده شد، و اخلاقیت صرفاً پس از آن، همچون ضمیمه‌ای شگفت‌انگیز الصاق گردید.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Erkenntniss ist Bild des Seins — Gottes: nur nicht dieErkenntniss, welche wieder ein Sein aus sich setzt, sondernwelche ein Werden: das Bild der ewig schaffenden Freiheit.Der schöpferische Wille, oben schwebend, mit seinem ewigfort in reinen Begriffen sich aussprechenden Gesetze, — diesist die Welt; und mit einer tieferen sich abfindenlassen wol-len, ist zu bemitleidender Blödsinn. — Jene wahre Welt aberliegt durchaus nur im Vorbilde, nie seyend, sondern werdensollend. Dies bestätiget recht die Ansicht der Philosophie, diewir früher aussprachen, dass nur Erkenntniss sey, und Nichtsausserdem. — Bild einer Welt, keinesweges etwa eine Weltselbst ist die Erscheinung des absoluten Seins. (Dies wurdeignorirt, die Realität in das gegebene Sein gesetzt, und dieSittlichkeit nur nachgeholt, als ein wunderbarer Anhang.)",
+    "terms_used": [
+      "شناخت",
+      "هستی",
+      "نهادن",
+      "شدن",
+      "آزادی",
+      "نوسان",
+      "مفهوم",
+      "نیستی",
+      "پدیدار",
+      "واقعیت"
+    ],
+    "review_notes": "اصلاح خلط Seyend (هستنده) با هستی؛ اصلاح 'اخلاقیات عینی' (که معادل Sittlichkeit هگلی است) به 'اخلاقیت' در سیاق فیشته؛ افزودن فعل مقدر 'می‌نهد'."
   },
   {
     "id": "FSW4-p01059",
@@ -17603,8 +17703,15 @@
     "work": "FSW4",
     "edition_ref": "S. 387",
     "de": "Dies die Ueberzeugung und Weltansicht der Wissenschafts-lehre. Die Worte sind, denk' ich, klar, und nicht miszuver- 388 Die Staatslehre, oder 23 stehen. Es ist nur schwer zu glauben, dass es Ernst sey, unddass nichts weiter denn das, so ganz einfach, behauptet werde.Auch dringt diese Denkart natürlicherweise Achtung ab: sielässt sich wohl bezweifeln, verleumden, aber im Ernste verach-ten kaum. — Man kann so nicht seyn, der Mensch ist schwach,die Sinnlichkeit dringt sich uns immer wieder auf! Gut, ihrseyd also verächtliches, nichtswürdiges Volk, ihr, die ihr sosagt, und bekennet es laut: und seyd jämmerliche Thoren da-zu; denn wer hat diese Beichte euerer Verächtlichkeit von euchbegehrt? — Man passt bei einer solchen Denkart schlecht indie Welt, macht sich allenthalben Verdruss! Ihr Verächtlichen!Warum sorgt ihr denn mehr dafür, dass ihr euch den Anderenanpasst, als diese euch, und sie für euch zurechtlegt? Werrecht ist, muss sich nicht fügen dem Unrechten, sondern um-gekehrt, die Unrechten müssen sich fügen dem Rechten; die-ser aber will nicht den Beifall der Schlechten, da müsste erselbst ja ein Schlechter werden: sondern er will die Schlech-ten so bilden und zurechtsetzen, dass sie seinen Beifall habenkönnen. Freilich muss das Rechte auch bei sich führen Tüch-tigkeit und Muth; aber ohne diese kommt man gar nicht zumRechten. — Nun möchte Jemand zugeben, dass dem so sey,aber fragen: wie dazu zu gelangen? — Nur durch Bildung deseigenen inneren Auges. Von aussen, durch den blossen Glau-ben, kommt es nicht: er muss in sich selber es haben!",
-    "fa": "",
-    "status": "pending"
+    "fa": "این است ایقان و جهان‌نگریِ آموزهٔ دانش. به گمانم واژگان روشن‌اند و بدفهمیدنی نیستند. فقط دشوار می‌توان باور کرد که پای جدیت در میان است و هیچ چیز دیگری جز این، بدین سادگی، ادعا نمی‌شود. همچنین این طرز فکر به‌طور طبیعی احترام برمی‌انگیزد: چه‌بسا بتوان در آن تردید کرد یا بدان تهمت زد، اما در مقام جدیت به‌سختی می‌توان تحقیرش نمود. — «آدمی نمی‌تواند چنین باشد، انسان ضعیف است، امر حسی همواره خود را بر ما تحمیل می‌کند!» بسیار خوب، پس شما مردمی خوار و بی‌مقدارید، شمایی که چنین می‌گویید و بدان با صدای بلند اعتراف می‌کنید؛ و گذشته از این، ابلهانی رقت‌انگیزید؛ چه، چه کسی این اعتراف به حقارت‌تان را از شما طلب کرده بود؟ — «با چنین طرز فکری، انسان به‌بدی با جهان سازگار می‌شود و در همه‌جا برای خود ناگواری می‌آفریند!» ای فرومایگان! چرا شما بیش از آنکه در فکر آن باشید که دیگران با شما سازگار شوند و آنان را برای خود بسامان سازید، در پی آنید که خود را با دیگران وفق دهید؟ آن که بر حق است نباید تسلیم امر ناحق شود، بلکه برعکس، ناحقان باید تسلیم فرد برحق شوند؛ این شخص اما در پی تحسین بدان نیست، چه در این صورت خود باید به فردی بد بدل شود؛ بلکه می‌خواهد بدان را چنان پرورش دهد و به سامان آورد که بتوانند سزاوار تأیید و تحسین او باشند. مسلماً امر برحق باید کارآمدی و دلاوری را نیز به همراه خود داشته باشد؛ اما بدون این‌ها اصلاً نمی‌توان به حق رسید. — اکنون چه‌بسا کسی اذعان کند که چنین است، اما بپرسد: چگونه می‌توان بدان نایل آمد؟ — تنها از طریق پرورش چشم باطنیِ خویش. از بیرون، از طریق باور بی‌واسطهٔ صرف، حاصل نمی‌شود: انسان باید آن را در درون خود داشته باشد!",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies die Ueberzeugung und Weltansicht der Wissenschafts-lehre. Die Worte sind, denk' ich, klar, und nicht miszuver- 388 Die Staatslehre, oder 23 stehen. Es ist nur schwer zu glauben, dass es Ernst sey, unddass nichts weiter denn das, so ganz einfach, behauptet werde.Auch dringt diese Denkart natürlicherweise Achtung ab: sielässt sich wohl bezweifeln, verleumden, aber im Ernste verach-ten kaum. — Man kann so nicht seyn, der Mensch ist schwach,die Sinnlichkeit dringt sich uns immer wieder auf! Gut, ihrseyd also verächtliches, nichtswürdiges Volk, ihr, die ihr sosagt, und bekennet es laut: und seyd jämmerliche Thoren da-zu; denn wer hat diese Beichte euerer Verächtlichkeit von euchbegehrt? — Man passt bei einer solchen Denkart schlecht indie Welt, macht sich allenthalben Verdruss! Ihr Verächtlichen!Warum sorgt ihr denn mehr dafür, dass ihr euch den Anderenanpasst, als diese euch, und sie für euch zurechtlegt? Werrecht ist, muss sich nicht fügen dem Unrechten, sondern um-gekehrt, die Unrechten müssen sich fügen dem Rechten; die-ser aber will nicht den Beifall der Schlechten, da müsste erselbst ja ein Schlechter werden: sondern er will die Schlech-ten so bilden und zurechtsetzen, dass sie seinen Beifall habenkönnen. Freilich muss das Rechte auch bei sich führen Tüch-tigkeit und Muth; aber ohne diese kommt man gar nicht zumRechten. — Nun möchte Jemand zugeben, dass dem so sey,aber fragen: wie dazu zu gelangen? — Nur durch Bildung deseigenen inneren Auges. Von aussen, durch den bloßen Glau-ben, kommt es nicht: er muss in sich selber es haben!",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "حق",
+      "باور بی‌واسطه"
+    ],
+    "review_notes": "اصلاح تقابل der Rechte (فرد برحق) و Unrechten (ناحقان)؛ یکدست‌سازی ترجمه حق؛ ترجمه Glauben به باور بی‌واسطه."
   },
   {
     "id": "FSW4-p01060",
@@ -17612,8 +17719,15 @@
     "work": "FSW4",
     "edition_ref": "S. 388",
     "de": "Sittliches Gesetz demnach ist Bild eines Uebersinnlichen,rein Geistigen, also eines Solchen, das nicht ist, sondern nurdurch den absoluten Anfänger des Seyns, den Willen, wer-den soll.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین، قانون اخلاقی تصویری از امری فوق‌حسی و سراسر روحی است، یعنی تصویری از امری که هستنده نیست، بلکه تنها از طریق آغازگر مطلقِ هستی، یعنی اراده، باید بشود.",
+    "status": "ai_reviewed",
+    "de_normalized": "Sittliches Gesetz demnach ist Bild eines Uebersinnlichen,rein Geistigen, also eines Solchen, das nicht ist, sondern nurdurch den absoluten Anfänger des Seins, den Willen, wer-den soll.",
+    "terms_used": [
+      "روح",
+      "هستی",
+      "شدن"
+    ],
+    "review_notes": "اصلاح 'روحانی' (با بار مذهبی) به 'روحی' (مشتق از Geist)؛ اصلاح 'نیست' به 'هستنده نیست' برای تمایز با نفی مطلق."
   },
   {
     "id": "FSW4-p01061",
@@ -17621,8 +17735,14 @@
     "work": "FSW4",
     "edition_ref": "S. 388",
     "de": "Wahrhaft frei, als Handelnder, ist nur der, welcher nachsolchen reinen Begriffen handelt. Denn ein Naturgesetz, dasihn triebe, könnte sich nicht verstecken, da das Kriterium dessittlichen Begriffes dies ist: durchaus nicht irgend ein Seyendes,sondern ausdrücklich das Nichtseyende zu enthalten. Und nurso auch ist er seiner Freiheit sicher.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در مقام فاعل، تنها کسی حقیقتاً آزاد است که بر وفق چنین مفاهیم محضی کنش می‌ورزد. زیرا قانونی طبیعی که او را برمی‌انگیخت نمی‌توانست پنهان بماند، چرا که ملاک مفهوم اخلاقی این است: به‌هیچ‌وجه حاوی هیچ امر برندارندهٔ هستی (هستنده‌ای) نباشد، بلکه صراحتاً دربردارندهٔ امر ناهستنده باشد. و تنها از این طریق است که او از آزادی خویش مطمئن است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Wahrhaft frei, als Handelnder, ist nur der, welcher nachsolchen reinen Begriffen handelt. Denn ein Naturgesetz, dasihn triebe, könnte sich nicht verstecken, da das Kriterium dessittlichen Begriffes dies ist: durchaus nicht irgend ein Seyendes,sondern ausdrücklich das Nichtseyende zu enthalten. Und nurso auch ist er seiner Freiheit sicher.",
+    "terms_used": [
+      "آزادی",
+      "مفهوم"
+    ],
+    "review_notes": "اصلاح خلط Seyendes/Nichtseyende (امر هستنده / امر ناهستنده) با Seyn/Nichts (هستی/نیستی)."
   },
   {
     "id": "FSW4-p01062",
@@ -17630,8 +17750,17 @@
     "work": "FSW4",
     "edition_ref": "S. 388",
     "de": "Vergleichen wir dies mit der Philosophie oder Wissen-schaftslehre, so wissen wir: Philosoph heisst uns derjenige,dessen Erkenntniss durchaus frei und vollendet ist. — Der hier als wahrhaft frei beschriebene hat diese höchste und vollen-dete Erkenntniss: er ist durchgedrungen bis zur reinen Erkennt-niss des wahren Seyns; er ist darum ein theoretisch Wissen-schaftlicher. Was aber noch mehr? Er lebt und wirkt diephilosophische Erkenntniss: das dort Ruhende und Unthätigeist hier Trieb und Bestimmung eines weltschaffenden Lebensgeworden. In ihm ist die Philosophie Schöpfer des Seyns, alsoangewendet. Anwendung der Philosophie ist ein sittliches Leben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اگر این را با فلسفه یا آموزهٔ دانش بسنجیم، می‌دانیم که: نزد ما فیلسوف کسی نامیده می‌شود که شناخت او یکسره آزاد و کامل است. — کسی که در اینجا به‌مثابه حقیقتاً آزاد توصیف شد، واجد این والاترین و کامل‌ترین شناخت است: او تا شناختِ محضِ هستیِ راستین نفوذ کرده است؛ از این رو، او از حیث نظری اهل علم است. اما فراتر از این چیست؟ او شناخت فلسفی را می‌زید و منشأ اثر می‌سازد: آنچه در آنجا آرام و ناکنش‌ورز بود، در اینجا به سائق و تعین‌بخشیِ حیاتی جهان‌آفرین بدل شده است. در او فلسفه آفرینندهٔ هستی است، یعنی به کار بسته شده است. کاربستِ فلسفه، حیاتی اخلاقی است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Vergleichen wir dies mit der Philosophie oder Wissen-schaftslehre, so wissen wir: Philosoph heisst uns derjenige,dessen Erkenntniss durchaus frei und vollendet ist. — Der hier als wahrhaft frei beschriebene hat diese höchste und vollen-dete Erkenntniss: er ist durchgedrungen bis zur reinen Erkennt-niss des wahren Seins; er ist darum ein theoretisch Wissen-schaftlicher. Was aber noch mehr? Er lebt und wirkt diephilosophische Erkenntniss: das dort Ruhende und Unthätigeist hier Trieb und Bestimmung eines weltschaffenden Lebensgeworden. In ihm ist die Philosophie Schöpfer des Seins, alsoangewendet. Anwendung der Philosophie ist ein sittliches Leben.",
+    "terms_used": [
+      "آموزهٔ دانش",
+      "آزادی",
+      "هستی",
+      "سائق",
+      "تعین‌بخشی"
+    ],
+    "review_notes": "تأیید معادل‌های سائق (Trieb) و تعین‌بخشی (Bestimmung)؛ تصحیح عبارات و روانی نحو فارسی."
   },
   {
     "id": "FSW4-p01063",
