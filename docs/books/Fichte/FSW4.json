@@ -19014,8 +19014,13 @@
     "work": "FSW4",
     "edition_ref": "S. 413",
     "de": "So muss der, der in dieser Erkenntniss lebt, und kannnicht anders. Ausserdem lügt er, und seine Weisheit schwebtihm nur auf den Lippen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بدین‌سان است که آن‌کس که در این شناخت زندگی می‌کند، باید چنین کند و نمی‌تواند جز این رفتار نماید. در غیر این صورت، او دروغ می‌گوید و حکمتش تنها بر لبانش جاری است.",
+    "status": "ai_draft",
+    "de_normalized": "So muss der, der in dieser Erkenntniss lebt, und kannnicht anders. Ausserdem lügt er, und seine Weisheit schwebtihm nur auf den Lippen.",
+    "terms_used": [
+      "Erkenntniss"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01149",
@@ -19023,8 +19028,17 @@
     "work": "FSW4",
     "edition_ref": "S. 413",
     "de": "9) Es ist nöthig, dass ich, um das Gesagte vor aller Mis-deutung, und vor allem Verdachte der Ungründlichkeit und In-consequenz zu schützen, ein fehlendes Mittelglied einschiebe.Wo die entschiedene, durch die ausdrücklichen Erklärungenihrer Stellvertreter sich ankündigende Mehrzahl der Menschenkeine anderen Begriffe von Leben, Staat und Krieg hat, als diegestern beschriebenen, da geht den Erleuchteten ihr ganzesnichtiges Treiben ganz und gar nichts an. Er hat kein Vater-land auf der Erde, sondern sein Bürgerrecht im Himmel, in derunsichtbaren geistigen Welt, worauf das Recht er dadurch sichverdient, dass er nach Vermögen das Saatkorn in die Gegen-wart werfe, woraus einst nach ihm sich auf Erden ein Vaterland für die Vernünftigen entwickeln möge.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۹) لازم است برای پاسداشت آنچه گفته شد از گزند هرگونه کژفهمی و بیش از همه از سوءظنِ بی‌بنیادی و تناقض، یک حلقه واسط غایب را بگنجانم. آنجا که اکثریت قاطع انسان‌ها، اکثریتی که از طریق بیانیه‌های صریح نمایندگانش خود را اعلام می‌دارد، هیچ مفهومی جز آنچه دیروز وصف شد از زندگی، دولت و جنگ ندارد، در آنجا این جنب‌وجوش یکسره باطل آنان اصلاً و ابداً به شخص روشن‌رای ربطی ندارد. او هیچ میهنی بر روی زمین ندارد، بلکه حق شهروندی‌اش در آسمان، در جهان روحی نامرئی است؛ حقی که او از این طریق شایستگی‌اش را می‌یابد که بنا بر قوه خویش بذر را در زمانه حاضر بیفکند، بذری که شاید روزگاری پس از او بر روی زمین به میهنی برای اهل عقل بدل گردد.",
+    "status": "ai_draft",
+    "de_normalized": "9) Es ist nöthig, dass ich, um das Gesagte vor aller Mis-deutung, und vor allem Verdachte der Ungründlichkeit und In-consequenz zu schützen, ein fehlendes Mittelglied einschiebe.Wo die entschiedene, durch die ausdrücklichen Erklärungenihrer Stellvertreter sich ankündigende Mehrzahl der Menschenkeine anderen Begriffe von Leben, Staat und Krieg hat, als diegestern beschriebenen, da geht den Erleuchteten ihr ganzesnichtiges Treiben ganz und gar nichts an. Er hat kein Vater-land auf der Erde, sondern sein Bürgerrecht im Himmel, in derunsichtbaren geistigen Welt, worauf das Recht er dadurch sichverdient, dass er nach Vermögen das Saatkorn in die Gegen-wart werfe, woraus einst nach ihm sich auf Erden ein Vaterland für die Vernünftigen entwickeln möge.",
+    "terms_used": [
+      "Begriffe",
+      "geistigen",
+      "Recht",
+      "Vermögen",
+      "Vernünftigen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01150",
@@ -19032,8 +19046,15 @@
     "work": "FSW4",
     "edition_ref": "S. 413",
     "de": "Wenn aber die vorausgesetzten Dollmetscher des öffent-lichen Willens selbst reden von Freiheit und Selbstständigkeit der Nationen, und eine Kriegsweise befehlen auf Leben undTod, ohne Unterschied der Cantonfreiheit, ohne Schonung desEigenthums, wie sie möglich und rechtlich ist nur in der wah-ren Erkenntniss, so soll dem Erleuchteten sich das Herz erhe-ben beim Anbruche seines Vaterlandes, und er soll es begie-rig als wahren Ernst ergreifen. Die darin gemischten Verkehrt-heiten, wenn z. B. fortwährend von Unterthanen gesprochenwird, wenn der Herrscher vor das Vaterland gesetzt wird, alsob er selbst keins hätte, und dergleichen, übersieht er, als alteschlimme Angewöhnungen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما هرگاه ترجمان‌های مفروضِ اراده عمومی، خود سخن از آزادی و استقلال ملت‌ها به میان آورند، و شیوه‌ای از جنگِ مرگ و زندگی را فرمان دهند، بدون تمایزِ آزادی کانتونی، بدون چشم‌پوشی از مالکیت، بدان‌گونه که چنین جنگی تنها در شناختِ حقیقی امکان‌پذیر و برحق است، آنگاه باید دل روشن‌رای با طلوع میهنش به تپش درآید و او باید با اشتیاق آن را به منزله جدیتی راستین در بر گیرد. وارونگی‌های آمیخته با آن را، فی‌المثل آنجا که پیوسته سخن از رعایا به میان می‌آید، یا آنجا که حکمران فراتر از میهن نشانده می‌شود بدان‌گونه که گویی خود هیچ میهنی ندارد و نظایر آن، او چونان عادات کهنه بد نادیده می‌گیرد.",
+    "status": "ai_draft",
+    "de_normalized": "Wenn aber die vorausgesetzten Dollmetscher des öffent-lichen Willens selbst reden von Freiheit und Selbstständigkeit der Nationen, und eine Kriegsweise befehlen auf Leben undTod, ohne Unterschied der Cantonfreiheit, ohne Schonung desEigenthums, wie sie möglich und rechtlich ist nur in der wah-ren Erkenntniss, so soll dem Erleuchteten sich das Herz erhe-ben beim Anbruche seines Vaterlandes, und er soll es begie-rig als wahren Ernst ergreifen. Die darin gemischten Verkehrt-heiten, wenn z. B. fortwährend von Unterthanen gesprochenwird, wenn der Herrscher vor das Vaterland gesetzt wird, alsob er selbst keins hätte, und dergleichen, übersieht er, als alteschlimme Angewöhnungen.",
+    "terms_used": [
+      "Freiheit",
+      "Unterschied",
+      "rechtlich"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01151",
@@ -19041,8 +19062,13 @@
     "work": "FSW4",
     "edition_ref": "S. 414",
     "de": "Im Vorbeigehen: Unterthanen sind wir alle insgesammt desgöttlichen Willens, im Sittengesetze sich aussprechend, unddas ist unsere Ehre und Würde; und der glänzendste Herr-scher kann keine grössere Ehre sich erweisen, als dass er sichals Mitunterthan bekenne im göttlichen Reiche: aber wenn einIndividuum glaubt, andere ihm gleiche müssten unterthan seynseinem persönlichen Willen, so würde er dadurch sich selbstzu einem Gotte machen, und den einigen Gott lästern; wenner wüsste, was er redete. Aber das wissen sie zum Glückenicht, und ihre Schreiber legen ihnen nur solche Ausdrückeunter. — Sie selbst nicht, sondern ihre unverständigenSchmeichler!",
-    "fa": "",
-    "status": "pending"
+    "fa": "در گذر: ما همگی سراسر رعایای اراده الهی هستیم که خود را در قانون اخلاقی بیان می‌دارد، و این شرف و کرامت ماست؛ و درخشان‌ترین فرمانروا نمی‌تواند شرفی بزرگ‌تر از این برای خود به بار آورد که خویشتن را هم‌رعیت در ملکوت الهی بداند: اما اگر فردی باور داشته باشد که دیگر هم‌ترازانش باید مطیع اراده شخصی او باشند، با این کار از خود یک خدا خواهد ساخت و به خدای یگانه کفر خواهد ورزید؛ البته اگر می‌دانست چه می‌گوید. اما خوشبختانه آن‌ها چنین چیزی را نمی‌دانند، و کاتبانشان تنها این قبیل تعابیر را به آنان نسبت می‌دهند. — نه خود آنان، بلکه متملقانِ بی‌خردشان!",
+    "status": "ai_draft",
+    "de_normalized": "Im Vorbeigehen: Unterthanen sind wir alle insgesammt desgöttlichen Willens, im Sittengesetze sich aussprechend, unddas ist unsere Ehre und Würde; und der glänzendste Herr-scher kann keine grössere Ehre sich erweisen, als dass er sichals Mitunterthan bekenne im göttlichen Reiche: aber wenn einIndividuum glaubt, andere ihm gleiche müssten unterthan seynseinem persönlichen Willen, so würde er dadurch sich selbstzu einem Gotte machen, und den einigen Gott lästern; wenner wüsste, was er redete. Aber das wissen sie zum Glückenicht, und ihre Schreiber legen ihnen nur solche Ausdrückeunter. — Sie selbst nicht, sondern ihre unverständigenSchmeichler!",
+    "terms_used": [
+      "Sittengesetz"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01152",
@@ -19050,8 +19076,16 @@
     "work": "FSW4",
     "edition_ref": "S. 414",
     "de": "Er nimmt es für rechten Ernst. Den Argwohn, dass es,nachdem die alten Mittel vergeblich gewesen, auch nur alsMittel gebraucht werde, um die Herrschermacht in dem fal-schen Begriffe zu vertheidigen, und, wenn es geholfen, beiSeite gestellt, und alles wieder in die gewohnte Bahn werdeeingeführt werden, diesen erlaubt er sich nicht. Sein Argwohnkönnte machen, dass es geschähe: sein für Ernst nehmen kannmachen, dass es Ernst wird. Wenn sich nun hinterher dochzeigte, dass es nicht Ernst gewesen wäre, wenn nach Erret-tung im Kampfe abermals die Selbstständigkeit der Nation demVortheile der Herrscherfamilie aufgeopfert würde, wenn sichzeigte, dass der Herrscher zwar wollte, dass für seine Herr-schaft das edelste Blut seines Volkes flösse, er dagegen für dieSelbstständigkeit desselben seine Herrschaft nicht wagen wolle:so könnte unter einem solchen der Vernünftige durchaus nicht bleiben. Sein Wirken in der Gesellschaft könnte, wie obenerinnert, nur den Zweck haben, den Keim einer freien undrechtlichen Verfassung in dieselbe zu legen: und er kann dieseHoffnung so lange hegen, als es an der allgemeinen Unkundeeiner solchen Verfassung liegt, dass man sie nicht einführt.Wo aber Freiheit und Selbstständigkeit klar ausgesprochen,und doch mit offenem Auge Verzicht auf sie gethan, und siezum blossen Mittel der Unfreiheit herabgewürdigt wird, wo dieNationaleigenthümlichkeit, als die Bedingung der Entwickelung,in fremde Fesseln geschlagen wird: da ist für ihn nichts mehrzu erwarten. Ein solcher Staat befindet sich im Zustande derVerstockung, und hat öffentlich das Siegel der Verwerfung sichselbst aufgedrückt. Der Edle rettet sein unsterbliches Leben,indem er ihn flieht.",
-    "fa": "",
-    "status": "pending"
+    "fa": "او آن را به تمام معنا جدی می‌گیرد. او این بدگمانی را به خود راه نمی‌دهد که پس از بی‌اثر افتادنِ وسایل کهنه، این امر نیز صرفاً همچون وسیله‌ای برای دفاع از قدرت حکمران در مفهوم کاذبش به کار رود، و پس از آنکه گره‌گشا شد، به کناری نهاده شود و همه‌چیز دوباره به مجرای معمولش بازگردد. بدگمانی‌اش می‌تواند موجب وقوع آن شود؛ جدی گرفتنش می‌تواند موجب جدی شدنِ آن گردد. حال اگر پس از آن آشکار شود که این امر جدی نبوده است، اگر پس از رهایی در کارزار، استقلال ملت بار دیگر فدای منفعت خاندان حاکم شود، اگر آشکار گردد که حاکم گرچه می‌خواست برای قدرتش شریف‌ترین خون‌های ملتش ریخته شود، اما در عوض حاضر نبود برای استقلال همان ملت، قدرتش را به مخاطره افکند: در این صورت اهل عقل به‌هیچ‌روی نمی‌تواند تحت حکومت چنین کسی بماند. تأثیرگذاریِ او در جامعه، چنان‌که پیش‌تر یادآوری شد، تنها می‌تواند این غایت را داشته باشد که بذر قانونی آزاد و مبتنی بر حق را در آن بیفکند: و او این امید را تا زمانی می‌تواند در سر بپروراند که به کار نبستنِ چنین قانونی برآمده از ناآگاهی عمومی باشد. اما آنجا که آزادی و استقلال به روشنی بیان شده و بااین‌حال با چشمان باز از آن چشم‌پوشی می‌شود و به ابزار صِرفِ ناآزادی فروکاسته می‌گردد، آنجا که ویژگی ملی، به مثابه شرط تکوین، به زنجیرهای بیگانه کشیده می‌شود: در آنجا دیگر نباید در انتظار چیزی برای او بود. چنین دولتی در وضعیت قساوت قلب به سر می‌برد و علناً مهر طرد را بر خود زده است. انسان والا با گریختن از آن، حیات جاودان خویش را نجات می‌دهد.",
+    "status": "ai_draft",
+    "de_normalized": "Er nimmt es für rechten Ernst. Den Argwohn, dass es,nachdem die alten Mittel vergeblich gewesen, auch nur alsMittel gebraucht werde, um die Herrschermacht in dem fal-schen Begriffe zu vertheidigen, und, wenn es geholfen, beiSeite gestellt, und alles wieder in die gewohnte Bahn werdeeingeführt werden, diesen erlaubt er sich nicht. Sein Argwohnkönnte machen, dass es geschähe: sein für Ernst nehmen kannmachen, dass es Ernst wird. Wenn sich nun hinterher dochzeigte, dass es nicht Ernst gewesen wäre, wenn nach Erret-tung im Kampfe abermals die Selbstständigkeit der Nation demVortheile der Herrscherfamilie aufgeopfert würde, wenn sichzeigte, dass der Herrscher zwar wollte, dass für seine Herr-schaft das edelste Blut seines Volkes flösse, er dagegen für dieSelbstständigkeit desselben seine Herrschaft nicht wagen wolle:so könnte unter einem solchen der Vernünftige durchaus nicht bleiben. Sein Wirken in der Gesellschaft könnte, wie obenerinnert, nur den Zweck haben, den Keim einer freien undrechtlichen Verfassung in dieselbe zu legen: und er kann dieseHoffnung so lange hegen, als es an der allgemeinen Unkundeeiner solchen Verfassung liegt, dass man sie nicht einführt.Wo aber Freiheit und Selbstständigkeit klar ausgesprochen,und doch mit offenem Auge Verzicht auf sie gethan, und siezum bloßen Mittel der Unfreiheit herabgewürdigt wird, wo dieNationaleigenthümlichkeit, als die Bedingung der Entwickelung,in fremde Fesseln geschlagen wird: da ist für ihn nichts mehrzu erwarten. Ein solcher Staat befindet sich im Zustande derVerstockung, und hat öffentlich das Siegel der Verwerfung sichselbst aufgedrückt. Der Edle rettet sein unsterbliches Leben,indem er ihn flieht.",
+    "terms_used": [
+      "Begriffe",
+      "Vernünftige",
+      "rechtlichen",
+      "Freiheit"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01153",
@@ -19059,8 +19093,11 @@
     "work": "FSW4",
     "edition_ref": "S. 415",
     "de": "Dies ein eigentlicher Krieg, und die feste und unwandel-bare Entschliessung eines erleuchteten Menschen in einemsolchen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این است جنگی اصیل، و عزم راسخ و دگرگونی‌ناپذیرِ انسانی روشن‌رای در چنین جنگی.",
+    "status": "ai_draft",
+    "de_normalized": "Dies ein eigentlicher Krieg, und die feste und unwandel-bare Entschliessung eines erleuchteten Menschen in einemsolchen.",
+    "terms_used": [],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01154",
@@ -19068,8 +19105,13 @@
     "work": "FSW4",
     "edition_ref": "S. 415",
     "de": "Das oben hingeworfene Princip übrigens: dass ein Volkgebildet werde durch eine gemeinsame Geschichte, und dassaus dieser Bildung sich entwickeln solle ein Reich, und dass,wer da eingreife in dieselbe, als Feind zu betrachten sey, —dies zu erklären und zu belegen ist die Aufgabe unseres ab-gebrochenen Vortrages, ein Theil desselben. Aber selbst dieAnsicht der Gegenwart, die ich Ihnen für die künftige Stundeverspreche, wird es Ihnen schon näher rücken.",
-    "fa": "",
-    "status": "pending"
+    "fa": "به علاوه، آن اصلی که در بالا مطرح شد: این‌که یک ملت از طریق تاریخی مشترک شکل می‌گیرد، و از این تکوین باید یک قلمرو پدید آید، و این‌که هرکس در آن مداخله کند باید دشمن به شمار آید، — تبیین و اثبات این، رسالت خطابه فرونشسته ما، و پاره‌ای از آن است. اما حتی چشم‌انداز زمانه حاضر که آن را برای جلسه بعد به شما وعده می‌دهم، خود این امر را برای شما ملموس‌تر خواهد ساخت.",
+    "status": "ai_draft",
+    "de_normalized": "Das oben hingeworfene Prinzip übrigens: dass ein Volkgebildet werde durch eine gemeinsame Geschichte, und dassaus dieser Bildung sich entwickeln solle ein Reich, und dass,wer da eingreife in dieselbe, als Feind zu betrachten sey, —dies zu erklären und zu belegen ist die Aufgabe unseres ab-gebrochenen Vortrages, ein Teil desselben. Aber selbst dieAnsicht der Gegenwart, die ich Ihnen für die künftige Stundeverspreche, wird es Ihnen schon näher rücken.",
+    "terms_used": [
+      "Princip"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01155",
@@ -19077,8 +19119,13 @@
     "work": "FSW4",
     "edition_ref": "S. 415",
     "de": "Es möchte vorjetzt zweckmässig seyn, die aufgestelltenGrundsätze ganz bestimmt auf unsere Zeit, und auf den Krieg,den wir begonnen haben, anzuwenden, und Sie, so gut ich esverstehe, zur Beurtheilung anzuführen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون شاید مقتضی باشد اصول ارائه‌شده را کاملاً مشخصاً بر زمانه خودمان و بر جنگی که آغاز کرده‌ایم تطبیق دهیم، و شما را تا جایی که در توان من است به داوری رهنمون شوم.",
+    "status": "ai_draft",
+    "de_normalized": "Es möchte vorjetzt zweckmässig seyn, die aufgestelltenGrundsätze ganz bestimmt auf unsere Zeit, und auf den Krieg,den wir begonnen haben, anzuwenden, und Sie, so gut ich esverstehe, zur Beurtheilung anzuführen.",
+    "terms_used": [
+      "Grundsätze"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01156",
