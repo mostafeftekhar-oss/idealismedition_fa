@@ -17768,8 +17768,15 @@
     "work": "FSW4",
     "edition_ref": "S. 389",
     "de": "(Ein sittliches Leben: nicht bloss ein nicht unsittliches, un-gerechtes, lasterhaftes, — diese Neutralität wird noch von denMeisten mit der Sittlichkeit verwechselt, — sondern ein wahr-haft, positiv sittliches, die sittliche Welt, d. h. dasjenige, wasin der Erkenntniss liegt, als schlechthin seynsollend, erschaf-fend und auftragend auf die gegebene Welt, die nur dazu daist. Da muss aber das innere Auge gebildet seyn zum Erse-hen dieses Uebersinnlichen: diese Bildung des Auges aber istdie Wissenschaftslehre.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "(یک زندگی اخلاقی: نه صرفاً زیستی که نااخلاقی، ناعادلانه و رذیلت‌آمیز نباشد — این بی‌طرفی را هنوز بیشتر کسان با اخلاقیاتِ عینی خلط می‌کنند — بلکه زیستی حقیقتاً و ایجاباً اخلاقی، که جهان اخلاقی، یعنی آنچه را در شناخت نهفته است، به‌مثابه آنچه مطلقاً باید-باشد می‌آفریند و بر جهانِ داده‌شده، که صرفاً برای همین کار وجود دارد، بار می‌کند. اما در اینجا دیدهٔ باطن باید برای رویت این امر فراحسی پرورش یافته باشد: و این پرورش دیده، همان آموزهٔ دانش است.)",
+    "status": "ai_reviewed",
+    "de_normalized": "(Ein sittliches Leben: nicht bloss ein nicht unsittliches, un-gerechtes, lasterhaftes, — diese Neutralität wird noch von denMeisten mit der Sittlichkeit verwechselt, — sondern ein wahr-haft, positiv sittliches, die sittliche Welt, d. h. dasjenige, wasin der Erkenntniss liegt, als schlechthin seynsollend, erschaf-fend und auftragend auf die gegebene Welt, die nur dazu daist. Da muss aber das innere Auge gebildet seyn zum Erse-hen dieses Uebersinnlichen: diese Bildung des Auges aber istdie Wissenschaftslehre.)",
+    "terms_used": [
+      "زندگی اخلاقی",
+      "اخلاقیاتِ عینی",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "اصلاح ساختار نحوی بند مربوط به وصف زندگی اخلاقی و تطبیق اصطلاحات."
   },
   {
     "id": "FSW4-p01064",
@@ -17777,8 +17784,14 @@
     "work": "FSW4",
     "edition_ref": "S. 389",
     "de": "Also — absolute Erhebung über die Natur, Leben aus demerkannten rein Geistigen heraus, ist die zum Leben selbst undzum Antriebe desselben gewordene Philosophie oder Wissen-schaftslehre. Diese in der Anwendung heisst eben: im Leben,Wirken und Erschaffen, als eigentliche, die Welt bildendeGrundkraft; sie tritt an die Spitze der Weltgestaltung im ei-gentlichen und höchsten Sinne.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین — فرارفتنِ مطلق از طبیعت، و زیستن از درونِ امرِ شناخته‌شدهٔ محضاً روحی، همانا فلسفه یا آموزهٔ دانشی است که خود به حیات و به انگیزهٔ پیش‌برندهٔ آن بدل گشته است. این [فلسفه] در مقامِ کاربست دقیقاً بدین معناست: در حیات، در منشأ اثر بودن و آفریدن، به‌مثابه نیروی بنیادین و اصیلی که به جهان شکل می‌بخشد؛ این فلسفه در اصیل‌ترین و والاترین معنا در رأسِ صورت‌بخشی به جهان قرار می‌گیرد.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also — absolute Erhebung über die Natur, Leben aus demerkannten rein Geistigen heraus, ist die zum Leben selbst undzum Antriebe desselben gewordene Philosophie oder Wissen-schaftslehre. Diese in der Anwendung heisst eben: im Leben,Wirken und Erschaffen, als eigentliche, die Welt bildendeGrundkraft; sie tritt an die Spitze der Weltgestaltung im ei-gentlichen und höchsten Sinne.",
+    "terms_used": [
+      "روح",
+      "آموزهٔ دانش"
+    ],
+    "review_notes": "روان‌سازی نحو و اصلاح برگردان Antrieb و in der Anwendung."
   },
   {
     "id": "FSW4-p01065",
@@ -17786,8 +17799,13 @@
     "work": "FSW4",
     "edition_ref": "S. 389",
     "de": "Diese angewendete lebt man nur; sie trägt man nicht vorin Reden als in einem neuen Bilde. — Vorträge darum ausder angewendeten Philosophie, dergleichen ich angekündigthabe, gäbe es eigentlich nicht. (Dass vorgetragen wird alsein Mittel, Andere zu dieser beseligenden Ueberzeugung unddem aus ihr erfolgenden Leben zu erwecken, dies kann aller-dings aus dem Standpuncte einer Person ihr geistiges Leben,das ihr aufgetragene Werk seyn. Dies aber gehört eigentlichgar nicht hierher.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "این [فلسفهٔ] کاربسته را تنها می‌زیند؛ آن را در قالب خطابه و چونان تصویری نو تقریر نمی‌کنند. — از این رو، گفتارهایی در باب فلسفهٔ کاربسته، از آن دست که من اعلان کرده‌ام، در اصل وجود نخواهند داشت. (اینکه سخنرانی به‌مثابه وسیله‌ای برای برانگیختنِ دیگران به این ایقانِ سعادت‌بخش و به حیاتی که از آن ناشی می‌شود ایراد گردد، مسلماً می‌تواند از منظرِ یک شخص، حیاتِ روحیِ او و وظیفهٔ محول به وی باشد. اما این امر در اصل اصلاً به اینجا تعلق ندارد.)",
+    "status": "ai_reviewed",
+    "de_normalized": "Diese angewendete lebt man nur; sie trägt man nicht vorin Reden als in einem neuen Bilde. — Vorträge darum ausder angewendeten Philosophie, dergleichen ich angekündigthabe, gäbe es eigentlich nicht. (Dass vorgetragen wird alsein Mittel, Andere zu dieser beseligenden Ueberzeugung unddem aus ihr erfolgenden Leben zu erwecken, dies kann aller-dings aus dem Standpuncte einer Person ihr geistiges Leben,das ihr aufgetragene Werk seyn. Dies aber gehört eigentlichgar nicht hierher.)",
+    "terms_used": [
+      "روح"
+    ],
+    "review_notes": "اصلاح لحن و پیوستگی شرطی/امکانی در جمله دوم و سوم."
   },
   {
     "id": "FSW4-p01066",
@@ -17795,8 +17813,17 @@
     "work": "FSW4",
     "edition_ref": "S. 389",
     "de": "In einem anderen und abgeleiteten Sinne aber müsstendoch Vorträge über das geistige Leben, als die Anwendungder Philosophie, Bilder eines solchen Lebens selbst, auch an-gewendete Philosophie (im Bilde eben, in einer blossen Er- 390 Die Staatslehre, oder 25 kenntniss, die ihr Seyn nicht unmittelbar, wie der Naturbegriff,setzt, sondern nur fordert) genannt werden. Und dies darumwäre der Sinn meiner Ankündigung gewesen. — Die Wissen-schaftslehre wäre von uns als Weisheit, Leiterin des Lebensund Wirkens zu betrachten; — was man sonst auch nennt: prak-tische Philosophie. Und aus diesem Gebiete werden unsere Be-trachtungen allerdings genommen seyn; soviel war auch ange-geben. Die engere Sphäre habe ich jedoch öffentlich unbe-stimmt gelassen, ohnerachtet sie bei mir wohlbestimmt war;weil ich die blosse Neugier nicht anziehen und kein anderesInteresse erregen wollte, als das rein wissenschaftliche ohnealle Beziehung auf den besonderen Gegenstand, — so lange,bis ich in den Vorträgen selbst Gelegenheit gefunden hätte,Sie zu dem nöthigen Ernste zu stimmen, und nur diesen stren-gen Ernst Sie erwarten zu lassen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما در معنایی دیگر و مشتق، گفتارها دربارهٔ حیاتِ روحی، به‌مثابه کاربستِ فلسفه و تصاویری از چنان حیاتی، خود باید فلسفهٔ کاربسته نیز نامیده شوند (دقیقاً در قالب تصویر، در شناختی صِرف، که هستیِ خود را نه بی‌واسطه، نظیر مفهوم طبیعت، وضع می‌کند، بلکه صرفاً آن را مطالبه می‌نماید). و بنابراین، معنای اعلان من همین بوده است. — آموزهٔ دانش را باید از نظرگاهِ خود چونان حکمت و راهنمای حیات و عمل بنگریم؛ — یعنی آنچه به‌طور معمول فلسفهٔ عملی نیز نامیده می‌شود. و تأملاتِ ما مسلماً از همین قلمرو برگرفته خواهند شد؛ تا بدین‌جا نیز پیش‌تر بیان شده بود. با این حال، من حوزهٔ محدودتر را علناً نامتعین گذاشتم، هرچند نزدِ خودِ من کاملاً متعین بود؛ زیرا نمی‌خواستم کنجکاویِ صِرف را جلب کنم و هیچ علاقه‌ای جز علاقهٔ محضاً علمی و فارغ از هرگونه ارتباط با موضوع خاص برانگیزم، — تا آن زمان که در خودِ گفتارها مجالی می‌یافتم تا شما را به جدیّتِ لازم برانگیزم و کاری کنم که تنها در انتظارِ این جدیتِ اکید باشید.",
+    "status": "ai_reviewed",
+    "de_normalized": "In einem anderen und abgeleiteten Sinne aber müsstendoch Vorträge über das geistige Leben, als die Anwendungder Philosophie, Bilder eines solchen Lebens selbst, auch an-gewendete Philosophie (im Bilde eben, in einer bloßen Er- 390 Die Staatslehre, oder 25 kenntniss, die ihr Sein nicht unmittelbar, wie der Naturbegriff,setzt, sondern nur fordert) genannt werden. Und dies darumwäre der Sinn meiner Ankündigung gewesen. — Die Wissen-schaftslehre wäre von uns als Weisheit, Leiterin des Lebensund Wirkens zu betrachten; — was man sonst auch nennt: prak-tische Philosophie. Und aus diesem Gebiete werden unsere Be-trachtungen allerdings genommen seyn; soviel war auch ange-geben. Die engere Sphäre habe ich jedoch öffentlich unbe-stimmt gelassen, ohnerachtet sie bei mir wohlbestimmt war;weil ich die blosse Neugier nicht anziehen und kein anderesInteresse erregen wollte, als das rein wissenschaftliche ohnealle Beziehung auf den besonderen Gegenstand, — so lange,bis ich in den Vorträgen selbst Gelegenheit gefunden hätte,Sie zu dem nöthigen Ernste zu stimmen, und nur diesen stren-gen Ernst Sie erwarten zu lassen.",
+    "terms_used": [
+      "روح",
+      "مفهوم",
+      "هستی",
+      "آموزهٔ دانش",
+      "تعیّن"
+    ],
+    "review_notes": "اصلاح معادل Gegenstand در این بافتار به موضوع و روان‌سازی نحو."
   },
   {
     "id": "FSW4-p01067",
@@ -17804,8 +17831,14 @@
     "work": "FSW4",
     "edition_ref": "S. 390",
     "de": "Der besondere Gegenstand dieser Vorlesungen wird mirnemlich durch strenge Nothwendigkeit vorgeschrieben auf fol-gende Weise. Wenn ich wirklich den soeben beschriebenenund abgeleiteten Gegenstand ganz und durchgeführt abhandelnwollte, oder in diesem Zeitraume es könnte, nemlich die voll-ständige Beschreibung des Lebens im Geiste liefern, so müssteich dieser Beschreibung durchaus vorausschicken und an ihreSpitze stellen: die Untersuchung über die äusserlichen Bedin-gungen dieses durchaus freien und geistigen Lebens; die Ab-schilderung eines vorauszugebenden Weltzustandes, falls es zuder geforderten sittlichen Freiheit im Allgemeinen kommen solle.— Da ich nun vollenden freilich nicht kann, aber anheben will,so muss ich da anheben, wo der natürliche Anfang liegt: ichmuss jene Untersuchung, als die des vorbereitenden Abschnit-tes liefern; und dies ist denn eigentlich mein Vorhaben mitdiesen Vorlesungen: die äusseren, in der gegebenen Welt lie-genden Bedingungen der sittlichen Freiheit darzustellen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "موضوع خاصِ این درس‌گفتارها دقیقاً به واسطهٔ ضرورتی اکید بدین شیوه بر من معین می‌شود: اگر من واقعاً می‌خواستم، یا در این برهه از زمان می‌توانستم، به موضوع مشتق و پیش‌گفته به گونه‌ای تام و پیگیر بپردازم، یعنی توصیف کاملی از حیات در روح را ارائه دهم، ناگزیر می‌بایست این بررسی را پیشاپیشِ چنان توصیفی قرار دهم و آن را در صدر بنشانم: بررسیِ شرایط بیرونیِ این حیاتِ یکسره آزاد و روحی؛ ترسیمِ وضعیتِ پیشینیِ جهان، در صورتی که قرار باشد آزادیِ اخلاقیِ مطالبه‌شده در هیئتِ کلی‌اش حاصل آید. — حال، از آنجا که مسلماً نمی‌توانم کار را به پایان برسانم، اما می‌خواهم آن را آغاز کنم، باید از همان‌جایی آغاز کنم که آغازگاهِ طبیعی در آن نهفته است: باید آن بررسی را به‌مثابه بخشِ مقدماتی ارائه دهم؛ و قصدِ واقعیِ من از این درس‌گفتارها همانا این است: بازنماییِ شرایطِ بیرونیِ آزادیِ اخلاقی که در جهانِ داده‌شده جای دارند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Der besondere Gegenstand dieser Vorlesungen wird mirnemlich durch strenge Nothwendigkeit vorgeschrieben auf fol-gende Weise. Wenn ich wirklich den soeben beschriebenenund abgeleiteten Gegenstand ganz und durchgeführt abhandelnwollte, oder in diesem Zeitraume es könnte, nemlich die voll-ständige Beschreibung des Lebens im Geiste liefern, so müssteich dieser Beschreibung durchaus vorausschicken und an ihreSpitze stellen: die Untersuchung über die äußerlichen Bedin-gungen dieses durchaus freien und geistigen Lebens; die Ab-schilderung eines vorauszugebenden Weltzustandes, falls es zuder geforderten sittlichen Freiheit im Allgemeinen kommen solle.— Da ich nun vollenden freilich nicht kann, aber anheben will,so muss ich da anheben, wo der natürliche Anfang liegt: ichmuss jene Untersuchung, als die des vorbereitenden Abschnit-tes liefern; und dies ist denn eigentlich mein Vorhaben mitdiesen Vorlesungen: die äusseren, in der gegebenen Welt lie-genden Bedingungen der sittlichen Freiheit darzustellen.",
+    "terms_used": [
+      "روح",
+      "آزادی"
+    ],
+    "review_notes": "دقت‌بخشی به واژگان و برگردان Gegenstand به موضوع درس‌گفتار."
   },
   {
     "id": "FSW4-p01068",
@@ -17813,8 +17846,16 @@
     "work": "FSW4",
     "edition_ref": "S. 390",
     "de": "Fassen wir nochmals scharf jenen Begriff. Der Wille istdas absolut schöpferische Princip der wahren Welt: diese —seine Producte und Effecte. Dieser hat seinen gegebenen In-halt, sein anzustrebendes Ziel in dem Sittengesetze: in diesemliegen die Effecte vorgebildet; aber diese Effecte sind Fort- bestimmungen in der vorausgegebenen Sinnenwelt. — Nunfragt sich: Ist diese in jeder Rücksicht geschickt den Abdruckeines freien und geistigen Willens aufzunehmen? Oder wiemüsste sie seyn, falls sie dies nicht schlechthin wäre, und wiemüsste sie in diesem Falle erst dazu gemacht werden? — Alsoauf die umgebende Welt, als Sphäre des freien Handelns, alsoin gewisser Beziehung auf die Natur, und zwar in Rücksichtauf ihre Passlichkeit für freies sittliches Wirken, hätten wirdie Betrachtung zu richten. Dies im Allgemeinen der Ort derUntersuchung.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بیایید بار دیگر آن مفهوم را به‌دقت در نظر آوریم. ارادهْ اصلِ مطلقاً آفرینندهٔ جهان راستین است: این جهان — فرآورده‌ها و معلول‌های آن است. این اراده، محتوای داده‌شده و غایتِ مطلوبِ خود را در قانون اخلاقی دارد: در این قانون، معلول‌ها از پیش صورت‌بندی شده‌اند؛ اما این معلول‌ها، تعین‌بخشی‌های بعدی در جهانِ حسیِ از‌پیش‌داده‌شده هستند. — حال این پرسش پیش می‌آید: آیا این جهان از هر جهت مستعد است تا نقشِ اراده‌ای آزاد و روحی را بپذیرد؟ یا اینکه اگر مطلقاً چنین نباشد، چگونه باید باشد، و در این صورت، چگونه باید ابتدا برای این کار مهیا گردد؟ — از این رو، ما باید توجه خود را به جهان پیرامون، به‌مثابه قلمروِ کنشِ آزاد، یعنی از جهتی معین به طبیعت معطوف کنیم، و آن هم با توجه به درخور بودنِ آن برای اثرگذاریِ آزاد و اخلاقی. این است به‌طور کلی جایگاهِ این بررسی.",
+    "status": "ai_reviewed",
+    "de_normalized": "Fassen wir nochmals scharf jenen Begriff. Der Wille istdas absolut schöpferische Prinzip der wahren Welt: diese —seine Producte und Effecte. Dieser hat seinen gegebenen In-halt, sein anzustrebendes Ziel in dem Sittengesetze: in diesemliegen die Effecte vorgebildet; aber diese Effecte sind Fort- bestimmungen in der vorausgegebenen Sinnenwelt. — Nunfragt sich: Ist diese in jeder Rücksicht geschickt den Abdruckeines freien und geistigen Willens aufzunehmen? Oder wiemüsste sie seyn, falls sie dies nicht schlechthin wäre, und wiemüsste sie in diesem Falle erst dazu gemacht werden? — Alsoauf die umgebende Welt, als Sphäre des freien Handelns, alsoin gewisser Beziehung auf die Natur, und zwar in Rücksichtauf ihre Passlichkeit für freies sittliches Wirken, hätten wirdie Betrachtung zu richten. Dies im Allgemeinen der Ort derUntersuchung.",
+    "terms_used": [
+      "مفهوم",
+      "تعین‌بخشی",
+      "آزادی",
+      "روح"
+    ],
+    "review_notes": "اصلاح معادل Fortbestimmungen و روان‌سازی جملات پایانی."
   },
   {
     "id": "FSW4-p01069",
@@ -17822,8 +17863,13 @@
     "work": "FSW4",
     "edition_ref": "S. 391",
     "de": "Zuvörderst nun: diese Untersuchung, ohnerachtet sie nachdem Bisherigen erschien als vorläufige für die angewendetePhilosophie, ist doch auch ein Theil derselben. Denn falls dieWelt in ihrem gegebenen Zustande allerdings sich nicht fürjenes Wirken tauglich fände, so ist es die allererste und der-malen allein in der Zeitordnung liegende Forderung des Sitten-gesetzes, dass ihr die taugliche Gestalt gegeben werde. Diesdarum ist selbst die erste Anforderung an den sittlichen Willen:wir lehren sonach die nächste Sittenlehre der Zeit. — Sovielim Allgemeinen. Jetzt näher zur Sache:",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون نخست این نکته: این بررسی، با وجودِ اینکه بنا بر آنچه تاکنون گفته شد به‌مثابه بررسی‌ای مقدماتی برای فلسفهٔ کاربسته به نظر می‌رسید، با این حال خود بخشی از آن نیز هست. زیرا اگر جهان در وضعیتِ داده‌شده‌اش فی‌الواقع خود را برای آن تأثیرگذاری مناسب نیابد، پس نخستین و در حال حاضر تنها مطالبهٔ قانون اخلاقی در نظمِ زمانی این است که صورتی شایسته به آن داده شود. از این رو، این امر خود نخستین مطالبه از ارادهٔ اخلاقی است: بنابراین، ما بی‌واسطه‌ترین آموزهٔ اخلاق برای زمانهٔ حاضر را آموزش می‌دهیم. — این مقدار به‌طور کلی. اکنون نزدیک‌تر به خودِ موضوع بپردازیم:",
+    "status": "ai_reviewed",
+    "de_normalized": "Zuvörderst nun: diese Untersuchung, ohnerachtet sie nachdem Bisherigen erschien als vorläufige für die angewendetePhilosophie, ist doch auch ein Teil derselben. Denn falls dieWelt in ihrem gegebenen Zustande allerdings sich nicht fürjenes Wirken tauglich fände, so ist es die allererste und der-malen allein in der Zeitordnung liegende Forderung des Sitten-gesetzes, dass ihr die taugliche Gestalt gegeben werde. Diesdarum ist selbst die erste Anforderung an den sittlichen Willen:wir lehren sonach die nächste Sittenlehre der Zeit. — Sovielim Allgemeinen. Jetzt näher zur Sache:",
+    "terms_used": [
+      "آموزهٔ اخلاق"
+    ],
+    "review_notes": "تأیید شد؛ تثبیت اصطلاح آموزهٔ اخلاق و روانی متن."
   },
   {
     "id": "FSW4-p01070",
