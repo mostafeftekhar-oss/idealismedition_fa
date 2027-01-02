@@ -18659,8 +18659,14 @@
     "work": "FSW4",
     "edition_ref": "S. 407",
     "de": "Selbst wohlmeinende Freunde des Fürsten werden so han-deln: es schadet ihm nichts, es hilft sogar; der Unwille desSiegers muss durch Widerstand nicht gereizt werden; ist nurder Kampf bald vorüber, so erfolgt ein, von jenen Barbarenfreilich schmählich genannter, Friede, wo die Länder, das ist,der Lohn getheilt, der Besiegte zu Dienstleistungen für dieübrigen Eroberungspläne verbunden, durch Besetzung der Fe-stungen seine Treue dem Sieger gesichert wird. Die Eigen-thümer haben nichts verloren, wenn sie dem neuen Herrnzahlen, was dem alten, und nun fürs Uebrige sicher sind; dar-auf allein kommt es ja an. Selbst der besiegte Herrscher hatnichts verloren: zu leben wird er ja noch immer behalten;was hat er denn in diesem Zusammenhange der Ansicht mehrzu begehren? So, — wenn der Sieger das Eigenthum derUnbewaffneten wirklich sichert, nicht seinen Söldnern Raub und Gewaltthätigkeit erlaubt; wenn er das Gewerbe wirklichfrei lässt, und nicht etwa eine Handelssperre einführt; wenner den Unterschied zwischen Cantonfreiheit und Cantonpflich-tigen, die Grundfeste der Verfassung in diesen Begriffen, ste-hen lässt, und nicht etwa die Conscription einführt; wenn erfür ein Billiges regiert, und nicht etwa unmässige Forderungenmacht. In der Regel wird dies alles vorausgesetzt nach derbisherigen Analogie, und beim Beginn und während der Füh-rung des Krieges nicht bezweifelt. Es wird ja doch auszuhal-ten seyn, der Feind wird schon Mannszucht halten, es ist diessein eigener Vortheil, und dergleichen: mit solchen Wortentrösten sich die Feigen unter einander. Findet sich hinterher,dass er das Zweite, nicht das Erste thut, nun dann zieht ersich freilich allgemeinen Hass zu: er hat das, warum es alleinder Mühe werth ist zu leben, das Eigenthum und das Lebenselbst angegriffen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حتی دوستانِ خیرخواهِ شهریار نیز بدین‌گونه عمل خواهند کرد: این کار گزندی به او نمی‌زند، حتی یاری‌رسان است؛ خشمِ فاتح نباید با مقاومت برانگیخته شود؛ فقط اگر نبرد زود به پایان رسد، آنگاه صلحی رخ می‌دهد — هرچند از سوی آن بربرها بی‌شرمانه نامیده شود — که در آن، سرزمین‌ها، یعنی پاداش، تقسیم می‌شود، مغلوب به خدمت‌گزاری برای سایرِ نقشه‌های کشورگشایی متعهد می‌گردد، و وفاداری‌اش به فاتح از طریق اشغالِ دژها تضمین می‌شود. مالکان چیزی از دست نداده‌اند اگر همان‌چه را به اربابِ پیشین می‌دادند به اربابِ جدید بپردازند، و اکنون در خصوصِ مابقیِ امور در امان باشند؛ زیرا تنها نکته‌ی مهم همین است. حتی فرمانروای مغلوب نیز چیزی از دست نداده است: زندگی کردن را که هنوز برای خود حفظ خواهد کرد؛ او در این پیوندگاهِ دیدگاه دیگر چه تمنایی می‌تواند داشته باشد؟ چنین است — اگر فاتح واقعاً مالکیتِ نامسلحان را ایمن دارد، و غارت و تعدی را به مزدورانش روا ندارد؛ اگر پیشه و کسب‌وکار را واقعاً آزاد بگذارد، و احیاناً انسدادِ تجاری برپا نکند؛ اگر تمایزِ میانِ معاف‌شدگانِ کانتونی و مکلفانِ کانتونی را، یعنی شالوده‌ی قانون اساسی در این مفاهیم را، به قوت خود باقی گذارد، و احیاناً نظامِ خدمتِ اجباری را برقرار نسازد؛ اگر بر پایه‌ی انصاف حکومت کند، و احیاناً مطالباتِ گزاف پیش نکشد. به‌طور قاعده، تمامی این‌ها بر پایه‌ی قیاس با گذشته پیش‌فرض گرفته می‌شود، و در آغاز و طیِ پیشبردِ جنگ در آن تردید نمی‌شود. بالاخره باید بتوان تاب آورد، دشمن انضباطِ نظامی را حفظ خواهد کرد، این به نفعِ خود اوست، و نظایرِ آن: بزدلان با چنین سخنانی به یکدیگر دلداری می‌دهند. اگر پس از آن آشکار شود که او نه کارِ نخست، بلکه کارِ دوم را انجام می‌دهد، آنگاه مسلماً نفرتِ همگانی را متوجه خود می‌سازد: او به آنچه زندگی صرفاً به خاطر آن ارزش زیستن دارد، یعنی به مالکیت و خودِ زندگی، تعدی کرده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Selbst wohlmeinende Freunde des Fürsten werden so han-deln: es schadet ihm nichts, es hilft sogar; der Unwille desSiegers muss durch Widerstand nicht gereizt werden; ist nurder Kampf bald vorüber, so erfolgt ein, von jenen Barbarenfreilich schmählich genannter, Friede, wo die Länder, das ist,der Lohn getheilt, der Besiegte zu Dienstleistungen für dieübrigen Eroberungspläne verbunden, durch Besetzung der Fe-stungen seine Treue dem Sieger gesichert wird. Die Eigen-thümer haben nichts verloren, wenn sie dem neuen Herrnzahlen, was dem alten, und nun fürs Uebrige sicher sind; dar-auf allein kommt es ja an. Selbst der besiegte Herrscher hatnichts verloren: zu leben wird er ja noch immer behalten;was hat er denn in diesem Zusammenhange der Ansicht mehrzu begehren? So, — wenn der Sieger das Eigenthum derUnbewaffneten wirklich sichert, nicht seinen Söldnern Raub und Gewaltthätigkeit erlaubt; wenn er das Gewerbe wirklichfrei lässt, und nicht etwa eine Handelssperre einführt; wenner den Unterschied zwischen Cantonfreiheit und Cantonpflich-tigen, die Grundfeste der Verfassung in diesen Begriffen, ste-hen lässt, und nicht etwa die Conscription einführt; wenn erfür ein Billiges regiert, und nicht etwa unmässige Forderungenmacht. In der Regel wird dies alles vorausgesetzt nach derbisherigen Analogie, und beim Beginn und während der Füh-rung des Krieges nicht bezweifelt. Es wird ja doch auszuhal-ten seyn, der Feind wird schon Mannszucht halten, es ist diessein eigener Vortheil, und dergleichen: mit solchen Wortentrösten sich die Feigen unter einander. Findet sich hinterher,dass er das Zweite, nicht das Erste thut, nun dann zieht ersich freilich allgemeinen Hass zu: er hat das, warum es alleinder Mühe werth ist zu leben, das Eigenthum und das Lebenselbst angegriffen.",
+    "terms_used": [
+      "تمایز",
+      "مفهوم"
+    ],
+    "review_notes": "تأیید شد؛ دقت در برگردان اصطلاحات تمایز (Unterschied) و مفاهیم (Begriffen) و روانی لحن حفظ شده است."
   },
   {
     "id": "FSW4-p01125",
@@ -18668,8 +18674,16 @@
     "work": "FSW4",
     "edition_ref": "S. 408",
     "de": "Allgemeine Bemerkung. So oft man aus den Grundsätzen,welche die Mehrzahl der Menschen in der That hat, folgerechtfortschliesst, und ihnen darlegt, wie demnach ihr Leben noth-wendig seyn müsse; so erregt man allemal Hass, Widerspruch,und die allerdings durch Thatsachen zu belegende Behauptung:So schlimm sind wir nicht, wie du uns machst, wenigstensnicht Alle und nicht immer. Sie haben, wie gesagt, Recht,und dies geht so zu. Ihr Leben ist bei weitem nicht durch-gängig durch Grundsätze und klares Bewusstseyn bestimmt,sondern durch dunkle Antriebe aus der instinctartig wirkendenund in sonderbare Hüllen gekleideten Vernunft, dergleichensie, wenn sie es an sich bemerken, Vorurtheile einer finsternVorwelt nennen, — und Recht hätten, falls sie nur die Ver-nunft in einer anderen Gestalt an sich bringen könnten. DieTheile ihres Lebens, durch die letztere bestimmt, fallen andersaus, als sie ihren Grundsätzen zufolge ausfallen würden: darinsind sie unserer Schilderung nicht ähnlich. Sie sprechen dar-um an die Wohlthat der Inconsequenz, und diese wollenwir ihnen denn auch für die gegenwärtige Beschreibung vor-behalten.",
-    "fa": "",
-    "status": "pending"
+    "fa": "ملاحظه‌ی کلی. هر بار که آدمی از اصول بنیادینی که اکثریتِ انسان‌ها در واقع بدان‌ها باور دارند، به نحوی پیگیر نتیجه‌گیری کند و به آنان نشان دهد که زندگی‌شان بر این اساس چگونه ضرورتاً باید باشد؛ همواره نفرت، مخالفت و این ادعا را برمی‌انگیزد که البته با امور واقع مستدل می‌شود: «ما آن‌گونه که تو ما را ترسیم می‌کنی بد نیستیم، دست‌کم نه همه‌ی ما و نه همیشه.» همان‌طور که گفته شد، حق با آن‌هاست و این امر بدین‌گونه پیش می‌رود: زندگیِ آنان به هیچ وجه سراسر بر اساسِ اصولِ بنیادین و آگاهیِ روشن تعیین نمی‌شود، بلکه به‌واسطه‌ی انگیزه‌های تاریکِ ناشی از عقلی تعیین می‌گردد که به‌شیوه‌ی غریزی عمل می‌کند و در پوشش‌هایی غریب ملبس است، همان چیزهایی که چون در خویشتن ملاحظه می‌کنند، پیش‌داوری‌های دنیای تاریکِ باستان می‌نامند — و اگر می‌توانستند عقل را در هیئتی دیگر از آنِ خود سازند، حق با آن‌ها می‌بود. بخش‌هایی از زندگیِ آنان که توسط این عقل تعیین می‌شود، متفاوت از آن چیزی از کار درمی‌آید که بر طبقِ اصولِ بنیادینِ آنان از کار درمی‌آمد: در آن بخش‌ها، آنان شبیه به توصیفِ ما نیستند. بنابراین، آنان مدعی برکتِ ناسازگاری می‌شوند، و ما نیز می‌خواهیم این را برای توصیفِ حاضر به آنان واگذاریم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Allgemeine Bemerkung. So oft man aus den Grundsätzen,welche die Mehrzahl der Menschen in der That hat, folgerechtfortschliesst, und ihnen darlegt, wie demnach ihr Leben noth-wendig seyn müsse; so erregt man allemal Hass, Widerspruch,und die allerdings durch Tatsachen zu belegende Behauptung:So schlimm sind wir nicht, wie du uns machst, wenigstensnicht Alle und nicht immer. Sie haben, wie gesagt, Recht,und dies geht so zu. Ihr Leben ist bei weitem nicht durch-gängig durch Grundsätze und klares Bewusstsein bestimmt,sondern durch dunkle Antriebe aus der instinctartig wirkendenund in sonderbare Hüllen gekleideten Vernunft, dergleichensie, wenn sie es an sich bemerken, Vorurtheile einer finsternVorwelt nennen, — und Recht hätten, falls sie nur die Ver-nunft in einer anderen Gestalt an sich bringen könnten. DieTeile ihres Lebens, durch die letztere bestimmt, fallen andersaus, als sie ihren Grundsätzen zufolge ausfallen würden: darinsind sie unserer Schilderung nicht ähnlich. Sie sprechen dar-um an die Wohlthat der Inconsequenz, und diese wollenwir ihnen denn auch für die gegenwärtige Beschreibung vor-behalten.",
+    "terms_used": [
+      "امر واقع",
+      "حق",
+      "آگاهی",
+      "عقل"
+    ],
+    "review_notes": "اصلاح عبارت «an sich bringen» به «از آنِ خود سازند» و برگردان دقیق‌تر «ansprechen an» به «مدعی ... می‌شوند»."
   },
   {
     "id": "FSW4-p01126",
@@ -18677,8 +18691,14 @@
     "work": "FSW4",
     "edition_ref": "S. 408",
     "de": "Was aus ihren Grundsätzen mit Klarheit folgt, das ist so, wie beschrieben: und je klarer der Einzelne, desto ähnlicher,daher in der Regel je vornehmer und je älter der Mensch, de-sto schlechter: das Gute noch bei Gemeinen und Jüngeren.Daher auch eine andere Erscheinung: Man hat bemerkt, dassin den Tagen der Noth, der Verlegenheit und der Verwirrungdie Menschen weit schlechter sind als gewöhnlich: den Grunddieser Erscheinung glaube ich angeben zu können. In gutenZeiten denken sie weniger an sich, und lassen sich gehen; daleitet der Instinct, die wohlwollenden gesellschaftlichen Ele-mente. In der Noth besinnen sie sich, gehen in sich, werdenbedachtsam; ihre Besinnung kann aber ihnen nichts anderesdarstellen als die Grundsätze des allgemeinsten Eigennutzes,weil darauf einzig Zeit ihres Lebens ihr Sinnen gegangen ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "آنچه با وضوح از اصول بنیادینِ آنان ناشی می‌شود، همان است که توصیف شد: و هرچه فرد روشن‌اندیش‌تر باشد، به آن شبیه‌تر است، از این‌رو به‌طور قاعده هرچه انسان شریف‌تر [از طبقاتِ فرادست] و سالخورده‌تر باشد، به همان نسبت بدتر است: خیر هنوز در نزدِ عامه و جوان‌ترها یافت می‌شود. از این‌رو پدیدارِ دیگری نیز روی می‌نماید: مشاهده شده است که در روزگارِ تنگی، تنگنا و سردرگمی، انسان‌ها به‌مراتب بدتر از حد معمول‌اند؛ من بر آنم که می‌توانم بنیادِ این پدیدار را نشان دهم. در روزگارانِ خوش، آنان کمتر به خویشتن می‌اندیشند و عنانِ خود را رها می‌کنند؛ در آن هنگام غریزه و عناصرِ خیرخواهانه‌ی اجتماعی راهبرند. در تنگی و محنت، به خود می‌آیند، در خود فرومی‌روند، و سنجش‌گر می‌شوند؛ لیکن بازاندیشی‌شان نمی‌تواند چیزی جز اصول بنیادینِ عام‌ترین نفع‌پرستی را به آنان بنمایاند، زیرا در درازای عمرشان اندیشه‌شان تنها معطوف به آن بوده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Was aus ihren Grundsätzen mit Klarheit folgt, das ist so, wie beschrieben: und je klarer der Einzelne, desto ähnlicher,daher in der Regel je vornehmer und je älter der Mensch, de-sto schlechter: das Gute noch bei Gemeinen und Jüngeren.Daher auch eine andere Erscheinung: Man hat bemerkt, dassin den Tagen der Noth, der Verlegenheit und der Verwirrungdie Menschen weit schlechter sind als gewöhnlich: den Grunddieser Erscheinung glaube ich angeben zu können. In gutenZeiten denken sie weniger an sich, und lassen sich gehen; daleitet der Instinct, die wohlwollenden gesellschaftlichen Ele-mente. In der Noth besinnen sie sich, gehen in sich, werdenbedachtsam; ihre Besinnung kann aber ihnen nichts anderesdarstellen als die Grundsätze des allgemeinsten Eigennutzes,weil darauf einzig Zeit ihres Lebens ihr Sinnen gegangen ist.",
+    "terms_used": [
+      "پدیدار",
+      "بنیادِ هستی"
+    ],
+    "review_notes": "تأیید شد؛ کاربرد اصطلاحات بنیاد (Grund) و پدیدار (Erscheinung) مطابق واژه‌نامه است."
   },
   {
     "id": "FSW4-p01127",
@@ -18686,8 +18706,11 @@
     "work": "FSW4",
     "edition_ref": "S. 409",
     "de": "Dies die Eine Art der Ansicht des Lebens, darum desStaates, darum des Krieges.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این بود یک شیوه از نگرش به زندگی، و از این‌رو به دولت، و از این‌رو به جنگ.",
+    "status": "ai_reviewed",
+    "de_normalized": "Dies die Eine Art der Ansicht des Lebens, darum desStaates, darum des Krieges.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01128",
@@ -18695,8 +18718,13 @@
     "work": "FSW4",
     "edition_ref": "S. 409",
     "de": "1) In der wahren Ansicht geht die Erkenntniss über dieWahrnehmung des Lebens, schlechthin über alles erscheinendeund zeitliche Leben hinaus auf das, was in allem Leben er-scheint, und erscheinen soll, auf die sittliche Aufgabe — dasBild Gottes. — Hierzu das Leben blosses Mittel.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) در نگرشِ راستین، شناخت فراتر از ادراکِ حسیِ زندگی، و مطلقاً فراتر از هرگونه زندگیِ پدیدار شونده و زمانی، به‌سوی آن چیزی پیش می‌رود که در سراسر زندگی پدیدار می‌شود و باید پدیدار شود، به‌سوی تکلیفِ اخلاقی — تصویرِ خداوند. — در برابرِ این، زندگی صرفاً یک ابزار است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) In der wahren Ansicht geht die Erkenntniss über dieWahrnehmung des Lebens, schlechthin über alles erscheinendeund zeitliche Leben hinaus auf das, was in allem Leben er-scheint, und erscheinen soll, auf die sittliche Aufgabe — dasBild Gottes. — Hierzu das Leben blosses Mittel.",
+    "terms_used": [
+      "پدیدار"
+    ],
+    "review_notes": "حذف واژه زائد «عینی» از برابر «sittliche Aufgabe» به منظور رعایت دقت متنی."
   },
   {
     "id": "FSW4-p01129",
@@ -18704,8 +18732,15 @@
     "work": "FSW4",
     "edition_ref": "S. 409",
     "de": "2) Jene Aufgabe ist schlechthin unendlich, ewig, nie er-reichbar; das Leben ist darum auch unendlich, ewig, nie zuvollenden, zu erschöpfen, zu zerstören, ebensowenig als seinZweck: er ist ewig und über alle Zeit erhaben; demnach nichtzu erhalten, nicht zu gefährden, sondern eben schlechthin, undohne alles Zuthun der Freiheit. Die Zeit und das in ihr lie-gende und durch sie ablaufende Leben ist selbst nur die Er-scheinung des Lebens über aller Zeit. — Eine Form und Ge-staltung desselben kann aufhören: das Leben selbst nimmer.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) آن تکلیف مطلقاً نامتناهی، ازلی و ابدی، و هرگز دست‌نیافتنی است؛ از این‌رو زندگی نیز نامتناهی، ازلی و ابدی، و هرگز پایان‌ناپذیر، تمام‌ناشدنی و نابودناشدنی است، درست همانندِ غایتش: این غایت، جاودان و برتر از هر زمان است؛ بنابراین، نه قابلِ حفظ کردن است و نه به خطر انداختنی، بلکه صرفاً مطلقاً هست، و آن هم بدونِ هیچ‌گونه مداخله‌ی آزادی. زمان و زندگیِ نهفته در آن و سپری‌شونده از طریقِ آن، خود صرفاً پدیدارِ زندگیِ فراتر از هر زمان است. — یک صورت و هیئت‌یابیِ آن می‌تواند پایان پذیرد: خودِ زندگی هرگز.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Jene Aufgabe ist schlechthin unendlich, ewig, nie er-reichbar; das Leben ist darum auch unendlich, ewig, nie zuvollenden, zu erschöpfen, zu zerstören, ebensowenig als seinZweck: er ist ewig und über alle Zeit erhaben; demnach nichtzu erhalten, nicht zu gefährden, sondern eben schlechthin, undohne alles Zuthun der Freiheit. Die Zeit und das in ihr lie-gende und durch sie ablaufende Leben ist selbst nur die Er-scheinung des Lebens über aller Zeit. — Eine Form und Ge-staltung desselben kann aufhören: das Leben selbst nimmer.",
+    "terms_used": [
+      "آزادی",
+      "پدیدار",
+      "صورت"
+    ],
+    "review_notes": "تأیید شد؛ کاربرد صورت (Form)، آزادی (Freiheit) و پدیدار (Erscheinung) منطبق بر واژه‌نامه مرجع است."
   },
   {
     "id": "FSW4-p01130",
@@ -18713,8 +18748,13 @@
     "work": "FSW4",
     "edition_ref": "S. 409",
     "de": "3) Das Leben der Individuen gehört nicht unter die Zeit-erscheinungen, sondern ist schlechthin ewig, wie das Lebenselbst. Wer da lebt, wahrhaftig lebt, im ewigen Zwecke, derkann niemals sterben: denn das Leben selbst ist schlechthinunsterblich,",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) زندگیِ افراد در زمره‌ی پدیدارهای زمانی جای ندارد، بلکه همچون خودِ زندگی مطلقاً جاودان است. آن‌کس که می‌زید، به‌راستی می‌زید، در غایتِ جاودان، هرگز نمی‌تواند بمیرد: زیرا خودِ زندگی مطلقاً نامیراست،",
+    "status": "ai_reviewed",
+    "de_normalized": "3) Das Leben der Individuen gehört nicht unter die Zeit-erscheinungen, sondern ist schlechthin ewig, wie das Lebenselbst. Wer da lebt, wahrhaftig lebt, im ewigen Zwecke, derkann niemals sterben: denn das Leben selbst ist schlechthinunsterblich,",
+    "terms_used": [
+      "پدیدار"
+    ],
+    "review_notes": "تأیید شد؛ انطباق کامل با واژه‌نامه (پدیدار برای Erscheinung)."
   },
   {
     "id": "FSW4-p01131",
@@ -18722,8 +18762,14 @@
     "work": "FSW4",
     "edition_ref": "S. 410",
     "de": "Also: das Leben und seine Erhaltung kann in dieser An-sicht nie Zweck seyn, sondern es ist nur Mittel; durch seinenZweck aber, als Erscheinung desselben ist es schlechthin alsewig gesetzt ohne alles Zuthun einer Freiheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین: در این نگرش، زندگی و حفظِ آن هرگز نمی‌تواند غایت باشد، بلکه صرفاً وسیله است؛ اما به‌واسطه‌ی غایتش، به‌مثابه‌ی پدیدارِ آن، بدونِ هیچ‌گونه مداخله‌ی یک آزادی، مطلقاً جاودان وضع شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Also: das Leben und seine Erhaltung kann in dieser An-sicht nie Zweck seyn, sondern es ist nur Mittel; durch seinenZweck aber, als Erscheinung desselben ist es schlechthin alsewig gesetzt ohne alles Zuthun einer Freiheit.",
+    "terms_used": [
+      "پدیدار",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01132",
@@ -18731,8 +18777,14 @@
     "work": "FSW4",
     "edition_ref": "S. 410",
     "de": "4) Weiter: die nothwendige Beschaffenheit des Lebens,falls es seyn soll Mittel für seinen Zweck, ist die: dass es freisey, dass es absolut selbstständig und aus sich selbst sich be-stimme, ohne allen äusseren Antrieb oder Zwang. Diese Frei-heit aber ist nicht gesetzt schlechtweg, sowie die Ewigkeit desLebens; sie kann gestört werden, und zwar durch die Freiheitder Anderen. Sie zu erhalten ist darum der erste der Freiheiteines Jeden selbst aufgegebene Zweck.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۴) وانگهی: خصلتِ ضروریِ زندگی، در صورتی که قرار باشد وسیله‌ای برای غایتِ خویش باشد، این است: که آزاد باشد، مطلقاً مستقل باشد و خود از خویشتن خود را تعین بخشد، بدون هرگونه محرک یا اجبارِ بیرونی. اما این آزادی، بر خلاف جاودانگیِ زندگی، صرفاً نهاده نشده است؛ این آزادی می‌تواند مختل گردد، و آن هم به‌واسطه‌ی آزادیِ دیگران. از این رو، حفظِ آن نخستین غایتی است که به عهده‌ی آزادیِ خودِ هر فرد نهاده شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "4) Weiter: die nothwendige Beschaffenheit des Lebens,falls es seyn soll Mittel für seinen Zweck, ist die: dass es freisey, dass es absolut selbstständig und aus sich selbst sich be-stimme, ohne allen äusseren Antrieb oder Zwang. Diese Frei-heit aber ist nicht gesetzt schlechtweg, sowie die Ewigkeit desLebens; sie kann gestört werden, und zwar durch die Freiheitder Anderen. Sie zu erhalten ist darum der erste der Freiheiteines Jeden selbst aufgegebene Zweck.",
+    "terms_used": [
+      "نهادن",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح واژه gesetzt به «نهاده شده» مطابق واژه‌نامه (به جای «وضع شده») و اصلاح پیوند قیاسی sowie در ساختار منفی."
   },
   {
     "id": "FSW4-p01133",
@@ -18740,8 +18792,13 @@
     "work": "FSW4",
     "edition_ref": "S. 410",
     "de": "So darum die Schätzung der Güter in dieser Ansicht:1) Die sittliche Aufgabe, das göttliche Bild. 2) Das Leben inseiner Ewigkeit, das Mittel dazu; ohne allen Werth, ausser in-wiefern es ist dieses Mittel. 3) Die Freiheit, als die einzigeund ausschliessende Bedingung, dass das Leben sey solchesMittel, darum — als das Einzige, was dem Leben selbstWerth giebt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "از این رو، ارزش‌گذاریِ خیرها در این نگرش بدین قرار است: ۱) تکلیفِ اخلاقی، تصویرِ الهی. ۲) زندگی در جاودانگی‌اش، یعنی وسیله‌ای برای آن؛ یکسره فاقدِ هرگونه ارزش، مگر تا آنجا که این وسیله است. ۳) آزادی، به‌مثابه‌ی یگانه و منحصربه‌فردترین شرط برای اینکه زندگی چنین وسیله‌ای باشد، و بنابراین — به‌مثابه‌ی تنها چیزی که به خودِ زندگی ارزش می‌بخشد.",
+    "status": "ai_reviewed",
+    "de_normalized": "So darum die Schätzung der Güter in dieser Ansicht:1) Die sittliche Aufgabe, das göttliche Bild. 2) Das Leben inseiner Ewigkeit, das Mittel dazu; ohne allen Werth, ausser in-wiefern es ist dieses Mittel. 3) Die Freiheit, als die einzigeund ausschliessende Bedingung, dass das Leben sey solchesMittel, darum — als das Einzige, was dem Leben selbstWerth giebt.",
+    "terms_used": [
+      "آزادی"
+    ],
+    "review_notes": "حذف توضیحات تفسیری داخل کروشه و اصلاح ترجمه ausschliessend به «منحصربه‌فردترین/انحصاری»."
   },
   {
     "id": "FSW4-p01134",
@@ -18749,8 +18806,14 @@
     "work": "FSW4",
     "edition_ref": "S. 410",
     "de": "Noch dieses bemerkt: Ist nur das Leben frei, wahrhaftigleer anderer Antriebe, so wird es von selbst Mittel des Sitt-lichen, und stellt sich also, gleichwie die sittliche Aufgabegleichfalls durch sich selbst sich stellt; beides ohne alles wei-tere Zuthun der Freiheit. Dies macht sich selbst. Die Freiheitaber muss durch Freiheit selbst errungen werden: und so istdenn die Freiheit das höchste von der Freiheit abhängige Gut,der höchste im Leben dem Menschen gestellte Zweck.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این نکته نیز یادآوری شود: اگر زندگی تنها آزاد باشد، به‌راستی تهی از محرک‌های دیگر، خودبه‌خود به وسیله‌ای برای اخلاقیاتِ عینی بدل می‌گردد، و بدین‌سان، درست همان‌گونه که تکلیفِ اخلاقی نیز خود از طریق خود تحقق می‌یابد، محقق می‌شود؛ هر دو بدون هیچ‌گونه مداخله‌ی بیشترِ آزادی. این امر خودبه‌خود صورت می‌پذیرد. اما آزادی را باید خود از طریق آزادی به دست آورد: و بدین‌گونه است که آزادی والاترین خیرِ وابسته به آزادی، و والاترین غایتی است که در زندگی پیشِ روی انسان نهاده شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Noch dieses bemerkt: Ist nur das Leben frei, wahrhaftigleer anderer Antriebe, so wird es von selbst Mittel des Sitt-lichen, und stellt sich also, gleichwie die sittliche Aufgabegleichfalls durch sich selbst sich stellt; beides ohne alles wei-tere Zuthun der Freiheit. Dies macht sich selbst. Die Freiheitaber muss durch Freiheit selbst errungen werden: und so istdenn die Freiheit das höchste von der Freiheit abhängige Gut,der höchste im Leben dem Menschen gestellte Zweck.",
+    "terms_used": [
+      "اخلاقیاتِ عینی",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح معادل Sittliche به «اخلاقیات عینی» طبق واژه‌نامه و حذف حشو کروشه، اصلاح تعبیر تحت‌اللفظی «برپا می‌ایستد» به «محقق می‌شود»."
   },
   {
     "id": "FSW4-p01135",
@@ -18758,8 +18821,15 @@
     "work": "FSW4",
     "edition_ref": "S. 410",
     "de": "Jenes wissend, und unter Gut denkend etwas zu Erstre-bendes, mit Freiheit sich zum Ziele zu Setzendes, muss mansagen: Freiheit ist das höchste Gut. Alles Andere nur dasMittel dazu, gut als solches Mittel, übel, falls es dieselbehemmt. Das zeitliche Leben hat darum selbst nur Werth, in-wiefern es frei ist: durchaus keinen, sondern ist ein Uebelund eine Qual, wenn es nicht frei seyn kann. Sein einzigerZweck ist darum, die Freiheit fürs erste zu brauchen, wonicht, zu erhalten, wo nicht, zu erkämpfen; geht es in die-sem Kampfe zu Grunde, so geht es mit Recht zu Grunde, und nach Wunsch; denn das zeitliche Leben — ein Kampfum Freiheit. Das Leben selbst, das ewige, geht nicht zuGrunde, keine Gewalt kann es geben oder nehmen: der Todist dann, wo es das zeitliche Leben nicht seyn konnte, derBefreier.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با دانستنِ آن، و با فهمیدنِ «خیر» به‌مثابه‌ی چیزی که باید در پی‌اش کوشید و با آزادی به‌مثابه‌ی هدف برای خود نهاد، باید گفت: آزادی والاترین خیر است. هر چیز دیگر تنها وسیله‌ای برای آن است؛ به‌مثابه‌ی چنین وسیله‌ای خیر است، و اگر مانع آن گردد، شر. از این رو، زندگیِ زمانی فقط تا آنجا ارزش دارد که آزاد باشد: و اگر نتواند آزاد باشد، مطلقاً هیچ ارزشی ندارد، بلکه شری است و عذابی. غایتِ یگانه‌ی آن از این رو این است که در وهله‌ی نخست آزادی را به کار بندد، اگر نشد، آن را حفظ کند، و اگر نشد، برای آن بجنگد؛ اگر [زندگی] در این پیکار تباه شود، به‌حق تباه شده است و بر وفقِ مراد؛ زیرا زندگیِ زمانی — پیکاری بر سرِ آزادی است. خودِ زندگی، یعنی زندگیِ جاودان، تباه نمی‌شود، هیچ قدرتی نمی‌تواند آن را ببخشد یا بستاند: مرگ، در آنجا که زندگیِ زمانی نتوانست چنین باشد، رهایی‌بخش است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Jenes wissend, und unter Gut denkend etwas zu Erstre-bendes, mit Freiheit sich zum Ziele zu Setzendes, muss mansagen: Freiheit ist das höchste Gut. Alles Andere nur dasMittel dazu, gut als solches Mittel, übel, falls es dieselbehemmt. Das zeitliche Leben hat darum selbst nur Werth, in-wiefern es frei ist: durchaus keinen, sondern ist ein Uebelund eine Qual, wenn es nicht frei seyn kann. Sein einzigerZweck ist darum, die Freiheit fürs erste zu brauchen, wonicht, zu erhalten, wo nicht, zu erkämpfen; geht es in die-sem Kampfe zu Grunde, so geht es mit Recht zu Grunde, und nach Wunsch; denn das zeitliche Leben — ein Kampfum Freiheit. Das Leben selbst, das ewige, geht nicht zuGrunde, keine Gewalt kann es geben oder nehmen: der Todist dann, wo es das zeitliche Leben nicht seyn konnte, derBefreier.",
+    "terms_used": [
+      "نهادن",
+      "حق",
+      "آزادی"
+    ],
+    "review_notes": "تأیید شد؛ دقت در کاربرد «نهادن» و «حق» و یکدستی نحو."
   },
   {
     "id": "FSW4-p01136",
@@ -18767,8 +18837,11 @@
     "work": "FSW4",
     "edition_ref": "S. 411",
     "de": "Halten Sie diese in diesem Zusammenhange klaren Sätzefest, weil wir dieselben sodann brauchen werden.",
-    "fa": "",
-    "status": "pending"
+    "fa": "این گزاره‌های روشن در این سیاق را استوار نگاه دارید، زیرا پس از این بدان‌ها نیاز خواهیم داشت.",
+    "status": "ai_reviewed",
+    "de_normalized": "Halten Sie diese in diesem Zusammenhange klaren Sätzefest, weil wir dieselben sodann brauchen werden.",
+    "terms_used": [],
+    "review_notes": "تأیید شد."
   },
   {
     "id": "FSW4-p01137",
@@ -18776,8 +18849,18 @@
     "work": "FSW4",
     "edition_ref": "S. 411",
     "de": "Im Gegensatze mit dieser nimmt die gemeine Ansicht dasLeben als Zweck an sich, nicht als Mittel zur Sittlichkeit und,damit es dies seyn könne, zur Freiheit seiner selbst: nun hatdas Leben, ausser als Mittel, ganz und gar keinen Werth, isteine leere täuschende Erscheinung ohne etwas dahinter: jenedarum fangen ihre Schätzung der Welt an mit dem absolutWerthlosen, dem reinen Nichts, treiben darum in allen ihrenFolgerungen sich nur in dem in anderen Formen wiederhol-ten Nichts.",
-    "fa": "",
-    "status": "pending"
+    "fa": "در تقابل با این، نگرشِ عامیانه زندگی را به‌مثابه‌ی غایتی در خود تلقی می‌کند، نه به‌مثابه‌ی وسیله‌ای برای اخلاقیاتِ عینی و، برای اینکه بتواند چنین باشد، برای آزادیِ خودِ آن: حال آنکه زندگی، جز به‌مثابه‌ی وسیله، مطلقاً و اصلاً هیچ ارزشی ندارد، پدیداری است توخالی و فریبنده که چیزی در پسِ پشتِ آن نیست: از این رو، آنان ارزیابی‌شان از جهان را با امرِ مطلقاً بی‌ارزش، یعنی با نیستیِ محض، آغاز می‌کنند، و بنابراین در تمامیِ نتیجه‌گیری‌های خویش، صرفاً در همان نیستی‌ای که در صورت‌های دیگر تکرار شده است، سرگردانند.",
+    "status": "ai_reviewed",
+    "de_normalized": "Im Gegensatze mit dieser nimmt die gemeine Ansicht dasLeben als Zweck an sich, nicht als Mittel zur Sittlichkeit und,damit es dies seyn könne, zur Freiheit seiner selbst: nun hatdas Leben, ausser als Mittel, ganz und gar keinen Werth, isteine leere täuschende Erscheinung ohne etwas dahinter: jenedarum fangen ihre Schätzung der Welt an mit dem absolutWerthlosen, dem reinen Nichts, treiben darum in allen ihrenFolgerungen sich nur in dem in anderen Formen wiederhol-ten Nichts.",
+    "terms_used": [
+      "اخلاقیاتِ عینی",
+      "پدیدار",
+      "نیستی",
+      "صورت",
+      "آزادی",
+      "در خود"
+    ],
+    "review_notes": "تأیید شد؛ تطابق دقیق با واژه‌نامه (پدیدار، نیستی، صورت، اخلاقیات عینی)."
   },
   {
     "id": "FSW4-p01138",
@@ -18785,8 +18868,14 @@
     "work": "FSW4",
     "edition_ref": "S. 411",
     "de": "5) Zeitliches Leben — ein Kampf um Freiheit, sagten wir;ist doppelt zu verstehen: Befreiung von den Naturantrieben —innere Freiheit, die Jeder sich durch sich selbst geben muss.Von der Freiheit Anderer, — äussere Freiheit, die jeder Ein-zelne in Gemeinschaft mit Allen durch Uebereinkunft und Er-kennung eines Rechtsverhältnisses erwirbt. Diese Vereinigungzur Einführung des Rechtsverhältnisses, das ist, der Freiheitaller von der Freiheit aller, des Verhältnisses, wo alle freisind, ohne dass eines Einzigen Freiheit durch die aller Uebrigengestört werde, ist in diesem Zusammenhange der Erkenntnissder Staat, richtiger das Reich. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "۵) گفتیم زندگیِ زمانی — نبردی برای آزادی است؛ این را باید به دو وجه فهمید: رهایی از محرک‌های طبیعی — آزادیِ درونی، که هر کس باید خود از طریق خویشتن به خود ارزانی دارد؛ [و رهایی] از آزادیِ دیگران، — آزادیِ بیرونی، که هر فرد در اشتراک با همگان از طریق توافق و شناساییِ یک نسبتِ حقوقی به کف می‌آورد. این پیوند برای برقراریِ نسبتِ حقوقی، یعنی آزادیِ همگان از آزادیِ همگان، نسبتی که در آن همگان آزادند بی‌آنکه آزادیِ حتی یک تن به‌واسطه‌ی آزادیِ سایرین مختل گردد، در این سیاقِ شناخت، همانا دولت، یا به‌بیان درست‌تر، قلمروِ عقلانی [رایش] است. —",
+    "status": "ai_reviewed",
+    "de_normalized": "5) Zeitliches Leben — ein Kampf um Freiheit, sagten wir;ist doppelt zu verstehen: Befreiung von den Naturantrieben —innere Freiheit, die Jeder sich durch sich selbst geben muss.Von der Freiheit Anderer, — äussere Freiheit, die jeder Ein-zelne in Gemeinschaft mit Allen durch Uebereinkunft und Er-kennung eines Rechtsverhältnisses erwirbt. Diese Vereinigungzur Einführung des Rechtsverhältnisses, das ist, der Freiheitaller von der Freiheit aller, des Verhältnisses, wo alle freisind, ohne dass eines Einzigen Freiheit durch die aller Uebrigengestört werde, ist in diesem Zusammenhange der Erkenntnissder Staat, richtiger das Reich. —",
+    "terms_used": [
+      "حق",
+      "آزادی"
+    ],
+    "review_notes": "اصلاح ترجمه گمراه‌کننده Reich از «قلمرو شاهی» به «قلمرو عقلانی / قلمرو» و حفظ معنای Rechtsverhältnis (نسبت حقوقی)."
   },
   {
     "id": "FSW4-p01139",
@@ -18794,8 +18883,13 @@
     "work": "FSW4",
     "edition_ref": "S. 411",
     "de": "Welches innerlichen Ringens nun es bedürfen werde, umdiesen Rechtsbegriff erst zur Klarheit der Erkenntniss, sodannüber alle Verhinderungen des gewalthabenden Eigennutzes zurWirklichkeit zu erheben, davon in unseren eigentlichen Vorle-sungen. Dies jedoch nicht eigentlich Krieg. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "اینکه چه کشاکشِ درونی‌ای نیاز خواهد بود تا این مفهومِ حق را نخست به وضوحِ شناخت و سپس فراتر از همه‌ی موانعِ خودپرستیِ زورمند به فعلیت ارتقا بخشیم، در درس‌گفتارهای اصلی‌مان بدان پرداخته خواهد شد. این [کشاکش] با این حال به‌معنای دقیقِ کلمه جنگ نیست. —",
+    "status": "ai_reviewed",
+    "de_normalized": "Welches innerlichen Ringens nun es bedürfen werde, umdiesen Rechtsbegriff erst zur Klarheit der Erkenntniss, sodannüber alle Verhinderungen des gewalthabenden Eigennutzes zurWirklichkeit zu erheben, davon in unseren eigentlichen Vorle-sungen. Dies jedoch nicht eigentlich Krieg. —",
+    "terms_used": [
+      "حق"
+    ],
+    "review_notes": "تأیید شد؛ ترجمه دقیق Rechtsbegriff به «مفهوم حق» و حفظ Wirklichkeit به معنای «فعلیت»."
   },
   {
     "id": "FSW4-p01140",
