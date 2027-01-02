@@ -17996,8 +17996,13 @@
     "work": "FSW4",
     "edition_ref": "S. 393",
     "de": "Mit welchem Geiste der Milde und des rein abgezogenenwissenschaftlichen Ernstes übrigens unsere Untersuchung die-sen Gegenstand behandeln werde, wie sie darum denselbenauch ihren Zuhörern anmuthe, wenn sie ihnen nicht statt einerwohlgemeinten Gabe eine gefährliche bringen soll; davon nocheinige Worte. Wir wollen in dieser Beziehung gleichsam dieBedingungen verabreden: die Stimmung dafür in uns hervor-bringen.",
-    "fa": "",
-    "status": "pending"
+    "fa": "با این حال، با چه روحیهٔ ملایمت و جدیفت علمیِ ناب‌وجداگانه‌ای بررسیِ ما این موضوع را درمان خواهد کرد، و چگونه آن را به همین سبب از مخاطبان خویش مطالبه می‌کند تا مبادا هدیه‌ای خطرناک به جای هدیه‌ای خیرخواهانه به ایشان پیشکش کند؛ چند کلامی در این باب. ما می‌خواهیم در این رابطه به نوعی شرایط را توافق کنیم و حال و هوای آن را در درون خود پدید آوریم.",
+    "status": "ai_reviewed",
+    "de_normalized": "Mit welchem Geiste der Milde und des rein abgezogenenwissenschaftlichen Ernstes übrigens unsere Untersuchung die-sen Gegenstand behandeln werde, wie sie darum denselbenauch ihren Zuhörern anmuthe, wenn sie ihnen nicht statt einerwohlgemeinten Gabe eine gefährliche bringen soll; davon nocheinige Worte. Wir wollen in dieser Beziehung gleichsam dieBedingungen verabreden: die Stimmung dafür in uns hervor-bringen.",
+    "terms_used": [
+      "علمی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01079",
@@ -18005,8 +18010,13 @@
     "work": "FSW4",
     "edition_ref": "S. 393",
     "de": "Dem rein Wissenschaftlichen ist entgegengesetzt das unmit-telbar Praktische, Thatbegründende, das, was sich anknüpftunmittelbar an die Geschichte der Gegenwart. — Dieser Unter-schied, wiewohl oft ausgesprochen, ist doch nie, soviel ichweiss, recht erwogen. Darum geschehe es hier;",
-    "fa": "",
-    "status": "pending"
+    "fa": "در برابر امرِ سراسر علمی، امرِ بلاواسطه عملی، بنیادگذارِ عمل، و آنچه بلافاصله به تاریخِ زمانه پیوند می‌خورد، قرار دارد. — این تمایز، هرچند بارها بیان شده، اما تا جایی که من می‌دانم هرگز به درستی سنجیده نشده است. به همین خاطر، بگذارید اینجا چنین شود؛",
+    "status": "ai_reviewed",
+    "de_normalized": "Dem rein Wissenschaftlichen ist entgegengesetzt das unmit-telbar Praktische, Thatbegründende, das, was sich anknüpftunmittelbar an die Geschichte der Gegenwart. — Dieser Unter-schied, wiewohl oft ausgesprochen, ist doch nie, soviel ichweiss, recht erwogen. Darum geschehe es hier;",
+    "terms_used": [
+      "علمی"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01080",
@@ -18014,8 +18024,16 @@
     "work": "FSW4",
     "edition_ref": "S. 394",
     "de": "a) Alles, was in der Welt geschehen soll (eigentlich auchwahrhaftig geschieht; denn das Verkehrte sind keine Positio-nen, sondern nur Negationen), gründet sich auf das Sittenge-setz. — b) Das Einzelne in demselben liegt in einer Reihe, inder jedes Folgenden Möglichkeit bedingt ist durch die Wirk-lichkeit des Früheren. — c) Setzen Sie: die Wirklichkeit, dieGeschichte der Menschen an einem Orte sey in irgend einemPuncte dieser Reihe gegeben, verwirklicht; so soll und kannvon diesem Puncte aus nur verwirklicht werden der unmittel-bar folgende. Die Vorschrift, dass er verwirklicht werden soll,ist unmittelbar praktisch, — auch die Einsicht ist es. — Diesihr Charakter, nur zu sehen das unmittelbar Nöthige. — d) DieWissenschaft verfolgt diese Reihe weiter, sieht entlegenerePuncte, — die gleichfalls praktisch, nur nicht unmittelbar sind.— Zugleich aber sucht sie die Mittel, die Bedingungen auf fürjenes Entlegenere; diese, wenngleich auch nicht das durch sieBedingte, ihr nächster Effect, mögen allerdings in die Gegen-wart fallen, und so kann die Wissenschaft dennoch auch un-mittelbar praktisch werden. — (In einem anderen Sinne istsie es freilich immer: sobald nemlich eine Erkenntniss durchsie begründet ist, so soll diese erhalten, verbreitet, verklärtwerden; und es kann diese Ueberlieferung und Verbreitungselbst unmittelbar Zweck werden für Jemand.) — e) So hatschlechthin alle Wissenschaft praktische Tendenz und ist that-begründend. Das rein Theoretische zeigt die Mittel an zurRealisirung eines noch entlegenen Ziels; das rein Praktischegeht auf den absolut nächsten Zweck. Die Wissenschaftslehredurchdringt Beides in seinem Verhältnisse zu einander, — sowie wir es eben ausgesprochen haben: sie giebt eben dieUnterweisung für den wissenschaftlichen Verstandesgebrauchfür das Leben.",
-    "fa": "",
-    "status": "pending"
+    "fa": "الف) هر آنچه قرار است در جهان رخ دهد (و در واقع نیز به‌راستی رخ می‌دهد؛ زیرا امورِ منحرف هیچ وضعی نیستند، بلکه صرفاً سلب‌اند)، بر قانون اخلاقی بنیاد می‌یابد. — ب) امرِ منفرد در درونِ آن در سلسه‌ای جای دارد که در آن امکانِ هر مؤلفهٔ پسین با فعلیتِ مؤلفهٔ پیشین مشروط شده است. — ج) فرض کنید: فعلیت و تاریخِ انسان‌ها در مکانی در نقطه‌ای از این سلسله داده شده و محقق گشته باشد؛ از این نقطه به بعد صرفاً و لزوماً باید و می‌تواند تنها مؤلفهٔ بلاواسطه پسین محقق شود. دستوری که حکم می‌کند او باید محقق شود، بلاواسطه عملی است — و بینش نیز چنین است. — این ویژگیِ آن است که فقط امرِ بلاواسطه ضرورت‌پذیر را ببیند. — د) علم این سلسله را بیشتر پی می‌گیرد، نقاط دورتر را می‌بیند — که آن‌ها نیز عملی‌اند، اما نه به شکلی بلاواسطه. — در عین حال اما علم وسایل و شرایطِ آن امر دورتر را جستجو می‌کند؛ این وسایل، هرچند شاید خودْ آنِ مشروط به واسطهٔ آن‌ها نباشند، یعنی اثرِ بی‌واسطهٔ آن‌ها نباشند، اما مع‌الوصف ممکن است در زمانِ حال واقع شوند، و بدین‌سان علم می‌تواند مع‌الوصف بلاواسطه نیز عملی گردد. — (البته در معنایی دیگر علم همواره چنین است: به محض اینکه شناختی به واسطهٔ آن بنیاد یابد، این شناخت باید حفظ، ترویج و متعالی شود؛ و همین سنتز و ترویج خود می‌تواند برای کسی غایتی بلاواسطه گردد.) — هـ) بدین‌سان مطلقاً تمامی علم دارای گرایشی عملی است و بنیادگذارِ عمل است. امرِ سراسر نظری وسایل را برای تحققِ هدفی هنوز دوردست نشان می‌دهد؛ امرِ سراسر عملی معطوف به غایتِ مطلقاً نزدیک است. آموزهٔ دانش هر دو را در نسبتشان با یکدیگر در بر می‌گیرد — درست همان‌گونه که بیان کردیم: این آموزه دقیقاً آموزشِ لازم برای کاربردِ فاهمهٔ علمی در زندگی را ارائه می‌دهد.",
+    "status": "ai_reviewed",
+    "de_normalized": "a) Alles, was in der Welt geschehen soll (eigentlich auchwahrhaftig geschieht; denn das Verkehrte sind keine Positio-nen, sondern nur Negationen), gründet sich auf das Sittenge-setz. — b) Das Einzelne in demselben liegt in einer Reihe, inder jedes Folgenden Möglichkeit bedingt ist durch die Wirk-lichkeit des Früheren. — c) Setzen Sie: die Wirklichkeit, dieGeschichte der Menschen an einem Orte sey in irgend einemPuncte dieser Reihe gegeben, verwirklicht; so soll und kannvon diesem Puncte aus nur verwirklicht werden der unmittel-bar folgende. Die Vorschrift, dass er verwirklicht werden soll,ist unmittelbar praktisch, — auch die Einsicht ist es. — Diesihr Charakter, nur zu sehen das unmittelbar Nöthige. — d) DieWissenschaft verfolgt diese Reihe weiter, sieht entlegenerePuncte, — die gleichfalls praktisch, nur nicht unmittelbar sind.— Zugleich aber sucht sie die Mittel, die Bedingungen auf fürjenes Entlegenere; diese, wenngleich auch nicht das durch sieBedingte, ihr nächster Effect, mögen allerdings in die Gegen-wart fallen, und so kann die Wissenschaft dennoch auch un-mittelbar praktisch werden. — (In einem anderen Sinne istsie es freilich immer: sobald nemlich eine Erkenntniss durchsie begründet ist, so soll diese erhalten, verbreitet, verklärtwerden; und es kann diese Ueberlieferung und Verbreitungselbst unmittelbar Zweck werden für Jemand.) — e) So hatschlechthin alle Wissenschaft praktische Tendenz und ist that-begründend. Das rein Theoretische zeigt die Mittel an zurRealisirung eines noch entlegenen Ziels; das rein Praktischegeht auf den absolut nächsten Zweck. Die Wissenschaftslehredurchdringt Beides in seinem Verhältnisse zu einander, — sowie wir es eben ausgesprochen haben: sie giebt eben dieUnterweisung für den wissenschaftlichen Verstandesgebrauchfür das Leben.",
+    "terms_used": [
+      "سلب",
+      "فعلیت",
+      "آموزهٔ دانش",
+      "فاهمه"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01081",
@@ -18023,8 +18041,11 @@
     "work": "FSW4",
     "edition_ref": "S. 394",
     "de": "Also:",
-    "fa": "",
-    "status": "pending"
+    "fa": "بنابراین:",
+    "status": "ai_reviewed",
+    "de_normalized": "Also:",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01082",
@@ -18032,8 +18053,11 @@
     "work": "FSW4",
     "edition_ref": "S. 394",
     "de": "1) Alle Wissenschaft ist thatbegründend; eine leere, in garkeiner Beziehung zur Praxis stehende giebt es nicht: dies hatsich durchgreifend gezeigt.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۱) تمامی علم بنیادگذارِ عمل است؛ علمی تهی که هیچ‌گونه رابطه با عمل نداشته باشد وجود ندارد: این امر به شکلی همه‌جانبه نشان داده شده است.",
+    "status": "ai_reviewed",
+    "de_normalized": "1) Alle Wissenschaft ist thatbegründend; eine leere, in garkeiner Beziehung zur Praxis stehende giebt es nicht: dies hatsich durchgreifend gezeigt.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01083",
@@ -18041,8 +18065,14 @@
     "work": "FSW4",
     "edition_ref": "S. 394",
     "de": "2) Hieraus ergeben sich zwei Grundstände: das Volk, und 31 über das Verhältniss d. Urstaates zum Vernunftreiche. 395 die Gelehrten, Wissenschaftlichen, — die freilich äusserlichnicht streng geschieden werden sollen, und deren Bestandtheilesich auch in einzelnen Personen durchkreuzen mögen (derselbekann nemlich in gewisser Beziehung Volk seyn, in Beziehungauf manche thatbegründende Einsicht, in anderer dagegen Ge-lehrter). — Für das erste ist nur vorhanden das unmittelbarThatbegründende: den letzteren fällt anheim die Weitersicht;sie sind freie Künstler der Zukunft und ihrer Geschichte, diebesonnenen Baumeister der Welt aus jenem, als dem bewusst-losen Stoffe.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۲) از این امر دو جایگاهِ بنیادین حاصل می‌شود: خلق (توده)، و ۳۱ در بابِ نسبتِ دولتِ نخستین به قلمروِ عقل. ۳۹۵ اهلِ دانش و صاحبانِ علم — که البته نباید به شکلی بیرونی به سختی از یکدیگر جدا شوند، و اجزای تشکیل‌دهندهٔ آن‌ها ممکن است در اشخاصِ منفرد نیز با یکدیگر تلاقی کنند (زیرا همان فرد ممکن است از جهتی مشخص، در ارتباط با برخی بینش‌های بنیادگذارِ عمل، خلق باشد، در حالی که در ارتباط با دیگر بینش‌ها، اهلِ دانش باشد). — برای دستهٔ نخست تنها امرِ بلاواسطه بنیادگذارِ عمل وجود دارد: اما دورنگری نصیبِ دستهٔ دوم می‌شود؛ آن‌ها هنرمندانِ آزادِ آینده و تاریخِ خویش‌اند، معمارانِ مدبرِ جهان از این امر، یعنی از آنْ به مثابهٔ ماده‌ای ناآگاه.",
+    "status": "ai_reviewed",
+    "de_normalized": "2) Hieraus ergeben sich zwei Grundstände: das Volk, und 31 über das Verhältniss d. Urstaates zum Vernunftreiche. 395 die Gelehrten, Wissenschaftlichen, — die freilich äußerlichnicht streng geschieden werden sollen, und deren Bestandtheilesich auch in einzelnen Personen durchkreuzen mögen (derselbekann nemlich in gewisser Beziehung Volk seyn, in Beziehungauf manche thatbegründende Einsicht, in anderer dagegen Ge-lehrter). — Für das erste ist nur vorhanden das unmittelbarThatbegründende: den letzteren fällt anheim die Weitersicht;sie sind freie Künstler der Zukunft und ihrer Geschichte, diebesonnenen Baumeister der Welt aus jenem, als dem bewusst-losen Stoffe.",
+    "terms_used": [
+      "عقل",
+      "ماده"
+    ],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01084",
@@ -18050,8 +18080,14 @@
     "work": "FSW4",
     "edition_ref": "S. 395",
     "de": "3) So kann der Spruch: Dies mag in der Theorie wahrseyn, gilt aber nicht in der Praxis, nur heissen: Für jetzt nicht;aber es soll gelten mit der Zeit. — Wer es anders meint, hatgar keine Aussicht auf den Fortgang, hält das Zufällige, durchdie Zeit bedingte für ewig und nothwendig: er ist Volk, odereigentlich Pöbel. Volk nemlich gründet sich auf die reine Un-wissenheit des eigenen Standpunctes, weil es einen anderennicht kennt, den Gegensatz nicht hat, welcher alle Unterschei-dung erst möglich macht. Wer aber den Gegensatz kennt, ihnbestreitet, und sich positiv als das Rechte hinstellt, ist Pöbel,und dies Wesen Bauernstolz. Wer die Scholle bearbeitet, mitden Thieren lebt, kann nicht die Biegsamkeit der Glieder unddie Gewöhnung an Reinlichkeit haben, die sich ziemt; werwird sie auch von ihm fordern? Wenn er aber in diese Töl-pelei, dieses Hineintreten in den Koth, dass er umherspritzt,die Ehre und Bravheit setzt, es mit Bedacht übertreibt, dieGefügigen und Reinlichen sich gegenüber als Weichlinge ver-achtet; so ist dies Pöbelhaftigkeit: so bei Jenen, die hoch-müthig sind gerade auf ihre geistige Blindheit und gänzlicheUnwissenheit.",
-    "fa": "",
-    "status": "pending"
+    "fa": "۳) بدین‌سان این سخن که: «این امر شاید در نظریه درست باشد، اما در عمل اعتبار ندارد»، تنها می‌تواند به این معنا باشد: فعلاً اعتبار ندارد؛ اما به مرور زمان باید اعتبار بیابد. — هر کس غیر از این بیندیشد، هیچ چشم‌اندازی به سوی پیشرفت ندارد، امرِ عرضی و مشروط به زمان را امری ازلی و ضروری می‌پندارد: او خلق است، یا به‌راستی اوباش. زیرا خلق بر جهلِ محضِ موضعِ خویش بنیاد می‌یابد، چرا که موضعِ دیگری را نمی‌شناسد و تقابلی را که شرطِ امکانِ هرگونه تمایزی است، در اختیار ندارد. اما کسی که تقابل را می‌شناسد، با آن ستیز می‌کند، و خود را به شکلی ایجابی به عنوان امرِ حق برمی‌سازد، اوباش است، و این ذات، غرورِ روستایی است. کسی که زمین را شخم می‌زند، با حیوانات زندگی می‌کند، نمی‌تواند نرمشِ اندام و عادت به نظافتی را داشته باشد که شایسته است؛ وگرنه چه کسی آن را از او مطالبه خواهد کرد؟ اما اگر او در این خامی، در این لگدمال کردنِ لجن به گونه‌ای که به اطراف پاشیده شود، افتخار و دلاوری بجوید، آن را از روی عمد اغراق کند، و کسانِ سازگار و پاکیزه را در برابر خود به عنوان افرادی نرم‌طبع و ضعیف تحقیر نماید؛ این همان اوباش‌گری است: همچون کسانی که دقیقاً به کوریِ فکری و جهلِ مطلقِ خویش متکبرند.",
+    "status": "ai_reviewed",
+    "de_normalized": "3) So kann der Spruch: Dies mag in der Theorie wahrseyn, gilt aber nicht in der Praxis, nur heissen: Für jetzt nicht;aber es soll gelten mit der Zeit. — Wer es anders meint, hatgar keine Aussicht auf den Fortgang, hält das Zufällige, durchdie Zeit bedingte für ewig und nothwendig: er ist Volk, odereigentlich Pöbel. Volk nemlich gründet sich auf die reine Un-wissenheit des eigenen Standpunctes, weil es einen anderennicht kennt, den Gegensatz nicht hat, welcher alle Unterschei-dung erst möglich macht. Wer aber den Gegensatz kennt, ihnbestreitet, und sich positiv als das Rechte hinstellt, ist Pöbel,und dies Wesen Bauernstolz. Wer die Scholle bearbeitet, mitden Thieren lebt, kann nicht die Biegsamkeit der Glieder unddie Gewöhnung an Reinlichkeit haben, die sich ziemt; werwird sie auch von ihm fordern? Wenn er aber in diese Töl-pelei, dieses Hineintreten in den Koth, dass er umherspritzt,die Ehre und Bravheit setzt, es mit Bedacht übertreibt, dieGefügigen und Reinlichen sich gegenüber als Weichlinge ver-achtet; so ist dies Pöbelhaftigkeit: so bei Jenen, die hoch-müthig sind gerade auf ihre geistige Blindheit und gänzlicheUnwissenheit.",
+    "terms_used": [
+      "حق",
+      "ذات"
+    ],
+    "review_notes": "تصحیح «گوهر» به «ذات» مطابق واژه‌نامه برای Wesen."
   },
   {
     "id": "FSW4-p01085",
@@ -18059,8 +18095,11 @@
     "work": "FSW4",
     "edition_ref": "S. 395",
     "de": "Nun reden wir hier bloss von dem, was uns in dem be-zeichneten Sinne rein Wissenschaftliches heisst: der angekün-digte Gegenstand ist demnach aus dem Umkreise desjenigen,was dermalen nicht gilt, nicht in der Geschichte liegt (alsonicht ein unter c befasstes); es auch nicht kann (also nichtunter d), sondern irgend einer der entfernten Puncte ist.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اکنون ما در اینجا صرفاً از آنچه در معنای مشخص‌شده‌مان، علمِ ناب نامیده می‌شود سخن می‌گوییم: موضوعِ اعلام‌شده بر این اساس از دایرهٔ آنچه در حال حاضر اعتبار ندارد و در تاریخ جای نگرفته است (بنابراین مشمولِ بند ج نیست)، بیرون است؛ و همچنین نمی‌تواند در آن قرار گیرد (بنابراین مشمولِ بند د نیست)، بلکه یکی از نقاطِ دوردست است.",
+    "status": "ai_reviewed",
+    "de_normalized": "Nun reden wir hier bloss von dem, was uns in dem be-zeichneten Sinne rein Wissenschaftliches heisst: der angekün-digte Gegenstand ist demnach aus dem Umkreise desjenigen,was dermalen nicht gilt, nicht in der Geschichte liegt (alsonicht ein unter c befasstes); es auch nicht kann (also nichtunter d), sondern irgend einer der entfernten Puncte ist.",
+    "terms_used": [],
+    "review_notes": "تأیید شد"
   },
   {
     "id": "FSW4-p01086",
@@ -18068,8 +18107,14 @@
     "work": "FSW4",
     "edition_ref": "S. 396",
     "de": "Indem wir nun sagen: es kann nicht gelten für jetzt; sa-gen wir: es soll? Gehe hin und führe es aus! — Widerspre-chen wir uns denn ins Angesicht? Wer es so auffasst, ver-dreht. Was wir auch sagen, die Lebenden geht es nicht an.Für die unmittelbare Ausführung lasst diejenigen, die da lebenwerden, wenn es Zeit ist, sorgen, oder dagegen protestiren:du Gegenwärtiger aber schweige; mit Gegenwart und von Ge-genwart ist gar nicht die Rede.",
-    "fa": "",
-    "status": "pending"
+    "fa": "حال با گفتن اینکه: «این نمی‌تواند برای اکنون اعتبار داشته باشد»، آیا می‌گوییم: «پس باید چنین شود؟ برو و آن را به انجام رسان!» — آیا پس در این صورت به آشکارا با خود تناقض می‌ورزیم؟ هر کس که چنین برداشت کند، تحریف می‌کند. هر چه هم که بگوییم، به زندگان مربوط نمی‌شود. برای اجرای بی‌واسطه، بگذارید کسانی که در آینده خواهند زیست، هنگامی که وقتش رسید، نگران باشند یا اعتراض کنند: اما تو ای شخصِ حاضر، خاموش باش؛ با «اکنون» و از «اکنون» اصلاً سخنی در میان نیست.",
+    "status": "ai_draft",
+    "de_normalized": "Indem wir nun sagen: es kann nicht gelten für jetzt; sa-gen wir: es soll? Gehe hin und führe es aus! — Widerspre-chen wir uns denn ins Angesicht? Wer es so auffasst, ver-dreht. Was wir auch sagen, die Lebenden geht es nicht an.Für die unmittelbare Ausführung lasst diejenigen, die da lebenwerden, wenn es Zeit ist, sorgen, oder dagegen protestiren:du Gegenwärtiger aber schweige; mit Gegenwart und von Ge-genwart ist gar nicht die Rede.",
+    "terms_used": [
+      "Geist",
+      "Gegenwart"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01087",
@@ -18077,8 +18122,14 @@
     "work": "FSW4",
     "edition_ref": "S. 396",
     "de": "Das aber sagen wir vielleicht: es müsse in die Gegenwart(c) sogleich und auf der Stelle Etwas gelegt werden, aus dem sichglied- und schrittweise entwickeln könne, was jetzt allerdingsunmöglich ist, damit es möglich werde. Nicht das Ziel, denvollendeten Zustand, sondern nur das nächste Mittel dafürmeinen wir.",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما شاید این را بگوییم: باید بلافاصله و در همینجا چیزی به «اکنون» (ج) افزوده شود، که از دل آن بتواند به شیوه‌ای مفصلی و گام‌به‌گام، آنچه را که اکنون یقیناً ناممکن است، توسعه دهد تا ممکن گردد. ما مقصد یعنی وضعیتِ تمام‌عیار را اراده نمی‌کنیم، بلکه تنها وسیلهٔ بعدیِ آن را مد نظر داریم.",
+    "status": "ai_draft",
+    "de_normalized": "Das aber sagen wir vielleicht: es müsse in die Gegenwart(c) sogleich und auf der Stelle Etwas gelegt werden, aus dem sichglied- und schrittweise entwickeln könne, was jetzt allerdingsunmöglich ist, damit es möglich werde. Nicht das Ziel, denvollendeten Zustand, sondern nur das nächste Mittel dafürmeinen wir.",
+    "terms_used": [
+      "Gegenwart",
+      "Mittel"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01088",
@@ -18086,8 +18137,16 @@
     "work": "FSW4",
     "edition_ref": "S. 396",
     "de": "Vielleicht ist es gut, sogleich das Mittel zu nennen: derRechtszustand soll schlechthin werden Zustand Aller; dazusind nicht Alle fähig, — also wird zunächst gefordert eineBildung Aller für diesen Zweck, Erziehung, — eine erleuchtete,der ihr bestimmtes Ziel angegeben ist. (Man denke nicht,dass die Erziehung zum Bürger einseitig bleibe: es liegt Allesdarin, wenn nur das rechte Bürgerthum gedacht ist. Auchwird sich dies zeigen.)",
-    "fa": "",
-    "status": "pending"
+    "fa": "شاید بهتر باشد که بلافاصله آن وسیله را نام ببریم: وضعیتِ حق مطلقاً باید به وضعیت همگان مبدل شود؛ همه برای این کار توانا نیستند — بنابراین نخست آموزشِ همگان برای این هدف مطالبه می‌شود، یعنی تربیتی روشن‌شده که هدف معین آن تعیین شده باشد. (نباید گمان کرد که تربیتِ شهروندی یک‌جانبه باقی می‌ماند: اگر صرفاً حقِ شهروندیِ درست اندیشیده شود، همethos آن در درونش نهفته است. این نیز آشکار خواهد شد.)",
+    "status": "ai_draft",
+    "de_normalized": "Vielleicht ist es gut, sogleich das Mittel zu nennen: derRechtszustand soll schlechthin werden Zustand Aller; dazusind nicht Alle fähig, — also wird zunächst gefordert eineBildung Aller für diesen Zweck, Erziehung, — eine erleuchtete,der ihr bestimmtes Ziel angegeben ist. (Man denke nicht,dass die Erziehung zum Bürger einseitig bleibe: es liegt Allesdarin, wenn nur das rechte Bürgerthum gedacht ist. Auchwird sich dies zeigen.)",
+    "terms_used": [
+      "Recht",
+      "Zustand",
+      "Bildung",
+      "Erziehung"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01089",
@@ -18095,8 +18154,15 @@
     "work": "FSW4",
     "edition_ref": "S. 396",
     "de": "Vielleicht geht auch dies nicht unmittelbar: es muss alsomöglich gemacht werden, es ist darüber zu denken. Auf alleFälle also soll dies erkannt werden und das Andere, was dar-aus folgt; die Erkenntniss und Lehre desselben darum ist ganzgewiss unmittelbar praktisch, weiter aber vor der Hand nichts.So bleiben wir rein in unserem Fache der Lehre, und führenes auch unmittelbar aus.",
-    "fa": "",
-    "status": "pending"
+    "fa": "شاید این نیز بلافاصله میسر نشود: پس باید ممکن ساخته شود، باید دربارهٔ آن اندیشید. بنابراین در هر حال باید این امر و نیز امر دیگری که از آن ناشی می‌شود، شناخته شود؛ شناخت و آموزشِ آن از این رو کاملاً و یقیناً عملی است، اما در حال حاضر فراتر از آن چیزی نیست. بدین‌سان ما صرفاً در قلمروِ آموزشِ خود باقی می‌مانیم و آن را نیز بی‌واسطه به اجرا درمی‌آوریم.",
+    "status": "ai_draft",
+    "de_normalized": "Vielleicht geht auch dies nicht unmittelbar: es muss alsomöglich gemacht werden, es ist darüber zu denken. Auf alleFälle also soll dies erkannt werden und das Andere, was dar-aus folgt; die Erkenntniss und Lehre desselben darum ist ganzgewiss unmittelbar praktisch, weiter aber vor der Hand nichts.So bleiben wir rein in unserem Fache der Lehre, und führenes auch unmittelbar aus.",
+    "terms_used": [
+      "Erkenntniss",
+      "Lehre",
+      "praktisch"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01090",
@@ -18104,8 +18170,16 @@
     "work": "FSW4",
     "edition_ref": "S. 396",
     "de": "Sodann aber sagten wir: es konnte nicht anders seyn; einNothzustand, veranlasst durch die Unwissenheit und Unvorbe-reitung im Ganzen, auch wohl durch eigene Unwissenheit desEinzelnen, — die so lange unverschuldet ist, als die Belehrungnicht dargeboten wurde. — Wir klagen darum nicht an, ta-deln nicht die Menschen, sondern anerkennen die Nothwen-digkeit. Was wir auch im Verfolge zeigen mögen, wer sich getroffen fände, kann es tragen: er ist unschuldig und rein,wenn er nur der Lehre sich nicht widersetzt und gegen sieverstockt. —",
-    "fa": "",
-    "status": "pending"
+    "fa": "اما سپس گفتیم: چاره‌ای جز این نبود؛ وضعیتی اضطراری که ناشی از ناآگاهی و عدم آمادگی در کلیت، و همچنین چ بسا از ناآگاهیِ خودِ فرد است — ناآگاهی‌ای که تا زمانی که تعلیم و تربیت عرضه نشده باشد، بی‌گناه محسوب می‌شود. — از این رو ما مؤاخذه نمی‌کنیم، انسان‌ها را سرزنش نمی‌کنیم، بلکه ضرورت را به رسمیت می‌شناسیم. هر چه را هم که در ادامه نشان دهیم، هر کس که خود را مشمول بیابد، می‌تواند آن را تحمل کند: او بی‌گناه و پاک است، به شرط آنکه با آموزش مخالفت نکند و در برابر آن سرسختی به خرج ندهد. —",
+    "status": "ai_draft",
+    "de_normalized": "Sodann aber sagten wir: es konnte nicht anders seyn; einNothzustand, veranlasst durch die Unwissenheit und Unvorbe-reitung im Ganzen, auch wohl durch eigene Unwissenheit desEinzelnen, — die so lange unverschuldet ist, als die Belehrungnicht dargeboten wurde. — Wir klagen darum nicht an, ta-deln nicht die Menschen, sondern anerkennen die Nothwen-digkeit. Was wir auch im Verfolge zeigen mögen, wer sich getroffen fände, kann es tragen: er ist unschuldig und rein,wenn er nur der Lehre sich nicht widersetzt und gegen sieverstockt. —",
+    "terms_used": [
+      "Nothzustand",
+      "Unwissenheit",
+      "Nothwendigkeit",
+      "Lehre"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01091",
@@ -18113,8 +18187,16 @@
     "work": "FSW4",
     "edition_ref": "S. 397",
     "de": "Ich sage dies nicht, um mich etwa zu sichern vor Gefah-ren, sondern um Sie zu sichern, und Ihnen den Geist zu zei-gen, der Sie bewahre vor den Gefühlen der Schadenfreude,des Hohnes, des Neides u. dergl., die bei weniger Gebildetendurch manche der folgenden Betrachtungen angeregt werdenkönnten; indem so Vieles, was das Volk (das durch blosseGeschichte gebildete) verehrt, in einem anderen Lichte sichzeigen dürfte.",
-    "fa": "",
-    "status": "pending"
+    "fa": "من این را نه برای حفاظت از خودم در برابر خطرات، بلکه برای حفاظت از شما می‌گویم تا آن روحی را به شما نشان دهم که شما را از احساساتِ شماتت، ریشخند، حسادت و مانند آن حفظ می‌کند — احساساتی که در نزد افراد کم‌بهره‌تر از فرهنگ، ممکن است به واسطهٔ برخی از تأملاتِ آتی برانگیخته شود؛ چرا که بسیار چیزهایی که خلق (یعنی خلقی که صرفاً با تاریخ پرورش یافته است) آن‌ها را گرامی می‌دارد، ممکن است در نورِ دیگری نمایان شوند.",
+    "status": "ai_draft",
+    "de_normalized": "Ich sage dies nicht, um mich etwa zu sichern vor Gefah-ren, sondern um Sie zu sichern, und Ihnen den Geist zu zei-gen, der Sie bewahre vor den Gefühlen der Schadenfreude,des Hohnes, des Neides u. dergl., die bei weniger Gebildetendurch manche der folgenden Betrachtungen angeregt werdenkönnten; indem so Vieles, was das Volk (das durch blosseGeschichte gebildete) verehrt, in einem anderen Lichte sichzeigen dürfte.",
+    "terms_used": [
+      "Geist",
+      "Gefühl",
+      "Licht",
+      "Geschichte"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01092",
@@ -18122,8 +18204,16 @@
     "work": "FSW4",
     "edition_ref": "S. 397",
     "de": "Die Quelle dieser Leidenschaften ist eben jene blinde Ver-ehrung des Geschichtlichen, und der Neid, dass man nichtselbst an jenen geehrten Plätzen stehe. — Wer wahrhaftig inden Umkreis klarer Einsicht und in den herrlichen Genuss,den diese gewährt, hineingekommen ist, hat keinen Menschenzu beneiden, und wünscht sich kein anderes Geschick. Sei-nes ist das glorreichste und beseligendste. Er kann darumdurch keine Betrachtung, die Andere in ein niederes Lichtstellt, selbst gehoben werden zum Stolze: er hat seinen un-veränderlichen Platz.",
-    "fa": "",
-    "status": "pending"
+    "fa": "سرچشمهٔ این تمایلات همانا پرستشِ کورکورانهٔ امورِ تاریخی است و حسادتِ از اینکه انسان خود در آن جایگاه‌های محترم قرار ندارد. — هر کس که به راستی به درون قلمروِ بینشِ روشن و لذتِ شکوهمندی که این بینش اعطا می‌کند راه یافته باشد، هیچ‌کس را حسادت نمی‌کند و سرنوشتِ دیگری را برای خود آرزو نمی‌کند. سرنوشتِ او باشکوه‌ترین و مسرت‌بخش‌ترین است. از این رو او نمی‌تواند به واسطهٔ هیچ تأملی که دیگران را در نوری پایین‌تر قرار دهد، به سوی غرور بالا کشیده شود: او جایگاه تغییرناپذیر خود را دارد.",
+    "status": "ai_draft",
+    "de_normalized": "Die Quelle dieser Leidenschaften ist eben jene blinde Ver-ehrung des Geschichtlichen, und der Neid, dass man nichtselbst an jenen geehrten Plätzen stehe. — Wer wahrhaftig inden Umkreis klarer Einsicht und in den herrlichen Genuss,den diese gewährt, hineingekommen ist, hat keinen Menschenzu beneiden, und wünscht sich kein anderes Geschick. Sei-nes ist das glorreichste und beseligendste. Er kann darumdurch keine Betrachtung, die Andere in ein niederes Lichtstellt, selbst gehoben werden zum Stolze: er hat seinen un-veränderlichen Platz.",
+    "terms_used": [
+      "Einsicht",
+      "Genuss",
+      "Licht",
+      "Wesen"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01093",
@@ -18131,8 +18221,16 @@
     "work": "FSW4",
     "edition_ref": "S. 397",
     "de": "Nur der, dem die Erkenntniss noch nicht eigen ist, demsie aufschimmert wie ein Blitz, als ein noch nicht zu ihm ge-höriger Bestandtheil, der darum sich selbst noch von ihr ab-sondert, kann durch sie und durch die Wahrheiten, die er inihr erblickt, aus seinem Gleichgewichte zu Stolz und Selbst-erhebung und Allem, was daraus folgt, fortgerissen werden.Der ungewohnte Zustand ist es, und die Vergleichung mit demvorigen. Wessen eigenes und stätes Leben sie ist, wem siesein Wesen selbst ausmacht, der sieht sich nicht von ihr ge-sondert: ihr Blick ist der seinige. In diesem aber wird ervielmehr von inniger Wehmuth ergriffen, und von Mitleid mitdem Geschick derer, die durch die geschichtlichen Verhältnissegedrängt werden, die Schicksale der Völker zu leiten und aufsich zu nehmen, ohne dass es doch in ihnen vollkommen hellund klar ist; denen sich wohl oft die Einsicht aufdrängen muss, dass sie des Rathes bedürfen, und die doch ausser sich keinenfinden, der ihnen Genüge thut.",
-    "fa": "",
-    "status": "pending"
+    "fa": "تنها کسی که شناخت هنوز از آنِ او نشده است، کسی که شناخت چون صاعقه‌ای بر او می‌درخشد، همچون مؤلفه‌ای که هنوز متعلق به او نیست و از این رو خود را هم‌چنان از آن جدا می‌داند، می‌تواند به واسطهٔ آن و به واسطهٔ حقایقی که در آن مشاهده می‌کند، از تعادلِ خود خارج شده و به سوی غرور و خودبزرگ‌بینی و هر آنچه از آن ناشی می‌شود، کشیده شود. این وضعیتِ نامانوس است و مقایسه با وضعیتِ پیشین. اما کسی که شناخت، زندگیِ خودِ او و زندگیِ پایدارش است، کسی که شناخت، ذاتِ خودِ او را تشکیل می‌دهد، خود را جدا از آن نمی‌بیند: نگاهِ شناخت، نگاهِ اوست. اما در این نگاه، او بسیار بیشتر در چنگالِ اندوهی ژور و همدردی با سرنوشتِ کسانی گرفتار می‌شود که به واسطهٔ شرایطِ تاریخی تحت فشار قرار گرفته‌اند تا سرنوشتِ ملت‌ها را هدایت کنند و بر دوش گیرند، بی‌آنکه درونِ آن‌ها کاملاً روشن و شفاف باشد؛ کسانی که یقیناً مکرراً این بینش بر آن‌ها تحمیل می‌شود که به مشورت نیازمندند و با این حال در بیرونِ خود کسی را نمی‌یابند که آنان را قانع سازد.",
+    "status": "ai_draft",
+    "de_normalized": "Nur der, dem die Erkenntniss noch nicht eigen ist, demsie aufschimmert wie ein Blitz, als ein noch nicht zu ihm ge-höriger Bestandtheil, der darum sich selbst noch von ihr ab-sondert, kann durch sie und durch die Wahrheiten, die er inihr erblickt, aus seinem Gleichgewichte zu Stolz und Selbst-erhebung und Allem, was daraus folgt, fortgerissen werden.Der ungewohnte Zustand ist es, und die Vergleichung mit demvorigen. Wessen eigenes und stätes Leben sie ist, wem siesein Wesen selbst ausmacht, der sieht sich nicht von ihr ge-sondert: ihr Blick ist der seinige. In diesem aber wird ervielmehr von inniger Wehmuth ergriffen, und von Mitleid mitdem Geschick derer, die durch die geschichtlichen Verhältnissegedrängt werden, die Schicksale der Völker zu leiten und aufsich zu nehmen, ohne dass es doch in ihnen vollkommen hellund klar ist; denen sich wohl oft die Einsicht aufdrängen muss, dass sie des Rathes bedürfen, und die doch ausser sich keinenfinden, der ihnen Genüge thut.",
+    "terms_used": [
+      "Erkenntniss",
+      "Bestandtheil",
+      "Wesen",
+      "Einsicht"
+    ],
+    "review_notes": "smart_review_skipped"
   },
   {
     "id": "FSW4-p01094",
